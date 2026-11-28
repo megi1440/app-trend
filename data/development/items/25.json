@@ -34486,6 +34486,178 @@
         "thoughtsTokenCount": 3662,
         "serviceTier": "standard"
       }
+    },
+    "itch:441adc8c946af8725cb2": {
+      "app_key": "itch:441adc8c946af8725cb2",
+      "name": "Twelve Chimes [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://peostar.itch.io/twelve-chimes",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:441adc8c946af8725cb2",
+        "product_kind": "game",
+        "original_experience_ko": "원작 스토어 소개문에 따르면 Twelve Chimes는 주사위와 릴을 결합한 로그라이크 전략 게임입니다. 단 하나의 주사위와 하나의 릴, 그리고 특정 주사위 결과를 최선의 수로 바꾸는 참(Charm, 부적) 시스템이 핵심입니다. 무작위로 굴러가는 주사위 결과에 고정된 릴 구성을 조합하고 특수 보정을 통해 위기를 극복하는 구조를 가졌습니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: itch.io에 등록된 무료 전략 로그라이크 게임이며 주사위와 릴 빌딩 요소 및 결과값을 변환하는 부적 시스템이 존재함.",
+          "확인되지 않은 한계: 실제 릴의 회전 방식, 구체적인 승리 조건, 자원 관리 메커니즘, 밸런스 구조는 스토어 소개문에서 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "단순한 덱 빌딩을 넘어 단 하나의 주사위와 릴이라는 극도로 제한된 자원을 활용하는 압축된 로그라이크 설계.",
+          "운의 영역인 주사위 확률을 플레이어가 획득하는 부적을 통해 전략적으로 뒤집거나 가공할 수 있는 조합의 재미."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "시계태엽 주사위 연금술사",
+            "core_idea_ko": "주사위를 굴려 나오는 눈금을 시계태엽 릴에 맞추어 마법 약품을 연성하고, 제한된 턴 안에 목표 가치를 달성하는 퍼즐 로그라이크 게임.",
+            "what_to_keep_ko": "단 하나의 주사위 결과와 릴의 상호작용, 변수를 통한 규칙 왜곡의 재미를 계승.",
+            "what_to_change_ko": "전투 중심의 로그라이크에서 벗어나 릴의 칸을 개조해 특정 수치를 정밀하게 맞추는 연금술 제조 시뮬레이션 규칙으로 전환.",
+            "mobile_use_or_play_ko": "하단에서 주사위를 드래그 앤 드롭으로 릴에 투입하면 릴이 회전하며 결과값이 연산되고, 특수 약품 부적을 사용하여 1이 나오면 대성공 처리가 되어 재료를 아끼는 흐름.",
+            "key_features_ko": [
+              "릴 슬롯 커스텀 빌딩",
+              "주사위 눈금 가공 부적 시스템",
+              "턴 제한 연금술 목표 달성 규칙"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트와 간단한 탭 및 드래그 UI로 구성하며 Godot 엔진을 사용해 2주 내 핵심 릴 연산 로직과 5개의 부적을 구현하는 MVP 제작.",
+            "strengths_limits_ko": "직관적인 퍼즐적 재미가 강하지만 로그라이크 특유의 리플레이성이 릴 확장성과 부적 조합의 다양성에 크게 의존하는 약점이 있음."
+          },
+          {
+            "title_ko": "스텔스 자정 작전",
+            "core_idea_ko": "자정까지 남은 턴 동안 경비병의 경계 등급을 주사위와 릴 조합으로 해제하고 보물을 훔치는 스텔스 로그라이크 게임.",
+            "what_to_keep_ko": "12시라는 시간적 압박감과 주사위-릴 결과에 개입하는 특수 아이템 시스템을 계승.",
+            "what_to_change_ko": "일반적 스탯 전투 대신 릴의 회전 위치와 주사위 눈금이 일치해야만 경보를 우회하는 타이밍 및 위치 맞추기 잠입 규칙 도입.",
+            "mobile_use_or_play_ko": "주사위를 굴려 나온 수치를 릴의 특정 구역에 배치해 잠금장치를 해제하고, 경보 수치가 오르기 전에 부적을 써서 위기를 모면하는 플레이 흐름.",
+            "key_features_ko": [
+              "경보 게이지 압박 시스템",
+              "잠금장치 릴 슬롯 개조",
+              "특수 침투 부적 슬롯"
+            ],
+            "solo_mvp_and_effort_ko": "단색 톤의 미니멀리즘 UI와 텍스트 기반 잠입 이벤트로 구성하여 1인 개발 시 그래픽 리소스 부담을 최소화하고 규칙 검증에 집중.",
+            "strengths_limits_ko": "긴장감 있는 테마와 직관적인 규칙이 장점이나 무작위 주사위로 인해 스텔스 전략성이 가려질 위험이 존재함."
+          },
+          {
+            "title_ko": "운명의 방송국 국장",
+            "core_idea_ko": "심야 라디오 방송국의 주파수 릴과 주사위로 청취자 사연을 해결하고 방송 사고를 막는 로그라이크 전략 게임.",
+            "what_to_keep_ko": "주사위 단 한 개와 릴이라는 제한된 인터페이스, 그리고 뜻밖의 결과를 뒤집는 유물 시스템을 계승.",
+            "what_to_change_ko": "전투 대신 청취자 만족도와 방송 사고 방지를 목표로 삼고, 릴을 돌려 주파수와 방송 장르를 매칭하는 시뮬레이션 규칙으로 재해석.",
+            "mobile_use_or_play_ko": "주사위를 굴려 방송 송출 채널을 정하고 릴의 슬롯을 강화해 청취율을 높이며, 돌발 위기 상황에서 부적 아이템을 발동해 패배를 면하는 흐름.",
+            "key_features_ko": [
+              "주파수 릴 빌딩",
+              "심야 라디오 위기 관리 덱",
+              "청취자 만족도 로그라이크 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 레트로 라디오 콘셉트의 2D UI 중심으로 3주 내 핵심 루프 구현.",
+            "strengths_limits_ko": "독창적인 테마와 감성적 접근이 돋보이지만 주사위 확률 요소가 라디오 시뮬레이션의 몰입감을 해칠 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 연금술은 퍼즐과 제조의 직관성에 집중했고, 두 번째 스텔스는 긴장감과 타이밍에 무게를 두었으며, 세 번째 라디오는 독특한 테마와 스토리텔링을 강조했습니다. 세 안 모두 단일 주사위, 릴 빌딩, 예외 조작이라는 원작의 뼈대를 서로 다른 장르로 확장했습니다. 연금술 기획이 모바일 터치 조작과 가장 직관적으로 어울리며 개발 위험이 가장 낮습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "연금술 릴 빌딩 기획은 탭과 드래그 중심의 모바일 환경에 가장 최적화되어 있으며, 릴과 주사위의 상관관계를 시각적으로 명확하게 보여줄 수 있습니다. 원작의 핵심인 주사위 결과를 부적으로 조작하는 재미를 연금 성공 확률 보정으로 자연스럽게 이식할 수 있어 1인 개발자가 핵심 루프를 검증하기에 가장 실현 가능성이 높습니다.",
+        "next_questions_ko": [
+          "단 하나의 주사위와 릴이라는 제약이 모바일 화면에서 플레이어에게 충분한 조작의 즐거움을 주는가?",
+          "부적 아이템의 획득 주기와 밸런스가 로그라이크의 리플레이성을 보장할 만큼 다양한가?"
+        ]
+      },
+      "brief_at": "2026-11-29T07:43:48+09:00",
+      "brief_quota_day": "2026-11-29",
+      "brief_usage": {
+        "promptTokenCount": 1199,
+        "candidatesTokenCount": 1654,
+        "totalTokenCount": 6222,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1199
+          }
+        ],
+        "thoughtsTokenCount": 3369,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:441adc8c946af8725cb2",
+        "product_kind": "game",
+        "selected_concept_title_ko": "시계태엽 주사위 연금술사",
+        "project_goal_and_audience_ko": "모바일 환경에서 짧은 호흡으로 두뇌 전략과 가벼운 무작위성을 즐기는 퍼즐 로그라이크 유저를 타겟으로 합니다. 제한된 자원인 주사위와 릴을 조작해 연금술 목표를 달성하는 성취감을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 단 하나의 주사위와 릴의 상호작용, 부적을 통한 규칙 왜곡이라는 핵심 경험을 그대로 계승합니다. 차이점으로는 전투 요소를 제거하고 연금술 재료 조합 및 수치 정밀 맞추기 퍼즐로 재해석하여 모바일 터치 조작에 최적화했습니다.",
+        "core_user_experience_ko": "플레이어는 하단에 생성된 주사위를 드래그하여 시계태엽 릴에 안착시킵니다. 주사위가 릴의 슬롯을 통과하며 회전 연산되어 최종 연금 가치가 산출되며, 특정 부적 카드를 사용해 1의 눈금을 대성공으로 바꾸는 등 변수를 창출합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "릴 슬롯 커스텀 빌딩",
+            "user_action_and_behavior_ko": "획득한 골드나 재화로 릴의 특정 칸을 확장하거나 연산 규칙을 변경하여 주사위 효율을 높입니다.",
+            "practical_implementation_ko": "릴 슬롯 데이터를 배열 구조로 정의하고 인덱스별 배율이나 보너스 속성을 부여하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "주사위 눈금 가공 부적 시스템",
+            "user_action_and_behavior_ko": "보유한 부적을 터치하여 활성화하면 주사위 값이 특정 조건에서 변환되거나 리롤 기회가 제공됩니다.",
+            "practical_implementation_ko": "이벤트 리스너 패턴을 활용해 주사위 굴림 직후 값 처리 파이프라인에 부적 효과 함수를 삽입합니다."
+          },
+          {
+            "feature_ko": "턴 제한 연금술 목표 달성 규칙",
+            "user_action_and_behavior_ko": "제한된 턴 내에 목표 수치에 정확히 도달하거나 근접하면 연금이 성공하여 다음 단계로 진입합니다.",
+            "practical_implementation_ko": "턴 카운터와 현재 누적 연금 수치 변수를 관리하는 상태 관리 매니저 클래스를 구성합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 연금 로비",
+            "contents_and_actions_ko": "현재 진행 중인 연금 목표 확인, 상점 진입, 런 시작 버튼 제공."
+          },
+          {
+            "screen_ko": "연금 제조 화면",
+            "contents_and_actions_ko": "중앙의 시계태엽 릴, 하단의 주사위 드래그 영역, 보유 부적 리스트, 남은 턴 및 목표 가치 표시."
+          },
+          {
+            "screen_ko": "보상 및 릴 개조 화면",
+            "contents_and_actions_ko": "스테이지 클리어 후 신규 부적 선택 및 릴 슬롯 업그레이드 선택지 제공."
+          }
+        ],
+        "implementation_approach_ko": "Godot Engine과 GDScript를 사용하여 가벼운 2D UI와 드래그 앤 드롭 터치 인터랙션을 구현합니다. 릴 회전 연산과 주사위 확률 계산은 순수 로직 클래스로 분리하여 유지보수성을 높입니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 현재 골드, 해금된 부적 목록, 최고 기록 등을 담은 로컬 JSON 데이터, 앱 종료 시점 자동 저장.",
+          "RunState: 현재 스테이지, 남은 턴 수, 릴 슬롯 구성 데이터, 현재 연금 목표치, 인벤토리 부적 상태 관리 객체.",
+          "CharmData: 부적 ID, 이름, 효과 타입, 잔여 사용 횟수 등을 정의하는 정적 데이터 테이블."
+        ],
+        "mvp_scope_ko": "단일 릴 슬롯 구조, 1개의 주사위, 기본 부적 5종, 연금 목표 스테이지 3개를 포함하는 핵심 릴 연산 및 턴 진행 루프에 집중하며 복잡한 상점 시스템은 MVP에서 제외합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 UI 및 주사위 연산 구현",
+            "deliverable_and_check_ko": "주사위 굴림 및 탭/드래그 인터랙션 구현. 무작위 눈금이 화면에 정상 표시되는지 테스트."
+          },
+          {
+            "stage_ko": "2단계: 시계태엽 릴 회전 및 값 연산 로직 연결",
+            "deliverable_and_check_ko": "주사위 값이 릴을 거쳐 최종 수치로 변환되는 연산 파이프라인 구축 및 화면 출력 확인."
+          },
+          {
+            "stage_ko": "3단계: 부적 시스템 및 턴 제한 규칙 적용",
+            "deliverable_and_check_ko": "부적 사용 시 주사위 값 변경 기능 및 턴 차감/게임 오버/클리어 조건 판정 구현."
+          }
+        ],
+        "possible_extensions_ko": "다중 릴 조합 시스템, 희귀 부적 및 시너지 조합식, 일일 도전 연금 모드, 원소 속성 추가.",
+        "risks_and_open_decisions_ko": [
+          "주사위 무작위성에 의존하여 플레이어가 통제감을 느끼지 못할 위험이 있으므로 부적의 보정 폭과 릴 개조의 체감 효과를 플레이테스트를 통해 조정해야 합니다.",
+          "모바일 화면에서 드래그 앤 드롭 조작의 직관성을 높이기 위한 터치 피드백 구현 방식을 결정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 시계태엽 주사위 연금술사 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현 및 플레이테스트를 통한 수치 밸런스 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-11-29T07:44:03+09:00",
+      "plan_quota_day": "2026-11-29",
+      "plan_usage": {
+        "promptTokenCount": 1829,
+        "candidatesTokenCount": 1550,
+        "totalTokenCount": 6059,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1829
+          }
+        ],
+        "thoughtsTokenCount": 2680,
+        "serviceTier": "standard"
+      }
     }
   }
 }

@@ -15767,6 +15767,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-28"
+    },
+    "apple:6756000479": {
+      "app_key": "apple:6756000479",
+      "name": "Sweatmates: Partner Fitness",
+      "developer": "KnightCollar LLC",
+      "source": "apple",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/us/app/sweatmates-partner-fitness/id6756000479?uo=2",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:18:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Sweatmates is a simple accountability app for people who want to stay consistent with working out. Instead of tracking stats or metrics, Sweatmates focuses on showing up together. How it works Set a weekly goal Choose how many days you want to work out each week. Log workouts with a photo Use SweatCam to take a quick photo when you work out. Your partner sees it instantly. Stay accountable as a team See each other’s progress throughout the week and stay motivated to hit your goal. Add light stakes If you miss your weekly goal, you owe a simple wager like buying dinner or doing a chore. Hit your goal and you are safe. Build consistency over time Sweatmates helps turn workouts into a shared habit instead of a solo chore. Why our users love Sweatmates Builds accountability without pressure Makes workouts feel shared even when apart Simple and fast with no stats or tracking required Designed for real life not perfection Whether you are just getting started or trying to stay consistent, Sweatmates helps you show up together. Sweamates has paid functionality. *WORKOUT LOGGING REQUIRES A SUBSCRIPTION Terms & Services: https://sweatmates.app/terms Privacy policy: https://sweatmates.app/privacy",
+      "analysis": {
+        "app_key": "apple:6756000479",
+        "summary_ko": "Sweatmates는 파트너와 함께 운동 목표를 달성하도록 돕는 책임감 기반의 피트니스 앱입니다. 통계나 수치 기록 대신 운동 인증 사진을 공유하여 서로의 동기부여를 돕습니다. 목표 미달성 시 벌칙을 정하는 등 가벼운 내기를 통해 지속적인 습관 형성을 유도합니다.",
+        "features_ko": [
+          "주간 운동 목표를 설정하고 파트너와 공유합니다.",
+          "SweatCam을 사용하여 운동 인증 사진을 즉시 촬영하고 공유합니다.",
+          "파트너의 운동 진행 상황을 실시간으로 확인하여 동기를 부여합니다.",
+          "목표 미달성 시 벌칙을 설정하여 책임감을 높입니다.",
+          "통계나 복잡한 수치 기록 없이 습관 형성에 집중합니다."
+        ],
+        "noteworthy_ko": "복잡한 데이터 트래킹을 배제하고 '인증'과 '책임'이라는 사회적 요소에 집중한 점이 흥미롭습니다. 사용자의 심리적 부담을 낮추어 지속적인 참여를 유도하는 전략이 돋보입니다.",
+        "development_ko": "실시간 사진 공유를 위한 서버 및 스토리지 구축이 핵심입니다. 파트너 매칭 시스템과 주간 목표 달성 여부를 판단하는 로직이 필요합니다. 사진 인증의 신뢰성을 확보하기 위한 간단한 검증 로직이 추가될 수 있습니다.",
+        "idea_ko": "운동 인증 사진에 파트너가 응원 메시지를 남길 수 있는 소셜 기능을 추가하면 더욱 효과적일 것입니다.",
+        "highlights_ko": [
+          "수치 기록 대신 사진 공유를 통한 심리적 책임감 강화에 집중합니다.",
+          "파트너와 함께하는 습관 형성으로 운동의 지속 가능성을 높입니다."
+        ],
+        "systems_ko": [
+          "사용자 계정 및 파트너 매칭 시스템",
+          "이미지 업로드 및 공유 서버",
+          "주간 목표 달성 추적 로직",
+          "푸시 알림 시스템",
+          "벌칙 관리 데이터베이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 기능이 사진 공유와 상태 관리로 명확하여 1인 개발로 구현 가능한 범위입니다. 서버 비용과 데이터 관리가 주된 고려 사항입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파트너 매칭 및 초대 기능",
+            "사진 촬영 및 업로드 기능",
+            "주간 목표 설정 및 달성 표시"
+          ],
+          "defer": [
+            "벌칙 자동 관리 시스템",
+            "상세 운동 통계 분석"
+          ],
+          "risks": [
+            "서버 스토리지 비용 증가",
+            "파트너 간의 활동 불균형으로 인한 이탈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "운동 응원 스티커",
+            "concept": "파트너의 인증 사진에 간단한 응원 스티커를 붙여 반응을 보입니다. 텍스트보다 가벼운 소통을 지원합니다.",
+            "first_step": "사진 위에 스티커를 배치하고 저장하는 기능을 구현합니다."
+          },
+          {
+            "title": "공동 목표 챌린지",
+            "concept": "개인 목표가 아닌 파트너와 합산하여 달성하는 공동 목표를 설정합니다. 협동심을 강조합니다.",
+            "first_step": "두 사용자의 운동 횟수를 합산하여 보여주는 대시보드를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "소셜 기능이 포함된 앱의 서버 연동과 사용자 경험 설계를 배우기에 좋습니다. 단순한 기능으로도 사용자 가치를 창출하는 방법을 익힐 수 있습니다.",
+        "source_limitations_ko": "유료 구독 기능의 구체적인 범위나 사진 인증의 보안 정책, 서버 인프라에 대한 정보는 없습니다.",
+        "name": "Sweatmates: Partner Fitness",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/sweatmates-partner-fitness/id6756000479?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 186,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 18,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "google:com.prismx.wolf.family.simulator.wildcraft.survival.games": {
+      "app_key": "google:com.prismx.wolf.family.simulator.wildcraft.survival.games",
+      "name": "Wolf Colony Time: Family Sim",
+      "developer": "Firsthub Gaming Op LLC",
+      "source": "google",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.prismx.wolf.family.simulator.wildcraft.survival.games&hl=en&gl=US",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:19:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Wolf Colony Time: Family Sim Build your wolf colony, raise your family, gather resources, and explore the wild in a wildlife simulation adventure! Step into a wild world where you can develop your colony, collect essential resources, and experience the challenges of wolf-family life. Grow your territory, explore natural environments, and make progress as your colony develops. Build and Grow Your Wolf Colony Start your journey in the wilderness and work toward building a thriving wolf colony. Develop your surroundings, gather resources, and progress through your simulation adventure. Raise Your Wolf Family Experience the family side of wolf simulation. Grow your pack, explore the world together, and discover the challenges of life in the wild. Gather Resources and Explore Explore natural environments, collect useful resources, and discover new areas. Make progress as you develop your colony and navigate the wilderness. Experience Wildlife Simulation Immerse yourself in a world inspired by wildlife and wolf behavior. Explore your environment, develop your pack, and enjoy a simulation focused on colony growth and family life. Key Features • Wolf colony simulation gameplay • Family and pack development • Resource gathering and progression • Wilderness exploration • Wildlife-inspired environments • Colony growth and survival-themed adventures Start exploring, grow your pack, and build your own wild colony in Wolf Colony Time: Family Sim!",
+      "analysis": {
+        "app_key": "google:com.prismx.wolf.family.simulator.wildcraft.survival.games",
+        "summary_ko": "늑대 무리를 구성하고 가족을 돌보며 야생 환경에서 생존하는 시뮬레이션 게임입니다. 플레이어는 영토를 확장하고 자원을 수집하며 늑대 가족의 삶을 경험하게 됩니다. 야생의 도전 과제를 해결하며 무리를 성장시키는 것이 핵심 목표입니다.",
+        "features_ko": [
+          "늑대 무리를 생성하고 가족을 구성하여 함께 탐험합니다.",
+          "야생 환경에서 생존에 필요한 자원을 수집합니다.",
+          "영토를 확장하고 무리의 규모를 키워 나갑니다.",
+          "야생 동물의 행동 양식을 반영한 시뮬레이션 환경을 제공합니다."
+        ],
+        "noteworthy_ko": "동물 시뮬레이션 장르에서 가족 단위의 성장과 생존을 결합한 점이 흥미롭습니다. 1인 개발 시 늑대의 AI 행동 패턴과 환경 상호작용을 어떻게 효율적으로 구현할지가 관건으로 추정됩니다.",
+        "development_ko": "핵심 기술로는 동물 AI 경로 탐색과 오픈월드 지형 관리가 필요합니다. 콘텐츠 제작은 늑대 모델링과 애니메이션, 환경 에셋 배치에 많은 시간이 소요될 것입니다. 밸런스 측면에서는 자원 수집과 무리 성장의 속도를 조절하여 지루함을 방지하는 것이 중요합니다.",
+        "idea_ko": "늑대 무리의 개별 개성에 특성을 부여하여 세대 교체 시 유전적 형질이 계승되는 육성 시스템을 도입하는 아이디어입니다.",
+        "highlights_ko": [
+          "가족 단위의 늑대 시뮬레이션에 집중한 게임 플레이.",
+          "야생 환경 탐험과 자원 수집을 통한 무리 성장 시스템."
+        ],
+        "systems_ko": [
+          "동물 AI 및 경로 탐색 시스템",
+          "자원 수집 및 인벤토리 관리",
+          "영토 확장 및 맵 데이터 관리",
+          "가족 구성원 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "동물 AI와 오픈월드 환경 구현은 복잡하지만, 핵심 메커니즘인 수집과 성장은 비교적 구현 범위가 명확합니다. 1인 개발 시 에셋 활용을 통해 제작 부담을 줄일 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "늑대 이동 및 기본 애니메이션",
+            "자원 수집 상호작용",
+            "간단한 무리 성장 수치 시스템"
+          ],
+          "defer": [
+            "복잡한 날씨 변화 시스템",
+            "멀티플레이어 기능"
+          ],
+          "risks": [
+            "동물 AI의 부자연스러운 움직임",
+            "반복적인 게임 플레이로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "늑대 가문 계보 시스템",
+            "concept": "늑대 무리의 세대가 지날 때마다 이전 세대의 경험치가 특성으로 계승되는 시스템입니다. 생존 환경에 따라 특정 능력치가 강화된 늑대를 육성할 수 있습니다.",
+            "first_step": "늑대 개체별 능력치 데이터 구조를 설계하고 세대 교체 시 수치를 전달하는 로직을 구현합니다."
+          },
+          {
+            "title": "계절별 생존 전략",
+            "concept": "계절에 따라 획득 가능한 자원과 위협 요소가 달라지는 시스템입니다. 겨울에는 식량 확보가 어렵고 여름에는 영토 분쟁이 잦아지는 등 환경 변화를 강조합니다.",
+            "first_step": "시간 경과에 따른 환경 변수(온도, 자원 생성량)를 관리하는 매니저 클래스를 작성합니다."
+          }
+        ],
+        "recommendation_ko": "동물 AI 구현과 오픈월드 환경 구축을 연습하기에 적합합니다. 다만, 방대한 콘텐츠를 모두 구현하려 하기보다 특정 생존 메커니즘 하나에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 AI 알고리즘이나 자원 수집의 세부 규칙이 명시되어 있지 않습니다. 또한 멀티플레이어 지원 여부나 구체적인 맵 크기 등 기술적 사양은 확인되지 않습니다.",
+        "name": "Wolf Colony Time: Family Sim",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.prismx.wolf.family.simulator.wildcraft.survival.games&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
     }
   }
 }

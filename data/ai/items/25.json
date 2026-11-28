@@ -17129,6 +17129,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-28"
+    },
+    "itch:441adc8c946af8725cb2": {
+      "app_key": "itch:441adc8c946af8725cb2",
+      "name": "Twelve Chimes [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://peostar.itch.io/twelve-chimes",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:17:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A reel-building dice roguelike: one die, one reel — and a charm that turns a 1 into the best move.",
+      "analysis": {
+        "app_key": "itch:441adc8c946af8725cb2",
+        "summary_ko": "Twelve Chimes는 주사위와 릴을 조합하는 로그라이크 전략 게임입니다. 하나의 주사위와 하나의 릴을 사용하여 최선의 수를 찾아내는 것이 목표입니다. 특정 아이템을 통해 주사위 값을 조작하는 전략적 요소가 포함되어 있습니다.",
+        "features_ko": [
+          "주사위와 릴을 결합한 독특한 로그라이크 시스템을 사용합니다.",
+          "주사위 값을 변경하는 아이템을 활용하여 전략을 세웁니다.",
+          "매 턴 최선의 수를 선택하는 전략적 사고가 필요합니다."
+        ],
+        "noteworthy_ko": "주사위라는 무작위 요소에 릴 빌딩(Deck-building의 변형)을 결합한 점이 매우 흥미롭습니다. 운과 전략의 균형을 어떻게 맞추느냐가 게임의 재미를 결정하는 핵심 요소로 보입니다.",
+        "development_ko": "주사위 값의 확률 제어와 릴 구성 시스템 구현이 핵심입니다. 로그라이크 특유의 무작위성 속에서 플레이어가 전략을 발휘할 수 있도록 밸런스 조정이 매우 중요합니다.",
+        "idea_ko": "릴에 주사위 값뿐만 아니라 특수 효과를 추가하여, 자신만의 주사위 조합을 만드는 시스템을 강화하는 것이 좋습니다.",
+        "highlights_ko": [
+          "주사위와 릴을 결합한 로그라이크 메커니즘.",
+          "아이템을 통한 주사위 값 조작의 전략성."
+        ],
+        "systems_ko": [
+          "주사위 확률 및 결과 생성 시스템",
+          "릴 구성 및 데이터 관리",
+          "턴제 게임 상태 관리",
+          "아이템 효과 적용 로직"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "로그라이크 게임은 밸런스 조정이 매우 까다롭습니다. 주사위 확률과 아이템 간의 시너지를 설계하고 테스트하는 데 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "주사위 굴리기 및 결과 처리",
+            "릴 구성 시스템",
+            "기본적인 턴제 전투 로직"
+          ],
+          "defer": [
+            "다양한 아이템 및 릴 종류",
+            "복잡한 시각 효과"
+          ],
+          "risks": [
+            "확률 기반 게임의 밸런스 붕괴",
+            "플레이어에게 전략적 선택지가 부족할 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "릴 강화 로그라이크",
+            "concept": "전투 승리 시 릴의 슬롯을 늘리거나 특정 숫자의 확률을 높이는 업그레이드를 선택합니다.",
+            "first_step": "릴 데이터 구조 설계 및 슬롯 추가 로직 구현."
+          },
+          {
+            "title": "주사위 속성 대결",
+            "concept": "주사위마다 속성(불, 물 등)이 있으며, 상대의 속성에 따라 상성 관계가 적용됩니다.",
+            "first_step": "주사위 속성 데이터와 상성 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "로그라이크 게임의 핵심인 '무작위성 속의 전략'을 구현하는 법을 배우기에 좋습니다. 시스템 설계와 밸런싱 능력을 키우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 승리 조건, 릴의 작동 방식, 아이템의 종류 등 상세 규칙은 소개문에서 확인할 수 없습니다.",
+        "name": "Twelve Chimes [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://peostar.itch.io/twelve-chimes",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 311,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
     }
   }
 }

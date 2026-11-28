@@ -31959,6 +31959,188 @@
         "thoughtsTokenCount": 2618,
         "serviceTier": "standard"
       }
+    },
+    "google:com.naver.linewebtoon": {
+      "app_key": "google:com.naver.linewebtoon",
+      "name": "WEBTOON: Manga, Comics, Manhwa",
+      "developer": "NAVER WEBTOON",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.naver.linewebtoon&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.naver.linewebtoon",
+        "product_kind": "app",
+        "original_experience_ko": "웹툰 플랫폼 원작은 전 세계의 다양한 장르 웹툰과 만화를 모바일 세로 스크롤 형태로 제공하며, 구독, 댓글, 영상 에피소드, 코인 결제, 창작자 지원 플랫폼(CANVAS)을 통해 콘텐츠 소비자와 창작자를 연결하는 대규모 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 무료 및 유료(코인) 에피소드, 다양한 장르의 웹툰, 영상 에피소드 탭, 사용자 구독 및 댓글 커뮤니티, CANVAS를 통한 독립 창작자 업로드 기능이 명시되어 있습니다.",
+          "한계점: 저작권 보호 기술, 서버 대규모 인프라 구성, 결제 보안 및 정산 시스템에 대한 상세 정보는 스토어 설명에서 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "세로 스크롤 중심의 모바일 최적화된 몰입형 콘텐츠 소비 흐름은 독자의 이탈을 줄이고 접근성을 높이는 핵심 장점입니다.",
+          "독립 창작자가 직접 참여할 수 있는 오픈 플랫폼(CANVAS) 구조는 지속적인 콘텐츠 수급과 팬 커뮤니티 형성에 기여합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "챗픽 아카이브",
+            "core_idea_ko": "세로 스크롤 말풍선 형식과 오디오 효과를 결합하여 텍스트 소설의 몰입감을 극대화한 모바일 마이크로 픽션 플랫폼입니다.",
+            "what_to_keep_ko": "세로 스크롤 중심의 빠른 호흡과 에피소드 단위 순차 공개, 독자 구독 및 댓글 커뮤니티 구조를 계승합니다.",
+            "what_to_change_ko": "일러스트 중심의 만화 대신 텍스트와 챗 포맷, 자동 사운드 이펙트를 조합하여 작가의 제작 진입장벽을 낮추고 새로운 감상 경험을 제공합니다.",
+            "mobile_use_or_play_ko": "앱 홈 화면에서 숏폼 텍스트 소설 에피소드 선택 -> 세로 스크롤하며 대사와 배경음악 자동 재생 체험 -> 하단 댓글창에 소감 작성.",
+            "key_features_ko": [
+              "챗형 스크롤 렌더러",
+              "오디오 싱크 매니저",
+              "독립 작가 텍스트 에디터"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 및 오디오 재생 뷰어, 기본 좋아요/댓글 기능을 구현하며 1인 개발 시 이미지 리소스 부담을 최소화합니다.",
+            "strengths_limits_ko": "제작 비용이 낮고 빠른 콘텐츠 생산이 가능하나, 텍스트 중심 콘텐츠의 대중적 몰입감을 유지하는 연출력이 과제입니다."
+          },
+          {
+            "title_ko": "월드위브 유니버스",
+            "core_idea_ko": "여러 창작자가 하나의 거대한 세계관 안에서 에피소드를 각자 연재하고 유기적으로 연결하는 집단 창작 플랫폼입니다.",
+            "what_to_keep_ko": "CANVAS 구조의 독립 창작자 개방형 생태계 및 구독/팬 소통 시스템을 유지합니다.",
+            "what_to_change_ko": "개인 작가 중심의 단방향 연재에서 벗어나 세계관 지도와 타임라인을 기반으로 다른 작가의 작품과 크로스오버 및 연동되는 구조로 확장합니다.",
+            "mobile_use_or_play_ko": "세계관 맵 화면 탐색 -> 특정 에피소드 읽기 -> 다른 작가의 평행세계 에피소드로 연결되는 크로스 링크 클릭.",
+            "key_features_ko": [
+              "세계관 시각화 타임라인",
+              "에피소드 간 크로스링크 관리 도구",
+              "팬 참여형 투표 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "기본 웹툰/만화 뷰어와 간단한 세계관 맵 연동 링크 기능을 구현하며 구조적 복잡도로 인해 초기 스코프 축소가 필수적입니다.",
+            "strengths_limits_ko": "IP 확장성이 매우 높지만 초기 창작자 풀 확보와 복잡한 내러티브 정합성 관리가 도전 과제입니다."
+          },
+          {
+            "title_ko": "스킬툰 프로",
+            "core_idea_ko": "비즈니스, 기획, 개발 등 실무 지식을 3분 분량의 세로 스크롤 인포그래픽 웹툰 형태로 매일 연재하는 마이크로러닝 플랫폼입니다.",
+            "what_to_keep_ko": "세로 스크롤 컷 만화 형식과 출퇴근길 가벼운 소비 루틴, 유료 에피소드 모델을 계승합니다.",
+            "what_to_change_ko": "엔터테인먼트 중심의 만화에서 실용 지식/스킬 습득 목적의 인포그래픽 웹툰으로 용도를 전환하고 퀴즈 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "오늘의 실무 팁 웹툰 푸시 알림 수신 -> 세로 스크롤로 읽기 -> 하단 퀴즈 풀이 및 요약 노트 저장.",
+            "key_features_ko": [
+              "세로형 컷 만화 뷰어",
+              "실시간 퀴즈 및 인터랙티브 컷",
+              "지식 요약 저장소"
+            ],
+            "solo_mvp_and_effort_ko": "이미지 슬라이드 기반의 마이크로 학습 뷰어와 로컬 북마크 기능을 구현하며 실용 콘텐츠 수급 방안이 주요 변수입니다.",
+            "strengths_limits_ko": "명확한 타겟(직장인/학생)과 유료화 잠재력이 있으나 양질의 교육 콘텐츠를 지속 확보하는 것이 과제입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '챗픽 아카이브'는 제작 부담을 낮추고 텍스트/오디오 연출에 집중하며, 두 번째 '월드위브 유니버스'는 집단 창작과 IP 확장에 초점을 맞추고, 세 번째 '스킬툰 프로'는 실용 지식 학습이라는 뚜렷한 목적성을 가집니다. 세 기획 모두 세로 스크롤 연재와 구독 구조를 공유하면서도 대상과 콘텐츠 성격을 다르게 설정했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'챗픽 아카이브'는 고비용의 일러스트 제작 부담을 줄이면서도 1인 개발자가 텍스트와 오디오 연출에 집중해 빠른 MVP를 완성할 수 있으며, 원본의 세로 스크롤 및 구독 경험을 모바일 환경에 가장 가볍고 효율적으로 구현할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "텍스트 및 오디오 싱크 연출이 모바일 스크롤 속도와 매끄럽게 연동되는지 프로토타입으로 검증할 수 있는가?",
+          "1인 개발 환경에서 작가들이 쉽게 사용할 수 있는 최소한의 텍스트/오디오 에디터 UI를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-11-29T07:50:21+09:00",
+      "brief_quota_day": "2026-11-29",
+      "brief_usage": {
+        "promptTokenCount": 1645,
+        "candidatesTokenCount": 1591,
+        "totalTokenCount": 6856,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1645
+          }
+        ],
+        "thoughtsTokenCount": 3620,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.naver.linewebtoon",
+        "product_kind": "app",
+        "selected_concept_title_ko": "챗픽 아카이브",
+        "project_goal_and_audience_ko": "모바일 환경에서 짧은 시간에 강렬한 몰입감을 원하는 1030 세대 독자 및 가벼운 텍스트 기반으로 창작을 시작하려는 1인 작가를 위한 마이크로 픽션 플랫폼입니다. 고비용의 일러스트 대신 채팅 형식의 대사와 자동 오디오 효과를 결합하여 소설의 상상력을 극대화하고, 세로 스크롤 호흡으로 출퇴근길 등 모바일 음영 시간대에 가볍게 소비할 수 있도록 설계되었습니다.",
+        "source_relation_and_difference_ko": "원본 플랫폼의 '세로 스크롤 중심의 에피소드 순차 공개', '구독 및 댓글 중심의 팬 커뮤니티 구조'라는 핵심 경험은 그대로 계승합니다. 차별점으로는, 만화(이미지) 중심의 고비용 제작 구조에서 벗어나 챗형 대화 포맷과 동적 오디오 싱크 연출을 도입하여 작가의 제작 진입장벽을 낮추고, 텍스트 소설 특유의 속도감과 청각적 몰입감을 동시에 제공한다는 점입니다.",
+        "core_user_experience_ko": "사용자는 앱 실행 후 홈 화면에서 선호하는 장르의 숏폼 챗 소설 시리즈를 선택합니다. 에피소드에 진입하면 스마트폰 화면을 위로 스크롤하는 동작에 맞춰 채팅 말풍선이 순차적으로 나타나거나 타이핑되며, 특정 대사나 상황에 도달할 때 배경음악이나 효과음(문소리, 타격음 등)이 자동으로 재생됩니다. 스크롤을 멈추거나 하단 댓글창을 통해 다른 독자와 소감을 나눌 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "챗형 스크롤 렌더러",
+            "user_action_and_behavior_ko": "사용자가 세로 스크롤을 할 때 뷰포트 내 위치에 따라 대화 말풍선이 자연스럽게 나타나고 화자별 프로필과 이름이 정렬되어 시각적 가독성을 높입니다.",
+            "practical_implementation_ko": "Flutter의 CustomScrollView와 ScrollController를 활용해 스크롤 오프셋을 실시간 감지하고, ListView.builder로 대화 데이터 배열을 효율적으로 렌더링합니다."
+          },
+          {
+            "feature_ko": "오디오 싱크 매니저",
+            "user_action_and_behavior_ko": "특정 대화 인덱스에 도달하면 사전 정의된 효과음이나 BGM이 끊김 없이 재생되어 감정선을 고조시킵니다.",
+            "practical_implementation_ko": "audioplayers 패키지를 활용하되, 스크롤 위치 임계값(Threshold)에 도달할 때 이벤트 트리거를 발생시켜 가벼운 사운드 애셋을 로드 및 재생합니다."
+          },
+          {
+            "feature_ko": "독립 작가 텍스트 에디터",
+            "user_action_and_behavior_ko": "창작자가 화자(이름, 아바타), 대사 내용, 삽입할 사운드 효과를 간단한 폼 형태로 입력하여 에피소드를 쉽게 제작하고 서버에 등록할 수 있습니다.",
+            "practical_implementation_ko": "JSON 구조 기반의 폼 입력 UI를 구성하여 대화 데이터 객체를 생성하고, 로컬 저장소 임시 저장 후 백엔드 API로 업로드합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 화면 (탐색 탭)",
+            "contents_and_actions_ko": "인기/신작 챗 소설 배너, 장르별 카테고리 목록 표시. 항목 터치 시 해당 작품의 상세/에피소드 목록 화면으로 이동."
+          },
+          {
+            "screen_ko": "에피소드 뷰어 화면",
+            "contents_and_actions_ko": "상단 타이틀바, 세로 스크롤 챗 대화 리스트 영역, 하단 인터랙션(좋아요, 댓글 버튼). 스크롤에 따른 텍스트 등장 및 오디오 재생 처리."
+          },
+          {
+            "screen_ko": "댓글 및 커뮤니티 화면",
+            "contents_and_actions_ko": "현재 에피소드에 달린 사용자 댓글 목록 확인, 댓글 입력창을 통한 텍스트 작성 및 등록."
+          },
+          {
+            "screen_ko": "작가 창작 스튜디오 화면",
+            "contents_and_actions_ko": "에피소드 화수 관리, 말풍선 블록 추가/수정, 사운드 매칭 설정 후 '발행' 버튼으로 임시 저장 및 제출."
+          }
+        ],
+        "implementation_approach_ko": "프론트엔드는 크로스 플랫폼 개발이 용이하고 UI 렌더링 성능이 우수한 Flutter를 채택합니다. 백엔드는 실시간 데이터 수신과 인증이 간편한 Firebase(Auth, Firestore, Storage)를 사용하여 1인 개발자가 서버 인프라 구축 부담을 최소화하도록 설계합니다. 대안으로는 React Native를 고려할 수 있으나, 복잡한 스크롤 애니메이션과 오디오 동기화 제어 측면에서 Flutter의 위젯 제어력이 더 유리합니다.",
+        "data_and_storage_ko": [
+          "User(사용자 객체): uid, nickname, profileImageUrl. SharedPreferences 및 Firebase Auth를 통한 로그인 세션 유지.",
+          "Series(작품 객체): seriesId, title, genre, authorId, coverImageUrl, synopsis. Firestore 'series' 컬렉션에 저장 및 홈 화면 진입 시 쿼리.",
+          "Episode(에피소드 객체): episodeId, seriesId, episodeNumber, title, chatBlocks(Array of objects: speaker, text, audioCue). Firestore 및 로컬 캐시를 통한 오프라인 열람 지원.",
+          "Comment(댓글 객체): commentId, episodeId, userId, content, createdAt. 하단 댓글창 스크롤 시 실시간 페이징 조회."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 이미지 중심의 복잡한 연출이나 대규모 소셜 기능을 제외하고, '시리즈 탐색 -> 챗형 텍스트 에피소드 스크롤 감상 -> 기본 댓글 작성'의 핵심 흐름 완성에만 집중합니다. 작가 에디터 기능은 수동 JSON 업로드 또는 간이 웹 폼 형태로 최소화하여, 1인 개발 시 개발 리소스를 콘텐츠 소비 경험 최적화에 집중시킵니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 데이터 모델 설계",
+            "deliverable_and_check_ko": "Flutter 프로젝트 기본 뼈대 생성, Firebase 연동, Series/Episode Firestore 스키마 정의. 기본 네비게이션 동작 확인."
+          },
+          {
+            "stage_ko": "2단계: 챗형 스크롤 뷰어 및 오디오 싱크 구현",
+            "deliverable_and_check_ko": "CustomScrollView 기반 말풍선 리스트 렌더링 구현 및 스크롤 위치에 따른 사운드 재생 테스트 프로토타입 실행."
+          },
+          {
+            "stage_ko": "3단계: 홈 화면 및 댓글 커뮤니티 연동",
+            "deliverable_and_check_ko": "작품 목록 조회 UI, 상세 페이지, 댓글 작성/조회 기능 통합 테스트."
+          },
+          {
+            "stage_ko": "4단계: MVP 빌드 및 QA",
+            "deliverable_and_check_ko": "안드로이드 APK 빌드 후 텍스트 가독성, 스크롤 부드러움, 사운드 동기화 오류 여부 점검."
+          }
+        ],
+        "possible_extensions_ko": "MVP 안정화 이후, 독자가 후원할 수 있는 '코인/후원 시스템', 대사 내 선택지에 따라 분기가 갈리는 '인터랙티브 챗 소설 분기 기능', 작가들을 위한 상세 통계 대시보드 등을 단계적으로 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "1인 개발 시 대량의 텍스트 및 사운드 애셋 수급 문제: 초기에는 무료 오픈 소스 사운드 사용 및 공모전 형식의 작가 유입 전략으로 해결 검토.",
+          "빠른 스크롤 시 오디오 재생 겹침 현상(Audio Overlap): 임계값 트리거에 쿨타임(Debounce)을 적용하여 오디오가 중구난방으로 재생되는 오류 방지 방안 검토 필요.",
+          "텍스트 중심 플랫폼의 시각적 지루함 해소: 배경 애니메이션이나 다이나믹 타이포그래피 효과 도입 여부는 향후 사용자 피드백을 수렴하여 결정."
+        ],
+        "draft_status_ko": "본 문서는 챗픽 아카이브 앱의 성공적인 1인 모바일 개발을 위한 개념 설계 및 구현 방향을 정리한 개발 설계 초안이며, 실제 플레이테스트나 상용화 성능 측정이 완료되지 않은 제안 단계의 문서입니다."
+      },
+      "plan_at": "2026-11-29T07:50:39+09:00",
+      "plan_quota_day": "2026-11-29",
+      "plan_usage": {
+        "promptTokenCount": 2217,
+        "candidatesTokenCount": 2164,
+        "totalTokenCount": 7688,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2217
+          }
+        ],
+        "thoughtsTokenCount": 3307,
+        "serviceTier": "standard"
+      }
     }
   }
 }

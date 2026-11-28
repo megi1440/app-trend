@@ -13092,6 +13092,359 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-28"
+    },
+    "itch:fe36e98f3cef0461f38b": {
+      "app_key": "itch:fe36e98f3cef0461f38b",
+      "name": "Mirrorvault [$1.00] [Puzzle] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://bobby3241.itch.io/mirrorvault",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:16:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Push mirrors, bend beams of light and wake a sleeping vault in 24 handcrafted rooms.",
+      "analysis": {
+        "app_key": "itch:fe36e98f3cef0461f38b",
+        "summary_ko": "Mirrorvault는 빛의 반사를 이용한 퍼즐 게임입니다. 플레이어는 거울을 밀어 빛의 경로를 조절하며 24개의 수제 레벨을 해결해야 합니다. 잠들어 있는 금고를 깨우는 것이 최종 목표입니다.",
+        "features_ko": [
+          "거울을 밀어 위치를 변경하는 퍼즐 메커니즘을 제공합니다.",
+          "빛의 경로를 굴절시켜 목표 지점에 도달하게 합니다.",
+          "총 24개의 수작업으로 제작된 레벨을 포함합니다."
+        ],
+        "noteworthy_ko": "빛의 반사라는 물리적 현상을 퍼즐로 치환한 점이 인상적입니다. 레벨이 24개로 한정되어 있어, 퍼즐의 난이도 곡선을 설계하는 방식이 개발 관점에서 중요합니다.",
+        "development_ko": "빛의 경로를 계산하는 레이캐스팅 기술이 핵심이며, 거울의 위치와 각도를 처리하는 로직이 필요합니다. 24개의 레벨을 단계적으로 설계하는 콘텐츠 제작 부담이 있습니다.",
+        "idea_ko": "빛의 색상을 혼합하여 새로운 색의 빛을 만들어야만 열리는 문을 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "빛의 반사를 활용한 직관적인 퍼즐 규칙입니다.",
+          "24개의 정교하게 설계된 레벨 구성을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "레이캐스팅 기반 빛 경로 계산",
+          "그리드 기반 오브젝트 이동 시스템",
+          "레벨 데이터 관리",
+          "퍼즐 해결 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "빛의 반사 로직을 구현하는 수학적 계산이 필요하지만, 퍼즐 게임 특성상 물리 엔진의 복잡함은 낮기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "빛 발사 및 반사 로직",
+            "거울 이동 시스템",
+            "목표 도달 판정"
+          ],
+          "defer": [
+            "복잡한 특수 타일",
+            "레벨 에디터"
+          ],
+          "risks": [
+            "빛 반사 알고리즘의 최적화 문제",
+            "퍼즐 난이도 조절 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "색상 혼합 퍼즐",
+            "concept": "서로 다른 색의 빛을 거울로 굴절시켜 특정 지점에서 혼합하여 새로운 색을 만들어야 합니다.",
+            "first_step": "두 개의 빛이 겹칠 때 색상 값을 합산하는 로직을 구현합니다."
+          },
+          {
+            "title": "움직이는 거울",
+            "concept": "플레이어가 직접 밀지 않아도 자동으로 회전하거나 이동하는 거울을 배치하여 난이도를 높입니다.",
+            "first_step": "일정한 주기로 회전하는 거울 오브젝트를 생성합니다."
+          }
+        ],
+        "recommendation_ko": "레이캐스팅과 같은 기하학적 알고리즘을 학습하기에 매우 좋은 프로젝트입니다. 퍼즐 게임의 레벨 디자인을 체계적으로 연습하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "빛의 반사 외에 추가적인 퍼즐 기믹이나 게임 내 스토리 요소에 대한 정보가 부족합니다.",
+        "name": "Mirrorvault [$1.00] [Puzzle] [Windows]",
+        "source": "itch",
+        "detail_url": "https://bobby3241.itch.io/mirrorvault",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 347,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 11,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "apple:6471968702": {
+      "app_key": "apple:6471968702",
+      "name": "TechWear",
+      "developer": "Shenzhen Zhilian Shengya Electronic Technology Co., Ltd.",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/jp/app/techwear/id6471968702?uo=2",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:18:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "TechWear App works with our products to provide you with the best set of information, the app transfers your health information from your watch to your phone The built-in pedometer tracks your steps, distance and calories burned. Built-in sleep monitor tracks your sleep quality. Our smartwatch also notifies you when you receive an incoming call or message. App integrates Apple Health.",
+      "analysis": {
+        "app_key": "apple:6471968702",
+        "summary_ko": "TechWear는 전용 스마트워치와 연동하여 건강 정보를 관리하는 앱입니다. 걸음 수, 거리, 칼로리 소모량 등 활동 데이터를 추적하고 수면 품질을 모니터링합니다. 또한 스마트워치로 수신되는 전화 및 메시지 알림을 관리하며 Apple Health와 데이터를 통합합니다.",
+        "features_ko": [
+          "스마트워치로부터 걸음 수, 거리, 칼로리 소모량 데이터를 전송받습니다.",
+          "내장된 수면 모니터를 통해 수면 품질을 추적합니다.",
+          "스마트워치로 들어오는 전화 및 메시지 알림을 수신합니다.",
+          "Apple Health와 데이터를 연동하여 건강 정보를 통합 관리합니다."
+        ],
+        "noteworthy_ko": "하드웨어와 연동되는 헬스케어 앱의 전형적인 구조를 보여줍니다. 외부 건강 플랫폼(Apple Health)과의 데이터 동기화가 핵심이며, 사용자 건강 데이터의 정확한 시각화가 중요합니다.",
+        "development_ko": "블루투스 통신을 통한 하드웨어 데이터 수신 및 파싱 기술이 필수적입니다. Apple HealthKit 연동을 위한 권한 관리와 데이터 포맷 변환이 필요합니다. 실시간 알림 수신을 위한 백그라운드 서비스 구현이 중요합니다.",
+        "idea_ko": "수집된 건강 데이터를 바탕으로 사용자의 생활 습관을 분석하여 맞춤형 운동 제안을 해주는 기능을 추가하면 좋습니다.",
+        "highlights_ko": [
+          "스마트워치와 연동하여 실시간 건강 데이터를 추적합니다.",
+          "Apple Health와의 통합을 통해 건강 데이터의 활용도를 높입니다."
+        ],
+        "systems_ko": [
+          "블루투스 저전력(BLE) 통신 모듈",
+          "건강 데이터 파싱 및 저장 시스템",
+          "Apple HealthKit 연동 모듈",
+          "알림 수신 및 관리 시스템",
+          "데이터 시각화 대시보드"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "하드웨어와의 블루투스 통신은 기기별 호환성 문제가 발생하기 쉬우며, 건강 데이터의 정확한 처리와 플랫폼 연동은 높은 기술적 숙련도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블루투스 기기 연결 및 데이터 수신",
+            "걸음 수 데이터 시각화"
+          ],
+          "defer": [
+            "수면 모니터링",
+            "전화 및 메시지 알림 연동",
+            "Apple Health 연동"
+          ],
+          "risks": [
+            "하드웨어 기기와의 통신 불안정",
+            "데이터 정확성 검증의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "건강 리포트 생성기",
+            "concept": "주간 활동 데이터를 분석하여 사용자의 건강 상태를 요약 리포트로 제공합니다. 동기부여를 돕습니다.",
+            "first_step": "수집된 데이터를 기반으로 주간 평균 걸음 수를 계산하는 로직을 만듭니다."
+          },
+          {
+            "title": "활동 목표 달성 알림",
+            "concept": "목표 걸음 수 달성 시 스마트워치로 축하 메시지를 보냅니다. 사용자의 참여를 유도합니다.",
+            "first_step": "목표치 도달 시 알림을 보내는 간단한 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "IoT 기기 연동과 데이터 처리 기술을 배우고 싶은 개발자에게 추천합니다. 다만 하드웨어 없이 개발하기 어렵다는 점을 고려해야 합니다.",
+        "source_limitations_ko": "연동되는 스마트워치의 모델명이나 블루투스 프로토콜 규격, 데이터 보안 정책에 대한 정보는 없습니다.",
+        "name": "TechWear",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/techwear/id6471968702?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "google:com.Gcenter.DefenseLegend.TowerDefense.TD.survivor.V5.Pro": {
+      "app_key": "google:com.Gcenter.DefenseLegend.TowerDefense.TD.survivor.V5.Pro",
+      "name": "타워 디펜스 레전드 5 프로",
+      "developer": "GCenter",
+      "source": "google",
+      "country": "KR",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.Gcenter.DefenseLegend.TowerDefense.TD.survivor.V5.Pro&hl=ko&gl=KR",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:18:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "디펜스 레전드 버전: 타워 디펜스 5 - 프리미엄은 무료 버전의 고급 버전입니다. 동시에 플레이어는 다음과 같은 아이템을 받게 됩니다: - 영원히 프리미엄 - 광고 없음 TD 게임 시리즈 팬을 위해 제작된 Defense Legend 5 Pro: Epic TD 는 어둠의 세력의 침공으로 지구의 마지막 방어선이 붕괴된 미래로의 여행입니다. 전쟁은 아직 진행 중이므로 긴밀한 방어 전략으로 천재적인 리더십을 발휘할 때입니다! 인류가 새로운 행성으로 이주하고 삶을 재건한 후에도 군단은 공중, 정글, 사막, 얼음이 많은 곳까지 모든 지형에서 오는 외계 괴물을 끊임없이 방어해야 했습니다. 훌륭한 타워 디펜더가 되어보세요 모든 적을 파괴하고 기지를 보호하려면 완벽한 방어 전략을 능숙하게 생각해보십시오. ☄️ 각 전투 지형에 적합한 포탑을 배치하세요. ☄️ 전투기의 잠금을 해제하고 방어를 이끌 사령관을 선택하세요. ☄️ 무기와 포탑을 업그레이드하여 군단의 힘을 강화하세요. 쉽게 방어하는 방법 다음 게임 기능을 활용하면 장기 생존자 전투가 더 쉬워집니다. ☄️ 디펜스 레전드 5 프로: 에픽 TD 에 정기적으로 로그인하여 매일 선물을 받으세요 ☄️ 일일 미션과 업적을 완료하여 보석과 에너지를 획득하세요 ☄️ 매장에서 할인 패키지가 정기적으로 업데이트됩니다. ☄️ 특히 이번 프리미엄 버전 에서는 영구적인 프리미엄 혜택을 누릴 수 있습니다! 신나는 것 같나요? 세상을 보호하고 영웅이 되려면 주저하지 말고 Defense Legend 5 Pro: Epic TD 를 다운로드하세요! ▶ 제품을 개선하여 사용자에게 최고의 경험을 제공할 수 있도록 문제나 피드백을 이메일로 보내주세요: gcentertechsp@gmail.com",
+      "analysis": {
+        "app_key": "google:com.Gcenter.DefenseLegend.TowerDefense.TD.survivor.V5.Pro",
+        "summary_ko": "미래의 지구를 배경으로 외계 괴물로부터 기지를 방어하는 타워 디펜스 게임입니다. 플레이어는 다양한 지형에서 전략적으로 포탑을 배치하고 사령관을 선택하여 적을 막아내야 합니다. 프리미엄 버전은 광고 제거와 영구적인 혜택을 제공하여 쾌적한 플레이 환경을 지원합니다.",
+        "features_ko": [
+          "전투 지형에 최적화된 포탑을 배치하여 적의 침공을 방어합니다.",
+          "전투기를 잠금 해제하고 사령관을 선택하여 방어 전략을 지휘합니다.",
+          "무기와 포탑을 업그레이드하여 군단의 방어력을 강화합니다.",
+          "일일 미션과 업적을 완료하여 보석과 에너지를 획득합니다."
+        ],
+        "noteworthy_ko": "다양한 지형(공중, 정글, 사막, 얼음)에 따른 전략적 변화가 핵심입니다. 프리미엄 모델을 통해 광고 없는 경험을 강조하는 점이 수익화 관점에서 흥미롭습니다.",
+        "development_ko": "타워 디펜스 장르의 핵심인 경로 탐색 알고리즘과 포탑 배치 시스템 구현이 중요합니다. 다양한 지형과 유닛 데이터를 관리하는 구조가 필요하며, 밸런스 조정을 위해 적의 웨이브 난이도 곡선을 세밀하게 설계해야 합니다.",
+        "idea_ko": "특정 지형에서만 사용할 수 있는 환경 상호작용 포탑을 추가하여 전략성을 높이는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "다양한 환경적 요소를 고려한 전략적 타워 배치 시스템.",
+          "사령관 선택과 업그레이드를 통한 성장 요소."
+        ],
+        "systems_ko": [
+          "경로 탐색 알고리즘",
+          "타워 배치 및 업그레이드 시스템",
+          "웨이브 관리 및 적 스폰 시스템",
+          "UI 및 보상 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "타워 디펜스 장르의 기본 메커니즘은 명확하지만, 다양한 지형과 적 유닛 간의 밸런스를 맞추는 과정에서 복잡도가 발생합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 타워 배치 및 적 이동 로직",
+            "웨이브 시스템",
+            "업그레이드 UI"
+          ],
+          "defer": [
+            "다양한 사령관 스킬",
+            "복잡한 스토리 모드"
+          ],
+          "risks": [
+            "적 이동 경로와 타워 사거리 간의 밸런스 붕괴",
+            "다수 유닛 배치 시 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "환경 상호작용 타워",
+            "concept": "특정 지형(얼음, 사막)에서만 효과가 증폭되는 타워를 배치하여 지형 활용도를 극대화합니다.",
+            "first_step": "지형 속성별 타워 데미지 보너스 로직 구현."
+          },
+          {
+            "title": "사령관 특수 능력",
+            "concept": "사령관마다 고유한 액티브 스킬을 부여하여 위기 상황을 돌파하게 합니다.",
+            "first_step": "쿨타임 기반의 광역 스킬 시스템 프로토타입 제작."
+          }
+        ],
+        "recommendation_ko": "타워 디펜스 장르의 기본 구조를 배우기에 적합합니다. 다양한 유닛과 타워 간의 상성 관계를 설계하는 법을 익힐 수 있습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 타워 종류, 적의 AI 패턴, 밸런스 수치 등이 명시되어 있지 않아 실제 게임의 깊이를 파악하기 어렵습니다.",
+        "name": "타워 디펜스 레전드 5 프로",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.Gcenter.DefenseLegend.TowerDefense.TD.survivor.V5.Pro&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 171,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "google:com.proximabeta.mf.uamo": {
+      "app_key": "google:com.proximabeta.mf.uamo",
+      "name": "Arena Breakout: 略奪系スマホFPS",
+      "developer": "Level Infinite",
+      "source": "google",
+      "country": "JP",
+      "category": "game_action",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.proximabeta.mf.uamo&hl=ja&gl=JP",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:19:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "チャプター2シーズン0開幕！ 「Arena Breakout」は、没入感あふれる次世代のタクティカルFPSであり、モバイル端末における戦闘シミュレーションの限界に挑む唯一無二の脱出系ルーターシューターゲーム。勢力を選んで戦術的なチーム戦に挑み、特殊ミッションを遂行しながら、多彩なマップやモードで激しい銃撃戦を体験しよう。 シーズン0開幕 「Arena Breakout」が正式にチャプター2シーズン0へ突入！このシーズンでは、新たなストーリーとたくさんの新コンテンツが皆さんを待っています！ 新マップ：空港 新マップ「空港」登場！ 豊富なサプライを回収しよう。空港での戦いに参加して赤品をゲットし、新ボス「タリア」に挑み、ボストークンを集めよう！ 新マップ：ベイエリア 新マップ「ベイエリア」登場！事前にキーを購入する必要はありません… レイド中に見つけたキーで回収可能です。特殊ミュータントや新ボス「フォボス」を倒して、豪華サプライを手に入れよう！ リビングデッドモード リビングデッドモードが登場！4人チームを組んで、数々の難関ステージに挑戦。ステージをクリアして素晴らしい報酬を獲得し、武器を改良し、さらに強くなろう。分隊を組んでミュータントを殲滅せよ！ 新型車両 ノースリッジ、渓谷、空港のマップで車両が利用可能になりました。これら3つのマップでは、バイク、ピックアップトラック、ジープを見つけることができます。チームメイトとマップを走り抜け、敵輸送隊との激しい銃撃戦を繰り広げよう！ 新規赤品多数追加 新シーズンでは、マップ上に新型の赤品が多数登場。探索して回収しよう。今すぐコレクションを拡充してください！ 「Arena Breakout」がグローバルでダウンロード可能に。新たなチャプター2シーズン0「再戦」アップデート配信！数千万のプレイヤーと共に最新のシューティングゲームを楽しもう！正面から敵を排除する、ステルスを活用する、または銃撃戦を避けるなど、戦略は自由自在。どんな戦い方をするかはプレイヤー次第です。対戦ゾーンから脱出に成功すれば、一攫千金のチャンス。ただし、生き残るためには戦う覚悟が必要です。 フィードバックと詳細情報 ご提供いただいたご意見・ご感想は、ゲームの改善、返信、技術的問題の対処やバグ修正などのトラブルシューティングのサポートのために、Arena Breakout開発チームが確認いたしますので、ご注意ください。 ご意見の送信や詳細情報の確認は、下記をご利用ください： - 公式ウェブサイト：[https://arenabreakout.com/](https://arenabreakout.com/) - Instagram：[https://www.instagram.com/arenabreakoutglobal/](https://www.instagram.com/arenabreakoutglobal/) - X（旧Twitter）：[https://twitter.com/Arena__Breakout](https://twitter.com/Arena__Breakout) - YouTube：[https://www.youtube.com/@ArenaBreakout](https://www.youtube.com/@ArenaBreakout) - Discord：[https://discord.gg/arenabreakout](https://discord.gg/arenabreakout) - Facebook：[https://www.facebook.com/ArenaBreakout](https://www.facebook.com/ArenaBreakout) - Twitch：[https://www.twitch.tv/arenabreakoutmobile](https://www.twitch.tv/arenabreakoutmobile) - TikTok：[https://tiktok.com/@arenabreakoutglobal](https://tiktok.com/@arenabreakoutglobal) - プライバシーポリシー：[https://arenabreakout.com/privacypolicy-en.html?game=1](https://arenabreakout.com/privacypolicy-en.html?game=1) - 利用規約：[https://arenabreakout.com/terms-en.html?game=1](https://arenabreakout.com/terms-en.html?game=1)",
+      "analysis": {
+        "app_key": "google:com.proximabeta.mf.uamo",
+        "summary_ko": "몰입감 높은 전술 FPS 게임으로, 전장에서 자원을 수집하고 탈출하는 루터 슈터 장르입니다. 다양한 맵과 모드를 통해 팀 단위의 전술적 전투를 경험할 수 있습니다. 적을 처치하거나 은밀하게 이동하여 전리품을 확보하고 무사히 탈출하는 것이 목표입니다.",
+        "features_ko": [
+          "전술적인 팀 전투와 탈출을 목표로 하는 루터 슈터 게임입니다.",
+          "다양한 맵에서 적과 교전하며 귀중한 자원을 수집합니다.",
+          "무기 개조 및 장비 강화를 통해 캐릭터를 성장시킵니다.",
+          "차량 탑승 및 다양한 전술적 이동 수단을 활용합니다."
+        ],
+        "noteworthy_ko": "모바일 환경에서 높은 수준의 그래픽과 전술적 깊이를 구현한 점이 흥미롭습니다. 1인 개발 시 이러한 고사양 FPS를 구현하는 것은 매우 도전적이며, 최적화가 핵심일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 고성능 3D 렌더링, 네트워크 동기화, 물리 엔진 활용입니다. 콘텐츠 제작은 무기 모델링, 맵 디자인, 애니메이션 제작에 막대한 리소스가 필요합니다. 테스트는 네트워크 지연 환경에서의 사격 판정과 밸런스 조정이 매우 중요합니다.",
+        "idea_ko": "탈출 중심의 루터 슈터 메커니즘을 2D 탑다운 시점으로 축소하여, 전술적 배치와 자원 관리에 집중한 게임으로 재해석하는 아이디어입니다.",
+        "highlights_ko": [
+          "전술적 깊이가 있는 탈출형 루터 슈터 장르.",
+          "무기 개조 및 장비 수집을 통한 성장 요소."
+        ],
+        "systems_ko": [
+          "네트워크 동기화 및 멀티플레이어 시스템",
+          "무기 개조 및 인벤토리 관리 시스템",
+          "물리 기반 사격 및 피격 판정",
+          "탈출 및 보상 정산 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "FPS 장르는 네트워크 동기화, 물리 엔진, 고품질 그래픽 등 1인 개발자가 감당하기 어려운 기술적 요소가 많습니다. 전체 복제는 불가능하며 핵심 메커니즘만 축소 구현해야 합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 사격 및 이동 로직",
+            "아이템 수집 및 인벤토리",
+            "탈출 지점 상호작용"
+          ],
+          "defer": [
+            "멀티플레이어 네트워크 동기화",
+            "복잡한 무기 개조 시스템"
+          ],
+          "risks": [
+            "네트워크 지연으로 인한 판정 문제",
+            "최적화 부족으로 인한 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "탑다운 전술 탈출",
+            "concept": "3D FPS 대신 2D 탑다운 시점으로 변경하여 전술적 위치 선정과 자원 관리에 집중합니다. 시야 시스템을 도입하여 은밀한 이동의 재미를 강조합니다.",
+            "first_step": "플레이어의 시야각(FOV)을 구현하고 적의 감지 범위를 설정합니다."
+          },
+          {
+            "title": "자원 관리 시뮬레이터",
+            "concept": "전투보다는 전장에서 수집한 자원을 효율적으로 배분하고 장비를 업그레이드하는 경영 요소에 집중합니다. 전투는 텍스트나 간단한 연출로 처리합니다.",
+            "first_step": "아이템 데이터베이스를 구축하고 업그레이드 트리 시스템을 설계합니다."
+          }
+        ],
+        "recommendation_ko": "FPS 게임의 물리 엔진 활용과 최적화 기술을 배우고 싶은 개발자에게 추천합니다. 다만, 1인 개발 시에는 범위를 대폭 축소하여 프로토타입 위주로 개발하는 것이 좋습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 네트워크 아키텍처나 물리 엔진 설정, 서버 운영 방식에 대한 정보가 없습니다. 또한 게임 내 경제 시스템의 세부 수치도 확인되지 않습니다.",
+        "name": "Arena Breakout: 略奪系スマホFPS",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.proximabeta.mf.uamo&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
     }
   }
 }

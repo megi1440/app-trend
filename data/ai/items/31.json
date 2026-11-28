@@ -16340,6 +16340,273 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-27"
+    },
+    "itch:76b822b9ba825fc54dbd": {
+      "app_key": "itch:76b822b9ba825fc54dbd",
+      "name": "Puttergeist [$1.00] [Sports] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://bobby3241.itch.io/puttergeist",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:17:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Haunted mini golf where you are the ball: a little ghost putting through a creaky mansion, phasing through walls.",
+      "analysis": {
+        "app_key": "itch:76b822b9ba825fc54dbd",
+        "summary_ko": "Puttergeist는 유령이 된 공이 되어 저택을 통과하는 미니 골프 게임입니다. 플레이어는 벽을 통과하는 능력을 활용하여 기괴한 저택의 코스를 공략해야 합니다. 독특한 테마와 물리 기반의 골프 메커니즘이 결합된 스포츠 게임입니다.",
+        "features_ko": [
+          "유령 공을 조작하여 미니 골프 코스를 이동합니다.",
+          "벽을 통과하는 특수 능력을 사용하여 장애물을 회피합니다.",
+          "저택이라는 테마에 맞춰 설계된 코스를 탐험합니다."
+        ],
+        "noteworthy_ko": "골프 게임의 물리 엔진에 '벽 통과'라는 비현실적 요소를 결합한 점이 흥미롭습니다. 이는 기존 골프 게임의 경로 계산 방식을 완전히 뒤바꾸는 설계로, 레벨 디자인의 자유도가 매우 높을 것으로 추정됩니다.",
+        "development_ko": "물리 엔진을 활용한 공의 움직임 구현과 벽 통과 시의 충돌 판정 처리가 핵심입니다. 저택 내부의 환경 에셋 제작이 필요하며, 골프의 타격감과 유령의 비현실적인 이동감을 조화시키는 밸런스 작업이 중요합니다.",
+        "idea_ko": "벽을 통과할 때마다 유령의 에너지가 소모되는 시스템을 추가하여, 전략적인 경로 선택을 유도하는 방식이 적합합니다.",
+        "highlights_ko": [
+          "유령이라는 설정을 활용한 벽 통과 메커니즘.",
+          "저택이라는 공간적 배경을 활용한 미니 골프 코스 구성."
+        ],
+        "systems_ko": [
+          "물리 기반 골프 조작 시스템",
+          "벽 통과 충돌 판정 로직",
+          "레벨 데이터 관리 시스템",
+          "카메라 팔로우 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 기본적인 골프 메커니즘 구현은 어렵지 않으나, 벽 통과 시의 충돌 처리를 자연스럽게 구현하는 데 기술적 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "공 조작 및 물리 타격 시스템",
+            "벽 통과 기능",
+            "기본적인 1개 홀 레벨"
+          ],
+          "defer": [
+            "다양한 유령 스킨",
+            "멀티플레이어 모드"
+          ],
+          "risks": [
+            "벽 통과 시 물리 엔진 오류 발생 가능성",
+            "지루해질 수 있는 반복적인 골프 메커니즘"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "에너지 소모형 유령 골프",
+            "concept": "벽을 통과할 때마다 유령 에너지가 줄어듭니다. 에너지가 0이 되면 벽을 통과할 수 없게 되어 경로를 다시 고민해야 합니다.",
+            "first_step": "벽 통과 시 에너지 변수 감소 로직 구현."
+          },
+          {
+            "title": "빙의 골프",
+            "concept": "특정 물체에 빙의하여 골프 공의 궤적을 바꾸거나 장애물을 움직일 수 있습니다.",
+            "first_step": "물체와 상호작용하여 물리 속성을 변경하는 트리거 구현."
+          }
+        ],
+        "recommendation_ko": "물리 기반 게임에서 비현실적인 능력을 어떻게 조화롭게 녹여내는지 학습하기 좋습니다. 물리 엔진의 충돌 레이어 제어를 연습하려는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식, 홀의 개수, 게임의 승리 조건 등 상세 규칙은 확인되지 않습니다.",
+        "name": "Puttergeist [$1.00] [Sports] [Windows]",
+        "source": "itch",
+        "detail_url": "https://bobby3241.itch.io/puttergeist",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 320,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "google:com.novas.steal.an.eggs": {
+      "app_key": "google:com.novas.steal.an.eggs",
+      "name": "Steal An Egg: Egg Heist",
+      "developer": "Coup Coup LTD",
+      "source": "google",
+      "country": "US",
+      "category": "game_action",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.novas.steal.an.eggs&hl=en&gl=US",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:20:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "🥚 STEAL AN EGG. RUN. HATCH. BUILD YOUR EMPIRE! Think you can steal an egg without getting caught? Enter a chaotic world where every egg is valuable and every guard wants to stop you. Sneak into guarded areas, steal an egg, grab your loot and run back to safety before the chase begins! The more eggs you steal, the more rewards you earn. Hatch mysterious eggs, discover rare pets, upgrade your base and become the ultimate egg thief! 🏃 STEAL AN EGG AND ESCAPE Sneak into dangerous areas and find the perfect moment to make your move. Grab an egg and RUN! Guards won't wait around. Dodge obstacles, change direction, find shortcuts and use your speed to escape before they catch you. Every steal egg run is a new challenge. Can you grab the rarest egg and make it home safely? 🐣 HATCH EGGS & COLLECT PETS What is hiding inside your stolen eggs? Bring your eggs back to your base and hatch them to discover amazing pets. Collect pets from common and rare creatures to powerful legendary companions. Keep stealing eggs to expand your collection and discover new surprises. The more you steal eggs, the more chances you have to find something special! 💰 BUILD YOUR EGG EMPIRE Your stolen eggs are more than collectibles. Use your rewards to grow your base, unlock upgrades and improve your collection. Build a powerful egg and pet empire that keeps getting bigger as you progress. Steal. Hatch. Upgrade. Repeat. ⚡️ BECOME A FASTER EGG THIEF Speed can make the difference between escaping with an egg and getting caught. Upgrade your character and improve your abilities to move faster, reach dangerous areas and escape the guards. The faster you become, the more eggs you can steal. 🌎 EXPLORE NEW AREAS Start your journey in the first egg-stealing zone and unlock new areas as you progress. Discover new environments, new guards, new eggs and more valuable rewards. Every new area brings bigger challenges and better opportunities for an experienced egg thief. 🎲 DISCOVER RARE EGGS Not every egg is the same. Search for valuable eggs, hatch them and see what you discover. Build your collection and keep searching for rare rewards. Can you find the rarest egg in the game? 🔥 GAME FEATURES • Steal an egg from guarded areas • Escape guards and bring your eggs home • Hatch eggs and discover unique pets • Collect common, rare and legendary pets • Upgrade your character and abilities • Build and expand your base • Discover valuable and rare eggs • Unlock new areas and challenges • Fast-paced stealing and escape gameplay • Endless egg collecting and progression 🥚 STEAL. ESCAPE. HATCH. COLLECT. Sneak past the guards, steal an egg, make your escape and discover what is waiting inside. Become the fastest egg thief, collect the rarest pets and build the biggest egg empire! Can you steal every egg without getting caught?",
+      "analysis": {
+        "app_key": "google:com.novas.steal.an.eggs",
+        "summary_ko": "Steal An Egg: Egg Heist는 경비원을 피해 알을 훔치고 탈출하는 액션 게임입니다. 플레이어는 위험 지역에 잠입하여 알을 획득하고, 이를 부화시켜 다양한 펫을 수집하며 자신의 기지를 확장합니다. 속도와 전략을 활용해 경비원을 따돌리고 더 희귀한 알을 찾아 나가는 것이 목표입니다.",
+        "features_ko": [
+          "경비원이 순찰하는 구역에 잠입하여 알을 훔치는 잠입 액션 규칙을 제공합니다.",
+          "획득한 알을 기지로 가져와 부화시키면 다양한 등급의 펫을 수집할 수 있습니다.",
+          "게임 내 보상을 사용하여 캐릭터의 속도와 능력을 업그레이드할 수 있습니다.",
+          "수집한 자원으로 기지를 확장하고 더 높은 난이도의 새로운 지역을 잠금 해제합니다."
+        ],
+        "noteworthy_ko": "잠입 액션과 펫 수집, 기지 건설이라는 세 가지 장르적 요소를 결합한 점이 흥미롭습니다. 반복적인 루프 구조를 통해 플레이어의 성취감을 지속적으로 자극하는 설계가 돋보입니다.",
+        "development_ko": "핵심 구현 기술로는 캐릭터 이동 및 AI 경비원 경로 탐색(Pathfinding), 펫 수집 및 데이터 관리 시스템이 필요합니다. 콘텐츠 제작 부담은 펫의 종류와 맵 디자인에 따라 커질 수 있습니다. 밸런스 조정 시 경비원의 시야각과 플레이어의 이동 속도 간의 긴장감을 유지하는 것이 중요합니다.",
+        "idea_ko": "특정 환경에서만 획득 가능한 특수 알을 찾는 '탐험 중심의 잠입 게임'으로 발전시키는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "알을 훔치고 부화시키는 독특한 수집 루프를 중심으로 게임이 진행됩니다.",
+          "캐릭터 업그레이드와 기지 확장을 통해 점진적인 성장을 체감할 수 있습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 조작 시스템",
+          "경비원 AI 경로 탐색 시스템",
+          "펫 수집 및 인벤토리 데이터 관리",
+          "기지 건설 및 업그레이드 UI",
+          "게임 상태 관리 및 난이도 조절 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 잠입 메커니즘과 수집 요소는 구현 가능하지만, 경비원 AI의 자연스러운 움직임과 밸런스 조정에 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동 및 알 획득 로직",
+            "경비원 AI 기본 추적 기능",
+            "알 부화 및 펫 수집 시스템"
+          ],
+          "defer": [
+            "복잡한 기지 건설 시각화",
+            "다양한 맵 환경 및 테마"
+          ],
+          "risks": [
+            "AI 경로 탐색의 최적화 문제",
+            "반복적인 플레이로 인한 지루함 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "시간 제한 알 도둑",
+            "concept": "제한 시간 내에 최대한 많은 알을 훔쳐야 하는 타임 어택 모드입니다. 경비원의 패턴이 시간에 따라 점점 복잡해집니다.",
+            "first_step": "타이머 시스템과 알 획득 시 점수가 올라가는 간단한 로직을 구현합니다."
+          },
+          {
+            "title": "펫 능력 활용 잠입",
+            "concept": "수집한 펫마다 고유 능력을 부여하여, 특정 펫을 장착해야만 통과할 수 있는 장애물을 배치합니다.",
+            "first_step": "펫 장착 시 캐릭터 속도가 변하거나 특정 장애물을 무시하는 상태 효과를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 기본 루프를 설계하고 AI와 상호작용하는 시스템을 배우기에 좋습니다. 게임의 핵심 재미를 정의하고 반복 플레이를 유도하는 기획력을 기를 수 있습니다.",
+        "source_limitations_ko": "소개문에는 멀티플레이어 기능, 인앱 결제, 광고 수익 모델에 대한 정보가 없습니다. 실제 개발 시에는 게임의 경제 밸런스와 수익화 모델을 별도로 설계해야 합니다.",
+        "name": "Steal An Egg: Egg Heist",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.novas.steal.an.eggs&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "apple:6773206481": {
+      "app_key": "apple:6773206481",
+      "name": "전국 공포 지도: 흉가 폐가 미스테리 (손곡동)",
+      "developer": "jinwook Choi",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%A0%84%EA%B5%AD-%EA%B3%B5%ED%8F%AC-%EC%A7%80%EB%8F%84-%ED%9D%89%EA%B0%80-%ED%8F%90%EA%B0%80-%EB%AF%B8%EC%8A%A4%ED%85%8C%EB%A6%AC-%EC%86%90%EA%B3%A1%EB%8F%99/id6773206481",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:20:49+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "전국 공포 지도: 흉가 폐가 미스테리 (손곡동) 대한민국 곳곳에 숨겨진 오싹한 공포 스팟과 흉가, 폐가 정보를 지도를 통해 한눈에 확인할 수 있는 공포 탐방 플랫폼입니다. 단순히 위치만 알려주는 지도가 아닙니다. 각 장소에 얽힌 기이한 에피소드와 비하인드 스토리, 그리고 생생한 유튜브 현장 영상까지 연결되어 있어 장소의 분위기를 미리 생생하게 체험할 수 있습니다. 이미 전국 250곳 이상의 공포 장소들이 등록되어 있으며, 유저분들의 제보를 통해 지금 이 순간에도 새로운 공포 장소 콘텐츠가 추가되고 있습니다. [ 주요 핵심 기능 ] - 전국 공포 스팟 지도: 내 주변부터 전국의 유명 흉가, 폐가 위치 실시간 확인 - 상세 에피소드 및 정보: 장소별 비하인드 스토리, 주의사항 제공 - 생생한 현장 체험: 글로만 보는 것이 아닌 실제 현장 사진, 유튜브 영상 시청 - 공포 장소 제보하기: 내가 아는 무서운 장소를 직접 제보하고 공유 - 손곡동 공식 소통방: 공포 매니아들과 소통하고 정보를 나누는 오픈채팅방 운영 혹시 나만 알고 있는 오싹한 폐가나 흉가 정보가 있나요? 카카오톡 오픈채팅방이나 이메일을 통해 소중한 정보를 제보해 주세요. 여러분의 제보 하나하나가 모여 전국 공포 지도 - 손곡동을 함께 완성해 나갑니다. [ 이런 분들께 강력 추천드립니다 ] - 전국의 유명 흉가나 폐가 탐방을 즐기시는 분 - 지도 기반으로 깔끔하게 정리된 공포 장소 정보를 찾으시는 분 - 공포, 폐가, 흉가, 기괴한 괴담, 미스테리에 관심이 많으신 분 - 공포 매니아들과 소통하며 새로운 장소를 발견하고 싶은 분 지금 바로 전국 공포 지도를 펼치고 당신 곁의 미스테리를 확인해보세요!",
+      "analysis": {
+        "app_key": "apple:6773206481",
+        "summary_ko": "전국 공포 지도는 대한민국 전역의 흉가와 폐가 정보를 지도 기반으로 제공하는 탐방 플랫폼입니다. 각 장소의 비하인드 스토리와 현장 영상, 사진을 통해 공포 분위기를 체험할 수 있습니다. 사용자 제보를 통해 콘텐츠가 지속적으로 업데이트됩니다.",
+        "features_ko": [
+          "지도상에서 전국의 공포 스팟 위치를 실시간으로 확인합니다.",
+          "장소별 비하인드 스토리와 주의사항 정보를 제공합니다.",
+          "현장 사진과 유튜브 영상을 통해 장소의 분위기를 체험합니다.",
+          "사용자가 직접 새로운 공포 장소를 제보하고 공유할 수 있습니다.",
+          "오픈채팅방을 통해 공포 매니아들과 소통할 수 있습니다."
+        ],
+        "noteworthy_ko": "특정 장르(공포)에 특화된 위치 기반 서비스로, 사용자 참여형 콘텐츠 생태계를 구축한 점이 흥미롭습니다. 단순 정보 제공을 넘어 커뮤니티 기능을 결합하여 지속적인 방문을 유도합니다.",
+        "development_ko": "지도 API 연동과 위치 기반 데이터 관리 시스템이 핵심입니다. 사용자 제보를 검증하고 관리하는 운영 시스템과 멀티미디어 콘텐츠를 효율적으로 로딩하는 최적화가 필요합니다.",
+        "idea_ko": "사용자가 직접 방문한 장소의 공포 지수를 평가하고 리뷰를 남기는 공포 스팟 전문 지도 앱.",
+        "highlights_ko": [
+          "위치 기반의 공포 스팟 정보 시각화.",
+          "사용자 제보를 통한 콘텐츠 확장성."
+        ],
+        "systems_ko": [
+          "지도 API 연동 및 마커 관리",
+          "사용자 제보 및 승인 관리 시스템",
+          "멀티미디어(사진/영상) 데이터베이스",
+          "사용자 커뮤니티 및 채팅 연동",
+          "위치 기반 검색 및 필터링"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "지도 API와 데이터베이스를 활용한 기본적인 CRUD 앱 구조로, 개인 개발자가 구현하기에 적절한 난이도입니다. 다만 콘텐츠의 품질 관리와 사용자 제보 검증에 운영 리소스가 많이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "지도 기반 위치 표시 기능",
+            "장소 상세 정보 페이지",
+            "사용자 제보 폼"
+          ],
+          "defer": [
+            "실시간 채팅방 연동",
+            "유튜브 영상 자동 임베드"
+          ],
+          "risks": [
+            "부적절한 장소 제보 및 관리 문제",
+            "지도 데이터의 정확성 및 최신성 유지"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "나만의 공포 지도",
+            "concept": "사용자가 방문한 장소에 자신만의 공포 점수와 기록을 남기는 개인용 지도 앱입니다.",
+            "first_step": "지도 API를 사용하여 현재 위치에 마커를 찍고 메모를 저장하는 기능 구현."
+          },
+          {
+            "title": "공포 스팟 퀘스트",
+            "concept": "특정 공포 장소를 방문하여 인증샷을 찍는 미션을 수행하는 게임형 지도 서비스입니다.",
+            "first_step": "사용자 위치와 특정 좌표의 거리를 계산하여 인증을 처리하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "위치 기반 서비스의 기본 구조와 사용자 참여형 콘텐츠 관리 방식을 배우기에 매우 좋습니다. 커뮤니티 기반 앱 개발을 희망하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "제보된 정보의 검증 프로세스나 지도 데이터의 출처, 보안 및 개인정보 보호 정책에 대한 상세 내용은 확인되지 않았습니다.",
+        "name": "전국 공포 지도: 흉가 폐가 미스테리 (손곡동)",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%A0%84%EA%B5%AD-%EA%B3%B5%ED%8F%AC-%EC%A7%80%EB%8F%84-%ED%9D%89%EA%B0%80-%ED%8F%90%EA%B0%80-%EB%AF%B8%EC%8A%A4%ED%85%8C%EB%A6%AC-%EC%86%90%EA%B3%A1%EB%8F%99/id6773206481",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 95,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
     }
   }
 }

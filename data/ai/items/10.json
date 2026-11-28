@@ -16625,6 +16625,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-28"
+    },
+    "google:net.zelyrune.mobile.cleanvpn": {
+      "app_key": "google:net.zelyrune.mobile.cleanvpn",
+      "name": "PDF Reader",
+      "developer": "BUSINESS EMPOWERMENT AND GROWTH ASSOCIATION",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.zelyrune.mobile.cleanvpn&hl=en&gl=US",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:18:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "All your PDFs, one convenient place! PDF Reader helps you open important documents, explore files, and manage storage with a simple, easy-to-use experience. **PDF READER & DOCUMENT VIEWER** - Open and read PDF files effortlessly - Browse pages with smooth navigation - View ebooks, invoices, reports, and manuals - Find documents saved on your device - Access other supported document formats **EVERYDAY DOCUMENT ACCESS** From school assignments to business paperwork, keep your essential files easy to find and read whenever you need them. **FILE MANAGER & CLEANUP** Explore folders, organize documents, locate large files, and review storage cleanup suggestions. You decide what stays and what gets deleted. **VPN & SECURITY FEATURES** Use an optional VPN connection and review local file and app risk indicators. Spend less time searching and more time reading. Download PDF Reader for simple document viewing and file management!",
+      "analysis": {
+        "app_key": "google:net.zelyrune.mobile.cleanvpn",
+        "summary_ko": "PDF Reader는 PDF 문서 열람 및 관리 기능을 제공하는 도구 앱입니다. 문서 탐색, 파일 정리, 저장 공간 관리 기능을 포함하며 VPN 및 보안 점검 기능을 부가적으로 제공합니다.",
+        "features_ko": [
+          "PDF 파일을 열고 페이지를 탐색하며 문서를 읽을 수 있습니다.",
+          "기기에 저장된 다양한 문서 형식을 찾아 관리할 수 있습니다.",
+          "저장 공간을 분석하여 큰 파일을 찾고 정리하는 기능을 제공합니다.",
+          "선택적으로 VPN 연결을 사용하여 네트워크 보안을 강화할 수 있습니다.",
+          "앱 및 로컬 파일의 위험 지표를 검토할 수 있습니다."
+        ],
+        "noteworthy_ko": "문서 뷰어 앱에 VPN과 보안 점검 기능을 결합한 점이 특징입니다. 단순 유틸리티를 넘어 보안 중심의 파일 관리 도구로 차별화를 시도한 것으로 보입니다.",
+        "development_ko": "PDF 렌더링 엔진 구현 또는 라이브러리 연동이 핵심입니다. 파일 시스템 접근 권한 처리와 보안 관련 API 연동이 필요합니다. VPN 기능은 별도의 프로토콜 구현이나 외부 서비스 연동이 필요할 것으로 추정됩니다.",
+        "idea_ko": "문서 내 특정 키워드를 자동으로 추출하여 태그를 달아주는 스마트 정리 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "문서 뷰어와 파일 관리, 보안 기능을 통합한 올인원 도구입니다.",
+          "사용자가 직접 저장 공간을 관리할 수 있는 정리 제안 기능을 제공합니다."
+        ],
+        "systems_ko": [
+          "PDF 렌더링 및 뷰어 엔진",
+          "파일 시스템 탐색 및 관리 모듈",
+          "저장 공간 분석 알고리즘",
+          "VPN 네트워크 연결 관리",
+          "보안 위험 탐지 로직"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "PDF 렌더링 엔진을 직접 구현하는 것은 매우 복잡하며, VPN 및 보안 관련 기능은 높은 수준의 네트워크 프로그래밍 지식을 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "PDF 파일 열기 및 페이지 넘기기",
+            "파일 목록 탐색"
+          ],
+          "defer": [
+            "VPN 연결 기능",
+            "보안 위험 지표 분석"
+          ],
+          "risks": [
+            "PDF 렌더링 라이브러리의 호환성 문제",
+            "보안 기능 구현 시 발생할 수 있는 신뢰성 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "문서 자동 태그 분류기",
+            "concept": "문서의 내용을 분석하여 영수증, 계약서, 과제 등으로 자동 분류합니다. 사용자의 정리 시간을 줄여줍니다.",
+            "first_step": "파일명이나 간단한 텍스트 추출을 통해 카테고리를 분류하는 로직을 만듭니다."
+          },
+          {
+            "title": "문서 요약 뷰어",
+            "concept": "긴 PDF 문서의 핵심 내용을 요약하여 보여주는 기능입니다. 빠른 정보 파악을 돕습니다.",
+            "first_step": "문서 내 텍스트를 추출하여 요약하는 간단한 인터페이스를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "파일 시스템 접근과 문서 처리 기술을 배우기에 좋습니다. 다만 보안 기능은 전문 지식이 필요하므로 주의가 필요합니다.",
+        "source_limitations_ko": "VPN 기능의 구체적인 구현 방식이나 보안 점검의 기준이 되는 데이터베이스에 대한 정보가 없습니다.",
+        "name": "PDF Reader",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=net.zelyrune.mobile.cleanvpn&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
+    },
+    "google:com.newmoonproduction.bigfarmhomestead": {
+      "app_key": "google:com.newmoonproduction.bigfarmhomestead",
+      "name": "빅 팜 홈스테드: 농장게임·농장키우기 시뮬레이션",
+      "developer": "Goodgame Studios",
+      "source": "google",
+      "country": "KR",
+      "category": "game_simulation",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.newmoonproduction.bigfarmhomestead&hl=ko&gl=KR",
+      "data_date": "2026-11-29",
+      "analysed_at": "2026-11-29T07:18:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "농장주님, 나만의 속도로 여유롭게 농장을 가꿔보세요! 이 농장 키우기 시뮬레이션에서, 작은 땅에서 시작해 하루하루 성장해가는 농장을 직접 확인해보세요. 미국 중서부의 광활한 들판 위에 나만의 농장을 짓고, 부지를 넓히고, 원하는 대로 꾸미며 진짜 내 것이 되어가는 즐거움을 느껴보세요. 빅 팜 프랜차이즈 신작 '빅 팜 홈스테드'에서 더 넓은 무대를 선사합니다! 빅 팜 홈스테드에서 농장주 여러분은 타운센드 가문이 운영하는 3개의 농장을 복구하는 임무를 맡게 됩니다. 농장마다 기를 수 있는 작물, 동물과 역사가 천차만별로 다르니, 나만의 속도로 하나씩 발전시켜 나가는 재미가 있습니다. 천천히, 그러나 확실하게 커지는 나의 농장 황금빛이 넘실거리는 밀, 탐스러운 옥수수부터 미국 중서부에만 나는 특산물까지, 다양한 작물로 농사를 지어보세요. 매일 조금씩 수확하고, 젖소, 말, 닭 등 다양한 동물을 기르고 번식시키며, 헛간, 사일로, 농가를 업그레이드해 나만의 농업 제국을 세워보세요. 트랙터를 들일 때마다 몰라보게 성장하는 농장을 두 눈으로 확인해 보세요. 나만의 스타일로 꾸미는 진짜 나의 농장 멋진 울타리, 과수원, 화단 등을 배치해 나만의 농장을 꾸미세요. 원하는 방식대로 만들어가며, 완성해나가는 하나하나의 과정에서 성취감을 느낄 수 있습니다. 마을에서 펼쳐지는 진짜 농장 생활 신선한 농산물을 수확하고, 맛있는 식품을 만들고, 주문을 완료해 지역민들을 도와주세요. 마을 친구 및 이웃들과 거래하고, 부지를 넓히고, 장비를 업그레이드해 농장을 효율적으로 운영할 수 있습니다. 풀리지 않는 호수의 비밀도 함께 화이트 오크 호수가 말라가는 이유는 무엇일까요? 농장을 가꾸는 틈틈이, 매력적인 캐릭터들과 함께 이 지역에 숨겨진 미스터리를 하나씩 풀어나가 보세요. 다양한 농부들과의 만남 캐릭터들과 우정을 쌓고, 새로운 스토리라인을 발견하고, 다른 마을 농부들과 힘을 합쳐 윌리엄슨의 유산을 재건하세요. 퀘스트와 새로운 모험 속으로 흥미진진한 농장 챌린지와 계절별로 진행되는 이벤트를 즐겨 보세요. 숨겨진 보물을 하나씩 열다 보면 어엿한 농부로 거듭날 수 있습니다! 조그만 부지에서 시작해, 나만의 속도로 꿈에 그리던 거대 농장을 완성해보세요. 서두르지 않아도 괜찮습니다. 오늘 하루, 어제보다 조금 더 자란 나의 농장을 만나보세요. 지금 바로 빅 팜 홈스테드를 실행하고, 나만의 농장 이야기를 시작해보세요!",
+      "analysis": {
+        "app_key": "google:com.newmoonproduction.bigfarmhomestead",
+        "summary_ko": "미국 중서부를 배경으로 농장을 복구하고 가꾸는 시뮬레이션 게임입니다. 작물을 심고 동물을 기르며 농장을 확장하고, 마을 사람들과 교류하며 숨겨진 미스터리를 해결합니다. 나만의 속도로 여유롭게 농업 제국을 세우는 성취감을 경험할 수 있습니다.",
+        "features_ko": [
+          "다양한 작물을 심고 수확하며 농장을 발전시킵니다.",
+          "젖소, 말, 닭 등 다양한 동물을 기르고 번식시킵니다.",
+          "헛간, 사일로, 농가를 업그레이드하여 효율을 높입니다.",
+          "마을 주민들과 거래하고 퀘스트를 수행하며 스토리를 진행합니다."
+        ],
+        "noteworthy_ko": "농장 경영과 스토리텔링(미스터리 해결)을 결합하여 단순 반복 노동을 넘어선 동기를 부여합니다. 계절별 이벤트와 캐릭터와의 관계 구축이 사용자 유지율에 중요한 역할을 할 것으로 추정됩니다.",
+        "development_ko": "농작물 성장 시간과 자원 생산 주기를 관리하는 데이터베이스 설계가 핵심입니다. 퀘스트 시스템과 스토리 진행을 위한 트리거 구조가 필요하며, 농장 꾸미기를 위한 배치 시스템 구현이 중요합니다.",
+        "idea_ko": "농장 방문객이 특정 작물을 요구하는 시스템을 도입하여 자원 순환의 재미를 높이는 것이 좋습니다.",
+        "highlights_ko": [
+          "농장 경영과 미스터리 스토리의 결합.",
+          "다양한 꾸미기 요소와 농장 확장 시스템."
+        ],
+        "systems_ko": [
+          "작물 성장 및 수확 시스템",
+          "동물 사육 및 번식 시스템",
+          "퀘스트 및 스토리 트리거 시스템",
+          "농장 배치 및 꾸미기 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "시스템 자체는 구현 가능하나, 방대한 데이터 관리와 퀘스트 흐름을 제어하는 것이 1인 개발자에게는 부담이 될 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "작물 심기 및 수확 로직",
+            "기본 농장 확장 시스템",
+            "간단한 퀘스트 시스템"
+          ],
+          "defer": [
+            "복잡한 미스터리 스토리라인",
+            "계절별 이벤트 시스템"
+          ],
+          "risks": [
+            "데이터 관리의 복잡성",
+            "콘텐츠 소모 속도 조절 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "방문객 주문 시스템",
+            "concept": "마을 주민들이 특정 작물이나 가공품을 주문하면 보상을 주는 시스템을 추가합니다.",
+            "first_step": "주문 생성 및 보상 지급 로직 구현."
+          },
+          {
+            "title": "농장 자동화 기계",
+            "concept": "후반부에 자동 수확 기계를 도입하여 농장 운영의 효율을 극대화합니다.",
+            "first_step": "자동 수확기 아이템 및 작동 로직 구현."
+          }
+        ],
+        "recommendation_ko": "경영 시뮬레이션 게임의 데이터 관리와 퀘스트 시스템을 배우기에 좋습니다. 사용자의 성취감을 자극하는 보상 설계 방식을 익히는 데 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 작물 종류, 가공품의 레시피, 미스터리의 상세 내용 등이 명시되어 있지 않습니다.",
+        "name": "빅 팜 홈스테드: 농장게임·농장키우기 시뮬레이션",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.newmoonproduction.bigfarmhomestead&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 168,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-29"
     }
   }
 }
