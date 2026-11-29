@@ -13428,6 +13428,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "apple:6834325746": {
+      "app_key": "apple:6834325746",
+      "name": "FlickBar",
+      "developer": "RYUITI NAKATANI",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/jp/app/flickbar/id6834325746?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:19:27+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "FlickBar は、キーボードの上にある細いバーをフリックして、使いたいキーボードやページをすばやく切り替えられる日本語キーボードです。 ■ バーをフリックして切り替え ・バーを上下にフリックすると、かな・英字・テンキー・記号・定型文・絵文字などを順に切り替えます ・切り替えるものと順番は、アプリで自由に選べます ・バーを左右にスワイプすると、キーボードがその側に寄り、片手で打ちやすくなります ・寄せた側へもう一度スワイプすると、空いたところに数字のテンキーが出ます（かな・英字テンキー） ■ いろいろな配列 ・かな（フリック入力） ・50音表 ・ローマ字・英字（数字の行つき。キーを上にフリックすると大文字、下にフリックすると記号） ・英字のテンキー（タップのくり返しで a→b→c） ・数字のテンキー（フリックで記号） ・記号（半角／全角の切り替えつき） ■ 自分好みに ・キーボードの位置・幅・高さを、ドラッグで自由に調整 ・着せかえ：背景の写真、キーの見た目（ふつう／ガラス）・濃さ・角の丸み・文字の色 ・キーの色とアクセントの色を選べます ・フリックの感度を 5 段階で調整 ・よく使う文を定型文として登録 ■ 便利な変換 ・「いま」で現在の時刻、「きょう」「あした」で日付 ・郵便番号を打つと住所に変換 ・「ぴえん」「えがお」などで絵文字 ・英字の予測候補、全角・半角の候補 ・ローマ字で打った英字も、そのまま候補に（「iphone」→「iphone」「Iphone」） ・iPhone のユーザ辞書の単語も変換に使えます ・AI 変換：文の流れを見て変換します（例：「かたがいる」→「方がいる」）。端末の中だけで動きます ・空白キーを長押しして、カーソルを移動 ■ ペースト履歴 ・ペーストボタンで貼った文字を 5 件まで覚えて、タップでもう一度入力 ■ AI で書き直し（Apple Intelligence 対応機種） ・入力した文章を、丁寧に・くだけて・短く・校正、の4種類で書き直します ・端末の中で処理し、文章を外部に送りません ■ iPhone Duo に対応 ・開いた大きい画面では、キーボードを左右に分けて、もう片方にセカンドキーボードやカーソルパッドを出せます ■ プライバシー ・入力した文字を外部に送ることはありません ・広告や分析ツールは入っていません ・フルアクセスは、アプリの設定や定型文をキーボードで使うため、キーの振動、ペーストボタンとペースト履歴、着せかえの背景の写真、「ここ」と打ったときの現在地のためにだけ使います。オフでも文字の入力と変換は使えます",
+      "analysis": {
+        "app_key": "apple:6834325746",
+        "summary_ko": "키보드 상단의 바를 활용해 키보드 종류와 페이지를 빠르게 전환할 수 있는 일본어 키보드 앱입니다. 다양한 입력 배열을 지원하며, 사용자의 취향에 맞게 키보드 위치, 크기, 디자인을 자유롭게 커스터마이징할 수 있습니다. AI를 활용한 문장 교정 및 페이스트 이력 관리 등 생산성 기능을 포함합니다.",
+        "features_ko": [
+          "상단 바를 스와이프하여 키보드 종류를 빠르게 전환할 수 있습니다.",
+          "키보드 위치, 폭, 높이를 드래그로 자유롭게 조정할 수 있습니다.",
+          "배경 사진, 키 색상, 글꼴 등 다양한 디자인 커스터마이징을 지원합니다.",
+          "AI를 활용하여 문장을 정중하게, 짧게, 혹은 교정하여 다시 작성할 수 있습니다.",
+          "최근 복사한 텍스트 5개를 기억하여 다시 입력할 수 있습니다.",
+          "사용자 사전 및 AI 변환 기능을 통해 입력 효율을 높입니다."
+        ],
+        "noteworthy_ko": "키보드 상단 바라는 작은 공간을 활용해 사용자 경험을 크게 개선한 점이 매우 영리합니다. 특히 기기 내에서만 처리되는 AI 기능을 강조하여 프라이버시를 중시하는 사용자층을 공략한 점이 인상적입니다.",
+        "development_ko": "키보드 확장 프로그램 구현과 텍스트 입력 처리 로직이 핵심입니다. AI 모델을 기기 내에서 구동하기 위한 경량화 기술이 필요합니다. 다양한 화면 크기와 폴더블 기기 대응을 위한 UI 유연성 확보가 개발의 주된 과제입니다.",
+        "idea_ko": "사용자의 자주 쓰는 단어나 문맥을 학습하여 개인화된 자동 완성 기능을 강화하면 더욱 강력한 도구가 될 것입니다.",
+        "highlights_ko": [
+          "상단 바 스와이프를 통한 직관적인 키보드 전환 인터페이스를 제공합니다.",
+          "기기 내 AI 처리를 통해 보안과 성능을 동시에 잡았습니다."
+        ],
+        "systems_ko": [
+          "키보드 확장 프로그램(Input Method)",
+          "텍스트 예측 및 변환 엔진",
+          "AI 문장 처리 모델",
+          "사용자 설정 관리 시스템",
+          "클립보드 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "키보드 앱은 OS의 깊은 영역과 연동되어야 하며, 입력 지연이 발생하면 안 되므로 매우 높은 성능 최적화가 필요합니다. AI 모델의 기기 내 구동 또한 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 입력 기능",
+            "키보드 전환 바",
+            "사용자 설정 저장"
+          ],
+          "defer": [
+            "AI 문장 교정",
+            "디자인 커스터마이징",
+            "클립보드 이력 관리"
+          ],
+          "risks": [
+            "OS 업데이트에 따른 키보드 호환성 문제",
+            "입력 지연으로 인한 사용자 경험 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "단축어 자동 완성기",
+            "concept": "사용자가 자주 쓰는 긴 문장을 짧은 단축어로 등록하여 빠르게 입력할 수 있게 돕는 도구입니다.",
+            "first_step": "단축어와 문장을 매핑하여 저장하고, 입력 시 치환하는 기능을 구현합니다."
+          },
+          {
+            "title": "감정 표현 키보드",
+            "concept": "입력하는 문장의 감정을 분석하여 적절한 이모티콘을 추천해주는 키보드입니다.",
+            "first_step": "문장의 키워드를 분석하여 관련 이모티콘을 매칭하는 간단한 사전 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "OS 수준의 확장 프로그램 개발과 성능 최적화에 관심 있는 개발자에게 추천합니다. 사용자 인터페이스의 미세한 차이가 어떻게 생산성에 영향을 미치는지 배울 수 있습니다.",
+        "source_limitations_ko": "AI 모델의 구체적인 구현 방식이나 기기 내 처리 성능에 대한 정보는 없습니다. 또한, 사용자 사전 데이터의 동기화 방식이나 보안 정책에 대한 상세한 기술적 근거는 확인할 수 없습니다.",
+        "name": "FlickBar",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/flickbar/id6834325746?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "apple:6825053673": {
+      "app_key": "apple:6825053673",
+      "name": "Coin Bounce!",
+      "developer": "Mobsmile Games",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/coin-bounce/id6825053673?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:20:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drop coins, watch them bounce, and earn cash with every single bounce! Coin Bounce is a relaxing idle arcade game where your coins never stop working for you. The more they bounce, the more you earn — it's that simple, and impossibly satisfying. BOUNCE TO EARN Every coin that hits your pad earns you money. Fill the screen with bouncing coins and watch the numbers fly! No stress, no timers — just pure, satisfying coin physics. MERGE & UPGRADE Merge two coins to create a more valuable one! Turn bronze into silver, silver into shining gold. Higher-tier coins earn way more with every bounce. How far can you push your merge chain? BUILD YOUR MONEY MACHINE • Add Coins — more coins means more bounces, means more cash • Add Pads — expand your setup and keep every coin in play • Merge — combine coins into rare, high-value versions • Reach your cash goals to unlock new levels and bigger rewards EASY TO PLAY, HARD TO PUT DOWN • One-hand gameplay, perfect for short breaks or long chill sessions • Simple controls anyone can pick up in seconds • Satisfying sounds and juicy visual feedback with every bounce • Idle progression — your coins keep bouncing while you strategize your next upgrade PERFECT FOR FANS OF: Idle games, clicker games, merge games, coin pusher games, money games, and anyone who loves watching numbers go up! Start with a single humble coin and bounce your way to a fortune.",
+      "analysis": {
+        "app_key": "apple:6825053673",
+        "summary_ko": "Coin Bounce!는 동전을 떨어뜨려 튕기며 수익을 얻는 방치형 아케이드 게임입니다. 동전이 패드에 닿을 때마다 수익이 발생하며, 이를 통해 동전을 업그레이드하고 더 많은 수익을 창출할 수 있습니다. 간단한 조작과 만족스러운 물리 효과를 통해 누구나 쉽게 즐길 수 있는 게임 경험을 제공합니다.",
+        "features_ko": [
+          "동전을 떨어뜨려 패드에 튕길 때마다 수익을 얻는 방치형 수익 구조를 가집니다.",
+          "두 개의 동전을 병합하여 더 높은 가치의 동전으로 업그레이드할 수 있습니다.",
+          "패드를 추가하여 동전이 튕길 수 있는 공간을 확장할 수 있습니다.",
+          "목표 수익을 달성하여 새로운 레벨과 보상을 잠금 해제할 수 있습니다.",
+          "한 손으로 조작 가능한 간단한 인터페이스를 제공합니다."
+        ],
+        "noteworthy_ko": "동전의 물리적 튕김과 병합 메커니즘을 결합하여 시각적 만족감을 극대화한 점이 흥미롭습니다. 방치형 게임의 핵심인 '숫자가 커지는 재미'를 물리 엔진과 결합하여 구현한 것으로 추정됩니다.",
+        "development_ko": "핵심은 2D 물리 엔진을 활용한 동전의 충돌 판정과 병합 로직 구현입니다. 콘텐츠 제작 측면에서는 동전의 등급별 시각 효과와 사운드 디자인이 중요하며, 밸런스 측면에서는 수익 증가 곡선과 업그레이드 비용의 적절한 설계가 필요합니다.",
+        "idea_ko": "동전의 물리적 튕김을 활용한 '병합형 방치 게임'이 가장 적합하며, 핵심 메커니즘인 병합과 수익 창출 루프를 먼저 구현하는 것이 좋습니다.",
+        "highlights_ko": [
+          "동전이 튕길 때마다 발생하는 시각적, 청각적 피드백이 강조된 게임입니다.",
+          "복잡한 타이머나 스트레스 요소 없이 방치형 진행이 가능합니다."
+        ],
+        "systems_ko": [
+          "2D 물리 엔진 기반 충돌 및 반사 시스템",
+          "동전 병합 및 등급 관리 데이터 시스템",
+          "수익 자동 계산 및 누적 시스템",
+          "UI 기반의 업그레이드 상점 시스템",
+          "게임 상태 저장 및 로드 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 충돌 처리와 병합 로직은 구현 가능하지만, 만족스러운 물리적 느낌을 주는 밸런스 조정에 시간이 소요될 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "동전 생성 및 물리적 튕김 구현",
+            "동전 병합 로직",
+            "수익 누적 UI"
+          ],
+          "defer": [
+            "다양한 레벨 디자인",
+            "복잡한 시각 효과"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성으로 인한 동전 겹침 현상",
+            "수익 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "물리 기반 병합 퍼즐",
+            "concept": "동전을 병합할 때마다 특정 물리적 반응이 일어나 주변 동전에 영향을 주는 퍼즐 게임입니다.",
+            "first_step": "두 동전이 충돌했을 때 병합되는 기본 로직 구현."
+          },
+          {
+            "title": "방치형 동전 타워",
+            "concept": "튕기는 동전을 쌓아 올려 더 높은 타워를 만드는 방치형 게임입니다.",
+            "first_step": "동전이 쌓이는 물리적 위치 고정 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임의 기초를 배우기에 적합합니다. 간단한 메커니즘을 시각적으로 어떻게 매력적으로 만들지 고민하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 물리 엔진 종류나 수익 모델의 상세 수치가 명시되어 있지 않으며, 실제 게임 내의 물리적 제약 조건은 확인이 불가능합니다.",
+        "name": "Coin Bounce!",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/coin-bounce/id6825053673?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }

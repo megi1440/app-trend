@@ -14578,6 +14578,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "apple:6801607933": {
+      "app_key": "apple:6801607933",
+      "name": "Idle Missile - Evolve Game",
+      "developer": "Voodoo",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/idle-missile-evolve-game/id6801607933?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:20:31+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Take control of powerful missiles from different eras and master the art of flight. Launching is only the beginning. Build up your engine power, take off and control your missile through the skies. Every missile has its own physics — manage your speed, momentum, fuel and trajectory to reach your target. FLY & CONTROL Feel the weight and inertia of every missile. Accelerate, turn, dive and maneuver through challenging environments. EVOLVE YOUR MISSILES Start with simple early designs and upgrade your way to faster, stronger and more advanced missiles from different eras. AVOID DEFENSES Enemy air defenses are waiting for you. Change your trajectory, fly low, perform risky maneuvers and even dive underwater with special missiles to avoid interception. DESTROY TARGETS Hit ground targets, ships, submarines and other objectives. The better your flight and accuracy, the bigger your reward. UPGRADE & GO FURTHER Earn money from successful missions and improve your engine, fuel capacity, maneuverability, speed and power. How far can your missile evolve?",
+      "analysis": {
+        "app_key": "apple:6801607933",
+        "summary_ko": "Idle Missile은 다양한 시대의 미사일을 조종하고 업그레이드하며 목표물을 파괴하는 시뮬레이션 게임입니다. 미사일마다 다른 물리적 특성을 관리하며 적의 방어망을 뚫고 목표에 도달하는 것이 핵심입니다. 미션을 통해 얻은 보상으로 미사일의 성능을 진화시킬 수 있습니다.",
+        "features_ko": [
+          "미사일의 속도, 연료, 궤적을 직접 조종하여 목표물에 도달하는 비행 시뮬레이션을 제공합니다.",
+          "시대별로 다른 물리적 특성을 가진 다양한 미사일을 수집하고 업그레이드할 수 있습니다.",
+          "적의 방어망을 피하기 위해 저공 비행이나 수중 잠수 등 다양한 기동을 수행해야 합니다.",
+          "지상 목표물, 함선, 잠수함 등 다양한 타겟을 파괴하여 보상을 획득합니다.",
+          "엔진, 연료 용량, 조종 성능 등 미사일의 핵심 부품을 강화하는 성장 시스템을 갖추고 있습니다."
+        ],
+        "noteworthy_ko": "단순한 방치형 게임이 아니라 물리 기반의 조종 요소를 결합한 점이 흥미롭습니다. 미사일의 물리적 특성을 다르게 설정하여 플레이어에게 매번 새로운 조종 경험을 제공하는 설계가 돋보입니다.",
+        "development_ko": "물리 엔진을 활용한 미사일 비행 제어 로직 구현이 핵심입니다. 다양한 미사일의 성능 수치를 관리하는 데이터 구조와 적의 방어 AI 제작이 필요합니다. 밸런스 조절을 위해 반복적인 비행 테스트가 필수적입니다.",
+        "idea_ko": "미사일의 부품을 사용자가 직접 조합하여 자신만의 커스텀 미사일을 만드는 '미사일 공학자' 모드를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "미사일마다 고유한 물리적 특성을 적용하여 조종의 재미를 극대화했습니다.",
+          "적의 방어망을 돌파하기 위한 전략적 기동과 업그레이드 시스템이 조화를 이룹니다."
+        ],
+        "systems_ko": [
+          "물리 기반 비행 제어 시스템",
+          "미사일 부품 업그레이드 데이터 관리",
+          "적 방어 AI 및 장애물 배치 시스템",
+          "미션 보상 및 경제 시스템",
+          "궤적 계산 및 타격 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 조종 로직은 구현이 까다롭지만, 게임의 핵심 메커니즘이 명확하여 1인 개발자가 단계적으로 구현하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 미사일 비행 및 조종 로직",
+            "목표물 타격 판정",
+            "기본 업그레이드 메뉴"
+          ],
+          "defer": [
+            "다양한 시대별 미사일 모델",
+            "복잡한 적 방어 AI",
+            "수중 잠수 기동"
+          ],
+          "risks": [
+            "물리 엔진의 비정상적인 동작(버그)",
+            "조종 난이도 밸런스 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미사일 커스텀 랩",
+            "concept": "부품을 조합하여 미사일의 성능을 결정하는 시스템입니다. 날개 모양이나 엔진 종류에 따라 비행 궤적이 달라지도록 설계합니다.",
+            "first_step": "부품별로 물리 수치(무게, 추력)가 변하는 시스템을 구현합니다."
+          },
+          {
+            "title": "정밀 타격 챌린지",
+            "concept": "제한된 연료로 가장 어려운 지형을 통과하여 목표물을 맞히는 퍼즐형 미션입니다.",
+            "first_step": "연료 소모 로직과 맵 장애물 배치 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 기반의 게임 메커니즘을 설계하고 데이터를 관리하는 방법을 배우기에 아주 좋습니다. 게임의 핵심 재미를 단순한 조종에서 찾는다면 훌륭한 학습 프로젝트가 될 것입니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 종류, 적 AI의 구체적인 동작 방식, 경제 시스템의 밸런스 수치에 대한 정보가 없습니다. 결제 기능은 명시되지 않았습니다.",
+        "name": "Idle Missile - Evolve Game",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/idle-missile-evolve-game/id6801607933?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }

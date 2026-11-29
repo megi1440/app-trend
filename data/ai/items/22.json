@@ -18048,6 +18048,276 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "apple:6832409156": {
+      "app_key": "apple:6832409156",
+      "name": "Cozy Repair",
+      "developer": "CONE LIMITED",
+      "source": "apple",
+      "country": "JP",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/kr/app/cozy-repair/id6832409156?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:17:59+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Got a broken gadget and a workbench with your name on it? Cozt Repair puts you behind the counter of a cozy little repair shop. Customers walk in with the things they love. Your job is to open them up, figure out what is wrong and make them work again. HOW YOU FIX THINGS - Open the case and take it apart screw by screw. - Remove the screws holding the circuit board and find the faulty part. - Fit the missing piece, such as a new camera lens, and put everything back together. - Scrub off the dirt and grime until the old device looks fresh again. - Hand it back to its happy owner. MAKE IT YOURS Once a gadget works, make it look great. Add cute stickers to your repaired camera and give each device a personality that is yours. WHY YOU WILL LOVE IT - A relaxing repair simulator you can play at your own pace, no timers needed to enjoy the process. - Satisfying ASMR moments: turning screws, popping covers and wiping away dust. - Before and after transformations that make every fix feel rewarding. - Retro gadgets and everyday electronics, from cameras to classic handheld games. - Cute, colorful look with a friendly, cozy mood. - Easy touch controls that anyone can pick up. Perfect for fans of cozy games, repair and restoration videos, cleaning games and calm simulation. If you enjoy fixing things with your hands and watching something broken turn into something lovely, this shop is for you. Open the shop, pick up your screwdriver and fix your first gadget today.",
+      "analysis": {
+        "app_key": "apple:6832409156",
+        "summary_ko": "Cozy Repair는 고장 난 가전제품을 수리하고 청소하는 힐링 시뮬레이션 게임입니다. 플레이어는 수리점 주인이 되어 고객의 물건을 분해하고, 고장 난 부품을 교체하며, 다시 깨끗하게 닦아 돌려줍니다. 수리 후에는 스티커 등으로 기기를 꾸밀 수 있는 창의적인 요소도 포함되어 있습니다.",
+        "features_ko": [
+          "나사를 풀고 부품을 분해하여 고장 원인을 파악합니다.",
+          "고장 난 부품을 새것으로 교체하여 기기를 정상 작동시킵니다.",
+          "먼지와 때를 닦아내어 기기를 새것처럼 복원합니다.",
+          "수리한 기기에 스티커를 붙여 나만의 스타일로 꾸밉니다."
+        ],
+        "noteworthy_ko": "수리 과정에서의 ASMR 요소와 비포/애프터의 성취감을 강조한 점이 매력적입니다. 복잡한 경영 요소보다는 수리 자체의 힐링 경험에 집중하여 타겟층을 명확히 했습니다.",
+        "development_ko": "핵심 구현 기술은 3D 모델의 분해 및 조립 로직과 텍스처 청소 효과입니다. 콘텐츠 제작 부담은 다양한 기기 모델링과 수리 애니메이션 제작에 있습니다. 테스트는 조작의 직관성과 수리 과정의 만족감을 확인하는 데 집중해야 합니다.",
+        "idea_ko": "수리한 기기를 전시하는 쇼룸을 꾸미거나, 특정 테마의 수리 의뢰를 받는 퀘스트 시스템을 추가하면 좋습니다.",
+        "highlights_ko": [
+          "나사를 돌리고 부품을 교체하는 만족스러운 조작감.",
+          "수리 전후의 확실한 시각적 변화."
+        ],
+        "systems_ko": [
+          "3D 객체 분해 및 조립 시스템",
+          "텍스처 마스킹을 이용한 청소 시스템",
+          "아이템 꾸미기 및 배치 시스템",
+          "의뢰 및 보상 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "다양한 기기 모델링과 분해 애니메이션 구현에 많은 리소스가 필요합니다. 조작의 직관성을 유지하는 UI 설계가 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 분해 및 조립 로직",
+            "부품 교체 시스템",
+            "청소 인터랙션"
+          ],
+          "defer": [
+            "복잡한 경영 시스템",
+            "다양한 꾸미기 아이템"
+          ],
+          "risks": [
+            "모델링 리소스 제작의 과부하",
+            "조작의 반복성으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "수리점의 역사",
+            "concept": "수리한 기기들을 모아 박물관처럼 전시하고, 고객들이 남긴 편지를 읽는 서사적 요소를 추가합니다.",
+            "first_step": "전시용 UI와 텍스트 출력 시스템 구현."
+          },
+          {
+            "title": "부품 재활용",
+            "concept": "고장 난 기기에서 추출한 부품을 다른 기기 수리에 사용하는 재활용 시스템을 도입합니다.",
+            "first_step": "부품 인벤토리와 호환성 체크 로직 구현."
+          }
+        ],
+        "recommendation_ko": "힐링 시뮬레이션의 핵심인 조작의 만족감과 시각적 피드백을 구현하는 법을 배우기에 좋습니다. 사용자 경험을 중시하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "외부 서비스 연동이나 결제 시스템에 대한 언급은 없으며, 실제 구현된 수리 기기의 종류와 수는 확인되지 않습니다.",
+        "name": "Cozy Repair",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/cozy-repair/id6832409156?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 357,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 11,
+        "countries": [
+          "JP",
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "google:kemco.rideonjapan.sandkingdom": {
+      "app_key": "google:kemco.rideonjapan.sandkingdom",
+      "name": "RPG 砂の国の宮廷鍛冶屋",
+      "developer": "KEMCO",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=kemco.rideonjapan.sandkingdom&hl=ja&gl=JP",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:20:08+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ゲーム序盤をお試しできて、そのまま本編を購入できる体験版も配信中！ https://play.google.com/store/apps/details?id=kemco.rideonjapan.sandkingdomtrial 国土の大半が砂漠と荒野に覆われた、 「砂の国」と呼ばれる王国ムスペルヘイム。 鍛冶屋の息子「フォルカー」は、 冒険者になりたい思いを抱えつつも宮廷鍛冶屋を目指し奮闘する。 ◆鍛冶屋のお仕事◆ 鍛冶の基本は １．素材を手に入れて ２．工房で加工して ３．お店に並べて販売 の３ステップ！ ダンジョンに潜り採取したり、敵からドロップしたりすることで素材をたくさん集めて、質の高い武具を作りましょう。 武具ができたらお店に並べてお金を稼ぐも良し、キャラクターに装備させてパーティーを強化するのもあなた次第。 ◆冒険者の心得◆ 鍛冶屋の経営だけでなく、冒険者としての働きも重要！ ギルドで仲間を雇用し、次々と依頼をこなすことで物語が進展したり、報酬を得ることができます。 王国に武具を献上する依頼や、酒場の料理を充実させるような依頼、街の困った人を助ける依頼など目の回る忙しい日々で素敵な冒険者ライフを過ごしましょう。 ◆キャラクリエイト◆ 全１４種の『ジョブ』 キャラクターの特性を決める『信仰』 カスタマイズ可能な『パッシブスキル』 戦闘の方向性に影響する『陣形』 ワクワクの詰まったキャラクタークリエイトで、オリジナルパーティーを生み出しましょう。 ◆拠点の街ザントブルク◆ あなたの住む王都ザントブルクには、鍛冶や冒険を助ける施設が盛りだくさん。 道具屋のホリックは錬金術師。 やる気が無いように見えても腕は確か。 闘技場の受付嬢、ハンナさんはクールで事務的。 でも武具の話になると・・・？ 他にもたくさんの素敵な住人たちが、道標となってくれるでしょう。 [サポートするOS] - 8.0 以上 [ゲームコントローラー] - 非対応 [SDカードへの移動] - 可能（※本体容量を節約する機能です。端末間のゲームデータ移動には使えません） __________________________________________ ★攻略・情報交換は【KEMCO攻略広場】で★ http://q.kemco.jp ユーザー同士のお助け投稿サイト！ __________________________________________ 【ケムコのメルマガforスマートフォン】 http://kemcogame.com/R5aC 【公式Facebookページ】 http://www.facebook.com/kemco.japan 【公式Twitterアカウント】 https://twitter.com/KEMCO_OFFICIAL 【ケムコ公式サイト】 http://www.kemco.jp ※開発者向けオプションの機能「アクティビティを保持しない」を実行したり、タスクに制限をかけるアプリを使用されている場合は、正常に動作しない可能性がございますのでご注意下さい。 © 2020 KEMCO/RideonJapan,Inc./Rideon,Inc.",
+      "analysis": {
+        "app_key": "google:kemco.rideonjapan.sandkingdom",
+        "summary_ko": "이 게임은 사막의 나라에서 궁정 대장장이가 되어 무기를 제작하고 판매하며 모험을 즐기는 경영 시뮬레이션 RPG입니다. 플레이어는 소재를 채집하고 공방에서 무기를 만들어 상점에 진열하거나 파티를 강화할 수 있습니다. 길드 의뢰를 수행하고 동료를 고용하며 왕국을 발전시키는 것이 주요 목표입니다.",
+        "features_ko": [
+          "던전 탐험과 적 처치를 통해 무기 제작에 필요한 소재를 수집합니다.",
+          "공방에서 수집한 소재를 가공하여 고품질의 무기와 방어구를 제작합니다.",
+          "제작한 장비를 상점에 판매하여 수익을 창출하거나 캐릭터에게 장착합니다.",
+          "길드에서 동료를 고용하고 다양한 의뢰를 해결하여 스토리를 진행합니다.",
+          "14종의 직업과 신앙, 패시브 스킬, 진형을 조합하여 파티를 구성합니다."
+        ],
+        "noteworthy_ko": "경영 시뮬레이션과 전통적인 RPG 요소를 결합하여 플레이어에게 제작과 전투라는 두 가지 재미를 동시에 제공합니다. 개발 관점에서는 아이템 제작 시스템과 경제 밸런스 설계가 게임의 핵심 재미를 결정할 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 턴제 전투 시스템과 아이템 데이터베이스 관리입니다. 콘텐츠 제작 부담은 방대한 아이템과 직업 조합으로 인해 높으며, 경제 밸런스 조정이 매우 중요합니다. 테스트 시에는 다양한 파티 조합과 아이템 제작 효율을 검증해야 합니다.",
+        "idea_ko": "제작한 무기의 성능에 따라 마을의 평판이 달라지고, 특정 무기를 요구하는 NPC의 의뢰가 발생하는 평판 시스템을 추가하면 좋습니다.",
+        "highlights_ko": [
+          "대장장이 경영과 모험가 파티 육성이 결합된 독특한 게임 구조입니다.",
+          "다양한 직업과 스킬 조합을 통한 깊이 있는 캐릭터 커스터마이징을 제공합니다."
+        ],
+        "systems_ko": [
+          "아이템 제작 및 조합 시스템",
+          "상점 경영 및 경제 밸런스 시스템",
+          "턴제 전투 및 파티 관리 시스템",
+          "퀘스트 및 길드 의뢰 관리 시스템",
+          "데이터 저장 및 로드 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "데이터 기반의 아이템 제작 시스템, 전투 밸런스, 경영 요소 등 여러 시스템을 유기적으로 연결해야 하므로 1인 개발 시 복잡도가 매우 높기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 제작 시스템",
+            "상점 판매 로직",
+            "간단한 턴제 전투"
+          ],
+          "defer": [
+            "복잡한 진형 시스템",
+            "방대한 퀘스트 분기"
+          ],
+          "risks": [
+            "아이템 간 밸런스 붕괴",
+            "데이터 구조 설계의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "무기 감정 및 수리점",
+            "concept": "제작뿐만 아니라 던전에서 얻은 고대 무기를 감정하고 수리하여 가치를 높이는 경영 요소입니다.",
+            "first_step": "아이템 등급과 상태값(내구도)을 관리하는 데이터 구조를 설계합니다."
+          },
+          {
+            "title": "의뢰인 맞춤형 제작",
+            "concept": "NPC가 특정 능력치를 가진 무기를 요구하면, 재료 조합을 고민하여 최적의 결과물을 납품하는 퀘스트입니다.",
+            "first_step": "재료 조합에 따른 결과물 생성 로직을 프로토타입으로 만듭니다."
+          }
+        ],
+        "recommendation_ko": "RPG 시스템 설계와 데이터 관리 능력을 배우고 싶은 개발자에게 추천합니다. 복합적인 게임 시스템을 기획하고 밸런스를 맞추는 과정을 경험할 수 있습니다.",
+        "source_limitations_ko": "소개문에는 게임 내 구체적인 수치 데이터, 전투 알고리즘, 세이브 데이터 관리 방식, 외부 결제 연동 여부가 명시되어 있지 않습니다.",
+        "name": "RPG 砂の国の宮廷鍛冶屋",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=kemco.rideonjapan.sandkingdom&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 180,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "apple:6829167734": {
+      "app_key": "apple:6829167734",
+      "name": "키링 - 나만의 비서",
+      "developer": "Levit Incorporation",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:20:08+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "해야 하는데 자꾸 미루게 되는 일, 키링이 대신 해 드려요. 키링은 당신 대신 움직이는 AI 에이전트예요. 채팅으로 할 일을 말하면 키링이 직접 알아보고, 필요하면 전화를 걸고, 끝나면 무엇을 했는지 정리해서 알려 드려요. ■ 전화로 대신해 드려요 · 전화로만 예약받는 식당, 대신 예약해요 · 고객센터 대기, 대신 기다리고 용건을 전해요 · 광고 문자 수신거부도 대신 요청해요 · 통화가 끝나면 대화 내용을 기록으로 보여 드려요 ■ 귀찮은 일을 정리해 드려요 · 안 쓰는 구독을 찾아서 해지해요 · 오래 안 쓴 사이트 탈퇴를 도와요 · 가까운 병원 진료 예약을 도와요 · 기념일 선물을 골라 드려요 ■ 맡기기 쉽게 · 진행 상황과 결과를 채팅으로 알려 드려요 · 작업이 끝나면 알림으로 알려 드려요 ■ 안심하고 맡기도록 · 결제나 예약처럼 되돌리기 어려운 일은 항상 먼저 물어봐요 · 대화 내용은 AI 학습에 쓰지 않아요 · 설정에서 언제든 탈퇴할 수 있어요 키링은 생성형 AI로 동작해요. 답변과 대신 한 일은 AI가 만들어 틀릴 수 있으니 중요한 내용은 한 번 더 확인해 주세요. 기본 기능은 무료예요. 하루 사용 한도를 다 쓰면 앱 안에서 젤리를 사서 한도를 다시 채울 수 있어요. 문의: jj@ilevit.com",
+      "analysis": {
+        "app_key": "apple:6829167734",
+        "summary_ko": "키링은 사용자의 귀찮은 업무를 대신 처리해 주는 AI 에이전트 서비스입니다. 채팅을 통해 할 일을 요청하면 전화 예약, 구독 해지, 정보 검색 등을 대신 수행하고 결과를 보고합니다. 생성형 AI를 기반으로 동작하며, 중요한 작업은 사용자에게 먼저 확인을 거치는 안전 장치를 갖추고 있습니다.",
+        "features_ko": [
+          "전화 예약이 필요한 식당이나 고객센터 업무를 대신 수행합니다.",
+          "안 쓰는 구독 서비스 해지나 사이트 탈퇴를 지원합니다.",
+          "기념일 선물 추천이나 병원 예약 등 일상적인 업무를 처리합니다.",
+          "작업 진행 상황과 결과를 채팅 알림으로 실시간 공유합니다.",
+          "결제나 예약 등 되돌리기 어려운 작업은 사용자에게 사전 확인을 요청합니다."
+        ],
+        "noteworthy_ko": "단순 정보 제공을 넘어 실제 전화 통화와 같은 오프라인 액션을 수행하는 AI 에이전트라는 점이 매우 흥미롭습니다. 개발 관점에서는 AI의 답변을 실제 업무로 연결하는 워크플로우 자동화 기술이 핵심일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 LLM(대형 언어 모델) 기반의 자연어 이해와 외부 API 연동입니다. 콘텐츠 제작 부담은 낮으나, AI의 판단 오류를 방지하기 위한 가드레일 설계와 사용자 확인 절차 구현이 매우 중요합니다. 테스트 시에는 다양한 요청에 대한 AI의 대응 정확도를 검증해야 합니다.",
+        "idea_ko": "사용자의 일정을 분석하여 미리 필요한 예약을 제안하거나, 반복되는 업무를 자동으로 학습하여 처리하는 개인화 비서 기능을 추가하면 좋습니다.",
+        "highlights_ko": [
+          "채팅 기반의 인터페이스로 복잡한 업무를 쉽게 위임할 수 있습니다.",
+          "AI의 한계를 고려하여 중요한 작업에 대한 사용자 확인 절차를 명시했습니다."
+        ],
+        "systems_ko": [
+          "자연어 처리(NLP) 및 대화 관리 시스템",
+          "외부 서비스 API 연동 모듈",
+          "작업 상태 추적 및 알림 시스템",
+          "사용자 확인 및 승인 로직",
+          "데이터 보안 및 개인정보 보호 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AI 모델 연동뿐만 아니라 실제 외부 서비스와의 상호작용, 보안 처리, 그리고 AI의 오류 가능성을 제어하는 복합적인 시스템 설계가 필요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "채팅 인터페이스",
+            "AI 모델 연동",
+            "작업 요청 및 결과 보고 로직"
+          ],
+          "defer": [
+            "실제 전화 통화 기능",
+            "복잡한 구독 해지 자동화"
+          ],
+          "risks": [
+            "AI의 잘못된 판단으로 인한 업무 오류",
+            "개인정보 유출 및 보안 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 일정 최적화 비서",
+            "concept": "사용자의 캘린더를 분석하여 이동 시간과 업무 효율을 고려한 최적의 일정을 제안합니다.",
+            "first_step": "캘린더 API를 연동하여 일정을 읽어오는 기능을 구현합니다."
+          },
+          {
+            "title": "문서 요약 및 정리 비서",
+            "concept": "긴 이메일이나 문서를 요약하여 핵심 내용만 알려주고, 필요한 답장을 초안으로 작성해 줍니다.",
+            "first_step": "텍스트 요약 API를 활용한 간단한 채팅 봇을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "AI 서비스 기획과 API 연동 경험을 쌓고 싶은 개발자에게 추천합니다. 사용자의 의도를 파악하고 안전하게 업무를 자동화하는 과정을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 실제 전화 통화 구현 방식, AI 학습 데이터의 출처, 결제 시스템의 보안 수준, 개인정보 처리 방침의 세부 사항이 명시되어 있지 않습니다.",
+        "name": "키링 - 나만의 비서",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%ED%82%A4%EB%A7%81-%EB%82%98%EB%A7%8C%EC%9D%98-%EB%B9%84%EC%84%9C/id6829167734?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }

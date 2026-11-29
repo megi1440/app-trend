@@ -32052,6 +32052,183 @@
         "thoughtsTokenCount": 3704,
         "serviceTier": "standard"
       }
+    },
+    "google:steptracker.healthandfitness.walkingtracker.pedometer": {
+      "app_key": "google:steptracker.healthandfitness.walkingtracker.pedometer",
+      "name": "ステップカウンター - 歩数計 & 万歩計 、人気",
+      "developer": "Leap Fitness Group",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=steptracker.healthandfitness.walkingtracker.pedometer&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:steptracker.healthandfitness.walkingtracker.pedometer",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰 내장 센서와 GPS를 활용해 일일 걸음 수, 이동 거리, 소모 칼로리를 자동으로 측정하고, 그래프 기반의 통계와 목표 달성 기능을 제공하는 건강 관리 앱 경험. 공개된 스토어 정보에 따르면 로그인이 필요 없고 배터리 효율적인 백그라운드 측정 구조를 가짐.",
+        "source_facts_and_limitations_ko": [
+          "사실: 내장 센서 및 GPS를 통한 걸음/경로 추적, 그래프 리포트, 일일 목표 설정, 체중/수면 등 건강 데이터 기록, 로그인 없음, 무료 제공 기능이 명시되어 있음.",
+          "한계: 센서 오차 보정 알고리즘의 구체적 구현 방식, 배터리 최적화 세부 로직, 실제 사용자 리텐션 및 장기 이용 패턴에 대한 데이터는 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "로그인 없는 즉시 실행 구조: 초기 진입 장벽을 극단적으로 낮추어 누구나 앱을 설치하자마자 바로 가치를 체감할 수 있게 함.",
+          "저전력 센서 백그라운드 연동: 화면이 꺼져 있거나 주머니에 넣은 상태에서도 안정적으로 걸음을 측정하는 핵심 기술적 신뢰성.",
+          "직관적인 시각화 리포트: 복잡한 수치 대신 일간, 주간, 월간 그래프를 통해 사용자가 성취감을 쉽게 얻도록 유도."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "리얼타임 픽셀 RPG 걷기: 던전 워커",
+            "core_idea_ko": "단순한 수치 기록을 넘어, 사용자의 걸음 수를 에너지로 환산하여 픽셀 아트 기반의 가상 던전을 탐험하고 소소한 아이템을 수집하는 게이미피케이션 헬스케어 앱.",
+            "what_to_keep_ko": "내장 센서 기반의 백그라운드 저전력 걸음 수 측정 기능과 로그인 없이 즉시 앱을 구동할 수 있는 높은 접근성.",
+            "what_to_change_ko": "지루한 통계 그래프 위주의 화면을 픽셀 아트 탐험 인터페이스로 전환하고, 걸음 수 달성을 게임 내 던전 진행도 및 캐릭터 전진 에너지와 직접 연동하여 동기 부여 강화.",
+            "mobile_use_or_play_ko": "스마트폰을 소지하고 출퇴근길을 걸으면 백그라운드 센서가 걸음을 누적하고, 앱을 켤 때 누적 걸음이 탐험 에너지로 환산되어 캐릭터가 던전 한 칸을 전진하며 소모품 보상을 획득.",
+            "key_features_ko": [
+              "백그라운드 센서 연동 에너지 환산 엔진",
+              "배터리 소모를 최소화한 픽셀 아트 맵 탐험 인터페이스",
+              "일일 걸음 목표 기반 던전 보상 상자 자동 해제 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Android Foreground Service 기반 센서 리스너 구현, 2D 스프라이트 렌더링, 로컬 SQLite 데이터 저장. 그래픽 리소스를 단순한 타일셋으로 한정하면 1인 개발로 2~3개월 내 MVP 구현 가능.",
+            "strengths_limits_ko": "장점은 걷기 운동에 강력한 재미와 동기를 부여한다는 점이며, 약점은 게임 요소가 본연의 건강 관리 목적을 희석시킬 수 있고 기기별 절전 모드 예외 처리가 까다롭다는 점임."
+          },
+          {
+            "title_ko": "로컬 익명 산책 챌린지: 동네 한바퀴 릴레이",
+            "core_idea_ko": "회원가입이나 개인정보 입력 없이, 기기 ID를 활용해 익명의 지역 주민들과 주간 걸음 수 합산 목표를 달성하는 하이퍼로컬 소셜 걷기 앱.",
+            "what_to_keep_ko": "로그인 없는 빠른 접근성과 일일/주간 통계 및 목표 설정이라는 핵심 건강 관리 흐름.",
+            "what_to_change_ko": "혼자만의 기록 측정에서 벗어나 익명의 지역 커뮤니티와 함께 목표를 채우는 협력형 구조로 확장하되, 복잡한 소셜 로그인 없이 가볍게 참여 가능하도록 설계.",
+            "mobile_use_or_play_ko": "앱 실행 후 거주 동네를 선택하고 평소처럼 걸으면, 내 걸음 수가 해당 지역의 주간 총걸음 수에 익명으로 합산되며 목표 달성 시 지역 엠블럼이 해제됨.",
+            "key_features_ko": [
+              "기기 고유값 기반 익명 지역 그룹핑 시스템",
+              "실시간 주간 합산 목표 진행바 및 협력 기여도 표시",
+              "가벼운 성취 엠블럼 수집 및 로컬 공유 기능"
+            ],
+            "solo_mvp_and_effort_ko": "백그라운드 센서 연동, Firebase 또는 가벼운 REST API 서버를 통한 익명 집계 구현. 서버 유지 비용과 동시 접속 처리의 단순화를 타협하면 1인 개발 가능.",
+            "strengths_limits_ko": "장점은 소속감과 함께 자연스러운 동기 부여가 가능하며, 약점은 서버 운영 비용 발생과 매크로를 통한 가짜 걸음 조작 방지 대책을 마련해야 하는 과제가 있음."
+          },
+          {
+            "title_ko": "마이크로 습관 워커: 걷기와 수분의 밸런스",
+            "core_idea_ko": "걸음 수 측정에 수분 섭취와 간단한 스트레칭 주기를 결합하여, 직장인의 운동 부족과 수분 부족을 동시에 해결하는 미니멀 통합 웰니스 앱.",
+            "what_to_keep_ko": "로그인 없는 빠른 접근성, 일일 목표 달성 시스템, 배터리 효율적인 센서 연동 걸음 측정.",
+            "what_to_change_ko": "걷기 단일 지표에서 벗어나 수분 섭취량, 휴식 알림 등 헬스케어 하위 항목들을 원형 대시보드 형태로 밀접하게 결합하여 종합적인 일상 루틴 관리로 발전.",
+            "mobile_use_or_play_ko": "평소 걸음을 센서로 측정하면서, 일정 걸음 수(예: 2,000보)마다 물을 마시거나 스트레칭을 하라는 부드러운 푸시 알림을 받고 터치 한 번으로 기록 완료.",
+            "key_features_ko": [
+              "걸음 수 연동 수분 섭취 및 스트레칭 타이머 알림",
+              "원형 멀티 지표 대시보드 (걸음, 물, 휴식)",
+              "안정적인 로컬 알림(AlarmManager/WorkManager) 관리 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "표준 센서 API와 로컬 알림 관리 구현 중심. UI는 Material Design 기반의 단순한 카드형 레이아웃으로 설계하여 1인 개발 난이도가 낮고 안정적임.",
+            "strengths_limits_ko": "장점은 실용성이 매우 높고 구현 리스크가 적다는 점이며, 약점은 기존 다수의 건강 관리 앱들과 기능적으로 크게 차별화되지 않을 수 있어 마케팅 포인트 발굴이 필요함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(던전 워커)는 게이미피케이션으로 강력한 동기를 주지만 게임 루프 구현 부담이 있고, 두 번째 아이디어(동네 한바퀴 릴레이)는 소셜 협력의 재미가 있으나 서버 운영과 조작 방지 과제가 있음. 세 번째 아이디어(마이크로 습관 워커)는 실용성과 구현 안정성이 가장 높지만 독창성 면에서 다소 평이할 수 있음.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본의 단순 수치 측정이라는 다소 지루한 경험을 픽셀 아트 탐험이라는 명확한 동기로 전환하면서도, 로그인 없이 즉시 실행 가능한 장점을 그대로 유지하여 1인 개발자가 차별화된 재미와 실현 가능성을 동시에 검증하기 가장 유리하기 때문.",
+        "next_questions_ko": [
+          "백그라운드 센서 측정 시 기기별(특히 저가형 Android 기기) 절전 모드 차단 문제를 안정적으로 해결할 수 있는 Foreground Service 최적화 방안은 무엇인가?",
+          "게이미피케이션 요소가 과도하게 들어가 건강 관리 본연의 목적을 방해하지 않도록 적절한 보상 주기를 설정하는 기준은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:53:28+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1862,
+        "candidatesTokenCount": 2083,
+        "totalTokenCount": 6986,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1862
+          }
+        ],
+        "thoughtsTokenCount": 3041,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:steptracker.healthandfitness.walkingtracker.pedometer",
+        "product_kind": "app",
+        "selected_concept_title_ko": "리얼타임 픽셀 RPG 걷기: 던전 워커",
+        "project_goal_and_audience_ko": "본 앱은 일상적인 걷기 운동이 지루하거나 지속적인 동기 부여가 필요한 스마트폰 사용자층을 타겟으로 합니다. 단순한 숫자 기반의 헬스케어 앱에서 탈피하여, 사용자가 실제로 걸은 걸음 수를 가상 던전 탐험 에너지로 전환함으로써 걷기 자체를 즐거운 게임 경험으로 바꾸는 것을 목표로 합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 '로그인 없는 즉시 실행 구조'와 '배터리 소모를 최소화하는 로컬 센서 기반 백그라운드 걸음 수 측정'이라는 기술적 신뢰성을 그대로 계승합니다. 반면, 지루하고 단조로운 통계 그래프 위주의 인터페이스를 픽셀 아트 기반의 가상 던전 탐험 화면으로 대폭 개편하여, 걸음 수 달성이 곧 캐릭터의 모험 진척도로 직관적으로 연결되도록 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 평소와 같이 스마트폰을 소지하고 출퇴근이나 산책을 하며 걷습니다. 앱을 백그라운드에 둔 상태에서도 내장 가속도 센서가 걸음을 누적합니다. 이후 사용자가 앱을 켜면, 오늘 누적된 걸음 수가 '탐험 에너지'로 환산되어 화면 상의 픽셀 캐릭터가 던전 안을 한 칸씩 전진합니다. 전진 과정에서 보물상자를 발견하거나 몬스터 조우 이벤트가 발생하여 소소한 장비나 아이템을 획득하며, 일일 목표 걸음을 달성하면 특별한 보상을 얻고 던전 한 층을 클리어하는 성취감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "백그라운드 센서 연동 에너지 환산 엔진",
+            "user_action_and_behavior_ko": "스마트폰을 소지하고 이동할 때 백그라운드 서비스가 하드웨어 센서 데이터를 주기적으로 수집하여 걸음 수를 실시간 갱신하고, 앱 구동 시 이를 일정한 비율의 탐험 에너지로 변환하여 사용자에게 시각적으로 피드백합니다.",
+            "practical_implementation_ko": "Android Foreground Service와 SensorManager를 활용해 TYPE_STEP_COUNTER 센서 리스너를 등록하고, 시스템 절전 모드에서도 백그라운드 작업이 유지되도록 WakeLock 및 Notification을 관리합니다."
+          },
+          {
+            "feature_ko": "배터리 최적화 픽셀 아트 맵 탐험 인터페이스",
+            "user_action_and_behavior_ko": "전환된 에너지를 소모하여 캐릭터가 픽셀 던전 맵 위를 이동하는 과정을 시각적으로 보여주며, 사용자에게 시각적 재미와 직관적인 진행 상태를 제공합니다.",
+            "practical_implementation_ko": "Jetpack Compose와 커스텀 Canvas 또는 가벼운 2D 스프라이트 렌더링 방식을 적용하여 복잡한 게임 엔진 없이도 부드럽고 전력 소모가 적은 UI를 구성합니다."
+          },
+          {
+            "feature_ko": "일일 걸음 목표 기반 던전 보상 상자 자동 해제 시스템",
+            "user_action_and_behavior_ko": "사용자가 설정한 일일 목표 걸음 수에 도달함에 따라 던전 내 희귀 보물상자가 자동으로 해제되고 캐릭터 장비나 코스튬 아이템을 지급합니다.",
+            "practical_implementation_ko": "Room DB에 일일 목표치와 달성 여부, 획득한 아이템 리스트를 저장하고, 걸음 수 누적 이벤트 발생 시점에 조건 만족 여부를 검사하여 상태를 업데이트합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 던전 탐험 화면",
+            "contents_and_actions_ko": "상단에 금일 걸음 수 및 남은 에너지 표시, 중앙에 픽셀 아트 던전 맵과 이동 중인 캐릭터 애니메이션, 하단에 탐험 전진 버튼 및 최근 획득 아이템 요약. 터치 시 상세 상태 팝업 호출."
+          },
+          {
+            "screen_ko": "인벤토리 및 장비 화면",
+            "contents_and_actions_ko": "탐험 중 획득한 픽셀 장비, 소모품, 코스튬 아이템 목록을 그리드 형태로 표시. 아이템 터치 시 능력치 확인 및 장착 조작 가능."
+          },
+          {
+            "screen_ko": "통계 및 설정 화면",
+            "contents_and_actions_ko": "기존 헬스케어 앱의 장점을 계승하여 주간/월간 걸음 수 추이, 소모 칼로리, 이동 거리 그래프 확인 및 일일 목표 걸음 수 수정 기능 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android 네이티브 환경에서 Kotlin과 Jetpack Compose를 사용하여 가볍고 반응성이 뛰어난 UI를 구현합니다. 로컬 데이터 저장은 가벼운 관계형 데이터베이스인 Room을 사용하여 걸음 기록, 인벤토리, 던전 진행도를 안전하게 관리합니다. 센서 처리와 UI 렌더링을 엄격히 분리하여 배터리 소모를 최소화하며, 복잡한 외부 게임 엔진 도입 대신 기본 Android 뷰 및 캔버스 API를 활용해 개발 복잡도를 낮추고 1인 개발의 실현 가능성을 높입니다.",
+        "data_and_storage_ko": [
+          "StepRecord 객체: 날짜, 걸음 수, 소모 칼로리, 환산 에너지를 관리하며 매일 자정 또는 앱 실행 시 Room DB에 영구 저장됩니다.",
+          "DungeonState 객체: 현재 던전 층수, 캐릭터 위치 좌표, 클리어 여부를 저장하여 언제든 중단된 탐험부터 재개할 수 있습니다.",
+          "InventoryItem 객체: 획득한 아이템 ID, 이름, 타입, 장착 여부를 관리하며 로컬 DB에 보관됩니다."
+        ],
+        "mvp_scope_ko": "MVP 버전에서는 로그인 기능과 복잡한 멀티플레이어 요소를 완전히 배제하고, 백그라운드 센서 걸음 측정, 1개 테마의 단순 선형 픽셀 던전 맵 이동, 기본 아이템 3종 획득 및 로컬 저장 기능까지만 구현합니다. 이 범위만으로도 사용자가 걷기를 통해 게임적 성취를 느끼는 핵심 가치를 충분히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 센서 백그라운드 연동 및 기본 데이터 구조 설계",
+            "deliverable_and_check_ko": "Foreground Service를 통한 걸음 수 측정 로그가 로컬 DB에 정상 기록되는지 기기 테스트를 통해 확인."
+          },
+          {
+            "stage_ko": "2단계: 픽셀 맵 UI 및 에너지 환산 로직 구현",
+            "deliverable_and_check_ko": "누적된 걸음 수가 에너지로 치환되고, 캔버스 기반 픽셀 캐릭터가 이동하는 프로토타입 화면 구동 확인."
+          },
+          {
+            "stage_ko": "3단계: 인벤토리 및 보상 시스템 결합",
+            "deliverable_and_check_ko": "목표 걸음 달성 시 보상 상자가 열리고 인벤토리에 아이템이 정상 반영되는지 검증."
+          },
+          {
+            "stage_ko": "4단계: 통계 그래프 및 배터리 최적화 안정화",
+            "deliverable_and_check_ko": "기존 걷기 통계 화면 연동 및 장기 백그라운드 구동 시 배터리 소모량 안정성 점검."
+          }
+        ],
+        "possible_extensions_ko": "추후 확장 기능으로는 다양한 던전 테마 추가, 펫 컴패니언 시스템, 주간 랭킹 경쟁 시스템, 친구와 함께 던전 보스를 공략하는 협동 걷기 모드 등이 있으며, MVP 단계에서는 배제합니다.",
+        "risks_and_open_decisions_ko": [
+          "일부 제조사의 강력한 배터리 절전 정책으로 인해 백그라운드 센서 서비스가 강제 종료될 수 있는 기술적 리스크가 존재하며, 사용자가 직접 배터리 최적화 예외 설정을 하도록 안내하는 가이드 UI 구현이 필요합니다.",
+          "게임화 요소가 너무 과도해지면 본래의 헬스케어 목적을 흐릴 수 있으므로, 걸음 수 측정의 정확성과 직관성이 게임 재미보다 우선하도록 밸런스를 조정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 '리얼타임 픽셀 RPG 걷기: 던전 워커'의 개념 검증 및 1인 개발을 위한 설계 초안으로, 실제 코드 작성, 플레이테스트 및 배터리 성능 최적화 수치가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-11-30T07:53:47+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2583,
+        "candidatesTokenCount": 2142,
+        "totalTokenCount": 8206,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2583
+          }
+        ],
+        "thoughtsTokenCount": 3481,
+        "serviceTier": "standard"
+      }
     }
   }
 }

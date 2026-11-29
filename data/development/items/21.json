@@ -30678,6 +30678,537 @@
         "thoughtsTokenCount": 3359,
         "serviceTier": "standard"
       }
+    },
+    "apple:1467058529": {
+      "app_key": "apple:1467058529",
+      "name": "MyShake Earthquake Alerts",
+      "developer": "University of California, Berkeley",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/myshake-earthquake-alerts/id1467058529",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1467058529",
+        "product_kind": "app",
+        "original_experience_ko": "지진 조기 경보 수신, 안전 수칙 확인, 글로벌 지진 지도 탐색, 커뮤니티 보고 및 스마트폰 센서 기반 시민 과학 지진 감지 네트워크 참여 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: UC 버클리 지진학 연구소 개발, USGS ShakeAlert 연동, 지진 조기 경보, 안전 가이드 제공, 무료 및 광고 없음.",
+          "AI 해석 한계: 상세 지진 감지 알고리즘, 서버 인프라 구성, 공공 API 연동 규격 등 기술적 세부 사항은 확인 불가함."
+        ],
+        "valuable_elements_ko": [
+          "스마트폰 센서를 활용한 분산형 크라우드 센싱(시민 과학) 모델의 독창성",
+          "재난 발생 시 실시간 경보와 행동 요령 안내를 결합한 공공 안전 유틸리티 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "시티 히트마크: 생활 위험 크라우드 센싱",
+            "core_idea_ko": "스마트폰 가속도 센서와 위치 정보를 활용해 도로 파손, 맨홀 이탈, 돌발 침수 등 일상 속 도시 미세 위험을 시민들이 자동으로 감지하고 공유하는 도시 안전 리포팅 앱입니다.",
+            "what_to_keep_ko": "스마트폰 센서를 백그라운드로 활용하는 크라우드 센싱 아키텍처와 커뮤니티 기반 위험 지도 시각화 방식을 계승합니다.",
+            "what_to_change_ko": "발생 빈도가 낮은 대형 지진 대신 일상적인 도시 미세 위험(도로 충격 등)으로 대상을 전환하여 사용 빈도와 실용성을 대폭 높입니다.",
+            "mobile_use_or_play_ko": "사용자가 차량이나 자전거로 이동 중 큰 충격이나 진동이 감지되면 앱이 백그라운드에서 자동 로깅하고, 사용자가 간편하게 현장 사진과 카테고리를 선택해 지도에 신고하는 흐름입니다.",
+            "key_features_ko": [
+              "백그라운드 센서 기반 충격/진동 자동 감지",
+              "GIS 기반 생활 위험 히트맵 및 상태 표시",
+              "지자체 민원 연계를 위한 신고 데이터 패키징"
+            ],
+            "solo_mvp_and_effort_ko": "클라이언트 센서 수집 로직과 Firebase 백엔드를 활용한 1인 개발이 가능하며, 센서 오인식 필터링 구현이 핵심 난이도입니다.",
+            "strengths_limits_ko": "일상적 활용도가 높지만 과속방지턱 등으로 인한 센서 오탐지 필터링과 사용자 참여 동기 부여 방안이 과제입니다."
+          },
+          {
+            "title_ko": "홈 퀘이크 가드: 실내 내진 및 가구 고정 플래너",
+            "core_idea_ko": "원본의 지진 안전 수칙 안내 기능을 확장하여, 사용자가 주거 공간의 위험 요소를 진단하고 가구 낙하 방지 및 비상 용품 준비 상태를 관리하는 홈 세이프티 앱입니다.",
+            "what_to_keep_ko": "지진 및 재난 대비 교육 콘텐츠와 가상 대응 플랜 수립의 유용성을 계승합니다.",
+            "what_to_change_ko": "광역 경보 수신에서 개인 주거 공간 내부의 구조적 안전 진단과 물리적 대비 실행 관리로 초점을 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 방별로 가구와 물품을 체크리스트에 따라 점검하고, 고정 작업 완료 후 사진 인증 및 비상용품 유통기한을 관리하는 흐름입니다.",
+            "key_features_ko": [
+              "실내 가구 및 위험 요소 체크리스트 가이드",
+              "비상용품 유통기한 및 소모품 알림 관리",
+              "가족 간 비상 연락망 및 대피 장소 공유 보드"
+            ],
+            "solo_mvp_and_effort_ko": "외부 센서 연동 없이 로컬 데이터베이스와 UI 중심으로 구현할 수 있어 1인 개발 부담이 낮습니다.",
+            "strengths_limits_ko": "개인화된 실용성이 뛰어나나 원작의 핵심인 센서 네트워크 및 실시간 경보의 특성이 희석됩니다."
+          },
+          {
+            "title_ko": "커뮤니티 세이프티 네트워크: 소규모 지역 재난 대응 훈련",
+            "core_idea_ko": "대규모 지진 경보 수신에 그치지 않고, 학교·아파트 단지 등 소규모 커뮤니티 단위로 비상 연락망을 가동하고 모의 훈련을 수행하는 로컬 세이프티 플랫폼입니다.",
+            "what_to_keep_ko": "재난 발생 시 알림 수신 및 커뮤니티 내 상황 보고 및 공유 흐름을 계승합니다.",
+            "what_to_change_ko": "글로벌 단위의 수동적 정보 수신에서 하이퍼로컬(아파트, 학교) 단위의 능동적 모의 훈련과 비상 체크인 기능으로 개선합니다.",
+            "mobile_use_or_play_ko": "관리자가 모의 훈련 푸시를 발송하면 구성원들이 스마트폰에서 생존 신고(I'm OK) 버튼을 누르고 지정된 대피소로 이동해 체크인하는 흐름입니다.",
+            "key_features_ko": [
+              "하이퍼로컬 푸시 알림 및 비상 체크인 대시보드",
+              "모의 훈련 스케줄 생성 및 참여율 리포트",
+              "오프라인 상황 대비 간이 P2P 메시징 실험 기능"
+            ],
+            "solo_mvp_and_effort_ko": "푸시 알림 서버와 웹 대시보드 연동이 필요하며, 실시간 동시 접속 처리와 단체 가입 유도 마케팅이 난제입니다.",
+            "strengths_limits_ko": "조직 단위의 명확한 수요가 있으나 B2B 또는 단체 온보딩 과정이 필수적이라는 진입 장벽이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(도시 위험 센싱)은 원작의 크라우드 센싱과 시민 과학 요소를 일상 영역으로 확장해 활용도를 높이고, 2안(실내 내진 가이드)은 개인 주거 안전에 집중해 구현 난이도를 낮췄으며, 3안(소지역 재난 훈련)은 커뮤니티 협업과 모의 훈련에 집중했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안은 원작의 핵심 기술적 정체성인 '스마트폰 센서를 활용한 크라우드 센싱'을 가장 충실히 계승하면서도, 발생 빈도가 낮은 지진의 한계를 극복해 일상적인 유용性和 참여 동기를 확보할 수 있는 가장 균형 잡힌 기획입니다.",
+        "next_questions_ko": [
+          "백그라운드 센서 수집 시 배터리 소모를 최소화할 수 있는 최적화 방안은 무엇인가?",
+          "방지턱이나 일상적 진동과 실제 위험 진동을 구분하는 온디바이스 필터링 알고리즘의 구현 가능성은 어느 정도인가?",
+          "사용자가 자발적으로 데이터를 제공하도록 유도할 수 있는 리워드 또는 공익적 동기 부여 설계는 어떻게 구성할 것인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:29:22+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1634,
+        "candidatesTokenCount": 1648,
+        "totalTokenCount": 7869,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1634
+          }
+        ],
+        "thoughtsTokenCount": 4587,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1467058529",
+        "product_kind": "app",
+        "selected_concept_title_ko": "시티 히트마크: 생활 위험 크라우드 센싱",
+        "project_goal_and_audience_ko": "자전거나 자동차로 출퇴근 및 이동이 잦은 도시 거주자들을 위한 생활 안전 리포팅 앱입니다. 사용자는 일상 이동 중 도로 파손이나 맨홀 이탈 등 숨은 위험을 자동으로 감지하거나 손쉽게 제보함으로써 안전한 도시 환경 조성에 기여하고, 주변의 위험 정보를 실시간으로 확인하여 안전사고를 예방할 수 있는 실용적 효용을 얻습니다.",
+        "source_relation_and_difference_ko": "원본의 스마트폰 가속도 센서를 백그라운드에서 활용하는 분산형 크라우드 센싱 아키텍처와 커뮤니티 기반 위험 지도 시각화 방식을 그대로 계승했습니다. 반면, 발생 빈도가 극히 낮은 대형 지진 감지 대신 일상에서 빈번히 발생하는 도로 충격 및 미세 위험으로 대상을 전환하여 사용 빈도를 대폭 높이고 지자체 민원 연계 기능으로 실용성을 확장했습니다.",
+        "core_user_experience_ko": "사용자가 앱을 켜고 이동 모드를 활성화한 뒤 자전거 주행이나 차량 운전을 시작하면, 앱이 백그라운드에서 가속도 센서와 GPS 좌표를 지속 모니터링합니다. 임계값을 초과하는 강한 충격이나 진동이 감지되면 시스템은 스마트폰 화면에 잠시 위험 감지 및 현장 제보 팝업 알림을 띄웁니다. 사용자가 이를 터치하여 진입한 화면에서 간편하게 사진 촬영과 위험 유형을 선택해 제출하면, 익명화된 데이터가 서버로 전송되어 지도 히트맵에 실시간 반영되고 주변 사용자들에게 공유됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "백그라운드 센서 충격 자동 감지",
+            "user_action_and_behavior_ko": "가속도 센서 z축 값과 주파수를 분석해 과속방지턱 등과 구분된 비정상 충격을 감지하고 사용자에게 제보 알림을 생성합니다.",
+            "practical_implementation_ko": "Android Foreground Service와 SensorManager를 연동하여 절전 모드에서도 안정적으로 센서 데이터를 수집하고 임계값 필터링 알고리즘을 적용합니다."
+          },
+          {
+            "feature_ko": "GIS 기반 생활 위험 히트맵 및 상세 조회",
+            "user_action_and_behavior_ko": "사용자가 지도 화면에서 실시간 도시 위험 마커와 히트맵 밀도를 확인하고 특정 위치의 위험 상세 정보 및 사진을 열람합니다.",
+            "practical_implementation_ko": "Mapbox 또는 Google Maps SDK를 활용하고 마커 클러스터링을 적용해 대량의 제보 데이터를 부드럽게 렌더링합니다."
+          },
+          {
+            "feature_ko": "민원 패키징 및 간편 신고",
+            "user_action_and_behavior_ko": "사용자가 포착된 위험에 대해 카테고리와 현장 사진을 첨부해 제출하면 지자체 접수 양식에 맞춘 데이터 패키지가 생성됩니다.",
+            "practical_implementation_ko": "Firebase Firestore를 활용한 실시간 데이터 동기화 및 이미지 압축 후 Storage 업로드 처리를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 지도 화면",
+            "contents_and_actions_ko": "현재 위치 중심의 생활 위험 히트맵 표시, 센싱 모드 시작/중지 토글 버튼, 마커 터치 시 요약 카드 팝업."
+          },
+          {
+            "screen_ko": "제보 작성 화면",
+            "contents_and_actions_ko": "센서 충격 감지 시 팝업되는 카드, 현장 사진 첨부 버튼, 위험 카테고리 선택 및 제출 버튼."
+          },
+          {
+            "screen_ko": "나의 제보 및 기여도 화면",
+            "contents_and_actions_ko": "내가 등록한 위험 제보 목록, 처리 상태 확인 및 참여 통계 표시."
+          }
+        ],
+        "implementation_approach_ko": "센서 제어와 백그라운드 서비스 안정성을 확보하기 위해 OS 레벨의 API 접근이 용이한 Android Native (Kotlin) 기반으로 개발합니다. 백엔드는 빠른 프로토타이핑과 실시간 데이터 동기화를 위해 Firebase (Authentication, Firestore, Cloud Storage)를 채택합니다. 대안으로는 Node.js + PostgreSQL 기반 자체 서버 구축이 있으나 MVP 단계에서는 개발 속도를 위해 Firebase가 유리합니다.",
+        "data_and_storage_ko": [
+          "RiskReport 객체: id, userId, latitude, longitude, category, photoUrl, impactValue, timestamp, status. Firestore에 저장하며 클라이언트가 센서 충격 감지 시 생성하여 업로드.",
+          "SensorLog 객체(로컬 임시): timestamp, accX, accY, accZ, speed. 과속방지턱 오탐지 필터링을 위해 로컬 Room DB에 최근 1분간 데이터를 원형 큐 형태로 임시 보관 후 폐기.",
+          "UserStats 객체: userId, reportCount, trustScore. 사용자 기여도 및 프로필 관리를 위해 Firestore에 저장하며 앱 구동 시 로컬 캐시와 동기화."
+        ],
+        "mvp_scope_ko": "백그라운드 가속도 센서 기반 충격 감지 및 수동 제보 기능, Firebase 기반 실시간 지도 마커 표시, 기본 카테고리 선택 기능만 포함합니다. 지자체 자동 민원 연계 API나 복잡한 사용자 등급 시스템은 MVP에서 제외하여 핵심 크라우드 센싱 루프의 작동 여부를 최우선으로 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 센서 수집 및 백그라운드 서비스 구현",
+            "deliverable_and_check_ko": "Android Foreground Service를 통해 가속도 및 GPS 데이터를 백그라운드에서 수집하고 콘솔에 로그로 출력하는 프로토타입 확인."
+          },
+          {
+            "stage_ko": "2단계: 오탐지 필터링 및 충격 감지 로직 적용",
+            "deliverable_and_check_ko": "단순 과속방지턱과 돌발 충격을 구분하는 임계값 로직 적용 및 로컬 알림 발생 테스트 확인."
+          },
+          {
+            "stage_ko": "3단계: 지도 연동 및 Firebase 백엔드 연동",
+            "deliverable_and_check_ko": "지도 SDK 연동 및 충격 감지 시 제보 데이터가 Firestore에 저장되어 지도 마커로 렌더링되는지 흐름 확인."
+          }
+        ],
+        "possible_extensions_ko": "지자체 오픈 API 연동을 통한 자동 민원 접수 기능, 사용자 간 좋아요 및 신뢰도 평가 시스템, 자전거 전용 내비게이션 연동 기능.",
+        "risks_and_open_decisions_ko": [
+          "스마트폰 거치 위치(주머니, 자전거 핸들, 차량 대시보드)에 따른 가속도 센서 값 편차 문제로 인한 오탐지 위험 확인 필요.",
+          "배터리 최적화 모드에서 백그라운드 센서 수집이 강제 중단되는 안드로이드 OS 정책 대응 방안 미확정.",
+          "사용자 참여 동기를 높이기 위한 인센티브 설계는 후속 과제로 결정."
+        ],
+        "draft_status_ko": "본 문서는 실제 모바일 기기에서의 장기 실도로 테스트 및 배터리 소모량 측정이 완료되지 않은 1인 개발용 설계 초안입니다."
+      },
+      "plan_at": "2026-11-30T07:29:39+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2229,
+        "candidatesTokenCount": 1830,
+        "totalTokenCount": 7164,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2229
+          }
+        ],
+        "thoughtsTokenCount": 3105,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:69b9c0d637dad691d2db": {
+      "app_key": "itch:69b9c0d637dad691d2db",
+      "name": "Boots Quest DX [100% Off] [$0.00] [Adventure] [Windows] [macOS]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://discountrealms.itch.io/boots-quest-dx",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:69b9c0d637dad691d2db",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 설명에 근거할 때, 이 게임은 세상에서 가장 좋은 부츠를 찾는다는 독특하고 엉뚱한 동기를 가진 퍼즐 어드벤처 게임이다. AI 해석상 맵 이동, 아이템 인벤토리, 퍼즐 트리거 등의 시스템이 포함되어 있을 것으로 추정되나, 구체적인 퍼즐 방식이나 서사 구조는 스토어 텍스트만으로 확정할 수 없다. 사소하지만 독특한 수집 목표와 공간 탐색이 결합된 경험이 핵심이다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: Windows 및 macOS 플랫폼을 지원하는 'Boots Quest DX'라는 퍼즐 카테고리의 게임이며, 세상에서 가장 좋은 부츠를 찾는 독특한 모험을 다룬다고 명시되어 있다.",
+          "한계점: 구체적인 퍼즐의 메커니즘, 맵의 규모, 플레이 타임, 전투 시스템 유무 등은 스토어 설명과 AI 추정일 뿐 실제 플레이를 통해 검증된 바 없다."
+        ],
+        "valuable_elements_ko": [
+          "'부츠'라는 일상적이고 사소한 아이템을 탐험의 궁극적 목표로 삼은 독특한 유머 코드와 세계관.",
+          "단순한 텍스트 진행을 넘어 공간을 이동하며 장애물과 퍼즐을 해결하는 어드벤처 구조.",
+          "새로운 아이템(부츠)을 획득할 때마다 기대되는 보상과 동기 부여 체계."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "부츠 마스터의 까다로운 발걸음",
+            "core_idea_ko": "다양한 지형과 날씨에 맞춰 신발의 특성(방수, 미끄럼 방지, 도약력 등)을 조합하고 퍼즐 격자를 돌파해 전설의 부츠를 찾아가는 모바일 로직 퍼즐 게임.",
+            "what_to_keep_ko": "'최고의 부츠를 찾는다'는 엉뚱한 탐험 동기와 다양한 부츠 아이템 수집 및 장착 요소를 계승.",
+            "what_to_change_ko": "복잡한 PC형 오픈 맵 탐색 대신, 모바일 세로 화면에 최적화된 스테이지형 타일 퍼즐과 장비 조합 메커니즘으로 압축 및 개선.",
+            "mobile_use_or_play_ko": "사용자는 스테이지 진입 전 지형 조건(얼음, 늪, 용암 등)을 확인하고 알맞은 부츠 파츠를 슬롯에 장착한 뒤, 화면을 스와이프해 캐릭터의 이동 경로를 그려 스테이지 클리어를 달성함.",
+            "key_features_ko": [
+              "지형별 부츠 능력 상성 시스템",
+              "원터치 스와이프 경로 지정 퍼즐",
+              "수집한 부츠를 진열하는 컬렉션 룸"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반 퍼즐 엔진으로 구현하여 1인 개발 가능. 타일맵과 부츠 데이터 테이블 설계가 핵심이며, 리소스 부담을 줄이기 위해 도트 그래픽 활용.",
+            "strengths_limits_ko": "모바일 한 손 조작에 최적화되었으나, 후반부로 갈수록 퍼즐 패턴이 단조로워질 위험이 있어 기믹 확장 설계가 필요함."
+          },
+          {
+            "title_ko": "백만 가지 부츠의 미궁",
+            "core_idea_ko": "매번 무작위로 생성되는 미궁을 탐험하며 기괴하고 강력한 효과를 가진 부츠를 파밍하고 조합해 최하층의 '궁극의 부츠'를 찾는 모바일 로그라이크.",
+            "what_to_keep_ko": "미지의 세계관 속에서 부츠를 수집하며 나아가는 모험의 재미와 호기심 유발 요소 계승.",
+            "what_to_change_ko": "고정된 퍼즐/스토리 라인 대신 로그라이크 파밍과 무작위 인카운터 요소를 결합해 리플레이성을 극대화.",
+            "mobile_use_or_play_ko": "화면 하단의 가상 패드나 탭 이동으로 던전을 탐험하다 적이나 기믹을 만나면 부츠의 특수 스킬(예: 제트 부츠의 돌진, 스프링 부츠의 도약)을 터치하여 돌파함.",
+            "key_features_ko": [
+              "무작위 부츠 능력치 조합 및 세트 효과",
+              "턴제/실시간 하이브리드 던전 탐험",
+              "부츠 상점 및 강화 대장간 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "싱글톤 구조의 던전 제너레이터와 아이템 데이터베이스 구축이 필요함. 미니멀 픽셀 아트를 사용하여 1인 개발 공수를 최소화.",
+            "strengths_limits_ko": "높은 리플레이성과 수집 재미를 제공하지만, 밸런스 조정과 다양한 부츠 고유 아이디어 고갈 위험이 있음."
+          },
+          {
+            "title_ko": "전설의 구두쇠 탐험대",
+            "core_idea_ko": "플레이어가 직접 조작하는 대신 '부츠 탐험대'를 고용하여 미지의 세계로 파견하고, 다양한 기상천외한 부츠들을 수집·전시하며 박물관을 키워나가는 방치형 타이쿤 게임.",
+            "what_to_keep_ko": "세상의 온갖 진기한 부츠를 모은다는 독특하고 유머러스한 테마와 수집 욕구 계승.",
+            "what_to_change_ko": "직접 퍼즐을 풀거나 이동하는 어드벤처 방식을 탈피해, 방치형 보상과 컬렉션 수집 및 도감 완성 중심의 가벼운 플레이로 변경.",
+            "mobile_use_or_play_ko": "탐험대를 세계 각지로 파견하면 일정 시간 뒤 탐험대가 돌아와 새로운 부츠를 획득해 오고, 이를 박물관에 진열해 입장료 수익을 얻어 탐험대를 업그레이드함.",
+            "key_features_ko": [
+              "자동 탐험 및 부츠 수집 루프",
+              "부츠 도감 및 박물관 커스텀 전시",
+              "탐험대원별 특화 능력 육성"
+            ],
+            "solo_mvp_and_effort_ko": "타이머 로직, 데이터 저장/로드, UI 중심의 개발로 1인 개발 난이도가 가장 낮음. 스프라이트 애니메이션 최소화 가능.",
+            "strengths_limits_ko": "직관적이고 개발 부담이 적으나, 코어 게임플레이의 깊이가 얕아 장기 체류 유도를 위한 콘텐츠 확장 과제가 남음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(로직 퍼즐)는 원작의 '퍼즐-어드벤처' 결합 정체성을 가장 잘 살리면서 모바일 스와이프 조작에 맞췄고, 두 번째 아이디어(로그라이크)는 탐험과 수집의 폭을 넓혔으나 제작 공수가 크며, 세 번째 아이디어(방치형 타이쿤)는 개발 부담이 낮지만 원작의 직접적인 탐험 경험과는 거리가 멀다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'부츠 마스터의 까다로운 발걸음'은 원작의 퍼즐 어드벤처 본질을 계승하면서 모바일 플랫폼에 최적화된 한 손 조작(스와이프 경로 지정)과 지형 퍼즐을 제공한다. 1인 개발 환경에서 타일맵과 데이터 테이블 중심으로 MVP를 구성하기 가장 현실적이며, 부츠 수집이라는 독특한 테마를 명확히 부각할 수 있다.",
+        "next_questions_ko": [
+          "지형별 부츠 능력 상성이 퍼즐의 깊이를 충분히 확보할 수 있는가?",
+          "모바일 세로 화면에서 한 손 조작 시 시인성과 터치 피드백이 직관적으로 전달되는가?",
+          "초기 스테이지 이후 반복을 방지할 새로운 퍼즐 기믹(예: 장애물 조합)의 확장성이 충분한가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:49:52+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1181,
+        "candidatesTokenCount": 2004,
+        "totalTokenCount": 5967,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1181
+          }
+        ],
+        "thoughtsTokenCount": 2782,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:69b9c0d637dad691d2db",
+        "product_kind": "game",
+        "selected_concept_title_ko": "부츠 마스터의 까다로운 발걸음",
+        "project_goal_and_audience_ko": "출퇴근길이나 짧은 휴식 시간에 가볍게 즐기면서도 전략적인 머리싸움을 즐기는 모바일 퍼즐 게이머를 타겟으로 합니다. 원작의 유머러스한 탐험 동기를 계승하여, 유저가 다양한 지형 조건에 맞는 부츠를 조합하고 슬롯에 장착한 뒤, 터치 스와이프를 통해 캐릭터의 이동 경로를 그려 스테이지를 돌파하는 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '세상에서 가장 좋은 부츠를 찾아 떠나는 엉뚱한 탐험'이라는 세계관과 아이템 수집의 즐거움은 그대로 유지합니다. 반면, PC 환경의 복잡한 오픈 맵 탐색 대신 모바일 세로 화면에 최적화된 스테이지형 타일 퍼즐과 장비 조합 메커니즘으로 압축하여 접근성을 높이고 플레이 호흡을 최적화했습니다.",
+        "core_user_experience_ko": "유저는 스테이지 진입 전 미끄러운 얼음, 끈적한 늪, 뜨거운 용암 등 지형 정보를 확인합니다. 이에 대응하는 방수, 미끄럼 방지, 도약력 등의 특성을 가진 부츠 파츠를 슬롯에 장착합니다. 게임이 시작되면 격자(Grid) 위에서 손가락으로 화면을 스와이프해 캐릭터의 이동 경로 선을 미리 그리고, 실행 버튼을 누르면 캐릭터가 경로를 따라 이동하며 지형 장애물을 극복하고 목표 지점에 도달하게 됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "지형별 부츠 능력 상성 시스템",
+            "user_action_and_behavior_ko": "유저는 지형(얼음/늪/용암)의 속성을 분석해 상성에 맞는 부츠(미끄럼방지/방수/내열화)를 선택·장착합니다. 잘못된 장비를 착용하면 이동 불가나 페널티가 발생하며, 올바른 조합 시 보너스 효과가 활성화됩니다.",
+            "practical_implementation_ko": "지형 타입 Enum과 부츠 능력치 데이터 객체를 매핑하는 데이터 테이블을 구축하고, 캐릭터 이동 처리 시 현재 격자의 지형 ID와 장착된 부츠의 상성 값을 비교하는 판정 로직을 작성합니다."
+          },
+          {
+            "feature_ko": "원터치 스와이프 경로 지정 퍼즐",
+            "user_action_and_behavior_ko": "모바일 화면에서 손가락을 드래그하여 캐릭터의 이동 궤적을 그리며, 제한된 이동 칸 수 내에서 목적지까지 도달하는 최적의 경로를 설계합니다.",
+            "practical_implementation_ko": "타일맵 좌표계 위에서 터치 이벤트를 감지하여 입력된 궤적을 배열로 저장하고, 유효한 타일 좌표인지 검증한 뒤 코루틴을 통해 순차 이동시키는 제어기를 구현합니다."
+          },
+          {
+            "feature_ko": "부츠 컬렉션 룸",
+            "user_action_and_behavior_ko": "스테이지 클리어 보상으로 획득한 전설의 부츠들을 진열대에 전시하고, 부츠에 얽힌 코믹한 플레이버 텍스트와 설정을 감상하며 수집욕을 충족합니다.",
+            "practical_implementation_ko": "해금 여부와 수집 개수를 관리하는 로컬 저장소 시스템을 연동하고, 그리드 뷰 UI를 통해 보유한 부츠 아이콘과 상세 설명을 표시합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스테이지 맵 및 컬렉션 룸",
+            "contents_and_actions_ko": "월드맵 형태의 스테이지 선택 버튼과 컬렉션 룸 진입 메뉴를 제공합니다. 스테이지를 선택하면 준비 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "스테이지 준비 및 장비 장착 화면",
+            "contents_and_actions_ko": "해당 스테이지의 지형 정보와 미션 조건을 미리 확인하고, 보유한 부츠 중에서 최적의 조합을 선택해 장착 슬롯에 배치한 뒤 출발 버튼으로 퍼즐 화면에 진입합니다."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "캐릭터와 타일 격자, 남은 이동 횟수, 목표 지점이 표시됩니다. 화면 스와이프로 경로를 지정하고 실행 버튼을 눌러 결과를 확인합니다."
+          },
+          {
+            "screen_ko": "클리어 및 보상 결산 화면",
+            "contents_and_actions_ko": "스테이지 클리어 시 별점, 획득한 골드, 새로운 부츠 조각 해금 연출을 보여주며 메인 화면으로 복귀합니다."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 도트 그래픽과 그리드 기반 판정이 중심이므로 Unity 또는 Godot 엔진을 선택합니다. 복잡한 3차원 물리 연산 없이 배열과 좌표 매칭을 통한 순수 로직으로 처리하며, 모바일 세로 화면(9:16 비율) UI 레이아웃을 기본으로 설정합니다. 데이터는 경량 JSON 포맷으로 관리하여 1인 개발의 유지보수 효율성을 높입니다.",
+        "data_and_storage_ko": [
+          "StageData: stage_id, terrain_types(타일별 지형 배열), max_moves(최대 이동 제한), goal_position(목표 좌표)",
+          "BootItemData: boot_id, name, trait_type(방수/미끄럼방지 등), stat_value, description",
+          "PlayerSaveData: cleared_stages(클리어한 스테이지 목록), unlocked_boots(보유 부츠 ID 리스트), currency(재화)",
+          "데이터 저장 및 로드 시점: 스테이지 클리어 직후 및 앱 종료 시점에 로컬 JSON 파일 또는 PlayerPrefs에 단순 직렬화하여 저장합니다."
+        ],
+        "mvp_scope_ko": "총 15개의 기본 스테이지, 3가지 지형(일반, 얼음, 늪), 4종의 기본 부츠 파츠 및 장비 장착 시스템, 로컬 저장 기능을 포함한 프로토타입. 날씨 변동 시스템이나 무한 모드 등 부가 기능은 MVP 범위에서 제외하여 핵심 퍼즐 루프 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 그리드 이동 및 스와이프 입력 구현",
+            "deliverable_and_check_ko": "타일맵 생성 및 터치 드래그로 캐릭터 이동 경로를 그리는 프로토타입 제작. 입력한 경로대로 캐릭터가 타일을 정확히 이동하는지 시각적으로 확인."
+          },
+          {
+            "stage_ko": "2단계: 지형 상성 및 장비 장착 시스템 연동",
+            "deliverable_and_check_ko": "지형 데이터와 부츠 능력치를 연결하는 데이터 테이블 작성. 얼음 타일에서 미끄럼 방지 부츠 미장착 시 페널티가 정상 작동하는지 테스트."
+          },
+          {
+            "stage_ko": "3단계: 스테이지 UI 및 컬렉션 룸 구축",
+            "deliverable_and_check_ko": "스테이지 선택, 장비 장착 화면, 결과 팝업 UI 구현. 스테이지 클리어 시 새로운 부츠가 컬렉션 룸에 등록되는지 검증."
+          },
+          {
+            "stage_ko": "4단계: 밸런싱 및 폴리싱",
+            "deliverable_and_check_ko": "15개 스테이지의 난이도 곡선 조정, 사운드 효과 및 도트 애니메이션 추가 후 모바일 기기 빌드 테스트."
+          }
+        ],
+        "possible_extensions_ko": "비, 눈 등 실시간 날씨 변화 기믹 추가, 특정 부츠 조합으로만 해금되는 숨겨진 비밀 스테이지, 매일 다른 규칙으로 도전하는 일일 퍼즐 모드.",
+        "risks_and_open_decisions_ko": [
+          "지형 퍼즐의 난이도가 급격히 상승할 경우 유저 이탈이 발생할 수 있으므로, 스테이지 초반부 튜토리얼 단계를 세분화하는 보완책 검토 필요.",
+          "터치 스와이프 시 모바일 화면에서 손가락에 가려 경로가 잘 보이지 않는 시인성 문제를 해결하기 위해 궤적 가이드 라인을 선명하게 렌더링하는 UX 개선 방안 연구.",
+          "원작 스토어 정보가 간략하여 원작의 구체적인 퍼즐 규칙을 알 수 없으므로, 오직 기획 초안의 독창적인 타일 퍼즐 규칙을 기준으로 완성도를 검증해야 함."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-11-30T07:50:11+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 1856,
+        "candidatesTokenCount": 2171,
+        "totalTokenCount": 7466,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1856
+          }
+        ],
+        "thoughtsTokenCount": 3439,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:9ebcbea71c49f919a62d": {
+      "app_key": "itch:9ebcbea71c49f919a62d",
+      "name": "Flip the Sun [Free] [Puzzle] [Android]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://pixel-pineapple.itch.io/flip-the-sun",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:9ebcbea71c49f919a62d",
+        "product_kind": "game",
+        "original_experience_ko": "두 명의 영웅이 서로 동시 행동이 불가능한 상태에서 낮과 밤을 전환하며, 한 명을 석상으로 만들어 발판으로 활용하는 협력 퍼즐 게임 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에 따르면 낮과 밤을 뒤집는 태양 토글 메커니즘과 파트너를 석상으로 만들어 올라타는 규칙이 존재함.",
+          "퍼즐의 총 개수, 난이도 곡선, 플랫폼 최적화 세부 사항은 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "상호 배타적 생존 규칙(한쪽이 깨어나면 다른 쪽은 멈춤)은 단순한 플랫폼 게임에 깊은 전략성을 부여함.",
+          "캐릭터 자체가 지형지물(발판)로 변하는 독특한 아이디어는 공간 활용도를 높임."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "빛과 그림자 리레이",
+            "core_idea_ko": "전체 화면의 낮과 밤 전환 대신, 태양의 각도와 광원에 따라 생성되는 그림자 위치를 이용해 두 영웅의 상호작용 지점을 조절하는 퍼즐 게임.",
+            "what_to_keep_ko": "두 영웅이 동시 행동 불가능하며 한 명을 고정된 발판으로 활용하는 핵심 협력 규칙을 계승함.",
+            "what_to_change_ko": "단순한 이진 토글에서 벗어나 광원 각도 조절과 그림자 지형을 활용한 연속적 공간 퍼즐로 확장함.",
+            "mobile_use_or_play_ko": "화면을 드래그해 광원 각도를 조절하면 한 영웅이 석상으로 고정되고, 그림자 범위에 따라 이동 경로가 달라지며 터치로 조작을 마무리함.",
+            "key_features_ko": [
+              "광원 각도 조절 메커니즘",
+              "그림자 지형 판정 시스템",
+              "비동기 상태 전환 타이머"
+            ],
+            "solo_mvp_and_effort_ko": "2D 물리 엔진과 기본 광원 계산을 활용해 1인 개발 가능하며 10개 내외의 레벨로 MVP 구성.",
+            "strengths_limits_ko": "시각적 직관성이 높으나 광원 계산에 따른 성능 최적화와 물리 버그 검증이 과제임."
+          },
+          {
+            "title_ko": "타임랩스 에고",
+            "core_idea_ko": "한 영웅이 행동하는 동안 다른 영웅은 수면 상태로 기록되며, 깨어난 영웅이 과거 행동의 결과물인 석상 발판을 밟고 이동하는 시간차 협력 퍼즐.",
+            "what_to_keep_ko": "두 영웅이 동시에 깨어 있지 못하는 제약과 한쪽의 상태를 발판으로 쓰는 규칙을 유지함.",
+            "what_to_change_ko": "즉각적인 상태 토글이 아니라 시간 축을 활용한 행동 기록 및 재생 기반 퍼즐로 규칙을 재해석함.",
+            "mobile_use_or_play_ko": "첫 번째 캐릭터로 이동 경로를 녹화한 후 잠들게 하고, 두 번째 캐릭터로 전환해 녹화된 석상 발판을 디딤돌 삼아 목적지로 이동함.",
+            "key_features_ko": [
+              "행동 기록 및 재생 시스템",
+              "시간 축 상태 동기화",
+              "과거 파트너 오브젝트 충돌 판정"
+            ],
+            "solo_mvp_and_effort_ko": "입력 좌표 로깅 기반의 단순 재생 시스템으로 구현 가능하며 상태 충돌 예외 처리에 집중함.",
+            "strengths_limits_ko": "독창적이고 깊이 있는 퍼즐 경험을 제공하나 플레이어가 퍼즐 솔루션을 예측하기 어려울 수 있는 위험 존재."
+          },
+          {
+            "title_ko": "사계절 듀오 토글",
+            "core_idea_ko": "낮과 밤을 넘어 사계절의 순환에 따라 파트너의 상태가 돌, 얼음, 나무 등으로 변화하며 지형 상호작용이 달라지는 퍼즐.",
+            "what_to_keep_ko": "두 영웅의 상호 배타적 생명 주기를 이용한 협력 구조를 계승함.",
+            "what_to_change_ko": "이진 상태 변화를 다단계 상태인 사계절 환경 변화로 확장하여 퍼즐의 복잡도와 테마를 다양화함.",
+            "mobile_use_or_play_ko": "계절 스위치를 탭하여 순환시키고 봄에는 식물 발판, 겨울에는 얼어붙은 석상을 활용해 장애물을 돌파함.",
+            "key_features_ko": [
+              "사계절 상태 머신",
+              "환경 변화에 따른 물리 속성 변경",
+              "단계별 스테이지 진행 구조"
+            ],
+            "solo_mvp_and_effort_ko": "정해진 상태 표를 활용해 구현이 간단하며 아트 리소스 제작 부담이 다소 존재함.",
+            "strengths_limits_ko": "캐주얼하고 친숙한 테마이나 원본의 단순 명쾌함이 희석될 우려가 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 시각적 물리 조작의 재미를 강조하고, 두 번째 아이디어는 시간차 플레이를 통한 전략성을 극대화하며, 세 번째 아이디어는 테마 확장성을 중시합니다. 제작 난이도는 세 번째가 가장 낮으나 독창성 측면에서는 두 번째가 우수합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "타임랩스 에고는 원본의 교대 협력이라는 핵심 철학을 유지하면서도 시간이라는 축을 더해 퍼즐의 깊이를 대폭 확장합니다. 1인 개발 환경에서도 입력 로깅을 통해 구현할 수 있으며 모바일 터치 환경에 적합한 조작감을 제공합니다.",
+        "next_questions_ko": [
+          "행동 기록 재생 시 발생할 수 있는 물리 충돌 오류를 어떻게 최소화할 것인가?",
+          "모바일 화면에서 시간 축 조작 UI를 얼마나 직관적으로 배치할 것인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:57:33+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1183,
+        "candidatesTokenCount": 1533,
+        "totalTokenCount": 6470,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1183
+          }
+        ],
+        "thoughtsTokenCount": 3754,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:9ebcbea71c49f919a62d",
+        "product_kind": "game",
+        "selected_concept_title_ko": "타임랩스 에고",
+        "project_goal_and_audience_ko": "모바일 퍼즐 플랫폼 게임을 선호하는 유저를 대상으로 하며, 두 영웅의 시간차 협력이라는 독특한 메커니즘을 통해 공간 지각 능력과 단계별 계획 수립의 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "유지한 점: 두 영웅이 동시에 깨어 있지 못하며 한쪽의 상태를 발판으로 쓰는 상호 배타적 협력 구조. 개선된 점: 즉각적인 토글 방식 대신 플레이어의 행동을 기록하고 재생하는 시간축 개념을 도입하여 퍼즐의 복잡도와 깊이를 확장함.",
+        "core_user_experience_ko": "유저는 첫 번째 영웅을 조작해 이동 경로를 만들고 녹화한 뒤 수면 상태로 전환합니다. 이후 두 번째 영웅으로 전환하여 과거 영웅이 남긴 석상 발판을 디딤돌 삼아 장애물을 넘고 목적지에 도달합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "행동 기록 및 재생 시스템",
+            "user_action_and_behavior_ko": "유저가 가상 조이스틱과 버튼으로 이동 및 점프를 입력하면 시스템이 틱 단위로 위치와 상태를 배열에 저장하고, 영웅 전환 시 해당 데이터를 재생하여 석상 오브젝트로 고정합니다.",
+            "practical_implementation_ko": "구조체를 담는 리스트를 활용해 매 프레임 입력 데이터를 기록하고 재생 시 인덱스를 순회하며 오브젝트를 생성 및 렌더링합니다."
+          },
+          {
+            "feature_ko": "시간 축 상태 동기화 및 충돌 판정",
+            "user_action_and_behavior_ko": "현재 조작 중인 영웅과 과거에 생성된 석상 발판 간의 물리적 충돌을 처리하여 발판 위를 밟고 이동할 수 있도록 합니다.",
+            "practical_implementation_ko": "2D 물리 엔진의 강체 및 콜라이더를 사용하되 과거 재생 오브젝트는 키네마틱 상태로 설정하여 충돌 안정성을 확보합니다."
+          },
+          {
+            "feature_ko": "스테이지 진입 및 클리어 판정",
+            "user_action_and_behavior_ko": "제한된 행동 범위 내에서 두 영웅의 협력을 통해 목표 지점에 도달하면 스테이지 클리어 메시지가 출력되고 다음 레벨이 해제됩니다.",
+            "practical_implementation_ko": "스테이지별 목표 좌표 트리거 영역을 설정하고 현재 활성 영웅이 진입 시 클리어 조건을 검증합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "플레이 가능한 스테이지 목록 표시, 스테이지 터치 시 게임 플레이 화면 진입."
+          },
+          {
+            "screen_ko": "게임 플레이 화면",
+            "contents_and_actions_ko": "좌측 가상 조이스틱/점프 버튼, 우측 영웅 전환 및 기록 재생 버튼, 상단 제한 시간/상태 표시 UI, 중앙 2D 플랫폼 지형."
+          },
+          {
+            "screen_ko": "결과 및 클리어 팝업",
+            "contents_and_actions_ko": "클리어 또는 실패 시 뜨는 팝업으로 재시도 및 다음 스테이지 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Unity 2D 엔진을 활용하여 모바일 플랫폼에 최적화된 터치 인터페이스와 2D 물리 연산을 구현합니다. 가벼운 데이터 구조를 통해 입력 로그를 메모리에 배열 형태로 저장하여 성능 저하를 방지합니다. 대안으로는 순수 커스텀 2D 그리드 엔진을 고려할 수 있으나 충돌 처리의 편의성을 위해 Unity를 선택합니다.",
+        "data_and_storage_ko": [
+          "StageData: 스테이지 ID, 지형 타일 맵 정보, 목표 지점 좌표. JSON 파일로 로컬 저장.",
+          "PlayerActionLog: 프레임 번호, X/Y 좌표, 행동 상태를 담는 구조체 리스트. 메모리에 저장 후 스테이지 재시작 시 초기화.",
+          "SaveData: 클리어한 스테이지 목록 및 해제된 레벨 정보를 로컬 JSON 파일로 저장."
+        ],
+        "mvp_scope_ko": "행동 기록 및 재생, 기본 이동 및 발판 충돌 판정, 5개의 기초 스테이지로 구성된 프로토타입. 사운드, 화려한 파티클 효과, 복잡한 기믹은 제외하여 핵심 시간차 협력 루프의 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 이동 및 물리 환경 구축",
+            "deliverable_and_check_ko": "프로젝트 생성, 2D 캐릭터 이동 및 점프 구현. 터치 패드 입력 정상 작동 여부 코드 단위 확인."
+          },
+          {
+            "stage_ko": "2단계: 입력 로깅 및 재생 시스템 구현",
+            "deliverable_and_check_ko": "플레이어의 이동 경로를 배열에 기록하고 영웅 전환 시 석상 오브젝트로 배치되는지 시각적 확인."
+          },
+          {
+            "stage_ko": "3단계: 충돌 판정 및 스테이지 클리어 루프",
+            "deliverable_and_check_ko": "석상 발판 위를 두 번째 영웅이 밟고 올라갈 수 있는지 물리 충돌 검증 및 골인 지점 도달 시 클리어 팝업 연동."
+          }
+        ],
+        "possible_extensions_ko": "시간 되돌리기 횟수 제한, 다양한 특성을 가진 제3의 영웅 추가, 움직이는 장애물 및 스위치 기믹 도입.",
+        "risks_and_open_decisions_ko": [
+          "기술 위험: 입력 로깅 데이터가 길어질 경우의 메모리 누수 가능성 및 프레임 드랍 위험.",
+          "기획 위험: 플레이어가 시간차 퍼즐의 솔루션을 직관적으로 예측하기 어려워 피로도가 높아질 수 있음.",
+          "미확정 규칙: 레벨 난이도 곡선과 최대 기록 가능 시간 제한에 대한 구체적 수치는 플레이테스트를 통해 결정 예정."
+        ],
+        "draft_status_ko": "본 문서는 타임랩스 에고의 개념을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현 및 플레이테스트를 통한 성능 검증은 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-11-30T07:57:47+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 1703,
+        "candidatesTokenCount": 1586,
+        "totalTokenCount": 5641,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1703
+          }
+        ],
+        "thoughtsTokenCount": 2352,
+        "serviceTier": "standard"
+      }
     }
   }
 }

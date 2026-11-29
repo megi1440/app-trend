@@ -16013,6 +16013,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "apple:1492451796": {
+      "app_key": "apple:1492451796",
+      "name": "Woodturning 3D",
+      "developer": "Voodoo",
+      "source": "apple",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://apps.apple.com/us/app/woodturning-3d/id1492451796?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:20:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The best woodturning simulator. Complete customer orders. Turn a piece of wood into the given shape. Cut (carve), polish, paint and add a stencil to your work. Earn money and improve your lathe room.",
+      "analysis": {
+        "app_key": "apple:1492451796",
+        "summary_ko": "Woodturning 3D는 목재를 깎아 원하는 모양을 만드는 목공 시뮬레이터 게임입니다. 고객의 주문에 맞춰 나무를 깎고, 광택을 내고, 색을 칠하며 스텐실을 추가할 수 있습니다. 작업을 통해 수익을 얻고 작업실을 개선하는 과정을 즐길 수 있습니다.",
+        "features_ko": [
+          "선반(Lathe)을 사용하여 나무를 깎는 시뮬레이션 기능을 제공합니다.",
+          "고객의 주문에 따라 특정 모양을 완성하는 미션을 수행합니다.",
+          "깎기, 광택 내기, 페인트 칠하기, 스텐실 추가 등 다양한 공정을 지원합니다.",
+          "작업을 통해 얻은 수익으로 작업실을 업그레이드할 수 있습니다."
+        ],
+        "noteworthy_ko": "실제 목공의 공정을 게임화하여 시각적 만족감을 주는 것이 특징입니다. 3D 메쉬를 실시간으로 변형하는 기술이 게임의 핵심 재미 요소로 작용합니다.",
+        "development_ko": "실시간 3D 메쉬 변형(Deformation) 기술 구현이 핵심이며, 물리적 상호작용과 텍스처 매핑이 중요합니다. 콘텐츠 제작 측면에서는 다양한 목재 모양과 도구의 반응을 구현하는 데 많은 노력이 필요합니다.",
+        "idea_ko": "목공뿐만 아니라 도자기 빚기, 유리 공예 등 다양한 공예를 하나의 작업실에서 수행하는 '공예 시뮬레이터'가 적합합니다.",
+        "highlights_ko": [
+          "목재를 깎아 나가는 과정이 직관적인 3D 그래픽으로 구현되었습니다.",
+          "고객 주문 시스템을 통해 게임의 목표를 명확히 제시합니다."
+        ],
+        "systems_ko": [
+          "실시간 3D 메쉬 변형 시스템",
+          "도구와 재료 간의 상호작용 물리 시스템",
+          "텍스처 및 스텐실 적용 시스템",
+          "경제 및 업그레이드 시스템",
+          "미션 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 3D 메쉬 변형은 고도의 수학적 지식과 그래픽 프로그래밍 능력을 요구하며, 1인 개발로 구현하기에 기술적 장벽이 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 3D 실린더 메쉬 생성",
+            "마우스/터치 입력에 따른 메쉬 깎기 로직",
+            "기본적인 텍스처 적용"
+          ],
+          "defer": [
+            "고급 광택 및 페인트 효과",
+            "다양한 스텐실 도구",
+            "복잡한 업그레이드 시스템"
+          ],
+          "risks": [
+            "메쉬 변형 시 발생하는 폴리곤 깨짐 현상",
+            "성능 최적화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "디지털 도자기 공방",
+            "concept": "점토를 빚어 도자기를 만들고 가마에 구워 판매하는 시뮬레이션입니다.",
+            "first_step": "회전하는 원통형 메쉬의 형태를 변형하는 로직 구현."
+          },
+          {
+            "title": "조각가 시뮬레이터",
+            "concept": "거대한 돌덩이를 깎아 조각상을 만드는 게임으로, 도구별로 깎이는 깊이가 다릅니다.",
+            "first_step": "도구의 접촉 면적에 따른 메쉬 삭제 로직 구현."
+          }
+        ],
+        "recommendation_ko": "3D 그래픽 프로그래밍과 메쉬 변형 기술을 깊이 있게 공부하고 싶은 개발자에게 추천합니다. 기술적 난이도가 높으므로 작은 단위의 프로토타입부터 시작하는 것이 좋습니다.",
+        "source_limitations_ko": "소개문은 게임의 공정 위주로 설명하며, 사용된 3D 엔진이나 메쉬 변형 알고리즘에 대한 기술적 정보는 없습니다.",
+        "name": "Woodturning 3D",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/woodturning-3d/id1492451796?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "apple:6836270551": {
+      "app_key": "apple:6836270551",
+      "name": "Monkey: Love New Friends",
+      "developer": "VERITY PRITCHARD",
+      "source": "apple",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/us/app/monkey-love-new-friends/id6836270551?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:21:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Keep every monkey meet-up organised, private and meaningful. Monkey: Love New Friends is a personal diary for owners who want to plan social visits, record behaviour, and save photos and memories in one calm, easy-to-use app. Whether you are keeping track of a planned introduction, noting how your pet behaved before and after a visit, or storing favourite moments with friends and family, this app helps you stay on top of everything without public feeds, ratings or pressure. Key features - Plan meetings with friends and family - save the person, date, place and prep notes in one place - Track each visit - record planned, completed and cancelled meetings with clear status labels - Log behaviour observations - note when your pet approached, moved away, hid, showed interest and more using your own custom notes - Build a private people list - store profiles, relationships, restrictions and visit history for each person - Keep a private gallery - upload photos and videos from your device or camera, organise by people or meetings, and mark favourites - Save pet profile details - add name, species, birthday or estimated age, special traits and reminders from a specialist - Stay organised with reminders - get prompts for upcoming meetings and return to important notes quickly - Protect your data - lock the app with a PIN code or biometrics and delete profiles, entries or all data whenever you need Perfect for - Pet owners who want a simple way to plan introductions and keep detailed notes - Families and close friends who share regular visits and want a private record of each meeting - Owners who value privacy and want a personal journal rather than a social network or chat app Why choose us Monkey: Love New Friends is built as a private companion for careful planning, thoughtful observation and treasured memories. There are no public comments, no automatic emotion scoring, no contact matching and no pressure to rate anyone. Just a clean, colourful space for your monkey's profile, people list, meeting log and photo gallery. If you want a private, beautifully organised way to plan visits and save memories, download Monkey: Love New Friends today.",
+      "analysis": {
+        "app_key": "apple:6836270551",
+        "summary_ko": "반려 원숭이와의 만남과 행동을 기록하고 관리하는 개인용 다이어리 앱입니다. 사회적 모임 계획, 행동 관찰, 사진 및 추억 저장을 한곳에서 할 수 있습니다. 소셜 네트워크 기능 없이 개인적인 기록에 집중하여 사용자의 프라이버시를 보호합니다.",
+        "features_ko": [
+          "날짜, 장소, 준비 사항을 포함한 모임 일정을 계획하고 관리합니다.",
+          "모임의 상태를 계획됨, 완료됨, 취소됨으로 분류하여 추적합니다.",
+          "반려 원숭이의 행동을 관찰하고 사용자 정의 메모로 기록합니다.",
+          "인물별 프로필과 방문 기록을 포함한 개인 연락처 목록을 생성합니다.",
+          "사진과 영상을 인물이나 모임별로 정리하여 갤러리에 저장합니다.",
+          "PIN 코드나 생체 인식으로 앱을 잠가 데이터를 보호합니다."
+        ],
+        "noteworthy_ko": "소셜 미디어의 압박을 배제하고 오직 개인적인 기록과 관리에 집중한 점이 흥미롭습니다. 특정 반려동물(원숭이)에 특화된 행동 관찰 기능을 제공하는 점으로 보아, 데이터 구조가 반려동물 행동학적 관점에서 설계되었을 것으로 추정됩니다.",
+        "development_ko": "데이터 보안을 위한 로컬 암호화 구현과 미디어 파일 관리 시스템이 핵심입니다. 사용자 정의 메모와 행동 로그를 위한 유연한 데이터베이스 스키마 설계가 필요합니다. 테스트 시 다양한 모임 상황과 행동 기록 조합에 따른 데이터 정합성 확인이 중요합니다.",
+        "idea_ko": "특정 반려동물의 행동 패턴을 시각화하여 건강 상태를 분석하는 대시보드 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "공유나 평가 기능이 없는 순수 개인 기록용 폐쇄형 앱입니다.",
+          "반려동물 행동 관찰에 특화된 맞춤형 로그 시스템을 제공합니다."
+        ],
+        "systems_ko": [
+          "로컬 데이터베이스 관리 시스템",
+          "생체 인식 및 PIN 보안 인증",
+          "미디어 파일 저장 및 갤러리 관리",
+          "일정 알림 및 푸시 서비스",
+          "사용자 정의 태그 및 필터링 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터베이스 설계와 보안 기능 구현이 필요하지만, 복잡한 네트워크 통신이 없어 개인 개발자가 충분히 구현 가능한 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "반려동물 프로필 관리",
+            "행동 로그 기록 기능",
+            "모임 일정 관리",
+            "로컬 데이터 저장소"
+          ],
+          "defer": [
+            "생체 인식 잠금",
+            "클라우드 동기화"
+          ],
+          "risks": [
+            "데이터 손실 방지를 위한 백업 체계 부재",
+            "사용자 정의 데이터 구조의 확장성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "반려동물 행동 패턴 분석기",
+            "concept": "기록된 행동 로그를 바탕으로 특정 시간대나 상황에서의 행동 빈도를 그래프로 보여줍니다. 행동 변화를 통해 반려동물의 스트레스나 건강 이상을 조기에 감지할 수 있습니다.",
+            "first_step": "행동 로그 데이터를 날짜별로 집계하여 간단한 막대 그래프로 시각화하는 기능을 구현합니다."
+          },
+          {
+            "title": "반려동물 맞춤형 케어 리마인더",
+            "concept": "단순 모임 기록을 넘어 예방 접종, 식단, 산책 주기 등을 관리합니다. 반려동물의 종과 나이에 따른 맞춤형 케어 일정을 자동으로 생성합니다.",
+            "first_step": "반려동물 프로필에 따른 정기 알림 설정 기능을 개발합니다."
+          }
+        ],
+        "recommendation_ko": "개인용 데이터 관리 앱의 기본 구조와 보안 기능을 학습하기에 좋습니다. 복잡한 서버 없이 로컬 데이터만으로도 완성도 높은 앱을 만들 수 있는 좋은 사례입니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 데이터 백업 방식, 구체적인 데이터베이스 기술 스택, 오프라인 작동 범위 등에 대한 정보가 부족하여 추가 검증이 필요합니다.",
+        "name": "Monkey: Love New Friends",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/monkey-love-new-friends/id6836270551?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }

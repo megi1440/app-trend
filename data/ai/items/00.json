@@ -13666,6 +13666,272 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "itch:5ff2db889fce4a407bc0": {
+      "app_key": "itch:5ff2db889fce4a407bc0",
+      "name": "Bean Street Café [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://mrbambawow.itch.io/bean-street-cafe",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:18:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Run your own little café, watch your customers walk in, and grow it into a coffee empire.",
+      "analysis": {
+        "app_key": "itch:5ff2db889fce4a407bc0",
+        "summary_ko": "Bean Street Café는 자신만의 작은 카페를 운영하며 커피 제국으로 성장시키는 시뮬레이션 게임입니다. 손님이 카페에 들어오는 모습을 관찰하며 매장을 관리하는 경험을 제공합니다. 단순한 경영 시뮬레이션의 기본 구조를 갖추고 있습니다.",
+        "features_ko": [
+          "카페를 직접 운영하며 매장을 관리하는 시뮬레이션 기능을 제공합니다.",
+          "손님이 매장에 방문하는 모습을 관찰할 수 있는 시스템이 포함되어 있습니다.",
+          "작은 카페에서 시작하여 점진적으로 규모를 확장하는 성장 요소가 있습니다."
+        ],
+        "noteworthy_ko": "경영 시뮬레이션의 핵심인 자원 관리와 확장 루프를 단순하게 구현한 점이 흥미롭습니다. 1인 개발 시 복잡한 경제 시스템보다는 손님의 동선과 상호작용에 집중하는 방식이 효율적일 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 객체 지향 기반의 손님 AI와 매장 상태 관리 시스템이 필요합니다. 콘텐츠 제작 측면에서는 다양한 카페 인테리어와 메뉴 에셋이 필요하며, 밸런스 조절을 위해 수익 구조를 정교하게 설계해야 합니다.",
+        "idea_ko": "손님의 취향을 분석하여 맞춤형 메뉴를 추천하는 '커피 취향 분석 시스템'을 도입하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "카페 경영이라는 대중적인 소재를 활용하여 접근성을 높였습니다.",
+          "손님의 방문을 실시간으로 관찰하는 시각적 피드백을 강조합니다."
+        ],
+        "systems_ko": [
+          "매장 상태 관리 시스템",
+          "손님 AI 및 동선 제어",
+          "재화 및 경제 밸런스 엔진",
+          "UI/UX 매장 관리 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "경영 시뮬레이션은 데이터 관리와 UI 구현이 핵심이며, 시스템 간의 상호작용을 설계하는 데 상당한 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "매장 배치 시스템",
+            "손님 방문 및 주문 처리 로직",
+            "기본 수익 정산 시스템"
+          ],
+          "defer": [
+            "복잡한 인테리어 커스터마이징",
+            "직원 고용 및 관리 시스템"
+          ],
+          "risks": [
+            "반복적인 게임 루프의 지루함",
+            "데이터 관리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "커피 취향 분석가",
+            "concept": "손님의 대화 내용을 바탕으로 선호하는 원두를 추론하여 메뉴를 제안합니다. 성공 시 단골 손님이 늘어나는 시스템입니다.",
+            "first_step": "손님 대화 텍스트 데이터셋을 만들고 간단한 키워드 매칭 로직을 구현합니다."
+          },
+          {
+            "title": "계절별 카페 운영",
+            "concept": "계절에 따라 손님의 선호 메뉴와 매장 분위기가 변하는 시스템입니다. 환경 변화에 따른 전략적 대응이 필요합니다.",
+            "first_step": "계절별로 판매 가능한 메뉴 리스트를 분리하고 UI를 변경하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "경영 시뮬레이션의 기초적인 데이터 흐름을 배우기에 좋습니다. 시스템 설계 능력을 기르고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 게임 규칙, 승리 조건, 상호작용의 깊이를 확인할 수 없습니다. 실제 구현된 기능의 범위는 검증이 필요합니다.",
+        "name": "Bean Street Café [Free] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://mrbambawow.itch.io/bean-street-cafe",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 344,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 12,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "itch:782481e11ba2184fdff6": {
+      "app_key": "itch:782481e11ba2184fdff6",
+      "name": "Brindle Bounce — Expert Browser Demo [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://copper12studios.itch.io/brindle-bounce",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:18:33+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A free Expert climb through EARTHRISE, the first Brindle Bounce Story chapter.",
+      "analysis": {
+        "app_key": "itch:782481e11ba2184fdff6",
+        "summary_ko": "Brindle Bounce는 EARTHRISE의 첫 번째 챕터를 다루는 전문가용 브라우저 데모 게임입니다. 높은 난이도의 등반을 테마로 한 플랫폼 게임 경험을 제공합니다.",
+        "features_ko": [
+          "정밀한 조작이 요구되는 플랫폼 등반 게임 규칙을 따릅니다.",
+          "웹 브라우저에서 바로 실행 가능한 데모 버전을 제공합니다.",
+          "EARTHRISE 스토리의 첫 번째 챕터를 포함하고 있습니다."
+        ],
+        "noteworthy_ko": "전문가용이라는 명칭에서 알 수 있듯이 매우 높은 조작 숙련도를 요구하는 게임으로 보입니다. 물리 엔진의 미세한 조정이 게임의 재미를 결정짓는 핵심 요소일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 캐릭터의 이동 물리 엔진과 정밀한 충돌 판정입니다. 레벨 디자인은 난이도 곡선을 세밀하게 조정해야 하며, 테스트 과정에서 조작의 불합리함을 제거하는 것이 가장 큰 부담입니다.",
+        "idea_ko": "등반 중 특정 지점에서만 사용할 수 있는 특수 능력을 추가하여 전략적인 등반 경로를 선택하게 하는 방식이 적합합니다.",
+        "highlights_ko": [
+          "높은 난이도를 지향하는 하드코어 플랫폼 게임입니다.",
+          "브라우저 환경에서 최적화된 등반 경험을 제공합니다."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 물리 엔진",
+          "레벨 디자인 및 충돌 판정 시스템",
+          "체크포인트 및 저장 시스템",
+          "조작 입력 최적화"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "플랫폼 게임은 물리 엔진의 미세한 수치 조정이 게임의 완성도를 좌우하며, 하드코어 난이도일수록 레벨 디자인의 정교함이 필수적이기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 점프 물리",
+            "첫 번째 레벨 구간 구현"
+          ],
+          "defer": [
+            "다양한 캐릭터 스킨",
+            "글로벌 랭킹 시스템"
+          ],
+          "risks": [
+            "조작감 불만족으로 인한 이탈",
+            "난이도 조절 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고스트 기록 시스템",
+            "concept": "자신의 이전 기록을 고스트로 보여주어 더 효율적인 경로를 찾게 합니다.",
+            "first_step": "캐릭터 위치 데이터 기록 및 재생 기능 구현."
+          },
+          {
+            "title": "환경 변화 등반",
+            "concept": "시간이 지남에 따라 발판이 사라지거나 움직이는 환경 요소를 추가합니다.",
+            "first_step": "시간 기반 오브젝트 상태 변경 로직 구현."
+          }
+        ],
+        "recommendation_ko": "플랫폼 게임의 물리 엔진 구현과 정교한 레벨 디자인을 배우고 싶은 개발자에게 추천합니다. 조작감의 미세한 차이가 게임의 재미에 미치는 영향을 체감할 수 있습니다.",
+        "source_limitations_ko": "게임의 구체적인 물리 수치나 조작 방식에 대한 상세 정보는 없습니다. 브라우저 환경에서의 성능 최적화 방식은 검증이 필요합니다.",
+        "name": "Brindle Bounce — Expert Browser Demo [Free]",
+        "source": "itch",
+        "detail_url": "https://copper12studios.itch.io/brindle-bounce",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "google:com.scaleup.chatai": {
+      "app_key": "google:com.scaleup.chatai",
+      "name": "AI 챗봇 - Nova",
+      "developer": "ScaleUp",
+      "source": "google",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.scaleup.chatai&hl=ko&gl=KR",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:21:13+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Nova는 전 세계 수백만 명이 신뢰하는 올인원 AI 챗봇입니다. 복잡한 과정 없이 안전하고 빠르게 글쓰기, 학습, 정보 검색을 도와주는 최고의 AI 어시스턴트를 경험해 보세요. 최신 OpenAI GPT-5.6, Google Gemini 3.6 Flash, Anthropic Claude Opus 5, Kimi K3, xAI Grok 4.5, DeepSeek V4 Pro 기술을 기반으로 구축된 Nova는 빠르고 안정적인 AI 지원을 제공하여, 번거로운 과정 없이 한곳에서 업무 생산성과 창의적인 아이디어, 실시간 정보력을 모두 챙길 수 있도록 돕습니다. 더 나은 글을 쓰고 싶거나, 더 빠르게 배우고 싶거나, 즉각적인 답변을 원할 때도 Nova는 고도화된 AI 챗봇의 강력한 기능을 하나의 직관적인 경험으로 제공합니다. 주요 기능 Nova는 강력한 AI 챗봇 어시스턴트를 통해 일상적인 작업을 쉽게 처리할 수 있도록 지원합니다. • OpenAI GPT-5 기반의 고성능 AI 챗봇으로 즉각적인 답변 제공 • AI를 활용한 이미지 생성 • 실시간 정보 검색을 위한 웹 검색 • OpenAI GPT-5 및 GPT-5.6 기반의 AI 라이터로 콘텐츠 작성, 재작성 및 품질 개선 • 소셜 미디어, 비즈니스, 크리에이티브를 위한 아이디어 구상 • 140개 이상의 언어로 번역 및 소통 • 맞춤형 추천 기능 (도서, 영화 등) • 핸즈프리 상호작용을 위한 음성 모드 • Word, Excel 등의 문서 파일 작업 지원 • 문서, 문제, 과제 등을 즉석에서 스캔하고 해결 • AI 기반 코딩 어시스턴트로 코드 생성, 설명 및 디버깅 • 주제 심층 연구 및 복잡한 아이디어 탐색 • 정보 비교, 출처 분석 및 핵심 인사이트 발굴 핵심 역량 • 이미지 생성 • 음성 모드 • 웹 검색 • 실시간 대화를 위한 AI 챗봇 • 문법, 명확성, 톤 개선 및 재작성을 위한 AI 교정기 • AI 코딩 어시스턴트 • 심층 연구 및 분석 간단한 질문부터 복잡한 워크플로우에 이르기까지, Nova는 OpenAI GPT-5.6 및 고성능 AI 모델을 기반으로 빠르고 자연스러운 답변을 제공하며, DeepSeek 기반의 실시간 인사이트와 문맥 인지 지능을 지원합니다. 전 세계 수백만 명의 사용자가 신뢰하는 Nova는 글쓰기, 생산성 향상, 일상적 업무 지원을 위한 선도적인 AI 챗봇입니다. 간편한 사용성 Nova는 직관적이고 빠르며 손쉽게 사용할 수 있도록 설계되었습니다. • 원탭 AI 채팅으로 AI 챗봇 즉시 시작 • 깔끔하고 직관적인 인터페이스 • 기기 간 동기화로 어디서나 챗봇 AI 경험 지속 사용 방법 질문하기 목표 선택하기 (글쓰기, 학습, 창작) AI가 제공하는 즉각적인 결과 확인하기 복잡한 설정 없이, 개인 AI 챗봇 어시스턴트와 함께 원하는 결과를 바로 얻을 수 있습니다. 신뢰 및 보안 당사는 사용자의 데이터와 프라이버시 보호를 최우선으로 합니다. Nova는 최신 보안 원칙을 준수합니다. • 데이터 최소화 • 불필요한 추적 금지 • 안전한 처리 인프라 AI 챗봇과의 대화는 철저히 비밀로 유지되며 사용자가 직접 제어할 수 있습니다. Nova는 프라이버시 우선주의를 바탕으로 구축되어, AI 챗봇과의 모든 상호작용이 안전하고 신뢰할 수 있도록 보호됩니다. 개인정보처리방침: https://novaapp.ai/privacy 서비스약관: https://novaapp.ai/terms 고객지원: support@novaapp.ai 언제 어디서나 지원 Nova는 모든 스마트폰과 태블릿에서 매끄럽게 작동합니다. 다국어 AI 지원 (140개 이상 언어) 선도적인 AI 시스템 기반 구축 OpenAI GPT-5.6 • Google Gemini 3.6 Flash • Anthropic Claude Opus 5 • Kimi K3 • xAI Grok 4.5 • DeepSeek V4 Pro 왜 NOVA인가? • OpenAI의 GPT-5 및 GPT-5.6 모델 기반 올인원 AI 챗봇 및 어시스턴트 • 빠르고 창의적인 챗봇 AI 답변 • 일상적인 생산성과 창의성에 최적화된 설계 • 진화하는 AI 기술을 반영한 지속적인 개선 전 세계 수백만 명의 사용자가 신뢰하는 Nova는 OpenAI GPT-5.6, Google Gemini 3.6 Flash, Anthropic Claude Opus 5, Kimi K3, xAI Grok 4.5, DeepSeek V4 Pro 를 기반으로 구축된 업무, 학습, 창작을 위한 올인원 AI 챗봇이자 어시스턴트입니다. 일상적인 AI 사용을 위한 설계 • 이미지 생성, 웹 검색, 음성 모드를 지원하는 AI 채팅, 글쓰기 및 생산성 어시스턴트 • 학생, 직장인, 크리에이터 및 팀을 위한 기능 (Word, Excel 등 지원) • 스캔 및 해결 기능을 탑재하여 빠르고 단순하며 강력한 성능 제공 단순한 질문부터 고난도 작업까지, Nova는 모든 사람이 AI를 유용하고 강력하게 누릴 수 있도록 돕습니다.",
+      "analysis": {
+        "app_key": "google:com.scaleup.chatai",
+        "summary_ko": "Nova는 다양한 AI 모델을 기반으로 하는 올인원 AI 챗봇 어시스턴트입니다. 글쓰기, 학습, 정보 검색, 이미지 생성 등 일상적인 작업을 지원하며 직관적인 인터페이스를 제공합니다. 다국어 지원과 음성 모드를 통해 사용자와 자연스러운 상호작용을 가능하게 합니다.",
+        "features_ko": [
+          "GPT-5, Gemini, Claude 등 다양한 최신 AI 모델을 선택하여 답변을 생성합니다.",
+          "텍스트 기반의 대화뿐만 아니라 AI를 활용한 이미지 생성 기능을 제공합니다.",
+          "실시간 웹 검색을 통해 최신 정보를 바탕으로 답변을 제공합니다.",
+          "문서 파일(Word, Excel 등)을 분석하고 스캔된 문제를 해결하는 기능을 지원합니다.",
+          "140개 이상의 언어로 번역 및 소통이 가능합니다."
+        ],
+        "noteworthy_ko": "여러 AI 모델을 하나의 앱에서 통합 제공하는 '모델 애그리게이터' 구조가 흥미롭습니다. 사용자가 상황에 맞는 모델을 선택하게 함으로써 서비스의 유연성을 높인 전략으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술은 각 AI 모델의 API 연동 및 프롬프트 엔지니어링입니다. 콘텐츠 제작 부담은 낮으나, 사용자 데이터 보안 및 프라이버시 보호를 위한 인프라 구축 부담이 큽니다. 다양한 모델의 응답을 일관된 UI로 보여주는 것이 중요합니다.",
+        "idea_ko": "특정 분야(예: 법률, 의료, 코딩)에 특화된 프롬프트를 미리 설정해두고 원클릭으로 실행하는 '전문가 모드' 기능이 적합합니다.",
+        "highlights_ko": [
+          "다양한 최신 AI 모델을 하나의 플랫폼에서 통합적으로 사용할 수 있습니다.",
+          "이미지 생성, 웹 검색, 문서 분석 등 다기능 어시스턴트 역할을 수행합니다."
+        ],
+        "systems_ko": [
+          "AI 모델 API 연동 및 관리 시스템",
+          "대화 기록 저장 및 동기화 시스템",
+          "사용자 인증 및 보안 관리",
+          "이미지 생성 및 파일 처리 모듈",
+          "실시간 웹 검색 및 데이터 파싱 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "API 연동 자체는 어렵지 않으나, 여러 모델의 응답을 안정적으로 처리하고 사용자 데이터를 안전하게 관리하는 백엔드 인프라 구축이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 챗봇 UI",
+            "단일 AI 모델 API 연동",
+            "대화 기록 저장 기능"
+          ],
+          "defer": [
+            "이미지 생성 기능",
+            "다양한 모델 선택 기능",
+            "문서 파일 분석 기능"
+          ],
+          "risks": [
+            "API 사용 비용 증가",
+            "AI 모델의 응답 속도 및 안정성 의존도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "맞춤형 AI 페르소나",
+            "concept": "사용자가 원하는 성격과 말투를 가진 AI 페르소나를 생성하여 대화합니다. 예를 들어 '엄격한 선생님'이나 '친절한 친구' 모드를 설정할 수 있습니다.",
+            "first_step": "시스템 프롬프트를 동적으로 변경하여 AI의 말투를 제어하는 기능을 구현합니다."
+          },
+          {
+            "title": "AI 학습 노트 요약기",
+            "concept": "긴 학습 자료나 강의 노트를 입력하면 AI가 핵심 내용을 요약하고 퀴즈를 생성하여 학습을 돕습니다.",
+            "first_step": "텍스트 요약 프롬프트를 활용하여 입력된 텍스트를 요약하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "최신 AI API를 활용한 앱 개발을 경험하고 싶은 개발자에게 추천합니다. 서비스 기획과 프롬프트 엔지니어링 능력을 키우기에 좋습니다.",
+        "source_limitations_ko": "소개문에 언급된 GPT-5.6 등 특정 모델 버전의 실제 존재 여부나, API 연동의 구체적인 보안 정책은 확인되지 않습니다.",
+        "name": "AI 챗봇 - Nova",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.scaleup.chatai&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }

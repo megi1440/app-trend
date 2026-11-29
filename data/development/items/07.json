@@ -28413,6 +28413,357 @@
         "thoughtsTokenCount": 2619,
         "serviceTier": "standard"
       }
+    },
+    "google:com.ajnetworks.platform": {
+      "app_key": "google:com.ajnetworks.platform",
+      "name": "아정당 - 홈서비스 플랫폼",
+      "developer": "(주)아정네트웍스",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.ajnetworks.platform&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.ajnetworks.platform",
+        "product_kind": "app",
+        "original_experience_ko": "아정당은 인터넷, TV, 가전 렌탈, 휴대폰 등 복잡한 통신 및 생활 가전 구독 상품을 사용자가 한눈에 비교하고, 최적의 요금과 최대 지원금 혜택을 찾아 간편하게 신청할 수 있도록 돕는 생활 서비스 플랫폼입니다. 정보 비대칭을 해소하고 맞춤형 추천과 비교 기능을 제공하는 것이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 인터넷, TV, 가전 렌탈, 휴대폰 가입 비교와 설치 당일 입금 보장, 차액 보상제 등의 혜택을 제공함을 확인했습니다.",
+          "맞춤 추천을 위한 질문형 인터페이스와 비교함의 '차이점만 보기' 기능이 주요 UX로 언급되어 있습니다.",
+          "실제 상품 데이터베이스 연동 방식, 금융·통신 결제/지원금 지급 프로세스의 백엔드 구현 구조나 보안 인증 절차는 스토어 정보만으로 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 약정 상품의 조건을 몇 가지 질문으로 추려주는 맞춤형 추천 설문 UX는 정보 과부하를 줄이는 데 매우 유용합니다.",
+          "비교함에서 '차이점만 보기' 기능을 제공하여 사용자가 상품 간의 미세한 가격과 혜택 차이를 직관적으로 인지하게 하는 설계는 참고할 가치가 큽니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "자취수호대 - 이사 및 생활 계약 통합 관리 플랫폼",
+            "core_idea_ko": "1인가구 및 이사 예정자를 대상으로 전력, 가스, 인터넷, 방역 등 생활 계약을 한 번에 비교하고, 이사 주기에 맞춰 전환 지원금과 최적의 결합 상품을 설계해주는 모바일 플랫폼입니다.",
+            "what_to_keep_ko": "복잡한 생활 서비스를 몇 가지 질문으로 추려내는 맞춤형 추천 설문과, 상품 간 혜택을 나란히 놓고 비교하는 비교함 UI를 계승합니다.",
+            "what_to_change_ko": "단순 신규 가입 영업 중심에서 벗어나, 기존 계약의 만기일 관리, 이사 일정에 맞춘 유틸리티 이전/전환, 그리고 생활 가전 구독 리스트의 통합 관리를 결합합니다.",
+            "mobile_use_or_play_ko": "사용자가 이사 예정일을 입력하고 현재 사용 중인 통신사와 유틸리티를 선택하면, 앱이 만기일과 위약금을 계산해 가장 유리한 전환 상품과 지원금을 추천하고 원탭으로 신청서를 작성합니다.",
+            "key_features_ko": [
+              "이사 일정 기반 계약 만기 캘린더",
+              "유틸리티 및 통신 통합 비교함(차이점 강조)",
+              "전환 위약금 및 지원금 자동 상계 계산기"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 프론트엔드는 Flutter 또는 React Native로 제작하고, 백엔드는 Firebase를 활용해 상품 DB 및 사용자 신청 데이터 관리 기능을 구현합니다. 외부 유틸리티 API 연동 대신 수동 입력 및 파트너 제휴 형태의 MVP로 시작합니다.",
+            "strengths_limits_ko": "이사라는 명확한 페인포인트를 공략해 유용성이 높지만, 실제 각 통신사 및 유틸리티 사업자와의 제휴나 데이터 파이프라인 구축에 한계가 있을 수 있습니다."
+          },
+          {
+            "title_ko": "구독다이어트 - 홈 가전 및 구독 자산 최적화 매니저",
+            "core_idea_ko": "가전 렌탈, OTT, 정수기, 통신 요금 등 매달 지출되는 고정 구독 비용을 한곳에 모아 관리하고, 약정 만료 시점에 더 저렴한 대체 상품이나 최대 지원금 혜택으로 갈아탈 수 있도록 알림과 비교를 제공하는 앱입니다.",
+            "what_to_keep_ko": "다양한 서비스의 가격, 렌탈 조건, 혜택을 투명하게 비교하고 사용자에게 최적의 경제적 선택지를 제시하는 핵심 가치를 유지합니다.",
+            "what_to_change_ko": "신규 가입 유치 플랫폼에서 탈피하여, 소비자가 이미 보유한 구독과 렌탈 자산의 전 생애 주기(만기, 해지, 전환)를 능동적으로 관리하고 비용 절감을 돕는 자산 관리 영역으로 확장합니다.",
+            "mobile_use_or_play_ko": "사용자가 가입된 렌탈 및 구독 서비스와 월 납부액을 등록하면, 앱이 총 고정 지출을 대시보드로 시각화하고, 약정 종료 30일 전에 더 유리한 신규 렌탈 상품과의 비교표를 알림으로 제공합니다.",
+            "key_features_ko": [
+              "월 고정 구독/렌탈 지출 대시보드",
+              "약정 만료일 및 지원금 전환 타이밍 알림",
+              "기존 서비스 vs 신규 대안 상품 차이점 비교 뷰"
+            ],
+            "solo_mvp_and_effort_ko": "수동 입력 및 영수증 OCR 기반의 구독 등록 기능과 로컬 DB 저장을 중심으로 구현하며, 푸시 알림 서버를 가볍게 연동하여 1인이 충분히 MVP를 완성할 수 있습니다.",
+            "strengths_limits_ko": "현대인의 구독 피로감과 고정비 절감 니즈에 부합하지만, 사용자가 직접 정보를 입력해야 하는 초기 허들이 존재합니다."
+          },
+          {
+            "title_ko": "로컬가전케어핏 - 소형 가전 케어 및 단기 렌탈 비교 플랫폼",
+            "core_idea_ko": "대기업 대형 가전 렌탈을 넘어, 에어컨, 세탁기, 매트리스 등 우리동네 가전 세척·케어 서비스와 단기 렌탈 상품을 위치 기반으로 비교하고 예약할 수 있는 생활 밀착형 플랫폼입니다.",
+            "what_to_keep_ko": "상품 조건과 가격을 꼼꼼히 따져볼 수 있는 상세 비교함 기능과, 질문 답변을 통한 맞춤형 서비스 추천 방식을 채택합니다.",
+            "what_to_change_ko": "신규 텔레콤/대기업 가전 계약 대행에서 벗어나, 로컬 소상공인과 소비자를 연결하는 O2O 유지보수·세척 서비스 비교로 특화합니다.",
+            "mobile_use_or_play_ko": "사용자가 보유한 가전 종류와 주소를 입력하면, 지역 내 제휴된 케어 업체의 서비스 범위, 가격, 후기를 비교함에 담아 차이점을 확인하고 원하는 날짜에 즉시 예약합니다.",
+            "key_features_ko": [
+              "지역 기반 가전 케어/세척 업체 비교함",
+              "서비스 범위 및 추가 비용 차이점만 보기",
+              "실시간 예약 및 안심 보증 Q&A 게시판"
+            ],
+            "solo_mvp_and_effort_ko": "지도 API, 위치 권한 처리, 간단한 예약 상태 관리 캘린더를 포함하여 React Native와 Node.js 백엔드로 1인 개발이 가능합니다.",
+            "strengths_limits_ko": "실제 지역 서비스 제공업체를 확보하는 영업적 한계가 있으나, 홈케어 시장의 투명성을 높이는 차별점이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 '자취수호대'는 이사라는 명확한 이벤트 시점에 통신과 유틸리티를 함께 해결하여 실용성이 높지만 제휴망 확보가 과제입니다. 두 번째 '구독다이어트'는 전 국민의 구독 피로감과 고정비 절감이라는 범용적 페인포인트를 건드리며 개발 부담이 낮습니다. 세 번째 '로컬가전케어핏'은 O2O 영역으로 확장하여 실생활 밀착형이지만 오프라인 파트너 모집 부담이 큽니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "구독다이어트는 복잡한 상품 비교와 지원금/절감 혜택이라는 원본의 장점을 유지하면서도, 신규 영업 모델에서 소비자의 고정비 자산 관리 모델로 시각을 참신하게 전환했습니다. 외부 대기업 파트너 의존도를 낮추고 수동 입력 및 로컬 알림 중심으로 1인 개발 MVP를 구성할 수 있어 실현 가능성이 높습니다.",
+        "next_questions_ko": [
+          "사용자가 자발적으로 자신의 구독 및 렌탈 정보를 입력하도록 유도하는 리워드 또는 자동화 방안은 무엇인가?",
+          "약정 만료 및 전환 지원금 정보를 지속적으로 수집·갱신하는 데이터 파이프라인을 최소한의 공수로 유지할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:26:14+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1918,
+        "candidatesTokenCount": 2109,
+        "totalTokenCount": 8093,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1918
+          }
+        ],
+        "thoughtsTokenCount": 4066,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.ajnetworks.platform",
+        "product_kind": "app",
+        "selected_concept_title_ko": "구독다이어트 - 홈 가전 및 구독 자산 최적화 매니저",
+        "project_goal_and_audience_ko": "매달 지출되는 정수기, 렌탈 가전, OTT, 통신 요금 등의 고정 구독 비용으로 부담을 느끼는 현대인들을 위한 모바일 가산 자산 최적화 매니저입니다. 사용자가 흩어져 있는 구독 서비스를 한곳에 모아 관리하고, 약정 만료 시점에 더 유리한 대안과 지원금 혜택을 파악하여 불필요한 지출을 줄이는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 아정당 플랫폼의 '복잡한 약정 상품 비교' 및 '최대 지원금/절감 혜택 안내'라는 핵심 가치를 계승했습니다. 차이점은 신규 가입 유치 위주의 플랫폼에서 벗어나, 사용자가 이미 보유한 구독과 렌탈 자산의 전 생애 주기(만기, 해지, 전환)를 능동적으로 관리하는 개인 자산 관리 영역으로 활용 목적을 재정의한 점입니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행해 현재 이용 중인 렌탈 및 구독 서비스명, 월 납부액, 약정 종료일을 입력하면, 앱은 메인 대시보드에서 월 총 고정 지출액과 카테고리별 비중을 시각적으로 보여줍니다. 약정 만료 30일 전이 되면 시스템이 푸시 알림을 발송하며, 알림을 터치하면 기존 서비스와 현재 시점의 인기 대안 상품을 나란히 놓고 '차이점만 보기' 형태로 비교하여 더 저렴하거나 혜택이 큰 상품으로 전환을 검토할 수 있게 돕습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "월 고정 구독/렌탈 지출 대시보드",
+            "user_action_and_behavior_ko": "사용자가 등록한 구독/렌탈 서비스의 월 납부액 합계를 계산하여 상단에 큼직하게 표시하고, 카테고리(통신/가전/콘텐츠)별 지출 비중을 원형 차트로 보여주어 고정비 현황을 직관적으로 인지시킵니다.",
+            "practical_implementation_ko": "Flutter 환경에서 fl_chart 같은 오픈소스 차트 라이브러리를 활용해 로컬 DB에 저장된 데이터를 집계·렌더링합니다."
+          },
+          {
+            "feature_ko": "약정 만료일 및 지원금 전환 타이밍 알림",
+            "user_action_and_behavior_ko": "사용자가 입력한 약정 종료일을 기준으로 만료 30일 전, 7일 전, 당일에 푸시 알림을 발송하여 혜택 전환 타이밍을 놓치지 않도록 유도합니다.",
+            "practical_implementation_ko": "로컬 푸시 알림 라이브러리(flutter_local_notifications 등)를 사용하여 앱 실행 시점에 로컬 DB의 날짜 데이터를 대조하고 예약 알림을 등록합니다."
+          },
+          {
+            "feature_ko": "기존 서비스 vs 신규 대안 상품 차이점 비교 뷰",
+            "user_action_and_behavior_ko": "만기 도래 상품과 대안 상품을 비교함에 올리고 '차이점만 보기' 토글을 켜면, 동일한 항목은 숨기고 월 요금, 지원금, 의무 약정 기간 등 다른 점만 강조 텍스트로 보여주어 합리적인 결정을 돕습니다.",
+            "practical_implementation_ko": "두 객체의 필드를 순회하며 값이 다른 속성만 필터링하여 리스트 뷰에 동적으로 렌더링하는 UI 컴포넌트를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 대시보드 화면",
+            "contents_and_actions_ko": "총 월 구독 지출액 요약, 등록된 구독 아이템 리스트, 만기 임박 알림 배너 표시. 항목 터치 시 상세 편집 화면으로 이동."
+          },
+          {
+            "screen_ko": "구독 추가/편집 화면",
+            "contents_and_actions_ko": "서비스명, 카테고리, 월 납부액, 약정 시작일 및 종료일 입력 필드 제공. 저장 시 로컬 DB에 반영 후 홈으로 복귀."
+          },
+          {
+            "screen_ko": "대안 상품 비교 화면",
+            "contents_and_actions_ko": "기존 보유 서비스와 신규 추천 대안 상품을 2분할 컬럼으로 배치. '차이점만 보기' 토글 스위치 및 전환 신청 가이드 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 앱 개발을 위해 Flutter 프레임워크를 채택합니다. 단일 코드로 안드로이드와 iOS 대응이 용이하며 UI 성능이 우수합니다. 로컬 우선(Local-first) 아키텍처를 적용하여 민감한 구독 정보와 가계 지출 데이터를 외부 서버 없이 로컬 DB(Hive 또는 SQLite)에 안전하게 저장합니다. 외부 대안 상품 정보는 초기 단계에서 로컬 JSON 파일로 내장하여 운영합니다.",
+        "data_and_storage_ko": [
+          "SubscriptionItem 객체: id(PK), serviceName, category, monthlyFee, contractEndDate, supportAmount 필드. 사용자가 추가/수정/삭제할 때마다 로컬 DB(SQLite/Hive)에 실시간 반영 및 자동 저장.",
+          "AlternativeProduct 객체: id, category, serviceName, monthlyFee, supportAmount, coreBenefit 필드. 앱 내 내장된 JSON 데이터셋을 읽어와 비교 뷰 렌더링 시 활용."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 서버 연동 회원가입 없이, 사용자가 직접 구독 정보를 입력하여 등록하고 홈 대시보드에서 총 지출액을 확인하는 기능과 로컬 약정 만기 알림 기능, 그리고 샘플 데이터 기반의 대안 상품 비교 뷰까지만 구현합니다. 클라우드 백업이나 실시간 상담 기능은 제외하여 1인 개발자가 핵심 가치 검증에 집중할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 셋업 및 로컬 데이터 구조 설계",
+            "deliverable_and_check_ko": "Flutter 프로젝트 초기화, Hive/SQLite 로컬 DB 스키마 작성, 구독 아이템 CRUD 기능 구현 및 UI 동작 확인."
+          },
+          {
+            "stage_ko": "홈 대시보드 및 지출 시각화 구현",
+            "deliverable_and_check_ko": "등록된 구독 데이터 기반 월 총 지출 합계 계산 로직 및 카테고리별 차트 UI 구현, 정상 집계 여부 확인."
+          },
+          {
+            "stage_ko": "약정 만료 알림 및 대안 상품 비교 뷰 구현",
+            "deliverable_and_check_ko": "로컬 푸시 알림 스케줄러 연동, 비교함 화면 및 '차이점만 보기' 토글 필터 로직 구현 및 UI 테스트."
+          }
+        ],
+        "possible_extensions_ko": "영수증 문자(SMS) 및 이메일 내역 자동 파싱을 통한 구독 정보 자동 등록 기능, 클라우드 계정 연동을 통한 기기 간 데이터 동기화, 사용자 간 렌탈 양도 및 절약 팁 공유 커뮤니티 기능.",
+        "risks_and_open_decisions_ko": [
+          "기술·기획 위험: 사용자가 직접 구독 정보를 입력해야 하는 초기 허들이 높아 이탈률이 발생할 수 있음. 확인 방법: 온보딩 프로세스를 간소화하고 샘플 템플릿 제공.",
+          "미확정 제안: 대안 상품 및 지원금 데이터의 최신성 유지 방안. 확인 방법: 초기에는 수동 업데이트 JSON 방식을 쓰되, 향후 크롤링 자동화나 파트너 제휴 API 연동 검토."
+        ],
+        "draft_status_ko": "본 문서는 '구독다이어트' 앱의 실현 가능성과 구조를 검토하기 위한 개발 설계 초안이며, 실제 모바일 기기에서의 플레이테스트, 성능 측정, 상용 서비스 배포가 완료되지 않은 기획 상태입니다."
+      },
+      "plan_at": "2026-11-30T07:26:30+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2628,
+        "candidatesTokenCount": 1976,
+        "totalTokenCount": 7679,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2628
+          }
+        ],
+        "thoughtsTokenCount": 3075,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.pdfex.phototopdf.editor.converter.reader": {
+      "app_key": "google:com.pdfex.phototopdf.editor.converter.reader",
+      "name": "PDFex: PDF Converter & Editor",
+      "developer": "Vietnam Australia International School (VAS)",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.pdfex.phototopdf.editor.converter.reader&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.pdfex.phototopdf.editor.converter.reader",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰에서 PDF 및 오피스 문서(Word, Excel, PPT)의 읽기, 편집, 서명, 스캔, 변환, 병합/분할을 한 곳에서 처리하는 범용 모바일 문서 생산성 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: PDF 및 오피스 파일(DOC, XLS, PPT 등) 열람, PDF 주석/밑줄/서명 편집, 카메라 스캔 및 이미지-PDF 변환, PDF 병합/분할 기능 제공.",
+          "확인되지 않은 한계: 실제 파일 변환 엔진의 정확도, 레이아웃 유지율, 클라우드 연동 및 암호화 보안 수준, 수익화 모델에 대한 상세 정보는 스토어에 명시되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "여러 문서 앱을 오가지 않고 하나의 앱에서 오피스/이미지/PDF 형식을 통합 처리하는 범용 접근성.",
+          "스마트폰 카메라를 활용한 즉석 문서 스캔 및 이미지-PDF 변환으로 물리 서류의 디지털화 진입 장벽을 낮춘 점.",
+          "인쇄나 PC 연결 없이 모바일 화면에서 바로 주석 작성과 전자 서명이 가능한 실용성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "리시트맥스: 소상공인 간편 영수증-PDF 장부",
+            "core_idea_ko": "일반 문서 변환을 넘어, 소상공인과 프리랜서가 종이 영수증과 청구서를 카메라로 스캔하면 금액과 날짜를 자동 인식하여 월별 세무 증빙용 통합 PDF 장부로 자동 정리해 주는 목적 특화 문서 생산성 앱.",
+            "what_to_keep_ko": "카메라 스캔으로 이미지 생성, 여러 장의 이미지/문서를 하나로 합치는 PDF 병합 및 내보내기 기능.",
+            "what_to_change_ko": "단순 파일 변환 및 수동 편집에서 벗어나, OCR을 통한 금액/날짜 자동 파싱, 지출 항목 카테고리 분류, 월간 지출 리포트 자동 생성 기능으로 업그레이드.",
+            "mobile_use_or_play_ko": "사용자가 종이 영수증 촬영 -> 앱이 OCR로 공급가액 및 날짜 추출 -> 사용자가 카테고리 확인 후 저장 -> 월말에 '월간 지출 증빙 PDF'로 일괄 병합 및 공유.",
+            "key_features_ko": [
+              "영수증 OCR 자동 금액 및 날짜 추출",
+              "월별/카테고리별 지출 문서 자동 폴더링",
+              "세무 증빙용 요약 장부 PDF 일괄 생성"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 외부 오픈소스 OCR 라이브러리(또는 클라우드 OCR API)를 연동하고, 로컬 SQLite에 데이터 저장 및 PDF 생성 라이브러리를 활용해 구현. UI는 간결한 리스트 형태로 구성하여 3~4주 내 MVP 제작 가능.",
+            "strengths_limits_ko": "장점은 영수증 관리가 잦은 소상공인에게 실질적 유용성을 제공한다는 점이며, 약점은 OCR 인식률의 정확도에 따라 사용자 경험이 좌우된다는 점과 세무법 준수 여부에 대한 검토가 필요하다는 점."
+          },
+          {
+            "title_ko": "스터디웨이브: 강의 자료 PDF 요약 및 퀴즈 메이커",
+            "core_idea_ko": "대학생과 직장인 학습자를 위해 대용량 강의 PDF 및 PPT 자료를 불러와 핵심 텍스트를 형광펜으로 강조하고, 이를 바탕으로 자동 플래시카드와 복습용 요약 노트를 생성해 주는 학습 특화 문서 앱.",
+            "what_to_keep_ko": "PDF 및 오피스 문서 뷰어, 텍스트 하이라이트/밑줄/주석 등 문서 검토 및 편집 도구.",
+            "what_to_change_ko": "수동적 파일 읽기 및 편집 기능에 머물지 않고, 하이라이트된 문장들을 자동으로 추출해 암기용 플래시카드로 변환하고 대용량 교재를 주차별로 분할하는 학습 관리 기능을 결합.",
+            "mobile_use_or_play_ko": "사용자가 강의 PDF 임포트 -> 수업 중 중요 문장 하이라이트 -> '플래시카드 생성' 탭 선택 -> 하이라이트 내용 기반 퀴즈 풀이 진행.",
+            "key_features_ko": [
+              "하이라이트 자동 추출 및 플래시카드 변환",
+              "대용량 교재 주차별 챕터 자동 분할 및 병합",
+              "학습 진도율 연동 문서 뷰어"
+            ],
+            "solo_mvp_and_effort_ko": "오프소스 PDF 뷰어 컴포넌트를 활용하고 로컬 텍스트 추출 및 파싱 로직을 구현. 플래시카드 UI는 단순 카드 플립 애니메이션으로 구현하여 약 4주 소요.",
+            "strengths_limits_ko": "장점은 단순 문서 읽기를 넘어 실질적 학습 효과를 제공하여 체류 시간을 높인다는 점이며, 약점은 복잡한 레이아웃의 PDF 텍스트 추출 시 깨짐 현상이 발생할 수 있는 기술적 한계가 존재한다는 점."
+          },
+          {
+            "title_ko": "프리랜서 세이프시그널: 모바일 계약 및 간편 서명함",
+            "core_idea_ko": "프리랜서와 소규모 비즈니스 사용자가 표준 계약서 템플릿(PDF/Word)을 불러와 필수 변수(금액, 일정)를 입력하고, 모바일에서 즉시 서명한 뒤 암호화하여 안전하게 보관 및 공유하는 계약 특화 문서 앱.",
+            "what_to_keep_ko": "PDF 편집 기능, 문서 내 디지털 서명 삽입 기능, Word/PDF 포맷 간 변환 기능.",
+            "what_to_change_ko": "범용 문서 편집에서 벗어나 계약서 템플릿 변수 자동 채우기, 생체 인증 보안 잠금, 서명 완료 문서의 위변조 방지 메타데이터 관리 기능으로 특화.",
+            "mobile_use_or_play_ko": "사용자가 계약서 템플릿 선택 -> 빈칸(금액, 날짜) 입력 -> 터치 패드로 전자 서명 추가 -> 생체 인증으로 암호화 저장 후 PDF로 클라이언트 공유.",
+            "key_features_ko": [
+              "계약서 템플릿 동적 변수 입력",
+              "모바일 터치 전자 서명 및 서명 프리셋 저장",
+              "앱 실행 시 생체 인증(지문/Face ID) 보안 잠금"
+            ],
+            "solo_mvp_and_effort_ko": "PDF 템플릿 위에 텍스트 레이어를 렌더링하고 서명 이미지를 합성하는 라이브러리 활용. 암호화 저장소 구현 포함 약 3주 개발 소요.",
+            "strengths_limits_ko": "장점은 계약서 작성 및 서명의 빈도가 높은 프리랜서 타겟에게 명확한 효용을 준다는 점이며, 약점은 법적 구속력 있는 전자 서명 규격이나 블록체인 등 신뢰성 증명 측면에서 고도화가 요구될 수 있다는 점."
+          }
+        ],
+        "concept_comparison_ko": "세 가지 기획은 원본 앱의 핵심 역량인 'PDF 및 문서 처리·편집 기술'을 각각 소상공인 지출 관리(리시트맥스), 대학생 학습 관리(스터디웨이브), 프리랜서 계약 관리(세이프시그널)라는 구체적인 도메인 문제 해결과 결합했습니다. 리시트맥스는 OCR 자동화와 장부 생성으로 실무 편의성을 높이며, 스터디웨이브는 하이라이트를 학습 퀴즈로 전환하는 기능적 확장성이 강점입니다. 세이프시그널은 보안과 템플릿 채우기에 집중합니다. 세 기획 모두 개발 난이도는 중간 수준이며, 외부 라이브러리 및 오픈소스 PDF/OCR 툴을 활용하면 1인 개발이 충분히 가능합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 기획(리시트맥스)은 원본 앱의 '카메라 스캔 및 이미지-PDF 변환/병합'이라는 핵심 기능과 가장 직접적으로 맞닿아 있으면서도, 소상공인과 프리랜서의 세무 증빙이라는 뚜렷한 페인포인트를 해결합니다. 단순 뷰어나 편집기를 넘어 지속적인 문서 재방문율을 확보할 수 있는 비즈니스 연계성이 높고, 1인 개발 시 OCR 및 PDF 생성 오픈소스를 조합하여 현실적으로 MVP를 구현하기에 가장 명확한 구조를 지닙니다.",
+        "next_questions_ko": [
+          "모바일 기기 내에서 로컬 OCR(예: ML Kit)을 사용할 경우, 한글 영수증의 금액 및 날짜 인식 정확도가 실제 서비스 운영 수준을 충족하는가?",
+          "생성된 PDF 장부와 지출 데이터가 향후 세무 신고 프로그램이나 외부 스프레드시트와 원활하게 연동될 수 있는 내보내기 규격(CSV/Excel) 설계가 필요한가?",
+          "사용자가 문서를 보관할 때 로컬 저장소 외에 클라우드 백업을 반드시 지원해야 하는지, 초기 MVP 단계에서 로컬 온리(Local-only)로 범위를 좁히는 것이 타당한가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:37:05+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 2115,
+        "candidatesTokenCount": 2130,
+        "totalTokenCount": 8083,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2115
+          }
+        ],
+        "thoughtsTokenCount": 3838,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.pdfex.phototopdf.editor.converter.reader",
+        "product_kind": "app",
+        "selected_concept_title_ko": "리시트맥스: 소상공인 간편 영수증-PDF 장부",
+        "project_goal_and_audience_ko": "소상공인, 프리랜서, 1인 사업자를 위한 모바일 문서 생산성 앱으로, 종이 영수증과 청구서를 스마트폰 카메라로 스캔하면 금액과 날짜를 자동 인식하여 세무 증빙용 월간 PDF 장부로 간편하게 정리해 주는 실질적 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 '스마트폰 카메라를 통한 종이 문서 스캔 및 이미지-PDF 변환/병합' 핵심 경험을 유지하면서, 단순 파일 변환에서 벗어나 OCR 자동 텍스트 파싱, 지출 카테고리 분류, 월간 지출 리포트 PDF 자동 생성 기능을 결합하여 세무 증빙이라는 명확한 목적성을 부여했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 카메라로 종이 영수증을 촬영하면 앱 내부의 OCR 엔진이 날짜, 금액, 상호명을 자동으로 추출하여 입력 폼에 채워줍니다. 사용자는 간편하게 내용을 확인 및 수정 후 저장하며, 월말에는 버튼 한 번으로 해당 월의 모든 지출 내역 요약과 영수증 이미지들이 포함된 통합 PDF 장부를 생성해 세무사나 본인에게 공유할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "영수증 OCR 자동 인식 및 파싱",
+            "user_action_and_behavior_ko": "카메라로 영수증 촬영 시 이미지 전처리 후 OCR 모듈이 날짜, 금액, 상호명을 자동 추출하여 입력 필드에 반영하고, 사용자는 오인식된 항목만 터치하여 빠르게 수정할 수 있습니다.",
+            "practical_implementation_ko": "온디바이스 텍스트 인식을 위해 모바일 경량 OCR 라이브러리(예: ML Kit Text Recognition)를 연동하고, 정규식(Regex) 필터를 적용해 날짜와 금액 패턴을 추출합니다."
+          },
+          {
+            "feature_ko": "지출 카테고리별 분류 및 로컬 DB 관리",
+            "user_action_and_behavior_ko": "인식된 영수증 데이터를 식비, 소모품비, 교통비 등 카테고리로 태그 지정하여 로컬 데이터베이스에 안전하게 저장하고, 월별/카테고리별 지출 합계를 실시간 대시보드로 확인합니다.",
+            "practical_implementation_ko": "Android Room Database를 활용하여 지출 내역 엔티티를 설계하고, 날짜 및 카테고리 기준 쿼리를 통해 고속 집계 처리합니다."
+          },
+          {
+            "feature_ko": "월간 지출 증빙용 통합 PDF 장부 생성",
+            "user_action_and_behavior_ko": "사용자가 특정 월을 선택하고 '장부 PDF 생성'을 실행하면, 상단 월간 요약 표와 하단 개별 영수증 이미지가 정돈된 전문적인 세무 증빙용 PDF 파일이 생성되어 즉시 공유됩니다.",
+            "practical_implementation_ko": "Android PdfDocument API를 활용해 캔버스 기반으로 요약 표와 이미지 그리드 레이아웃을 코드로 직접 렌더링하고 앱 내부 캐시 디렉토리에 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 월별 지출 대시보드",
+            "contents_and_actions_ko": "이번 달 총 지출액, 카테고리별 지출 비율, '영수증 추가 스캔' 플로팅 버튼, 월별 필터 탭 제공. 항목 터치 시 상세 보기로 이동."
+          },
+          {
+            "screen_ko": "영수증 촬영 및 OCR 편집 화면",
+            "contents_and_actions_ko": "카메라 가이드라인 뷰, 촬영된 이미지 미리보기, OCR로 자동 채워진 금액/날짜/상호명 입력 폼, 카테고리 선택 드롭다운, '저장' 버튼."
+          },
+          {
+            "screen_ko": "월간 장부 PDF 미리보기 및 공유 화면",
+            "contents_and_actions_ko": "생성된 PDF 문서의 페이지별 미리보기 뷰어, 파일명 수정 필드, 카카오톡/이메일/클라우드로 즉시 내보내기 공유 액션 버튼."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin) 및 Jetpack Compose를 채택하여 반응형 UI와 원활한 카메라 제어를 구현합니다. 오프라인 우선(Offline-first) 구조를 적용하여 네트워크가 없는 환경에서도 영수증 스캔 및 로컬 저장이 가능하며, PDF 생성 등 무거운 작업은 Coroutine을 이용한 백그라운드 스레드에서 처리하여 UI 멈춤을 방지합니다.",
+        "data_and_storage_ko": [
+          "ReceiptEntity: id (PK, Long), date (Long), storeName (String), amount (Integer), category (String), imagePath (String), createdAt (Long). Room DB를 통해 로컬 저장.",
+          "MonthlySummary: 별도 테이블 없이 SQL 쿼리(SUM, GROUP BY)를 통해 실시간 월별 집계 연산 수행.",
+          "파일 저장: 촬영된 원본 영수증 이미지와 생성된 PDF 파일은 context.filesDir 내부 전용 디렉토리에 안전하게 저장하여 앱 삭제 시 함께 정리되도록 관리."
+        ],
+        "mvp_scope_ko": "카메라 촬영 및 기본 OCR 파싱, 로컬 SQLite 저장 및 리스트 조회, 단순 월간 합계 표시와 개별 영수증을 하나의 PDF로 병합해 공유하는 핵심 루프에만 집중합니다. 클라우드 자동 동기화나 복잡한 회계 소프트웨어 연동 등 부가 기능은 제외하여 3~4주 내에 완성도 높은 프로토타입을 구축합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 셋업 및 카메라/스캔 UI 구현",
+            "deliverable_and_check_ko": "Jetpack Compose 기반 기본 화면 구조 잡기, CameraX를 활용한 영수증 촬영 기능 구현. (확인: 카메라 권한 요청 및 사진 촬영 후 비트맵 정상 획득 여부)"
+          },
+          {
+            "stage_ko": "2단계: OCR 엔진 연동 및 텍스트 파싱 로직 구현",
+            "deliverable_and_check_ko": "ML Kit Text Recognition 연동 및 정규식을 통한 금액/날짜 추출 로직 작성. (확인: 샘플 영수증 이미지에서 금액과 날짜가 텍스트 필드에 올바르게 채워지는지 확인)"
+          },
+          {
+            "stage_ko": "3단계: Room DB 연동 및 대시보드/리스트 화면 구현",
+            "deliverable_and_check_ko": "지출 내역 저장 엔티티 및 DAO 구현, 홈 대시보드에서 월별 합계 및 카테고리별 리스트 표시. (확인: 데이터 추가/수정 후 대시보드 집계 수치가 정확히 반영되는지 확인)"
+          },
+          {
+            "stage_ko": "4단계: PDF 생성 모듈 및 공유 기능 구현",
+            "deliverable_and_check_ko": "PdfDocument API를 이용한 요약 표 + 영수증 이미지 PDF 렌더링 로직 구현 및 인텐트 기반 공유 기능 연동. (확인: 생성된 PDF 파일이 정상적으로 열리며 내부 레이아웃과 이미지가 깨지지 않는지 확인)"
+          }
+        ],
+        "possible_extensions_ko": "구글 드라이브 등 개인 클라우드 백업 기능, 엑셀(CSV) 형식 장부 내보내기, 사업자 등록번호 및 품목별 상세 세부 내역 다중 파싱 기능 추가.",
+        "risks_and_open_decisions_ko": [
+          "모바일 OCR 인식률이 조명 상태나 영수증 구김에 따라 저하될 수 있으므로, 사용자가 직관적으로 수정할 수 있는 입력 UI 보완이 필요함.",
+          "생성된 PDF 장부가 정식 세무 신고용 공식 양식으로 완벽히 대체되지 않을 수 있어 보조 증빙 자료 용도임을 안내하는 문구 표기 필요.",
+          "많은 영수증 누적 시 로컬 이미지 용량이 증가할 수 있으므로 추후 이미지 압축 품질 최적화 방안을 검토해야 함."
+        ],
+        "draft_status_ko": "본 문서는 '리시트맥스: 소상공인 간편 영수증-PDF 장부' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않은 계획 단계의 자료입니다."
+      },
+      "plan_at": "2026-11-30T07:37:21+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2873,
+        "candidatesTokenCount": 2091,
+        "totalTokenCount": 7185,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2873
+          }
+        ],
+        "thoughtsTokenCount": 2221,
+        "serviceTier": "standard"
+      }
     }
   }
 }

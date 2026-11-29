@@ -29645,6 +29645,183 @@
         "thoughtsTokenCount": 3603,
         "serviceTier": "standard"
       }
+    },
+    "google:com.pdfdo.editor.converter.photo.reader": {
+      "app_key": "google:com.pdfdo.editor.converter.photo.reader",
+      "name": "PDFDo: PDF Converter & Editor",
+      "developer": "Jushi Photo Editor",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.pdfdo.editor.converter.photo.reader&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.pdfdo.editor.converter.photo.reader",
+        "product_kind": "app",
+        "original_experience_ko": "PDFDo는 스마트폰에서 문서 읽기, 마크업 편집, 서명, 사진 및 텍스트의 PDF 변환, 카메라 스캔, PDF 병합 및 분할 등 일상적인 문서 관리 작업을 하나의 앱에서 수행하는 올인원 생산성 도구입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 PDF 리더, 그리기 마크업 편집, 서명, 이미지/텍스트의 PDF 변환 및 역변환, 카메라 스캔, 병합 및 분할 기능을 제공함을 확인했습니다.",
+          "외부 클라우드 서비스 연동, 보안 암호화 수준, OCR 인식 정확도, 인앱 결제 구조 등은 스토어 설명에 명시되어 있지 않아 실제 구현 시 추가 검증이 필요합니다."
+        ],
+        "valuable_elements_ko": [
+          "다양한 문서 작업(읽기, 스캔, 변환, 편집, 서명, 정리)을 단일 앱으로 통합하여 사용자가 여러 앱을 오가지 않고 모바일 환경에서 문서를 완결할 수 있는 편리한 사용자 흐름을 제공합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "싸인투고 현장 문서 퀵",
+            "core_idea_ko": "외근 및 현장 업무 종사자(공인중개사, 보험 설계사, 배송 기사 등)를 타겟으로 하여, 현장에서 종이 문서를 카메라로 스캔하고 즉시 주요 항목 체크, 서명, 암호화된 PDF 변환 및 공유를 원스톱으로 처리하는 특화 생산성 앱입니다.",
+            "what_to_keep_ko": "카메라 스캔으로 디지털 문서 생성, 그리기 도구를 활용한 서명 및 마크업, 최종 PDF 생성 및 공유 기능을 그대로 계승합니다.",
+            "what_to_change_ko": "범용적인 문서 관리 툴에서 벗어나, 현장 계약 및 확인서 작성에 최적화된 간편 템플릿 오버레이, 빠른 서명 요청, 임시 보안 링크 공유 기능을 추가하여 작업 단계를 대폭 단축합니다.",
+            "mobile_use_or_play_ko": "현장에서 앱 실행 -> '간편 계약 모드' 선택 후 종이 서류 촬영 -> 자동 자르기 및 보정 후 화면 상에 직접 서명 및 체크 -> 즉시 암호화된 PDF로 변환되어 메신저나 링크로 클라이언트에게 전달.",
+            "key_features_ko": [
+              "스마트 문서 경계 인식 및 자동 보정 스캐너",
+              "터치 기반 간편 서명 및 마크업 레이어 적용",
+              "원클릭 암호화 PDF 변환 및 메신저 공유 연동"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 PDF 렌더링/생성 라이브러리와 카메라 Intent 기반 스캔 모듈을 조합하여 구현하며, 1인 개발 시 UI 단순화와 기본 파일 입출력 안정화에 집중하여 중간 난이도로 개발 가능합니다.",
+            "strengths_limits_ko": "특정 직군(현장 영업 및 계약직)에게 압도적인 편의성을 제공할 수 있으나, 카메라 촬영 환경에 따른 화질 저하와 모바일 기기 간 보안 저장소 관리의 복잡성이 약점입니다."
+          },
+          {
+            "title_ko": "스터디PDF 스마트 마커",
+            "core_idea_ko": "학생과 연구자를 대상으로 무거운 PDF 교재나 논문을 스마트폰에서 읽으면서 핵심 텍스트를 발췌하고, 밑줄 및 메모를 자동 추출하여 학습용 요약 노트나 퀴즈 카드로 변환해 주는 학습 특화 문서 뷰어 앱입니다.",
+            "what_to_keep_ko": "PDF 뷰어 기능을 통한 문서 열람, 밑줄·취소선 등 그리기 마크업 도구, 필요한 페이지만 추출하는 분할 기능을 유지합니다.",
+            "what_to_change_ko": "단순 보기 및 편집을 넘어 마크업한 텍스트를 자동으로 인식·추출하여 별도의 '요약 노트 드로어'에 모아주고, 이를 바탕으로 플래시카드나 퀴즈 형태로 재생산하는 학습 지원 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "학습용 PDF 파일 불러오기 -> 읽기 도중 중요 문장 드래그 및 밑줄 마크업 -> 우측 '노트 보관함'에 발췌 텍스트가 자동 정리됨 -> 터치 한 번으로 해당 페이지 요약본 PDF 생성 및 공유.",
+            "key_features_ko": [
+              "마크업 텍스트 자동 추출 및 요약 노트함 연동",
+              "학습에 최적화된 페이지 분할 및 북마크 트리",
+              "발췌 내용 기반 미니 퀴즈 및 플래시카드 생성"
+            ],
+            "solo_mvp_and_effort_ko": "PDF 텍스트 레이어 파싱 라이브러리와 터치 이벤트 좌표를 활용한 하이라이트 오버레이 구현이 핵심이며, 1인 개발 시 텍스트 파싱 정확도 검증에 상대적으로 공수가 듭니다.",
+            "strengths_limits_ko": "태블릿 및 모바일로 공부하는 학생층에게 소구력이 높지만, 이미지 기반(스캔된) PDF의 경우 OCR 기능이 동반되어야 하므로 구현 범위가 넓어질 수 있습니다."
+          },
+          {
+            "title_ko": "포켓 영수증 북",
+            "core_idea_ko": "소상공인 및 프리랜서를 위해 종이 영수증과 지출 증빙 자료를 스마트폰 카메라로 간편하게 촬영하고, 자동으로 월별 PDF 문서로 병합 및 분류하여 세무 증빙용 서류를 완성하는 비즈니스 문서 툴입니다.",
+            "what_to_keep_ko": "사진을 PDF로 변환하는 기능, 여러 개의 PDF 파일을 하나로 합치는 병합 기능, 최종 문서의 서명 및 관리 기능을 계승합니다.",
+            "what_to_change_ko": "범용 파일 관리에서 벗어나 영수증 촬영 즉시 날짜와 금액을 태깅하고, 월말에 자동으로 하나의 마스터 PDF로 병합해 주는 지출 증빙 전용 워크플로우를 구축합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 카메라로 영수증 촬영 -> 금액 및 메모 입력 후 PDF 페이지로 즉시 추가 -> 월말에 '월간 정산 PDF 생성' 버튼을 눌러 모든 영수증이 병합된 최종 지출 보고서 완성 및 서명.",
+            "key_features_ko": [
+              "영수증 연속 촬영 및 즉시 PDF 페이지 추가",
+              "월별 자동 폴더링 및 다중 PDF 병합 엔진",
+              "지출 보고서 서명 승인 및 이메일/클라우드 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 데이터베이스와 이미지-PDF 변환 라이브러리를 결합하여 영수증 메타데이터와 파일 경로를 관리하는 방식으로, 1인 개발자가 비교적 빠르게 구현 가능한 MVP 수준입니다.",
+            "strengths_limits_ko": "실질적인 자영업자의 세무 준비 피로를 덜어주는 장점이 있으나, 장기 보관에 따른 로컬 저장소 용량 압박과 클라우드 백업 부재 시 데이터 유실 위험이 약점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(싸인투고)는 현장 계약 및 서명에 특화하여 빠른 업무 처리를 돕고, 두 번째 아이디어(스터디PDF)는 학습자의 텍스트 발췌와 노트 정리에 초점을 맞추며, 세 번째 아이디어(포켓 영수증 북)는 소상공인의 지출 증빙과 월별 병합 자동화에 집중합니다. 세 기획 모두 원본의 PDF 변환·편집·서명 기능을 고유의 타겟 사용자 문제 해결에 맞게 분화시켰으며, 제작 난이도는 파일 입출력 및 UI 최적화 측면에서 유사한 중간 수준입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "싸인투고 현장 문서 퀵은 모바일 기기의 특성(카메라, 터치 서명, 빠른 메신저 공유)을 가장 직관적으로 결합한 모델입니다. 원본 앱의 핵심 기능인 스캔, 서명, PDF 변환을 현장 계약이라는 명확한 페인 포인트와 연결하여 실용성이 높으며, 1인 개발자가 핵심 기능 중심의 MVP를 구현하고 테스트하기에 적합합니다.",
+        "next_questions_ko": [
+          "카메라로 촬영한 이미지를 PDF로 변환할 때 화질과 파일 용량 간의 최적 균형점을 맞추기 위해 어떤 압축 라이브러리를 사용할 것인가?",
+          "모바일 화면에서 터치로 입력한 서명이 유효한 형태의 이미지로 안전하게 PDF 레이어에 병합되는 방식을 어떻게 구현할 것인가?",
+          "로컬 저장소에 생성된 PDF 파일들이 기기 변경이나 앱 삭제 시 유실되지 않도록 최소한의 백업 체계를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:35:19+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 2012,
+        "candidatesTokenCount": 2167,
+        "totalTokenCount": 8358,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2012
+          }
+        ],
+        "thoughtsTokenCount": 4179,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.pdfdo.editor.converter.photo.reader",
+        "product_kind": "app",
+        "selected_concept_title_ko": "싸인투고 현장 문서 퀵",
+        "project_goal_and_audience_ko": "외근 및 현장 업무 종사자(공인중개사, 보험 설계사, 배송 기사 등)를 타겟으로 하여, 현장에서 종이 문서를 카메라로 스캔하고 즉시 주요 항목 체크, 서명, 암호화된 PDF 변환 및 공유를 원스톱으로 처리하는 특화 생산성 앱입니다. 현장 계약 체결 시간을 대폭 단축하고 서류 분실 위험을 방지하는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 기능인 카메라 스캔, 터치 서명, PDF 변환 기능을 계승하면서, 범용적인 문서 관리 툴에서 벗어나 현장 계약 및 확인서 작성에 최적화된 간편 템플릿 오버레이, 빠른 서명 요청, 임시 보안 링크 공유 기능을 추가하여 작업 단계를 단축했습니다.",
+        "core_user_experience_ko": "사용자는 현장에서 앱을 실행한 후 간편 계약 모드를 선택하고 종이 서류를 스마트폰 카메라로 촬영합니다. 시스템은 문서 경계를 자동으로 인식하여 보정한 뒤 화면에 띄우고, 사용자는 터치로 직접 서명이나 체크를 입력합니다. 작업 완료 시 시스템은 즉시 암호화된 PDF로 변환하며, 사용자는 메신저나 공유 링크를 통해 클라이언트에게 곧바로 전달할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "스마트 문서 경계 인식 및 자동 보정 스캐너",
+            "user_action_and_behavior_ko": "카메라로 문서를 촬영하면 앱이 실시간으로 문서 모서리를 감지하여 원근을 보정하고 흑백/컬러 필터를 적용해 깨끗한 디지털 문서를 생성합니다.",
+            "practical_implementation_ko": "Android CameraX API와 오픈소스 문서 스캔 라이브러리를 활용하여 구현합니다."
+          },
+          {
+            "feature_ko": "터치 기반 간편 서명 및 마크업 레이어 적용",
+            "user_action_and_behavior_ko": "생성된 문서 이미지 위에 터치로 서명을 남기고, 중요 항목에 체크나 텍스트 메모를 오버레이하여 계약의 유효성을 확보합니다.",
+            "practical_implementation_ko": "커스텀 Canvas 뷰를 구현하여 터치 좌표를 수집하고 비트맵으로 렌더링한 뒤 문서 이미지와 합성합니다."
+          },
+          {
+            "feature_ko": "원클릭 암호화 PDF 변환 및 메신저 공유 연동",
+            "user_action_and_behavior_ko": "편집된 이미지를 PDF 문서로 패키징하고 비밀번호를 설정한 뒤, 카카오톡이나 이메일 등 외부 메신저로 간편하게 공유합니다.",
+            "practical_implementation_ko": "Android 호환 PDF 생성 라이브러리를 사용하고 Android Intent ACTION_SEND를 통해 외부 앱 공유 기능을 연동합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 모드 선택 화면",
+            "contents_and_actions_ko": "최근 작성 문서 목록 표시, 간편 계약 스캔 시작 버튼 제공, 설정 메뉴 진입."
+          },
+          {
+            "screen_ko": "카메라 스캔 및 자동 보정 화면",
+            "contents_and_actions_ko": "실시간 카메라 프리뷰, 문서 경계선 가이드 표시, 수동 및 자동 촬영 버튼, 촬영 후 영역 조정 기능."
+          },
+          {
+            "screen_ko": "서명 및 편집 화면",
+            "contents_and_actions_ko": "스캔된 문서 뷰어, 하단 서명 패드 및 텍스트 추가 툴바, 완료 및 PDF 변환 버튼."
+          },
+          {
+            "screen_ko": "변환 완료 및 공유 화면",
+            "contents_and_actions_ko": "생성된 PDF 미리보기, 비밀번호 설정 옵션, 메신저 및 클라우드 공유 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Android 네이티브(Kotlin) 기반으로 개발하여 카메라 제어, 로컬 파일 I/O, PDF 변환 처리에서 성능 안정성을 확보합니다. 핵심 모듈은 CameraX 기반 스캔 모듈, Canvas 기반 서명 오버레이 모듈, PDF 생성 및 비밀번호 암호화 모듈로 구성합니다. 크로스플랫폼 대비 카메라 프리뷰와 실시간 이미지 처리의 성능을 위해 네이티브를 선택합니다.",
+        "data_and_storage_ko": [
+          "DocumentEntity: 문서 고유 ID, 제목, 생성 일시, 원본 이미지 경로, 편집된 PDF 경로, 서명 상태를 포함하는 로컬 DB 모델로 Room DB를 통해 관리.",
+          "File Storage: 앱 내부 전용 디렉토리(context.filesDir)에 스캔된 이미지와 PDF 파일을 안전하게 저장하여 외부 접근을 차단.",
+          "결정 과제: 장기 보관을 위한 외부 클라우드 연동 여부는 추후 사용자 피드백에 따라 결정."
+        ],
+        "mvp_scope_ko": "MVP는 카메라 촬영 및 자동 경계 보정, 터치 서명 추가, PDF 변환 및 기본 공유 기능으로 한정합니다. 클라우드 자동 백업, OCR 텍스트 자동 추출, 고급 템플릿 편집 같은 부가 기능은 제외하여 1인 개발자가 핵심 사용자 흐름을 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 카메라 스캔 구현",
+            "deliverable_and_check_ko": "CameraX를 이용한 문서 촬영 화면 구현 및 이미지 저장 확인. 앱을 실행해 카메라 프리뷰가 정상 작동하고 사진이 저장되는지 프로토타입에서 확인."
+          },
+          {
+            "stage_ko": "2단계: 터치 서명 및 PDF 변환 모듈 연동",
+            "deliverable_and_check_ko": "Canvas 서명 기능과 PDF 변환 라이브러리 연동. 촬영한 이미지에 서명을 얹어 PDF로 내보내기가 정상 수행되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 문서 목록 관리 및 공유 기능 완성",
+            "deliverable_and_check_ko": "Room DB를 이용한 로컬 문서 목록 관리 화면 및 Intent 공유 기능 구현. 앱 내에서 문서를 관리하고 메신저로 전송 가능한지 확인."
+          }
+        ],
+        "possible_extensions_ko": "핵심 경험을 해치지 않는 선에서 OCR 기능을 통한 계약서 텍스트 자동 인식, 자주 쓰는 계약서 양식 템플릿 저장 기능, 생체 인증을 통한 문서함 보안 강화 기능을 나중에 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "다양한 Android 기기에서 카메라 조명 조건에 따른 문서 경계 인식 정확도 저하 위험이 존재하며 수동 보정 UI를 보완하여 해결해야 합니다.",
+          "PDF 생성 및 암호화 라이브러리의 메모리 소비량과 대용량 이미지 처리 시 OutOfMemory 에러 발생 가능성을 테스트해야 합니다.",
+          "로컬 저장된 민감한 계약 문서의 보안 유지를 위해 앱 레벨의 암호화 저장소 적용 여부를 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 싸인투고 현장 문서 퀵 앱의 실제 구현, 사용자 테스트, 성능 측정이 완료되지 않은 1인 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-11-30T07:35:35+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2714,
+        "candidatesTokenCount": 1794,
+        "totalTokenCount": 7477,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2714
+          }
+        ],
+        "thoughtsTokenCount": 2969,
+        "serviceTier": "standard"
+      }
     }
   }
 }

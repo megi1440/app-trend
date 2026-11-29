@@ -32236,6 +32236,528 @@
         "thoughtsTokenCount": 3361,
         "serviceTier": "standard"
       }
+    },
+    "google:kr.co.simplebestapp.phonemirror": {
+      "app_key": "google:kr.co.simplebestapp.phonemirror",
+      "name": "폰거울",
+      "developer": "저스트엠",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=kr.co.simplebestapp.phonemirror&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:kr.co.simplebestapp.phonemirror",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰 전면 카메라를 활용해 별도의 물리 거울 없이 언제 어디서나 얼굴을 확인할 수 있게 해주는 생활 도구 앱 경험입니다. 밝기 조절, 확대, 어두운 곳 조명 극대화 등 기본적인 시각적 편의 기능을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 전면 카메라 미러, 밝기 조절, 확대, 야간 밝기 최대화, 셀카 모드가 제공됨을 확인했습니다.",
+          "카메라 해상도 최적화, 기기 호환성 리스트, 배터리 소모 방지 대책 등의 기술적 세부 사항은 스토어 정보에 명시되지 않아 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "별도의 복잡한 조작 없이 앱 실행 즉시 카메라 프리뷰로 전환되는 빠른 접근성은 도구 앱으로서 핵심 가치입니다.",
+          "어두운 환경에서의 밝기 최대화나 확대 기능은 물리 거울이 대체할 수 없는 스마트폰만의 명확한 장점입니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "AR 뷰티·디테일 그루밍 미러",
+            "core_idea_ko": "전면 카메라 거울 기능에 정밀 확대 프리즈(Freeze) 기능과 대칭 맞춤형 그리드, 조명 시뮬레이션 가이드를 결합하여 메이크업이나 렌즈 착용 등 세밀한 그루밍을 돕는 유틸리티 앱입니다.",
+            "what_to_keep_ko": "앱 실행 즉시 거울 화면으로 진입하는 빠른 접근성과 밝기 제어 기능을 그대로 계승합니다.",
+            "what_to_change_ko": "단순히 실시간으로 반사하는 것을 넘어, 화면을 일시 정지하여 확대 검사하거나, 얼굴 좌우 대칭을 잡는 그리드와 다양한 조명 환경 프리셋을 추가해 실용성을 높입니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 전면 카메라 프리뷰 확인, 눈썹이나 렌즈 착용 부위를 정밀하게 보기 위해 화면 '정지(Freeze)' 버튼 터치, 확대 슬라이더로 세부 영역 확인 후 해제.",
+            "key_features_ko": [
+              "정밀 화면 프리즈 및 고배율 확대",
+              "좌우 대칭 및 정렬 그리드 가이드",
+              "실내/야외 조명 색온도 시뮬레이션 프리셋"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 CameraX API를 활용한 기본 프리뷰 구현에 SurfaceView 캡처 및 비트맵 확대/축소 로직을 결합하는 수준으로, 1인 개발 시 2~3주 내 MVP 구현이 가능합니다.",
+            "strengths_limits_ko": "기존 단순 거울 앱 대비 확실한 실용적 차별점이 있으나, 고배율 확대 시 카메라 노이즈와 해상도 저하 문제를 소프트웨어적으로 보완해야 하는 과제가 있습니다."
+          },
+          {
+            "title_ko": "폼체크 자세·실루엣 미러",
+            "core_idea_ko": "전/후면 카메라 미러 프리뷰 위에 과거의 자세 실루엣(Ghost)이나 수평/수직 가이드라인을 겹쳐서 홈트레이닝 자세나 착장을 비교·점검할 수 있는 생활 도구 앱입니다.",
+            "what_to_keep_ko": "스마트폰 화면을 대형 거울처럼 활용하는 직관적인 카메라 프리뷰 구조를 유지합니다.",
+            "what_to_change_ko": "얼굴 확인용 단방향 거울에서 벗어나, 전신 또는 상체 핏을 다루며 반투명 이미지 오버레이를 통해 자세나 스타일링의 변화를 비교하는 기능으로 확장합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 전신 거울 모드 선택, 올바른 자세의 가이드라인 오버레이 켜기, 내 현재 자세와 비교하며 정렬 맞추기.",
+            "key_features_ko": [
+              "반투명 실루엣 오버레이 비교",
+              "수평계 및 전신 정렬 가이드",
+              "착장 및 홈트 자세 비교 캡처"
+            ],
+            "solo_mvp_and_effort_ko": "CameraX 프리뷰 위에 투명도 조절이 가능한 ImageView 레이어를 얹는 구현으로 난이도는 낮으나, 전신 촬영을 위한 UI 레이아웃 설계에 시간이 소요됩니다.",
+            "strengths_limits_ko": "홈트 및 패션 체크라는 명확한 타겟층이 장점이지만, 삼각대나 거치대가 필수적인 사용 환경 제약이 존재합니다."
+          },
+          {
+            "title_ko": "미러 퀵 메모 노트",
+            "core_idea_ko": "거울을 보며 즉시 떠오르는 아이디어나 수정 사항을 거울 화면 위에 바로 메모하고 캡처하여 저장할 수 있는 결합형 유틸리티 앱입니다.",
+            "what_to_keep_ko": "즉각적인 얼굴 확인 및 간편한 화면 밝기 조절 기능을 계승합니다.",
+            "what_to_change_ko": "보는 기능에만 그치지 않고, 거울 위에 터치 드로잉과 텍스트 메모를 오버레이하여 기록하고 빠르게 공유/저장하는 워크플로우를 도입합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 거울 화면 확인 중 스와이프하여 드로잉 모드 진입, 거울 위에 손가락으로 수정할 메이크업 포인트나 메모 작성, 원탭 캡처 저장.",
+            "key_features_ko": [
+              "거울 화면 위 실시간 드로잉/텍스트 오버레이",
+              "갤러리 이동 없는 퀵 스냅샷 저장함",
+              "임시 체크리스트 템플릿 연동"
+            ],
+            "solo_mvp_and_effort_ko": "카메라 프리뷰 위에 커스텀 Canvas 뷰를 얹어 터치 좌표를 그리는 방식으로, 1인 개발 시 구현 난이도 보통 수준입니다.",
+            "strengths_limits_ko": "메모와 거울의 결합이 독특하지만, 거울 화면 위에 무언가를 적는 주된 유저 시나리오가 얼마나 빈번할지 수요 검증이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "아이디어 1은 세밀한 그루밍이라는 명확한 목적을 위해 기존 거울 앱의 기능을 가장 직관적으로 발전시켰으며 구현 리스크가 낮습니다. 아이디어 2는 전신/자세 체크로 확장성이 좋으나 거치 환경의 제약이 있습니다. 아이디어 3은 독창적이나 거울 위 드로잉이라는 사용 습관 형성이 불확실할 수 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 '얼굴 확인 및 디테일 파악'이라는 정체성을 가장 잘 계승하면서도, 화면 정지 및 확대라는 실용적 개선을 통해 단순 거울 앱과의 차별성을 확실히 확보할 수 있습니다. 안드로이드 표준 카메라 API로 1인 개발이 용이하다는 점도 큰 장점입니다.",
+        "next_questions_ko": [
+          "고배율 확대 시 카메라 줌과 디지털 줌 간의 화질 저하를 어떤 UI/UX 방식으로 보완할 것인가?",
+          "화면 프리즈 기능 구현 시 메모리 점유율과 응답 속도에 무리가 없는가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:24:35+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1395,
+        "candidatesTokenCount": 1818,
+        "totalTokenCount": 6352,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1395
+          }
+        ],
+        "thoughtsTokenCount": 3139,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:kr.co.simplebestapp.phonemirror",
+        "product_kind": "app",
+        "selected_concept_title_ko": "AR 뷰티·디테일 그루밍 미러",
+        "project_goal_and_audience_ko": "메이크업, 렌즈 착용, 면도 등 세밀한 그루밍 작업이 필요한 스마트폰 사용자를 위한 유틸리티 앱입니다. 일반 거울 앱의 단순 반사 한계를 넘어, 화면 정지(Freeze), 고배율 확대, 대칭 가이드, 조명 프리셋을 제공하여 손거울로 확인하기 어려운 세부 부위를 정확하게 점검할 수 있는 실용적 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '앱 실행 즉시 전면 카메라 프리뷰가 구동되는 빠른 접근성'과 '밝기 제어 기능'을 그대로 계승합니다. 차별점으로는 단순 실시간 반사를 넘어 화면을 멈추고 고배율로 확대하는 '프리즈 기능', 얼굴 균형을 잡는 '좌우 대칭 그리드', 그리고 다양한 환경을 시뮬레이션하는 '조명 색온도 프리셋'을 도입하여 그루밍 도구로서의 전문성을 높였습니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하면 즉시 전면 카메라가 켜져 거울 화면을 보여줍니다. 눈썹이나 렌즈 등 세부 조절이 필요할 때 화면 하단의 '정지(Freeze)' 버튼을 누르면 현재 프레임이 비트맵으로 고정되며, 두 손가락 핀치 줌이나 슬라이더로 원하는 부위를 확대해 세밀하게 확인할 수 있습니다. 또한 그리드 버튼을 눌러 대칭 가이드를 켜거나 조명 프리셋을 변경해 다양한 환경 속 모습을 미리 점검할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 프리뷰 및 즉시 구동",
+            "user_action_and_behavior_ko": "앱 실행 시 권한 확인 후 1초 이내 전면 카메라 프리뷰 송출, 지연 없는 실시간 반사 제공.",
+            "practical_implementation_ko": "안드로이드 CameraX 라이브러리의 PreviewUseCase를 활용해 생명주기에 맞춘 안정적인 카메라 세션 구축."
+          },
+          {
+            "feature_ko": "화면 프리즈 및 고배율 확대",
+            "user_action_and_behavior_ko": "정지 버튼 터치 시 현재 카메라 프레임을 정지시키고 핀치 줌을 통해 최대 4배까지 세부 확인 가능.",
+            "practical_implementation_ko": "SurfaceView 또는 TextureView의 비트맵 캡처를 활용해 프레임을 고정하고 Matrix와 ScaleGestureDetector를 결합하여 확대/이동 구현."
+          },
+          {
+            "feature_ko": "대칭 맞춤 그리드 및 조명 시뮬레이션",
+            "user_action_and_behavior_ko": "오버레이 그리드를 토글하여 좌우 균형 확인, 화면 색온도 오버레이 조절로 실내/야외 조명 환경 시뮬레이션.",
+            "practical_implementation_ko": "커스텀 Canvas 뷰를 통한 그리드 드로잉과 반투명 컬러 필터(BlendMode)를 적용한 오버레이 레이어 구현."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 거울 화면",
+            "contents_and_actions_ko": "전체 화면 카메라 프리뷰, 상단 밝기/조명 조절 버튼, 하단 프리즈(정지) 및 줌 슬라이더, 그리드 토글 버튼."
+          },
+          {
+            "screen_ko": "프리즈 검사 화면",
+            "contents_and_actions_ko": "정지된 이미지 표시, 확대/축소 및 패닝 조작 가능, 우측 상단의 '해제' 버튼 터치 시 실시간 프리뷰로 복귀."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 플랫폼 기기 호환성을 위해 Kotlin과 Jetpack Compose를 기반으로 UI를 구성하고, 카메라 제어는 비동기 처리 성능이 검증된 CameraX 라이브러리를 채택합니다. 비트맵 처리 및 오버레이 렌더링은 하드웨어 가속을 활용해 끊김 현상을 방지하며, 대안으로는 OpenGL ES를 고려할 수 있으나 MVP 단계에서는 표준 Canvas와 Matrix 변환으로 구현 복잡도를 낮춥니다.",
+        "data_and_storage_ko": [
+          "사용자 설정 상태 데이터(DataStore): 마지막으로 사용한 밝기 값, 조명 프리셋 선택 값, 그리드 표시 여부 등 UI 환경 설정을 로컬에 비동기 저장.",
+          "임시 이미지 데이터(Cache): 프리즈 기능 활성화 시 캡처된 비트맵은 메모리 캐시에 임시 저장되며 앱 종료 시 삭제 (별도 갤러리 저장 기능은 확장 단계로 분리)."
+        ],
+        "mvp_scope_ko": "안드로이드 CameraX 기반의 실시간 전면 카메라 프리뷰, 즉시 구동, 화면 정지(Freeze), 기본 핀치 줌, 그리고 화면 밝기 최대화 기능만 포함합니다. 복잡한 AR 필터, 사진 저장/공유 기능은 제외하며, 세밀한 그루밍 확인이라는 핵심 효용을 가장 빠르고 안정적으로 검증하기에 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 카메라 권한/프리뷰 구현",
+            "deliverable_and_check_ko": "안드로이드 스튜디오 프로젝트 세팅, CameraX 라이브러리 연동, 카메라 런타임 권한 요청 처리 및 메인 화면 프리뷰 송출 확인."
+          },
+          {
+            "stage_ko": "2단계: UI 컨트롤 및 밝기/프리즈 기능 개발",
+            "deliverable_and_check_ko": "화면 밝기 제어 모듈 구현, 프리즈 버튼 터치 시 비트맵 캡처 및 화면 고정 로직, 핀치 줌 동작 검증."
+          },
+          {
+            "stage_ko": "3단계: 그리드 가이드 및 조명 프리셋 오버레이 구현",
+            "deliverable_and_check_ko": "커스텀 캔버스를 이용한 대칭 그리드 오버레이, 색온도 필터 적용 및 UI 폴리싱 후 종합 테스트."
+          }
+        ],
+        "possible_extensions_ko": "사용자가 정지된 화면을 기기 갤러리에 저장하거나 비교할 수 있는 스냅샷 기능, 다양한 메이크업 컬러 팔레트 가이드 오버레이, 저조도 환경을 위한 전면 소프트 플래시(화면 백라이트 발광) 기능 추가.",
+        "risks_and_open_decisions_ko": [
+          "고배율 확대 시 발생하는 이미지 노이즈 및 해상도 저하 문제를 소프트웨어적으로 얼마나 보정할 것인지 결정 필요",
+          "다양한 안드로이드 기기별 전면 카메라 미러링 기본 설정 차이에 따른 일관된 좌우 반전 처리 방식 검증",
+          "장시간 카메라 사용 시 발열 및 배터리 소모에 대한 최적화 방안 수립 필요"
+        ],
+        "draft_status_ko": "본 문서는 AR 뷰티·디테일 그루밍 미러 앱의 1인 개발을 위한 설계 초안이며, 실제 기기별 성능 측정이나 필드 테스트는 완료되지 않았습니다."
+      },
+      "plan_at": "2026-11-30T07:24:50+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 2034,
+        "candidatesTokenCount": 1761,
+        "totalTokenCount": 6200,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2034
+          }
+        ],
+        "thoughtsTokenCount": 2405,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:c3073f3145d38376adfd": {
+      "app_key": "itch:c3073f3145d38376adfd",
+      "name": "Setinhas Legais pra Caramba [Free] [Puzzle] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://guilhermelockermann.itch.io/setinhas-legais-pra-caramba",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:c3073f3145d38376adfd",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문과 AI 해석에 따르면, 원작은 화살표(Setinhas)를 이용해 플레이어를 조작하여 목표 지점에 도달하는 단순한 형태의 퍼즐 게임입니다. 화살표 방향을 통한 이동 제어라는 시각적 규칙을 암시하나, 구체적인 퍼즐 룰이나 조작 방식은 스토어 설명이 극도로 짧아 미확인 상태입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 등록명은 Setinhas Legais pra Caramba이며 Windows용 무료 퍼즐 게임으로 분류됨.",
+          "화살표를 통해 플레이어를 조작해 목표 지점에 도달하는 것이 목적이라는 점 외에 구체적인 게임 규칙이나 스테이지 구성은 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "화살표라는 직관적인 시각적 디렉셔널 지시자를 핵심 조작 또는 경로 설계 도구로 삼는 점.",
+          "복잡한 액션 없이 미니멀한 구성으로 퍼즐의 순수 논리적 재미에 집중할 수 있는 잠재력."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "방향 지시자: 코드 아일랜드",
+            "core_idea_ko": "플레이어가 직접 실시간 이동하는 대신 필드 위에 방향 화살표 타일을 배치하여 캐릭터의 이동 경로를 프로그래밍하듯 설계하는 모바일 퍼즐 게임.",
+            "what_to_keep_ko": "화살표를 통한 이동 제어와 목표 지점 도달이라는 원작의 핵심 퍼즐 지향점을 계승함.",
+            "what_to_change_ko": "실시간 조작 대신 제한된 화살표 타일을 미리 배치하고 실행 버튼을 눌러 결과를 확인하는 턴제 프로그래밍 퍼즐 규칙으로 변경함.",
+            "mobile_use_or_play_ko": "사용자가 하단 인벤토리에서 화살표 타일을 골라 그리드 위에 배치한 뒤 실행 버튼을 누르면 캐릭터가 화살표 방향대로 이동하여 목적지에 도달하는지 관찰함.",
+            "key_features_ko": [
+              "드래그 앤 드롭 화살표 배치 시스템",
+              "자동 경로 시뮬레이션 및 실행 루프",
+              "제한된 타일 개수 제약 규칙"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 엔진과 타일맵을 활용해 1인 개발자가 약 3주 내에 MVP를 구현할 수 있으며 UI 드래그 구현이 주 작업임.",
+            "strengths_limits_ko": "직관적이면서도 깊이 있는 퍼즐 경험을 제공하나 기존 유사 프로그래밍 퍼즐 게임들과의 차별화된 테마가 요구됨."
+          },
+          {
+            "title_ko": "플릭 앤 애로우: 원웨이 미로",
+            "core_idea_ko": "캐릭터가 고정된 규칙으로 움직일 때 스와이프 제스처로 필드 위의 방향 전환 패널을 회전시켜 목적지로 유도하는 모바일 퍼즐 게임.",
+            "what_to_keep_ko": "화살표와 방향성이라는 시각적 조작의 직관성을 살려 공간 지각력을 시험하는 재미를 유지함.",
+            "what_to_change_ko": "단순 입력이나 패시브 이동을 터치 제스처로 오브젝트를 직접 조작해 동선을 바꾸는 액션 퍼즐 요소로 확장함.",
+            "mobile_use_or_play_ko": "화면을 터치해 특정 타일의 화살표 방향을 회전시키고 캐릭터가 이동을 시작할 때 올바른 경로를 통과하도록 타이밍과 방향을 맞춤.",
+            "key_features_ko": [
+              "터치 제스처 기반 방향 패널 회전",
+              "실시간 및 스텝별 연동 이동 메커니즘",
+              "장애물과 일회용 화살표 기믹"
+            ],
+            "solo_mvp_and_effort_ko": "2D 타일 회전 애니메이션과 간단한 제스처 인식을 통해 약 2~3주의 공수로 1인 개발 가능함.",
+            "strengths_limits_ko": "모바일 터치 환경에 최적화된 조작감이 장점이나 퍼즐 복잡도 증가 시 조작 피로도가 발생할 수 있음."
+          },
+          {
+            "title_ko": "방향 전환 버스: 디투어 파킹",
+            "core_idea_ko": "그리드 위에서 차량들이 화살표 교차로를 만나면 방향대로 꺾여 이동할 때 교차로의 화살표 방향을 바꿔 모든 차량이 사고 없이 목적지에 도달하게 하는 퍼즐 게임.",
+            "what_to_keep_ko": "화살표 방향에 따라 이동 경로가 결정되는 규칙과 목적지 도달 구조를 계승함.",
+            "what_to_change_ko": "단일 플레이어 조작에서 벗어나 다중 오브젝트의 흐름을 동시에 제어하는 군집 퍼즐 및 교통 흐름 설계로 확장함.",
+            "mobile_use_or_play_ko": "교차로마다 놓인 화살표 아이콘을 터치해 방향을 설정한 뒤 출발 버튼을 눌러 모든 차량이 충돌 없이 출구로 나가는지 확인함.",
+            "key_features_ko": [
+              "교차로 화살표 토글 메커니즘",
+              "다중 오브젝트 동시 이동 시뮬레이션",
+              "충돌 판정 및 실패 조건 관리"
+            ],
+            "solo_mvp_and_effort_ko": "2D 타일 기반의 간결한 그래픽과 상태 머신을 이용해 3~4주 내 1인 개발 가능함.",
+            "strengths_limits_ko": "대중적 퍼즐 룰이지만 기존 교통 퍼즐류와 유사해 보일 수 있어 독창적인 기믹이 필요함."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원작의 화살표와 방향 이동에서 출발하되 1안은 사전 프로그래밍, 2안은 실시간 회전 제스처, 3안은 교차로 제어 및 다중 오브젝트 흐름으로 차별화됨. 제작 난이도는 모두 1인 개발 범위 내임.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안은 원작의 화살표 조작 컨셉을 가장 밀도 있는 논리적 퍼즐 구조로 발전시켰으며 모바일 환경에서 정교한 조작 없이도 깊이 있는 사고를 유도하여 1인 개발자가 레벨 디자인 완성도에 집중하기에 가장 유리함.",
+        "next_questions_ko": [
+          "사전 타일 배치 방식에서 사용자가 경로 오류를 쉽게 파악할 수 있는 시각적 디버깅 피드백을 어떻게 구현할 것인가?",
+          "스테이지 초반부의 난이도 곡선을 완만하게 만들기 위해 어떤 신규 기믹을 순차적으로 도입할 것인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:28:44+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 1118,
+        "candidatesTokenCount": 1493,
+        "totalTokenCount": 7294,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1118
+          }
+        ],
+        "thoughtsTokenCount": 4683,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:c3073f3145d38376adfd",
+        "product_kind": "game",
+        "selected_concept_title_ko": "방향 지시자: 코드 아일랜드",
+        "project_goal_and_audience_ko": "복잡한 컨트롤 없이 직관적인 논리 사고와 프로그래밍적 재미를 즐기고 싶은 퍼즐 게임 팬과 캐주얼 게이머를 대상으로 합니다. 제한된 자원(화살표 타일)을 활용해 캐릭터를 목적지로 유도하는 몰입감 있는 퍼즐 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '화살표를 이용한 이동 제어와 목표 도달'이라는 핵심 경험을 충실히 계승합니다. 차별점으로는 실시간 조작 요소를 제거하고, 사용자가 직접 필드 위에 화살표 타일을 배치하여 이동 경로를 미리 설계하는 턴제 프로그래밍 퍼즐 규칙으로 전면 개편하여 전략성을 극대화했습니다.",
+        "core_user_experience_ko": "플레이어는 화면 하단의 인벤토리에서 상/하/좌/우 화살표 타일을 터치하여 그리드 위 원하는 위치로 드래그 앤 드롭합니다. 경로 배치가 완료되면 '실행' 버튼을 누르고, 시스템은 캐릭터가 배치된 화살표 순서대로 이동하는 애니메이션을 시뮬레이션합니다. 목표 지점에 도달하면 성공, 장애물이나 맵 밖으로 이탈하면 실패 피드백이 제공됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "드래그 앤 드롭 화살표 배치 시스템",
+            "user_action_and_behavior_ko": "하단 팔레트의 화살표를 그리드 칸에 끌어다 놓거나 탭하여 배치 및 회전할 수 있으며, 사용자는 시각적으로 경로를 구성하며 몰입감을 느낌.",
+            "practical_implementation_ko": "2D UI 레이캐스트와 터치 입력 이벤트를 처리하고, 그리드 좌표계(x, y)와 타일 데이터 구조를 매핑하여 구현."
+          },
+          {
+            "feature_ko": "자동 경로 시뮬레이션 및 실행 루프",
+            "user_action_and_behavior_ko": "실행 버튼 누름 시 캐릭터가 코드를 읽듯 화살표 방향을 순차 해석하여 이동하며, 실시간 시각적 피드백(이동 애니메이션) 제공.",
+            "practical_implementation_ko": "코루틴 또는 상태 기반 타이머를 사용하여 캐릭터의 위치 업데이트와 애니메이션 프레임을 순차적으로 처리."
+          },
+          {
+            "feature_ko": "타일 개수 제한 및 제약 규칙",
+            "user_action_and_behavior_ko": "각 레벨마다 사용할 수 있는 화살표 종류와 개수가 제한되어 최적의 경로를 고민하게 만듦.",
+            "practical_implementation_ko": "남은 타일 카운터 관리 로직과 스테이지별 제약 조건 검증 모듈 구축."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스테이지 선택 화면",
+            "contents_and_actions_ko": "레벨 목록 및 클리어 상태 표시, 스테이지 진입."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 메인 화면",
+            "contents_and_actions_ko": "그리드 맵, 캐릭터, 목표 지점, 하단 화살표 인벤토리, 실행 및 리셋 버튼."
+          },
+          {
+            "screen_ko": "결과 팝업 화면",
+            "contents_and_actions_ko": "성공/실패 판정, 다음 스테이지 이동 또는 재시도 버튼."
+          }
+        ],
+        "implementation_approach_ko": "가볍고 빠른 2D 게임 개발을 위해 Unity 엔진을 채택합니다. C# 스크립팅을 통해 그리드 좌표 관리, 타일 배치 상태 머신, 캐릭터 시뮬레이션 루프를 모듈화하여 구현합니다. 2D Tilemap 시스템을 활용하면 맵 디자인과 충돌 처리를 효율적으로 개발할 수 있습니다.",
+        "data_and_storage_ko": [
+          "StageData (JSON): 스테이지 ID, 그리드 크기(가로, 세로), 시작 위치, 목표 위치, 장애물 위치 배열, 사용 가능한 화살표 제한 개수",
+          "PlayerProgress (PlayerPrefs 또는 SQLite): 클리어한 최고 스테이지 번호, 각 스테이지별 최소 타일 사용 기록",
+          "데이터 저장 및 로드 시점: 앱 실행 시 프로필 로드, 스테이지 클리어 시 진행 상황 갱신."
+        ],
+        "mvp_scope_ko": "총 10개의 기본 스테이지, 상/하/좌/우 4가지 기본 화살표 타일, 드래그 앤 드롭 및 시뮬레이션 기능만 포함합니다. 사운드, 화려한 파티클, 커스텀 스킨 등 부가 요소는 제외하여 3주 내 핵심 퍼즐 루프를 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 그리드 맵 및 캐릭터 렌더링",
+            "deliverable_and_check_ko": "2D 그리드 시스템 구축 및 캐릭터 정적 배치 확인."
+          },
+          {
+            "stage_ko": "2단계: 드래그 앤 드롭 및 타일 배치 구현",
+            "deliverable_and_check_ko": "하단 인벤토리와 그리드 간 터치 인터랙션 개발."
+          },
+          {
+            "stage_ko": "3단계: 시뮬레이션 루프 및 승패 판정 로직",
+            "deliverable_and_check_ko": "화살표 방향에 따른 캐릭터 이동 및 충돌/도착 판정 구현."
+          },
+          {
+            "stage_ko": "4단계: UI 연동 및 10개 레벨 구성",
+            "deliverable_and_check_ko": "스테이지 선택 및 결과 팝업 추가, 테스트 플레이."
+          }
+        ],
+        "possible_extensions_ko": "방향을 90도 회전시키는 회전 타일, 일시정지 후 재개하는 조건부 타일, 유저가 직접 레벨을 만들고 공유하는 '레벨 에디터' 기능 확장 가능.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 작은 그리드 칸을 터치하고 드래그할 때의 조작 정확도 저하 위험 -> 터치 영역 확장 및 오프셋 보정 UI 적용 검토 필요.",
+          "스테이지 난이도 곡선이 너무 급격할 경우 유저 이탈 발생 가능 -> 초기 5개 스테이지의 튜토리얼 설계 보완 필요.",
+          "원작의 구체적인 레벨 디자인 규칙은 공개되지 않았으므로 독창적인 퍼즐 규칙 설계 필요."
+        ],
+        "draft_status_ko": "본 문서는 '방향 지시자: 코드 아일랜드'의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며, 실제 기기에서의 플레이테스트와 성능 최적화는 추후 구현 과정에서 검증되어야 합니다."
+      },
+      "plan_at": "2026-11-30T07:29:01+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 1672,
+        "candidatesTokenCount": 1700,
+        "totalTokenCount": 6447,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1672
+          }
+        ],
+        "thoughtsTokenCount": 3075,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.playstrom.keycap": {
+      "app_key": "google:com.playstrom.keycap",
+      "name": "マイキーキャップ — 癒しのクリッカーゲーム",
+      "developer": "SayGames Ltd",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.playstrom.keycap&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.playstrom.keycap",
+        "product_kind": "game",
+        "original_experience_ko": "기계식 키보드 커스터마이징이라는 마이너한 취미를 시각·청각적 ASMR과 방치형 클릭커 시스템으로 결합하여, 부품 수집과 타건의 쾌감을 제공하는 힐링 시뮬레이션 게임입니다. (공개된 스토어 정보 기반의 관측이며, 실제 내부 밸런스 구조는 미확인 상태의 해석입니다.)",
+        "source_facts_and_limitations_ko": [
+          "스토어 상에서 케이스, 스위치, 키캡 조합 및 ASMR 타건음, 3D 프린터 방치 제작, 미니게임, 고객 주문 시스템이 제공됨을 확인할 수 있습니다.",
+          "실제 사운드 리소스의 음향 엔진 구현 방식이나 구체적인 인앱 구매 구조, 네트워크 연동 여부는 스토어 설명만으로는 알 수 없는 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "마니아블한 기계식 키보드 부품 조합의 재미를 직관적인 터치 조작으로 풀어낸 점이 매력적입니다.",
+          "타건 시 발생하는 ASMR 사운드와 진동 피드백이 단순 반복 노동인 클릭커에 정서적 몰입감과 힐링 요소를 부여합니다.",
+          "부품 제작 및 업그레이드를 위한 방치형 시스템이 부담 없는 플레이를 유도합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로파이 비트 메이커: 키보드 스튜디오",
+            "core_idea_ko": "키보드 타이핑과 스위치별 ASMR 사운드를 활용해 Lo-Fi 음악 루프를 제작하고, 데스크 환경을 꾸미는 리듬·방치 융합 게임입니다.",
+            "what_to_keep_ko": "키보드 커스터마이징 요소와 스위치별 고유 ASMR 사운드 피드백, 데스크 환경 코디네이션의 재미를 그대로 계승합니다.",
+            "what_to_change_ko": "단순 재화 수집용 클릭커에서 벗어나, 타이핑 리듬에 따라 비트가 생성되는 음악 제작 루프와 청취자 만족도 시스템으로 규칙을 개편합니다.",
+            "mobile_use_or_play_ko": "유저가 화면을 탭하여 키보드를 두드리면, 적절한 스위치 사운드가 믹스되어 Lo-Fi 비트가 완성되고, 이를 통해 가상의 구독자를 모아 스튜디오를 확장합니다.",
+            "key_features_ko": [
+              "스위치별 악기 음원 매핑 시스템",
+              "방치형 비트 루프 오토 메이커",
+              "데스크 공간 음향 튜닝 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트 기반 데스크 에셋과 미리 녹음된 짧은 샘플 사운드를 조합하여, 1인 개발 시 사운드 에셋 관리와 리듬 판정 로직을 간소화한 MVP로 구현 가능합니다.",
+            "strengths_limits_ko": "ASMR과 음악 감상의 시너지가 높지만, 악기 매핑의 완성도와 반복적인 청취 피로도를 해결할 콘텐츠 확장성이 과제입니다."
+          },
+          {
+            "title_ko": "데스크 오가나이저: 미니멀 레이아웃 챌린지",
+            "core_idea_ko": "제한된 데스크 공간 안에 키보드, 모니터, 케이블, 소품을 최적의 형태로 배치하고 정리하는 공간 퍼즐 및 방치형 시뮬레이션입니다.",
+            "what_to_keep_ko": "데스크 매트, 조명, 주변 소품 등 작업 공간을 토탈 코디네이트하는 시각적 만족감과 소품 수집 요소를 계승합니다.",
+            "what_to_change_ko": "클릭 기반의 단순 진행 대신, 그리드 기반의 공간 효율화 및 배선 최적화 퍼즐 규칙을 도입하여 전략성과 정돈의 쾌감을 강화합니다.",
+            "mobile_use_or_play_ko": "주문서에 맞춰 데스크 가구와 주변 기기를 배치하고 케이블을 연결한 뒤, 작업 효율 수치가 올라가는 것을 지켜보며 보상을 획득합니다.",
+            "key_features_ko": [
+              "그리드 기반 데스크 공간 배치 퍼즐",
+              "케이블 라우팅 최적화 미니게임",
+              "작업 효율성에 따른 방치형 자원 생산"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 시스템과 드래그 앤 드롭 UI를 중심으로 구현하여 그래픽 제작 공수를 줄이고 퍼즐 로직 검증에 집중합니다.",
+            "strengths_limits_ko": "정리 정돈을 좋아하는 유저층에게 강한 어필이 되나, 기존 키보드 ASMR 타건감이라는 핵심 힐링 포인트가 희석될 수 있습니다."
+          },
+          {
+            "title_ko": "키보드 레스토어: 빈티지 공방",
+            "core_idea_ko": "오래되거나 고장 난 빈티지 키보드를 분해, 세척, 납땜, 윤활하여 복원하는 단계별 핸즈온 공방 시뮬레이션입니다.",
+            "what_to_keep_ko": "스위치 종류, 흡음재, 윤활 등 하드코어한 키보드 커스터마이징 디테일과 타건 테스트의 ASMR 사운드를 계승합니다.",
+            "what_to_change_ko": "무한 방치 클릭커 방식에서 탈피하여, 의뢰인별 스토리라인에 따른 수리·복원 프로세스(세척-납땜-조립-튜닝)를 순차적으로 해결하는 핸즈온 퍼즐 방식으로 변경합니다.",
+            "mobile_use_or_play_ko": "더러운 키보드를 세척액으로 닦고, 고장 난 스위치를 디솔더링 후 새 부품으로 교체한 뒤 최종 타건 테스트를 거쳐 의뢰인에게 전달합니다.",
+            "key_features_ko": [
+              "단계별 하드웨어 수리 및 모디파이 공정",
+              "스토리 기반 빈티지 의뢰인 시스템",
+              "커스텀 튜닝에 따른 리얼 타건음 변화 시뮬레이션"
+            ],
+            "solo_mvp_and_effort_ko": "정지 이미지와 터치 인터랙션을 결합한 단계별 분할 화면 UI로 구현하여, 복잡한 3D 모델링 없이도 깊이 있는 공방 체험을 1인이 구현할 수 있습니다.",
+            "strengths_limits_ko": "마니아층의 몰입도가 매우 높지만, 수리 공정이 반복되면 피로감이 커질 수 있어 자동화 요소의 조율이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(로파이 비트 메이커)은 원작의 ASMR과 청각적 쾌감을 음악 제작이라는 확장된 경험으로 연결하고, 2안(데스크 오가나이저)은 시각적 데스크 코디 요소를 공간 퍼즐로 발전시켰으며, 3안(키보드 레스토어)은 커스터마이징의 깊이를 수리·복원 공방 시뮬레이션으로 구체화했습니다. 1안과 3안은 원작의 ASMR 요소를 잘 계승하며, 3안은 마니아층의 몰입감 면에서 가장 뚜렷한 차별점을 가집니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "3안 '키보드 레스토어: 빈티지 공방'은 단순 클릭과 방치 위주의 원작에서 탈피해 '수리, 세척, 윤활, 조립'이라는 구체적인 공방 핸즈온 경험을 제공함으로써, 기계식 키보드 마니아들의 취향을 더욱 깊이 있게 저격합니다. ASMR 사운드와 모디파이의 매력을 극대화하면서도 명확한 플레이 목표(의뢰 해결)를 제시하여 1인 모바일 개발로도 밀도 높은 완성도를 낼 수 있습니다.",
+        "next_questions_ko": [
+          "수리 및 조립 공정의 단계가 유저에게 지루한 반복 작업이 되지 않고 손맛을 느끼게 하려면 UI/UX 인터랙션을 어떻게 설계해야 하는가?",
+          "다양한 스위치 및 케이스 조합에 따른 ASMR 사운드 리소스를 효율적으로 압축하고 관리할 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-11-30T07:40:36+09:00",
+      "brief_quota_day": "2026-11-30",
+      "brief_usage": {
+        "promptTokenCount": 2662,
+        "candidatesTokenCount": 2048,
+        "totalTokenCount": 8271,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2662
+          }
+        ],
+        "thoughtsTokenCount": 3561,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.playstrom.keycap",
+        "product_kind": "game",
+        "selected_concept_title_ko": "키보드 레스토어: 빈티지 공방",
+        "project_goal_and_audience_ko": "기계식 키보드 마니아와 손맛 있는 공방 시뮬레이션을 선호하는 모바일 유저를 대상으로 합니다. 무한 방치 클릭커의 단순함을 넘어, 오래된 키보드를 직접 수리하고 복원하는 핸즈온 과정과 고품질 ASMR 타건음을 통해 깊은 몰입감과 성취감을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 정체성인 하드코어한 키보드 부품 조합과 ASMR 타건음의 매력은 충실히 계승합니다. 차별점으로 단순 방치형 클릭커 구조를 탈피하고, 의뢰인별 스토리라인에 따른 세척, 디솔더링, 납땜, 윤활, 조립이라는 순차적 수리 퍼즐 공정으로 전면 개편했습니다.",
+        "core_user_experience_ko": "사용자는 의뢰인의 사연이 담긴 더럽고 고장 난 빈티지 키보드를 받아듭니다. 화면을 터치하고 드래그하여 먼지와 오염을 세척하고, 인두기로 고장 난 스위치를 교체하며, 스위치에 윤활제를 바르는 등의 손끝 조작을 수행합니다. 최종적으로 완성된 키보드로 타이핑 테스트를 하며 찰진 ASMR 사운드를 즐기고 의뢰인에게 보상을 받습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "단계별 빈티지 수리 공방",
+            "user_action_and_behavior_ko": "세척액 도포 및 스와이프를 통한 오염 제거, 핀셋으로 키캡 분리, 납땜 도구를 이용한 스위치 디솔더링 및 솔더링 조작을 수행합니다. 수리 단계가 진행될수록 깔끔하게 복원되는 시각적 피드백과 손맛을 제공합니다.",
+            "practical_implementation_ko": "2D 스프라이트 레이어와 상태 전환(Dirty -> Clean, Broken -> Fixed) 로직을 활용합니다. 터치 좌표와 드래그 거리를 판정하는 간단한 제스처 디텍터를 구현하여 1인 개발 시 복잡한 3D 모델링 없이 직관적인 인터랙션을 만듭니다."
+          },
+          {
+            "feature_ko": "커스텀 튜닝 및 ASMR 타건 테스트",
+            "user_action_and_behavior_ko": "하우징 소재(알루미늄, 나무, 아크릴)와 스위치 종류(적축, 청축, 갈축)에 따른 변화를 체감하고, 윤활 작업 유무에 따라 달라지는 사운드를 체험합니다. 타건 테스트 화면에서 자유롭게 타이핑하며 사운드를 즐깁니다.",
+            "practical_implementation_ko": "오디오 매니저(AudioSource Pool)를 구성하고, 타건 시 키보드 부품 조합(하우징+스위치+윤활 여부)에 따라 동적으로 오디오 클립과 피치를 조절하여 리얼한 ASMR 효과를 구현합니다."
+          },
+          {
+            "feature_ko": "빈티지 의뢰인 스토리 시스템",
+            "user_action_and_behavior_ko": "다양한 사연을 가진 의뢰인들이 공방을 찾아와 커스텀 수리를 요청합니다. 요구사항에 맞춰 키보드를 수리하고 납품하면 보상과 함께 다음 스토리로 진행됩니다.",
+            "practical_implementation_ko": "JSON 기반의 퀘스트 및 의뢰 데이터 구조를 설계하여, 의뢰인 프로필, 요구 부품 조건, 보상 재화 정보를 관리하고 UI와 연동합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "공방 메인 및 의뢰 목록 화면",
+            "contents_and_actions_ko": "작업실 전경과 대기 중인 의뢰인 목록을 표시합니다. 의뢰를 선택하면 해당 키보드의 상태와 스토리를 확인하고 수리 작업실로 진입합니다."
+          },
+          {
+            "screen_ko": "수리 및 복원 작업실 화면",
+            "contents_and_actions_ko": "키보드 클로즈업 뷰. 세척 툴, 인두기, 윤활 툴 등을 선택하여 오염 제거, 스위치 교체, 윤활 작업을 순서대로 진행하며 게이지가 채워집니다."
+          },
+          {
+            "screen_ko": "타건 테스트 및 납품 화면",
+            "contents_and_actions_ko": "수리가 완료된 키보드로 자유 타이핑 테스트를 진행하며 ASMR 사운드를 감상합니다. 완료 버튼을 누르면 의뢰인에게 납품하고 보상을 획득합니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 모바일 게임 제작에 최적화된 Unity 엔진과 C#을 선택합니다. 2D UI 중심의 조작과 정교한 사운드 믹싱 처리가 핵심이므로 가벼운 아키텍처로 구현 가능하며, 에디터 상에서 2D 스프라이트 애니메이션과 오디오 이펙트를 직관적으로 조율할 수 있습니다. 대체 기술로 Godot 엔진도 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "UserAccount: 플레이어 보유 재화(코인), 공방 레벨, 해금된 도구 정보. SharedPreferences 또는 로컬 JSON 파일로 앱 종료 시점 및 주기적 자동 저장.",
+          "OrderData: 의뢰인 ID, 요구 사항(하우징 타입, 스위치 종류, 목표 청결도), 보상 정보를 담은 스태틱 JSON 데이터.",
+          "InventoryData: 플레이어가 수집한 빈티지 하우징, 스위치, 키캡, 윤활제 리스트 및 개수."
+        ],
+        "mvp_scope_ko": "3가지 대표 빈티지 의뢰(레트로 클래식, 우디 아날로그, 사이버틱 메탈)와 세척-스위치 교체-타건 테스트의 핵심 3단계 공정만 우선 구현합니다. 방치형 3D 프린터나 복잡한 데코레이션 커스텀은 MVP 이후로 미루어 개발 리스크를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 셋업 및 공방 메인 UI",
+            "deliverable_and_check_ko": "Unity 프로젝트 구성, 메인 화면 레이아웃 배치, 의뢰 목록 선택 및 씬 전환 흐름 검증."
+          },
+          {
+            "stage_ko": "2단계: 수리 인터랙션(세척 및 납땜) 구현",
+            "deliverable_and_check_ko": "스와이프 제스처를 통한 세척 판정 로직과 터치 기반 스위치 디솔더링/솔더링 미니 인터랙션 구현 및 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: ASMR 사운드 및 타건 테스트 연동",
+            "deliverable_and_check_ko": "부품 조합별 타건음 오디오 클립 매핑, 타건 테스트 화면에서의 실시간 사운드 재생 및 피드백 확인."
+          },
+          {
+            "stage_ko": "4단계: 의뢰 보상 루프 및 밸런싱 폴리싱",
+            "deliverable_and_check_ko": "의뢰 완료 시 보상 지급, 데이터 세이브/로드 연동, 전체 UI 피드백 및 사운드 볼륨 밸런스 조정."
+          }
+        ],
+        "possible_extensions_ko": "공방 인테리어 커스터마이징, 요일별 한정 특별 의뢰인 시스템, 방치형 부품 제작 프린터, 마니아층을 위한 세부 흡음재 튜닝 모드 추가.",
+        "risks_and_open_decisions_ko": [
+          "반복되는 수리 공정(세척, 납땜)이 지루해질 수 있으므로 애니메이션 속도와 인터랙션 호흡 조절 필요.",
+          "모바일 화면에서 작은 키보드 부품을 터치할 때의 판정 정확도와 피드백 디자인에 대한 지속적인 사용성 검증 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-11-30T07:40:51+09:00",
+      "plan_quota_day": "2026-11-30",
+      "plan_usage": {
+        "promptTokenCount": 3371,
+        "candidatesTokenCount": 2000,
+        "totalTokenCount": 6815,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3371
+          }
+        ],
+        "thoughtsTokenCount": 1444,
+        "serviceTier": "standard"
+      }
     }
   }
 }

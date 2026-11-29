@@ -14899,6 +14899,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-29"
+    },
+    "apple:1671341729": {
+      "app_key": "apple:1671341729",
+      "name": "Poly Pals: Buzz Any Character",
+      "developer": "Anastasia Zakrevska",
+      "source": "apple",
+      "country": "US",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/us/app/poly-pals-buzz-any-character/id1671341729?uo=2",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:21:13+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Are you someone who loves to chat? Then Poly Pals is something you should check out ASAP! It takes chatting to the next level by letting you talk with a whole cast of AI characters and have interesting conversations on any topic you like. Every character has a personality of their own: a witty storyteller, a wise mentor, a bold adventurer, a curious scientist. New characters are added regularly, so there’s always someone new to talk to. Explore a variety of fun character chats! Your AI characters are also happy to help with anything you need. Want to know how airplanes fly, or need a birthday poem for a friend or a pitch for investors? Just ask your favorite character, and they’ll make your life a whole lot easier. The app’s intuitive and user-friendly interface makes it easy to navigate and switch between characters. You can easily keep track of all your previous conversations and even share them with your friends. And here’s the best part: with advanced AI technology, every character keeps improving, so each conversation feels smarter and more helpful. Don’t wait any longer. Download Poly Pals now and start chatting with your new AI characters! Privacy policy: https://docs.google.com/document/d/1pQU74uWqVniVrv4ApEctHAnoxT1CC4b6t-p1K7L1l-M/edit?usp=sharing Terms of service: https://docs.google.com/document/d/1zVp2HaOyPg_iznJsOy4uanm8lAVdjC9jhPdUKUKCmzg/edit?usp=sharing",
+      "analysis": {
+        "app_key": "apple:1671341729",
+        "summary_ko": "Poly Pals는 다양한 성격을 가진 AI 캐릭터들과 대화할 수 있는 챗봇 앱입니다. 각 캐릭터는 고유한 개성을 가지고 있으며, 사용자의 질문에 답하거나 창의적인 글쓰기를 돕습니다. 직관적인 인터페이스를 통해 대화 기록을 관리하고 공유할 수 있습니다.",
+        "features_ko": [
+          "다양한 성격의 AI 캐릭터를 선택하여 대화를 나눌 수 있습니다.",
+          "캐릭터별로 고유한 페르소나를 설정하여 대화의 재미를 더합니다.",
+          "질문이나 창의적인 글쓰기 요청에 대해 AI가 도움을 제공합니다.",
+          "이전 대화 기록을 추적하고 친구와 공유할 수 있는 기능을 지원합니다."
+        ],
+        "noteworthy_ko": "단순한 챗봇을 넘어 캐릭터성을 부여하여 사용자 경험을 차별화한 점이 흥미롭습니다. 캐릭터별 페르소나 설정이 대화의 몰입감을 높이는 핵심 요소로 추정됩니다.",
+        "development_ko": "핵심 구현 기술은 캐릭터별 시스템 프롬프트 관리입니다. 콘텐츠 제작 부담은 캐릭터별 대화 데이터와 페르소나 설정에 있으며, 테스트 부담은 캐릭터의 일관된 성격 유지 여부를 확인하는 것입니다.",
+        "idea_ko": "사용자가 직접 캐릭터의 성격과 배경 이야기를 설정하여 나만의 AI 캐릭터를 만드는 '캐릭터 생성기' 기능이 적합합니다.",
+        "highlights_ko": [
+          "고유한 개성을 가진 AI 캐릭터들과의 대화를 통해 몰입감 있는 경험을 제공합니다.",
+          "사용자의 다양한 요청에 대응하는 유연한 AI 어시스턴트 기능을 갖췄습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 페르소나 관리 시스템",
+          "대화 기록 저장 및 관리",
+          "AI 모델 API 연동",
+          "사용자 공유 UI/UX"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "기본적인 챗봇 구조에 캐릭터별 시스템 프롬프트만 다르게 적용하면 되므로 구현 난이도가 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 선택 UI",
+            "기본 챗봇 대화 기능",
+            "대화 기록 저장"
+          ],
+          "defer": [
+            "대화 공유 기능",
+            "캐릭터 생성 기능"
+          ],
+          "risks": [
+            "캐릭터별 대화 품질의 일관성 유지",
+            "사용자 흥미 유지를 위한 캐릭터 업데이트"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "캐릭터 커스텀 생성기",
+            "concept": "사용자가 캐릭터의 이름, 성격, 말투, 배경 지식을 입력하면 AI가 해당 캐릭터로 변신하여 대화합니다.",
+            "first_step": "사용자 입력을 바탕으로 시스템 프롬프트를 생성하는 로직을 구현합니다."
+          },
+          {
+            "title": "캐릭터 대화 롤플레잉",
+            "concept": "특정 상황(예: 면접, 여행)을 설정하고 AI 캐릭터와 롤플레잉을 진행하여 연습합니다.",
+            "first_step": "상황별 시나리오를 설정하고 AI에게 역할을 부여하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "AI 캐릭터를 활용한 서비스 기획과 프롬프트 엔지니어링을 배우고 싶은 개발자에게 추천합니다. 개인 개발로 시작하기에 매우 적합한 규모입니다.",
+        "source_limitations_ko": "소개문에 명시된 AI 기술의 구체적인 모델명이나, 대화 데이터의 저장 및 보안 방식은 확인되지 않습니다.",
+        "name": "Poly Pals: Buzz Any Character",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/poly-pals-buzz-any-character/id1671341729?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
+    },
+    "apple:961850126": {
+      "app_key": "apple:961850126",
+      "name": "클룩 KLOOK: 액티비티, 투어, 렌터카 예약",
+      "developer": "Klook Travel Technology Limited",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%ED%81%B4%EB%A3%A9-klook-%EC%95%A1%ED%8B%B0%EB%B9%84%ED%8B%B0-%ED%88%AC%EC%96%B4-%EB%A0%8C%ED%84%B0%EC%B9%B4-%EC%98%88%EC%95%BD/id961850126",
+      "data_date": "2026-11-30",
+      "analysed_at": "2026-11-30T07:21:55+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "클룩 앱을 다운로드하고 다양한 여행 상품을 둘러보세요. 숙소, 현지 액티비티, 렌터카, 일일 투어 등 전 세계 곳곳의 즐거움을 만날 수 있어요. 무한한 가능성의 세상 클룩에서 전 세계 수십만 개의 다양한 액티비티를 만나보세요. 투어부터 숙소 예약과 문화 체험까지! 클룩과 함께 세상의 모든 즐거움을 찾아보세요. 높은 별점으로 신뢰 가는 상품 싱가포르의 박물관을 방문하고 싶으신가요? 한국의 투어 패키지를 찾으시나요? 아니면 근처에서 즐길 수 있는 가족 나들이 어트랙션이 궁금하신가요? 걱정마세요! 클룩과 함께하면 다양한 여행지의 엄선된 상품이 내 손안에 들어와요. 손쉬운 상품 예약 일부 상품 예약시 예약 즉시 확정 혜택을 통해 더 간편하고 빠르게 예약할 수 있어요. 패스트트랙 티켓도 구매 가능하답니다. 무엇을 원하든 모든 것을 클릭 몇 번 만으로 경험할 수 있어요. 클룩 멤버십 플래티넘 등급을 달성하고 단독 혜택을 누려보세요. - 최대 클룩 포인트 5배 적립 - 최대 USD250 상당의 쿠폰 - 고객센터 우선 이용 - 무료 eSIM 및 여행 필수 상품 쿠폰 골드 등급 회원 기준으로 USD1,500 이상 상품 예약시 플래티넘 등급을 달성할 수 있어요. 더 다양한 혜택도 확인해보세요. - 여행 경비가 걱정이신가요? 클룩 단독 쿠폰 코드를 이용하면 더 저렴하게 여행을 떠날 수 있어요. - 티켓과 E-바우처를 사용하거나 오프라인에서도 쉽게 사용할 수 있도록 다운로드할 수 있어요. - 꼭 가고 싶은 여행지를 위시리스트에 저장하고 나중에 예약할 수 있어요. - 기차, 버스, 심지어 페리까지 다양한 교통 상품을 이용할 수 있어요. - 영화나 이벤트 티켓도 할인된 가격 또는 콤보 상품으로 구매할 수 있어요. 클룩 공식 채널 - 공식 웹사이트: www.klook.com - 페이스북: @klookglobal - 트위터: @klooktravel - 인스타그램: @klooktravel 소중한 의견이 있으실 경우 appfeedback@klook.com으로 알려주세요. 감사합니다.",
+      "analysis": {
+        "app_key": "apple:961850126",
+        "summary_ko": "클룩은 전 세계 여행 액티비티, 투어, 숙소, 렌터카 등을 예약할 수 있는 여행 플랫폼입니다. 예약 즉시 확정 혜택과 패스트트랙 티켓 구매 기능을 제공하여 여행객의 편의를 돕습니다. 멤버십 등급에 따른 포인트 적립 및 쿠폰 혜택을 통해 경제적인 여행을 지원합니다.",
+        "features_ko": [
+          "전 세계 수십만 개의 액티비티, 투어, 숙소, 교통편을 한곳에서 예약할 수 있습니다.",
+          "일부 상품에 대해 예약 즉시 확정 기능을 제공하여 여행 계획을 빠르게 확정할 수 있습니다.",
+          "패스트트랙 티켓을 구매하여 인기 어트랙션의 대기 시간을 줄일 수 있습니다.",
+          "멤버십 등급에 따라 포인트 적립, 쿠폰 제공, 고객센터 우선 이용 등의 혜택을 제공합니다.",
+          "티켓과 E-바우처를 앱 내에서 다운로드하여 오프라인에서도 편리하게 사용할 수 있습니다.",
+          "위시리스트 기능을 통해 가고 싶은 여행지를 저장하고 나중에 예약할 수 있습니다."
+        ],
+        "noteworthy_ko": "여행 상품의 즉시 확정과 바우처 오프라인 활용은 여행객의 불안감을 해소하는 핵심적인 사용자 경험입니다. 멤버십 등급제를 통한 충성도 관리와 다양한 교통 상품의 통합은 플랫폼의 확장성을 잘 보여줍니다.",
+        "development_ko": "다양한 여행 상품 공급자와의 API 연동이 핵심이며, 실시간 예약 가능 여부 확인이 중요합니다. 결제 시스템과 바우처 생성 로직, 그리고 위치 기반 상품 추천 시스템이 필요합니다. 테스트 시 다양한 국가의 통화 및 결제 수단 처리와 오프라인 환경에서의 바우처 접근성을 검증해야 합니다.",
+        "idea_ko": "사용자의 여행 일정에 맞춰 최적의 액티비티를 추천해주는 '여행 일정 최적화 큐레이터' 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "예약 즉시 확정 시스템을 통해 여행객의 편의성을 극대화했습니다.",
+          "E-바우처 오프라인 다운로드 기능을 통해 네트워크 환경이 불안정한 여행지에서도 원활한 이용을 지원합니다."
+        ],
+        "systems_ko": [
+          "여행 상품 검색 및 예약 시스템",
+          "실시간 예약 확정 및 바우처 생성 모듈",
+          "결제 및 멤버십 포인트 관리 시스템",
+          "위치 기반 상품 추천 엔진",
+          "오프라인 데이터 저장 및 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "여행 플랫폼은 수많은 외부 파트너사와의 API 연동과 실시간 데이터 처리가 필수적입니다. 1인 개발자가 이를 구현하기에는 데이터 관리와 시스템 안정성 확보가 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "여행 상품 목록 및 상세 페이지",
+            "예약 신청 및 결제 기능",
+            "예약 내역 확인 페이지"
+          ],
+          "defer": [
+            "멤버십 등급제",
+            "실시간 예약 확정 API",
+            "오프라인 바우처 다운로드"
+          ],
+          "risks": [
+            "외부 파트너사와의 데이터 불일치",
+            "결제 및 환불 관련 분쟁"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "여행 일정 공유기",
+            "concept": "사용자가 직접 만든 여행 일정을 공유하고, 다른 사용자가 이를 참고하여 예약할 수 있는 커뮤니티형 플랫폼입니다.",
+            "first_step": "사용자가 일정을 작성하고 공유하는 기능 구현."
+          },
+          {
+            "title": "현지 맛집 지도",
+            "concept": "여행지에서 검증된 현지 맛집을 지도에 표시하고, 사용자들의 리뷰를 통해 신뢰도를 높이는 서비스입니다.",
+            "first_step": "지도 API를 활용해 맛집 위치를 표시하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "여행 플랫폼의 예약 시스템과 데이터 관리 구조를 이해하는 데 좋은 사례입니다. 다만, 실제 서비스 운영은 파트너십과 운영 리소스가 많이 필요하므로 학습용으로만 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 외부 파트너사와의 API 연동 방식이나 실시간 예약 확정 로직이 명시되어 있지 않습니다. 또한 멤버십 등급 산정 알고리즘과 오프라인 바우처의 보안 처리 방식은 확인할 수 없습니다.",
+        "name": "클룩 KLOOK: 액티비티, 투어, 렌터카 예약",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%ED%81%B4%EB%A3%A9-klook-%EC%95%A1%ED%8B%B0%EB%B9%84%ED%8B%B0-%ED%88%AC%EC%96%B4-%EB%A0%8C%ED%84%B0%EC%B9%B4-%EC%98%88%EC%95%BD/id961850126",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 99,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-11-30"
     }
   }
 }
