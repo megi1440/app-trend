@@ -27322,6 +27322,183 @@
         "thoughtsTokenCount": 3173,
         "serviceTier": "standard"
       }
+    },
+    "google:com.gap.mobile.oldnavy": {
+      "app_key": "google:com.gap.mobile.oldnavy",
+      "name": "Old Navy: Fashion at a Value!",
+      "developer": "Gap Official",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gap.mobile.oldnavy&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.gap.mobile.oldnavy",
+        "product_kind": "app",
+        "original_experience_ko": "Old Navy 앱은 온 가족의 의류를 간편하게 쇼핑하고 오프라인 매장 경험을 모바일로 확장하는 옴니채널 패션 커머스 플랫폼입니다. 스토어 소개문에 따르면 남녀노소 의류 카탈로그 탐색, 검색 및 필터링, 쿠폰 및 보상 적립, 매장 픽업(BOPIS), 그리고 오프라인 매장 바코드 스캔 기능을 제공합니다. AI 해석에 따르면 이는 온라인과 오프라인의 경계를 허무는 쇼핑 편의성에 초점이 맞춰져 있으나, 실제 결제 연동이나 실시간 재고 관리 시스템의 구체적 구조는 스토어 정보만으로 확인하기 어렵습니다.",
+        "source_facts_and_limitations_ko": [
+          "사실: 온 가족(남성, 여성, 아동, 임산부 등)을 위한 의류 및 액세서리를 제공하며, 앱 내 검색/필터, 매장 픽업(BOPIS), 바코드 스캔, 푸시 알림, 신용카드 관리 기능을 명시하고 있습니다.",
+          "한계: 결제 보안 표준, 실시간 재고 연동 API, 개인화 추천 알고리즘의 세부 구현 방식은 스토어 설명에 나타나지 않으며 실제 서비스 구축 시 추가 검토가 필요합니다."
+        ],
+        "valuable_elements_ko": [
+          "온·오프라인 쇼핑 경험을 유기적으로 연결하는 바코드 스캔 및 매장 픽업 기능: 사용자가 오프라인 정보를 디지털 환경으로 가져오는 흐름이 유용합니다.",
+          "가족 단위 대량 쇼핑과 직관적인 검색/필터 구조: 복잡한 카테고리를 빠르게 좁혀주는 UX가 대형 커머스에서 핵심적입니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "패밀리 클로젯 셰어",
+            "core_idea_ko": "자녀가 빠르게 성장하면서 입지 못하게 되는 온 가족의 의류를 이웃 간에 쉽게 교환하고, 바코드 스캔 기반으로 우리 집 옷장 재고를 관리하는 커뮤니티 기반 의류 순환 앱입니다.",
+            "what_to_keep_ko": "원본의 바코드 스캔 및 옷장 카탈로그 관리, 가족 구성원별 의류 분류 방식을 계승합니다.",
+            "what_to_change_ko": "대형 브랜드의 신상품 직접 판매에서 벗어나, 개인 간(C2C) 중고 의류 나눔 및 교환, 그리고 사이즈 아웃된 키즈 의류의 순환에 초점을 맞춥니다.",
+            "mobile_use_or_play_ko": "사용자가 옷장 정리 중 안 입는 옷의 라벨을 바코드로 스캔해 등록하면, 동네 이웃의 관심 목록과 매칭되어 채팅을 통해 직거래 또는 무인 픽업함 거래를 진행합니다.",
+            "key_features_ko": [
+              "의류 바코드 및 텍스트 자동 메타데이터 인식 등록",
+              "가족 구성원별 및 사이즈별 옷장 인벤토리 맵",
+              "동네 기반 의류 교환 및 나눔 매칭"
+            ],
+            "solo_mvp_and_effort_ko": "결제와 대규모 물류 대신 Firebase 기반의 지역별 게시판 및 채팅 기능 중심으로 구현하여 1인 개발이 가능하도록 난이도를 낮춥니다.",
+            "strengths_limits_ko": "장점은 중고 거래의 허브 역할을 하며 지속적인 매물 유입이 가능하다는 점이고, 약점은 초기 지역별 사용자 풀 확보가 어렵다는 점입니다."
+          },
+          {
+            "title_ko": "투데이즈 오피스 & 데일리",
+            "core_idea_ko": "사용자가 보유한 의류 아이템을 디지털로 등록하고, 날씨와 주간 일정을 연동해 매일 아침 최적의 코디 조합을 자동으로 제안받는 개인화 스타일링 도우미 앱입니다.",
+            "what_to_keep_ko": "원본의 의류 필터링, 즐겨찾기 및 보유 아이템 관리, 개인화 추천의 핵심 개념을 계승합니다.",
+            "what_to_change_ko": "쇼핑 중심의 결제·커머스 구조를 완전히 배제하고, 보유 의류를 활용한 코디 조합 생성과 웨어러블 및 캘린더 연동 기록에 집중합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에 자신의 옷을 카테고리별로 등록해두면, 아침에 당일 날씨와 미팅 일정을 고려해 앱이 3가지 코디 옵션을 푸시 알림으로 제안하고 하나를 선택해 기록합니다.",
+            "key_features_ko": [
+              "내 옷장 아이템 디지털 인벤토리화",
+              "날씨 및 캘린더 연동 자동 코디 추천",
+              "주간 착장 기록(OOTD) 통계 및 캘린더 뷰"
+            ],
+            "solo_mvp_and_effort_ko": "오픈 API(날씨)와 로컬 DB(Room)를 활용해 외부 서버 연동 없이 1인 개발로 완결성 높은 앱을 구현할 수 있습니다.",
+            "strengths_limits_ko": "장점은 확실한 유틸리티 가치로 리텐션이 높다는 점이고, 약점은 사용자가 직접 옷을 등록해야 하는 초기 진입 장벽이 존재합니다."
+          },
+          {
+            "title_ko": "캡슐 워드롭 가이드 & 미니 쇼퍼",
+            "core_idea_ko": "무분별한 쇼핑을 막고 최소한의 필수 아이템으로 최대의 스타일 조합을 만들 수 있도록 개인 맞춤형 의류 조합을 제안하고 합리적 소비를 돕는 큐레이션 쇼퍼 앱입니다.",
+            "what_to_keep_ko": "원본의 다양한 의류 카탈로그 탐색과 검색/필터링, 스마트 할인 정보 제공 경험을 계승합니다.",
+            "what_to_change_ko": "'많이 사는 쇼핑'이 아니라 '적게 사고 잘 활용하는 쇼핑'이라는 반대 방향의 규칙을 도입해, 기존 옷장과의 호환성을 따져 구매 여부를 결정하게 합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 새 옷을 장바구니에 담으면, 기존 옷장 데이터와 비교해 '이미 비슷한 스타일이 있습니다'라는 경고와 함께 조합 점수를 보여주어 합리적 소비를 돕습니다.",
+            "key_features_ko": [
+              "기존 옷장과 신규 구매 아이템 호환성 매칭",
+              "캡슐 워드롭 완성도 실시간 분석 점수",
+              "절약한 비용 및 환경 보호 기여도 시각화"
+            ],
+            "solo_mvp_and_effort_ko": "외부 쇼핑몰 제휴 API나 크롤링을 통해 소규모 상품 DB를 구축하고 룰베이스 매칭 알고리즘으로 구현하여 1인이 감당할 수 있습니다.",
+            "strengths_limits_ko": "장점은 현대인의 소비 피로를 해소하는 독창적 컨셉이고, 약점은 제휴 마케팅 수익과 소비자 절약 유도 간의 딜레마가 있을 수 있다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(패밀리 클로젯 셰어)는 지역 기반 의류 순환이라는 사회적 가치와 바코드 스캔 원본 요소를 잘 결합했으나 초기 활성화 리스크가 있습니다. 두 번째 아이디어(투데이즈 오피스 & 데일리)는 옷장 관리와 코디 추천에 집중해 1인 개발 완성도와 리텐션이 높지만 커머스 수익과의 직접적 연계가 약합니다. 세 번째 아이디어(캡슐 워드롭 가이드)는 기존 쇼핑 앱의 패러다임을 뒤집어 차별성이 크나 제휴 쇼핑 DB 연동 공수가 큽니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "두 번째 아이디어(투데이즈 오피스 & 데일리)는 결제, PG사 연동, 대규모 재고 관리 등 1인 개발자가 감당하기 어려운 커머스 백엔드의 위험 요소를 완전히 제거하면서도, 원본의 '내 옷장 관리' 및 '추천/필터' 장점을 유틸리티 앱 형태로 가장 깔끔하게 계승합니다. 로컬 DB와 날씨 API만으로 MVP를 빠르게 완성할 수 있어 1인 모바일 개발에 가장 현실적이고 타당합니다.",
+        "next_questions_ko": [
+          "사용자가 자신의 의류를 직접 촬영하고 배경을 제거하는 번거로움을 줄이기 위해 자동 AI 배경 제거 기능을 어느 수준까지 제공할 것인가?",
+          "날씨 및 캘린더 연동 외에 사용자의 실제 착장 만족도를 피드백받아 추천 알고리즘을 개선할 수 있는 간단한 UX는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-01T15:38:00+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1695,
+        "candidatesTokenCount": 2115,
+        "totalTokenCount": 7172,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1695
+          }
+        ],
+        "thoughtsTokenCount": 3362,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.gap.mobile.oldnavy",
+        "product_kind": "app",
+        "selected_concept_title_ko": "투데이즈 오피스 & 데일리",
+        "project_goal_and_audience_ko": "직장인 및 패션 관심 사용자를 위한 개인화 디지털 옷장 및 코디 추천 앱으로, 매일 아침 '오늘 뭐 입지?'라는 고민을 해결하고 효율적인 의류 활용을 돕습니다.",
+        "source_relation_and_difference_ko": "원본 Old Navy 앱의 의류 카탈로그, 필터링, 즐겨찾기(보유 아이템 관리) 경험은 계승하되, 커머스 결제와 재고 관리 같은 복잡하고 위험한 쇼핑 백엔드 요소는 완전히 배제하고 개인의 옷장 활용과 날씨/일정 기반 자동 코디 추천에 집중합니다.",
+        "core_user_experience_ko": "사용자는 스마트폰 카메라로 자신의 옷을 촬영하거나 태그를 입력해 '내 옷장'에 등록합니다. 매일 아침 앱은 위치 기반 날씨 정보와 스마트폰 캘린더 일정을 분석하여 3가지 스타일 코디를 푸시 알림으로 제안하며, 사용자는 마음에 드는 코디를 선택해 당일 착장으로 기록하고 주간 캘린더에서 이력을 관리합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "내 옷장 아이템 디지털 인벤토리화",
+            "user_action_and_behavior_ko": "의류 사진 촬영 및 카테고리, 계절, 색상 태그 입력. Room DB에 저장되어 언제든지 필터링하여 조회 가능하며 옷장 보유 현황을 직관적으로 파악할 수 있는 가치를 제공.",
+            "practical_implementation_ko": "Android Jetpack Compose와 Room DB를 활용하며, 카메라X(CameraX) 라이브러리를 통해 간편하게 의류 사진을 촬영하고 로컬 파일 경로로 저장."
+          },
+          {
+            "feature_ko": "날씨 및 일정 연동 자동 코디 추천",
+            "user_action_and_behavior_ko": "오픈 날씨 API를 통해 당일 기온과 날씨 상태를 불러오고, 규칙 기반 로직을 통해 보유한 의류 중 적절한 상/하의 조합 3가지를 메인 화면에 카드 형태로 제시.",
+            "practical_implementation_ko": "Retrofit을 이용해 OpenWeatherMap API 호출, 기온 구간별 매칭 룰을 Kotlin 함수로 구현."
+          },
+          {
+            "feature_ko": "주간 착장 기록(OOTD) 및 캘린더 뷰",
+            "user_action_and_behavior_ko": "추천된 코디 중 하나를 선택하거나 직접 조합하여 오늘의 착장으로 확정하면 캘린더에 기록되어 의류 착용 빈도 통계 확인 가능.",
+            "practical_implementation_ko": "Compose 캘린더 UI 컴포넌트 구현 및 날짜별 착장 기록 객체 매핑."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 (오늘의 코디 추천) 화면",
+            "contents_and_actions_ko": "당일 날씨 요약, 일정 정보, 3가지 추천 코디 카드 표시. 카드를 터치하여 상세 조합을 확인하고 '오늘의 착장으로 선택' 버튼을 통해 기록 완료."
+          },
+          {
+            "screen_ko": "내 옷장 (인벤토리) 화면",
+            "contents_and_actions_ko": "등록된 의류들의 그리드 뷰, 상단 카테고리 및 계절 필터 탭 제공. 우측 하단의 [+] 버튼을 눌러 새 의류 등록 화면으로 이동."
+          },
+          {
+            "screen_ko": "의류 등록 화면",
+            "contents_and_actions_ko": "사진 촬영/갤러리 선택 영역, 카테고리 선택 드롭다운, 계절/색상 태그 선택 후 '저장' 버튼을 누르면 DB에 반영되고 옷장 화면으로 복귀."
+          },
+          {
+            "screen_ko": "캘린더 및 기록 화면",
+            "contents_and_actions_ko": "월간/주간 캘린더 뷰에서 날짜별 착장 내역 확인 및 최근 자주 입은 옷 통계 확인."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin + Jetpack Compose)를 채택합니다. 서버 비용과 보안 부담을 줄이기 위해 오프라인 우선(Offline-first) 아키텍처를 적용하며, 로컬 DB로 Room을 사용하여 빠른 반응 속도를 보장합니다. 날씨 정보는 가벼운 REST API로 연동합니다.",
+        "data_and_storage_ko": [
+          "ClothItem 테이블: id(PK), image_path(String), category(String), season(String), color(String), wear_count(Int), created_at(Long). Room DB를 통해 로컬에 영구 저장.",
+          "OutfitRecord 테이블: id(PK), date(String), top_id(Long), bottom_id(Long), outer_id(Long), shoes_id(Long), weather_summary(String). 날짜별 착장 기록을 관리.",
+          "사용자 설정 데이터: SharedPreferences를 활용해 기본 위치 및 선호 스타일 저장."
+        ],
+        "mvp_scope_ko": "수동 의류 등록, 기온 기반의 간단한 3가지 코디 추천, 메인 추천 카드 확인 및 캘린더 착장 기록 기능까지만 구현합니다. AI 자동 누끼 따기, 소셜 공유, 커뮤니티 기능은 MVP에서 제외하여 1인 개발의 실행 가능성을 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 DB 구축 및 내 옷장 CRUD 구현",
+            "deliverable_and_check_ko": "Room DB 설정 및 의류 추가/조회/삭제 기능이 담긴 '내 옷장' 화면 구현. 앱을 실행해 직접 사진을 등록하고 목록에 정상 표시되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 날씨 API 연동 및 코디 추천 로직 구현",
+            "deliverable_and_check_ko": "Retrofit을 통한 날씨 API 연동 및 기온 조건에 따른 의류 필터링/추천 알고리즘 구현. 메인 화면에서 추천 카드 3개가 동적으로 생성되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 착장 기록 및 캘린더 뷰 구현",
+            "deliverable_and_check_ko": "추천 코디 선택 시 날짜별 착장 기록이 Room DB에 저장되고 캘린더 화면에서 해당 날짜의 착장을 조회할 수 있는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "사용자의 착장 빈도 통계를 기반으로 '안 입은 옷 알림' 기능 제공, AI 기반 의류 배경 자동 제거(누끼) 기능 추가, 사용자 간 코디 공유 및 좋아요 기능 확장.",
+        "risks_and_open_decisions_ko": [
+          "사용자가 직접 옷을 촬영하고 태그를 입력해야 하는 초기 진입 장벽 존재 (해결: 간편 태그 기본값 설정 및 직관적인 UI 제공)",
+          "규칙 기반 추천 로직이 사용자의 미적 기대치에 미치지 못할 위험 (해결: 사용자가 직접 코디를 수정하고 커스텀 저장할 수 있는 기능 보완)",
+          "외부 날씨 API의 호출 제한 및 네트워크 오류 상황에 대한 예외 처리 설계 필요"
+        ],
+        "draft_status_ko": "본 문서는 Old Navy 앱의 탐색 및 관리 경험을 참고하여 커머스를 배제하고 유틸리티 성격으로 발전시킨 '투데이즈 오피스 & 데일리' 앱의 1인 모바일 개발 설계 초안이며, 실제 구현 및 테스트가 완료되지 않은 제안입니다."
+      },
+      "plan_at": "2026-12-01T15:38:19+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 2371,
+        "candidatesTokenCount": 1851,
+        "totalTokenCount": 8469,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2371
+          }
+        ],
+        "thoughtsTokenCount": 4247,
+        "serviceTier": "standard"
+      }
     }
   }
 }

@@ -14202,6 +14202,368 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-30"
+    },
+    "apple:6838561498": {
+      "app_key": "apple:6838561498",
+      "name": "EGINQUEST エギンクエスト",
+      "developer": "SOVIE, K.K.",
+      "source": "apple",
+      "country": "JP",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:05:49+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ありそうでなかった！本格ショアエギングゲーム。 釣り場は実在。潮は本物。イカは見切る。 ■ エギングを、そのまま遊べる 投げる、沈める、シャクる、抱かせる、合わせる。ファイトして、足元まで寄せたら自分でギャフを打つ。 水の中のイカの動きまで全部見えます。エギを追ってくるイカを、水中の目線でも、堤防から見下ろすサイトフィッシングでも楽しめます。 ■ 操作は指1本 下に引いて上にはじけば投げる。上へすばやくなぞればシャクリ。左右にはじいてダート。押さえている間だけ巻く。 ■ 実在の釣り場 最初の釣り場は香川の仁尾マリーナ。地形は標高や写真のデータから起こしました。 ほかの釣り場は、エギpt で開けて遊べます。 ■ ゲームの時計はあなたの時計 朝マズメに開けば朝マズメの海。潮もその日のものです。 ■ エギとタックル 色も下地も号数も沈み方も選べるエギが 264 本。竿は硬さで 5 本、リールは 4 つ。 ■ 外道と青物 底で止めればカサゴやタコ。シャクればハマチやサゴシ。 ■ ライバル 各地の釣り場には名手たちがいます。勝負は10分、大きい3杯の合計。勝つとその人のエギがもらえます。 ■ 記録とランキング 釣った一杯ごとにカードが残ります。競うのは杯数ではなく一杯の重さ。全国のランキングで腕を競えます。 ■ アバターとオンライン釣り 自分の姿をつくって堤防に立てます。同じ釣り場の人が隣に並んで釣り、ひとことを送り合えます。 ■ 引き継ぎ 記録は12文字の引き継ぎコードで別の端末へ移せます。 ※ 基本は無料で遊べます。釣り場や道具に使えるエギpt をアプリ内で購入できます。 ※ 地形は実在の場所をもとに、ゲーム用に組み直しています。実際に釣りに行くときは、現地の立入りの案内に従ってください。 ※ 国土地理院の標高タイル・写真を加工して作成。© OpenStreetMap contributors",
+      "analysis": {
+        "app_key": "apple:6838561498",
+        "summary_ko": "실제 지형 데이터를 기반으로 한 본격적인 낚시 시뮬레이션 게임입니다. 플레이어는 에깅(오징어 낚시)의 전 과정을 조작하며, 수중의 이카(오징어) 움직임을 관찰하며 낚시를 즐길 수 있습니다. 실시간 조류와 날씨 데이터를 반영하여 현실적인 낚시 경험을 제공합니다.",
+        "features_ko": [
+          "던지기, 가라앉히기, 샤크리(액션), 챔질 등 에깅의 전 과정을 손가락 하나로 조작합니다.",
+          "수중 시점과 수면 시점을 전환하며 오징어의 반응을 관찰할 수 있습니다.",
+          "실제 지형 데이터를 기반으로 한 낚시터에서 게임이 진행됩니다.",
+          "게임 내 시간과 조류가 실제 시간 및 날씨와 연동됩니다.",
+          "다양한 에기, 낚싯대, 릴을 조합하여 장비를 구성할 수 있습니다."
+        ],
+        "noteworthy_ko": "실제 지형 데이터와 조류 정보를 게임에 도입하여 현실성을 극대화한 점이 매우 흥미롭습니다. 낚시라는 특정 취미를 게임 메커니즘으로 정교하게 치환한 점이 개발 관점에서 주목할 만합니다.",
+        "development_ko": "지형 데이터 처리와 물리 엔진을 활용한 낚시 액션 구현이 핵심입니다. 특히 오징어의 AI와 조류에 따른 에기의 움직임을 시뮬레이션하는 것이 기술적으로 까다로울 수 있습니다. 콘텐츠 제작 측면에서는 다양한 장비 데이터와 낚시터 환경 구축이 필요하며, 밸런스 조정은 낚시의 손맛을 결정짓는 중요한 요소입니다.",
+        "idea_ko": "특정 지역의 날씨와 조류 데이터를 API로 받아와 게임 내 난이도를 실시간으로 변화시키는 시스템을 구현하는 것이 좋습니다.",
+        "highlights_ko": [
+          "실제 지형과 조류 데이터를 활용한 높은 현실성.",
+          "수중 시점과 수면 시점을 오가는 독특한 시각적 경험."
+        ],
+        "systems_ko": [
+          "물리 기반 낚시 액션 엔진",
+          "지형 데이터 로딩 및 렌더링 시스템",
+          "실시간 날씨 및 조류 데이터 연동 시스템",
+          "장비 데이터베이스 및 커스터마이징",
+          "온라인 랭킹 및 아바타 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "현실적인 물리 시뮬레이션과 지형 데이터 처리는 개인 개발자에게 높은 기술적 장벽입니다. 또한 낚시의 손맛을 구현하기 위한 정교한 조작감 조정은 많은 테스트가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 낚시 액션(던지기, 감기)",
+            "오징어 반응 로직",
+            "장비 교체 시스템"
+          ],
+          "defer": [
+            "실제 지형 데이터 연동",
+            "온라인 랭킹 및 아바타",
+            "실시간 날씨 데이터 연동"
+          ],
+          "risks": [
+            "물리 엔진 구현의 복잡성",
+            "낚시 액션의 조작감 부족",
+            "콘텐츠의 반복성으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미니 낚시터 시뮬레이터",
+            "concept": "실제 지형 대신 가상의 작은 낚시터에서 다양한 물고기를 낚는 캐주얼 낚시 게임입니다.",
+            "first_step": "물리 엔진을 사용하여 낚싯줄의 움직임과 물고기의 입질 판정 로직을 구현합니다."
+          },
+          {
+            "title": "낚시 장비 수집가",
+            "concept": "낚시 액션보다는 다양한 장비를 수집하고 최적의 조합을 찾아 낚시 대회를 공략하는 매니지먼트 게임입니다.",
+            "first_step": "장비 데이터와 낚시터별 난이도 데이터를 관리하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "특정 분야의 현실적인 경험을 게임으로 재구성하는 방법을 배우기에 좋습니다. 물리 엔진 활용 능력을 키우고 싶다면 추천하지만, 데이터 연동은 난이도가 높으니 주의하세요.",
+        "source_limitations_ko": "소개문에는 결제, 서버 통신, 보안, 개인정보 처리 등에 대한 구체적인 기술 사양은 명시되어 있지 않습니다. 실제 게임 내 밸런스 수치나 데이터 처리 방식은 확인할 수 없습니다.",
+        "name": "EGINQUEST エギンクエスト",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/eginquest-%E3%82%A8%E3%82%AE%E3%83%B3%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88/id6838561498?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 204,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 12,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "apple:767265270": {
+      "app_key": "apple:767265270",
+      "name": "LINE 레인저스 x `나의 히어로 아카데미아` 콜라보",
+      "developer": "LINE Corporation",
+      "source": "apple",
+      "country": "KR",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/kr/app/line-%EB%A0%88%EC%9D%B8%EC%A0%80%EC%8A%A4-x-%EB%82%98%EC%9D%98-%ED%9E%88%EC%96%B4%EB%A1%9C-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%EC%95%84-%EC%BD%9C%EB%9D%BC%EB%B3%B4/id767265270?uo=2",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:06:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "외계군단에 잡혀간 샐리를 구하기 위해 브라운, 코니, 문, 제임스 등 LINE FRIENDS의 친구들이 레인저로 변신해 모험을 떠나요! 브라운과 코니 등 약 400종류 이상의 개성 넘치는 라인 캐릭터들이 등장! 나만의 오리지널 팀을 편성해, 배틀에서 닥쳐오는 적들을 간단한 터치로 통쾌하게 물리쳐 보세요! ◆다양한 배틀 브라운, 코니, 문, 제임스 등의 레인저를 자신의 타워에서 터치하여 출동 시켜 적군 타워의 체력을 0으로 만들고, 잡혀간 샐리를 구출하는 대전투 배틀! 간단 터치만으로 스킬 및 아이템을 구사하여 통쾌한 배틀을 즐겨 보세요 조작이 간단한 타워 디펜스 RPG로 누구나 즐겁게 플레이할 수 있답니다! ◆PVP(유저 간 배틀) 라인 레인저스에는 다양한 리그로 구성된 유저 간의 배틀 PVP도 있어요! 가장 마음에 드는 레인저들을 출동 시켜 PVP(유저 간 배틀)에서 대격투에 도전해 보세요! PVP(유저 간 배틀)에서는 직접 성장시킨 레인저의 성능 및 출동 타이밍이 승리의 열쇠예요!! 전 세계의 유저들과 PVP(유저 간 배틀)에서 간단 통쾌한 배틀을 벌여 보세요! ◆성장 시스템 배틀에 참가하고 레인저끼리 합성하여 손쉽게 레벨 업 무기, 방어구, 장신구를 획득하여 브라운과 코니 등의 레인저에게 장착하면 더욱 강력해져요! 진화 재료를 모아 더욱 강력한 스킬과 어빌리티를 가진 궁극진화, 초월진화 레인저를 획득해 보세요! ◆LINE 친구와 함께 협력 플레이 배틀이 어려울 땐 라인게임의 친구를 소환하여 친구 도움을 받을 수 있어요! 길드에 가입하면 더 많은 길드원의 도움을 받을 수 있으니 친구들과 함께 길드 활동을 시작해 보세요! 길드의 다양한 혜택도 누리고 길드원과 함께 길드 레이드에서 대전투! 친구들과의 협력 플레이로 타워 디펜스가 더욱 더 즐거워져요! ◆이벤트 인기 만점 캐릭터들과 콜라보 이벤트도 다수 개최! 기간 한정 스테이지 및 콜라보 한정 레인저도 등장 앞으로도 정기적으로 개최 예정이랍니다 한 번 배틀해보면 중독돼요! 간단 조작으로 즐기는 LINE GAME의 통쾌한 타워 디펜스 RPG 지금 바로 브라운, 코니, 문, 제임스와 함께 출동하세요!! 샐리가 여러분의 도움을 기다려요! ~이런 분에게 추천!~ ・LINE GAME을 좋아하시는 분 ・LINE 캐릭터(브라운, 샐리, 코니, 문, 제임스 등)를 좋아하시는 분 ・타워 디펜스 RPG 배틀을 좋아하시는 분 ・조작이 간단하고 통쾌한 게임을 찾으시는 분 ・PVP(유저 간 배틀)를 좋아하시는 분 터치만으로 간단 통쾌 배틀! 타워 디펜스 RPG로 대전투 배틀을 펼쳐보세요! 주의 사항 ※고객님의 Wi-Fi 및 네트워크 상태에 따라 게임 이용이 어려울 수 있습니다. ※쾌적한 플레이 환경을 위해 Wi-Fi환경을 추천합니다.",
+      "analysis": {
+        "app_key": "apple:767265270",
+        "summary_ko": "LINE 캐릭터들이 등장하는 타워 디펜스 RPG입니다. 적군 타워를 파괴하고 잡혀간 샐리를 구출하는 것이 목표입니다. 간단한 터치 조작으로 레인저를 출동시키고 스킬을 사용하여 전투를 즐길 수 있습니다.",
+        "features_ko": [
+          "터치 조작으로 레인저를 출동시켜 적군 타워의 체력을 0으로 만듭니다.",
+          "400종 이상의 개성 넘치는 레인저를 수집하고 팀을 편성합니다.",
+          "레인저 합성 및 장비 장착을 통해 캐릭터를 성장시킵니다.",
+          "PVP 모드를 통해 전 세계 유저들과 실시간 대전투를 벌입니다.",
+          "길드 시스템을 통해 친구들과 협력하여 레이드에 참여합니다."
+        ],
+        "noteworthy_ko": "간단한 터치 조작만으로 타워 디펜스의 전략성을 구현한 점이 대중적입니다. 수집형 RPG 요소와 타워 디펜스를 결합하여 지속적인 플레이 동기를 부여하는 구조가 흥미롭습니다.",
+        "development_ko": "다양한 캐릭터의 스킬 밸런스와 전투 로직 구현이 핵심입니다. PVP를 위한 서버 통신 및 실시간 동기화 기술이 필요하며, 지속적인 콘텐츠 업데이트를 위한 데이터 관리 체계가 중요합니다.",
+        "idea_ko": "특정 지형지물을 활용하여 레인저의 이동 경로를 변경하는 '지형 전략 모드'를 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "다양한 콜라보 이벤트를 통해 한정 캐릭터를 획득할 수 있습니다.",
+          "간단한 조작으로 누구나 쉽게 즐길 수 있는 타워 디펜스 게임입니다."
+        ],
+        "systems_ko": [
+          "캐릭터 수집 및 성장 시스템",
+          "타워 디펜스 전투 로직",
+          "PVP 매칭 및 실시간 동기화",
+          "길드 및 협력 플레이 시스템",
+          "아이템 및 장비 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "PVP를 위한 서버 통신과 실시간 동기화는 1인 개발자가 구현하기에 매우 어렵습니다. 또한 400종 이상의 캐릭터 밸런스를 맞추는 것은 엄청난 운영 부담이 됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 타워 디펜스 전투",
+            "캐릭터 수집 및 팀 편성",
+            "레벨업 시스템"
+          ],
+          "defer": [
+            "PVP 실시간 대전",
+            "길드 레이드 시스템"
+          ],
+          "risks": [
+            "캐릭터 밸런스 붕괴",
+            "서버 인프라 구축의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "지형 전략 모드",
+            "concept": "전투 중 지형지물을 배치하여 적의 이동 경로를 방해하거나 아군에게 유리한 버프를 주는 모드입니다.",
+            "first_step": "전투 맵에 장애물을 배치하고 유닛의 경로를 재계산하는 기능을 구현합니다."
+          },
+          {
+            "title": "레인저 조합 시너지",
+            "concept": "특정 속성이나 테마를 가진 레인저를 조합하면 특별한 스킬이 발동되는 시스템입니다.",
+            "first_step": "캐릭터 태그 시스템을 만들고 조합 시 스킬 효과를 변경하는 로직을 작성합니다."
+          }
+        ],
+        "recommendation_ko": "타워 디펜스 게임의 기본 구조를 배우기에 좋습니다. 다만, PVP와 같은 복잡한 기능보다는 싱글 플레이 중심의 디펜스 게임으로 범위를 좁혀 개발하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 전투 로직의 구체적인 계산식이나 PVP 서버의 구현 방식이 명시되어 있지 않습니다. 또한, 콜라보레이션 이벤트의 기술적 구현 방식은 확인할 수 없습니다.",
+        "name": "LINE 레인저스 x `나의 히어로 아카데미아` 콜라보",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/line-%EB%A0%88%EC%9D%B8%EC%A0%80%EC%8A%A4-x-%EB%82%98%EC%9D%98-%ED%9E%88%EC%96%B4%EB%A1%9C-%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%EC%95%84-%EC%BD%9C%EB%9D%BC%EB%B3%B4/id767265270?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 186,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 18,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.gluconote.sugar.diary.app": {
+      "app_key": "google:com.gluconote.sugar.diary.app",
+      "name": "GlucoNote: Blood Sugar & Diary",
+      "developer": "PureSoft Studio Inc",
+      "source": "google",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gluconote.sugar.diary.app&hl=en&gl=US",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:07:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "📝 TURN DAILY READINGS INTO A PERSONAL DIARY Think of each measurement as one small part of your health story. With a blood pressure app, you can add your blood sugar readings and keep them organized by date and time. You can also keep track of blood pressure and heart rate, so important readings stay together instead of being scattered across notes or apps. 📊 SEE MORE THAN JUST NUMBERS A list of readings can be difficult to understand at a glance. That's why Trend Analysis & Charts helps turn your saved information into simple visual views. Look through your blood sugar, blood pressure, and heart rate history, compare readings across different dates, and follow how your recorded numbers change over time. ⏰ KEEP YOUR DAILY ROUTINE ON TRACK Remembering your medicine can also be part of your daily routine. Set up a Smart Medicine Reminder based on your schedule and receive timely alerts when it is time to take your medicine. You can adjust your reminders whenever your routine changes. 💡 DISCOVER HEALTH NEWS & INSIGHTS There is always something new to learn about healthy living. Explore health-related news, useful information, and simple insights about topics such as blood pressure, BP pressure, blood glucose, and heart health.. Read at your own pace and discover topics that can help you learn more about health and daily wellness. 🌿 KEEP YOUR HEALTH RECORDS ORGANIZED * 🩸 Log blood sugar readings and build your personal history * ❤️ Keep track of heart rate measurements * 💓 Follow systolic and diastolic blood pressure readings * 📅 Review records by date and time * 📈 View trends through easy-to-read charts * 🔎 Look back at previous measurements whenever needed * ⏰ Create medicine reminder for your daily routine * 📰 Explore health news and useful insights * 📖 Keep important health information together * 🗂️ Build an organized record of your daily measurements Keep your measurements together, follow your personal trends, remember your medicine schedule, and continue learning with GlucoNote: Blood Sugar & Diary. ⚠️ Medical Disclaimer: Our GlucoNote: Blood Sugar & Diary app is intended for informational purposes only and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of your physician or other qualified health provider with any questions you may have regarding a medical condition.",
+      "analysis": {
+        "app_key": "google:com.gluconote.sugar.diary.app",
+        "summary_ko": "혈당, 혈압, 심박수 등 건강 데이터를 기록하고 관리하는 개인 건강 다이어리 앱입니다. 기록된 데이터를 차트와 트렌드 분석을 통해 시각적으로 확인할 수 있습니다. 약 복용 알림 기능과 건강 관련 정보를 제공하여 일상적인 건강 관리를 돕습니다.",
+        "features_ko": [
+          "혈당, 혈압, 심박수를 날짜와 시간별로 체계적으로 기록합니다.",
+          "기록된 데이터를 차트와 트렌드 분석으로 시각화하여 변화를 확인합니다.",
+          "사용자의 일정에 맞춘 스마트 약 복용 알림을 설정할 수 있습니다.",
+          "건강 관련 뉴스 및 유용한 정보를 탐색하고 학습할 수 있습니다.",
+          "과거 측정 기록을 쉽게 조회하고 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "여러 건강 지표를 한곳에 모아 관리하는 통합적 접근이 흥미롭습니다. 데이터 시각화가 사용자의 지속적인 기록을 유도하는 핵심 요소로 작용할 것으로 추정됩니다.",
+        "development_ko": "데이터베이스 설계와 시각화 라이브러리 활용이 핵심입니다. 사용자 알림 시스템의 정확한 구현이 필요하며, 건강 데이터의 직관적인 UI 구성이 중요합니다. 의료 기기 연동 등은 보안과 정확성이 필수입니다.",
+        "idea_ko": "특정 질환 관리에 특화된 '맞춤형 건강 리포트' 앱이 적합합니다.",
+        "highlights_ko": [
+          "다양한 건강 지표를 통합 관리하여 개인의 건강 이력을 한눈에 파악할 수 있습니다.",
+          "데이터 분석 기능을 통해 시간에 따른 건강 상태 변화를 쉽게 추적합니다."
+        ],
+        "systems_ko": [
+          "건강 데이터베이스 관리",
+          "차트 시각화 엔진",
+          "알림 및 스케줄링 시스템",
+          "사용자 설정 및 데이터 백업"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터 기록 및 시각화는 표준적인 기능이나, 사용자의 건강 정보를 다루는 만큼 데이터의 정확성과 보안에 대한 책임감이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "데이터 입력 폼",
+            "기록 목록 조회",
+            "기본 차트 시각화"
+          ],
+          "defer": [
+            "건강 뉴스 피드",
+            "복잡한 데이터 분석 리포트",
+            "클라우드 동기화"
+          ],
+          "risks": [
+            "사용자 데이터 입력 오류",
+            "데이터 보안 및 개인정보 보호"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "건강 습관 체크리스트",
+            "concept": "혈당 기록과 함께 운동, 식단 등 건강 습관을 체크하는 앱입니다. 기록과 습관을 연동하여 건강 상태를 종합적으로 평가합니다.",
+            "first_step": "체크리스트 기능과 기록 저장 기능을 구현합니다."
+          },
+          {
+            "title": "건강 데이터 요약기",
+            "concept": "매주 기록된 건강 데이터를 요약하여 사용자에게 리포트로 제공합니다. 변화를 쉽게 인지하도록 돕는 것이 목적입니다.",
+            "first_step": "주간 데이터 요약 알고리즘을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "데이터 기반의 유틸리티 앱을 개발하려는 개발자에게 추천합니다. 데이터 시각화와 사용자 알림 시스템을 구현하는 좋은 연습이 됩니다.",
+        "source_limitations_ko": "소개문에 명시된 의료 면책 조항 외에 실제 의료 기기와의 연동 여부나 데이터 보안의 구체적인 기술적 구현은 확인되지 않습니다.",
+        "name": "GlucoNote: Blood Sugar & Diary",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.gluconote.sugar.diary.app&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.pdf.reader.swiftconvert": {
+      "app_key": "google:com.pdf.reader.swiftconvert",
+      "name": "PDF Reader-Swift Doc Converter",
+      "developer": "Olasmg Digital",
+      "source": "google",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.pdf.reader.swiftconvert&hl=ko&gl=KR",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:07:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "일상적인 문서 작업을 빠르게 처리할 수 있는 신뢰할 수 있는 가벼운 도구를 찾고 계신가요? PDF Reader-Swift Doc Converter는 문서 처리를 한결 쉽게 만들어 주는 종합 오피스 유틸리티입니다. 학습 자료를 관리하는 학생부터 비즈니스 계약서를 다루는 전문가까지, 이 앱은 모든 PDF 요구 사항에 맞춰 원활하고 안전하며 효율적인 환경을 제공합니다. 주요 기능: - 자동 문서 식별: 지저분한 폴더를 일일이 찾을 필요가 없습니다. 통합된 파일 목록을 통해 빠른 검색, 조회 및 읽기가 가능합니다. 학업 연구, 오피스 업무, 전자책 읽기 및 일반 파일 보기 환경에 최적화되어 있습니다. - 고급 문서 편집 및 읽기: 선명한 텍스트와 완벽한 이미지 복원으로 고품질의 시각적 선명도를 경험해 보세요. 연속 수직 스크롤과 페이지 번호 입력을 통한 즉시 이동 기능을 제공하여 긴 문서 읽기에 최적화되어 있습니다. 개인의 읽기 습관과 선호도에 맞춰 보기 모드를 쉽게 조정할 수도 있습니다. - 빠른 이미지를 PDF로 변환: 기기에 저장된 이미지, 사진, 스냅샷을 즉시 깨끗한 고품질 PDF 파일로 변환합니다. 빠른 디지털 보관, 전문 인쇄 및 공유에 적합합니다. - 스마트 파일 및 문서 관리자: 방대한 PDF를 더 작은 섹션으로 분할하거나 여러 문서를 하나의 파일로 쉽게 병합할 수 있습니다. 불필요한 파일 삭제, 빠른 접근을 위한 중요 문서 즐겨찾기 등 필수 파일 작업을 완벽하게 지원합니다. Swift Doc Converter를 선택해야 하는 이유: - 개인정보 보호 우선: 데이터 보안은 당사의 최우선 과제입니다. 모든 분석, 편집 및 변환 기능은 기기 내부에서 100% 로컬로 처리되며 외부 클라우드 서버로 업로드되지 않습니다. - 오프라인 지원: 안정적인 인터넷 연결 없이도 언제 어디서나 주요 보기 및 관리 도구에 접근할 수 있습니다. 권한 설명: 핵심 기능의 정상적인 작동을 위해 본 애플리케이션은 다음 권한을 요청합니다: - MANAGE_EXTERNAL_STORAGE: 로컬 문서를 스캔하고 관리하여 스마트한 파일 분류, 이름 변경 및 빠른 접근을 가능하게 합니다. - FOREGROUND_SERVICE_SPECIAL_USE: 복잡한 작업(예: 이미지를 PDF로 변환)이나 대용량 파일 분석 중에도 앱이 백그라운드에서 안정적으로 실행되도록 유지하여, 끊김 없는 읽기 및 변환 환경과 편리한 알림 바로가기를 제공합니다. 이러한 권한은 명시적인 동의 후에만 활성화되며 귀하의 디지털 개인정보를 철저히 보호합니다. Privacy Policy: https://easyfastclick.com/3/privacy Terms of Service: https://easyfastclick.com/3/terms Contact Us: swiftline@proton.me",
+      "analysis": {
+        "app_key": "google:com.pdf.reader.swiftconvert",
+        "summary_ko": "PDF 문서를 읽고 편집하며 이미지를 PDF로 변환하는 종합 오피스 유틸리티 앱입니다. 문서 분할, 병합 등 파일 관리 기능을 제공하여 효율적인 문서 작업을 지원합니다. 모든 작업은 기기 내부에서 로컬로 처리되어 보안성을 높였습니다.",
+        "features_ko": [
+          "통합 파일 목록을 통해 기기 내 문서를 빠르게 검색하고 조회합니다.",
+          "연속 수직 스크롤과 페이지 이동 기능을 통해 긴 문서를 편리하게 읽습니다.",
+          "이미지 파일을 고품질 PDF로 즉시 변환할 수 있습니다.",
+          "PDF 파일을 분할하거나 여러 문서를 하나로 병합하는 기능을 제공합니다.",
+          "모든 분석 및 편집 작업이 기기 내부에서 로컬로 처리되어 보안을 유지합니다."
+        ],
+        "noteworthy_ko": "로컬 처리를 통한 보안 강조가 사용자에게 큰 신뢰를 줄 것으로 보입니다. 문서 관리의 핵심 기능을 모아 가볍고 빠르게 구현한 점이 흥미롭습니다.",
+        "development_ko": "PDF 렌더링 라이브러리와 파일 시스템 접근 권한 관리가 핵심입니다. 이미지 변환 및 파일 병합을 위한 알고리즘 구현이 필요하며, 대용량 파일 처리 시 성능 최적화가 중요합니다.",
+        "idea_ko": "문서 관리와 함께 특정 문서의 내용을 요약하거나 태그를 달아 관리하는 '지능형 문서 보관함' 앱이 적합합니다.",
+        "highlights_ko": [
+          "100% 로컬 처리로 외부 서버 업로드 없이 안전하게 문서를 관리합니다.",
+          "문서 분할 및 병합 등 필수적인 PDF 편집 기능을 효율적으로 제공합니다."
+        ],
+        "systems_ko": [
+          "파일 시스템 접근 및 관리",
+          "PDF 렌더링 및 편집 엔진",
+          "이미지-PDF 변환 알고리즘",
+          "사용자 인터페이스 및 파일 탐색기"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "PDF 렌더링과 파일 조작은 기술적 난이도가 높으며, 다양한 파일 형식과 환경에서의 안정성을 확보하는 것이 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "PDF 뷰어",
+            "파일 목록 조회",
+            "이미지-PDF 변환"
+          ],
+          "defer": [
+            "고급 문서 편집(텍스트 수정 등)",
+            "클라우드 연동",
+            "OCR 기능"
+          ],
+          "risks": [
+            "파일 형식 호환성 문제",
+            "대용량 파일 처리 시 앱 종료"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "문서 태그 관리자",
+            "concept": "PDF 파일에 태그를 달아 분류하고 검색하는 앱입니다. 파일 관리의 편의성을 극대화합니다.",
+            "first_step": "파일에 태그를 저장하고 태그별로 목록을 필터링하는 기능을 구현합니다."
+          },
+          {
+            "title": "간편 문서 스캐너",
+            "concept": "카메라로 찍은 문서를 즉시 PDF로 변환하고, 필요한 부분만 잘라내는 앱입니다.",
+            "first_step": "카메라 촬영 및 이미지 PDF 변환 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "파일 시스템과 문서 처리 기술을 배우고 싶은 개발자에게 추천합니다. 로컬 데이터 관리의 중요성을 경험할 수 있습니다.",
+        "source_limitations_ko": "소개문에 언급된 파일 관리 권한 외에 실제 파일 처리 라이브러리의 종류나 보안 기술의 구체적인 내용은 확인되지 않습니다.",
+        "name": "PDF Reader-Swift Doc Converter",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.pdf.reader.swiftconvert&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
     }
   }
 }

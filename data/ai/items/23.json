@@ -14784,6 +14784,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-30"
+    },
+    "itch:21fefeb888f45fdd04f6": {
+      "app_key": "itch:21fefeb888f45fdd04f6",
+      "name": "Euphoria Chamber [Free] [Simulation] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://znttz-dev.itch.io/euphorial-chamber",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:03:56+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A simple sandbox gore game with active ragdoll physics",
+      "analysis": {
+        "app_key": "itch:21fefeb888f45fdd04f6",
+        "summary_ko": "Euphoria Chamber는 액티브 래그돌 물리 엔진을 활용한 단순한 샌드박스 고어 게임입니다. 사용자는 물리 환경 내에서 캐릭터의 움직임을 관찰하거나 상호작용하며 샌드박스 환경을 즐길 수 있습니다. 구체적인 게임 목표나 승리 조건은 명시되어 있지 않습니다.",
+        "features_ko": [
+          "액티브 래그돌 물리 시스템을 통해 캐릭터가 물리 법칙에 따라 반응합니다.",
+          "샌드박스 환경에서 자유로운 물리적 상호작용이 가능합니다."
+        ],
+        "noteworthy_ko": "물리 엔진 기반의 샌드박스는 구현 난이도가 높지만, 캐릭터의 움직임이 예측 불가능하게 생성된다는 점에서 개발자에게 물리 연산 최적화 경험을 제공할 수 있습니다. 다만 고어 요소가 포함되어 있어 플랫폼 정책 준수 여부가 중요합니다.",
+        "development_ko": "핵심 구현 기술은 물리 엔진의 래그돌 설정과 충돌 판정입니다. 콘텐츠 제작 부담은 낮으나, 물리 연산이 과도해질 경우 성능 최적화가 필요합니다. 테스트 시 물리 엔진의 버그로 인해 캐릭터가 맵 밖으로 튕겨 나가는 현상을 방지하는 것이 중요합니다.",
+        "idea_ko": "물리 기반의 래그돌을 활용하여 특정 장애물을 통과하는 퍼즐 게임으로 확장하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "액티브 래그돌 물리 엔진을 핵심 메커니즘으로 사용합니다.",
+          "정해진 규칙 없이 자유로운 물리적 상호작용을 제공하는 샌드박스 형태입니다."
+        ],
+        "systems_ko": [
+          "물리 엔진 설정",
+          "캐릭터 래그돌 컨트롤러",
+          "오브젝트 상호작용 시스템",
+          "UI 메뉴 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진의 기본 설정은 쉽지만, 캐릭터가 자연스럽게 움직이도록 래그돌의 관절 제한과 강성을 조절하는 과정에서 시행착오가 필요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "물리 환경 설정",
+            "래그돌 캐릭터 모델",
+            "기본 상호작용 도구"
+          ],
+          "defer": [
+            "복잡한 고어 효과",
+            "다양한 캐릭터 커스터마이징"
+          ],
+          "risks": [
+            "물리 엔진의 성능 저하",
+            "예기치 못한 물리 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "래그돌 장애물 달리기",
+            "concept": "물리 엔진을 활용해 장애물을 통과하는 레이싱 게임입니다. 캐릭터의 관절을 조절하여 균형을 잡아야 합니다.",
+            "first_step": "단일 캐릭터의 래그돌 관절을 마우스로 드래그하여 움직이는 프로토타입을 만듭니다."
+          },
+          {
+            "title": "물리 퍼즐 타워",
+            "concept": "래그돌 캐릭터를 쌓아 올려 특정 높이에 도달하는 게임입니다. 물리적 불안정성을 이용한 전략이 필요합니다.",
+            "first_step": "물리 오브젝트를 쌓고 무너뜨리는 기본 물리 환경을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진의 기초를 다지고 싶은 개발자에게 추천합니다. 다만 물리 연산의 복잡도가 높을 수 있으므로 최적화 공부가 병행되어야 합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식, 물리 엔진의 종류, 고어 요소의 수위, 추가적인 게임 모드 존재 여부를 확인할 수 없습니다.",
+        "name": "Euphoria Chamber [Free] [Simulation] [Android]",
+        "source": "itch",
+        "detail_url": "https://znttz-dev.itch.io/euphorial-chamber",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 350,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 10,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
     }
   }
 }

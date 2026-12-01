@@ -14827,6 +14827,454 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-30"
+    },
+    "google:com.banglab.brainplayground": {
+      "app_key": "google:com.banglab.brainplayground",
+      "name": "두뇌놀이터",
+      "developer": "BangLab",
+      "source": "google",
+      "country": "KR",
+      "category": "game_puzzle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.banglab.brainplayground&hl=ko&gl=KR",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:05:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "- 순위를 보고 경쟁하면서 똑똑해지는 앱 - 다양한 게임 아이템과 보상을 통한 두뇌성장에 도움을 주는 앱 - 남녀노소 누구나 즐기며 게임하는 단순하고 짧은 게임 앱 ---- 개발자 연락처 : 방지훈 시흥대로 56길 8 102동 402호 금천구, 서울특별시 08629 South Korea 1042009408",
+      "analysis": {
+        "app_key": "google:com.banglab.brainplayground",
+        "summary_ko": "다양한 게임을 통해 두뇌 성장을 돕고 순위 경쟁을 즐길 수 있는 퍼즐 앱입니다. 남녀노소 누구나 쉽게 즐길 수 있는 짧은 게임들로 구성되어 있습니다. 게임 아이템과 보상을 통해 지속적인 동기를 부여합니다.",
+        "features_ko": [
+          "두뇌 발달을 돕는 다양한 퍼즐 게임을 제공합니다.",
+          "순위 시스템을 통해 다른 사용자와 경쟁할 수 있습니다.",
+          "게임 아이템과 보상을 통해 성취감을 제공합니다.",
+          "짧고 단순한 게임 구성으로 누구나 쉽게 접근할 수 있습니다."
+        ],
+        "noteworthy_ko": "단순한 퍼즐 게임들을 모아 하나의 플랫폼으로 구성한 점이 특징입니다. 각 게임의 데이터를 통합하여 순위를 매기는 시스템이 개발 관점에서 흥미롭습니다.",
+        "development_ko": "다양한 미니게임을 독립적으로 개발하고 이를 하나의 앱 내에서 관리하는 모듈화 설계가 필요합니다. 사용자 데이터와 순위 정보를 관리하기 위한 백엔드 서버 구축이 중요하며, 보상 시스템의 밸런스를 맞추는 작업이 필요합니다.",
+        "idea_ko": "사용자가 매일 다른 퍼즐을 풀고 두뇌 연령을 측정해 주는 '데일리 두뇌 테스트' 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "다양한 퍼즐 게임의 통합 플랫폼.",
+          "순위 경쟁을 통한 사용자 참여 유도."
+        ],
+        "systems_ko": [
+          "미니게임 모듈 관리 시스템",
+          "사용자 데이터 및 순위 관리 시스템",
+          "보상 및 아이템 인벤토리 시스템",
+          "UI/UX 통합 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "개별 미니게임은 구현이 어렵지 않으나, 이를 통합하고 순위 시스템을 관리하는 백엔드 연동이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 퍼즐 게임 1~2개",
+            "사용자 점수 저장 및 순위 표시"
+          ],
+          "defer": [
+            "다양한 게임 아이템 상점",
+            "실시간 대전 기능"
+          ],
+          "risks": [
+            "게임의 단순함으로 인한 낮은 재방문율",
+            "순위 시스템의 어뷰징 방지"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "두뇌 성장 다이어리",
+            "concept": "매일의 퍼즐 성적을 기록하고 그래프로 성장 과정을 보여줍니다. 특정 점수 도달 시 배지를 획득합니다.",
+            "first_step": "점수를 로컬 데이터베이스에 저장하고 차트로 시각화하는 기능을 만듭니다."
+          },
+          {
+            "title": "퍼즐 믹스 챌린지",
+            "concept": "매주 다른 종류의 퍼즐 3개를 연속으로 풀어 총합 점수를 겨루는 주간 챌린지입니다.",
+            "first_step": "여러 미니게임을 순차적으로 실행하는 게임 흐름 관리자를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "여러 미니게임을 통합 관리하는 앱 구조를 배우기에 좋습니다. 간단한 게임들을 모아 하나의 완성된 앱으로 만드는 과정을 경험할 수 있습니다.",
+        "source_limitations_ko": "제공되는 퍼즐의 구체적인 종류나 보상 시스템의 상세 내용은 확인되지 않습니다.",
+        "name": "두뇌놀이터",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.banglab.brainplayground&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 231,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.qookkagames.sgzzqb.gp.jp": {
+      "app_key": "google:com.qookkagames.sgzzqb.gp.jp",
+      "name": "三國志 戦棋版",
+      "developer": "QOOKKA GAMES",
+      "source": "google",
+      "country": "JP",
+      "category": "game_strategy",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.jp&hl=ja&gl=JP",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:05:49+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "『三國志 戦棋版』12月1日正式リリース！リリース記念でガチャ220連分＋名将7体をプレゼント！ 『三國志 戦棋版』は、コーエーテクモゲームスの『三國志14』公式ライセンスを受け、Qookka Gamesが開発したSRPG×SLGの革新作です。 『三國志 戦棋版』は、SRPGならではの奥深い戦術性と、SLGならではの大規模な同盟戦を融合させた、新たな戦略体験――【盤上戦】を実現。 マス目状の戦場で繰り広げられる移動、援護、狙撃など、一つひとつの采配が目の前の勝敗を左右するだけでなく、大マップでの領地争奪や同盟同士の連携にもつながっていきます。 あなたの一手が、天下を動かす一手になる。 【自らの手で戦う三国志】 戦いは、単なる数値のぶつかり合いではありません。武将の移動から戦法の発動まで、すべてはあなたの采配次第。敵の一手を読み、状況に応じて戦術を組み立て、自らの判断で勝利をつかみ取りましょう。 【変幻自在の同盟戦略】 面倒な「道づくり」は不要。自由行軍で戦場へ素早く駆けつけることができます。城を巡る攻防、要塞や関所の争奪、前線での一進一退の攻防、敵陣への迂回奇襲――さらに雨や雪、山岳、狭い橋など、多彩な地形や環境も戦況を大きく左右します。刻々と変化する戦場で、仲間とともに奥深い同盟攻防を楽しみましょう。 【200以上の武将・戦法を自由に組み合わせる】 武将、戦法、装備を自由に組み合わせられます。武将や戦法にはそれぞれ異なる戦術的役割があり、さらに移動、地形、障害物といった戦棋ならではの要素が複雑に絡み合います。そのすべてが、勝敗を分ける一手になり得ます。 【三国志の名場面が広がる大マップ】 烏巣、五丈原、長坂橋、諸葛廬など、三国志を彩る数々の名所を再現。生き生きとした三国志の世界が広がります。 大陸を駆け巡りながら探索し、奇遇を通じて名将を仲間に迎え、歴史の裏側に隠された物語をその目で確かめましょう。 赤壁を包む炎、官渡での対峙、長坂坡の激戦――歴史に名を刻んだ戦いは、もはや眺めるだけの映像ではありません。 あなた自身が駒を動かす戦場です。その結末を、あなたの手で書き換えましょう。 【多彩なバトルモード】 1対1の個人戦から、3対3のチーム戦、50対50の同盟戦、さらには100対100の大規模国戦まで、多彩な戦いを楽しめます。あなたの一手を、天下を揺るがす一手へ。 【育成は手軽に、攻城は爽快に】 土地を占領して道をつなげる必要はなく、資源地へはワンタップで直行可能。武将レベルは共有されるため、武将を入れ替えるたびに一から育成する必要もありません。攻城戦もワンタップで予約可能。深夜のアラームに追われることなく、もっと気軽に三国志の戦いを楽しめます。 ▼公式情報公式サイト：https://sangokushi-senkiban.qookkagames.jp/ 公式X（旧Twitter）：https://x.com/sgs_senkiban 公式YouTube：https://www.youtube.com/@sgs_senkiban\"",
+      "analysis": {
+        "app_key": "google:com.qookkagames.sgzzqb.gp.jp",
+        "summary_ko": "삼국지 전략판의 공식 라이선스를 기반으로 한 SRPG와 SLG가 결합된 전략 게임입니다. 플레이어는 격자형 전장에서 무장을 지휘하고 이동하며 전술적인 전투를 수행합니다. 대규모 동맹전과 영지 쟁탈을 통해 천하를 통일하는 경험을 제공합니다.",
+        "features_ko": [
+          "격자형 전장에서 무장의 이동과 전법 발동을 직접 조작하는 전술 전투를 지원합니다.",
+          "자유로운 행군 시스템을 통해 별도의 길 만들기 없이 전장으로 즉시 이동할 수 있습니다.",
+          "지형, 날씨, 장애물 등 환경적 요소를 활용한 전략적 공방이 가능합니다.",
+          "200명 이상의 무장과 전법, 장비를 조합하여 자신만의 부대를 구성할 수 있습니다.",
+          "1대1 개인전부터 100대100 대규모 국전까지 다양한 전투 모드를 제공합니다."
+        ],
+        "noteworthy_ko": "SRPG의 전술적 깊이와 SLG의 대규모 영토 점령 요소를 결합한 점이 흥미롭습니다. 특히 이동 경로를 강제하지 않는 자유 행군 시스템은 기존 SLG의 번거로움을 개선하려는 시도로 보입니다.",
+        "development_ko": "핵심 구현 기술로는 격자 기반의 턴제 전투 엔진과 대규모 멀티플레이어 동기화 서버가 필요합니다. 콘텐츠 제작 측면에서 수많은 무장 데이터와 맵 환경을 구축하는 데 상당한 리소스가 소요될 것으로 보입니다. 밸런스 조정은 무장 간 상성과 전법 조합의 복잡성 때문에 매우 높은 난이도가 예상됩니다.",
+        "idea_ko": "특정 지형지물에 따라 무장의 이동력과 공격력이 변하는 '지형 특화 전술 시스템'을 구현하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "삼국지 14 공식 라이선스를 활용한 고증된 세계관과 명소 재현.",
+          "무장 레벨 공유 시스템을 통해 육성 부담을 줄이고 전략적 조합에 집중하도록 설계."
+        ],
+        "systems_ko": [
+          "격자 기반 턴제 전투 엔진",
+          "영지 점령 및 자원 관리 시스템",
+          "무장 데이터베이스 및 조합 로직",
+          "동맹 및 채팅 시스템",
+          "실시간 서버 동기화"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "대규모 멀티플레이어 환경과 복잡한 전략 시스템을 1인이 구현하기에는 기술적, 콘텐츠적 규모가 너무 큽니다. 특히 서버 안정성과 수많은 무장 간의 밸런스 조정은 개인 개발자가 감당하기 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "격자 기반 턴제 전투 로직",
+            "무장 스탯 및 스킬 시스템",
+            "기본적인 맵 이동 및 공격 판정"
+          ],
+          "defer": [
+            "대규모 동맹전 시스템",
+            "실시간 서버 동기화",
+            "복잡한 영지 점령 및 자원 관리"
+          ],
+          "risks": [
+            "전투 밸런스 붕괴",
+            "데이터 구조 설계의 복잡성",
+            "콘텐츠 부족으로 인한 짧은 플레이 타임"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "지형지물 전술 시뮬레이터",
+            "concept": "복잡한 SLG 요소 없이, 좁은 전장에서 지형지물만을 활용해 적을 격파하는 퍼즐형 SRPG입니다.",
+            "first_step": "격자 위에서 캐릭터가 이동하고, 특정 지형에서 공격력이 변하는 기본 전투 로직을 구현합니다."
+          },
+          {
+            "title": "무장 조합 카드 배틀",
+            "concept": "전투는 자동화하고, 무장과 전법의 조합을 통해 승률을 높이는 카드 수집형 전략 게임입니다.",
+            "first_step": "무장 카드 데이터 구조를 설계하고, 조합에 따른 능력치 합산 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "전략 게임의 핵심인 '상성'과 '조합'의 재미를 배우기에 좋습니다. 다만 대규모 멀티플레이어 구현보다는 소규모 전술 전투에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 결제, 서버 통신, 보안, 외부 서비스 연동에 대한 구체적인 기술 사양은 명시되어 있지 않습니다. 실제 게임 내 밸런스 수치나 데이터 처리 방식은 확인할 수 없습니다.",
+        "name": "三國志 戦棋版",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.qookkagames.sgzzqb.gp.jp&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 213,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.roborock.smart": {
+      "app_key": "google:com.roborock.smart",
+      "name": "Roborock",
+      "developer": "Roborock",
+      "source": "google",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.roborock.smart&hl=en&gl=US",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:06:56+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Roborock App is a dedicated application designed to control Roborock’s smart hardware devices. It supports network-enabled products in Roborock’s robotic vacuum cleaners, wet and dry vacuum cleaners, and molecular sieve-based washer dryers.You can remotely control smart devices and check their status and cleaning progress through this app anytime, anywhere.Easily unlock more advanced features through the Roborock app. 【Roborock Robotic Vacuum Cleaner】 · Check the cleaning map and path anywhere and anytime you want, and control the cleaning progress in real-time. · Choose from various personalized cleaning methods, including room cleaning, zone cleaning, scheduled cleaning, and spot cleaning routines. · Set up frequently used cleaning tasks as routines for one-tap starts. · Choose multiple cleaning preferences, including Vacuum, Mop, Vac & Mop, SmartPlan (applicable to certain models only), and Customize mode. · Set up a personalized cleaning plan by adjusting suction power, water flow, cleaning frequency, and route (applicable to certain models only). · Enables you to edit a map based on your home and set names for thresholds, carpets, floor types, furniture, and rooms. · Set up invisible walls and no-go zones and your robot will not cross or enter them during cleaning. · Enjoy a variety of fun features, including remote viewing, obstacle photos, pet snapshots, cruise mode, pet search, and custom tones (applicable to select models only). 【Roborock Robotic Lawn Mower】 · Visually edit maps, easily set No-Go Zones and Passages, and support precise multi-area management. · Customize mowing preferences, efficiency, and direction for each area, and set schedules for automatic start and stop. · Features intelligent obstacle avoidance, automatic return to charge when it rains, and a Wildlife-Friendly mode for comprehensive protection. 【Roborock Wet and Dry Vacuum Cleaner】 · Adjust water flow, suction power, roller speed, and detergent level (applicable to select models only) based on the floor and dirt level. · Smart scheduled self-cleaning and drying: automatically initiates self-cleaning and drying based on historical operation records. 【Roborock Washer Dryer】 · Check the washing progress and operating status anywhere and anytime you want. · Choose from over 20 smart washing and drying programs to meet the professional needs of various fabrics and clothing, ensuring optimal washing performance. · Set one program as the App Program for quick access on the control panel. 【Permissions】To provide certain services, you need to enable the relevant permissions on your mobile device. We will only need the relevant permissions and access your personal information (if relevant) when you use the relevant functions. For the optional permissions, you can refuse or withdraw these permissions at any time, for which you may not be able to use the corresponding services, but this will not affect other functions of the App. The current permissions that the app may need are as follows: · Location (Optional)Accesses location information to connect to WiFi, find nearby devices ready for connection, and retrieve details about the current WiFi connection. · Camera (Optional)Enables the camera to scan QR codes for easier WiFi connection. · Photos (Optional)Allows access to photos for uploading profile pictures and attaching images when providing feedback. If your device supports features like downloading obstacle images, taking screenshots, or recording during remote viewing, photos and videos can be stored. · Microphone (Optional)Used for sound transmission on devices that support remote viewing. · WLAN (Optional)Facilitates connection to WiFi networks emitted by smart devices for communication and connectivity. · Bluetooth (Optional)Enables connection to Bluetooth signals from smart devices for communication and device connecting. · Notifications (Optional)Allows the app to send you device and system notifications.",
+      "analysis": {
+        "app_key": "google:com.roborock.smart",
+        "summary_ko": "Roborock 스마트 가전 기기를 원격으로 제어하고 상태를 모니터링하는 전용 애플리케이션입니다. 로봇 청소기, 잔디 깎기, 세탁기 등 다양한 기기를 연결하여 청소 경로 확인, 예약 설정, 맞춤형 모드 등을 관리할 수 있습니다. 사용자는 언제 어디서나 기기의 작동 상태를 확인하고 제어할 수 있습니다.",
+        "features_ko": [
+          "로봇 청소기의 청소 지도와 경로를 실시간으로 확인하고 제어합니다.",
+          "방별 청소, 구역 지정, 예약 청소 등 맞춤형 청소 방식을 설정합니다.",
+          "금지 구역이나 가상 벽을 설정하여 로봇의 이동 범위를 제한합니다.",
+          "잔디 깎기 기기의 구역 관리와 자동 충전 설정을 관리합니다.",
+          "세탁기 및 건조기의 작동 상태를 확인하고 다양한 세탁 프로그램을 선택합니다."
+        ],
+        "noteworthy_ko": "다양한 스마트 가전 기기를 하나의 앱으로 통합 관리하는 확장성이 흥미롭습니다. 기기별로 특화된 제어 기능을 제공하면서도 일관된 사용자 경험을 유지하는 설계가 돋보입니다.",
+        "development_ko": "핵심 기술로는 기기와의 네트워크 통신(Wi-Fi, Bluetooth) 및 실시간 데이터 동기화가 필요합니다. 지도 데이터 시각화와 사용자 설정 저장 등 복잡한 데이터 관리 기능이 중요합니다. 보안 측면에서는 기기 제어 권한 관리와 사용자 정보 보호가 필수적입니다.",
+        "idea_ko": "사용자의 생활 패턴을 학습하여 자동으로 청소 시간을 추천하거나, 기기 상태를 분석하여 유지보수 시기를 알려주는 스마트 알림 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "다양한 스마트 가전 기기를 통합 제어하는 확장성.",
+          "실시간 지도 확인 및 구역 설정 등 정밀한 제어 기능."
+        ],
+        "systems_ko": [
+          "기기 네트워크 통신 및 연결 시스템",
+          "지도 데이터 시각화 및 편집 시스템",
+          "사용자 설정 및 예약 관리 시스템",
+          "실시간 상태 모니터링 및 알림 시스템",
+          "사용자 권한 및 보안 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실제 하드웨어와의 통신 프로토콜 구현과 복잡한 지도 데이터 처리, 보안 이슈 등은 1인 개발자가 다루기에 매우 높은 난이도를 가집니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기기 연결 및 기본 상태 확인",
+            "기본 제어 명령 전송 기능"
+          ],
+          "defer": [
+            "복잡한 지도 편집 및 가상 벽 설정",
+            "다양한 기기 통합 관리"
+          ],
+          "risks": [
+            "하드웨어 통신 프로토콜의 비공개 및 호환성 문제",
+            "보안 취약점으로 인한 기기 제어권 탈취 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기기 상태 대시보드",
+            "concept": "여러 기기의 상태를 한눈에 볼 수 있는 위젯을 제공합니다. 앱을 열지 않고도 청소 진행 상황이나 세탁 완료 여부를 확인할 수 있습니다.",
+            "first_step": "기기 상태 데이터를 주기적으로 가져오는 백그라운드 서비스와 위젯 UI를 구현합니다."
+          },
+          {
+            "title": "사용 패턴 분석 리포트",
+            "concept": "사용자의 기기 사용 기록을 분석하여 에너지 절약 팁이나 효율적인 사용 방법을 제안합니다.",
+            "first_step": "사용 기록 데이터를 저장하고 간단한 통계 로직을 통해 리포트를 생성하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "IoT 기기 제어 앱의 구조를 이해하는 데 도움이 되지만, 실제 하드웨어 개발이 동반되지 않으면 구현이 어렵습니다. 학습용으로는 간단한 원격 제어 프로토타입부터 시작하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 기기와의 통신 프로토콜, 서버 API 구조, 보안 암호화 방식에 대한 정보가 없습니다. 하드웨어 연동이 필수적이므로 실제 기기 없이는 개발 및 테스트가 불가능합니다.",
+        "name": "Roborock",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.roborock.smart&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 168,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:mavro.xelin.r5k9": {
+      "app_key": "google:mavro.xelin.r5k9",
+      "name": "Footprint Walk On",
+      "developer": "vttStudio",
+      "source": "google",
+      "country": "KR",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=mavro.xelin.r5k9&hl=ko&gl=KR",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:06:56+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Footprint Walk On은 매일 꾸준히 움직일 수 있도록 도와주는 간편하고 효과적인 걷기 앱입니다. 걸음 수, 거리, 활동 패턴을 명확하게 추적하세요. 운동, 규칙적인 운동, 휴식 등 어떤 목적으로 걷든, 이 앱은 하루 종일 당신의 움직임을 쉽게 파악할 수 있도록 도와줍니다. 주요 기능: 일상생활 패턴에 맞춰 조정되는 스마트 걸음 수 추적 명확한 일일 활동 분석 및 진행 상황 요약 걷기 습관 유지를 위한 부드러운 알림 Footprint Walk On은 모든 것을 간소화하여, 한 걸음 한 걸음 앞으로 나아가는 데 집중할 수 있도록 도와줍니다.",
+      "analysis": {
+        "app_key": "google:mavro.xelin.r5k9",
+        "summary_ko": "매일의 걸음 수, 거리, 활동 패턴을 추적하여 건강한 걷기 습관을 돕는 피트니스 앱입니다. 사용자의 일상적인 움직임을 명확하게 기록하고 분석하여 운동 목표 달성을 지원합니다. 간소화된 인터페이스를 통해 사용자가 걷기에만 집중할 수 있도록 설계되었습니다.",
+        "features_ko": [
+          "스마트 걸음 수 추적 기능을 통해 일상적인 움직임을 자동으로 기록합니다.",
+          "매일의 활동 패턴을 분석하여 진행 상황을 요약해서 보여줍니다.",
+          "걷기 습관을 유지할 수 있도록 부드러운 알림 기능을 제공합니다.",
+          "운동, 규칙적인 걷기, 휴식 등 다양한 목적에 맞게 활용할 수 있습니다.",
+          "복잡한 설정 없이 간편하게 사용할 수 있는 사용자 인터페이스를 제공합니다."
+        ],
+        "noteworthy_ko": "복잡한 기능을 배제하고 '걷기'라는 핵심 기능에 집중한 점이 흥미롭습니다. 사용자의 습관 형성을 돕기 위한 알림과 데이터 요약 등 최소한의 기능으로 최대의 효과를 내려는 설계가 돋보입니다.",
+        "development_ko": "핵심 기술로는 스마트폰의 센서(가속도계, 만보기 센서)를 활용한 데이터 수집이 필요합니다. 데이터를 장기간 저장하고 분석하는 로컬 데이터베이스 관리와 사용자에게 적절한 시점에 알림을 보내는 기능이 중요합니다. 밸런스 측면에서는 센서 데이터의 정확도와 배터리 소모 간의 최적화가 핵심입니다.",
+        "idea_ko": "걷기 목표를 달성할 때마다 가상의 나무를 키우거나 지도를 채워나가는 시각적 보상 시스템을 추가하여 동기 부여를 강화하는 것이 좋습니다.",
+        "highlights_ko": [
+          "걷기라는 핵심 기능에 집중한 간결한 사용자 경험.",
+          "일상적인 움직임을 자동으로 추적하는 스마트 센서 활용."
+        ],
+        "systems_ko": [
+          "센서 데이터 수집 및 처리 시스템",
+          "활동 데이터 저장 및 관리 시스템",
+          "데이터 분석 및 요약 시스템",
+          "알림 및 스케줄링 시스템",
+          "UI 및 사용자 설정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "센서 데이터 활용은 모바일 개발의 기초적인 부분이며, 기능이 단순하여 1인 개발자가 구현하기에 매우 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "걸음 수 측정 및 기록 기능",
+            "일일 활동 요약 화면"
+          ],
+          "defer": [
+            "복잡한 통계 분석 및 그래프",
+            "소셜 공유 기능"
+          ],
+          "risks": [
+            "센서 데이터의 기기별 정확도 차이",
+            "백그라운드 실행 시 배터리 소모 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가상 산책로",
+            "concept": "걸음 수에 따라 가상의 산책로를 이동하는 경험을 제공합니다. 특정 지점에 도달하면 풍경 사진이나 짧은 글귀를 보여주어 걷기의 즐거움을 더합니다.",
+            "first_step": "걸음 수와 가상 거리 데이터를 매핑하고 특정 거리 도달 시 이벤트를 발생시키는 로직을 구현합니다."
+          },
+          {
+            "title": "친구와 함께 걷기",
+            "concept": "친구와 걸음 수를 비교하거나 함께 목표를 달성하는 간단한 챌린지 기능을 추가합니다.",
+            "first_step": "간단한 서버 연동을 통해 친구의 걸음 수 데이터를 가져와 비교하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "모바일 센서 활용과 데이터 관리의 기초를 배우기에 가장 좋은 앱입니다. 단순한 앱을 완성도 있게 만드는 과정을 경험하고 싶다면 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 데이터 저장 방식, 센서 데이터의 정확도 보정 알고리즘, 외부 API 연동 여부에 대한 정보가 없습니다. 의료 기기가 아니므로 건강 관련 데이터의 정확성에 대한 책임은 개발자에게 있습니다.",
+        "name": "Footprint Walk On",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=mavro.xelin.r5k9&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 168,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.photopills.android.photopills": {
+      "app_key": "google:com.photopills.android.photopills",
+      "name": "PhotoPills",
+      "developer": "PhotoPills, SL",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.photopills.android.photopills&hl=en&gl=US",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:09:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Unlock your creative potential! Discover how to easily turn any Sun, Moon and Milky Way scene you imagine into a real picture… and start shooting truly legendary photos every time you pick up the camera! Whether your passion is to capture beautiful landscapes, immortalize the infinite night sky, surprise the bride and the groom in their happiest day... or to travel the world, PhotoPills will make you love exploring new artistic possibilities to tell visual stories in a way it wasn’t possible before. * All in one app PhotoPills is your personal assistant in all photographic matters. It provides tasty remedies to answer most of the questions when planning and shooting your creative ideas: - The First 2D Map-Centric Planner: Sun, Moon, Milky Way - Sun, Moon Alignments Fast Finder - 3D Augmented Reality: Sun, Moon, Milky Way, Celestial Equator, Polaris, DoF, FoV ** NOTE: The Augmented Reality views of this app make use of your device's compass. Some devices may not have a compass. - Photo Plans Manager - Location Scouting Tool - Key information: Sunrise/set, Twilights, Golden Hour, Blue Hour, Moonrise/set, Supermoon dates, Moon Calendar - Calculators: Long Exposure, Timelapse, Spot Stars, Star Trails, Hyperfocal Table, DoF, FoV - Widgets: Sun, Moon, Milky Way - PhotoPills Awards… and much more! * Endorsed by Masters “PhotoPills is an invaluable tool which I use every time I plan a shoot.” – Mark Gee, Astronomy Photographer of the Year. “A tool every photographer should have.” – Kevin Raber, Luminous-landscape.com. “It pays off! Using such a tool ensures that we are repeatedly capable of quickly planning powerful shots.” – José B. Ruiz, Wildlife Photographer of the Year. * How it works Have you ever walked around a place and thought: \"What a pity the Moon isn't EXACTLY right there... I would have captured a great photo!\"? What about the Sun? And the Milky Way? Well, now you can let your imagination fly and calculate when this specific magic moment happens in just a few seconds: - IMAGINE: the Milky Way arching over a powerful landscape, a giant full Moon appearing from behind a nearby hill or a sunset between two rocks on a magic beach... The only limit is your imagination! - PLAN: easily calculate the exact date and time the scene you’ve imagined happens. Work smarter, not harder! - SHOOT: just get out there, immerse yourself in the great outdoors, and enjoy living and capturing unique moments. * Become a Legend Because we know the huge amount of time, energy and love you put in your photos. We want to HONOR them, SHOW them to the World, and REWARD you with up to $6,600 in cash prizes. It's easy and FREE! Just submit your creative photos from PhotoPills and join the Legacy! * Never waste an unmissable scene again Create a To-Do list of planned photos and get to the location on time. * Get it right Adjust your frame for the best composition before you shoot. Use the 3D Augmented Reality Views to see whether Sun, Moon and Milky Way will be at the desired position when pressing the shutter. * Explore, discover great places and create your own database of locations If you come across a location you’d like to remember, save it as a Point of Interest. * Enjoy all daily information in just one swipe with the Widgets Just swipe down from the top of the screen to get all the Sun, Moon and Milky Way events for your current location and date, in addition to your upcoming photo plans. * Get more than an app Our goal is not only to help you plan your shots, but also to help you nail them. Whenever you need help, take a look at our How-To articles and videos or just contact us! “This is your last chance. After this, there is no turning back. You take the blue pill – the story ends, you wake up in your bed and believe whatever you want to believe. You take PhotoPills – you stay in Wonderland and we show you how deep the rabbit-hole goes. Remember: all we’re offering are Legendary Photos and Goosebumps in your skin, nothing more.”",
+      "analysis": {
+        "app_key": "google:com.photopills.android.photopills",
+        "summary_ko": "사진가를 위한 올인원 촬영 계획 및 보조 앱입니다. 태양, 달, 은하수 등의 천체 위치를 계산하고 증강 현실(AR)을 통해 촬영 구도를 미리 확인할 수 있습니다. 촬영 계획 관리, 위치 탐색, 다양한 사진 계산기 기능을 제공하여 예술적인 사진 촬영을 돕습니다.",
+        "features_ko": [
+          "태양, 달, 은하수의 위치를 2D 지도로 계획할 수 있습니다.",
+          "증강 현실(AR) 뷰를 통해 촬영 현장에서 천체의 위치를 실시간으로 확인할 수 있습니다.",
+          "장노출, 타임랩스, 심도(DoF) 등 사진 촬영에 필요한 다양한 계산기를 제공합니다.",
+          "촬영 장소를 저장하고 관리할 수 있는 위치 탐색 도구를 포함합니다.",
+          "일출/일몰, 골든 아워 등 촬영에 중요한 시간 정보를 위젯으로 제공합니다."
+        ],
+        "noteworthy_ko": "천문학적 데이터와 사진 촬영 기술을 결합하여 사용자에게 실질적인 가치를 제공하는 점이 매우 흥미롭습니다. 특히 AR 기술을 활용하여 촬영 구도를 미리 시각화하는 방식은 사진가들에게 매우 유용한 도구로 평가받을 것으로 추정됩니다.",
+        "development_ko": "핵심 기술로는 천체 위치 계산 알고리즘과 ARKit/ARCore를 활용한 카메라 연동이 중요합니다. 데이터 측면에서는 정확한 천문학적 데이터베이스 확보가 필수적입니다. UI 측면에서는 복잡한 정보를 직관적으로 보여주는 대시보드 설계가 핵심입니다.",
+        "idea_ko": "사용자가 촬영한 사진의 메타데이터를 분석하여 최적의 촬영 시간과 장소를 추천해 주는 'AI 사진 촬영 어드바이저' 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "천체 위치 계산과 AR 뷰를 결합하여 촬영 계획의 정확도를 높였습니다.",
+          "다양한 사진 계산기를 한곳에 모아 사진가의 작업 효율을 극대화합니다."
+        ],
+        "systems_ko": [
+          "천체 위치 계산 알고리즘",
+          "AR 카메라 연동 시스템",
+          "지도 및 위치 서비스 연동",
+          "데이터베이스 관리 시스템",
+          "위젯 및 알림 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "천문학적 계산 알고리즘과 AR 기술의 정밀한 구현이 필요하며, 방대한 데이터를 다루어야 하므로 1인 개발자가 완성하기에는 기술적 난이도가 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 천체 위치 계산 로직",
+            "지도 표시 기능",
+            "기본 사진 계산기"
+          ],
+          "defer": [
+            "증강 현실(AR) 뷰",
+            "사용자 사진 공유 커뮤니티",
+            "고급 촬영 계획 관리"
+          ],
+          "risks": [
+            "천체 위치 계산의 정확도 문제",
+            "다양한 기기에서의 AR 호환성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "AI 사진 촬영 어드바이저",
+            "concept": "사용자의 과거 촬영 데이터를 분석하여 최적의 촬영 시간과 장소를 추천해 주는 기능입니다. 사용자는 자신의 촬영 스타일을 개선할 수 있습니다.",
+            "first_step": "사용자의 촬영 메타데이터를 수집하고 분석하는 간단한 로직을 구현합니다."
+          },
+          {
+            "title": "촬영 장소 공유 지도",
+            "concept": "사용자들이 직접 촬영 장소를 공유하고 정보를 나누는 지도 서비스입니다. 사진가들 간의 커뮤니티를 형성할 수 있습니다.",
+            "first_step": "지도 위에 마커를 찍고 정보를 저장하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "전문적인 데이터를 활용한 앱 제작과 AR 기술의 실무 적용을 배우기에 매우 좋습니다. 1인 개발 시에는 특정 기능(예: 특정 계산기)에 집중하여 완성도를 높이는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 천체 계산 알고리즘의 상세 수식, 데이터베이스의 출처, AR 구현 방식 등이 명시되어 있지 않습니다. 실제 서비스 구현을 위해서는 전문적인 천문학 데이터와 기술적 지식이 필요합니다.",
+        "name": "PhotoPills",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.photopills.android.photopills&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
     }
   }
 }

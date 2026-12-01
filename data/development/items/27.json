@@ -32229,6 +32229,349 @@
         "thoughtsTokenCount": 3481,
         "serviceTier": "standard"
       }
+    },
+    "itch:9c153cbf2be3a2f3e56f": {
+      "app_key": "itch:9c153cbf2be3a2f3e56f",
+      "name": "Deep Janggi [Free] [Puzzle] [Android]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://sportswreckingballcom.itch.io/deep-janggi",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:9c153cbf2be3a2f3e56f",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 명시 사실에 따르면 본 작품은 인공지능을 상대로 한국 장기를 두는 게임이며, AI를 훈련하고 진행 상황을 추적하여 전략을 마스터하는 목적을 가집니다. AI를 단순한 대전 상대가 아닌 육성 대상으로 삼는다는 점이 특징으로 해석되나, 구체적인 학습 알고리즘이나 서버 연동 여부는 확인되지 않은 한계가 있습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 인공지능을 상대로 하는 한국 장기 게임이며, AI 훈련과 진행 상황 추적, 전략 마스터 기능을 표방함.",
+          "미확인 사항 및 한계: AI의 구체적인 학습 방식, 난이도 조절의 기술적 구현 방식, 오프라인 작동 여부나 외부 서버 연동 여부는 스토어 설명만으로는 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "AI를 단순 대전 상대가 아닌 훈련·성장의 대상으로 삼는 독특한 피드백 루프 구조",
+          "자신의 대국 진행 상황과 성과를 추적하여 전략을 개선하도록 유도하는 동기 부여 요소"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "장기 인형사: AI 페르소나 육성 대전",
+            "core_idea_ko": "플레이어가 각기 다른 성향(공격형, 수비형, 변칙형)을 가진 AI 페르소나의 성향 가중치를 직접 조절하고 훈련 데이터로 대국을 시뮬레이션하여, 자신만의 맞춤형 장기 AI를 키워 토너먼트에 출전시키는 싱글플레이 육성 게임입니다.",
+            "what_to_keep_ko": "AI를 상대하면서 동시에 AI를 훈련시키고 성장시키는 원본의 핵심 개념과 진행 상황 추적 요소를 계승합니다.",
+            "what_to_change_ko": "모호한 AI 훈련 과정을 시각적인 성향 가중치 슬라이더와 대국 피드백 로그를 통한 구체적인 규칙 조율 시스템으로 개편합니다.",
+            "mobile_use_or_play_ko": "사용자가 AI 페르소나의 행동 성향을 설정하고 모의 대국을 시작하면, AI가 자동으로 장기를 두며 판돈을 얻고, 사용자는 패배한 판의 로그를 분석해 AI의 특정 판단 가중치를 수정하여 더 강한 AI로 성장시킵니다.",
+            "key_features_ko": [
+              "AI 페르소나 성향 커스텀 가중치 시스템",
+              "대국 오류 지점 분석 및 피드백 수정 인터페이스",
+              "육성된 AI가 경쟁하는 AI 토너먼트 리그"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 장기 규칙 엔진 구현, 사전 정의된 3가지 AI 행동 패턴 프로필, 간단한 수치 조절 UI로 구성된 오프라인 단일 모드 구축을 MVP 범위로 설정합니다.",
+            "strengths_limits_ko": "AI를 키우는 재미가 명확하지만, 머신러닝 전문 지식 없이 플레이어가 체감할 수 있는 의미 있는 AI 변화를 가중치 테이블로 구현하는 데 한계가 있을 수 있습니다."
+          },
+          {
+            "title_ko": "역발상 장기: AI의 실수를 교정하는 퍼즐 클리닉",
+            "core_idea_ko": "인공지능이 일부러 실수를 범하거나 초보적인 수로 패배하는 상태에서 시작하여, 플레이어가 AI의 논리적 결함을 찾아내고 올바른 최적수를 가르쳐주며 스테이지를 클리어하는 퍼즐형 육성 게임입니다.",
+            "what_to_keep_ko": "AI를 지도하고 성장시킨다는 콘셉트와 장기 전략 마스터 목적을 유지합니다.",
+            "what_to_change_ko": "자유 대국 중심의 흐름을 롤플레이형 퍼즐 스테이지 구조로 바꾸어, 사용자가 AI의 실수를 교정하는 데 집중하도록 규칙을 재구성합니다.",
+            "mobile_use_or_play_ko": "매일 주어지는 퍼즐 스테이지에서 AI가 잘못 둔 장기 기물을 확인하고, 정답 기동을 입력하여 AI의 인공지능 평가 점수를 높이고 다음 난이도로 진입합니다.",
+            "key_features_ko": [
+              "AI 오답 분석 및 교정형 퍼즐 스테이지",
+              "단계별 AI 지능 성장 커리큘럼",
+              "힌트 제공 및 정답 검증 로직"
+            ],
+            "solo_mvp_and_effort_ko": "정적 장기 시나리오 50선 구축, 기물 이동 검증 엔진, 정답 판정 UI 구현으로 1인 개발이 용이합니다.",
+            "strengths_limits_ko": "개발 난이도가 낮고 스테이지 확장성이 좋으나, 자유로운 대국이나 자율적인 AI 훈련의 느낌보다는 정해진 정답을 맞추는 퍼즐에 가까워집니다."
+          },
+          {
+            "title_ko": "로그라이크 장기: AI 동반자와 함께하는 던전 정복",
+            "core_idea_ko": "그리드 기반의 던전을 탐험하며 장기 기물의 이동 규칙을 전투 시스템으로 활용하고, 함께 전투하는 AI 동반자가 모험 중 획득한 특성과 아이템에 따라 전투 스타일이 진화하는 싱글플레이 로그라이크 게임입니다.",
+            "what_to_keep_ko": "장기의 핵심 이동 규칙과 AI와 함께 호흡을 맞추며 발전하는 파트너십 요소를 계승합니다.",
+            "what_to_change_ko": "보드 게임의 틀을 벗어나 절차적 생성 던전, 전투 보상, 기물 특성 조합 등 로그라이크 RPG의 진행 흐름과 결합합니다.",
+            "mobile_use_or_play_ko": "플레이어가 그리드 맵을 이동하다 적을 만나면 장기 규칙 기반의 턴제 소규모 전투에 돌입하고, 승리 시 동반자 AI가 새로운 특성을 습득하여 다음 층의 더 강한 적에 대응합니다.",
+            "key_features_ko": [
+              "장기 이동 규칙을 활용한 그리드 전술 전투",
+              "동반자 AI의 특성 진화 및 빌드 구성",
+              "로그라이크 런 진행 및 세이브 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "기본 장기 기물 4~5종의 이동 반경을 적용한 소규모 전투 맵, 텍스트 기반의 무작위 이벤트 선택지, 로컬 세이브 구현을 MVP로 삼습니다.",
+            "strengths_limits_ko": "모바일 캐주얼 이용자에게 높은 몰입감과 반복 플레이 동기를 제공하지만, 정통 장기 팬층에게는 규칙 변형이 낯설게 다가갈 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 AI 페르소나 커스텀으로 원본의 훈련 요소를 직접적으로 확장하나 구현 복잡도가 높고, 두 번째 아이디어는 퍼즐 구조로 개발이 쉽지만 자유도가 낮으며, 세 번째 아이디어는 로그라이크 결합으로 대중성과 리플레이성을 높이지만 장기 본질에서 다소 벗어납니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'장기 인형사: AI 페르소나 육성 대전'은 원본이 가진 'AI 훈련 및 진행 추적'이라는 독창적 가치를 가장 온전하게 발전시키면서 모바일 환경에서 흥미로운 피드백 루프를 제공합니다. 복잡한 머신러닝 대신 수치 가중치 조절이라는 규칙 기반 접근으로 1인 개발이 현실적으로 가능합니다.",
+        "next_questions_ko": [
+          "플레이어가 조절하는 가중치나 성향 설정이 AI의 실제 대국 결과에 직관적인 차이를 느끼게 하려면 어떤 간단한 가중치 테이블 모델이 적합한가?",
+          "오프라인 환경에서도 AI 시뮬레이션 연산이 모바일 기기 발열이나 지연 없이 원활하게 수행되는가?"
+        ]
+      },
+      "brief_at": "2026-12-01T15:40:27+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1191,
+        "candidatesTokenCount": 1963,
+        "totalTokenCount": 5202,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1191
+          }
+        ],
+        "thoughtsTokenCount": 2048,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:9c153cbf2be3a2f3e56f",
+        "product_kind": "game",
+        "selected_concept_title_ko": "장기 인형사: AI 페르소나 육성 대전",
+        "project_goal_and_audience_ko": "전통 장기의 깊이 있는 전략성에 AI 페르소나 육성 및 커스텀 요소를 결합하여, 단순히 수를 두는 것을 넘어 나만의 AI를 성장시키고 토너먼트에 출전시키는 재미를 추구하는 모바일 전략 퍼즐 육성 게임입니다. 장기 마니아 및 전략 시뮬레이션을 선호하는 1인 플레이어층을 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본의 'AI 상대로 장기 대국 및 AI 훈련·진행 추적'이라는 핵심 경험을 계승하되, 모호했던 AI 훈련 과정을 '시각적 성향 가중치 조절 슬라이더'와 '대국 로그 피드백 분석' 시스템으로 구체화하여 플레이어의 개입감과 육성 성취감을 대폭 강화했습니다.",
+        "core_user_experience_ko": "플레이어는 메인 화면에서 공격형, 수비형, 변칙형 등 AI 페르소나의 행동 가중치(예: 상/포 활용 빈도, 공격적 전진 성향 등)를 수치로 조절합니다. 이후 시뮬레이션 대국을 실행하면 AI가 장기 규칙에 따라 스스로 수를 두며 경기를 진행합니다. 대국 종료 후 승패 결과와 패배 원인(예: 중앙 포진 방어 실패)이 로그로 요약되며, 플레이어는 이를 바탕으로 가중치 슬라이더를 재조정하여 AI를 더 강하게 개선하고 토너먼트에 출전시킵니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AI 페르소나 가중치 커스텀 시스템",
+            "user_action_and_behavior_ko": "사용자가 슬라이더 UI를 조작해 공격성, 수비성, 기물 교환 선호도 등의 가중치를 변경하면, AI의 휴리스틱 평가 함수 가중치가 실시간으로 업데이트되어 다음 시뮬레이션 대국에 반영됩니다.",
+            "practical_implementation_ko": "JSON 설정 파일 또는 객체 구조로 가중치 파라미터를 정의하고, 미니맥스(Minimax) 알파-베타 가지치기 알고리즘의 평가 함수에 가중치 계수를 곱하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "대국 로그 및 오류 피드백 인터페이스",
+            "user_action_and_behavior_ko": "AI 시뮬레이션 완료 후, 결정적인 패착 순간의 기보 리플레이를 보여주고 어떤 가중치 설정 때문에 해당 수가 선택되었는지 원인을 역추적하여 UI에 텍스트로 요약해 줍니다.",
+            "practical_implementation_ko": "대국 중 발생한 상태 변화와 각 턴별 AI의 휴리스틱 점수 로그를 배열로 저장하고, 패배 시 점수가 가장 크게 흔들린 턴을 찾아 하이라이트하는 순수 로직 함수로 구현합니다."
+          },
+          {
+            "feature_ko": "AI 토너먼트 리그 진행",
+            "user_action_and_behavior_ko": "플레이어가 육성한 AI를 프리셋 AI들과 토너먼트 방식으로 대결시켜 승리 시 재화와 명성치를 획득하고 다음 등급 리그로 진출합니다.",
+            "practical_implementation_ko": "오프라인 토너먼트 대진표 알고리즘을 구현하고, 사전 제작된 AI 페르소나 3개와 사용자의 커스텀 AI 간의 시뮬레이션을 순차 실행하여 결과를 도출합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 및 AI 육성실",
+            "contents_and_actions_ko": "현재 육성 중인 AI의 상태(승률, 성향 스탯), 가중치 조절 슬라이더, 시뮬레이션 대국 시작 및 토너먼트 참가 버튼 배치."
+          },
+          {
+            "screen_ko": "시뮬레이션 대국 및 기보 리플레이 화면",
+            "contents_and_actions_ko": "장기판 UI에서 AI 대국이 자동으로 진행되는 모습을 시각화, 배속 조절 및 즉시 종료 기능 제공, 대국 종료 후 결과 요약 팝업 출력."
+          },
+          {
+            "screen_ko": "토너먼트 대진표 및 리그 화면",
+            "contents_and_actions_ko": "토너먼트 16강/8강/4강 대진표 확인, 내 AI의 경기 결과 및 보상 수령."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 앱 개발을 위해 Flutter 또는 React Native를 고려하되, 2D 장기판 렌더링과 AI 연산의 성능 확보를 위해 로컬 렌더링이 가벼운 표준 모바일 프레임워크를 선택합니다. 대국 규칙 엔진과 AI 휴리스틱 알고리즘은 순수 프로그래밍 언어로 독립된 모듈로 분리하여 UI와 결합하며, 무거운 서버 통신 없이 완전한 오프라인 싱글플레이 구조로 설계합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 플레이어 보유 재화, 해금된 가중치 슬라이더 종류, 토너먼트 최고 기록 데이터. JSON 형태로 로컬 기기(SharedPreferences 또는 SQLite)에 저장.",
+          "AIPersonaConfig: 공격성, 수비성, 변칙성 등 현재 설정된 가중치 파라미터 값 목록. 슬라이더 조작 시 실시간 저장.",
+          "MatchLog: 직전 시뮬레이션 대국의 기보 데이터(턴별 기물 위치, AI 선택 수, 평가 점수). 대국 종료 시 생성 및 임시 저장."
+        ],
+        "mvp_scope_ko": "복잡한 네트워크 대전이나 방대한 리그 시스템을 제외하고, 표준 한국식 장기 규칙 엔진, 3개의 기본 성향 슬라이더가 있는 AI 육성 메인 화면, 그리고 단일 토너먼트 리그 모드까지만 구현하여 AI 육성과 피드백 루프의 재미를 온전히 검증할 수 있는 범위로 설정합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "장기 규칙 엔진 및 보드 UI 구현",
+            "deliverable_and_check_ko": "장기 기물 이동 규칙 및 승패 판정 로직 구현. 터치 입력으로 기물이 정상 이동하는지 단위 테스트로 확인."
+          },
+          {
+            "stage_ko": "AI 페르소나 가중치 시스템 및 시뮬레이션 모듈 구현",
+            "deliverable_and_check_ko": "슬라이더 수치에 따라 AI의 수 선택이 달라지는지, 시뮬레이션 대국이 오류 없이 자동 완주되는지 확인."
+          },
+          {
+            "stage_ko": "토너먼트 리그 및 UI 통합",
+            "deliverable_and_check_ko": "육성된 AI로 토너먼트를 진행하고 결과를 받아오는 전체 사용자 플로우 연결 및 UI 레이아웃 검증."
+          }
+        ],
+        "possible_extensions_ko": "AI 외형/스킨 커스터마이징, 특수 스킬(예: 특정 턴에 장군 방어 확률 증가) 도입, 플레이어가 직접 AI와 대국하며 가르치는 실시간 코칭 모드 추가.",
+        "risks_and_open_decisions_ko": [
+          "머신러닝이 아닌 단순 가중치 수치 조절만으로 플레이어가 AI의 행동 변화를 유의미하게 체감할 수 있는지에 대한 기획적 검증 필요.",
+          "장기 AI의 연산 속도가 모바일 기기에서 시뮬레이션 가속 시 지연을 유발할 수 있으므로, 턴 계산 뎁스 최적화 방안 확정 필요.",
+          "오리지널 게임의 상세 AI 훈련 로직을 알 수 없으므로, 본 기획의 가중치 피드백 방식은 완전히 새롭게 창작된 설계임."
+        ],
+        "draft_status_ko": "본 문서는 '장기 인형사: AI 페르소나 육성 대전'의 실현 가능성을 검토하기 위해 작성된 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-01T15:40:45+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 1852,
+        "candidatesTokenCount": 1993,
+        "totalTokenCount": 7036,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1852
+          }
+        ],
+        "thoughtsTokenCount": 3191,
+        "serviceTier": "standard"
+      }
+    },
+    "google:puzzle.yarn.fever.unravel.puzzle": {
+      "app_key": "google:puzzle.yarn.fever.unravel.puzzle",
+      "name": "Yarn Fever! Unravel Puzzle",
+      "developer": "Brave HK Limited",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=puzzle.yarn.fever.unravel.puzzle&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:puzzle.yarn.fever.unravel.puzzle",
+        "product_kind": "game",
+        "original_experience_ko": "Yarn Fever! Unravel Puzzle은 다양한 색상의 털실을 임시 슬롯과 상자에 배치해 분류하는 색상 정렬 및 공간 관리 퍼즐 게임이다. 시각적 만족감을 주는 요소와 전략적인 공간 활용이 결합되어 있다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 색색의 털실을 같은 색상의 상자에 분류하는 퍼즐 규칙을 가진다.",
+          "New Hole, Magic Box, 빗자루 등의 부스터 아이템과 상자/슬롯 커스터마이징 기능이 존재한다.",
+          "정확한 퍼즐 알고리즘과 난이도 곡선, ASMR 구현 방식은 스토어 텍스트만으로 확인할 수 없다."
+        ],
+        "valuable_elements_ko": [
+          "임시 슬롯과 수납함 간의 자원 제약을 통해 몰입감을 높이는 공간 관리 규칙",
+          "색상 정렬 과정에서 오는 시각적 정돈과 힐링 감성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "케이블 타이 & 커넥터 정리 파츠 퍼즐",
+            "core_idea_ko": "사무실 책상 위 엉킨 충전 케이블과 커넥터를 색상과 포트 종류별로 분류하여 지정된 수납함에 정리하는 퍼즐 게임.",
+            "what_to_keep_ko": "임시 슬롯을 통한 공간 제약과 색상별 분류라는 핵심 퍼즐 규칙.",
+            "what_to_change_ko": "털실 대신 테크 기기 주변기기 소재를 사용하고 케이블 길이에 따른 슬롯 점유 규칙을 도입하여 공간 전략성을 강화.",
+            "mobile_use_or_play_ko": "유저가 엉킨 케이블 뭉치를 터치해 임시 보관함으로 옮기고 같은 색상 및 종류의 수납함에 채워 넣어 정리를 완료하는 루프.",
+            "key_features_ko": [
+              "케이블 길이별 슬롯 점유 시스템",
+              "포트 호환성 매칭 룰",
+              "기기 업그레이드 수납함 커스터마이징"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반 퍼즐 엔진과 스프라이트 리소스 위주로 1인 개발 가능하며 난이도는 보통 수준.",
+            "strengths_limits_ko": "현실 공감 가는 소재이나 기존 물건 정리 퍼즐과의 차별성 입증 필요."
+          },
+          {
+            "title_ko": "컬러 인퓨전: 약물 조제 및 시약 분리 퍼즐",
+            "core_idea_ko": "화학 실험실 컨셉으로 뒤섞인 컬러 시약과 액체를 빈 시험관과 비커 슬롯에 옮겨 색상별로 정확히 배합하고 분류하는 퍼즐 게임.",
+            "what_to_keep_ko": "한정된 임시 슬롯을 활용한 순서 제어와 분류의 쾌감.",
+            "what_to_change_ko": "단순 분류를 넘어 특정 색상을 혼합하는 색상 합성 규칙을 추가하여 퍼즐의 깊이와 두뇌 회전 요소를 높임.",
+            "mobile_use_or_play_ko": "시약 방울을 터치하여 임시 비커에 보관한 뒤 같은 색상 라인에 모아 정제 완료 피드백을 얻는 흐름.",
+            "key_features_ko": [
+              "액체 색상 혼합 메커니즘",
+              "연쇄 반응형 시약 클리어 시스템",
+              "실험실 인테리어 커스텀"
+            ],
+            "solo_mvp_and_effort_ko": "파티클 효과와 2D 액체 애니메이션 구현이 관건이며 1인 개발 시 비주얼 연출 타협 필요.",
+            "strengths_limits_ko": "직관적인 색상 혼합으로 퍼즐 깊이가 깊어지나 기존 액체 정렬 게임과의 유사성 문제 극복 과제."
+          },
+          {
+            "title_ko": "푸드 스토리지: 냉장고 식재료 소분 퍼즐",
+            "core_idea_ko": "냉장고나 밀폐용기에 흩어진 식재료를 유통기한과 종류별로 칸막이 수납함에 테트리스 및 분류 규칙으로 정리하는 푸드 퍼즐 게임.",
+            "what_to_keep_ko": "시각적 정돈의 쾌감과 제한된 공간 속에서 최적의 배치를 찾는 공간 퍼즐 재미.",
+            "what_to_change_ko": "실시간 유통기한 압박이나 식재료 형태에 따른 칸막이 맞춤 배치 규칙을 결합하여 공간 최적화 게임으로 발전.",
+            "mobile_use_or_play_ko": "흩어진 식재료를 냉장고 선반 슬롯으로 드래그 앤 드롭해 배치하고 한 행이 같은 종류로 채워지면 밀폐용기 뚜껑이 닫히는 흐름.",
+            "key_features_ko": [
+              "식재료 형태별 칸막이 점유 규칙",
+              "유통기한 압박을 주는 긴급 슬롯 시스템",
+              "주방 테마 데코레이션"
+            ],
+            "solo_mvp_and_effort_ko": "드래그 앤 드롭 UI와 2D 그리드 레이아웃 구현 위주로 1인 개발 난이도가 낮음.",
+            "strengths_limits_ko": "대중적인 정리 욕구를 자극하나 퍼즐의 긴장감이 느슨해질 위험이 있어 밸런스 조정 필요."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(케이블 정리)는 현대 직장인의 공감대를 자극하나 규칙이 단조로울 수 있고, 두 번째 아이디어(시약 혼합)는 색상 합성이라는 깊이를 주나 기존 액체 정렬 게임과 유사하다. 세 번째 아이디어(냉장고 식재료 소분)는 대중적인 정리 욕구를 자극하며 공간 배치 규칙을 확장하기에 가장 유리하다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "냉장고 식재료 소분 퍼즐은 원본의 색상 분류 및 공간 제약 규칙을 가장 직관적이면서도 대중적으로 확장할 수 있는 모델이다. 1인 개발 시 2D 그리드와 드래그 앤 드롭 UI로 구현 부담이 적고 정리 정돈에서 오는 시각적 쾌감을 주방 사운드로 자연스럽게 치환할 수 있다.",
+        "next_questions_ko": [
+          "식재료의 크기와 형태 다양화가 퍼즐의 복잡도와 재미를 높이는 데 실질적으로 기여하는가?",
+          "유통기한 타이머나 긴급 슬롯 같은 압박 요소가 힐링 중심의 게임 플레이 경험을 해치지 않는 적정선은 어디인가?"
+        ]
+      },
+      "brief_at": "2026-12-01T15:57:01+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1579,
+        "candidatesTokenCount": 1469,
+        "totalTokenCount": 7242,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1579
+          }
+        ],
+        "thoughtsTokenCount": 4194,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:puzzle.yarn.fever.unravel.puzzle",
+        "product_kind": "game",
+        "selected_concept_title_ko": "푸드 스토리지: 냉장고 식재료 소분 퍼즐",
+        "project_goal_and_audience_ko": "정리 정돈의 재미를 선호하는 캐주얼 게이머와 주부층을 대상으로 하며, 냉장고 속 흩어진 식재료를 유통기한과 종류별로 깔끔하게 소분·수납하면서 시각적·청각적 힐링과 가벼운 두뇌 회전의 즐거움을 느끼게 하는 모바일 퍼즐 게임입니다.",
+        "source_relation_and_difference_ko": "원본의 임시 슬롯 활용과 제한된 공간 제약이라는 핵심 공간 관리 규칙은 그대로 유지하면서, 단순한 색상 정렬에서 벗어나 식재료 종류별 맞춤 칸막이 배치와 유통기한 압박이라는 새로운 주방 테마 요소를 결합하여 현실감과 전략성을 높였습니다.",
+        "core_user_experience_ko": "사용자는 메인 화면에서 무작위로 흩어진 식재료 아이템을 확인하고, 이를 터치하여 하단의 임시 수납 슬롯이나 냉장고 선반 그리드로 드래그 앤 드롭합니다. 같은 종류의 식재료가 한 행이나 지정된 칸막이에 가득 차면 밀폐용기 뚜껑이 닫히며 정돈되는 쾌감과 함께 점수가 오르고, 슬롯이 가득 차면 게임 오버가 되는 긴장감을 동시에 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "식재료 드래그 앤 드롭 및 칸막이 수납",
+            "user_action_and_behavior_ko": "사용자가 식재료를 터치·이동시켜 냉장고 선반에 배치하며, 조건 충족 시 용기가 닫히며 공간이 비워집니다.",
+            "practical_implementation_ko": "Unity 또는 Cocos Creator의 2D 레이아웃 및 터치 이벤트 리스너를 활용해 간단한 콜라이더 기반 그리드 스냅 로직으로 구현합니다."
+          },
+          {
+            "feature_ko": "임시 수납 슬롯과 유통기한 긴급 시스템",
+            "user_action_and_behavior_ko": "당장 배치할 수 없는 식재료를 임시 슬롯에 보관하며, 유통기한 임박 표시는 플레이어에게 긴장감을 부여합니다.",
+            "practical_implementation_ko": "배열 기반의 큐/스택 구조 데이터 모델을 만들어 슬롯 인덱스별 상태를 관리하고 타이머 카운트다운 로직을 연결합니다."
+          },
+          {
+            "feature_ko": "주방 테마 데코레이션 및 ASMR 효과음",
+            "user_action_and_behavior_ko": "정리 성공 시 경쾌한 수납 소리와 냉장고 스킨 변경 보상을 통해 시청각적 만족감을 제공합니다.",
+            "practical_implementation_ko": "오디오 매니저를 통해 UI 인터랙션 및 수납 완료 시점에 짧은 사운드를 재생하고, 로컬 스토리지에 해금된 스킨 정보를 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스테이지 선택 화면",
+            "contents_and_actions_ko": "냉장고 레벨별 맵 선택, 보유 재화 및 설정 버튼 표시, 스테이지 터치 시 게임 플레이 화면으로 진입."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "상단에 흩어진 식재료, 중앙의 선반 그리드, 하단의 임시 슬롯, 식재료를 드래그하여 배치하고 성공 또는 실패 시 결과 팝업 출력."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 2D 개발이 용이하고 가벼운 가벼운 엔진인 Cocos Creator 또는 Unity를 선택하여 모바일 터치 최적화와 2D 그리드 렌더링 효율을 높입니다. 핵심 로직은 그리드 좌표 계산과 배열 데이터 상태 관리 모듈로 분리하며, 복잡한 물리 엔진 대신 가벼운 2D UI 레이아웃 시스템을 활용하여 구현을 단순화합니다.",
+        "data_and_storage_ko": [
+          "UserSession 객체: 사용자 ID, 보유 골드, 해금된 주방 테마 스킨 리스트를 SharedPreferences나 LocalStorage에 JSON 형태로 저장.",
+          "StageData 객체: 레벨별 초기 배치될 식재료 종류, 유통기한 제한 시간, 선반 칸막이 구조를 담은 정적 JSON 파일 관리.",
+          "GameState 객체: 현재 선반 위 식재료 배치 상태, 임시 슬롯 점유 상태를 런타임 메모리 상의 배열로 실시간 관리하며 일시 정지 시 백업."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 5개의 기본 냉장고 스테이지, 4종의 식재료 아이템, 드래그 앤 드롭 및 임시 슬롯 수납 규칙, 그리고 기본 ASMR 사운드 재생 기능만 포함합니다. 화려한 커스텀 테마나 복잡한 부스터 아이템은 제외하여 핵심 정리 퍼즐의 재미를 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 2D 그리드 및 드래그 앤 드롭 프로토타입",
+            "deliverable_and_check_ko": "식재료 오브젝트를 선반 칸에 터치로 이동시키는 기본 터치 인터랙션 구현 및 작동 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 수납 규칙 및 스테이지 매니저 구현",
+            "deliverable_and_check_ko": "동일 식재료 정렬 시 용기가 닫히고 점수가 오르는 퍼즐 로직 및 임시 슬롯 오버 시 게임 오버 판정 확인."
+          },
+          {
+            "stage_ko": "3단계: UI, 사운드 및 로컬 데이터 저장 연동",
+            "deliverable_and_check_ko": "스테이지 클리어 시 보상 지급과 로컬 저장소 반영, 수납 ASMR 사운드 재생 연동 테스트."
+          }
+        ],
+        "possible_extensions_ko": "추후 주말 한정 특수 식재료 이벤트, 냉장고 인테리어 가구 커스터마이징, 친구와 정리 속도를 겨루는 타임어택 랭킹 모드 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "지나치게 쉬운 난이도로 인해 퍼즐의 긴장감이 떨어질 위험이 있어 유통기한 제한 시간의 최적 밸런스는 플레이테스트를 통해 결정해야 합니다.",
+          "스마트폰 화면 크기별로 선반 그리드의 가시성과 드래그 조작 판정이 달라질 수 있으므로 다양한 해상도 대응 테스트가 필요합니다.",
+          "식재료 디자인의 직관성이 떨어질 경우 분류 과정에서 사용자 혼란이 발생할 수 있어 명확한 아이콘 시안 검토가 요구됩니다."
+        ],
+        "draft_status_ko": "본 문서는 냉장고 식재료 소분 퍼즐 게임의 개념을 구체화한 개발 설계 초안이며, 실제 구현 및 플레이테스트를 통한 수치 최적화와 성능 검증은 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-01T15:57:17+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 2139,
+        "candidatesTokenCount": 1773,
+        "totalTokenCount": 7097,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2139
+          }
+        ],
+        "thoughtsTokenCount": 3185,
+        "serviceTier": "standard"
+      }
     }
   }
 }

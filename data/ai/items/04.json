@@ -15851,6 +15851,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-30"
+    },
+    "google:com.MadReality.DudeBadDay": {
+      "app_key": "google:com.MadReality.DudeBadDay",
+      "name": "Dude's Bad Day: Ragdoll Smash",
+      "developer": "Freeplay Inc",
+      "source": "google",
+      "country": "US",
+      "category": "game_action",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.MadReality.DudeBadDay&hl=en&gl=US",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:08:49+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Dude's Bad Day is a funny casual game about one very unlucky voxel guy… and you're the reason his day keeps getting worse! 😅 Punch, smash and prank a floppy ragdoll and watch him tumble, bounce and fly in hilarious ways. Every ragdoll hit gets a silly reaction, so no two moments look the same. It's simple, quick and oddly satisfying: the perfect antistress break in your busy day. 🧘 🎮 EASY TO PLAY • Simple controls: aim, hit and enjoy the show • Quick levels that fit into any short break • Play anytime: on a coffee break, on the bus or before bed 💥 TURN HIS DAY INTO CHAOS • Everyday situations go hilariously wrong • Knock things over and break props with goofy physics • Unlock new tools as you play, like a knife and a bow 🏹 😂 PURE CASUAL FUN • Bright, blocky voxel style • Funny ragdoll animations that never get old • A relaxing way to let off steam after a long day If you love stress relief games, funny physics and casual games you can play in short sessions, the dude is waiting for you. Download now and give him the worst (and funniest) day ever! 🤪 Links to our Terms of Service and Privacy Policy can be found below: https://freeplay.io/games/android/terms-of-use/ https://freeplay.io/games/android/privacy-policy/",
+      "analysis": {
+        "app_key": "google:com.MadReality.DudeBadDay",
+        "summary_ko": "불운한 캐릭터를 괴롭히며 스트레스를 해소하는 캐주얼 물리 게임입니다. 래그돌 물리 효과를 활용하여 캐릭터를 때리고 밀치며 다양한 반응을 관찰합니다. 짧은 시간 동안 가볍게 즐길 수 있는 안티스트레스 게임입니다.",
+        "features_ko": [
+          "간단한 조작으로 캐릭터를 타격하고 물리 효과를 즐깁니다.",
+          "래그돌 물리 엔진을 통해 캐릭터의 다양한 반응을 구현합니다.",
+          "다양한 도구를 잠금 해제하여 캐릭터를 괴롭힐 수 있습니다.",
+          "짧은 레벨 구성으로 언제 어디서나 가볍게 플레이합니다.",
+          "복셀 스타일의 밝고 경쾌한 그래픽을 제공합니다."
+        ],
+        "noteworthy_ko": "물리 엔진을 활용한 단순한 상호작용이 사용자에게 즉각적인 만족감을 주는 점이 흥미롭습니다. 캐릭터의 반응을 다양하게 설계하여 반복적인 플레이에도 재미를 유지하는 것이 핵심으로 추정됩니다.",
+        "development_ko": "래그돌 물리 엔진 설정과 캐릭터 타격 판정 구현이 핵심입니다. 다양한 도구와 상호작용을 위한 물리 오브젝트 제작 부담이 있으며, 물리 연산의 안정성을 확보하는 것이 중요합니다.",
+        "idea_ko": "물리 엔진을 활용한 창의적인 상호작용 게임 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "래그돌 물리 효과를 통한 즉각적인 스트레스 해소.",
+          "간단한 조작과 짧은 플레이 타임의 캐주얼한 구성."
+        ],
+        "systems_ko": [
+          "래그돌 물리 엔진 및 캐릭터 제어 시스템",
+          "타격 판정 및 물리 상호작용 시스템",
+          "도구 잠금 해제 및 아이템 관리 시스템",
+          "레벨 진행 및 UI 시스템",
+          "물리 오브젝트 파괴 및 반응 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "물리 엔진을 활용한 단순한 상호작용 위주이므로 핵심 메커니즘 구현이 비교적 쉽습니다. 복잡한 로직보다는 물리 설정과 리소스 제작에 집중하면 됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 래그돌 물리 설정",
+            "타격 및 밀치기 상호작용"
+          ],
+          "defer": [
+            "다양한 도구 및 잠금 해제 시스템",
+            "복잡한 레벨 디자인"
+          ],
+          "risks": [
+            "물리 연산의 불안정성",
+            "단순한 플레이로 인한 빠른 흥미 상실"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "물리 퍼즐 탈출",
+            "concept": "래그돌 캐릭터를 물리 도구들을 사용하여 특정 지점까지 이동시키는 퍼즐 게임입니다. 중력과 마찰력을 이용한 창의적인 해결법이 필요합니다.",
+            "first_step": "캐릭터를 밀어 특정 구역에 도달하게 하는 물리 환경 구현."
+          },
+          {
+            "title": "물리 실험실",
+            "concept": "다양한 물리 법칙을 적용하여 캐릭터를 괴롭히는 샌드박스형 실험실입니다. 중력 조절, 폭발물 배치 등을 통해 캐릭터의 반응을 관찰합니다.",
+            "first_step": "물리 오브젝트 배치 및 캐릭터와의 상호작용 로직."
+          }
+        ],
+        "recommendation_ko": "물리 엔진의 기초를 익히고 캐주얼 게임의 핵심 재미를 구현해보고 싶은 개발자에게 추천합니다. 물리 연산의 재미를 극대화하는 방법을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에 명시된 물리 엔진의 종류나 구체적인 도구의 작동 방식은 알 수 없습니다. 광고나 개인정보 처리 방침에 대한 정보는 외부 링크를 통해 확인해야 합니다.",
+        "name": "Dude's Bad Day: Ragdoll Smash",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.MadReality.DudeBadDay&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:com.NewFolderGames.IAmBird": {
+      "app_key": "google:com.NewFolderGames.IAmBird",
+      "name": "I Am Bird",
+      "developer": "Estoty",
+      "source": "google",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmBird&hl=en&gl=US",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:09:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "I Am Bird is a next-generation bird game that lets you rule the skies of a bustling metropolis as a mischievous city pigeon. Fly freely above the crowds, swoop between buildings, and turn the streets below into your personal playground. Every pedestrian has a unique personality: some share crumbs, some panic easily, and others get angry at the slightest flutter. Each fly-by creates new moments of comedy, chaos, or unexpected reactions. 🦅 A Living, Breathing Bird Sandbox Explore a vibrant urban world where everything is interactive — rooftops, café tables, power lines, markets, and the unsuspecting heads of the citizens. Grab fries, steal shiny objects, peck your way through crowds, or deliver “special gifts” from above. Every flight becomes a new story. 🕊️ Immersive Pigeon Gameplay Built with dynamic physics and unpredictable NPC behavior, I Am Bird blends humor, freedom, and mischief into one chaotic bird game experience. Glide smoothly, dive fast, distract humans, or unleash total airborne madness. 🎮 Gameplay Features • Be the Bird – Experience the world through the eyes of an urban scavenger. • Multiple Playstyles – Beg for food, steal treasures, annoy crowds, or spread chaos from the skies. • Dynamic Citizens – Friendly feeders, angry haters, distracted walkers, and perfect targets. • Full Sandbox Interactivity – Drop “gifts,” snatch items, harass humans, and shape the city’s reactions. • Freedom to Explore – Every rooftop, alley, street, and object can be used to your advantage. 🪶 Live Like a Real Pigeon In I Am Bird, you rise above the noise of the city — but every human you meet affects your journey. Kind, cruel, confused or surprised, each one becomes part of the story of the feathered menace you choose to be.",
+      "analysis": {
+        "app_key": "google:com.NewFolderGames.IAmBird",
+        "summary_ko": "도시의 비둘기가 되어 하늘을 날며 자유롭게 도시를 탐험하는 샌드박스 게임입니다. 보행자를 방해하거나 음식을 훔치는 등 다양한 장난을 치며 도시의 반응을 즐길 수 있습니다. 역동적인 물리 엔진과 예측 불가능한 NPC 행동이 게임의 재미 요소입니다.",
+        "features_ko": [
+          "도시의 건물과 지형을 자유롭게 비행하며 탐험할 수 있습니다.",
+          "보행자에게 음식을 구걸하거나 물건을 훔치는 등 다양한 상호작용이 가능합니다.",
+          "NPC는 비둘기의 행동에 따라 친절하거나 화를 내는 등 각기 다른 반응을 보입니다.",
+          "하늘에서 물건을 떨어뜨리는 등 도시 전체를 놀이터처럼 활용할 수 있습니다.",
+          "다양한 플레이 스타일을 통해 자신만의 비둘기 이야기를 만들어갈 수 있습니다."
+        ],
+        "noteworthy_ko": "NPC의 반응형 AI와 물리 기반의 비행 조작이 결합된 샌드박스 구조가 매우 흥미롭습니다. 사용자의 행동이 도시 환경에 즉각적인 변화를 주는 상호작용 설계가 게임의 몰입감을 높이는 핵심 요소로 추정됩니다.",
+        "development_ko": "핵심 기술로는 3D 물리 엔진을 활용한 비행 조작과 NPC 상태 머신(FSM) 구현이 중요합니다. 콘텐츠 제작 측면에서는 도시 환경 모델링과 NPC 애니메이션 확보가 주된 부담입니다. 밸런스 측면에서는 비둘기의 장난이 너무 과하거나 부족하지 않도록 상호작용의 강도를 조절하는 것이 핵심입니다.",
+        "idea_ko": "비둘기뿐만 아니라 도시의 다른 동물(고양이, 쥐 등)로 플레이하며 각기 다른 시점에서 도시를 탐험하는 '도시 동물 연대기' 모드가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "자유로운 비행과 도시 환경과의 상호작용을 통해 높은 자유도를 제공합니다.",
+          "NPC의 예측 불가능한 반응이 게임의 재미를 더합니다."
+        ],
+        "systems_ko": [
+          "3D 비행 물리 엔진",
+          "NPC 반응형 AI 시스템",
+          "오브젝트 상호작용 시스템",
+          "도시 환경 데이터 관리",
+          "카메라 제어 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "3D 환경에서의 물리 구현과 복잡한 NPC AI 시스템은 1인 개발자가 구현하기에 기술적 난이도가 높으며, 방대한 도시 환경을 제작하는 데 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 비행 조작 로직",
+            "간단한 NPC 상호작용 시스템",
+            "도시 환경 맵"
+          ],
+          "defer": [
+            "복잡한 스토리 퀘스트",
+            "멀티플레이어 모드",
+            "고품질 그래픽 에셋"
+          ],
+          "risks": [
+            "물리 엔진의 버그로 인한 조작감 저하",
+            "NPC AI의 비정상적인 행동"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "비둘기 배달부",
+            "concept": "도시 곳곳에 물건을 배달하는 미션형 게임입니다. 비둘기의 비행 실력을 활용하여 제한 시간 내에 목표 지점에 도달해야 합니다.",
+            "first_step": "목표 지점을 설정하고 도달 여부를 판정하는 간단한 미션 시스템을 구현합니다."
+          },
+          {
+            "title": "도시 동물 연대기",
+            "concept": "고양이, 쥐, 비둘기 등 도시의 다양한 동물로 플레이하며 각자의 시점에서 도시의 비밀을 밝혀내는 게임입니다.",
+            "first_step": "비둘기 외에 다른 동물 캐릭터의 기본 이동 로직을 추가합니다."
+          }
+        ],
+        "recommendation_ko": "물리 기반의 조작감과 NPC AI를 활용한 샌드박스 게임 제작을 배우기에 좋습니다. 1인 개발 시에는 맵의 크기를 작게 제한하여 핵심 재미 요소에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 NPC AI의 구체적인 알고리즘, 물리 엔진의 상세 설정, 도시 환경의 규모 등이 명시되어 있지 않습니다. 실제 게임 플레이가 아닌 설명문에 근거한 추정치입니다.",
+        "name": "I Am Bird",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmBird&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
     }
   }
 }

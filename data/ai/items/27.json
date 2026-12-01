@@ -15928,6 +15928,182 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-11-30"
+    },
+    "itch:9c153cbf2be3a2f3e56f": {
+      "app_key": "itch:9c153cbf2be3a2f3e56f",
+      "name": "Deep Janggi [Free] [Puzzle] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sportswreckingballcom.itch.io/deep-janggi",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:05:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Play Korean Chess against AI. Train your opponent, track its progress, and master your strategy.",
+      "analysis": {
+        "app_key": "itch:9c153cbf2be3a2f3e56f",
+        "summary_ko": "인공지능과 함께 장기를 연습하고 전략을 다듬을 수 있는 퍼즐 게임입니다. 사용자는 AI를 훈련시키고 진행 상황을 추적하며 실력을 향상시킬 수 있습니다. 장기 전략을 마스터하고자 하는 사용자에게 적합한 환경을 제공합니다.",
+        "features_ko": [
+          "인공지능을 상대로 장기 대국을 진행할 수 있습니다.",
+          "AI의 학습 수준을 훈련하고 성장시킬 수 있습니다.",
+          "사용자의 대국 진행 상황과 성과를 추적합니다."
+        ],
+        "noteworthy_ko": "AI를 단순히 상대하는 것을 넘어 훈련의 대상으로 삼는 점이 흥미롭습니다. 이는 사용자가 AI의 난이도를 직접 제어하거나 특정 전략을 학습시키는 피드백 루프를 구현했을 것으로 추정됩니다.",
+        "development_ko": "장기 규칙 엔진 구현과 AI의 난이도 조절 알고리즘이 핵심입니다. 데이터 저장 기능을 통해 사용자의 학습 데이터를 관리해야 하며, 1인 개발 시에는 간단한 미니맥스 알고리즘부터 시작하는 것이 좋습니다.",
+        "idea_ko": "사용자가 특정 상황(묘수풀이)을 설정하면 AI가 이를 해결하도록 유도하는 'AI 훈련 모드'가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "AI 훈련 및 성장 시스템을 통한 전략적 학습.",
+          "개인 맞춤형 대국 기록 추적 기능."
+        ],
+        "systems_ko": [
+          "장기 규칙 엔진",
+          "AI 대전 알고리즘",
+          "데이터 저장 및 통계 시스템",
+          "UI/UX 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "장기 규칙의 논리적 구현은 명확하지만, AI의 지능 수준을 조절하고 훈련시키는 시스템을 설계하는 데는 알고리즘에 대한 이해가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "장기판 및 기물 이동 로직",
+            "기본 AI 대전 모드"
+          ],
+          "defer": [
+            "온라인 멀티플레이",
+            "복잡한 AI 학습 데이터 시각화"
+          ],
+          "risks": [
+            "AI의 수준이 너무 낮거나 높을 경우 재미 반감",
+            "장기 규칙 예외 처리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "장기 묘수풀이 챌린지",
+            "concept": "특정 기물 배치에서 한 수 만에 승리하는 퍼즐을 제공합니다. 사용자는 정해진 수 내에 승리 조건을 찾아야 합니다.",
+            "first_step": "3x3 혹은 5x5의 축소된 장기판에서 1수 승리 퍼즐 5개를 구현합니다."
+          },
+          {
+            "title": "AI 대전 로그 분석기",
+            "concept": "대국 후 AI가 사용자의 수를 평가하여 더 나은 수를 제안합니다. 복기 기능을 통해 전략적 실수를 교정합니다.",
+            "first_step": "대국 기록을 텍스트로 저장하고 특정 기물 위치의 가치를 점수화하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "게임 로직과 AI 알고리즘의 기초를 배우기에 좋습니다. 장기 규칙을 코드로 옮기는 과정에서 객체 지향 프로그래밍 실력을 쌓을 수 있습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 AI의 구체적인 학습 방식이나 대국 엔진의 상세 기능은 확인할 수 없습니다. 외부 서버 연동 여부도 불분명합니다.",
+        "name": "Deep Janggi [Free] [Puzzle] [Android]",
+        "source": "itch",
+        "detail_url": "https://sportswreckingballcom.itch.io/deep-janggi",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
+    },
+    "google:puzzle.yarn.fever.unravel.puzzle": {
+      "app_key": "google:puzzle.yarn.fever.unravel.puzzle",
+      "name": "Yarn Fever! Unravel Puzzle",
+      "developer": "Brave HK Limited",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=puzzle.yarn.fever.unravel.puzzle&hl=ja&gl=JP",
+      "data_date": "2026-12-01",
+      "analysed_at": "2026-12-01T15:09:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "『Yarn Fever! Unravel Puzzle』は、ASMRの癒しと創造性が融合した、カラフルで中毒性のあるパズルゲームです。カラフルな糸を整理しながら、あなたの論理的思考と整理整頓スキルが試されます。 🧵 ゲームの概要： さまざまな編み物から色とりどりの糸を集めて、同じ色のボックスに仕分けましょう。一時的なスロットに置く前にはよく考えて、スペースを無駄にしないよう戦略的に行動することがカギ。進むほどに、レベルはどんどん難しくなります。 🧠 主な特徴： - 挑戦的でやりがいのあるパズル：ロジカルに考えて、糸を整理し、複雑なパズルを解こう。 - ブースターで助けをゲット：New Hole、Magic Box、ほうき🧹などのアイテムで難関を乗り越えよう。 - カスタマイズ可能：ボックスやスロットを追加して、自分好みのプレイスタイルに。 - 美しいグラフィック：色鮮やかな糸と編み物が、視覚的にも癒しを与えてくれます。 🧘‍♀️ このゲームが好きになる理由： - リラックスと脳トレの絶妙なバランス。 - 簡単に始められて、どんどん深くなるプレイ。 - ちょっとした時間にも、長時間のプレイにも最適。 - 整理系・パズル好きにはたまらない！ 🧶 ほどく楽しさ、始めよう！ 今すぐ『Yarn Fever! Unravel Puzzle』をダウンロードして、癒しと挑戦がつまった糸の世界へ飛び込もう！🧶🎮",
+      "analysis": {
+        "app_key": "google:puzzle.yarn.fever.unravel.puzzle",
+        "summary_ko": "Yarn Fever! Unravel Puzzle은 색색의 실을 정리하여 같은 색상의 상자에 담는 퍼즐 게임입니다. ASMR 요소와 전략적인 공간 활용이 결합되어 있으며, 레벨이 올라갈수록 난이도가 높아집니다. 부스터 아이템을 활용해 어려운 퍼즐을 해결할 수 있습니다.",
+        "features_ko": [
+          "색깔별로 실을 분류하여 상자에 담는 전략적 퍼즐 규칙을 가집니다.",
+          "한정된 슬롯을 효율적으로 활용해야 하는 공간 관리 요소가 있습니다.",
+          "New Hole, Magic Box, 빗자루 등 다양한 부스터 아이템을 지원합니다.",
+          "상자나 슬롯을 추가하여 자신만의 플레이 스타일로 커스터마이징할 수 있습니다."
+        ],
+        "noteworthy_ko": "정리 정돈이라는 일상적인 행위를 퍼즐 게임으로 치환한 점이 흥미롭습니다. ASMR 요소를 결합하여 시각적, 청각적 만족감을 극대화한 점이 게임의 핵심 재미 요소로 보입니다.",
+        "development_ko": "퍼즐 로직 구현과 아이템 시스템, 시각적 효과가 핵심입니다. 콘텐츠 제작은 다양한 레벨 디자인이 중요하며, 밸런스 조정이 게임의 지속성을 결정합니다. 테스트 시에는 퍼즐이 막히지 않는지, 부스터 아이템의 밸런스가 적절한지 확인해야 합니다.",
+        "idea_ko": "다양한 물건을 정리하는 테마를 확장하여, 특정 공간을 꾸미는 인테리어 퍼즐 게임으로 발전시키는 것이 적합합니다.",
+        "highlights_ko": [
+          "정리 정돈의 쾌감과 전략적 퍼즐의 조화.",
+          "부스터 아이템을 통한 다양한 문제 해결 방식."
+        ],
+        "systems_ko": [
+          "퍼즐 로직 및 상태 관리 시스템",
+          "레벨 디자인 및 난이도 조절 시스템",
+          "아이템 및 부스터 효과 시스템",
+          "사용자 커스터마이징 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 로직은 비교적 명확하며, 1인 개발자가 레벨 디자인과 그래픽 리소스에 집중하면 충분히 구현 가능한 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 퍼즐 매칭 로직",
+            "레벨 데이터 관리",
+            "기본 UI 및 그래픽"
+          ],
+          "defer": [
+            "다양한 부스터 아이템",
+            "사용자 커스터마이징",
+            "온라인 랭킹"
+          ],
+          "risks": [
+            "레벨 디자인의 지루함",
+            "퍼즐 로직의 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "냉장고 정리 퍼즐",
+            "concept": "냉장고 속 식재료를 유통기한과 크기에 맞춰 정리하는 퍼즐 게임입니다.",
+            "first_step": "식재료 아이콘을 드래그하여 칸에 배치하는 기본 로직을 구현합니다."
+          },
+          {
+            "title": "책장 정리 퍼즐",
+            "concept": "책의 크기와 색상에 맞춰 책장에 꽂는 퍼즐로, 공간 효율을 극대화합니다.",
+            "first_step": "책을 드래그하여 책장에 배치하고 정렬하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 핵심 로직과 레벨 디자인을 배우기에 매우 좋습니다. 시각적 만족감을 주는 연출에 집중하면 좋은 결과물을 얻을 수 있습니다.",
+        "source_limitations_ko": "소개문에는 퍼즐 로직의 구체적인 알고리즘이나 ASMR 구현 방식에 대한 정보가 없습니다. 실제 게임의 난이도 곡선이나 아이템 밸런스는 직접 플레이하며 조정해야 합니다.",
+        "name": "Yarn Fever! Unravel Puzzle",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=puzzle.yarn.fever.unravel.puzzle&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 92,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-01"
     }
   }
 }

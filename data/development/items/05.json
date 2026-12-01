@@ -29100,6 +29100,340 @@
         "thoughtsTokenCount": 3190,
         "serviceTier": "standard"
       }
+    },
+    "google:com.watchfacestudio.voron_grinch": {
+      "app_key": "google:com.watchfacestudio.voron_grinch",
+      "name": "GRINCH Christmas Watch Face",
+      "developer": "Voron Watch Design",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.voron_grinch&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.watchfacestudio.voron_grinch",
+        "product_kind": "app",
+        "original_experience_ko": "Wear OS 기기에서 크리스마스 테마의 시각적 즐거움과 날짜, 피트니스 데이터 등의 유용한 정보를 컴팩트한 화면에서 제공하는 디지털 워치 페이스 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "Wear OS 5 이상(API 34+)을 지원하는 디지털 시계 화면으로 소개되었습니다.",
+          "그린치 캐릭터 기반의 3가지 디자인, X-ray 애니메이션, 자이로 효과, 다양한 컴플리케이션과 피트니스 정보 표시 기능을 갖추고 있습니다.",
+          "소개문만으로는 심박수나 걸음 수 등을 연동하는 구체적인 백엔드나 센서 호출 로직, 전력 소모 최적화 방식은 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "제한된 화면 공간에 시계 정보와 캐릭터 테마(애니메이션, 자이로 효과)를 조화롭게 배치한 몰입감",
+          "사용자가 직접 커스터마이징할 수 있는 색상 테마 및 컴플리케이션 확장성",
+          "배터리, 피트니스, 날짜 등의 필수 상태 정보를 한눈에 보여주는 유틸리티성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "빌런 키우기 피트니스 워치 페이스",
+            "core_idea_ko": "단순히 캐릭터를 보여주는 것을 넘어, 사용자의 일일 활동량(걸음 수, 운동량)에 따라 심술궂은 캐릭터의 표정과 상태가 변화하는 인터랙티브 타임피스 앱입니다.",
+            "what_to_keep_ko": "캐릭터 중심의 테마 브랜딩과 자이로 효과 및 독창적인 애니메이션 연출 요소를 계승합니다.",
+            "what_to_change_ko": "정적 또는 단순 반복 애니메이션에서 벗어나, 실제 사용자의 일일 걸음 수와 연동되어 캐릭터의 상태(예: 심술궂음 vs 만족함)가 실시간으로 변하는 생동감 있는 육성 규칙을 결합합니다.",
+            "mobile_use_or_play_ko": "손목을 들어 시간을 확인할 때 자이로 센서 반응과 함께 오늘의 활동량에 맞춰 비틀거리거나 만족해하는 캐릭터 애니메이션을 확인하고, 터치하여 상세 건강 지표로 진입합니다.",
+            "key_features_ko": [
+              "활동량 연동 캐릭터 상태 변화 엔진",
+              "자이로 스코프 기반 3D 입체 시차 효과",
+              "맞춤형 건강 컴플리케이션 배치 슬롯"
+            ],
+            "solo_mvp_and_effort_ko": "Wear OS Jetpack Watch Face 라이브러리를 활용해 기본 아날로그/디지털 시계 레이아웃과 2가지 상태 변화 스프라이트 애니메이션을 구현하는 1인 개발 최소 범위입니다.",
+            "strengths_limits_ko": "사용자에게 동기부여를 주는 재미가 있으나, 캐릭터 상태 변화 로직이 배터리 소모에 미치는 영향을 최적화해야 하는 기술적 과제가 있습니다."
+          },
+          {
+            "title_ko": "사이버펑크 시스템 모니터 워치 페이스",
+            "core_idea_ko": "SF 디스토피아 테마를 적용하여 기기 내부 상태(배터리 온도, 메모리/CPU 유사 지표, 센서 상태)를 홀로그램 스타일의 글리치 UI와 X-ray 레이어로 시각화하는 워치 페이스입니다.",
+            "what_to_keep_ko": "내부 구조를 들여다보는 듯한 X-ray 스타일의 독창적인 시각 효과와 다중 상태 정보 레이아웃을 계승합니다.",
+            "what_to_change_ko": "크리스마스 시즌성 테마에서 탈피하여 연중 상시 사용할 수 있는 사이버펑크 SF 컨셉으로 전환하고, 디바이스 상태 정보를 테크니컬한 그래프와 홀로그램 글리치 애니메이션으로 고도화합니다.",
+            "mobile_use_or_play_ko": "화면을 터치하거나 손목을 기울일 때 글리치 노이즈 효과와 함께 배터리 온도 및 센서 데이터가 홀로그램 형태로 깜빡이며 갱신됩니다.",
+            "key_features_ko": [
+              "홀로그램 글리치 시각 효과 렌더링",
+              "기기 센서 및 상태 데이터 실시간 대시보드",
+              "터치 인터랙션 기반 서브 메뉴 숏컷"
+            ],
+            "solo_mvp_and_effort_ko": "캔버스 커스텀 드로잉과 타이머 기반 프레임 애니메이션을 활용해 글리치 효과를 구현하며, UI 리소스를 최소화하여 1인 제작이 용이합니다.",
+            "strengths_limits_ko": "독특한 디자인 덕분에 마니아층의 호응을 얻을 수 있으나, 일반 대중성보다는 특정 취향에 치우칠 수 있습니다."
+          },
+          {
+            "title_ko": "미니 데일리 해빗 카운트다운 워치 페이스",
+            "core_idea_ko": "개인적인 기념일이나 목표 디데이 카운트다운과 함께, 물 마시기나 스트레칭 같은 일일 미니 습관 달성도를 시계 배경의 게이지가 채워지는 시각적 형태로 보여주는 워치 페이스입니다.",
+            "what_to_keep_ko": "날짜 및 기간(일, 주) 카운터 정보와 목표 진행 바(Progress bar)의 직관적인 배치 방식을 계승합니다.",
+            "what_to_change_ko": "단순한 일회성 홀리데이 테마를 넘어 사용자가 직접 설정하는 커스텀 디데이와 일상 습관 체크인 기능을 결합하여 유틸리티성과 활용 범위를 넓힙니다.",
+            "mobile_use_or_play_ko": "시계 화면에서 남은 디데이와 오늘의 습관 달성률을 바로 확인하고, 컴플리케이션을 터치해 간편하게 습관 완료 체크를 수행합니다.",
+            "key_features_ko": [
+              "사용자 정의 디데이 카운트다운 관리",
+              "일일 미니 습관 체크인 컴플리케이션",
+              "단계별 프로그레스 바 그래픽 피드백"
+            ],
+            "solo_mvp_and_effort_ko": "SharedPreferences 또는 Jetpack DataStore를 연동하여 로컬에서 사용자 설정 디데이와 습관 데이터를 저장하고 Wear OS 표준 컴플리케이션과 연동합니다.",
+            "strengths_limits_ko": "실용성이 높아 일상적으로 오래 쓰기 좋지만, 디자인적 개성이 원본에 비해 다소 평이해질 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 캐릭터 육성과 피트니스를 결합해 동기부여와 재미를 극대화하고, 두 번째 아이디어는 SF 글리치 디자인으로 시각적 차별화를 꾀하며, 세 번째 아이디어는 디데이와 습관 관리를 통해 실용성을 높였습니다. 세 안 모두 원본의 레이아웃과 애니메이션 장점을 계승하면서 각각 엔터테인먼트, 비주얼 스타일, 라이프스타일 유틸리티로 방향성을 다변화했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본 앱이 가진 캐릭터 브랜딩과 애니메이션 요소의 매력을 가장 잘 확장할 수 있는 방향입니다. 단순히 정보를 보여주는 것을 넘어 사용자의 활동량과 캐릭터를 상호작용하게 만들어 워치 페이스의 체류 시간과 만족도를 높일 수 있으며, Wear OS 플랫폼 특성에도 가장 부합합니다. 다만 배터리 효율과 애니메이션 최적화는 개발 과정에서 지속해서 점검해야 합니다.",
+        "next_questions_ko": [
+          "Wear OS의 Watch Face Format(WFF) 선언형 방식과 Jetpack Compose for Wear OS 중 어떤 개발 스택이 캐릭터 애니메이션과 성능 유지에 유리한가?",
+          "캐릭터 상태 변화 로직이 백그라운드 센서(걸음 수 등) 호출 시 배터리 소모량에 미치는 영향은 어느 정도인가?"
+        ]
+      },
+      "brief_at": "2026-12-01T15:19:58+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1650,
+        "candidatesTokenCount": 1940,
+        "totalTokenCount": 6485,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1650
+          }
+        ],
+        "thoughtsTokenCount": 2895,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.watchfacestudio.voron_grinch",
+        "product_kind": "app",
+        "selected_concept_title_ko": "빌런 키우기 피트니스 워치 페이스",
+        "project_goal_and_audience_ko": "Wear OS 기기를 사용하는 일상적인 피트니스 이용자를 위해, 단순한 건강 정보 표기를 넘어 사용자의 활동량(걸음 수)에 따라 반응하고 성장하는 빌런 캐릭터를 통해 운동 동기를 부여하는 인터랙티브 워치 페이스 앱입니다.",
+        "source_relation_and_difference_ko": "원작의 독창적인 캐릭터 브랜딩과 자이로 기반의 시각적 입체감, 애니메이션 연출 요소를 그대로 계승하면서, 원작의 단순한 테마 감상 위주 구성에서 벗어나 실시간 일일 걸음 수와 연동된 캐릭터 상태 변화(심술궂음 대 만족) 육성 규칙을 결합하여 실용적 효용을 높였습니다.",
+        "core_user_experience_ko": "사용자가 손목을 들어 시간을 확인할 때 자이로 센서 반응에 따라 미세하게 움직이는 3D 입체 효과와 함께 오늘의 목표 걸음 수 달성 여부에 따라 비틀거리거나 만족해하는 빌런 캐릭터의 표정을 마주하게 되며, 화면을 탭하여 상세 건강 지표를 확인할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "활동량 연동 캐릭터 상태 변화 엔진",
+            "user_action_and_behavior_ko": "사용자가 걷거나 일상 활동을 할 때 백그라운드에서 걸음 수 데이터를 수집하여, 정해진 임계값(예: 50% 미만 vs 50% 이상)에 따라 빌런 캐릭터의 스프라이트 애니메이션 상태를 전환하여 사용자에게 직관적인 피드백과 동기부여를 제공합니다.",
+            "practical_implementation_ko": "Jetpack Watch Face API의 Complication 및 State 흐름을 활용하고, WorkManager나 코루틴을 이용해 주기적으로 Health Services API에서 걸음 수를 읽어와 가벼운 조건문으로 캐릭터 상태를 업데이트합니다."
+          },
+          {
+            "feature_ko": "자이로스코프 기반 3D 입체 시차 효과",
+            "user_action_and_behavior_ko": "손목의 각도 변화나 시계 기기의 미세한 기울기에 따라 배경과 캐릭터 레이어가 서로 다른 속도로 움직여 시각적 깊이감과 몰입감을 높입니다.",
+            "practical_implementation_ko": "SensorManager를 통해 TYPE_ROTATION_VECTOR 센서 값을 받아와 캔버스 렌더링 좌표계에 미세한 오프셋을 적용하되, 배터리 소모를 줄이기 위해 Ambient 모드에서는 센서 리스너를 해제합니다."
+          },
+          {
+            "feature_ko": "맞춤형 건강 컴플리케이션 슬롯",
+            "user_action_and_behavior_ko": "사용자가 원하는 위치에 배터리, 심박수, 날씨 등의 정보를 배치하여 개인화된 정보 소비 환경을 구축합니다.",
+            "practical_implementation_ko": "Jetpack Watch Face의 표준 ComplicationSlots API를 활용하여 시스템 컴플리케이션 Provider와 연동하고 레이아웃을 안전하게 배치합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 워치 페이스 화면",
+            "contents_and_actions_ko": "시간, 디지털 시계, 활동량 연동 빌런 캐릭터 애니메이션, 배터리 및 날짜 컴플리케이션이 상시 표시되며 화면 탭 시 상세 화면이나 설정으로 진입합니다."
+          },
+          {
+            "screen_ko": "컴패니언 및 설정 화면",
+            "contents_and_actions_ko": "모바일 스마트폰 컴패니언 앱 또는 웨어러블 설정 메뉴에서 빌런 캐릭터 테마 색상 선택, 목표 걸음 수 설정 등을 조정할 수 있습니다."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin 기반 Wear OS Jetpack Watch Face 라이브러리(CanvasRenderer)를 채택하여 최신 안드로이드 워치 표준에 부합하도록 구현합니다. 렌더링 로직과 센서 리스너를 분리하여 배터리 효율성을 확보하며, 대안으로 단순 뷰 기반 레이아웃을 검토했으나 60fps 부드러운 애니메이션을 위해 Canvas 기반 드로잉 구조를 선택했습니다.",
+        "data_and_storage_ko": [
+          "UserPreference DataStore: 캐릭터 색상 테마, 선택된 컴플리케이션 ID, 목표 걸음 수 설정을 로컬에 안전하게 저장하고 읽습니다.",
+          "Health Services API 데이터: 일일 걸음 수 및 심박수 데이터를 주기적으로 조회하여 UI 상태에 반영합니다.",
+          "임시 캐시 데이터: 자이로 센서 값 및 현재 캐릭터 애니메이션 프레임 인덱스는 메모리 내에서만 실시간 처리 후 소멸시킵니다."
+        ],
+        "mvp_scope_ko": "Wear OS 5+ 환경을 타겟으로, 디지털 시계 폰트 렌더링, 기본 2단계 캐릭터 애니메이션(걸음 수 50% 기준 심술/만족), 배터리 및 날짜 컴플리케이션 2개 슬롯만 포함하는 최소 기능 제품군을 정의합니다. 복잡한 멀티 캐릭터 해금이나 외부 네트워크 연동 날씨는 MVP 단계에서 제외하여 개발 공수를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 시계 렌더링",
+            "deliverable_and_check_ko": "Wear OS 프로젝트 생성, Jetpack Watch Face 서비스 설정, 캔버스에 디지털 시간 텍스트가 정상 출력되는지 에뮬레이터에서 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 자이로 효과 및 캐릭터 애니메이션 연동",
+            "deliverable_and_check_ko": "SensorManager를 통한 회전 벡터 값 수신 구현, 캔버스 드로잉 시 오프셋 적용 테스트, 스프라이트 이미지 교체 로직 작성."
+          },
+          {
+            "stage_ko": "3단계: 피트니스 데이터 연동 및 배터리 최적화",
+            "deliverable_and_check_ko": "Health Services API 연동을 통한 실시간 걸음 수 반영 테스트, Ambient 모드 진입 시 센서 해제 및 전력 소모 프로파일링 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 업데이트를 통해 새로운 빌런 캐릭터 종류 추가, 일일 도전 과제 달성 시 보상 아이템 해금, 계절별 특수 이벤트 애니메이션 패키지를 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "자이로 센서 상시 작동 시 발생하는 배터리 소모 이슈와 대책 (Ambient 모드 및 저전력 상태 전환 로직 보완 필요)",
+          "다양한 웨어러블 디바이스의 원형 화면 해상도 파편화에 따른 UI 좌표 스케일링 검증 방법 미확정",
+          "Wear OS 5 API 34+ 정책 변화에 따른 백그라운드 데이터 수집 제한 대응책 검토 과제"
+        ],
+        "draft_status_ko": "본 문서는 실제 하드웨어 디바이스에서의 장기 배터리 테스트나 사용자 플레이테스트가 완료되지 않은 1인 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-01T15:20:15+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 2300,
+        "candidatesTokenCount": 1755,
+        "totalTokenCount": 6844,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2300
+          }
+        ],
+        "thoughtsTokenCount": 2789,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:0302bfe9e616b03f17e3": {
+      "app_key": "itch:0302bfe9e616b03f17e3",
+      "name": "Quantum Insanity [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://yanjharry.itch.io/quantum-insanity",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:0302bfe9e616b03f17e3",
+        "product_kind": "game",
+        "original_experience_ko": "물리학 법칙이 붕괴된 독특한 세계관 속에서 몬스터의 양자 능력을 탈취하고 아버지를 구출하기 위해 싸우는 액션 게임 경험을 제공합니다. 공식적으로는 물리 법칙 붕괴, 능력 탈취, 구출 목적이 확인되며, 세부적인 액션 템포와 시스템은 해석 영역입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 물리 법칙의 붕괴, 몬스터의 양자 능력 탈취, 아버지를 구출하는 스토리 목표는 명확한 사실로 확인됨.",
+          "빠른 템포의 액션 전투, 물리 엔진 구현 방식, 구체적인 능력의 종류 및 게임 볼륨 등은 소개문만으로는 알 수 없는 AI의 해석 및 미확정 사항임."
+        ],
+        "valuable_elements_ko": [
+          "적의 특성을 빼앗아 자신의 것으로 만드는 능력 탈취(Steal/Copy) 메커니즘은 플레이어에게 높은 전략적 재미와 성취감을 줌.",
+          "물리 법칙의 붕괴라는 설정은 기존의 전형적인 전투 환경에서 벗어나 독창적인 규칙을 구성할 수 있는 강력한 토대가 됨."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "양자 교란자: 시공간 파편",
+            "core_idea_ko": "불안정한 물리 상태를 흡수해 스테이지의 중력 반전, 시간 지연, 위상 변환 등을 조합하며 진행하는 2.5D 플랫포머 액션 게임.",
+            "what_to_keep_ko": "몬스터로부터 특수한 능력을 흡수해 활용하는 핵심 재미와 물리 법칙이 붕괴된 세계관 설정을 계승함.",
+            "what_to_change_ko": "단순 적 처치 위주의 액션에서 벗어나, 흡수한 물리 상태를 조합하여 지형적 장애물을 돌파하는 퍼즐 액션 성격을 강화함.",
+            "mobile_use_or_play_ko": "가상 조이스틱으로 이동하며 적 처치 시 획득한 중력 반전 상태를 터치 버튼으로 발동해 천장으로 이동하고, 장애물 구간을 돌파함.",
+            "key_features_ko": [
+              "적 물리 상태 즉시 흡수 및 해제 시스템",
+              "중력 및 시간 변형을 활용한 지형 퍼즐 전투",
+              "파편화된 스테이지 로그라이크 진행"
+            ],
+            "solo_mvp_and_effort_ko": "2D/2.5D 엔진을 활용하여 기본 이동 및 간단한 중력 반전 토글 기능만 구현한 프로토타입 제작. 타일맵과 최소한의 이펙트로 리소스 부담을 줄임.",
+            "strengths_limits_ko": "장점은 독창적인 물리 조작 퍼즐과 액션의 결합이며, 약점은 물리 규칙이 복잡해질 경우 모바일 조작 피로도가 높아질 수 있음."
+          },
+          {
+            "title_ko": "엔트로피 러너: 붕괴하는 미로",
+            "core_idea_ko": "붕괴하는 시설 속에서 적의 운동량과 속도 특성을 순간적으로 흡수해 장애물을 돌파하며 탈출하는 하이퍼포인트 액션 오토러너 게임.",
+            "what_to_keep_ko": "빠르게 변화하는 환경 속에서 몬스터의 힘을 빌려 위기를 극복하는 긴장감 있는 흐름을 계승함.",
+            "what_to_change_ko": "복잡한 아레나 전투 대신 연속적인 전진과 순간 판단에 집중하여 모바일 터치 환경에 최적화된 러닝 서바이벌 규칙으로 재해석함.",
+            "mobile_use_or_play_ko": "화면을 좌우로 스와이프해 회피하고, 적을 처치해 얻은 가속 에너지를 탭하여 벽을 부수며 붕괴하는 통로를 탈출함.",
+            "key_features_ko": [
+              "연속 가속 및 전방 돌파 메커니즘",
+              "적 특성 즉시 소비형 액션 버프",
+              "시간 제한에 따른 환경 붕괴 타이머"
+            ],
+            "solo_mvp_and_effort_ko": "단일 축 또는 3레인 기반의 무한 러너 구조를 채택하여 물리 연산 부담을 줄이고 빠른 개발을 도모함.",
+            "strengths_limits_ko": "장점은 모바일 환경에서 직관적인 조작이 가능하다는 점이며, 약점은 콘텐츠 반복성이 높아지기 쉬워 레벨 디자인 역량이 중요함."
+          },
+          {
+            "title_ko": "양자 사냥꾼: 그리드 아레나",
+            "core_idea_ko": "실시간으로 변화하는 그리드 전장에서 적의 양자 코어를 수집해 바닥의 마찰력과 중력 방향을 제어하는 전술 액션 게임.",
+            "what_to_keep_ko": "몬스터를 사냥하고 그 능력을 전술적으로 활용하여 아버지 구출이라는 목적을 향해 나아가는 동기를 계승함.",
+            "what_to_change_ko": "직관적 핵앤슬래시 방식에서 벗어나, 전장의 규칙을 플레이어가 직접 수정하는 전술적 턴-실시간 하이브리드 전투로 변경함.",
+            "mobile_use_or_play_ko": "그리드 타일에 수집한 양자 코어를 드래그 앤 드롭하여 적의 이동 방향을 왜곡시키고 함정에 빠뜨려 처치함.",
+            "key_features_ko": [
+              "그리드 기반 환경 규칙 조작 시스템",
+              "양자 코어 커스텀 및 슬롯 장착",
+              "전술적 배치와 실시간 반응의 결합"
+            ],
+            "solo_mvp_and_effort_ko": "탑뷰 2D 그리드 로직과 기본 스프라이트 렌더링을 중심으로 구현하여 개발 난이도를 낮춤.",
+            "strengths_limits_ko": "장점은 깊이 있는 전술적 재미를 제공하는 것이며, 약점은 캐주얼 유저에게 진입 장벽이 높을 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "1안(시공간 파편)은 플랫포머 액션과 퍼즐의 조화로 전략적 재미를 주나 복잡성이 있고, 2안(엔트로피 러너)은 모바일 최적화가 우수하나 단조로울 위험이 있으며, 3안(그리드 아레나)은 전술적 깊이가 높으나 진입 장벽이 존재합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 '물리 법칙 붕괴'와 '능력 탈취'라는 핵심 경험을 가장 입체적으로 살리면서도, 단순 액션을 넘어선 참신한 퍼즐 액션 메커니즘을 제공하기 때문입니다. 1인 개발 시 2.5D 타일과 물리 토글 함수 중심으로 MVP 범위를 통제하기 용이합니다.",
+        "next_questions_ko": [
+          "물리 상태 변형이 플레이어에게 직관적인 시각적 피드백을 제공할 수 있는가?",
+          "모바일 화면에서 물리 조작 버튼과 이동 조작의 간섭을 어떻게 최소화할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-01T15:26:05+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1193,
+        "candidatesTokenCount": 1790,
+        "totalTokenCount": 4999,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1193
+          }
+        ],
+        "thoughtsTokenCount": 2016,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:0302bfe9e616b03f17e3",
+        "product_kind": "game",
+        "selected_concept_title_ko": "양자 교란자: 시공간 파편",
+        "project_goal_and_audience_ko": "불안정한 물리 상태를 조합해 스테이지를 돌파하는 재미를 선호하는 모바일 액션 퍼즐 게이머를 대상으로 합니다. 단순한 적 처치를 넘어 물리 법칙 변형을 활용한 전략적 조작의 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '몬스터 능력 탈취' 및 '물리 붕괴 세계관'이라는 핵심 경험을 계승하면서, 단순 액션 전투에서 벗어나 지형 장애물을 극복하는 퍼즐 액션 메커니즘으로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자는 가상 패드로 캐릭터를 이동시키며 적을 처치해 양자 상태를 흡수하고, 필요할 때 터치 버튼으로 중력 반전이나 시간 지연을 발동해 천장이나 막힌 길을 돌파하며 쾌감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "양자 상태 흡수 및 토글 시스템",
+            "user_action_and_behavior_ko": "적 처치 시 해당 적의 물리 특성(예: 중력 반전)을 획득하고, 화면의 토글 버튼을 눌러 상태를 전환하여 지형을 극복합니다.",
+            "practical_implementation_ko": "Unity 2D 물리 엔진의 gravityScale 속성을 동적으로 제어하고, 상태 플래그 변수로 현재 활성화된 양자 능력을 관리합니다."
+          },
+          {
+            "feature_ko": "시공간 변형 퍼즐 스테이지",
+            "user_action_and_behavior_ko": "일정 시간 동안 주변 사물의 이동 속도가 느려지거나 발판이 움직이는 구역에서 타이밍에 맞춰 조작을 수행합니다.",
+            "practical_implementation_ko": "개별 오브젝트의 델타타임 계수 조정 또는 코루틴 기반의 일시적 속도 지연 로직으로 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "게임 시작 버튼, 스테이지 목록 선택, 로그라이크 파편화 스테이지 진입."
+          },
+          {
+            "screen_ko": "인게임 플레이 화면 (HUD)",
+            "contents_and_actions_ko": "가상 조이스틱, 점프 버튼, 흡수한 양자 상태 아이콘/토글 버튼, 체력 및 상태 게이지 표시."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진(C#)을 활용합니다. 2D 타일맵 시스템과 Box2D 물리 엔진을 조합하여 모바일 환경에 최적화된 성능과 1인 개발 생산성을 동시에 확보합니다.",
+        "data_and_storage_ko": [
+          "PlayerStats: 체력, 보유 양자 상태 플래그, 해금된 스테이지 정보를 관리하는 데이터 구조체.",
+          "StageData: 타일맵 좌표, 적 배치, 획득 가능 양자 상태를 담은 JSON 포맷 설정 파일.",
+          "저장 방식: 모바일 로컬 환경을 위한 SharedPreferences 또는 Application.persistentDataPath 기반 로컬 JSON 저장."
+        ],
+        "mvp_scope_ko": "2.5D 플랫포머 기본 이동, 점프, 1종의 적 능력(중력 반전) 흡수 및 토글, 단일 테스트 스테이지 돌파로 구성된 최소 프로토타입입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 환경 세팅 및 기본 이동 구현",
+            "deliverable_and_check_ko": "Unity 2D 프로젝트 구성, 가상 조이스틱 연동, 캐릭터 이동 및 점프 동작 확인."
+          },
+          {
+            "stage_ko": "물리 변형 및 상태 흡수 메커니즘 구현",
+            "deliverable_and_check_ko": "적 상호작용 시 중력 반전 권한 획득 및 토글 버튼을 통한 천장 이동 검증."
+          },
+          {
+            "stage_ko": "스테이지 UI 및 MVP 통합",
+            "deliverable_and_check_ko": "HUD 연동, 스테이지 클리어 조건 판정 및 결과 화면 루프 확인."
+          }
+        ],
+        "possible_extensions_ko": "시간 지연 및 위상 변환 등 추가 양자 능력 도입, 로그라이크식 무작위 스테이지 조합 및 특성 강화 시스템.",
+        "risks_and_open_decisions_ko": [
+          "모바일 가상 패드 환경에서 물리 토글 조작의 피로도와 직관성 검증 필요.",
+          "Box2D 물리 엔진 사용 시 발생하는 엣지 케이스 충돌 버그의 예외 처리 방식 미확정."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-01T15:26:18+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 1805,
+        "candidatesTokenCount": 1239,
+        "totalTokenCount": 4645,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1805
+          }
+        ],
+        "thoughtsTokenCount": 1601,
+        "serviceTier": "standard"
+      }
     }
   }
 }
