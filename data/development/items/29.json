@@ -28529,6 +28529,185 @@
         "thoughtsTokenCount": 2254,
         "serviceTier": "standard"
       }
+    },
+    "apple:6762121898": {
+      "app_key": "apple:6762121898",
+      "name": "원톡(WONTOK): AI 에이전트 톡",
+      "developer": "Nurio Labs",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%9B%90%ED%86%A1-wontok-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%ED%86%A1/id6762121898",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6762121898",
+        "product_kind": "app",
+        "original_experience_ko": "원본은 사람과 AI 에이전트를 하나의 목록에서 통합 관리하고 대화하며, 종단간 암호화와 카드/리포트 요약 기능을 제공하는 메신저 앱입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에 따르면 사람과 AI를 한곳에서 관리, E2EE 보안, 관계 라벨, 카드/리포트 정리를 지원합니다.",
+          "사용된 AI 모델 종류, 상세 암호화 알고리즘, 서버 인프라 구성은 미확인 상태입니다."
+        ],
+        "valuable_elements_ko": [
+          "사람과 AI 에이전트가 공존하는 통합 대화 인터페이스",
+          "대화 내용을 구조화하여 보여주는 카드 및 리포트 기능",
+          "관계 라벨을 통한 체계적인 대화 상대 분류"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마이 리서치 노트",
+            "core_idea_ko": "개인 학습 및 연구를 위해 여러 학습 분야별 AI 튜터와 대화하며 지식을 카드형 아카이브로 축적하는 앱입니다.",
+            "what_to_keep_ko": "AI와의 대화 기능, 관계 라벨을 통한 지식 분야 분류, 카드 및 리포트 형태의 요약 기능을 계승합니다.",
+            "what_to_change_ko": "일반 메신저 형태를 벗어나 지식 관리 노트와 AI 채팅이 결합된 하이브리드 인터페이스로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 역사 조교 AI에게 질문하면, 답변이 핵심 요약 카드 형태로 변환되어 개인 지식 노트에 자동 저장되는 흐름입니다.",
+            "key_features_ko": [
+              "AI 대화 내용의 원클릭 지식 카드 변환",
+              "태그 기반 아카이브 검색 및 관계 라벨링",
+              "학습 주제별 주기적 리포트 생성"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite와 LLM API를 연동하여 대화 내용을 카드 형태로 저장하고 조회하는 기본 노트 앱 구현 (난이도 중).",
+            "strengths_limits_ko": "개인화된 학습 도구로 매력적이나 차별화된 노트 UX 설계가 필요합니다."
+          },
+          {
+            "title_ko": "팀토크 AI 아카이브",
+            "core_idea_ko": "프로젝트 팀원들과 분야별 전문 AI(개발, 기획, 마케팅)가 협업하는 업무용 메신저입니다.",
+            "what_to_keep_ko": "사람과 AI의 통합 대화 목록 및 카드/리포트 형태의 요약 기능을 계승합니다.",
+            "what_to_change_ko": "단순 1:1 대화를 넘어 팀 프로젝트 단위로 AI를 배치하고 회의록을 자동 생성하는 업무 흐름으로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 팀 채널에서 마케팅 AI에게 아이디어를 물어보고, AI가 핵심 내용을 카드 형태로 정리해 회의록에 반영하는 흐름입니다.",
+            "key_features_ko": [
+              "팀 협업 채널 내 AI 멘션 및 협업",
+              "회의록 및 액션 아이템 자동 카드 생성",
+              "권한 기반 대화방 보안 관리"
+            ],
+            "solo_mvp_and_effort_ko": "단일 채팅방 내 LLM API 연동 및 마크다운 카드 출력 기능 구현 (난이도 중상).",
+            "strengths_limits_ko": "업무 생산성 향상에 직관적이나 기존 기업용 메신저와의 경쟁이 치열합니다."
+          },
+          {
+            "title_ko": "피플 투게더 커뮤니티 가이드",
+            "core_idea_ko": "관심사별 소그룹에서 사람들과 소통하고 실시간 FAQ를 담당하는 AI 매니저가 함께 상주하는 소셜 앱입니다.",
+            "what_to_keep_ko": "사람과 AI의 통합 관리 및 라벨링을 통한 관계 및 그룹 정리를 계승합니다.",
+            "what_to_change_ko": "1:1 대화 중심에서 커뮤니티 소그룹 내 AI 중재자 및 정보 제공 역할로 확장합니다.",
+            "mobile_use_or_play_ko": "소그룹 채팅방에서 사용자들이 질문하면 AI 매니저가 즉시 관련 가이드를 카드 형태로 띄워주는 흐름입니다.",
+            "key_features_ko": [
+              "소그룹 공동 채널 내 AI 매니저 봇",
+              "자동 FAQ 리포트 생성",
+              "관심사별 관계 라벨링"
+            ],
+            "solo_mvp_and_effort_ko": "실시간 소그룹 채팅방 구축 및 특정 키워드 감지 시 AI 응답 카드 출력 (난이도 상).",
+            "strengths_limits_ko": "커뮤니티 활성화에 도움을 주나 초기 사용자 유치와 모더레이션 부담이 큽니다."
+          }
+        ],
+        "concept_comparison_ko": "1번은 개인 학습, 2번은 업무 협업, 3번은 커뮤니티 소통에 초점을 맞추었습니다. 2번은 업무 생산성 확장이 가능하고, 1번은 1인 개발자가 구현하기에 가장 가볍고 명확하며, 3번은 커뮤니티 유지 비용과 초기 트래픽 확보 리스크가 큽니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "개인 학습 및 지식 관리(마이 리서치 노트)는 1인 개발자가 백엔드 복잡도를 낮추면서도 원톡의 핵심 기능인 AI 대화 및 카드 요약/분류 가치를 가장 효과적으로 구현할 수 있는 실현 가능한 방향입니다.",
+        "next_questions_ko": [
+          "LLM API 사용 비용을 개인 사용자가 감당할 수 있는 구조(예: 사용자 키 입력 또는 자체 토큰 제한)로 설계할 것인가?",
+          "로컬 저장소와 클라우드 동기화의 범위를 어디까지 설정할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-01T17:50:01+09:00",
+      "brief_quota_day": "2026-12-01",
+      "brief_usage": {
+        "promptTokenCount": 1505,
+        "candidatesTokenCount": 1274,
+        "totalTokenCount": 6397,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1505
+          }
+        ],
+        "thoughtsTokenCount": 3618,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6762121898",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마이 리서치 노트",
+        "project_goal_and_audience_ko": "개인 학습자, 연구원, 대학생을 주 타겟으로 하여, 특정 학습 주제에 대해 AI 튜터와 대화하고 핵심 지식을 카드 형태의 아카이브로 체계적으로 축적하여 효율적인 학습과 지식 관리를 돕는 모바일 앱입니다.",
+        "source_relation_and_difference_ko": "원톡의 핵심 경험인 AI 에이전트 대화 인터페이스, 대화 내용의 카드/리포트 요약 기능, 관계 라벨링 구조를 계승합니다. 차별점으로는 일반 메신저의 커뮤니케이션 중심 구조에서 벗어나 개인 지식 노트와 AI 채팅이 결합된 하이브리드 인터페이스를 채택하여, 대화 내용이 곧 학습 자산으로 축적되도록 구조를 재편했습니다.",
+        "core_user_experience_ko": "사용자는 역사, 과학, 언어 등 학습 주제별로 생성된 AI 튜터에게 질문을 던지고 답변을 받습니다. 대화 중 유용한 인사이트나 답변을 발견하면 원클릭으로 '지식 카드'로 변환하여 개인 노트함에 저장합니다. 시스템은 저장된 카드들을 태그와 관계 라벨에 따라 자동 분류하고, 주간/월간 학습 리포트로 정리하여 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AI 튜터 대화 및 원클릭 카드 변환",
+            "user_action_and_behavior_ko": "사용자가 질문을 입력하면 LLM이 답변을 반환하고, 답변 블록 하단의 '카드 저장' 버튼을 누르면 핵심 내용이 추출되어 지식 카드로 로컬 DB에 적재됩니다.",
+            "practical_implementation_ko": "OpenAI 또는 오픈소스 LLM API를 비동기 통신으로 연동하고, 응답 데이터 중 핵심 요약 영역을 UI 컴포넌트로 파싱하여 카드 객체로 변환합니다."
+          },
+          {
+            "feature_ko": "관계 라벨 및 태그 기반 지식 아카이브",
+            "user_action_and_behavior_ko": "저장된 지식 카드에 연구 분야별(예: 인문, 기술, 어학) 관계 라벨과 세부 태그를 부여하고, 태그별 검색 및 필터링을 통해 필요한 정보를 빠르게 조회합니다.",
+            "practical_implementation_ko": "SQLite 관계형 데이터베이스에 Tag 테이블과 Card 테이블을 다대다(N:M) 관계로 설계하고, 로컬 쿼리를 통해 태그별 필터링 화면을 구현합니다."
+          },
+          {
+            "feature_ko": "주제별 학습 요약 리포트",
+            "user_action_and_behavior_ko": "특정 라벨에 속한 카드들의 요약본을 모아 AI가 주간 학습 성과를 분석한 리포트 텍스트를 생성하여 대시보드 형태로 제공합니다.",
+            "practical_implementation_ko": "선택된 라벨의 카드 데이터를 모아 프롬프트로 구성한 뒤 LLM에 요약 요청을 보내고, 결과를 마크다운 형태로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 / 노트 아카이브 대시보드",
+            "contents_and_actions_ko": "라벨별 폴더 목록, 최근 저장된 지식 카드 피드, 검색 바를 제공하며, 터치 시 상세 내용 확인 또는 새 AI 튜터 대화로 이동합니다."
+          },
+          {
+            "screen_ko": "AI 튜터 대화 및 카드 추출 화면",
+            "contents_and_actions_ko": "메신저 형태의 대화창에서 AI와 문답을 주고받고, 마음에 드는 답변을 카드 형태로 프리뷰하여 내 노트에 즉시 저장합니다."
+          },
+          {
+            "screen_ko": "리포트 및 통계 뷰어",
+            "contents_and_actions_ko": "선택한 학습 주제의 축적된 카드 수, 주요 키워드, AI가 생성한 종합 학습 리포트를 카드 레이아웃으로 확인합니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발이 용이하고 UI 컴포넌트 커스터마이징이 우수한 Flutter를 채택합니다. 로컬 데이터 저장을 위해 SQLite(Drift)를 사용하여 오프라인 상태에서도 노트 조회가 가능하게 합니다. AI 연동은 REST API 기반의 LLM 호출 모듈을 구현하여 텍스트 스트리밍과 프롬프트 관리를 담당합니다.",
+        "data_and_storage_ko": [
+          "Note/ChatSession 객체: id, title, label_id, created_at 필드를 가지며 대화 세션을 관리합니다.",
+          "Card 객체: id, session_id, content, summary, tags, is_starred 필드를 가지며 지식 카드의 본문과 메타데이터를 저장합니다.",
+          "Label 객체: id, name, color_code 필드를 가지며 원톡의 관계 라벨 개념을 계승하여 지식 분야를 분류합니다.",
+          "모든 데이터는 로컬 SQLite에 안전하게 저장되며, 앱 실행 시 로드되어 메모리 캐시와 동기화됩니다."
+        ],
+        "mvp_scope_ko": "오프라인 로컬 저장 기반으로, 단일 AI 튜터와의 채팅, 답변의 원클릭 카드 저장, 기본 라벨 분류 기능까지만 구현합니다. 클라우드 동기화나 다중 사용자 공유 기능은 MVP 범위에서 제외하여 1인 개발의 복잡도를 낮춥니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 DB 설계 및 기본 UI 레이아웃 구축",
+            "deliverable_and_check_ko": "SQLite 스키마 구성, 홈 화면 및 라벨 목록 UI 구현. 로컬 더미 데이터가 정상적으로 렌더링되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: AI 채팅 인터페이스 및 API 연동",
+            "deliverable_and_check_ko": "채팅 UI 구현 및 LLM API 통신 모듈 연결. 실시간 질의응답이 정상 작동하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 지식 카드 추출 및 아카이브 기능 구현",
+            "deliverable_and_check_ko": "대화 메시지에서 카드를 생성하여 로컬 DB에 저장하는 기능 및 아카이브 뷰어 구현. 저장 및 조회 흐름 확인."
+          },
+          {
+            "stage_ko": "4단계: 리포트 생성 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "라벨별 카드 요약 리포트 생성 기능 추가 후 전체 사용자 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "향후 클라우드 백업 및 기기 간 동기화 기능, 사용자 맞춤형 커스텀 AI 프롬프트 템플릿 마켓, 음성 기반 질문 입력(STT) 기능 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "LLM API 호출 비용 및 토큰 관리 방안에 대한 미확정 과제",
+          "AI 응답 지연 시간 발생 시 모바일 UX 저하 위험에 대한 로딩 상태 처리 검토",
+          "개인 정보 보호를 위한 대화 내용 로컬 암호화 적용 여부 결정 필요"
+        ],
+        "draft_status_ko": "본 문서는 원톡(WONTOK)의 핵심 경험을 바탕으로 기획된 '마이 리서치 노트' 앱의 1인 개발을 위한 설계 초안이며, 실제 구현, 사용자 테스트 및 성능 검증이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-01T17:50:17+09:00",
+      "plan_quota_day": "2026-12-01",
+      "plan_usage": {
+        "promptTokenCount": 1999,
+        "candidatesTokenCount": 1846,
+        "totalTokenCount": 7021,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1999
+          }
+        ],
+        "thoughtsTokenCount": 3176,
+        "serviceTier": "standard"
+      }
     }
   }
 }
