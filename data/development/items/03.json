@@ -32657,6 +32657,179 @@
         "thoughtsTokenCount": 2970,
         "serviceTier": "standard"
       }
+    },
+    "itch:aa809eae3486d1538cc8": {
+      "app_key": "itch:aa809eae3486d1538cc8",
+      "name": "Petal Quest [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://noelcody.itch.io/petal-quest",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:aa809eae3486d1538cc8",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 설명과 해석에 따르면 원본은 PICO-8 엔진을 기반으로 탐험과 가벼운 퍼즐을 결합한 레트로 어드벤처 게임입니다. 관측된 사실은 엔진 종류와 장르명이며, 구체적인 퍼즐 규칙과 전체 볼륨은 알려지지 않은 상태에서 세계관 발견의 재미를 주는 점이 핵심입니다.",
+        "source_facts_and_limitations_ko": [
+          "사실: PICO-8 엔진으로 제작된 어드벤처 및 퍼즐 게임이며 '발견과 가벼운 퍼즐'이 소개문에 명시됨.",
+          "한계: 구체적인 퍼즐의 메커니즘, 세계관의 전체 볼륨, 플랫폼 확장성에 대한 정보가 전혀 없음."
+        ],
+        "valuable_elements_ko": [
+          "제한된 리소스 속에서 완성도 있는 경험을 주는 탐험과 퍼즐의 결합 구조.",
+          "레트로 감성과 직관적인 타일 기반 진행 방식으로 개발 진입장벽을 낮춘 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "식물 정원 탐험대",
+            "core_idea_ko": "시들어가는 온실 속을 탐험하며 배관 및 타일 회전 퍼즐을 풀어 식물을 되살리고 길을 개척하는 모바일 퍼즐 어드벤처 게임.",
+            "what_to_keep_ko": "탐험과 가벼운 퍼즐의 유기적 결합을 통해 성취감을 주는 핵심 경험을 계승합니다.",
+            "what_to_change_ko": "기존의 방향키 이동 방식 대신 터치 기반 타일 및 배관 회전 퍼즐을 중심으로 모바일 조작 편의성을 높입니다.",
+            "mobile_use_or_play_ko": "온실 맵에서 막힌 길을 발견하고 타일을 터치하여 회전시킨 뒤 물길을 연결하면 꽃이 피어나며 다음 구역으로 이동할 수 있습니다.",
+            "key_features_ko": [
+              "터치 조작 기반의 수로 연결 회전 퍼즐",
+              "온실 구역별 그리드 탐험 및 해금",
+              "식물 수집 및 성장 기록 도감"
+            ],
+            "solo_mvp_and_effort_ko": "10x10 그리드 맵 15개와 기본 회전 퍼즐 로직을 Unity 또는 Godot으로 구현하며 2D 타일 그래픽을 활용해 1인 개발로 약 2개월 소요.",
+            "strengths_limits_ko": "편안한 캐주얼 조작감과 명확한 목표가 장점이나, 퍼즐 유형이 단순할 경우 리플레이성이 낮아질 수 있음."
+          },
+          {
+            "title_ko": "메모리 플라워: 기억의 정원",
+            "core_idea_ko": "기억의 조각을 단서 삼아 정원에 꽃을 심고 배치 패턴을 맞추어 숨겨진 내러티브를 해금하는 서사 중심 퍼즐 게임.",
+            "what_to_keep_ko": "소개문에 언급된 세계관 발견과 탐구의 정서적 경험을 유지합니다.",
+            "what_to_change_ko": "공간 이동 탐험을 배제하고 텍스트 단서와 꽃잎 조합이라는 정적이지만 깊이 있는 연상 퍼즐로 변경합니다.",
+            "mobile_use_or_play_ko": "일기 단서를 읽고 조건에 맞는 색상의 꽃잎을 선택해 화분에 드래그 앤 드롭하면 새로운 스토리 조각이 열립니다.",
+            "key_features_ko": [
+              "텍스트 단서 기반의 연상 퍼즐",
+              "에피소드 형식의 내러티브 해금",
+              "미니멀한 UI와 감성적인 비주얼"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 파서와 드래그 앤 드롭 UI 위주로 구현하여 그래픽 제작 부담을 최소화, 1인 개발로 약 1.5개월 소요.",
+            "strengths_limits_ko": "낮은 기술적 난이도로 1인 개발에 최적이나, 시나리오 몰입도에 게임의 성패가 크게 좌우됨."
+          },
+          {
+            "title_ko": "페탈 미로: 꼬마 정령의 모험",
+            "core_idea_ko": "세로 화면에서 슬라이딩 방식으로 미로를 조작해 꼬마 정령을 이동시키고 흩어진 꽃잎을 모으는 액션 퍼즐 게임.",
+            "what_to_keep_ko": "타일 위에서 대상을 이동시키며 출구를 찾아가는 어드벤처 진행 감성을 계승합니다.",
+            "what_to_change_ko": "고정된 맵 탐험 대신 맵 자체를 슬라이딩하여 길을 만드는 퍼즐 구조로 바꾸어 모바일 세로 화면 한 손 조작에 최적화합니다.",
+            "mobile_use_or_play_ko": "화면을 스와이프하여 미로 행과 열을 밀어내고, 정령이 안전하게 움직여 모든 꽃잎을 획득하고 포털에 도달하도록 유도합니다.",
+            "key_features_ko": [
+              "스와이프 기반 슬라이딩 미로 변형",
+              "세로 모드 한 손 플레이 인터페이스",
+              "제한 턴 내 클리어 스테이지 구조"
+            ],
+            "solo_mvp_and_effort_ko": "슬라이딩 그리드 매트릭스 알고리즘과 20개 스테이지 구현, 2D 스프라이트 사용으로 1인 개발 약 2개월 소요.",
+            "strengths_limits_ko": "높은 직관성과 짧은 플레이 타임으로 모바일에 적합하나, 난이도 조절 실패 시 피로감이 커질 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 온실 탐험과 수로 퍼즐로 캐주얼한 조작과 목표 지향성을 강조하며, 두 번째 아이디어는 내러티브와 연상 퍼즐로 제작 부담을 줄이면서 감성적 몰입을 노립니다. 세 번째 아이디어는 세로 스와이프 미로를 통해 모바일 원핸드 편의성을 극대화합니다. 세 안 모두 원본의 탐험과 퍼즐이라는 핵심 DNA를 서로 다른 모바일 플레이 루프로 확장했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "식물 정원 탐험대는 원본의 타일 기반 탐험과 가벼운 퍼즐 요소를 모바일 터치 환경에 가장 직관적으로 이식하면서도 온실과 식물 복원이라는 친숙하고 매력적인 테마를 결합했습니다. 1인 개발자가 구현하기에 맵 크기와 퍼즐 종류를 통제하기 쉬우며 명확한 MVP 단계를 설정할 수 있어 추천합니다.",
+        "next_questions_ko": [
+          "타일 회전 퍼즐이 탐험의 흐름을 끊지 않고 자연스럽게 연결되는지 프로토타입으로 검증할 필요가 있음.",
+          "온실 테마 외에 추가할 수 있는 차별화된 식물 성장 기믹의 종류를 정의해야 함."
+        ]
+      },
+      "brief_at": "2026-12-02T22:37:10+09:00",
+      "brief_quota_day": "2026-12-02",
+      "brief_usage": {
+        "promptTokenCount": 1173,
+        "candidatesTokenCount": 1742,
+        "totalTokenCount": 6441,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1173
+          }
+        ],
+        "thoughtsTokenCount": 3526,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:aa809eae3486d1538cc8",
+        "product_kind": "game",
+        "selected_concept_title_ko": "식물 정원 탐험대",
+        "project_goal_and_audience_ko": "시들어가는 온실 속을 탐험하며 타일과 배관을 회전시켜 물길을 연결하고 식물을 되살리는 모바일 퍼즐 어드벤처 게임으로, 캐주얼한 퍼즐과 수집의 재미를 추구하는 모바일 게이머를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본의 타일 기반 탐험과 가벼운 퍼즐의 유기적 결합 경험을 계승하되, 모바일 터치 환경에 최적화된 배관/타일 회전 인터페이스를 도입하고 온실 정원 테마와 식물 성장 도감 요소를 결합하여 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 10x10 그리드 기반의 온실 맵을 터치로 탐험하며 막힌 배관이나 타일을 발견합니다. 타일을 탭하여 회전시키며 물길을 연결하면 시든 식물이 꽃을 피우고 다음 구역으로 향하는 길이 열리는 즉각적인 성취감을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "터치 기반 타일 및 배관 회전 퍼즐",
+            "user_action_and_behavior_ko": "사용자가 맵의 타일을 탭하면 90도씩 회전하며, 인접한 수로가 올바르게 연결되면 물이 흘러가는 애니메이션과 함께 퍼즐이 클리어됩니다.",
+            "practical_implementation_ko": "2D 그리드 좌표 시스템을 활용해 각 타일의 타입과 회전 각도를 저장하고, 인접 노드 탐색 알고리즘으로 물의 연결 여부를 판정합니다."
+          },
+          {
+            "feature_ko": "온실 구역 탐험 및 해금",
+            "user_action_and_behavior_ko": "특정 구역의 퍼즐을 완료하면 잠겨 있던 인접 온실 구역으로 이동할 수 있는 길이 열리며, 전체 맵의 안개가 걷히는 시각적 피드백을 제공합니다.",
+            "practical_implementation_ko": "구역별 데이터 구조를 정의하고 플레이어의 클리어 상태에 따라 다음 구역의 활성화 여부를 세이브 데이터에 반영합니다."
+          },
+          {
+            "feature_ko": "식물 도감 및 성장 기록",
+            "user_action_and_behavior_ko": "퍼즐을 해결해 되살린 식물들은 자동으로 도감에 수집되며, 각 식물의 일러스트와 간단한 설명, 복원 날짜를 확인할 수 있습니다.",
+            "practical_implementation_ko": "식물 ID별 해금 상태를 관리하는 JSON 기반의 도감 데이터 매니저를 구현하여 UI 슬롯에 동적으로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 구역 선택 화면",
+            "contents_and_actions_ko": "게임 시작 버튼과 온실 내 구역들을 선택할 수 있는 맵 셀렉터 표시."
+          },
+          {
+            "screen_ko": "온실 탐험 및 퍼즐 플레이 화면",
+            "contents_and_actions_ko": "10x10 그리드 맵, 플레이어 위치, 회전 가능한 타일들, 상단에 현재 구역 진행도 및 힌트 버튼 표시."
+          },
+          {
+            "screen_ko": "식물 도감 화면",
+            "contents_and_actions_ko": "수집한 식물들의 리스트와 상세 정보, 미수집 식물의 실루엣 표시."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 개발이 용이하고 2D 타일맵 시스템이 강력한 Unity 엔진을 선택합니다. C# 언어를 활용하며, 가벼운 2D 스프라이트와 트윈 애니메이션을 통해 부드러운 타일 회전과 물 흐름 연출을 구현합니다. 대안으로는 웹 기반의 가벼운 프로토타이핑(Phaser.js)도 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "PlayerPrefs 또는 Local JSON 파일을 활용하여 스테이지 클리어 상태, 도감 수집 정보, 누적 플레이 타임 저장.",
+          "StageData: 스테이지별 그리드 크기, 타일 초기 배치, 정답 연결 조건 정의.",
+          "PlantData: 식물 고유 ID, 이름, 도감 설명, 일러스트 리소스 경로."
+        ],
+        "mvp_scope_ko": "10x10 그리드 기반 스테이지 15개, 기본 타일 회전 및 물 흐름 판정 로직, 간단한 텍스트 기반 도감 3종 구현. 복잡한 연출이나 사운드 옵션, 추가 미니게임은 제외하고 핵심 퍼즐 루프 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 세팅 및 그리드/타일 시스템 구축",
+            "deliverable_and_check_ko": "Unity 프로젝트 생성, 10x10 타일맵 렌더링 및 터치 시 타일이 90도 회전하는 기본 상호작용 프로토타입 확인."
+          },
+          {
+            "stage_ko": "2단계: 퍼즐 로직 및 데이터 연동",
+            "deliverable_and_check_ko": "타일 간 연결 상태를 판정하는 알고리즘 구현 및 스테이지 클리어 조건 만족 시 다음 구역 해금 기능 테스트."
+          },
+          {
+            "stage_ko": "3단계: 도감 및 UI/UX 정리",
+            "deliverable_and_check_ko": "식물 수집 도감 UI 연결, 로컬 세이브/로드 기능 구현 및 전체 15개 스테이지 플레이 테스트 진행."
+          }
+        ],
+        "possible_extensions_ko": "추가 특수 타일(일방통행, 고정 타일, 폭발 타일 등) 도입, 시간 제한 모드, 정원 꾸미기(가구 배치) 시스템 등.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면 비율에 따른 10x10 그리드의 가독성 확보 여부는 실제 UI 배치 테스트를 통해 확인해야 합니다.",
+          "타일 연결 판정 알고리즘의 예외 처리에서 발생할 수 있는 버그는 단위 테스트를 통해 보완할 예정입니다.",
+          "원본 게임의 정확한 분량이나 퍼즐 종류에 대한 정보가 제한적이므로, 모바일 캐주얼 트렌드에 맞춘 독자적인 난이도 곡선 설계가 필요합니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-02T22:37:25+09:00",
+      "plan_quota_day": "2026-12-02",
+      "plan_usage": {
+        "promptTokenCount": 1744,
+        "candidatesTokenCount": 1651,
+        "totalTokenCount": 5740,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1744
+          }
+        ],
+        "thoughtsTokenCount": 2345,
+        "serviceTier": "standard"
+      }
     }
   }
 }

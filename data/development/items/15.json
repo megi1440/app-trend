@@ -32369,6 +32369,183 @@
         "thoughtsTokenCount": 2925,
         "serviceTier": "standard"
       }
+    },
+    "google:com.hamhd.cleanup.ai": {
+      "app_key": "google:com.hamhd.cleanup.ai",
+      "name": "AI Cleaner : OneTap Cleanup",
+      "developer": "dev-style",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.hamhd.cleanup.ai&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.hamhd.cleanup.ai",
+        "product_kind": "app",
+        "original_experience_ko": "AI 기반으로 스마트폰 내 불필요한 사진, 스크린샷, 대용량 파일을 탐색하고, 스와이프 제스처를 통해 직관적으로 보관 여부를 결정하여 저장 공간을 확보하는 유틸리티 앱 경험. 지루할 수 있는 파일 정리 작업을 카드 스와이프 방식으로 게임화한 것이 특징입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 명시 사실: 불필요한 파일, 대용량 파일, 중복 사진, 스크린샷을 탐색해 저장 공간을 확보하며, 사진과 동영상은 스와이프로 선택 삭제 또는 압축할 수 있고 배터리/메모리/네트워크 점검 및 앱 목록 확인 기능을 제공합니다.",
+          "해석의 한계: AI 분류의 구체적인 작동 방식, 파일 압축 알고리즘의 세부 디테일, 개인정보 보호 및 클라우드 연동 여부는 스토어 설명만으로는 명확히 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "지루한 파일 정리 작업을 스와이프 제스처를 통해 빠르고 흥미로운 인터랙션으로 전환한 UX 구조",
+          "사용자가 일일이 찾기 힘든 중복 파일과 대용량 파일을 AI가 자동으로 그룹화하여 제시하는 탐색 효율성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메모 및 문서 스와이프 다이어트 (DocSwipe)",
+            "core_idea_ko": "사진이 아닌 스마트폰 내 방치된 PDF, 스캔 문서, 오래된 텍스트 메모를 대상으로 스와이프 제스처를 통해 삭제, 보관, 압축을 빠르게 결정하는 문서 관리 유틸리티 앱입니다.",
+            "what_to_keep_ko": "카드 형태의 스와이프 인터랙션을 유지하여 문서 정리라는 피로한 작업을 직관적이고 빠르게 처리하도록 합니다.",
+            "what_to_change_ko": "이미지 미리보기 대신 AI가 요약한 문서 내용 핵심 구절과 용량 정보를 카드에 표시하고, 클라우드 백업 연동 여부를 판단 기준으로 추가합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 실행하면 AI가 최근 6개월간 열지 않은 PDF와 메모를 스캔해 카드로 제시하고, 사용자는 카드를 좌우로 스와이프해 즉시 삭제하거나 클라우드로 압축 이동시킵니다.",
+            "key_features_ko": [
+              "AI 문서 요약 및 핵심 키워드 추출 카드 생성",
+              "좌우 스와이프 기반 문서 영구 삭제/클라우드 이관 제스처",
+              "문서 포맷별(PDF, TXT, HWP) 용량 절감 분석 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 파일 시스템의 문서 API 접근 및 텍스트 파싱 라이브러리를 활용해 구현하며, UI는 커스텀 스와이프 카드 뷰 위주로 구성해 1인 개발자가 약 3~4주 내 MVP를 완성할 수 있습니다.",
+            "strengths_limits_ko": "사진 외에 문서 영역으로 확장해 실용성이 높지만, 문서 내용 파싱 및 포맷 다양성 대응 과정에서 예외 처리가 많을 수 있습니다."
+          },
+          {
+            "title_ko": "디지털 디톡스 앱 다이어트 (AppSwipe Monitor)",
+            "core_idea_ko": "스토어의 단순 파일 정리를 넘어, 사용하지 않는 앱과 방치된 알림 채널을 카드 스와이프 방식으로 점검하고 즉시 제거하거나 절전 모드로 전환하는 디지털 웰빙 결합형 정리 앱입니다.",
+            "what_to_keep_ko": "대량의 대상(앱 목록) 중 불필요한 것을 골라내는 작업을 스와이프 방식으로 간소화한 의사결정 흐름을 계승합니다.",
+            "what_to_change_ko": "저장 공간 파일 대신 앱 사용 빈도, 배터리 소모량, 알림 수신 빈도 등의 메타데이터를 기반으로 스와이프 카드를 구성하여 앱 관리 목적을 강화합니다.",
+            "mobile_use_or_play_ko": "앱이 백그라운드 사용량을 분석해 '3달간 실행 안 한 앱' 카드를 보여주면, 사용자가 우측으로 스와이프해 앱을 삭제하거나 좌측으로 스와이프해 임시 절전 상태로 전환합니다.",
+            "key_features_ko": [
+              "앱 사용 빈도 및 리소스 소모량 기반 스와이프 카드 생성",
+              "원탭 즉시 삭제 및 백그라운드 절전(Freeze) 처리",
+              "디지털 디톡스 리포트 및 주간 용량/배터리 절감 효과 요약"
+            ],
+            "solo_mvp_and_effort_ko": "Android UsageStatsManager API와 패키지 관리 API를 활용해 구현하며, 스와이프 UI와 권한 획득 흐름을 설계하는 데 약 4주 가량의 개발 공수가 소요됩니다.",
+            "strengths_limits_ko": "파일 정리를 넘어 배터리와 앱 관리까지 연결해 체감 효용이 크지만, 안드로이드 권한(패키지 삭제, 사용정보 접근) 제약이 까다로울 수 있습니다."
+          },
+          {
+            "title_ko": "공유 클라우드 미디어 트윈 다이어트 (SharedSync Swipe)",
+            "core_idea_ko": "개인 스마트폰을 넘어 가족이나 소규모 팀이 함께 사용하는 공유 클라우드/앨범 속 중복 사진과 스크린샷을 여러 사용자가 각각 스와이프 투표 방식으로 정리하는 협업형 클리너 앱입니다.",
+            "what_to_keep_ko": "사진 중심의 중복 탐지 알고리즘과 직관적인 스와이프 보관/삭제 선택 UX를 그대로 가져옵니다.",
+            "what_to_change_ko": "개인 로컬 저장소 단독 정리가 아닌, 클라우드 상에서 여러 사용자가 동일 미디어에 대해 스와이프 정리를 수행하고 합의(투표)를 통해 삭제하는 동기화 규칙을 추가합니다.",
+            "mobile_use_or_play_ko": "공유 앨범에 쌓인 중복 사진 카드가 양측 사용자에게 동시 노출되고, 양쪽 모두 스와이프로 삭제에 동의하면 클라우드 공간이 확보되는 방식으로 동작합니다.",
+            "key_features_ko": [
+              "클라우드 연동형 미디어 중복 스캔 및 동기화 엔진",
+              "다중 사용자 간 스와이프 투표 및 삭제 동의 시스템",
+              "공유 저장소 용량 절감 기여도 및 리포트 공유"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase 등 BaaS를 활용해 간단한 공유 클라우드 DB를 구축하고 클라이언트 스와이프 UI를 연동해야 하므로 백엔드 연동 공수를 포함해 약 5~6주의 개발 난이도가 있습니다.",
+            "strengths_limits_ko": "기존 클리너 앱의 한계인 1인 용도에서 벗어나 공동체 단위의 확장성을 제공하지만, 서버 비용과 클라우드 연동 복잡도가 단점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 '문서 및 메모 스와이프 다이어트'는 문서 영역으로 스와이프 UX를 확장해 실용성을 높였으나 파싱의 복잡성이 있고, 두 번째 아이디어인 '디지털 디톡스 앱 다이어트'는 앱 사용 행태 관리로 확장해 체감 효용이 높으나 안드로이드 권한 제약이 큽니다. 세 번째 '공유 클라우드 미디어 트윈 다이어트'는 협업 모델로 차별화되나 백엔드 구현 부담이 존재합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "두 번째 아이디어인 '디지털 디톡스 앱 다이어트(AppSwipe Monitor)'는 원본의 스와이프 인터랙션과 파일 정리 기능을 안드로이드 기기의 앱 및 배터리 관리라는 인접 영역으로 가장 자연스럽게 확장한 모델입니다. 사용자가 평소 귀찮아하는 앱 정리 과정을 게임처럼 단순화하여 원본이 가진 핵심 재미와 유용성을 극대화하면서도 모바일 환경에서 1인 개발자가 구현하기에 접근성이 좋습니다. 단, Android API 권한 정책 변화에 따른 예외 처리가 불확실성으로 남습니다.",
+        "next_questions_ko": [
+          "Android UsageStatsManager와 PackageInstaller API를 활용할 때 사용자의 불필요한 앱 삭제 승인 플로우가 얼마나 매끄럽게 구현될 수 있는가?",
+          "스와이프 카드 UI에서 앱 실행 빈도와 배터리 소모 데이터를 비전문가 사용자도 직관적으로 이해할 수 있는 지표로 어떻게 시각화할 것인가?",
+          "배터리 및 메모리 점검 부가 기능을 단순 정보 제공을 넘어 실질적인 성능 최적화 액션으로 연결할 수 있는 경량화된 방법은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-02T22:42:22+09:00",
+      "brief_quota_day": "2026-12-02",
+      "brief_usage": {
+        "promptTokenCount": 1371,
+        "candidatesTokenCount": 2161,
+        "totalTokenCount": 6787,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1371
+          }
+        ],
+        "thoughtsTokenCount": 3255,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.hamhd.cleanup.ai",
+        "product_kind": "app",
+        "selected_concept_title_ko": "디지털 디톡스 앱 다이어트 (AppSwipe Monitor)",
+        "project_goal_and_audience_ko": "스마트폰에 설치되어 있으나 장기간 사용하지 않거나 백그라운드에서 불필요한 리소스를 소모하는 방치된 앱들을 직관적으로 정리하고 싶은 안드로이드 사용자들을 위한 디지털 웰빙 결합형 앱 관리 도구입니다. 복잡한 설정 메뉴 탐색 없이 스와이프 제스처만으로 앱을 삭제하거나 절전 상태로 전환하여 기기 성능과 저장 공간을 동시에 최적화할 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본에서 유지한 핵심 경험은 대량의 대상 목록 중 불필요한 항목을 스와이프 제스처로 빠르게 골라내는 직관적인 의사결정 흐름입니다. 새로운 개선 요소는 대상 데이터를 파일 저장소에서 안드로이드 앱 사용 빈도, 배터리 소모량, 알림 수신 빈도 등의 리소스 메타데이터로 전환하여, 단순 파일 정리를 넘어 체계적인 스마트폰 디지털 디톡스 경험을 제공하는 점입니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하고 사용 정보 접근 권한을 허용하면, 시스템이 백그라운드 데이터와 UsageStatsManager를 통해 최근 3개월간 실행되지 않았거나 배터리를 과도하게 소모하는 앱을 분석합니다. 메인 화면에 카드 형태로 대상 앱들이 나타나며, 사용자는 카드를 우측으로 스와이프하면 즉시 삭제(또는 제거 유도), 좌측으로 스와이프하면 백그라운드 실행을 제한하는 절전 모드로 전환합니다. 모든 카드를 처리하면 정리로 확보된 배터리 수명과 용량이 요약 리포트로 제공되어 성취감을 줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "앱 사용 패턴 분석 및 스와이프 카드 자동 생성",
+            "user_action_and_behavior_ko": "앱 실행 시 UsageStatsManager와 PackageManager를 연동해 최근 실행 일자, 용량, 배터리 소모량을 수집하고 조건에 맞는 앱을 카드 UI로 정렬합니다. 사용자는 카드의 상세 정보를 확인하고 스와이프 방향을 결정합니다.",
+            "practical_implementation_ko": "Android SDK의 UsageStatsManager를 활용해 사용 기록을 쿼리하고, 런타임 권한(PACKAGE_USAGE_STATS)을 안전하게 요청하는 안내 플로우를 구현합니다."
+          },
+          {
+            "feature_ko": "원탭 즉시 삭제 및 백그라운드 절전(Freeze) 처리",
+            "user_action_and_behavior_ko": "우측 스와이프 시 시스템 패키지 삭제 인텐트를 호출하여 앱을 제거하고, 좌측 스와이프 시 백그라운드 제한 설정을 적용하여 리소스 낭비를 막습니다. 처리 완료 시 다음 카드로 부드럽게 전환됩니다.",
+            "practical_implementation_ko": "Intent.ACTION_DELETE를 통해 앱 제거를 유도하고, 백그라운드 제한은 Android 시스템 설정이나 자체 프로세스 제어 가능한 범위 내에서 처리합니다."
+          },
+          {
+            "feature_ko": "디지털 디톡스 주간 리포트 및 절감 효과 요약",
+            "user_action_and_behavior_ko": "정리가 완료된 후 사용자가 확보한 저장 공간, 절전된 앱 수, 예상 배터리 절감량을 수치화하여 시각적인 대시보드 리포트로 제공합니다.",
+            "practical_implementation_ko": "SharedPreferences나 Room DB에 정리 이력을 누적 저장하고, 기본 커스텀 뷰를 이용해 간단한 주간 통계 그래프를 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "권한 허용 및 온보딩 화면",
+            "contents_and_actions_ko": "앱 사용 정보 접근 권한의 필요성을 안내하고 시스템 설정으로 이동하는 버튼 제공. 권한 허용 후 메인 분석 화면으로 진입."
+          },
+          {
+            "screen_ko": "메인 스와이프 카드 정리 화면",
+            "contents_and_actions_ko": "방치된 앱의 아이콘, 이름, 마지막 사용일, 배터리 소모량이 표시된 스와이프 카드. 우측 스와이프(삭제), 좌측 스와이프(절전) 조작 수행."
+          },
+          {
+            "screen_ko": "디톡스 완료 및 요약 리포트 화면",
+            "contents_and_actions_ko": "이번 세션을 통해 확보된 용량과 절전된 앱 목록, 주간 디톡스 성과 요약 및 홈 화면으로 돌아가는 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin + Jetpack Compose)를 기반으로 하여 빠른 UI 렌더링과 부드러운 제스처 애니메이션을 구현합니다. MVVM 아키텍처를 채택해 사용량 데이터 처리 로직과 UI 상태를 철저히 분리합니다. 크로스플랫폼 프레임워크 대안으로 Flutter를 검토할 수 있으나, 안드로이드 시스템 API(UsageStats, Package 관리) 접근의 원활함을 위해 네이티브 개발을 우선 선택합니다.",
+        "data_and_storage_ko": [
+          "AppMetaEntity (패키지명, 앱 이름, 아이콘, 마지막 실행 시각, 앱 용량, 배터리 사용량): 사용량 분석 결과를 임시로 담는 데이터 모델로, 메모리 내에서 리스트 형태로 관리.",
+          "DetoxHistoryEntity (정리 일시, 삭제된 앱 수, 절전된 앱 수, 확보된 용량): Room DB 또는 SharedPreferences에 저장하여 주간 리포트 및 통계 표시에 사용."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 사용 정보 접근 권한 허용 플로우, 최근 30일 이상 미사용 앱 목록의 스와이프 카드 인터페이스(우측 삭제, 좌측 보존/절전), 그리고 세션 종료 후 간단한 요약 리포트 제공 기능으로 한정합니다. 클라우드 백업이나 복잡한 AI 추천 모델, 알림 채널 정리는 초기 범위에서 제외하여 4주 내 구현 완성도를 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 및 시스템 데이터 연동 구현",
+            "deliverable_and_check_ko": "UsageStatsManager와 PackageManager를 통해 기기에 설치된 앱 목록과 마지막 사용 시간을 정상적으로 로그로 출력하는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 스와이프 카드 UI 및 인터랙션 구현",
+            "deliverable_and_check_ko": "Jetpack Compose를 이용해 카드가 좌우로 스와이프되며 터치 제스처에 따라 다음 카드로 부드럽게 넘어가는 애니메이션 동작 검증."
+          },
+          {
+            "stage_ko": "3단계: 앱 삭제 및 절전 액션 연결",
+            "deliverable_and_check_ko": "우측 스와이프 시 실제 앱 삭제 인텐트가 호출되고, 좌측 스와이프 시 리스트에서 제거되며 상태가 반영되는지 테스트."
+          },
+          {
+            "stage_ko": "4단계: 요약 리포트 및 MVP 통합 검증",
+            "deliverable_and_check_ko": "모든 카드를 처리한 후 요약 화면으로 전환되어 확보된 용량과 통계가 올바르게 표시되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "향후 확장 기능으로는 알림 폭탄 앱을 걸러내는 알림 채널 스와이프 정리 기능, 정해진 주기에 자동 실행되는 백그라운드 리마인더 알림, 그리고 디톡스 성과를 공유하는 홈 화면 위젯 기능이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전별 UsageStatsManager 권한 정책 변경에 따른 접근 제한 리스크 존재 (런타임 예외 처리 로직 필수 검토).",
+          "일부 시스템 앱이나 제조사 커스텀 앱이 미사용 앱 목록에 포함될 수 있어 예외 처리가 필요함.",
+          "사용자가 실수로 필수 앱을 우측 스와이프(삭제)할 경우를 대비한 실행 전 확인 다이얼로그 도입 여부는 프로토타입 테스트 후 결정."
+        ],
+        "draft_status_ko": "본 문서는 디지털 디톡스 앱 다이어트(AppSwipe Monitor) 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 기기에서의 성능 측정이나 사용자 테스트가 완료되지 않은 계획 단계의 산출물입니다."
+      },
+      "plan_at": "2026-12-02T22:42:38+09:00",
+      "plan_quota_day": "2026-12-02",
+      "plan_usage": {
+        "promptTokenCount": 2078,
+        "candidatesTokenCount": 2061,
+        "totalTokenCount": 7192,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2078
+          }
+        ],
+        "thoughtsTokenCount": 3053,
+        "serviceTier": "standard"
+      }
     }
   }
 }

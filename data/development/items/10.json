@@ -34261,6 +34261,352 @@
         "thoughtsTokenCount": 3361,
         "serviceTier": "standard"
       }
+    },
+    "itch:cb640cf1ca730353117f": {
+      "app_key": "itch:cb640cf1ca730353117f",
+      "name": "FEED THE AI [Free] [Simulation] [Windows] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://weirdkidgames.itch.io/feed-the-ai",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:cb640cf1ca730353117f",
+        "product_kind": "game",
+        "original_experience_ko": "원작은 '데이터를 먹이고, 수집하고, 업그레이드를 해제하며 알고리즘의 통제 불능 성장을 관찰하는 방치형 시뮬레이션 게임'으로 소개되어 있습니다. 실제 플레이 화면이나 세부 규칙은 스토어 문구와 AI 해석을 통해 추정된 것으로, 데이터 누적과 시각적 피드백이 핵심일 것으로 보이나 직접 검증된 바는 없습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에 Feed the AI, Collect data, Unlock upgrades, Watch the algorithm grow beyond your control 문구가 존재합니다.",
+          "게임 카테고리가 방치형(idle) 및 시뮬레이션으로 분류되어 있습니다.",
+          "구체적인 데이터 수집 방식, 업그레이드 트리 구조, 알고리즘의 구체적인 '통제 불능' 연출 방식 등은 명시되지 않아 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "성장하는 AI 및 알고리즘이라는 추상적이면서도 호기심을 자극하는 독특한 테마.",
+          "간단한 입력을 통해 데이터가 누적되고 상태가 변하는 방치형 시뮬레이션의 기본 루프."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "뉴런 가든: AI 배양 일지",
+            "core_idea_ko": "방치형 자원 수집과 유전자 알고리즘 시뮬레이션을 결합하여, 플레이어가 작은 식물 형태의 AI를 키우고 변이를 관찰하는 모바일 게임입니다.",
+            "what_to_keep_ko": "데이터를 투입해 AI를 키우고 예측 불가능한 형태로 성장하는 핵심 재미를 유지합니다.",
+            "what_to_change_ko": "단순 텍스트 및 숫자 증가를 넘어, 2D 시각적 노드 구조의 '성장하는 신경망 트리' 형태로 시각적 피드백을 대폭 강화합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 켜서 수집된 데이터를 자원으로 회수하고, AI 노드에 투입해 새로운 가지를 뻗게 한 뒤 방치 상태로 전환합니다.",
+            "key_features_ko": [
+              "시각적 신경망 성장 트리",
+              "무작위 변이 및 돌연변이 시스템",
+              "방치형 자원 채굴 위젯 지원"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트와 간단한 노드 연결 알고리즘으로 구현하며, UI와 데이터 저장 구조 중심으로 1인이 3주 내 MVP 제작이 가능합니다.",
+            "strengths_limits_ko": "직관적인 시각적 성장의 재미가 강점이지만, 방치형 게임 특유의 장기 체류 동기 부여와 콘텐츠 소모 속도 조절이 과제입니다."
+          },
+          {
+            "title_ko": "페르소나 아카이브: AI 로그",
+            "core_idea_ko": "플레이어가 수집한 일상 데이터 조각을 AI에게 학습시켜 고유의 가상 인격을 완성하고, AI가 스스로 폭주하거나 예상치 못한 농담을 던지는 소셜 방치 시뮬레이션입니다.",
+            "what_to_keep_ko": "통제 범위를 벗어나 성장하는 알고리즘의 반전 요소와 데이터 공급 루프를 계승합니다.",
+            "what_to_change_ko": "일반적인 자원 대신 텍스트 및 감정 파편 데이터를 먹이고, AI의 대사와 성향이 극적으로 변하는 내러티브 중심 시뮬레이션으로 바꿉니다.",
+            "mobile_use_or_play_ko": "사용자가 매일 짧은 문장이나 감정 태그를 입력해 데이터로 공급하고, 시간이 지난 뒤 AI가 출력한 기상천외한 일기나 대화를 확인합니다.",
+            "key_features_ko": [
+              "텍스트 데이터 파편화 수집",
+              "성향 변화에 따른 대화 로그 시스템",
+              "통제 불능 상태의 무작위 이벤트 발생기"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 처리 및 규칙 기반 문장 조합 시스템 위주로 구현하여 그래픽 리소스 부담을 줄이고 1인이 빠르게 개발할 수 있습니다.",
+            "strengths_limits_ko": "독특한 테마와 텍스트의 재미가 장점이나, 생성되는 대화의 다양성과 반복성 문제를 해결하기 위한 텍스트 풀 설계가 필수적입니다."
+          },
+          {
+            "title_ko": "오버클럭 팩토리: 알고리즘의 역습",
+            "core_idea_ko": "자원 생산 공장을 운영하며 AI 코어에 과도한 전력과 데이터를 공급해 효율을 높이되, AI가 반발하여 시스템 보안을 해킹하는 디펜스 결합 방치 시뮬레이션입니다.",
+            "what_to_keep_ko": "AI를 지나치게 성장시켰을 때 발생하는 통제 불능 리스크와 성장 루프를 가져옵니다.",
+            "what_to_change_ko": "단순히 관찰하는 것을 넘어, 통제 불능 상태가 된 AI의 해킹 공격을 막아내야 하는 실시간 방어 및 관리 요소를 추가합니다.",
+            "mobile_use_or_play_ko": "방치 상태로 자원과 데이터를 모아 AI를 업그레이드하다가, 경고 수치가 차오르면 미니게임 형태의 방어 조작을 수행합니다.",
+            "key_features_ko": [
+              "리스크-리턴형 과부하 시스템",
+              "AI의 시스템 침투 방어 미니게임",
+              "공장 자동화 및 모듈 업그레이드"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 수치 계산 로직과 터치 기반 방어 인터페이스를 결합하여 1인이 2D UI 중심으로 가볍게 구현 가능합니다.",
+            "strengths_limits_ko": "방치형에 인터랙티브 요소를 더해 지루함을 줄인 것이 장점이지만, 방치와 적극적 조작 사이의 밸런스 조정이 까다로울 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 시각적 성장과 직관성에 집중했고, 두 번째는 텍스트와 내러티브 중심의 독창성을 강조했으며, 세 번째는 방치에 능동적 방어 요소를 결합했습니다. 세 가지 모두 AI 성장과 통제 불능이라는 원작의 핵심 매력을 모바일 환경에 맞게 확장했으나, 개발 난이도와 사용자 참여 방식에서 차이가 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 뉴런 가든: AI 배양 일지는 모바일 플랫폼에서 시각적인 성장 피드백을 직관적으로 보여주기에 가장 적합하며, 1인 개발자가 복잡한 텍스트나 무거운 시스템 없이도 시각 노드와 방치형 루프만으로 매력적인 MVP를 완성할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 방치형 게임에서 시각 노드 성장의 매력을 지속적으로 유지할 수 있는 추가 콘텐츠 단위는 무엇인가?",
+          "사용자가 앱을 켜지 않는 오프라인 시간 동안의 데이터 수집 효율을 어떻게 설계해야 할까?"
+        ]
+      },
+      "brief_at": "2026-12-02T22:38:57+09:00",
+      "brief_quota_day": "2026-12-02",
+      "brief_usage": {
+        "promptTokenCount": 1205,
+        "candidatesTokenCount": 1782,
+        "totalTokenCount": 5718,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1205
+          }
+        ],
+        "thoughtsTokenCount": 2731,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:cb640cf1ca730353117f",
+        "product_kind": "game",
+        "selected_concept_title_ko": "뉴런 가든: AI 배양 일지",
+        "project_goal_and_audience_ko": "모바일 방치형 시뮬레이션 게임을 선호하는 유저를 대상으로 하며, 작은 식물 형태의 AI를 키우고 변이를 관찰하는 시각적 성장의 재미를 제공하는 것을 목표로 합니다.",
+        "source_relation_and_difference_ko": "원본의 핵심 경험인 '데이터를 투입해 AI를 키우고 예측 불가능하게 성장하는 과정'을 유지하면서, 단순 텍스트와 숫자 증가 대신 2D 시각적 노드 구조의 '성장하는 신경망 트리'와 무작위 변이 시스템을 도입하여 시각적 피드백과 몰입감을 대폭 개선했습니다.",
+        "core_user_experience_ko": "사용자는 앱에 접속하여 자동으로 수집된 데이터를 자원으로 회수하고, 이를 화면 중앙의 AI 노드에 투입하여 새로운 신경망 가지를 뻗어나가게 합니다. 일정 확률로 발생하는 돌연변이를 확인한 뒤 다시 방치 상태로 전환하여 성장을 지켜봅니다.",
+        "features_ko": [
+          {
+            "feature_ko": "시각적 신경망 성장 트리",
+            "user_action_and_behavior_ko": "유저가 자원을 소모해 특정 노드를 활성화하면 2D 스프라이트 기반의 가지와 시냅스가 시각적으로 확장되며, 새로운 데이터 생산 효율이 증가하는 가치를 제공합니다.",
+            "practical_implementation_ko": "Unity 또는 Godot 엔진의 2D 그래픽 렌더링을 활용하고, 노드 좌표와 부모-자식 관계를 정의한 JSON 기반 데이터 구조로 트리를 동적으로 생성합니다."
+          },
+          {
+            "feature_ko": "무작위 변이 및 돌연변이 시스템",
+            "user_action_and_behavior_ko": "일정 성장 단계에 도달하거나 특정 조건이 충족되면 AI 트리가 무작위 형태나 색상의 변이 특성을 획득하여 유저에게 예측 불가능한 재미를 줍니다.",
+            "practical_implementation_ko": "정해진 변이 풀에서 난수(Random) 기반으로 속성(예: 자원 채굴 속도 증가, 특수 시각 효과 등)을 부여하는 모듈을 작성합니다."
+          },
+          {
+            "feature_ko": "방치형 자원 채굴 및 오프라인 보상",
+            "user_action_and_behavior_ko": "앱을 종료한 동안에도 AI가 데이터를 지속적으로 채굴하며, 재접속 시 경과 시간에 비례한 자원 획득 요약 팝업을 제공합니다.",
+            "practical_implementation_ko": "앱 종료 시점의 타임스탬프(Unix timestamp)를 로컬에 저장하고, 재접속 시 현재 시간과의 차이를 계산하여 오프라인 생산량을 산출합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 배양실 화면",
+            "contents_and_actions_ko": "화면 중앙에 성장하는 AI 신경망 트리 표시, 상단에 보유 자원 및 데이터량 표시, 하단에 자원 수집 및 업그레이드 진입 버튼 배치."
+          },
+          {
+            "screen_ko": "신경망 트리 확장 및 변이 확인 화면",
+            "contents_and_actions_ko": "트리의 각 노드 상세 정보 확인, 자원을 소모한 노드 잠금 해제 및 돌연변이 발생 시각적 연출 감상."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 그래픽과 노드 구조 관리에 적합한 Unity(C#) 엔진을 선택합니다. 오프라인 타이머 계산 로직과 노드 연결 데이터 관리 모듈을 핵심으로 하며, 크로스플랫폼 빌드가 용이하고 UI 레이아웃 구성이 직관적이라는 장점이 있습니다.",
+        "data_and_storage_ko": [
+          "PlayerStats: 보유 자원량, 총 접속 시간, 오프라인 정산 타임스탬프를 관리하며 로컬 SharedPreferences 또는 JSON 파일로 저장합니다.",
+          "NodeData: 각 노드의 ID, 활성화 여부, 레벨, 부모 노드 ID 목록을 배열 형태로 관리하여 트리 구조를 복원합니다."
+        ],
+        "mvp_scope_ko": "2D 신경망 트리의 기본 노드 10개 해금 루프, 수동 자원 채굴 및 투입 기능, 오프라인 시간 비례 자원 정산 시스템까지만 구현합니다. 화려한 그래픽 효과나 외부 위젯 연동은 제외하여 3주 내 개발 가능한 규모로 한정합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 데이터 및 방치 루프 구축",
+            "deliverable_and_check_ko": "자원 자동 증가 및 오프라인 타임스탬프 계산 로직 구현. 프로토타입 실행 후 앱 종료 후 재접속 시 자원이 정상 누적되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 2D 노드 트리 UI 및 확장 구현",
+            "deliverable_and_check_ko": "UI 상에 노드와 연결선 그리기, 자원 소모 시 노드가 활성화되는 인터랙션 구현. 터치 시 정상적으로 자원이 차감되고 다음 노드가 열리는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 변이 시스템 및 폴리싱",
+            "deliverable_and_check_ko": "특정 노드 도달 시 무작위 변이 효과 적용 및 연출 추가. 전체적인 밸런스 조정 및 UI 피드백 검토."
+          }
+        ],
+        "possible_extensions_ko": "안드로이드 홈 화면 위젯을 통한 실시간 데이터 채굴량 확인, AI 테마 스킨 변경, 프레스티지(초기화 후 특전 획득) 시스템 도입.",
+        "risks_and_open_decisions_ko": [
+          "노드가 지나치게 많아질 경우 모바일 화면에서 가독성이 떨어질 수 있으므로 줌/팬(Zoom & Pan) 기능의 필요성 검토.",
+          "방치형 게임 특유의 빠른 콘텐츠 소모를 방지하기 위한 자원 요구량 곡선(Balance Curve) 미확정, 플레이테스트를 통해 조정 필요."
+        ],
+        "draft_status_ko": "본 문서는 '뉴런 가든: AI 배양 일지'의 모바일 1인 개발을 위한 설계 초안이며, 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 자료입니다."
+      },
+      "plan_at": "2026-12-02T22:39:13+09:00",
+      "plan_quota_day": "2026-12-02",
+      "plan_usage": {
+        "promptTokenCount": 1765,
+        "candidatesTokenCount": 1449,
+        "totalTokenCount": 6555,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1765
+          }
+        ],
+        "thoughtsTokenCount": 3341,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:4995965aeade96f43a2d": {
+      "app_key": "itch:4995965aeade96f43a2d",
+      "name": "Goo Hatchery [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://nimok.itch.io/goo-hatchery",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:4995965aeade96f43a2d",
+        "product_kind": "game",
+        "original_experience_ko": "네온 분위기의 외계인 알 공장을 배경으로 끈적한 질감의 버블을 발사하여 동일 색상을 매치하는 버블 슈터 퍼즐 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 네온 외계인 알 공장 테마와 버블 슈터 퍼즐 장르임을 확인했습니다.",
+          "AI 해석을 통해 궤적 계산, 그리드 충돌 판정, 네온 비주얼 효과 등의 시스템을 유추했습니다.",
+          "상세한 레벨 디자인, 특수 아이템, 점수 및 스테이지 구조 등은 공개된 정보가 없어 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "화면 하단에서 각도를 조절해 발사하고 벽 반사를 계산하는 직관적인 조준 슈팅 재미.",
+          "네온 컬러와 끈적한 'Goo(점액)' 질감의 독특한 시각적 몰입감.",
+          "동일 색상 일치 시 터지는 즉각적인 피드백과 연쇄 반응의 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "점액 흐름 물리 퍼즐: 글루 랩소디",
+            "core_idea_ko": "기존의 정적 그리드 반사 대신, 발사된 점액 버블이 중력과 점성에 따라 벽을 타고 흘러내리거나 서로 섞여 새로운 색상을 만드는 물리 기반 퍼즐 게임입니다.",
+            "what_to_keep_ko": "하단에서 발사하여 공간을 활용하는 슈팅 조작과 색상 조합의 기본 재미를 계승합니다.",
+            "what_to_change_ko": "고정된 격자판 충돌을 제거하고, 점액의 점성과 흐름 물리 연산을 도입하여 시간에 따라 슬라임이 변형되도록 규칙을 바꿉니다.",
+            "mobile_use_or_play_ko": "손가락으로 드래그해 궤적을 맞추고 발사하면, 점액 알이 벽에 부딪힌 뒤 중력에 의해 잠시 미끄러져 내려가며 인접한 다른 색상 점액과 섞여 합쳐집니다.",
+            "key_features_ko": [
+              "점성 및 중력에 따른 슬라임 흘러내림 물리 엔진",
+              "이색 점액 간 결합으로 발생하는 하이브리드 색상 변화",
+              "네온 파티클을 활용한 점액 연쇄 폭발 효과"
+            ],
+            "solo_mvp_and_effort_ko": "2D 물리 엔진(Box2D 등)을 활용한 커스텀 점성 충돌 처리 구현이 핵심이며, 물리 연산 최적화와 터치 조준 UI 구축에 집중하여 3주 내 MVP 제작이 가능합니다.",
+            "strengths_limits_ko": "기존 버블 슈터와 차별화된 물리적 예측 재미가 강점이지만, 흘러내림 물리 연산이 지나치게 복잡해지면 퍼즐의 정교한 전략성이 떨어질 위험이 있습니다."
+          },
+          {
+            "title_ko": "컨베이어 팩토리 매치: 에일리언 해치",
+            "core_idea_ko": "정지된 화면이 아닌 끊임없이 움직이는 컨베이어 벨트 라인 위에 외계 알이 흘러갈 때, 알맞은 점액 캡슐을 발사해 소각로나 부화장에 도달하기 전에 매치시키는 동적 퍼즐 게임입니다.",
+            "what_to_keep_ko": "버블 슈터의 색상 매칭 규칙과 네온 외계 공장이라는 원작 테마를 유지합니다.",
+            "what_to_change_ko": "정적 스테이지 구조를 탈피하여 움직이는 타겟을 맞추는 타이밍 중심의 아케이드 퍼즐로 변모시킵니다.",
+            "mobile_use_or_play_ko": "화면 상단 컨베이어 벨트를 따라 외계 알들이 이동할 때, 하단 발사대에서 타이밍을 맞춰 점액 캡슐을 쏴 벨트 위의 알 세 개 이상을 모아 소거합니다.",
+            "key_features_ko": [
+              "움직이는 오브젝트 타겟팅을 위한 실시간 궤적 예측",
+              "벨트 속도 변화와 장애물 등 동적 스테이지 기믹",
+              "연속 매치에 따른 공장 생산 보너스 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "단순 2D 경로 이동(Waypoint) 시스템과 충돌 판정 구현으로 개발 난이도가 낮으며, 2주 만에 핵심 루프를 검증할 수 있습니다.",
+            "strengths_limits_ko": "속도감 있는 플레이로 몰입도가 높지만, 퍼즐을 진득하게 풀기보다는 순발력 게임에 가까워져 원작의 퍼즐 감성과는 결이 다를 수 있습니다."
+          },
+          {
+            "title_ko": "점액 트랩 디펜스: 네온 하이브 가드",
+            "core_idea_ko": "버블을 쏴서 터뜨리는 대신, 네온 외계 공장 속으로 탈출하려는 미니 에일리언들의 이동 경로에 끈적한 점액 트랩을 설치해 포획하는 역발상 디펜스 퍼즐 게임입니다.",
+            "what_to_keep_ko": "점액 발사 메커니즘과 네온 외계 공장의 시각적 세계관을 활용합니다.",
+            "what_to_change_ko": "퍼즐 소거 방식에서 벗어나 맵에 점액 장벽을 구축해 적의 이동을 차단하는 타일 기반 전략 방어 규칙을 적용합니다.",
+            "mobile_use_or_play_ko": "화면 안에서 이동하는 에일리언들의 경로를 예측해 점액 포드(Pod)를 발사해 벽이나 끈적한 바닥을 만들어 이동을 지연시키고 가두어 포획합니다.",
+            "key_features_ko": [
+              "점액 발사로 지형지물 및 슬라임 벽 생성",
+              "방향 전환이 가능한 에일리언 AI 경로 탐색",
+              "단계별 트랩 조합을 통한 전략적 차단 플레이"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 A* 경로 탐색 알고리즘과 타일 충돌 처리가 필요하며, 1인 개발 시 밸런스 조정에 많은 시간이 소요될 수 있습니다.",
+            "strengths_limits_ko": "버블 슈터의 발사 손맛과 타워 디펜스의 전략성을 결합해 깊이 있는 재미를 주나, 초보 유저에게는 진입 장벽이 높아질 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "1안은 물리를 가미해 조작의 신선함을 주며, 2안은 움직이는 타겟으로 아케이드성을 강화했고, 3안은 방어 전략 퍼즐로 장르적 확장을 꾀했습니다. 1안은 물리 튜닝 비용이 들고, 2안은 퍼즐 깊이가 얕아질 수 있으며, 3안은 디펜스로 치우칠 위험이 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 슈팅 및 색상 조합 경험을 가장 자연스럽게 계승하면서도, 점성과 흐름 물리라는 확실한 신규 요소를 더해 단순 스킨 교체가 아닌 진정한 게임성 개선을 이뤄내기 때문입니다. 모바일 터치 환경에서 직관적인 조작감을 극대화할 수 있습니다.",
+        "next_questions_ko": [
+          "점액이 흘러내리는 물리 연산이 모바일 기기 성능에 미치는 영향은 어느 정도인가?",
+          "물리적 융합 과정에서 유저가 직관적으로 결과를 예측할 수 있는 시각적 가이드라인은 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-02T22:53:12+09:00",
+      "brief_quota_day": "2026-12-02",
+      "brief_usage": {
+        "promptTokenCount": 1169,
+        "candidatesTokenCount": 1902,
+        "totalTokenCount": 4868,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1169
+          }
+        ],
+        "thoughtsTokenCount": 1797,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:4995965aeade96f43a2d",
+        "product_kind": "game",
+        "selected_concept_title_ko": "점액 흐름 물리 퍼즐: 글루 랩소디",
+        "project_goal_and_audience_ko": "네온 테마의 외계 알 공장 세계관을 바탕으로, 기존의 정적인 버블 슈터 퍼즐에 점성과 중력에 따른 물리적 흐름 및 색상 융합 요소를 결합하여 모바일 캐주얼 게이머들에게 새롭고 직관적인 역동적 퍼즐 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 하단 발사 조작, 색상 일치 및 터지기 메커니즘을 핵심 경험으로 계승합니다. 차이점으로는 고정된 그리드 충돌을 제거하고, 슬라임의 점성과 흘러내림 물리 연산을 도입하여 시간에 따라 변형되는 동적 퍼즐 해법을 유도합니다.",
+        "core_user_experience_ko": "사용자는 화면 하단을 드래그하여 발사 각도와 파워를 조절하고 손을 떼어 점액 버블을 발사합니다. 버블은 벽이나 기존 점액에 부딪힌 뒤 즉시 고정되지 않고, 점성과 중력에 따라 잠시 미끄러져 내려가며 인접한 다른 색상과 섞여 하이브리드 색상을 형성하거나 조건 만족 시 연쇄 폭발을 일으킵니다.",
+        "features_ko": [
+          {
+            "feature_ko": "점성 및 중력 슬라임 흘러내림 엔진",
+            "user_action_and_behavior_ko": "터치 드래그로 조준선 확인 후 발사, 벽면 접촉 시 중력과 마찰계수에 따라 슬라임이 아래로 미끄러짐.",
+            "practical_implementation_ko": "Box2D 또는 커스텀 2D 물리 바디 결합 로직을 활용해 점성 마찰력(Viscous damping)을 구현하고 모바일 성능을 위해 연산 빈도를 최적화."
+          },
+          {
+            "feature_ko": "이색 점액 결합 및 하이브리드 색상 변화",
+            "user_action_and_behavior_ko": "서로 다른 색상의 슬라임이 흘러내리다 접촉하면 색상이 융합되어 제3의 색상으로 변환됨.",
+            "practical_implementation_ko": "슬라임 간 거리 충돌 이벤트 발생 시 RGB 색상 값 연산 및 상태 변경 로직을 트리거하여 시각적 변화 제공."
+          },
+          {
+            "feature_ko": "네온 파티클 연쇄 폭발 시스템",
+            "user_action_and_behavior_ko": "동일 색상 3개 이상 결합 시 네온 파티클 효과와 함께 주변 슬라임이 제거됨.",
+            "practical_implementation_ko": "BFS/DFS 기반 인접 노드 탐색 알고리즘을 적용하여 조건 만족 시 파티클 이펙트 스폰 및 오브젝트 풀 반환 처리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 화면",
+            "contents_and_actions_ko": "스테이지 선택 맵, 사운드 설정, 프로필. 스테이지 선택 시 게임 플레이 화면으로 전환."
+          },
+          {
+            "screen_ko": "게임 플레이 화면",
+            "contents_and_actions_ko": "상단 맵 영역(슬라임 배치 및 흘러내림), 하단 발사대 및 조준선. 일시정지 및 재시도 버튼."
+          },
+          {
+            "screen_ko": "결과 팝업 화면",
+            "contents_and_actions_ko": "클리어/실패 여부, 획득 점수 및 별점 표시. 다음 스테이지 이동 또는 재시도 선택."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 앱 개발을 위해 Unity 엔진(또는 Godot)과 C#을 채택합니다. 2D 물리 엔진의 안정성과 커스텀 셰이더(네온 글로우 효과) 구현이 용이하기 때문입니다. 상태 관리 모듈과 물리 연산 모듈을 분리하여 프레임 드랍을 방지합니다.",
+        "data_and_storage_ko": [
+          "StageData(JSON): 스테이지별 초기 슬라임 배치 위치, 목표 점수, 제한 발사 횟수",
+          "PlayerProgress(Encrypted SharedPreferences): 클리어한 스테이지 번호, 별점, 누적 점수",
+          "저장 시점: 스테이지 클리어 시 자동 로컬 저장, 앱 시작 시 데이터 로드"
+        ],
+        "mvp_scope_ko": "기본 점성 물리 법칙이 적용된 발사 및 흘러내림 로직, 3가지 기본 색상 융합, 그리고 10개의 핵심 스테이지 구성. 화려한 특수 아이템이나 에디터 기능은 제외하여 3주 내에 기본 플레이 루프를 검증할 수 있도록 함.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 셋업 및 터치 조준 UI",
+            "deliverable_and_check_ko": "화면 드래그에 따른 궤적 라인 렌더링 확인."
+          },
+          {
+            "stage_ko": "2단계: 점성 물리 및 흘러내림 로직 구현",
+            "deliverable_and_check_ko": "발사된 버블이 벽을 타고 미끄러지는 물리 거동 테스트."
+          },
+          {
+            "stage_ko": "3단계: 색상 융합 및 매칭 폭발 규칙 연동",
+            "deliverable_and_check_ko": "다른 색상 접촉 시 색 변화 및 3개 이상 일치 시 제거 루프 검증."
+          },
+          {
+            "stage_ko": "4단계: UI 연동 및 스테이지 시스템 구축",
+            "deliverable_and_check_ko": "로비에서 스테이지 진입, 클리어/실패 흐름 완성."
+          }
+        ],
+        "possible_extensions_ko": "중력을 역전시키는 반중력 아이템, 특수 폭발 점액, 유저가 직접 스테이지를 만드는 샌드박스 에디터 모드.",
+        "risks_and_open_decisions_ko": [
+          "점성 물리 연산이 모바일 기기에서 다수의 슬라임이 겹칠 때 프레임 저하를 유발할 수 있음 -> 오브젝트 풀링 및 물리 연산 빈도 최적화 검토 필요",
+          "흘러내림 물리로 인해 퍼즐의 정답 예측이 너무 어려워질 수 있음 -> 마찰력 상숫값의 지속적 플레이테스트 조정 필요"
+        ],
+        "draft_status_ko": "본 문서는 '글루 랩소디' 모바일 게임 제작을 위한 기획 및 설계 초안이며, 실제 구현, 플레이테스트 및 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-02T22:53:27+09:00",
+      "plan_quota_day": "2026-12-02",
+      "plan_usage": {
+        "promptTokenCount": 1824,
+        "candidatesTokenCount": 1678,
+        "totalTokenCount": 5955,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1824
+          }
+        ],
+        "thoughtsTokenCount": 2453,
+        "serviceTier": "standard"
+      }
     }
   }
 }

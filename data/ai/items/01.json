@@ -14949,6 +14949,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-01"
+    },
+    "google:com.landvina.alldocument.reader.pdf.converter": {
+      "app_key": "google:com.landvina.alldocument.reader.pdf.converter",
+      "name": "PDF Viewer & Document Reader",
+      "developer": "Zentechno",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.landvina.alldocument.reader.pdf.converter&hl=en&gl=US",
+      "data_date": "2026-12-02",
+      "analysed_at": "2026-12-02T22:23:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "📚Get PDF Viewer & Document Reader app and access your Word, Excel, PowerPoint, PDF, and HWP files anytime on your mobile device. Try this app now! Download this app today and simplify the way you work with documents every day. 📌 ALL MAIN FEATURES ➤ Open Word, Excel, PowerPoint, PDF, and HWP files ➤ PDF Editor: annotate, draw, highlight to PDF files ➤ Using AI for PDF: Summary, translate, OCR ➤ Convert Word documents to PDF ➤ Convert Excel spreadsheets to PDF ➤ Convert PowerPoint presentations to PDF ➤ Convert images to PDF ➤ Scan documents and save as PDF 📌SUPPORTED FORMATS ✔ PDF (.pdf) ✔ Word (.doc, .docx) ✔ Excel (.xls, .xlsx) ✔ PowerPoint (.ppt, .pptx) ✔ HWP (.hwp, .hwpx) ✅ OTHER FEATURES • Bookmark important files for quick access • Rename documents to keep files organized • Share PDF files with others in seconds • Print PDF documents directly from your phone ♦️ EDIT PDF Handle work documents more efficiently with practical PDF editing tools. Highlight important information, add comments, mark up pages and organize your files ♦️ READ ALL DOCUMENTS You're about to join a meeting and someone sends a PowerPoint file at the last minute. Or maybe your teacher shares study materials in Word format before class. Open different document types instantly and stay prepared wherever you are. ♦️CONVERT FILES TO PDF A job application, business proposal, or school assignment often looks best in PDF format. Convert your files before sending to keep everything neat, professional, and easy for others to view. ♦️SCAN DOCUMENTS TO PDF Instead of carrying paper receipts, certificates, warranty cards, or signed forms, save digital copies on your phone. A quick scan helps you keep important documents safe and available whenever they're needed. ♦️CONVERT PHOTO TO PDF Photos of notes, invoices, whiteboards, or printed pages can quickly clutter your gallery. Turn them into PDF documents to keep related information together and make sharing much more convenient. Make document management easier! Read files, convert documents, scan paperwork, and keep important information organized in one place. Download now and enjoy a smarter way to work with documents on your phone. 📮 Have questions or suggestions? We would love to hear from you. Thank you for downloading and using our app.",
+      "analysis": {
+        "app_key": "google:com.landvina.alldocument.reader.pdf.converter",
+        "summary_ko": "PDF Viewer & Document Reader는 다양한 문서 형식을 열람하고 관리하는 도구입니다. PDF 편집, 변환, 스캔 기능을 제공하여 문서 작업의 효율성을 높여줍니다. 모바일 환경에서 문서를 읽고 정리하는 데 최적화되어 있습니다.",
+        "features_ko": [
+          "Word, Excel, PowerPoint, PDF, HWP 등 다양한 문서 형식을 열람할 수 있습니다.",
+          "PDF 파일에 주석을 달거나 강조 표시를 하는 편집 기능을 제공합니다.",
+          "문서를 PDF로 변환하거나 이미지를 PDF로 변환하는 기능을 지원합니다.",
+          "카메라를 이용해 문서를 스캔하고 PDF로 저장할 수 있습니다.",
+          "중요한 파일을 북마크하거나 이름을 변경하여 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "다양한 파일 포맷을 하나의 앱에서 통합 관리하는 방식이 사용자에게 큰 편의를 제공합니다. AI를 활용한 요약 및 OCR 기능은 최근 문서 관리 앱의 트렌드를 반영하고 있습니다.",
+        "development_ko": "각 문서 형식별 파싱 라이브러리 연동이 핵심이며, PDF 렌더링 엔진의 성능이 중요합니다. OCR 및 AI 요약 기능은 외부 API 연동이 필요할 것으로 보입니다. 문서 관리 및 파일 시스템 접근 권한 처리가 개발의 주요 과제입니다.",
+        "idea_ko": "특정 목적에 특화된 문서 스캔 및 자동 분류 도구.",
+        "highlights_ko": [
+          "다양한 문서 형식을 지원하는 통합 뷰어 기능.",
+          "스캔부터 변환까지 아우르는 문서 관리 편의성."
+        ],
+        "systems_ko": [
+          "파일 시스템 접근 및 관리 시스템",
+          "문서 렌더링 및 뷰어 엔진",
+          "이미지 처리 및 OCR 연동 시스템",
+          "파일 포맷 변환 로직",
+          "사용자 설정 및 데이터 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 파일 포맷을 정확하게 렌더링하는 것은 고도의 기술력이 필요합니다. 특히 OCR과 AI 기능은 개인 개발자가 처음부터 구현하기 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "PDF 파일 열람 및 뷰어",
+            "파일 목록 관리 및 검색",
+            "기본적인 파일 공유 기능"
+          ],
+          "defer": [
+            "AI 기반 요약 및 번역",
+            "복잡한 문서 형식 변환",
+            "클라우드 동기화"
+          ],
+          "risks": [
+            "다양한 파일 포맷 호환성 문제",
+            "개인정보 보호 및 보안 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영수증 정리 도우미",
+            "concept": "영수증만 전문적으로 스캔하여 날짜와 금액을 자동으로 추출하고 정리하는 앱입니다. 가계부와 연동하여 지출을 관리합니다.",
+            "first_step": "카메라로 영수증을 찍고 이미지로 저장하는 기능 구현."
+          },
+          {
+            "title": "간편 문서 서명기",
+            "concept": "PDF 문서에 서명만 빠르게 추가하여 전송하는 특화 앱입니다. 복잡한 편집 기능을 배제하고 서명에만 집중합니다.",
+            "first_step": "PDF를 불러와 그 위에 투명한 서명 이미지를 얹는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "파일 입출력과 모바일 환경의 문서 렌더링 방식을 배우기에 적합합니다. 다만, 범용적인 문서 뷰어보다는 특정 타겟을 위한 전문 도구로 개발하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 AI 기능의 구체적인 구현 방식이나 외부 API 사용 여부는 알 수 없습니다. 보안 및 개인정보 처리 방침에 대한 구체적인 기술적 근거는 부족합니다.",
+        "name": "PDF Viewer & Document Reader",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.landvina.alldocument.reader.pdf.converter&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-02"
     }
   }
 }

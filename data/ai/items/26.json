@@ -15612,6 +15612,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-01"
+    },
+    "google:com.open.web.ai.browser": {
+      "app_key": "google:com.open.web.ai.browser",
+      "name": "Open Browser - Smart & Safe",
+      "developer": "AdPulse INC",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.open.web.ai.browser&hl=en&gl=US",
+      "data_date": "2026-12-02",
+      "analysed_at": "2026-12-02T22:21:29+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Open Browser – Fast, Private, and Smart Web Surfing Open Browser is your all-in-one solution for fast, secure, and convenient browsing on mobile. Whether you're reading the news, downloading videos, checking the weather, or managing your files, everything is built right in—no need to switch between apps. 🌐 Fast & Smooth Browsing Experience a lightweight browser that loads pages quickly and runs smoothly, even on slower networks. Enjoy faster search, efficient navigation, and less waiting time. 🔐 Private Browsing Mode Your privacy is protected with built-in Incognito Mode. Browse without saving your history, cookies, or cache. It’s perfect for private searches or secure website visits. 🎥 Watch & Download Videos Easily play videos online or download them for offline use. Open Browser supports multiple formats and includes a built-in video player so you can enjoy your favorite content anywhere, anytime. 📰 Real-Time News Feed Stay updated with the latest headlines. From trending stories to daily updates in entertainment, tech, and more—news is always at your fingertips. 📁 Simple File Management Organize, view, and access your downloads easily. Whether it’s images, documents, or videos, our built-in file manager helps keep your files in one place. 🌤️ Instant Weather Updates Get live weather information in your location. View forecasts, temperatures, and air quality quickly, without opening a separate app. Why Open Browser? √ Fast web browsing, optimized for mobile √ Private and secure with Incognito support √ Watch and download videos seamlessly √ Integrated daily news and live weather Open Browser is designed to make your internet experience easier, faster, and more private. Whether you're searching, streaming, reading, or downloading, everything is just one tap away. Download Open Browser today for a smart, smooth, and secure way to browse the web.",
+      "analysis": {
+        "app_key": "google:com.open.web.ai.browser",
+        "summary_ko": "빠르고 안전한 웹 서핑을 위한 올인원 브라우저입니다. 웹 검색, 영상 다운로드, 파일 관리, 날씨 확인 등 다양한 기능을 하나의 앱에서 제공하여 사용자 편의성을 높였습니다. 개인정보 보호를 위한 시크릿 모드를 지원하며 가벼운 성능으로 원활한 브라우징을 돕습니다.",
+        "features_ko": [
+          "페이지 로딩 속도를 최적화하여 느린 네트워크에서도 원활한 브라우징을 지원합니다.",
+          "시크릿 모드를 통해 방문 기록, 쿠키, 캐시를 저장하지 않는 개인정보 보호 기능을 제공합니다.",
+          "웹상의 영상을 다운로드하고 내장된 플레이어로 재생할 수 있습니다.",
+          "실시간 뉴스 피드를 통해 다양한 분야의 최신 소식을 확인할 수 있습니다.",
+          "파일 관리 기능을 통해 다운로드한 이미지, 문서, 영상 등을 한곳에서 관리합니다."
+        ],
+        "noteworthy_ko": "브라우저 본연의 기능에 파일 관리와 뉴스 피드 등 유틸리티를 결합하여 앱 전환 없이 모든 작업을 처리하려는 시도가 돋보입니다. 모바일 환경에서의 가벼운 성능 최적화 기술이 개발 관점에서 핵심적인 흥미 요소입니다.",
+        "development_ko": "핵심 기술로는 웹뷰(WebView) 엔진 활용과 파일 시스템 접근 권한 관리가 필요합니다. 콘텐츠 제작 부담은 적으나, 다양한 웹 표준 준수와 보안 취약점 대응이 중요합니다. 테스트 단계에서는 다양한 웹사이트에서의 렌더링 호환성과 다운로드 기능의 안정성을 검증해야 합니다.",
+        "idea_ko": "사용자가 자주 방문하는 사이트의 특정 영역만 추출하여 대시보드 형태로 보여주는 '웹 위젯' 기능이 유용합니다.",
+        "highlights_ko": [
+          "별도의 앱 없이 날씨 정보와 뉴스 확인이 가능한 통합 환경을 제공합니다.",
+          "영상 다운로드 및 파일 관리 기능을 내장하여 모바일 생산성을 높였습니다."
+        ],
+        "systems_ko": [
+          "웹뷰 기반 브라우징 엔진",
+          "파일 시스템 접근 및 관리 시스템",
+          "시크릿 모드 데이터 격리 시스템",
+          "뉴스 피드 데이터 파싱 및 렌더링",
+          "다운로드 매니저 및 미디어 플레이어"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "웹뷰를 활용한 브라우저 구현 자체는 표준 라이브러리를 통해 가능하지만, 보안과 파일 관리 등 부가 기능의 안정성을 확보하는 데는 주의가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "웹 페이지 로딩 기능",
+            "북마크 및 방문 기록 관리",
+            "기본적인 파일 다운로드"
+          ],
+          "defer": [
+            "뉴스 피드 알고리즘",
+            "고도화된 파일 관리 기능",
+            "실시간 날씨 API 연동"
+          ],
+          "risks": [
+            "웹 보안 취약점",
+            "다양한 웹사이트 호환성 문제",
+            "개인정보 보호 정책 준수"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "웹 위젯 대시보드",
+            "concept": "자주 가는 웹사이트의 특정 부분(예: 주식 시세, 특정 뉴스)만 떼어내어 브라우저 시작 화면에 위젯으로 배치하는 기능입니다.",
+            "first_step": "웹 페이지의 특정 HTML 요소를 파싱하여 화면에 표시하는 기능을 구현합니다."
+          },
+          {
+            "title": "오프라인 읽기 모드",
+            "concept": "웹 페이지의 텍스트와 이미지만 추출하여 오프라인에서도 읽을 수 있도록 저장하는 기능입니다.",
+            "first_step": "웹 페이지의 텍스트 데이터를 추출하여 로컬에 저장하고 불러오는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "웹뷰를 활용한 앱 개발의 기초를 다지기에 좋습니다. 브라우저의 기본 구조와 파일 시스템 접근 권한을 이해하는 데 도움이 되며, 유틸리티 앱 개발의 좋은 예시입니다.",
+        "source_limitations_ko": "소개문에는 보안 암호화 방식, 뉴스 피드 제공을 위한 API 연동 방식, 파일 관리의 구체적인 권한 범위가 명시되어 있지 않습니다.",
+        "name": "Open Browser - Smart & Safe",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.open.web.ai.browser&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 171,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-02"
+    },
+    "google:com.paidy.paidy": {
+      "app_key": "google:com.paidy.paidy",
+      "name": "Paidy（あと払いペイディ）- 後払いアプリ",
+      "developer": "Paidy INC",
+      "source": "google",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.paidy.paidy&hl=ja&gl=JP",
+      "data_date": "2026-12-02",
+      "analysed_at": "2026-12-02T22:24:14+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "【スマホだけで今すぐ購入、お支払いは翌月でOK】 ●クレジットカード不要、事前登録不要、年会費無料 ●Amazon、SHEIN、DMMなど70万店以上のペイディ加盟店で今すぐ使える ●1か月に何度お買い物しても、お支払いは翌月まとめて1回 ●お支払い方法がコンビニ払い・銀行振込・口座振替から自由に選べる ●ローソン、ミニストップ、ファミリーマート、セイコーマート、セブンイレブンの各種コンビニでお支払い可能 ●毎月のご請求のお支払いもアプリならコンビニで画面を見せるだけ ●「すぐ払い」機能を利用して、好きなタイミングでお支払い可能 ●「お買い物」機能で欲しいものを探して、ペイディでスムーズに購入 【本人確認でもっと便利に】 ●3・6・12回あと払いが分割手数料無料* ●予算設定機能で使い過ぎを防止 *口座振替・銀行振込のみ無料 【ペイディあと払いプランApple専用】 ●いつでも分割手数料0%** ●製品に応じて最大36回でお支払い可能 ●Apple専用の特別なご利用可能額をご用意 ご利用には「ペイディあと払いプランApple専用」へのお申し込みが必要です（通常のペイディの翌月あと払いや3・6・12回あと払いはAppleではご利用いただけません） ** 口座振替・銀行振込のみ0％ 【こんな方におすすめ】 ●キャッシュレスでお買い物したい方 ●翌月まとめて後払いにしたい方 ●クレジットカードの使い過ぎが心配な方 ●分割払いを手数料無料で利用したい方 ●後払いでも、コンビニ払い、銀行振込、口座振替など支払い方法を選びたい方 ●Apple製品を分割払いで計画的に購入したい方 【安心安全への取り組み・セキュリティ対策】 ●認証コードによる二段階認証でアカウントを保護 ●365日24時間体制で全ての取引を監視 ●本人確認による詐欺行為やなりすまし行為の防止 ●決済情報はTLS(Transport Layer Security)で暗号化 【ペイディの詳細はこちら】 https://paidy.com/ 【ペイディあと払いプランApple専用ご利用規約】 https://terms.paidy.com/hokatsu-apple/ 【ペイディプラス利用規約】 https://terms.paidy.com/hokatsu/ お問い合せ先 〒107-6212 東京都港区赤坂9-7-1 ミッドタウン・タワー12階",
+      "analysis": {
+        "app_key": "google:com.paidy.paidy",
+        "summary_ko": "Paidy는 신용카드 없이도 온라인 쇼핑을 즐기고 다음 달에 한꺼번에 결제할 수 있는 후불 결제 서비스 앱입니다. Amazon, SHEIN 등 다양한 가맹점에서 사용할 수 있으며, 편의점이나 은행을 통해 편리하게 대금을 지불할 수 있습니다. 본인 확인을 통해 분할 납부나 Apple 전용 결제 플랜 등 추가 혜택을 제공합니다.",
+        "features_ko": [
+          "신용카드나 사전 등록 없이 즉시 온라인 쇼핑이 가능합니다.",
+          "한 달 동안의 모든 쇼핑 대금을 다음 달에 한 번에 결제합니다.",
+          "편의점, 은행 송금, 계좌 이체 등 다양한 결제 수단을 지원합니다.",
+          "본인 확인을 거치면 분할 납부 수수료 무료 혜택을 받을 수 있습니다.",
+          "Apple 제품 전용 결제 플랜을 통해 분할 납부를 지원합니다.",
+          "이용 한도 설정 및 결제 내역 모니터링 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "금융 서비스 앱으로서 보안과 사용자 경험의 조화가 매우 중요합니다. 24시간 거래 모니터링과 이중 인증 등 강력한 보안 체계를 갖추고 있어 금융 앱 개발의 표준적인 사례를 보여줍니다.",
+        "development_ko": "결제 게이트웨이 연동, 실시간 거래 모니터링, 사용자 인증 시스템이 핵심입니다. 금융 데이터의 암호화와 보안 규정 준수가 필수적입니다. 개인 개발자가 구현하기에는 금융 라이선스 및 보안 인프라 구축 부담이 매우 큽니다.",
+        "idea_ko": "개인 간의 소규모 거래를 위한 '신뢰 기반 후불 관리' 아이디어가 실현 가능합니다.",
+        "highlights_ko": [
+          "신용카드 없이 후불 결제를 가능하게 하여 쇼핑의 편의성을 극대화했습니다.",
+          "본인 확인을 통해 분할 납부 등 금융 혜택을 차등 제공하는 시스템을 갖췄습니다."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 이중 인증 시스템",
+          "결제 게이트웨이 연동 시스템",
+          "거래 모니터링 및 보안 시스템",
+          "결제 내역 관리 및 알림 시스템",
+          "사용자 한도 관리 및 설정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 서비스는 높은 수준의 보안과 법적 준수가 요구됩니다. 개인 개발자가 단독으로 금융 결제 시스템을 구축하고 운영하는 것은 현실적으로 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 계정 관리",
+            "결제 내역 기록 기능"
+          ],
+          "defer": [
+            "실제 결제 게이트웨이 연동",
+            "금융 보안 인프라 구축"
+          ],
+          "risks": [
+            "금융 사고 발생 시 책임 문제",
+            "보안 취약점으로 인한 금전적 피해"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 간 정산 관리",
+            "concept": "친구들과의 공동 구매나 식사 비용을 정산하고 기록하는 앱입니다. 누가 얼마를 냈는지 관리하고 정산 요청을 보냅니다.",
+            "first_step": "비용 항목을 입력하고 정산 금액을 계산하는 기능 구현."
+          },
+          {
+            "title": "소비 습관 트래커",
+            "concept": "사용자의 소비 패턴을 분석하여 예산을 설정하고 초과 시 알림을 주는 앱입니다.",
+            "first_step": "지출 내역을 입력하고 카테고리별로 분류하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "금융 앱의 보안 아키텍처와 사용자 인증 흐름을 공부하기에 좋습니다. 하지만 실제 금융 서비스 개발은 전문 팀과 법적 검토가 필수적이므로 학습 목적으로만 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "실제 결제 처리 로직이나 보안 알고리즘의 상세 내용은 공개되지 않았습니다. 금융 라이선스 관련 정보는 알 수 없습니다.",
+        "name": "Paidy（あと払いペイディ）- 後払いアプリ",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.paidy.paidy&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 92,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-02"
     }
   }
 }

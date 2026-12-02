@@ -16523,6 +16523,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-01"
+    },
+    "itch:45d5653cf8cedb6752e7": {
+      "app_key": "itch:45d5653cf8cedb6752e7",
+      "name": "まほう盆栽 | MAGIC BONSAI [$2.99] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://minigamestudioshop.itch.io/magic-bonsai",
+      "data_date": "2026-12-02",
+      "analysed_at": "2026-12-02T22:17:18+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A cozy Japanese raising sim. Grow your grandfather's magical bonsai for 7 days. Your care changes its fate. 7 endings.",
+      "analysis": {
+        "app_key": "itch:45d5653cf8cedb6752e7",
+        "summary_ko": "마법 분재는 7일 동안 할아버지의 마법 분재를 키우는 일본풍 육성 시뮬레이션 게임입니다. 플레이어의 관리 방식에 따라 분재의 운명이 결정되며, 총 7가지의 엔딩을 확인할 수 있습니다.",
+        "features_ko": [
+          "7일간의 제한된 시간 동안 분재를 관리하는 육성 시스템.",
+          "플레이어의 선택과 관리에 따라 변화하는 분재의 성장 결과.",
+          "다양한 분기를 통해 도달할 수 있는 7가지의 멀티 엔딩."
+        ],
+        "noteworthy_ko": "짧은 플레이 타임 내에 다회차 플레이를 유도하는 구조가 인상적입니다. 관리 방식에 따른 결과 변화가 명확하여 개인 개발자가 시스템 설계의 효율성을 실험하기 좋습니다.",
+        "development_ko": "분재의 상태를 결정하는 변수 관리와 날짜별 이벤트 트리거 구현이 핵심입니다. 텍스트 기반의 서사 전달이 중요하므로 시나리오 분기 구조를 체계적으로 설계해야 합니다. 그래픽 리소스는 분재의 성장 단계별 변화만 표현하면 되므로 제작 부담이 상대적으로 적습니다.",
+        "idea_ko": "분재의 상태를 시각적으로 보여주는 것 외에, 분재가 플레이어에게 보내는 짧은 메시지나 일기를 통해 서사를 강화하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "7일이라는 짧은 호흡으로 구성된 집중력 높은 육성 경험.",
+          "플레이어의 관리에 따라 달라지는 분재의 운명과 멀티 엔딩."
+        ],
+        "systems_ko": [
+          "날짜 및 시간 경과 시스템",
+          "상태 변수 관리 시스템",
+          "이벤트 분기 및 엔딩 관리 시스템",
+          "UI 기반의 육성 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 규모가 작고 핵심 메커니즘이 명확하여 1인이 구현하기에 적합합니다. 복잡한 물리 엔진이나 네트워크 기능이 필요하지 않습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "7일간의 루프 시스템",
+            "분재 상태 변화 로직",
+            "엔딩 분기 시스템"
+          ],
+          "defer": [
+            "복잡한 애니메이션 효과",
+            "다양한 아이템 상점"
+          ],
+          "risks": [
+            "반복 플레이 시 지루함 발생",
+            "엔딩 간의 차별성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "분재의 기억",
+            "concept": "분재가 자라면서 주변의 소리를 기억하고, 7일 후 그 기억을 바탕으로 과거의 이야기를 들려주는 서사 중심의 육성 게임입니다.",
+            "first_step": "날짜별로 텍스트 로그가 저장되고 출력되는 시스템을 구현합니다."
+          },
+          {
+            "title": "계절의 분재",
+            "concept": "7일 동안 매일 다른 계절의 기후를 견뎌내야 하는 생존형 육성 게임입니다. 날씨에 맞는 관리 도구를 선택하는 전략이 필요합니다.",
+            "first_step": "날씨에 따른 분재 상태 변화 수식(공식)을 설계합니다."
+          }
+        ],
+        "recommendation_ko": "서사 중심의 짧은 게임을 기획하는 개발자에게 추천합니다. 시스템의 복잡도를 낮추고도 깊이 있는 경험을 제공하는 방법을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에 명시된 '마법'의 구체적인 효과나 관리 방식(물 주기, 비료 등)에 대한 상세 정보는 없습니다. 또한 7일 이후의 게임 루프에 대한 정보도 부족합니다.",
+        "name": "まほう盆栽 | MAGIC BONSAI [$2.99] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://minigamestudioshop.itch.io/magic-bonsai",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-02"
     }
   }
 }

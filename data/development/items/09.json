@@ -30564,6 +30564,189 @@
         "thoughtsTokenCount": 2829,
         "serviceTier": "standard"
       }
+    },
+    "apple:6822979677": {
+      "app_key": "apple:6822979677",
+      "name": "Sakana AIアプリ - 毎日使えるAIチャット",
+      "developer": "Sakana AI",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/sakana-ai%E3%82%A2%E3%83%97%E3%83%AA-%E6%AF%8E%E6%97%A5%E4%BD%BF%E3%81%88%E3%82%8Bai%E3%83%81%E3%83%A3%E3%83%83%E3%83%88/id6822979677?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6822979677",
+        "product_kind": "app",
+        "original_experience_ko": "원본 앱은 일본어 문맥과 지역적 특성에 최적화된 모델 선택 및 대화형 톤 조절 기능을 제공하며, 문서·코드·파일 분석과 웹 검색을 결합한 일상적 생산성 AI 챗봇 경험을 제공합니다. 스토어 소개문에서는 다양한 파일 형식 처리와 코드 실행 기능이 확인되나, 내부 구동 아키텍처나 보안 정책은 명시되지 않았습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 사카나 AI의 공식 앱으로, 웹 검색, 문서 작성, 파일/이미지 분석, 코드 실행 및 생성, 자료(HTML, PDF, PPT) 생성 기능을 제공합니다.",
+          "스토어 사실: 모델(Namazu, Fugu Max) 및 화법(표준, 정중, 오사카 사투리) 선택, 메모 및 대화 이력 관리 기능이 포함되어 있습니다.",
+          "한계점: 구체적인 LLM 모델의 파라미터 규모, 서버 인프라 비용 구조, 엔터프라이즈 급 데이터 보안 및 암호화 방식은 스토어 정보만으로 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "사용자의 목적과 취향에 맞는 다양한 AI 모델 및 톤(사투리 포함) 선택 기능",
+          "텍스트 중심 대화를 넘어선 PDF, Excel, 이미지 등 파일 첨부 및 코드 실행 환경 통합",
+          "장기 기억(Memory)과 상세 이력 관리(핀, 검색, 편집)를 통한 일관된 사용자 경험"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로컬 크리에이터 톤앤매너 워크벤치",
+            "core_idea_ko": "지역 소상공인과 마케터가 특정 지역 문화와 사투리 뉘앙스를 반영한 마케팅 문구와 SNS 콘텐츠를 손쉽게 제작하고 즉시 배포용 이미지나 카탈로그로 변환하는 앱.",
+            "what_to_keep_ko": "원본의 다채로운 말투 및 지역 문맥 모델 선택 기능과 문서·이미지 생성 기능을 계승하여 친근하고 타겟팅된 콘텐츠 생산 지원.",
+            "what_to_change_ko": "범용 챗봇 형태에서 벗어나, 특정 지역 마케팅 템플릿, 원클릭 카드뉴스 생성, 지역 특화 해시태그 추천 등 목적 지향형 워크플로로 전면 개편.",
+            "mobile_use_or_play_ko": "사용자가 홍보할 메뉴 사진과 기본 정보를 입력하면, 오사카 사투리 혹은 친근한 지역 톤으로 소셜 미디어 초안을 작성하고, 앱 내에서 즉시 이미지 카드 형태로 렌더링하여 피드백 및 수정.",
+            "key_features_ko": [
+              "지역별/톤별 맞춤 문구 생성 템플릿",
+              "사진 및 문서 기반 원클릭 카드뉴스 렌더링",
+              "자주 쓰는 매장 정보 장기 기억(Memory) 연동"
+            ],
+            "solo_mvp_and_effort_ko": "클라이언트 UI는 Flutter/React Native로 구현하고, 백엔드는 경량화된 LLM API 호출과 이미지 템플릿 합성 라이브러리를 연동하여 1인 개발로 6주 내 MVP 구축 가능.",
+            "strengths_limits_ko": "장점은 명확한 타겟층(로컬 소상공인)의 니즈 충족이나, 지역별 방언 데이터의 정확성 확보와 플랫폼 확장성에 대한 검증이 필요함."
+          },
+          {
+            "title_ko": "미팅투액션(Meeting-to-Action) AI 어시스턴트",
+            "core_idea_ko": "음성 녹음 파일이나 회의록 문서를 업로드하면, 원본의 다중 모델 오케스트레이션 개념을 활용해 핵심 요약을 추출하고 실행 과제(Action Item)와 일정 표를 자동 생성하는 업무 생산성 앱.",
+            "what_to_keep_ko": "PDF, Word, Excel 등 다양한 파일 형식을 입력받아 분석하고 요약하는 원본의 핵심 파일 처리 능력 계승.",
+            "what_to_change_ko": "일반적 대화형 인터페이스를 탈피하고, 회의 전용 음성/텍스트 인풋 파이프라인과 캘린더/칸반 보드 형태의 결과물 구조화 기능으로 특화.",
+            "mobile_use_or_play_ko": "회의 음성 파일 업로드 또는 텍스트 붙여넣기 -> AI가 참여자별 발언 요약 및 액션 아이템 추출 -> 사용자가 모바일 화면에서 태스크 담당자와 마감일을 수정하여 공유.",
+            "key_features_ko": [
+              "음성/문서 기반 회의 자동 요약 엔진",
+              "액션 아이템 및 담당자 자동 매칭",
+              "캘린더 및 칸반 보드 형식의 결과물 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "STT API와 텍스트 요약 LLM을 결합하고 로컬 DB(SQLite)로 태스크를 관리하는 구조로, 1인 개발 시 API 연동 비용 관리와 비동기 처리가 주요 구현 포인트임.",
+            "strengths_limits_ko": "장점은 직장인들의 실무 효율을 직접적으로 높여주나, 음성 인식 정확도와 긴 회의록 처리 시의 토큰 비용 문제가 약점 및 과제임."
+          },
+          {
+            "title_ko": "인터랙티브 연구 노트 & 코드 샌드박스",
+            "core_idea_ko": "학생과 연구원이 논문이나 연구 데이터(PDF, CSV)를 업로드하면, AI가 핵심 내용을 요약하고 관련 코드 및 데이터 시각화 그래프를 모바일 환경에서 즉시 실행·테스트할 수 있게 돕는 학습 보조 앱.",
+            "what_to_keep_ko": "원본의 강력한 파일 분석, 코드 작성 및 실행, 그래프 생성 기능을 그대로 계승하여 학술 및 데이터 분석 지원.",
+            "what_to_change_ko": "단순 채팅창 내 코드 출력에서 벗어나, 모바일 화면 최적화된 마크다운 노트 뷰어와 모바일 웹뷰 기반의 인터랙티브 코드/그래프 실행 샌드박스를 결합.",
+            "mobile_use_or_play_ko": "연구 논문 PDF 업로드 -> AI가 핵심 공식 및 데이터 요약 -> 사용자가 탭하여 인터랙티브 그래프를 확인하고 수치 변수를 슬라이더로 조작하며 실시간 결과 관찰.",
+            "key_features_ko": [
+              "논문/데이터 PDF 스마트 요약 및 Q&A",
+              "모바일 웹뷰 기반 인터랙티브 코드 실행 샌드박스",
+              "학습 노트 북마크 및 버전별 비교 관리"
+            ],
+            "solo_mvp_and_effort_ko": "파이썬 코드 실행을 위한 안전한 원격 샌드박스 서버 구축 또는 제한된 Pyodide 환경을 모바일에 적용하는 것이 핵심 난제로, 1인 개발 시 백엔드 보안 설계에 주의 필요.",
+            "strengths_limits_ko": "장점은 학습 및 연구 분야에서 높은 몰입감과 실용성을 제공하나, 모바일 환경에서 복잡한 코드 실행 및 그래프 조작의 UX 한계를 극복해야 함."
+          }
+        ],
+        "concept_comparison_ko": "1번 아이디어는 로컬 소상공인의 마케팅 자동화에 집중하여 직관적인 UI와 템플릿 중심의 접근이 강점이나 지역 확장이 제한적입니다. 2번 아이디어는 직장인의 회의 관리 효율을 높여 범용성이 높으나 STT 및 비동기 처리 부담이 큽니다. 3번 아이디어는 학생 및 연구원을 타겟으로 파일 분석과 코드/그래프 실행 기능을 고도화하여 학습 몰입도가 높지만 모바일 코드 실행 샌드박스 구현 난이도가 존재합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "3번 '인터랙티브 연구 노트 & 코드 샌드박스'는 원본이 가진 강력한 파일 분석과 코드 실행·그래프 생성의 장점을 가장 입체적으로 발전시킨 형태입니다. 단순 챗봇의 한계를 넘어 모바일에서도 교육 및 연구 생산성을 극대화할 수 있으며, 개발 관점에서 샌드박스 환경 구축이라는 도전 과제를 통해 기술적 역량을 확장할 수 있는 매력적인 기획입니다.",
+        "next_questions_ko": [
+          "모바일 환경에서 파이썬 코드 및 데이터 시각화 샌드박스를 안전하고 가볍게 구동하기 위한 최적의 아키텍처는 무엇인가?",
+          "연구 논문이나 대용량 PDF를 모바일에서 업로드하고 파싱할 때 UX 저하를 막기 위한 비동기 알림 방식은 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-02T23:08:25+09:00",
+      "brief_quota_day": "2026-12-02",
+      "brief_usage": {
+        "promptTokenCount": 1725,
+        "candidatesTokenCount": 2106,
+        "totalTokenCount": 7554,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1725
+          }
+        ],
+        "thoughtsTokenCount": 3723,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6822979677",
+        "product_kind": "app",
+        "selected_concept_title_ko": "인터랙티브 연구 노트 & 코드 샌드박스",
+        "project_goal_and_audience_ko": "이 앱은 대학생, 대학원생, 연구원 및 데이터 분석가를 위한 모바일 학습 및 연구 보조 도구입니다. 논문이나 대용량 데이터 파일을 모바일 환경에서 손쉽게 업로드하고, AI가 핵심 내용을 구조화된 마크다운 노트로 요약해 주며, 그 안에서 파이썬 코드와 데이터 시각화 그래프를 변수 조작과 함께 즉시 실행·테스트할 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본의 강력한 파일 분석 기능(PDF, Excel, 이미지 등)과 코드 작성 및 실행, 데이터 시각화의 장점을 계승하면서, 단순한 채팅창 형태의 답변 출력을 넘어 모바일 화면에 최적화된 마크다운 노트 뷰어와 인터랙티브 변수 슬라이더가 결합된 샌드박스 환경을 제공하여 학술 및 데이터 분석 생산성을 극대화합니다.",
+        "core_user_experience_ko": "사용자가 연구 논문 PDF나 데이터 CSV 파일을 업로드하면 시스템은 AI를 통해 핵심 요약과 주요 파라미터가 포함된 코드를 생성합니다. 사용자는 노트 내에 생성된 변수 슬라이더를 터치하여 값을 변경하고 '실행' 버튼을 누르면, 모바일 웹뷰 기반 샌드박스에서 즉시 코드가 재실행되어 변경된 그래프와 수치 결과를 시각적으로 확인할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "논문 및 데이터 스마트 요약 노트",
+            "user_action_and_behavior_ko": "사용자가 PDF 또는 CSV 파일을 업로드하면, 시스템이 백엔드 LLM을 통해 핵심 수식, 결론, 데이터 특성을 파악하여 구조화된 마크다운 노트를 생성하고 화면에 렌더링합니다.",
+            "practical_implementation_ko": "Flutter 프론트엔드에서 multipart/form-data로 파일을 서버에 전송하고, FastAPI 기반 백엔드에서 LLM API와 연동하여 구조화된 마크다운 응답을 받아오도록 구현합니다."
+          },
+          {
+            "feature_ko": "인터랙티브 변수 슬라이더 및 코드 샌드박스",
+            "user_action_and_behavior_ko": "생성된 코드 블록 내의 특정 파라미터 주석을 감지해 UI 슬라이더로 변환하고, 사용자가 값을 조작한 뒤 실행하면 업데이트된 그래프와 결과를 웹뷰로 출력합니다.",
+            "practical_implementation_ko": "코드 블록 내 파싱 규칙을 적용하여 동적 UI를 렌더링하고, Python 코드는 안전한 격리 환경(Docker 컨테이너 또는 경량 Pyodide 샌드박스)에서 실행하여 결과 이미지를 반환합니다."
+          },
+          {
+            "feature_ko": "연구 노트 북마크 및 버전 관리",
+            "user_action_and_behavior_ko": "사용자는 중요한 노트를 핀(Pin) 고정하거나 검색할 수 있으며, 코드 파라미터 변경에 따른 다양한 분석 버전을 비교하고 이력을 관리할 수 있습니다.",
+            "practical_implementation_ko": "로컬 SQLite 데이터베이스를 활용하여 오프라인 상태에서도 노트와 실행 이력을 빠르게 조회할 수 있도록 하고, 키워드 인덱싱을 통해 전문 검색 기능을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "파일 관리 및 홈 대시보드",
+            "contents_and_actions_ko": "업로드된 연구 노트 목록 표시, 검색 바, 새 파일 업로드를 위한 플로팅 버튼 제공, 개별 노트 탭 시 상세 뷰로 이동."
+          },
+          {
+            "screen_ko": "인터랙티브 연구 노트 뷰어",
+            "contents_and_actions_ko": "AI가 생성한 마크다운 요약문 렌더링, 접기/펼치기가 가능한 코드 블록, 파라미터 조작용 슬라이더 UI 및 '샌드박스 실행' 버튼."
+          },
+          {
+            "screen_ko": "코드 실행 및 그래프 샌드박스",
+            "contents_and_actions_ko": "웹뷰를 통해 실행된 Matplotlib/Plotly 시각화 결과물 및 콘솔 로그 표시, 파라미터 재조정 후 즉시 재실행 버튼 제공."
+          },
+          {
+            "screen_ko": "히스토리 및 북마크 관리",
+            "contents_and_actions_ko": "핀 고정된 노트 목록, 이름 변경 및 삭제 기능, 태그 기반 필터링 및 검색 결과 확인."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발에 유리하고 풍부한 UI 컴포넌트와 원활한 차트 렌더링을 지원하는 Flutter를 채택합니다. 백엔드는 Python 기반 데이터 분석 라이브러리와의 연동이 용이한 FastAPI를 사용하며, LLM API 오케스트레이션과 코드 실행 샌드박스 관리 서버를 구축합니다. 대안으로는 클라이언트 사이드 WebAssembly(Pyodide)를 검토할 수 있으나 모바일 메모리 한계를 고려하여 서버 격리 실행 방식을 주력으로 삼습니다.",
+        "data_and_storage_ko": [
+          "NoteObject (id, title, file_url, markdown_content, parameters_json, created_at, is_pinned): 로컬 SQLite 및 원격 클라우드 저장소에 동기화되어 오프라인 열람 지원.",
+          "ExecutionLog (id, note_id, input_params_json, output_chart_url, execution_time, status): 코드 실행 이력 및 시각화 결과 임시 저장.",
+          "FileStorage: 사용자가 업로드한 원본 PDF 및 CSV 파일은 앱 캐시 디렉터리 및 클라우드 객체 스토리지에 안전하게 관리."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP 버전은 PDF 파일 업로드, AI 마크다운 요약 생성, 정적 코드 블록 및 서버 기반 단일 Python 코드 실행 결과(이미지) 반환 기능까지만 포함합니다. 다중 변수 동적 슬라이더와 실시간 협업 기능은 복잡도를 낮추기 위해 초기 범위에서 제외하며, 핵심 가치인 '모바일 환경에서의 논문 요약 및 코드 실행' 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: UI 와이어프레임 및 파일 업로드",
+            "deliverable_and_check_ko": "Flutter 기반 기본 레이아웃 구성 및 로컬 PDF/CSV 파일 선택기 연동. 목업 데이터를 이용해 노트 뷰어 화면 렌더링 확인."
+          },
+          {
+            "stage_ko": "2단계: LLM API 연동 및 마크다운 파싱",
+            "deliverable_and_check_ko": "백엔드 서버와 연동하여 업로드된 파일 내용을 바탕으로 구조화된 요약 마크다운을 받아와 모바일 화면에 올바르게 표시되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 코드 샌드박스 파이프라인 구축",
+            "deliverable_and_check_ko": "FastAPI 기반 코드 실행 서버 구축 및 웹뷰를 통한 그래프 출력 연동. 요청과 응답 지연 시간 및 오류 처리 확인."
+          },
+          {
+            "stage_ko": "4단계: 로컬 DB 및 히스토리 기능 통합",
+            "deliverable_and_check_ko": "SQLite를 이용한 노트 저장, 북마크 핀 고정, 검색 기능 구현 및 앱 재실행 시 데이터 유지 여부 확인."
+          }
+        ],
+        "possible_extensions_ko": "음성 인식을 통한 논문 질의응답 및 음성 노트 테이킹 기능 추가, 노트를 Jupyter Notebook(.ipynb) 또는 PDF 포맷으로 내보내기, 연구원 간 주석 공유 및 공동 스터디 그룹 기능.",
+        "risks_and_open_decisions_ko": [
+          "임의의 파이썬 코드를 서버에서 실행할 때 발생할 수 있는 보안 및 자원 고갈 위험에 대한 엄격한 샌드박스 컨테이너 격리 및 리소스 제한 정책 필요.",
+          "대용량 PDF 파일 처리 및 빈번한 코드 재실행 시 발생하는 네트워크 지연과 API 비용 관리 방안에 대한 지속적인 모니터링 필요.",
+          "모바일 웹뷰 환경에서 복잡한 인터랙티브 차트(Plotly 등)의 터치 조작 반응성 최적화 여부 확인."
+        ],
+        "draft_status_ko": "본 문서는 원본 앱 분석을 바탕으로 기획된 모바일 앱 개발 설계 초안이며, 실제 코드 구현, 샌드박스 보안 테스트, 사용자 성능 측정은 아직 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-02T23:08:42+09:00",
+      "plan_quota_day": "2026-12-02",
+      "plan_usage": {
+        "promptTokenCount": 2378,
+        "candidatesTokenCount": 2098,
+        "totalTokenCount": 6931,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2378
+          }
+        ],
+        "thoughtsTokenCount": 2455,
+        "serviceTier": "standard"
+      }
     }
   }
 }
