@@ -15409,6 +15409,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "itch:a4b5123b855a495ec393": {
+      "app_key": "itch:a4b5123b855a495ec393",
+      "name": "Zebulon Pong: Nick vs. George [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://forzebulonbyzebulon.itch.io/zebulon-pong-nick-vs-george",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:26:35+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Zebulon's First Pong Online Game featuring Nick Driver & George Roa",
+      "analysis": {
+        "app_key": "itch:a4b5123b855a495ec393",
+        "summary_ko": "Zebulon Pong은 Nick Driver와 George Roa를 테마로 한 온라인 퐁 게임입니다. 고전적인 탁구 게임 방식을 온라인 환경에서 구현하여 두 캐릭터 간의 대결을 즐길 수 있습니다. 간단한 조작과 경쟁적인 게임 플레이를 제공합니다.",
+        "features_ko": [
+          "온라인 멀티플레이어 환경에서 퐁 게임을 진행합니다.",
+          "Nick Driver와 George Roa 캐릭터를 선택하거나 대결할 수 있습니다."
+        ],
+        "noteworthy_ko": "특정 인물을 테마로 한 팬 게임 형태의 온라인 퐁 구현이라는 점이 흥미롭습니다. 온라인 동기화 처리가 핵심적인 개발 요소로 추정됩니다.",
+        "development_ko": "핵심 기술은 실시간 네트워크 통신을 위한 소켓 프로그래밍입니다. 콘텐츠 제작 부담은 낮으나, 온라인 지연 시간(Latency) 최적화와 서버 안정성 확보가 주요 과제입니다.",
+        "idea_ko": "특정 인물이나 테마를 활용한 미니 게임 대결 모드를 구현하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "온라인 대전이 가능한 퐁 게임입니다.",
+          "특정 인물을 테마로 한 캐릭터 구성이 특징입니다."
+        ],
+        "systems_ko": [
+          "실시간 네트워크 동기화 시스템",
+          "퐁 게임 물리 엔진",
+          "캐릭터 선택 및 매칭 UI",
+          "게임 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "단순한 퐁 게임 자체는 구현이 쉽지만, 온라인 멀티플레이어 환경을 구축하고 동기화 문제를 해결하는 과정에서 난이도가 상승합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 퐁 물리 로직",
+            "온라인 매칭 시스템",
+            "캐릭터 스프라이트 출력"
+          ],
+          "defer": [
+            "복잡한 캐릭터 애니메이션",
+            "랭킹 시스템"
+          ],
+          "risks": [
+            "네트워크 지연으로 인한 조작감 저하",
+            "서버 비용 및 관리 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "테마 퐁 챌린지",
+            "concept": "다양한 테마의 캐릭터가 등장하는 퐁 게임입니다. 캐릭터마다 다른 패들 크기나 이동 속도 보너스를 가집니다.",
+            "first_step": "기본 퐁 게임에 캐릭터별 능력치 변수를 추가하여 프로토타입을 만듭니다."
+          },
+          {
+            "title": "로컬 2인용 퐁",
+            "concept": "네트워크 없이 같은 기기에서 키보드를 나눠 쓰는 2인용 퐁 게임입니다.",
+            "first_step": "두 개의 패들 입력 처리를 분리하여 로컬 대전 환경을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "네트워크 프로그래밍의 기초를 익히고 싶은 개발자에게 추천합니다. 다만, 온라인 서버 운영에 대한 이해가 선행되어야 합니다.",
+        "source_limitations_ko": "온라인 매칭 방식(P2P 또는 서버 기반), 구체적인 물리 엔진 사용 여부, 캐릭터별 고유 능력 존재 여부 등은 설명문에서 확인되지 않습니다.",
+        "name": "Zebulon Pong: Nick vs. George [Free]",
+        "source": "itch",
+        "detail_url": "https://forzebulonbyzebulon.itch.io/zebulon-pong-nick-vs-george",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 320,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
     }
   }
 }

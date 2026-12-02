@@ -16011,6 +16011,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "itch:7efb45973a1427b9ab2a": {
+      "app_key": "itch:7efb45973a1427b9ab2a",
+      "name": "Don't Wake the Teacher [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://zibblo.itch.io/dont-wake-the-teacher",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:26:35+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Hold to sneak, let go to freeze. Steal the snacks before the teacher turns around!",
+      "analysis": {
+        "app_key": "itch:7efb45973a1427b9ab2a",
+        "summary_ko": "Don't Wake the Teacher는 선생님 몰래 간식을 훔치는 잠입 액션 게임입니다. 선생님이 뒤를 돌아볼 때 움직임을 멈춰야 하는 규칙을 가지고 있습니다. 긴장감 넘치는 타이밍 조절이 핵심적인 게임 경험입니다.",
+        "features_ko": [
+          "선생님이 뒤를 돌아볼 때 움직임을 멈추는 잠입 규칙이 있습니다.",
+          "간식을 훔치는 목표를 수행합니다.",
+          "버튼을 누르고 떼는 조작을 통해 캐릭터의 상태를 제어합니다."
+        ],
+        "noteworthy_ko": "무궁화 꽃이 피었습니다와 같은 전통적인 놀이 방식을 잠입 게임에 접목한 점이 흥미롭습니다. 단순한 조작으로 높은 긴장감을 유도하는 레벨 디자인이 핵심입니다.",
+        "development_ko": "핵심 기술은 상태 머신(FSM)을 이용한 캐릭터 행동 제어입니다. 콘텐츠 제작 부담은 낮으나, 선생님의 행동 패턴과 난이도 곡선을 설계하는 밸런스 작업이 중요합니다.",
+        "idea_ko": "다양한 환경에서 선생님의 시야를 피하는 잠입 퍼즐 게임으로 확장하는 것이 적합합니다.",
+        "highlights_ko": [
+          "잠입과 타이밍 조작의 결합입니다.",
+          "간식을 훔친다는 명확한 목표가 있습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 상태 머신",
+          "선생님 시야 감지 시스템",
+          "입력 기반 행동 제어",
+          "레벨 디자인 및 난이도 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하고 물리 엔진이나 복잡한 네트워크가 필요 없어 1인 개발로 구현하기에 매우 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 정지 로직",
+            "선생님 시야 감지 로직",
+            "간식 획득 판정"
+          ],
+          "defer": [
+            "다양한 스테이지",
+            "복잡한 애니메이션"
+          ],
+          "risks": [
+            "조작감의 불친절함",
+            "단조로운 게임 플레이"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "도서관 잠입",
+            "concept": "사서 선생님 몰래 책을 옮기는 잠입 게임입니다. 소음 수치 개념을 추가하여 더 정교한 조작을 요구합니다.",
+            "first_step": "이동 시 소음이 발생하는 로직을 추가합니다."
+          },
+          {
+            "title": "야간 경비원 피하기",
+            "concept": "경비원의 손전등 불빛을 피해 이동하는 잠입 게임입니다.",
+            "first_step": "손전등의 시야각(FOV)을 구현하고 닿으면 게임 오버되는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "게임의 핵심 메커니즘을 정교하게 다듬는 연습을 하고 싶은 개발자에게 추천합니다. 단순한 규칙으로 재미를 만드는 법을 배우기 좋습니다.",
+        "source_limitations_ko": "선생님의 행동 패턴, 스테이지 구성, 간식 획득 후의 변화 등은 설명문에서 확인되지 않습니다.",
+        "name": "Don't Wake the Teacher [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://zibblo.itch.io/dont-wake-the-teacher",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 302,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
+    },
+    "apple:6836804503": {
+      "app_key": "apple:6836804503",
+      "name": "Pilot PTSD Alarm",
+      "developer": "Dong Chul Lee",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/pilot-ptsd-alarm/id6836804503",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:27:13+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "기장님, 기상하실 시간입니다. Pilot PTSD Alarm은 조종사를 위한 특별한 기상 알람 앱입니다. 훈련 내내 우리를 긴장시켰던 조종석 경고음 스타일 사운드가 이제 아침잠을 확실하게 깨워 드립니다. ■ 무시무시한 경고음 알람 Stall Stall, Terrain Terrain, Pull Up, Bank Angle, Sink Rate, Wind Shear, Stick Shaker, Overspeed, Fire Alarm, Brace Brace 등 12가지 사운드. 미리 듣기로 확인한 뒤 고르세요. ■ 요일별 알람 & 다시 알림 요일마다 반복할 알람을 자유롭게 설정하세요. \"뉴욕 비행\", \"브리핑 30분 전!\"처럼 알람마다 이름을 붙이고, 다시 알림 간격(1~15분)도 정할 수 있습니다. ■ 잠금 화면에서도 확실하게 iOS AlarmKit 기반으로 무음 모드나 집중 모드에서도 시스템 알람처럼 울리고, 잠금 화면에서 바로 끄거나 다시 알림을 누를 수 있습니다. ■ 일어나자마자 공항 날씨 메인 화면에서 METAR(현재 날씨)를 바로 보여 줍니다. 바람·시정·QNH와 VFR / MVFR / IFR / LIFR 등급을 한눈에 확인하세요. ■ TAF 예보까지 앞으로의 TAF 예보를 등급 색 막대와 한 줄 요약으로 보여 줍니다. 가장 나쁜 구간이 언제인지 바로 알 수 있습니다. ■ 전 세계 공항 지원 GPS로 가장 가까운 공항을 자동으로 찾거나, 공항 이름·도시·ICAO·IATA 코드로 직접 검색해 고정할 수 있습니다. 최근 검색한 공항은 버튼 하나로 다시 선택하세요. ■ 현지 시간 기준 해외 체류 중에도 기기의 현재 시간대를 기준으로 알람이 울립니다. [안내] • 날씨 정보는 NOAA Aviation Weather Center(aviationweather.gov) 자료이며 참고용입니다. 실제 운항 판단에는 반드시 공식 기상 브리핑을 이용하세요. • 앱 이름의 \"PTSD\"는 조종사들 사이의 유머 표현이며, 이 앱은 의료·건강 관련 앱이 아닙니다. • iOS 26 이상에서 사용할 수 있습니다.",
+      "analysis": {
+        "app_key": "apple:6836804503",
+        "summary_ko": "조종사들을 위한 항공기 경고음 스타일의 알람 앱입니다. 실제 항공기에서 사용하는 12가지 경고음을 알람으로 제공하여 확실한 기상을 돕습니다. 공항 날씨 정보인 METAR와 TAF 예보를 메인 화면에서 확인할 수 있습니다.",
+        "features_ko": [
+          "Stall, Fire Alarm 등 12가지 항공기 경고음을 알람으로 설정할 수 있습니다.",
+          "요일별 알람 설정 및 알람별 이름 지정이 가능합니다.",
+          "iOS AlarmKit을 사용하여 무음 모드에서도 알람이 울립니다.",
+          "GPS를 통해 가까운 공항의 METAR 날씨 정보를 실시간으로 보여줍니다.",
+          "TAF 예보를 색상 막대와 요약 정보로 시각화하여 제공합니다."
+        ],
+        "noteworthy_ko": "특정 직업군의 유머와 전문성을 결합한 니치 마켓 앱입니다. 시스템 알람 기능을 활용하여 무음 모드에서도 작동하도록 구현한 점이 기술적으로 흥미로우며, 외부 기상 API를 연동하여 실용성을 높였습니다.",
+        "development_ko": "iOS의 로컬 알람 스케줄링과 백그라운드 작업 처리가 핵심입니다. NOAA 기상 데이터 API 연동 및 파싱 로직이 필요하며, 공항 코드 검색을 위한 데이터베이스 관리가 중요합니다. UI는 항공기 계기판 스타일을 차용하여 몰입감을 높이는 것이 좋습니다.",
+        "idea_ko": "비행 경로를 입력하면 해당 경로의 기상 변화를 실시간으로 알림으로 알려주는 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "항공기 경고음이라는 독특한 테마를 활용한 알람 앱입니다.",
+          "METAR/TAF 등 전문적인 항공 기상 정보를 직관적으로 시각화했습니다."
+        ],
+        "systems_ko": [
+          "로컬 알람 스케줄링 시스템",
+          "기상 데이터 API 연동 및 파싱",
+          "공항 데이터베이스 및 검색",
+          "위치 기반 공항 자동 탐색"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "iOS의 알람 시스템과 외부 API 연동은 표준적인 기술을 사용합니다. 다만, 항공 데이터의 정확한 파싱과 사용자 경험을 고려한 UI 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "알람 설정 및 경고음 재생 기능",
+            "기본적인 METAR 정보 표시",
+            "공항 검색 기능"
+          ],
+          "defer": [
+            "TAF 예보 시각화",
+            "전 세계 공항 데이터베이스 최적화",
+            "다양한 다시 알림 설정"
+          ],
+          "risks": [
+            "기상 API의 데이터 변경 및 서비스 중단",
+            "iOS 시스템 정책에 따른 알람 동작 제한"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "비행 로그 기록기",
+            "concept": "알람과 연동하여 비행 시작과 종료 시간을 기록하고, 해당 시간의 기상 상태를 자동으로 저장하는 기능입니다.",
+            "first_step": "시간 기록 기능과 기상 데이터 저장 로직을 구현합니다."
+          },
+          {
+            "title": "항공 용어 퀴즈",
+            "concept": "알람을 끄기 위해 간단한 항공 용어 퀴즈를 풀어야 하는 기능입니다. 조종사의 지식 유지에 도움을 줍니다.",
+            "first_step": "퀴즈 데이터베이스와 알람 해제 로직을 연결합니다."
+          }
+        ],
+        "recommendation_ko": "특정 타겟을 위한 유틸리티 앱 개발을 배우기에 좋습니다. API 연동과 시스템 기능을 활용한 사용자 경험 개선 사례로 추천합니다.",
+        "source_limitations_ko": "기상 데이터의 실시간 갱신 주기나 오프라인 상태에서의 데이터 처리 방식은 명시되지 않았습니다. 의료/건강 앱이 아님을 명시했으나 실제 사용 시 주의가 필요합니다.",
+        "name": "Pilot PTSD Alarm",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/pilot-ptsd-alarm/id6836804503",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 210,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 10,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
     }
   }
 }

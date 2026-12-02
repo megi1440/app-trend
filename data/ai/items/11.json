@@ -16056,6 +16056,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "itch:9b73b58bfa1c1650b386": {
+      "app_key": "itch:9b73b58bfa1c1650b386",
+      "name": "Stack Tower [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://dimasadicahya.itch.io/stack-tower",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:26:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Time the drop, stack a tower to the sky — perfect drops build combos!",
+      "analysis": {
+        "app_key": "itch:9b73b58bfa1c1650b386",
+        "summary_ko": "하늘 높이 타워를 쌓아 올리는 액션 게임입니다. 정확한 타이밍에 블록을 떨어뜨려 콤보를 쌓는 것이 목표입니다.",
+        "features_ko": [
+          "블록을 떨어뜨리는 타이밍 기반 게임플레이를 제공합니다.",
+          "타워를 높게 쌓는 것을 목표로 합니다.",
+          "완벽한 타이밍에 블록을 쌓아 콤보를 달성합니다."
+        ],
+        "noteworthy_ko": "타이밍 기반의 단순한 조작이 중독성을 유발합니다. 블록이 쌓일 때의 물리적 흔들림이나 콤보 연출이 게임의 재미를 결정짓는 핵심 요소로 추정됩니다.",
+        "development_ko": "핵심 기술은 타이밍 판정과 물리 엔진입니다. 콘텐츠 제작 부담은 낮으나, 콤보 시스템의 밸런스와 블록이 쌓일 때의 시각적 피드백 구현이 중요합니다. 테스트는 다양한 속도에서의 판정 정확도를 검증해야 합니다.",
+        "idea_ko": "블록의 모양을 다양화하여 쌓기 난이도를 조절하는 방식이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "직관적인 타이밍 기반 액션.",
+          "콤보 시스템을 통한 점수 경쟁 유도."
+        ],
+        "systems_ko": [
+          "입력 판정 시스템",
+          "물리 엔진",
+          "점수 및 콤보 관리",
+          "UI 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하고 물리 엔진을 활용하면 구현이 용이하여 1인 개발자가 시도하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 생성 및 이동 로직",
+            "타이밍 판정 시스템",
+            "타워 쌓기 물리 처리"
+          ],
+          "defer": [
+            "다양한 블록 스킨",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성으로 인한 블록 튕김 현상"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "흔들리는 타워",
+            "concept": "타워가 높이 쌓일수록 무게 중심이 흔들립니다. 플레이어는 블록을 쌓는 것뿐만 아니라 타워의 균형도 유지해야 합니다.",
+            "first_step": "타워의 무게 중심 계산 및 회전 물리 적용."
+          },
+          {
+            "title": "블록 변형 모드",
+            "concept": "블록마다 모양과 무게가 다릅니다. 무거운 블록은 타워를 안정시키지만 쌓기 어렵고, 가벼운 블록은 쌓기 쉽지만 흔들리기 쉽습니다.",
+            "first_step": "블록별 물리 속성 데이터 정의."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 개발을 배우기에 좋습니다. 단순한 규칙에서 파생되는 재미를 구현하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "블록의 물리적 속성, 콤보의 구체적인 판정 기준, 게임의 실패 조건에 대한 상세 정보가 없습니다.",
+        "name": "Stack Tower [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://dimasadicahya.itch.io/stack-tower",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 338,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 14,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
+    },
+    "apple:6830844004": {
+      "app_key": "apple:6830844004",
+      "name": "Knowledge Horizon",
+      "developer": "Monte Aslanyan",
+      "source": "apple",
+      "country": "US",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/us/app/knowledge-horizon/id6830844004?uo=2",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:27:13+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Horizon - Master Clean Architecture. Ace Your Tech Interview. Technical interviews don’t just test whether you can code - they test whether you can reason about code. Horizon is an interactive trainer that teaches the SOLID principles and the classic Gang of Four design patterns the way real engineers learn them: by reading, analyzing, and fixing actual code. No endless theory. No passive video lectures. Just real code snippets with real architectural flaws - and you decide how to fix them. WHY HORIZON? Every senior-level interview circles back to the same questions: Why is this class doing too much? How would you make this extensible without rewriting it? Which pattern fits here? Horizon builds the instinct to answer these confidently - in your own programming language. LEARN IN YOUR LANGUAGE Choose your stack and practice with code that looks like your daily work. Whether you build for iOS, Android, the web, or backend services, every exercise is presented in syntax you already know - so you focus on architecture, not translation. KEY FEATURES • Interactive Code Challenges - Spot the violation, identify the smell, and refactor toward a clean solution. Hands-on from the first minute. • All Five SOLID Principles - Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion, each broken down with practical, memorable examples. • Gang of Four Design Patterns - Creational, structural, and behavioral patterns explained through problems they actually solve, not abstract diagrams. • Multi-Platform Code Support - Practice in the language that matches your target role. • Detailed Explanations - Every answer comes with clear reasoning: what was wrong, why it mattered, and how a strong candidate would explain it out loud. • Interview-Ready Framing - Exercises are modeled on questions that genuinely appear in technical screens and system design rounds. • Progress Tracking - See which principles and patterns you’ve mastered and which still need work. • Learn Anywhere - Short, focused sessions designed for a commute, a coffee break, or the night before an interview. Expand your horizons. Think beyond the code.",
+      "analysis": {
+        "app_key": "apple:6830844004",
+        "summary_ko": "소프트웨어 엔지니어를 위한 대화형 아키텍처 학습 앱입니다. SOLID 원칙과 Gang of Four 디자인 패턴을 실제 코드 분석과 리팩토링을 통해 학습합니다. 이론 중심이 아닌 실습 위주의 문제 해결 방식을 제공합니다.",
+        "features_ko": [
+          "코드의 결함을 찾아내고 리팩토링하는 대화형 챌린지를 제공합니다.",
+          "SOLID 5대 원칙을 실무 예제를 통해 학습합니다.",
+          "Gang of Four 디자인 패턴을 문제 해결 관점에서 설명합니다.",
+          "사용자의 개발 스택에 맞춰 언어를 선택하여 학습할 수 있습니다.",
+          "학습 진행 상황을 추적하여 마스터한 패턴과 보완할 점을 확인합니다."
+        ],
+        "noteworthy_ko": "이론을 코드로 직접 수정하며 배우는 방식은 학습 효과가 매우 높습니다. 개발 관점에서는 다양한 언어의 구문을 파싱하고 정적 분석하거나, 코드의 구조적 결함을 판별하는 로직 구현이 흥미로운 도전 과제입니다.",
+        "development_ko": "코드 스니펫을 관리하는 데이터베이스와 리팩토링 결과를 검증하는 로직이 핵심입니다. 다양한 프로그래밍 언어를 지원하기 위한 구문 분석기 구현이 필요하며, 학습자의 코드 수정 사항을 평가하는 시스템 구축이 중요합니다.",
+        "idea_ko": "특정 코드의 '나쁜 냄새(Code Smell)'를 자동으로 탐지하여 힌트를 주는 AI 기반 피드백 시스템 도입이 효과적입니다.",
+        "highlights_ko": [
+          "실제 코드 리팩토링을 통한 실무 중심의 학습 경험을 제공합니다.",
+          "다양한 플랫폼과 언어를 지원하여 범용적인 학습이 가능합니다."
+        ],
+        "systems_ko": [
+          "코드 에디터 및 뷰어 UI",
+          "코드 정적 분석 및 검증 엔진",
+          "학습 데이터 관리 및 진척도 시스템",
+          "사용자 인증 및 데이터 동기화"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 프로그래밍 언어의 문법을 처리하고, 코드의 아키텍처적 결함을 논리적으로 판별하는 시스템을 구축하는 것은 높은 수준의 기술적 이해도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "코드 챌린지 뷰어",
+            "코드 수정 및 제출 기능",
+            "정답 및 해설 제공 시스템"
+          ],
+          "defer": [
+            "다양한 언어 지원",
+            "실시간 코드 컴파일 및 실행 환경",
+            "사용자 간 커뮤니티 기능"
+          ],
+          "risks": [
+            "코드 분석 로직의 정확성 확보",
+            "학습 콘텐츠의 지속적인 업데이트 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "코드 리뷰 봇",
+            "concept": "사용자가 작성한 코드를 입력하면 아키텍처 관점에서 개선점을 제안하는 봇입니다. 특정 패턴을 적용할 수 있는 부분을 자동으로 찾아줍니다.",
+            "first_step": "특정 디자인 패턴 위반 사례를 탐지하는 간단한 규칙 기반 엔진을 만듭니다."
+          },
+          {
+            "title": "아키텍처 퀴즈 배틀",
+            "concept": "제한 시간 내에 코드의 결함을 찾아 수정하는 실시간 대결 모드입니다. 학습의 재미를 높이기 위해 경쟁 요소를 도입합니다.",
+            "first_step": "단일 사용자 대상의 타임 어택 챌린지 모드를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "교육용 앱 개발을 희망하는 개발자에게 추천합니다. 코드 분석과 실습 시스템을 어떻게 설계하고 사용자에게 전달할지 배울 수 있는 좋은 사례입니다.",
+        "source_limitations_ko": "앱 내부의 코드 분석 엔진이 어떤 방식으로 동작하는지(정적 분석, AI 활용 등)에 대한 정보는 없습니다. 외부 서비스 연동이나 결제 기능 여부는 확인되지 않았습니다.",
+        "name": "Knowledge Horizon",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/knowledge-horizon/id6830844004?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 210,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 10,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
     }
   }
 }

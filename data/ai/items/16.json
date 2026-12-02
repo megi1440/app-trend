@@ -16273,6 +16273,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "itch:7930b518c82b6630700d": {
+      "app_key": "itch:7930b518c82b6630700d",
+      "name": "TIBE CHESS [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://tibetheking.itch.io/tibe-chess",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:26:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Play chess against the computer or challenge a friend online.",
+      "analysis": {
+        "app_key": "itch:7930b518c82b6630700d",
+        "summary_ko": "컴퓨터 또는 친구와 함께 즐길 수 있는 체스 게임입니다. 온라인 대전 기능을 포함하여 전략적인 보드 게임 경험을 제공합니다.",
+        "features_ko": [
+          "컴퓨터와의 대전 모드를 지원합니다.",
+          "온라인을 통한 친구와의 대전 기능을 제공합니다.",
+          "체스의 기본 규칙을 적용한 보드 게임 환경을 구현합니다."
+        ],
+        "noteworthy_ko": "체스는 규칙이 명확하여 로직 구현 연습에 적합합니다. 온라인 대전 구현 시 네트워크 동기화와 지연 시간 처리가 개발의 핵심 과제가 될 것으로 보입니다.",
+        "development_ko": "핵심 기술은 체스 규칙 엔진과 네트워크 통신입니다. 콘텐츠 제작 부담은 낮으나, AI 알고리즘 구현이나 서버 인프라 구축에 상당한 노력이 필요합니다. 밸런스는 체스 규칙을 준수하므로 별도의 조정이 필요 없습니다.",
+        "idea_ko": "체스 규칙에 특수 효과나 지형지물을 추가한 변형 체스 모드가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "전통적인 체스 규칙의 충실한 구현.",
+          "온라인 대전을 통한 확장성."
+        ],
+        "systems_ko": [
+          "체스 규칙 엔진",
+          "네트워크 통신 시스템",
+          "AI 대전 로직",
+          "게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "체스 규칙 자체는 구현 가능하나, 온라인 대전과 AI 알고리즘을 안정적으로 구현하는 것은 1인 개발자에게 높은 기술적 난이도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "체스판 및 기물 배치",
+            "기물 이동 규칙 구현",
+            "로컬 2인 대전"
+          ],
+          "defer": [
+            "온라인 멀티플레이어",
+            "AI 대전 모드"
+          ],
+          "risks": [
+            "네트워크 동기화 문제",
+            "AI 알고리즘의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "지형지물 체스",
+            "concept": "체스판 위에 이동을 방해하는 장애물을 배치합니다. 기물의 이동 경로가 제한되어 기존 체스와 다른 전략이 필요합니다.",
+            "first_step": "체스판 그리드에 장애물 데이터 추가 및 이동 경로 계산 로직 수정."
+          },
+          {
+            "title": "시간 제한 체스",
+            "concept": "각 기물을 움직일 때마다 짧은 시간 제한을 둡니다. 빠른 판단력을 요구하여 게임의 템포를 높입니다.",
+            "first_step": "턴 기반 타이머 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "보드 게임 로직과 네트워크 통신을 공부하고 싶은 개발자에게 추천합니다. 다만 온라인 기능은 구현 난이도가 높으므로 로컬 대전부터 시작하는 것이 좋습니다.",
+        "source_limitations_ko": "온라인 대전의 방식(P2P, 서버 기반), AI의 수준, 기물 이동의 시각적 효과에 대한 정보가 없습니다.",
+        "name": "TIBE CHESS [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://tibetheking.itch.io/tibe-chess",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 341,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 13,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
+    },
+    "itch:be5e9483515d654fd5ef": {
+      "app_key": "itch:be5e9483515d654fd5ef",
+      "name": "PIXEL ROYALE 100 [Free] [Survival]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://mahdianto.itch.io/pixel-royale-100",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-03T00:26:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "PIXEL ROYALE 100 is a fast-paced, retro 16-bit top-down battle royale set across an expansive arena.",
+      "analysis": {
+        "app_key": "itch:be5e9483515d654fd5ef",
+        "summary_ko": "16비트 레트로 스타일의 탑다운 배틀 로얄 게임입니다. 넓은 경기장에서 100명의 플레이어와 경쟁하는 빠른 속도의 생존 게임입니다.",
+        "features_ko": [
+          "탑다운 시점의 16비트 그래픽을 제공합니다.",
+          "100명의 플레이어가 참여하는 배틀 로얄 규칙을 가집니다.",
+          "넓은 경기장을 배경으로 한 빠른 게임플레이를 지원합니다.",
+          "생존을 목표로 하는 전투 시스템을 포함합니다."
+        ],
+        "noteworthy_ko": "100명 규모의 멀티플레이어를 1인 개발로 구현하는 것은 매우 도전적입니다. 서버 최적화와 네트워크 동기화가 게임의 성패를 가를 핵심 요소로 추정됩니다.",
+        "development_ko": "핵심 기술은 네트워크 멀티플레이어 아키텍처와 최적화입니다. 콘텐츠 제작 부담은 맵과 캐릭터 디자인으로 인해 높습니다. 테스트는 대규모 인원 접속 시의 서버 부하와 지연 시간을 검증하는 것이 필수적입니다.",
+        "idea_ko": "인원수를 줄이고 AI 봇을 활용하여 배틀 로얄의 재미를 구현하는 방식이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "레트로 스타일의 배틀 로얄 구현.",
+          "대규모 인원 참여를 통한 긴장감."
+        ],
+        "systems_ko": [
+          "네트워크 멀티플레이어 시스템",
+          "맵 생성 및 관리",
+          "전투 및 판정 시스템",
+          "AI 봇 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "배틀 로얄 장르는 대규모 네트워크 처리와 최적화가 필수적이므로 1인 개발자가 완성하기에는 기술적 장벽이 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 공격 로직",
+            "맵 데이터 관리",
+            "간단한 매칭 시스템"
+          ],
+          "defer": [
+            "100명 동시 접속 최적화",
+            "복잡한 아이템 파밍 시스템"
+          ],
+          "risks": [
+            "서버 비용 및 네트워크 지연",
+            "대규모 인원 동기화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미니 배틀 로얄",
+            "concept": "100명이 아닌 10~20명 규모의 소규모 배틀 로얄입니다. 맵 크기를 줄여 전투의 밀도를 높이고 최적화 부담을 줄입니다.",
+            "first_step": "소규모 인원 접속을 위한 서버 구조 설계."
+          },
+          {
+            "title": "싱글 플레이 배틀 로얄",
+            "concept": "플레이어 혼자서 99명의 AI 봇과 싸우는 배틀 로얄입니다. 네트워크 부담 없이 배틀 로얄의 규칙을 즐길 수 있습니다.",
+            "first_step": "AI 봇의 기본 행동 패턴(이동, 공격, 파밍) 구현."
+          }
+        ],
+        "recommendation_ko": "멀티플레이어 게임 개발의 정점을 경험하고 싶은 개발자에게 추천합니다. 다만, 규모를 축소하여 시작하는 것이 성공 가능성을 높이는 길입니다.",
+        "source_limitations_ko": "네트워크 아키텍처, 서버 인프라, 100명 동시 접속 시의 최적화 방식, 아이템 시스템의 상세 내용이 확인되지 않습니다.",
+        "name": "PIXEL ROYALE 100 [Free] [Survival]",
+        "source": "itch",
+        "detail_url": "https://mahdianto.itch.io/pixel-royale-100",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 329,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-03"
     }
   }
 }
