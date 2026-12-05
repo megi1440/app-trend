@@ -37171,6 +37171,859 @@
         "thoughtsTokenCount": 3228,
         "serviceTier": "standard"
       }
+    },
+    "itch:2315203e765846a0e2d7": {
+      "app_key": "itch:2315203e765846a0e2d7",
+      "name": "INVITATIONEM [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://jedb.itch.io/invitationem",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:2315203e765846a0e2d7",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문에 명시된 '올드스쿨 2D 포인트 앤 클릭 방식의 단편 공포 게임'이라는 근거와, AI 해석을 통해 정적인 화면 속에서 오브젝트를 터치·클릭해 단서를 찾고 공포 분위기의 내러티브를 즐기는 경험을 제공하는 것으로 파악됩니다.",
+        "source_facts_and_limitations_ko": [
+          "확실한 사실: 스토어에 기재된 'Short horror game', 'Oldschool 2D point n' click'이라는 장르적 특성 외에 구체적인 퍼즐 종류나 볼륨은 확인되지 않음.",
+          "한계 사항: AI 해석은 텍스트를 바탕으로 추정한 가정이므로 실제 게임의 연출 밀도, 사운드 디자인, 인벤토리 시스템의 세부 동작은 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 물리 엔진이나 3D 조작 없이 모바일 터치 인터페이스와 직관적으로 맞아떨어지는 정적 화면 탐색 구조.",
+          "짧은 플레이 타임 안에도 몰입감을 형성하는 단편 서사와 공포/스릴러 분위기."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스마트폰 포렌식스: 잔상",
+            "core_idea_ko": "실종자의 가상 스마트폰 화면을 탐색하며 메시지, 사진, 오디오 로그를 조합해 진실을 밝혀내는 모바일 네이티브 세로형 스릴러 퍼즐 게임입니다.",
+            "what_to_keep_ko": "정적 화면 속 터치 기반 오브젝트 탐색과 짧은 시간 안에 몰입감을 주는 공포/미스터리 서사를 계승합니다.",
+            "what_to_change_ko": "고전 방탈출 배경에서 벗어나 현대적인 스마트폰 UI(메신저, 갤러리, 설정 앱)를 무대로 삼고, 시간에 쫓기는 포렌식 조사 규칙을 결합합니다.",
+            "mobile_use_or_play_ko": "세로 화면으로 실행된 가상 스마트폰 UI에서 알림이 울리면 메신저 대화와 사진을 단서로 대조하고, 잠긴 메모 앱의 비밀번호를 풀어 다음 시나리오로 진입합니다.",
+            "key_features_ko": [
+              "가상 스마트폰 OS UI 시뮬레이션",
+              "멀티미디어 단서(오디오·이미지) 조합 시스템",
+              "실시간 압박감을 주는 타이머 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "2D UI 에셋과 텍스트/이미지 데이터 관리 위주로 구현하여 1인 개발자가 그래픽 제작 부담을 낮추고 핵심 퍼즐 로직에 집중할 수 있습니다.",
+            "strengths_limits_ko": "스마트폰 UI에 익숙한 모바일 유저에게 친숙한 장점이 있으나, 기존 탈출 게임 특유의 현장감이나 공간 탐색의 재미가 희석될 수 있습니다."
+          },
+          {
+            "title_ko": "기억의 파편: 방탈출 루프",
+            "core_idea_ko": "제한된 시간 내에 정적인 방을 탈출하되, 실패할 때마다 아이템 위치와 단서가 무작위로 변경되어 반복 플레이의 재미를 주는 로그라이트 미니 방탈출 게임입니다.",
+            "what_to_keep_ko": "고전 2D 포인트 앤 클릭의 방 탐색, 인벤토리 아이템 획득 및 조합 메커니즘을 그대로 계승합니다.",
+            "what_to_change_ko": "단순 일회성 선형 퍼즐 구조에서 탈피해, 루프마다 단서가 바뀌는 절차적 배치와 시간 제한을 도입하여 리플레이성을 높입니다.",
+            "mobile_use_or_play_ko": "방 안의 오브젝트를 터치해 열쇠를 얻고 문을 열려 시도하다 시간이 다 되면 루프가 리셋되며, 이전 루프에서 얻은 힌트를 바탕으로 다음 루프의 선택지를 최적화합니다.",
+            "key_features_ko": [
+              "절차적 오브젝트/단서 배치 시스템",
+              "루프 기반 타임어택 규칙",
+              "인벤토리 아이템 상호작용 및 조합"
+            ],
+            "solo_mvp_and_effort_ko": "방 1~2개의 단일 배경 소스와 무작위 배치 알고리즘만 구현하면 되므로 1인 개발 규모가 작고 디버깅이 용이합니다.",
+            "strengths_limits_ko": "짧은 세션의 반복 재미가 뛰어나지만, 루프 구조가 단순하면 금방 지루해질 수 있어 퍼즐 패턴의 다양성 확보가 과제입니다."
+          },
+          {
+            "title_ko": "시점 교차: 12시 15분의 목격자",
+            "core_idea_ko": "동일한 시간대의 서로 다른 세 공간(거실, 서재, 복도)을 실시간으로 전환하며 오브젝트를 연동해 사건의 전말을 파악하는 멀티뷰 미스터리 게임입니다.",
+            "what_to_keep_ko": "정적인 2D 공간을 세밀하게 관찰하고 단서를 모아 스토리를 해독하는 핵심 탐색 경험을 유지합니다.",
+            "what_to_change_ko": "한 번에 한 화면만 보는 단방향 방식에서 벗어나, 세 화면을 오가며 한 공간의 행동이 다른 공간에 영향을 주는 연동 퍼즐 구조를 도입합니다.",
+            "mobile_use_or_play_ko": "화면 상단의 탭으로 거실과 서재를 전환하며 거실에서 시계 바늘을 맞추면 서재의 잠긴 서랍이 열리는 방식으로 단서를 수집합니다.",
+            "key_features_ko": [
+              "다중 화면 동시 관리 및 탭 전환 인터페이스",
+              "공간 간 연동 이벤트 트리거",
+              "내러티브 조각 수집 아카이브"
+            ],
+            "solo_mvp_and_effort_ko": "화면 3개 분량의 배경 아트와 상태 관리 매니저만 구축하면 되며, 복잡한 물리 엔진이 없어 구현 난이도가 낮습니다.",
+            "strengths_limits_ko": "입체적인 퍼즐 풀이의 재미를 제공하지만, 모바일 작은 화면에서 여러 공간의 정보를 한눈에 인지하도록 UI 가독성을 설계하는 것이 핵심 과제입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 기획은 모바일 UI 감성을 활용한 포렌식 스릴러로 스마트폰 유저에게 직관적이나 공간 탐색의 맛이 줄어들고, 두 번째 기획은 로그라이트 루프를 통해 반복 플레이를 강조했으나 퍼즐 디자인의 깊이가 중요합니다. 세 번째 기획은 다중 공간 연동을 통해 입체적 퍼즐을 제공하나 작은 모바일 화면에서의 UI 가독성 관리가 필수적입니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작의 핵심인 2D 공간 탐색과 단서 추적의 재미를 가장 잘 살리면서도, 화면 전환과 공간 연동이라는 참신한 규칙을 더해 모바일 환경에 어울리는 새로운 플레이 감각을 제공하기 때문입니다. 구현 측면에서도 단일 엔진의 상태 관리와 2D 뷰포트 전환만으로 MVP를 구축할 수 있어 1인 개발에 현실적입니다.",
+        "next_questions_ko": [
+          "모바일 화면 크기에서 3개의 공간 정보를 유저가 혼란스럽지 않게 인지할 수 있는 UI 레이아웃은 무엇인가?",
+          "정적인 퍼즐 요소 외에 긴장감을 부여할 수 있는 가벼운 시간 제한이나 페널티 규칙이 필요한가?",
+          "텍스트 중심의 내러티브 전달 속도가 모바일 세션 길이(3~5분)에 적절한가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:09:13+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1143,
+        "candidatesTokenCount": 1912,
+        "totalTokenCount": 6386,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1143
+          }
+        ],
+        "thoughtsTokenCount": 3331,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:2315203e765846a0e2d7",
+        "product_kind": "game",
+        "selected_concept_title_ko": "시점 교차: 12시 15분의 목격자",
+        "project_goal_and_audience_ko": "고전적인 2D 포인트 앤 클릭 공포 어드벤처의 분위기를 모바일 환경에 맞게 재해석하여, 짧은 시간 동안 깊은 몰입감과 추리의 재미를 느끼고 싶은 모바일 게이머를 위한 미스터리 게임입니다. 동일 시간대의 세 공간을 오가며 단서를 조합하는 퍼즐 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 정적인 2D 공간 탐색과 공포/미스터리 내러티브라는 핵심 경험은 그대로 계승합니다. 차이점으로는 기존의 단방향 순차 진행 방식에서 벗어나, 세 공간(거실, 서재, 복도)을 실시간으로 오가며 한쪽 공간의 행동이 다른 공간의 환경을 변화시키는 '공간 연동형 퍼즐' 구조를 도입하여 모바일에서의 탐색 밀도를 높였습니다.",
+        "core_user_experience_ko": "플레이어는 화면 상단의 탭 바를 이용해 거실, 서재, 복도 세 가지 공간을 실시간으로 전환합니다. 각 공간의 정적 2D 일러스트 위에서 터치 가능한 오브젝트를 탭하면 상태가 변화하거나 단서 아이템을 획득합니다. 예를 들어 거실 시계의 시간을 맞추면 복도의 잠긴 문이 열리는 식의 피드백을 즉시 확인할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "멀티뷰 공간 탭 전환 인터페이스",
+            "user_action_and_behavior_ko": "상단에 고정된 탭을 터치하여 거실, 서재, 복도 화면으로 즉시 전환하며, 각 공간의 현재 상태(불이 켜짐/꺼짐, 문 열림 등)가 유지되어 공간 간 연동 상황을 직관적으로 파악할 수 있습니다.",
+            "practical_implementation_ko": "UI 캔버스 내 패널 구조를 활용해 3개의 메인 뷰포트를 구현하고, 활성화된 패널만 렌더링하도록 제어하여 성능을 최적화합니다."
+          },
+          {
+            "feature_ko": "공간 연동 이벤트 트리거 시스템",
+            "user_action_and_behavior_ko": "특정 공간에서 아이템 획득이나 조작을 수행하면, 전역 상태 관리 매니저가 이를 감지하여 다른 공간의 오브젝트 상태(잠금 해제, 새로운 아이템 등장 등)를 실시간으로 갱신합니다.",
+            "practical_implementation_ko": "중앙 집중식 GameState 싱글톤 클래스를 설계하여 이벤트 발생 시 조건식을 평가하고, 대상 오브젝트의 스프라이트 및 인터랙션 플래그를 변경합니다."
+          },
+          {
+            "feature_ko": "단서 수집 아카이브 및 내러티브 로그",
+            "user_action_and_behavior_ko": "탐색 중 발견한 문서나 단서 조각이 아카이브에 자동 저장되며, 플레이어가 언제든 열람하여 사건의 진상을 유추할 수 있습니다.",
+            "practical_implementation_ko": "JSON 기반의 데이터 구조를 활용해 획득한 단서 ID 리스트를 관리하고, UI 스크롤 뷰를 통해 텍스트와 이미지를 출력합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "타이틀 및 인트로 화면",
+            "contents_and_actions_ko": "게임 로고, '게임 시작', '설정' 버튼. 터치 시 인트로 내러티브 텍스트 연출 후 메인 멀티뷰 탐색 화면으로 진입."
+          },
+          {
+            "screen_ko": "메인 멀티뷰 탐색 화면",
+            "contents_and_actions_ko": "상단 공간 탭(거실/서재/복도), 중앙 2D 공간 일러스트 및 터치 오브젝트, 하단 아카이브/메뉴 버튼. 탭 전환 및 오브젝트 상호작용 수행."
+          },
+          {
+            "screen_ko": "단서 아카이브 팝업 화면",
+            "contents_and_actions_ko": "지금까지 모은 단서 카드 목록 표시. 특정 카드 터치 시 상세 설명 및 일러스트 확대 표시."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 2D 개발에 최적화된 Unity 엔진을 활용합니다. 2D Sprite Renderer와 UI Canvas를 결합하여 해상도 대응이 용이하도록 설계하며, 가벼운 상태 관리를 위해 코어 매니저 스크립트를 작성합니다. 모바일 터치 입력의 정확도를 높이기 위해 콜라이더 범위를 시각적 크기보다 약간 넓게 설정합니다.",
+        "data_and_storage_ko": [
+          "GameState 객체: 현재 활성화된 공간 ID, 각 공간별 오브젝트 상태 플래그(예: living_clock_solved, study_drawer_open)를 담고 있으며, 영구 저장을 위해 JSON 직렬화 후 Local PlayerPrefs 또는 파일로 저장합니다.",
+          "ClueItem 객체: 단서 고유 ID, 제목, 상세 설명 텍스트, 획득 여부(boolean) 목록을 관리하며, 게임 내 데이터 테이블로 정의합니다.",
+          "읽고 쓰는 시점: 오브젝트 상호작용이나 탭 전환 등 상태 변화가 일어날 때마다 메모리 내 상태를 갱신하고, 주요 분기점이나 화면 종료 시 로컬 스토리지에 자동 저장합니다."
+        ],
+        "mvp_scope_ko": "3개의 공간(거실, 서재, 복도), 각 공간당 3~4개의 핵심 인터랙션 오브젝트, 연동 퍼즐 2종, 그리고 단서 아카이브 기능과 단일 엔딩 연출까지만 구현합니다. 복잡한 사운드 리소스나 멀티 엔딩 분기는 MVP 단계에서 제외하여 핵심 퍼즐 메커니즘의 재미를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 및 뷰포트 레이아웃 구축",
+            "deliverable_and_check_ko": "Unity 프로젝트 생성, 거실/서재/복도 2D 배경 배치 및 상단 탭 전환 UI 구현. 프로토타입 실행 후 탭 전환 시 화면이 끊김 없이 매끄럽게 전환되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 오브젝트 인터랙션 및 상태 연동 로직 구현",
+            "deliverable_and_check_ko": "터치 이벤트 감지 컴포넌트 부착, GameState 매니저를 통한 공간 간 연동 구현. 터치 시 정상적으로 상태가 변하고 다른 뷰에 반영되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 단서 아카이브 및 시나리오 흐름 연결",
+            "deliverable_and_check_ko": "단서 획득 시 아카이브에 추가되는 기능 및 최종 목표 달성 시 엔딩 텍스트 출력 구현. 처음부터 끝까지 플레이 가능한지 검증."
+          }
+        ],
+        "possible_extensions_ko": "챕터 2 및 새로운 공간(다락방, 지하실) 추가, 몰입감을 높이는 공포 사운드트랙 및 환경음 매니저 도입, 진엔딩을 해금하기 위한 숨겨진 히든 오브젝트 퍼즐 확장.",
+        "risks_and_open_decisions_ko": [
+          "모바일 작은 화면에서 세 공간의 상태 변화를 직관적으로 인지시키기 위한 UI 시각적 피드백의 효과성 검증 필요.",
+          "퍼즐 난이도가 너무 높거나 낮을 경우의 적정 밸런스는 플레이테스트를 통해 추후 조정 필요.",
+          "단순 터치 방식이 지루하지 않도록 텍스트 연출과 시각적 변화의 템포 조절 방안 고민 필요."
+        ],
+        "draft_status_ko": "본 문서는 '시점 교차: 12시 1분의 목격자' 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-05T08:09:36+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1745,
+        "candidatesTokenCount": 1975,
+        "totalTokenCount": 7028,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1745
+          }
+        ],
+        "thoughtsTokenCount": 3308,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.nimblemind.bus.traffic.games": {
+      "app_key": "google:com.nimblemind.bus.traffic.games",
+      "name": "バス渋滞パズル：ループフィーバー",
+      "developer": "NimbleMind Network Inc.",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.nimblemind.bus.traffic.games&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.nimblemind.bus.traffic.games",
+        "product_kind": "game",
+        "original_experience_ko": "주차장에 얽힌 차량들을 방향에 맞춰 빼내면서, 순환 루프를 도는 승객의 색상에 맞춰 버스를 내보내는 교통 체증 해소 및 색상 매칭 퍼즐 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에서 확인된 사실은 화살표 방향에 따른 버스 탭 이동, 루프를 도는 승객 색상과의 매칭, 오프라인 플레이 및 부스터 시스템 존재 여부입니다.",
+          "AI 해석의 한계로 레벨 디자인 알고리즘, 세부 애니메이션 구현 방식, 데이터 저장 구조 등은 스토어 텍스트만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "주차된 차량을 순서대로 빼낼 때 발생하는 공간적 퍼즐의 해소감과 쾌감, 승객의 순환 주기에 버스 출차 타이밍을 맞추는 색상 매칭 규칙의 결합, 직관적인 한 손 탭 조작과 짧은 플레이 타임으로 인한 가벼운 접근성입니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "물류 허브 컨베이어 체인",
+            "core_idea_ko": "혼잡한 물류 창고에서 컨베이어 벨트를 따라 흐르는 화물 상자의 색상과 목적지에 맞춰 트럭을 순서대로 출차시키는 물류 최적화 퍼즐 게임입니다.",
+            "what_to_keep_ko": "주차된 차량을 순서대로 빼내는 공간적 출차 제약과 흐름에 맞추는 색상 매칭 규칙을 계승합니다.",
+            "what_to_change_ko": "정지된 주차장을 움직이는 컨베이어 벨트 흐름과 연동하여 타이밍 요소를 강화하고, 오배송 패널티 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "화면 하단의 대기 트럭을 탭하여 상단 컨베이어 벨트의 일치하는 화물칸에 맞춰 진입시키고 적재를 완료합니다.",
+            "key_features_ko": [
+              "컨베이어 벨트 연동 타이밍 출차",
+              "오배송 방지 패널티 게이지",
+              "긴급 화물 투입 부스터 모듈"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반 트럭 이동과 벨트 매칭 로직으로 구성하며, 1인 개발 시 단순화된 스프라이트 애니메이션으로 구현 가능합니다.",
+            "strengths_limits_ko": "다양한 물류 시나리오로 확장성이 높으나, 타이밍 요소가 들어가면 캐주얼 유저에게 피로감을 줄 수 있습니다."
+          },
+          {
+            "title_ko": "바이오랩 튜브 블록 체인",
+            "core_idea_ko": "원형 회전 관로를 따라 흐르는 바이오 샘플 색상에 맞춰 원심분리기 테스트 튜브 포드를 사출하여 정밀하게 샘플을 회수하는 퍼즐 게임입니다.",
+            "what_to_keep_ko": "루프를 순환하는 대상과 출차 대상의 색상 매칭 규칙 및 순서 예측의 재미를 유지합니다.",
+            "what_to_change_ko": "단순 출차를 넘어 샘플 오염 시 게임 오버가 되는 긴장감과 연쇄 사출 콤보 시스템을 추가합니다.",
+            "mobile_use_or_play_ko": "회전하는 튜브 루프의 색상 패턴을 관찰하고 정확한 프레임에 맞춰 테스트 튜브 포드를 탭하여 사출합니다.",
+            "key_features_ko": [
+              "회전 관로 물리 및 루프 매칭 로직",
+              "샘플 오염 제한 시스템",
+              "연쇄 콤보 사출 배수 메커니즘"
+            ],
+            "solo_mvp_and_effort_ko": "원형 좌표 계산과 탭 입력 이벤트 처리 중심의 가벼운 아키텍처로 1인 개발에 적합합니다.",
+            "strengths_limits_ko": "직관적이고 시각적 타격감이 뛰어나지만, 정밀한 타이밍 판정 구현에서 디버깅 공수가 발생할 수 있습니다."
+          },
+          {
+            "title_ko": "급행열차 플랫폼 배차 오케스트라",
+            "core_idea_ko": "복잡한 철도 선로와 분기점을 조작하여 플랫폼에 대기 중인 승객들의 색상과 요구에 맞는 열차를 정확한 순서로 진입시키는 철도 배차 퍼즐 게임입니다.",
+            "what_to_keep_ko": "차량을 출차시키는 순서 계획과 대기 인원과의 색상 매칭이라는 핵심 경험을 계승합니다.",
+            "what_to_change_ko": "단순 주차 공간을 선로 분기와 교차로 충돌 제어가 포함된 철도 네트워크 퍼즐로 확장합니다.",
+            "mobile_use_or_play_ko": "선로 스위치와 열차 엔진을 탭하여 교차로 충돌을 피하며 플랫폼으로 정차시키고 승객을 탑승시킵니다.",
+            "key_features_ko": [
+              "노드 기반 선로 전환 및 충돌 방지",
+              "플랫폼 승객 인내도 타이머",
+              "다중 열차 편대 순환 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "노드 그래프 기반의 열차 이동 경로 처리와 기본 UI 타이머만으로 MVP를 완성할 수 있어 개발 난이도가 합리적입니다.",
+            "strengths_limits_ko": "교통 테마의 직관성을 유지하면서 전략적 깊이를 크게 높일 수 있으나 모바일 화면에서의 선로 가독성이 중요합니다."
+          }
+        ],
+        "concept_comparison_ko": "물류 창고 테마는 타이밍과 자원 관리를 강조하고, 바이오랩은 정밀한 회전 타이밍과 긴장감을 제공하며, 철도 배차 테마는 공간 선로 분기와 전략적 순서 계획을 극대화합니다. 세 기획 모두 원본의 출차 및 색상 매칭 재미를 서로 다른 메커니즘으로 발전시켰습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원본의 버스 교통 체증 테마와 가장 자연스럽게 연결되면서도, 단순 주차장을 넘어선 철도 선로 분기와 플랫폼 대기 관리라는 확장된 공간 퍼즐 요소를 제공하여 몰입감을 높입니다. 모바일 환경에서 직관적인 조작이 가능하며 1인 개발로 구현하기에 리소스와 구조가 명확합니다.",
+        "next_questions_ko": [
+          "철도 선로 전환 UI가 모바일 작은 화면에서 터치 오작동 없이 쾌적하게 작동하는가?",
+          "승객 인내도 타이머가 퍼즐의 편안한 브레인스토밍 리듬을 해치지 않는가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:11:08+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1928,
+        "candidatesTokenCount": 1478,
+        "totalTokenCount": 7680,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1928
+          }
+        ],
+        "thoughtsTokenCount": 4274,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.nimblemind.bus.traffic.games",
+        "product_kind": "game",
+        "selected_concept_title_ko": "급행열차 플랫폼 배차 오케스트라",
+        "project_goal_and_audience_ko": "복잡한 철도 선로와 분기점을 조작하여 플랫폼에 대기 중인 승객들의 색상과 요구에 맞는 열차를 정확한 순서로 진입시키고 배차하는 퍼즐 게임으로, 교통 체증 해소와 색상 매칭 퍼즐의 재미를 선호하는 모바일 게이머를 대상으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 출차 순서 계획 및 승객-차량 색상 매칭 경험을 유지하면서, 단순 주차장을 입체적인 철도 선로 네트워크와 교차로 충돌 제어가 결합된 확장된 공간 퍼즐로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자는 화면에 표시된 철도 선로의 분기점을 탭하여 방향을 전환하고, 대기 중인 승객들의 색상과 요구에 맞춰 대기고의 열차를 올바른 순서로 출발시킵니다. 교차로에서 열차끼리 충돌하지 않도록 경로를 미리 파악하며, 플랫폼에 정차해 승객을 태우고 선로를 빠져나갈 때의 시원한 해소감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "노드 기반 선로 전환 시스템",
+            "user_action_and_behavior_ko": "선로 교차점이나 분기 스위치를 탭하여 선로 방향을 변경하고 열차의 이동 경로를 유도합니다.",
+            "practical_implementation_ko": "2D 그리드 좌표와 연결 노드 구조를 활용한 간이 그래프 데이터로 경로 유효성을 판정합니다."
+          },
+          {
+            "feature_ko": "플랫폼 색상 매칭 및 탑승 로직",
+            "user_action_and_behavior_ko": "플랫폼에 대기 중인 승객의 색상과 진입한 열차의 색상이 일치할 때 승객이 탑승하고 점수를 획득합니다.",
+            "practical_implementation_ko": "열차 객체와 플랫폼 승객 Queue 객체 간의 색상 ID 비교 함수를 구현하여 조건 충족 시 탑승 애니메이션을 트리거합니다."
+          },
+          {
+            "feature_ko": "열차 순환 및 교차로 충돌 방지",
+            "user_action_and_behavior_ko": "출발 순서가 잘못되면 선로 교차로에서 충돌이나 정체가 발생하므로 순서를 재조정해야 합니다.",
+            "practical_implementation_ko": "열차 이동 칸수와 선로 점유 상태를 틱 단위나 애니메이션 콜백으로 체크하여 동시 진입 시 정지 혹은 경고를 표시합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 및 레벨 선택 화면",
+            "contents_and_actions_ko": "플레이 가능한 철도 스테이지 목록을 표시하고 선택 시 해당 레벨로 진입합니다."
+          },
+          {
+            "screen_ko": "철도 배차 퍼즐 플레이 화면",
+            "contents_and_actions_ko": "선로 네트워크, 대기고 열차, 플랫폼 승객, 선로 전환 스위치가 표시되며 터치로 조작합니다."
+          },
+          {
+            "screen_ko": "결과 및 클리어 모달",
+            "contents_and_actions_ko": "모든 승객 탑승 완료 시 클리어 연출과 함께 다음 스테이지 이동 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "Unity 또는 Godot 2D 엔진을 활용하여 경량화된 그리드 및 노드 기반 길찾기/이동 로직을 구현합니다. 모바일 터치 입력 반응성을 높이기 위해 UI 레이어와 게임 보드 레이어를 분리하고, C# 또는 GDScript로 선로 점유 상태 관리 모듈을 독립적으로 구성합니다.",
+        "data_and_storage_ko": [
+          "레벨 구성 데이터: 선로 노드 연결 정보, 초기 열차 배치 및 색상, 플랫폼 승객 순서 목록을 담은 JSON 파일",
+          "플레이어 진척도 데이터: 클리어한 스테이지 번호, 획득 별점을 로컬 SharedPreferences 또는 JSON 파일로 저장",
+          "런타임 상태 데이터: 현재 선로 스위치 방향, 열차별 이동 위치 및 승객 탑승 카운트를 메모리 상에서 관리"
+        ],
+        "mvp_scope_ko": "3x3 또는 4x4 형태의 기본 선로 노드, 2가지 색상의 열차와 플랫폼, 단순 선로 전환 및 색상 매칭 탑승 기능만 포함한 5개 스테이지 구성으로 핵심 재미를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "선로 노드 및 이동 로직 구현",
+            "deliverable_and_check_ko": "그리드 위에서 열차가 지정된 선로를 따라 이동하고 스위치 탭에 따라 경로가 바뀌는지 프로토타입으로 확인합니다."
+          },
+          {
+            "stage_ko": "색상 매칭 및 탑승 시스템 통합",
+            "deliverable_and_check_ko": "플랫폼 승객과 열차 색상이 일치할 때 탑승 처리가 정상 작동하는지 테스트합니다."
+          },
+          {
+            "stage_ko": "UI 및 스테이지 데이터 연동",
+            "deliverable_and_check_ko": "메인 화면에서 레벨을 선택하고 승리/패배 조건에 따른 모달 창이 올바르게 뜨는지 확인합니다."
+          }
+        ],
+        "possible_extensions_ko": "시간 제한이 있는 특수 승객, 장애물 선로, 다양한 특수 효과를 가진 우회 선로 부스터 등을 추후 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 소형 화면에서 복잡한 선로와 분기 스위치가 작아 터치 미스 유발 가능성 (스위치 터치 반경 확대 검토 필요)",
+          "교차로 충돌 판정의 직관성이 떨어질 경우 플레이어 피로도가 높아질 수 있으므로 시각적 경고 연출 보완 필요",
+          "원작의 구체적인 레벨 밸런싱 데이터가 없으므로 자체적인 난이도 곡선 설계 필요"
+        ],
+        "draft_status_ko": "본 문서는 버스 퍼즐 원작을 철도 배차 퍼즐로 발전시키기 위해 작성한 개발 설계 초안이며, 실제 구현 및 플레이테스트를 거치지 않은 가상의 기획 명세입니다."
+      },
+      "plan_at": "2026-12-05T08:11:33+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2492,
+        "candidatesTokenCount": 1605,
+        "totalTokenCount": 6987,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2492
+          }
+        ],
+        "thoughtsTokenCount": 2890,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:510855668": {
+      "app_key": "apple:510855668",
+      "name": "Amazon Music: 音楽やポッドキャスト",
+      "developer": "AMZN Mobile LLC",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/amazon-music-%E9%9F%B3%E6%A5%BD%E3%82%84%E3%83%9D%E3%83%83%E3%83%89%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%88/id510855668",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:510855668",
+        "product_kind": "app",
+        "original_experience_ko": "아마존 뮤직은 1억 곡 이상의 음악과 팟캐스트, 오디오북을 스트리밍하고 오프라인 재생 및 웨어러블 연동 기능을 제공하는 종합 오디오 서비스입니다. 공개된 스토어 정보에 따르면 무료, 프라임, 언리미티드 등의 구독 모델과 플레이리스트 가져오기 기능이 강조되어 있으며, 실제 대규모 음원 저작권 관리와 서버 인프라의 상세 구조는 확인되지 않습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 무료, 프라임, 유료 구독(Unlimited) 모델이 존재함을 확인할 수 있습니다.",
+          "1억 곡 이상의 음원, 팟캐스트, 오류 없는 오프라인 재생, Apple Watch 연동 기능이 명시되어 있습니다.",
+          "스트리밍 서버의 아키텍처, 저작권 라이선스 계약 방식, 오디오 코덱 처리의 기술적 세부 사항은 스토어 정보에 포함되어 있지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "다양한 오디오 소스(음악, 팟캐스트)를 하나의 인터페이스에서 통합 관리하는 사용자 경험.",
+          "네트워크가 불안정한 환경을 대비한 오프라인 캐싱 및 다운로드 재생 기능.",
+          "모바일 기기 및 웨어러블과의 긴밀한 연동을 통한 접근성 향상."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "템포핏 비트 스트림",
+            "core_idea_ko": "사용자의 운동 페이스를 실시간으로 감지하여 그에 맞는 BPM의 음악과 오디오 트랙을 자동으로 매칭하여 재생하는 피트니스 연동형 오디오 스트리밍 앱입니다.",
+            "what_to_keep_ko": "방대한 오디오 소스 라이브러리 관리 구조와 원활한 스트리밍 재생 엔진의 기본 흐름을 계승합니다.",
+            "what_to_change_ko": "수동으로 플레이리스트를 고르는 방식 대신, 기기 센서 데이터를 활용해 페이스에 맞게 곡을 실시간으로 큐레이팅하고 전환하는 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 달리기를 시작하면 앱이 센서로 페이스를 측정하고, 현재 페이스에 최적화된 BPM의 음악을 자동으로 스트리밍 재생하며, 운동 종료 후 페이스별 오디오 리포트를 제공합니다.",
+            "key_features_ko": [
+              "실시간 기기 센서 연동 및 BPM 기반 오디오 자동 매칭 엔진",
+              "로컬 저장소 캐싱을 활용한 끊김 없는 오프라인 피트니스 재생",
+              "운동 강도에 따른 동적 플레이리스트 자동 생성 및 전환 기능"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 저작권이 해결된 오픈 음원 또는 기기 내 로컬 음악 파일을 활용하고, Android Sensor API와 기본적인 ExoPlayer 오디오 스트리밍을 결합하여 MVP를 구현합니다.",
+            "strengths_limits_ko": "운동과 음악 감상을 결합하여 명확한 차별점을 가지나, 완벽한 BPM 분석 메타데이터를 확보하는 데 한계가 있습니다."
+          },
+          {
+            "title_ko": "마이보이스 다이제스트",
+            "core_idea_ko": "긴 팟캐스트나 음성 콘텐츠를 사용자가 지정한 시간 내에 요약 청취할 수 있도록 음성 인식 및 텍스트 요약 기술을 결합한 오디오 다이제스트 앱입니다.",
+            "what_to_keep_ko": "팟캐스트 검색, 구독, 에피소드 관리 및 재생 속도 조절 등의 기본 오디오 플레이어 UI/UX를 계승합니다.",
+            "what_to_change_ko": "전체 에피소드를 처음부터 끝까지 듣는 기존 방식에서 벗어나, 주요 하이라이트 구간 추출 및 핵심 요약 오디오 생성 기능을 중심에 둡니다.",
+            "mobile_use_or_play_ko": "사용자가 긴 팟캐스트 에피소드를 선택하면 앱이 주요 구간을 자동 요약하여 3분 분량의 다이제스트 트랙으로 변환하고, 사용자는 이를 빠르게 청취한 뒤 원본의 특정 구간으로 바로 이동합니다.",
+            "key_features_ko": [
+              "음성 파일 분석 및 주요 하이라이트 구간 자동 추출 기능",
+              "북마크 및 타임스탬프 기반 요약 노트 생성",
+              "직관적인 오디오 재생 제어 및 구간 반복 재생 바"
+            ],
+            "solo_mvp_and_effort_ko": "외부 AI 음성 인식/요약 API를 활용하여 로컬 음성 파일이나 공개 팟캐스트 RSS 피드를 처리하고, Android Media3 기반의 재생 화면을 구현하여 1인 개발이 가능합니다.",
+            "strengths_limits_ko": "정보 탐색 효율성을 극대화할 수 있으나, 외부 AI API 비용이나 음성 인식 정확도에 따라 품질이 좌우될 수 있습니다."
+          },
+          {
+            "title_ko": "사운드링크 코플레이",
+            "core_idea_ko": "친구들과 실시간으로 동일한 음악이나 오디오 트랙을 싱크하여 들으며 채팅이나 음성 메모로 감상평을 나누는 소셜 공동 큐레이션 오디오 앱입니다.",
+            "what_to_keep_ko": "플레이리스트 관리, 곡 추가 및 클라우드 기반 재생열 동기화 개념을 계승합니다.",
+            "what_to_change_ko": "개인 중심의 감상 환경을 소셜 공동 제어 형태로 바꾸어, 여러 사용자가 실시간으로 다음 곡을 투표하거나 큐를 편집하는 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "방을 개설하고 친구를 초대하여 공용 플레이리스트에 곡을 추가하면, 모든 참여자의 기기에서 오디오 재생 시점이 동기화되며 실시간으로 반응을 남길 수 있습니다.",
+            "key_features_ko": [
+              "WebSocket 기반 실시간 오디오 재생 싱크 및 큐 공유 시스템",
+              "참여자 간 공동 플레이리스트 편집 및 투표 기능",
+              "오디오 재생 중 간편 음성/텍스트 반응 남기기"
+            ],
+            "solo_mvp_and_effort_ko": "실시간 소켓 서버 구축의 부담을 줄이기 위해 가벼운 소켓 서버를 활용하고, 클라이언트 측은 표준 오디오 재생 컨트롤러와 연동하여 MVP를 구현합니다.",
+            "strengths_limits_ko": "함께 듣는 재미와 소셜 요소를 강화할 수 있으나, 네트워크 지연으로 인한 오디오 싱크 오차 발생 가능성이 존재합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 피트니스 센서 연동으로 실용성과 몰입감을 높이나 음원 메타데이터 확보가 과제입니다. 두 번째 아이디어는 콘텐츠 탐색 효율성에 집중하여 정보 소비에 유용하지만 AI API 의존성이 있습니다. 세 번째 아이디어는 소셜 공동 청취 기능을 제공해 유대감을 강화하나 실시간 네트워크 싱크 구현 난이도가 존재합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "템포핏 비트 스트림은 원본 앱의 핵심인 음악 스트리밍 및 웨어러블/센서 연동 경험을 모바일 환경의 특성에 맞게 가장 직관적이고 차별화되게 발전시켰습니다. 1인 개발 관점에서도 센서 API와 로컬/공개 음원 소스를 활용해 MVP 구현이 현실적입니다.",
+        "next_questions_ko": [
+          "모바일 기기의 센서 데이터로부터 실시간 BPM을 정확히 계산하거나 매칭하는 로직의 성능 검증 방법은 무엇인가?",
+          "저작권 문제없이 1인 개발 MVP 단계에서 테스트할 수 있는 오픈/로컬 음원 소스의 확보 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:40:20+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1930,
+        "candidatesTokenCount": 1677,
+        "totalTokenCount": 9032,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1930
+          }
+        ],
+        "thoughtsTokenCount": 5425,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:510855668",
+        "product_kind": "app",
+        "selected_concept_title_ko": "템포핏 비트 스트림",
+        "project_goal_and_audience_ko": "운동(러닝, 워킹) 중 사용자의 실시간 페이스와 음악의 BPM을 자동으로 동기화하여 몰입감 있는 오디오 경험을 제공하는 피트니스 연동형 스트리밍 앱입니다. 조깅 시 음악 리듬이 발걸음과 맞지 않아 불편함을 느끼거나 지루함을 쉽게 느끼는 20~40대 러너 및 홈트레이닝 사용자를 주요 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본 Amazon Music의 방대한 오디오 라이브러리 관리 구조와 안정적인 스트리밍/오프라인 캐싱 엔진의 기본 흐름을 계승하되, 수동 플레이리스트 선택 방식을 탈피하고 기기 센서 데이터를 활용해 페이스에 맞는 곡을 실시간으로 큐레이팅하고 전환하는 동적 규칙을 새롭게 결합했습니다.",
+        "core_user_experience_ko": "사용자가 달리기 시작하면 앱이 기기 센서를 통해 분당 걸음 수(Cadence)를 측정하고, 현재 페이스의 BPM과 일치하는 오디오 트랙을 자동으로 선택하여 매끄럽게 스트리밍 재생합니다. 사용자는 수동 조작 없이도 운동 속도와 완벽히 동기화된 리듬 속에서 운동에 몰입할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 페이스 감지 및 BPM 매칭 엔진",
+            "user_action_and_behavior_ko": "사용자가 러닝을 시작하면 Android Sensor API로 가속도 변화를 수집하고 페이스를 계산합니다. 시스템은 이 수치와 매칭되는 BPM 음원을 자동 큐레이션하여 매끄럽게 전환하며, 사용자는 수동 곡 선택의 번거로움 없이 운동에 집중할 수 있습니다.",
+            "practical_implementation_ko": "Android SensorManager(TYPE_STEP_DETECTOR 또는 ACCELEROMETER)를 활용해 걸음 수 추정 로직을 구현하고, 사전에 메타데이터로 정의된 BPM 태그 기반의 로컬 JSON 데이터베이스를 통해 가볍고 빠른 매칭 수행."
+          },
+          {
+            "feature_ko": "오프라인 캐싱 기반 끊김 없는 재생",
+            "user_action_and_behavior_ko": "야외 운동 중 네트워크 불안정 지역에서도 음악이 끊기지 않도록 선호하는 BPM 대역의 음원을 로컬 스토리지에 사전 캐싱하여 네트워크 단절 시에도 무중단 재생을 보장합니다.",
+            "practical_implementation_ko": "ExoPlayer (Media3) 라이브러리를 활용하고 SimpleCache를 구현하여 로컬 파일 시스템에 오디오 세그먼트 저장 및 관리."
+          },
+          {
+            "feature_ko": "운동 세션 리포트 및 페이스 분석",
+            "user_action_and_behavior_ko": "운동 종료 후, 운동 시간, 평균 페이스, 재생된 곡들의 BPM 변화 추이를 시각화한 리포트를 확인하여 운동 성취도를 높입니다.",
+            "practical_implementation_ko": "Room DB를 활용해 세션별 운동 데이터(시간, 거리, 평균 BPM, 곡 목록)를 로컬에 저장하고, 가벼운 차트 라이브러리로 시각화."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 홈 및 운동 준비 화면",
+            "contents_and_actions_ko": "현재 상태 확인, 목표 페이스 설정, '운동 시작' 버튼 제공. 최근 들은 BPM 플레이리스트 요약 표시."
+          },
+          {
+            "screen_ko": "실시간 운동 페이스 및 플레이어 화면",
+            "contents_and_actions_ko": "현재 재생 중인 음악 앨범 아트, 타이틀, 실시간 페이스(BPM), 일시정지/수동 스킵 버튼, 운동 일시중지/종료 버튼."
+          },
+          {
+            "screen_ko": "운동 결과 리포트 화면",
+            "contents_and_actions_ko": "운동 완료 시 전환. 총 운동 시간, 평균 페이스, 함께한 음악 리스트 확인 및 저장."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin과 Jetpack Compose를 활용하여 선언형 UI를 구축하고 개발 속도를 높입니다. 오디오 재생은 안정적인 ExoPlayer를 채택하며, 센서 데이터 처리는 Foreground Service로 백그라운드 안정성을 확보합니다. 크로스플랫폼 대신 안드로이드 네이티브를 선택하여 센서 및 오디오 제어의 지연을 최소화합니다.",
+        "data_and_storage_ko": [
+          "TrackEntity (Room DB): track_id, title, artist, file_path, bpm, duration - 로컬 음원 메타데이터 및 파일 경로 관리.",
+          "WorkoutSessionEntity (Room DB): session_id, start_time, end_time, avg_bpm, track_ids_json - 운동 기록 및 사용된 트랙 이력 저장.",
+          "UserPreference (DataStore): target_bpm, preferred_genre, offline_mode_enabled - 사용자의 기본 설정 상태 저장."
+        ],
+        "mvp_scope_ko": "네트워크 스트리밍 서버 구축 대신 저작권이 해결된 로컬 오디오 파일 10~20곡(다양한 BPM 포함)을 내장하고, 센서 기반 BPM 자동 매칭 및 ExoPlayer 재생, 기본 운동 리포트 저장 기능까지만 구현합니다. 외부 소셜 공유나 타사 음원 연동은 MVP 범위에서 제외합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 오디오 재생 및 센서 연동 프로토타입",
+            "deliverable_and_check_ko": "ExoPlayer로 로컬 음원 재생 확인, SensorManager로 가속도 데이터 및 걸음 수 측정이 정상 동작하는지 로그로 검증."
+          },
+          {
+            "stage_ko": "2단계: BPM 매칭 알고리즘 및 UI 구현",
+            "deliverable_and_check_ko": "측정된 페이스 범위에 따라 알맞은 BPM의 트랙을 선택해 자동 전환하는 로직 구현 및 Jetpack Compose 기반 미디어 플레이어 화면 조작 테스트."
+          },
+          {
+            "stage_ko": "3단계: 데이터 저장 및 운동 리포트 통합",
+            "deliverable_and_check_ko": "Room DB를 통한 세션 기록 저장, 운동 종료 시 리포트 화면 출력 및 앱 안정성 테스트 수행."
+          }
+        ],
+        "possible_extensions_ko": "Wear OS 웨어러블 기기 연동을 통한 손목 센서 데이터 직접 수신, 외부 오픈 오디오 API 연동을 통한 실시간 스트리밍 확장, 친구와 페이스 경쟁하는 소셜 피트니스 기능.",
+        "risks_and_open_decisions_ko": [
+          "센서 오인식 위험: 스마트폰을 손에 들었을 때와 주머니에 넣었을 때의 가속도 차이로 인한 페이스 오차 발생 가능. 필터링 알고리즘 보정 필요.",
+          "BPM 메타데이터 부재: 임의의 오디오 파일에 정확한 BPM 정보를 매칭하는 작업의 수고로움. 초기 버전에서는 수동 태깅 또는 고정 프리셋 매칭으로 해결.",
+          "백그라운드 제약: Android 백그라운드 프로세스 및 센서 수집 제한 정책에 따른 Foreground Service 구현 검토 필수."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 물리적 센서 테스트, 스트리밍 부하 테스트가 완료되지 않은 모바일 앱 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T08:40:39+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2551,
+        "candidatesTokenCount": 1810,
+        "totalTokenCount": 6804,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2551
+          }
+        ],
+        "thoughtsTokenCount": 2443,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:e842c1808ae4897e07ff": {
+      "app_key": "itch:e842c1808ae4897e07ff",
+      "name": "Gochi [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://4xsdev.itch.io/gochi",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:e842c1808ae4897e07ff",
+        "product_kind": "game",
+        "original_experience_ko": "스토어에 명시된 사실에 따르면 원작은 작은 애완동물을 돌보는 시뮬레이션 장르이며, 오만한 성격과 풍자적인 요소를 담고 있습니다. AI 해석에 따르면 원버튼 조작을 통한 제한된 상호작용과 독특한 캐릭터 반응이 핵심 경험으로 추정되나, 구체적인 목표나 상호작용 방식은 알려져 있지 않습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 자존심이 큰 작은 애완동물을 다룬 풍자적 원버튼 시뮬레이션 게임입니다.",
+          "미확인 사항: 구체적인 조작의 판정 방식, 게임의 명확한 승패 조건이나 엔딩 여부는 스토어 설명만으로 알 수 없습니다.",
+          "AI 해석의 한계: 원버튼 입력과 캐릭터 성격 묘사라는 점을 추정했으나 실제 게임 내 연출이나 세부 시스템은 직접 검증되지 않았습니다."
+        ],
+        "valuable_elements_ko": [
+          "원버튼이라는 극단적으로 단순화된 입력 체계: 조작의 진입장을 낮추면서도 단일 선택의 무게를 집중시키는 방식.",
+          "오만하고 풍자적인 캐릭터 페르소나: 단순한 귀여움을 넘어 플레이어에게 독특한 심리적 반응을 유발하는 개성 있는 텍스트 및 반응 연출."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "상사 같은 반려동물: 원버튼 갑을관계 시뮬레이터",
+            "core_idea_ko": "플레이어가 굽실거리며 오만한 미니 생물을 모시는 풍자적 육성 게임으로, 단 하나의 버튼으로 상황에 맞는 굴종 혹은 반발 액션을 수행하며 괴상한 요구를 받아내는 게임입니다.",
+            "what_to_keep_ko": "원버튼을 통한 상호작용 방식과 캐릭터의 높은 자존심에서 오는 풍자적 재미를 계승합니다.",
+            "what_to_change_ko": "일반적인 애완동물 돌보기에서 벗어나, 생물이 플레이어를 지배하는 '갑을 역전' 구조와 직장 풍자 코미디 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "화면 중앙에 떠 있는 오만한 생물의 불만 멘트를 읽은 뒤, 타이밍에 맞춰 원버튼을 눌러 사과하거나 간식을 바치고, 생물의 자존심 게이지가 폭발하지 않도록 유지합니다.",
+            "key_features_ko": [
+              "맥락에 따라 변동되는 원버튼 단일 액션 페이즈",
+              "생물의 오만함 수치에 따른 실시간 텍스트 디스플레이",
+              "자존심 과부하 시 발생하는 엔딩 분기 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트와 텍스트 박스, 단일 입력 리스너만 구현하면 되므로 1인 개발 난이도가 낮으며, 텍스트 라이팅과 연출 타이밍 조절에 리소스를 집중합니다.",
+            "strengths_limits_ko": "직관적인 조작과 독특한 코미디 코드가 강점이나, 원버튼의 단순함으로 인해 플레이 지속 시간이 짧을 수 있어 텍스트 볼륨 확보가 과제입니다."
+          },
+          {
+            "title_ko": "자존심 격파: 원터치 너프 배틀",
+            "core_idea_ko": "극도로 오만한 몬스터의 자존심을 탭 타이밍으로 깎아내리는 리듬 요소 결합형 풍자 시뮬레이션입니다.",
+            "what_to_keep_ko": "자존심 강한 캐릭터 페르소나와 단일 입력 방식을 유지합니다.",
+            "what_to_change_ko": "단순 상태 관리를 넘어 리듬 및 타이밍 판정 요소를 추가하여 버튼 입력의 긴장감을 높입니다.",
+            "mobile_use_or_play_ko": "몬스터가 도발 대사를 뱉을 때 정확한 타이밍에 버튼을 눌러 일침을 가하고, 몬스터의 자존심 수치를 0으로 만드는 스테이지 클리어 방식입니다.",
+            "key_features_ko": [
+              "타이밍 기반 원버튼 타격 시스템",
+              "자존심 수치에 따라 변화하는 몬스터의 표정과 대사",
+              "스테이지별 도발 패턴 변화"
+            ],
+            "solo_mvp_and_effort_ko": "타이밍 검증 로직과 UI 연출이 필요하며, 물리 엔진 없이 2D UI 중심으로 개발하여 1인 제작 부담을 줄입니다.",
+            "strengths_limits_ko": "액션성이 가미되어 손맛이 좋으나, 단순 타이밍 게임으로 변질될 경우 원작의 시뮬레이션 풍자 고유의 맛이 옅어질 수 있습니다."
+          },
+          {
+            "title_ko": "냉소적인 방구석 AI: 원버튼 심리 상담",
+            "core_idea_ko": "사용자를 깔보는 초소형 인공지능 애완동물과 대화하며 묘한 힐링과 풍자를 얻는 미니멀 시뮬레이션입니다.",
+            "what_to_keep_ko": "말버릇이 고약하고 자존심이 강한 캐릭터 특성과 원버튼 상호작용 구조를 계승합니다.",
+            "what_to_change_ko": "동물 대신 시니컬한 가상 AI 비서 컨셉으로 바꾸어, 사용자의 일상 행동을 역으로 평가하고 냉소적인 조언을 던지는 텍스트 시뮬레이션으로 확장합니다.",
+            "mobile_use_or_play_ko": "앱을 켜면 AI가 사용자에게 한심하다는 식의 멘트를 던지고, 사용자는 유일한 버튼을 눌러 변명하거나 무시하며 AI의 호감도와 냉소 지수를 조절합니다.",
+            "key_features_ko": [
+              "상황별 무작위 냉소 텍스트 엔진",
+              "원버튼 상호작용에 따른 성향 변화 시스템",
+              "하루 일과 연동형 상태 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "데이터 구조가 단순하고 텍스트 중심이므로 1인 개발 시 UI와 스크립트 작성에만 집중할 수 있어 구현 난이도가 매우 낮습니다.",
+            "strengths_limits_ko": "개발이 쉽고 중독성이 있지만 콘텐츠 소모 속도가 빠르고 비주얼적 자극이 적다는 한계가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 갑을 역전 관계를 통한 직장 풍자와 텍스트 시뮬레이션의 재미를 극대화했고, 두 번째는 리듬 타이밍을 결합해 조작의 손맛을 강조했으며, 세 번째는 냉소적인 AI 비서 컨셉으로 일상 밀착형 텍스트 소통에 집중했습니다. 첫 번째와 세 번째가 원작의 풍자적 시뮬레이션 결에 가장 잘 맞습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 오만한 애완동물과 풍자라는 핵심 키워드를 가장 잘 살리면서도, 갑을 관계 역전이라는 신선한 설정을 통해 단순한 육성을 넘어선 코믹한 경험을 제공합니다. 원버튼 조작 구조가 게임 플레이와 자연스럽게 결합되어 1인 모바일 개발 환경에서 MVP 구현이 가장 명확하고 효과적입니다.",
+        "next_questions_ko": [
+          "원버튼 입력 외에 드래그나 길게 누르기 등의 추가 입력 허용 여부",
+          "텍스트 콘텐츠의 양과 풍자의 수위가 모바일 유저들에게 얼마나 공감을 얻을지 테스트할 방법"
+        ]
+      },
+      "brief_at": "2026-12-05T09:39:00+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1106,
+        "candidatesTokenCount": 1891,
+        "totalTokenCount": 6566,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1106
+          }
+        ],
+        "thoughtsTokenCount": 3569,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:e842c1808ae4897e07ff",
+        "product_kind": "game",
+        "selected_concept_title_ko": "상사 같은 반려동물: 원버튼 갑을관계 시뮬레이터",
+        "project_goal_and_audience_ko": "일상의 스트레스를 풍자 코미디로 해소하고 싶은 모바일 게이머와 직장인을 대상으로 하며, 오만한 상사 같은 반려동물을 모시는 황당한 상황에서 오는 독특한 유머와 몰입감을 제공하는 모바일 육성 게임입니다.",
+        "source_relation_and_difference_ko": "원작의 원버튼 상호작용 방식과 오만한 펫 페르소나는 그대로 유지하되, 일반적인 애완동물 돌보기에서 벗어나 직장 내 '갑을 관계'를 연상시키는 풍자적 권력 역전 구조와 실시간 텍스트 반응 시스템을 결합하여 코믹함을 강화했습니다.",
+        "core_user_experience_ko": "플레이어는 화면 중앙에 위치한 오만한 반려동물의 불만 멘트와 무리한 요구를 읽고, 상황에 알맞은 타이밍에 단일 버튼을 탭하여 굽실거리거나 반발하는 액션을 수행합니다. 시스템은 입력 타이밍과 펫의 자존심 수치에 따라 즉각적인 텍스트 변화와 게이지 증감을 피드백으로 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "맥락 반응형 원버튼 액션 시스템",
+            "user_action_and_behavior_ko": "사용자는 단일 버튼을 터치하여 펫의 요구에 굴종하거나 반발합니다. 펫의 대사 맥락에 맞는 올바른 타이밍에 입력해야 자존심 게이지가 안정적으로 유지됩니다.",
+            "practical_implementation_ko": "단일 UI Button 컴포넌트에 OnClick 이벤트 리스너를 연결하고, 현재 펫의 상태 코드(State ID)에 따라 분기 처리를 수행하는 단순 FSM(유한 상태 머신) 로직으로 구현합니다."
+          },
+          {
+            "feature_ko": "실시간 자존심 게이지 및 텍스트 디스플레이",
+            "user_action_and_behavior_ko": "펫의 대사가 타이핑 효과와 함께 출력되며, 플레이어의 대처에 따라 자존심 게이지가 실시간으로 증감합니다. 게이지가 과부하되면 게임 오버 또는 특수 엔딩이 트리거됩니다.",
+            "practical_implementation_ko": "대사 텍스트 데이터는 JSON 파일로 외부에 분리하여 관리하고, 코루틴을 활용한 텍스트 타이핑 연출과 UI Slider를 통한 게이지 바 바인딩을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 육성 화면",
+            "contents_and_actions_ko": "화면 상단에 오만한 펫 스프라이트와 대사 텍스트 박스, 중앙에 자존심 게이지, 하단에 단일 액션 버튼이 배치되어 실시간으로 상호작용이 이루어집니다."
+          },
+          {
+            "screen_ko": "엔딩 및 결과 화면",
+            "contents_and_actions_ko": "자존심 게이지가 최대치에 도달하거나 특정 조건을 만족했을 때 전환되며, '강제 해고' 또는 '굴욕 승진' 등의 풍자적 엔딩 텍스트와 재시작 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 모바일 게임 개발을 위해 Godot Engine 또는 Unity를 사용하며, C# 혹은 GDScript를 활용하여 텍스트 데이터 파싱과 단일 입력 판정 로직을 간결하게 구성합니다. 복잡한 네트워크나 대형 물리 엔진이 불필요하므로 빌드 용량이 작고 모바일 터치 반응 속도가 빠른 것이 장점입니다.",
+        "data_and_storage_ko": [
+          "펫 대사 및 이벤트 데이터 (JSON): 펫의 대사 텍스트, 요구 조건, 정답 입력 타입 등을 정의하며 앱 로드 시 메모리에 적재합니다.",
+          "플레이어 세션 데이터 (SharedPreferences / Local JSON): 현재 생존 시간, 누적 굴종 횟수, 해금된 엔딩 기록을 로컬 스토리지에 저장 및 복구합니다."
+        ],
+        "mvp_scope_ko": "단일 펫 캐릭터, 30종의 고정 대사 및 텍스트 이벤트, 단일 버튼 입력 판정, 그리고 2가지 분기 엔딩만을 포함하여 핵심 풍자 경험과 원버튼 루프를 빠르게 검증할 수 있는 최소 기능 세트로 구성합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 루프 및 단일 버튼 프로토타입",
+            "deliverable_and_check_ko": "화면 터치 시 텍스트가 변경되고 게이지가 증감하는 기본 스크립트 작성. 단일 버튼 입력이 정상 작동하는지 에디터 환경에서 확인."
+          },
+          {
+            "stage_ko": "2단계: 텍스트 시스템 및 데이터 연동",
+            "deliverable_and_check_ko": "JSON 기반 펫 대사 데이터 로더 구현 및 타이핑 효과 연출 적용. 대사가 순차적으로 출력되는지 기능 점검."
+          },
+          {
+            "stage_ko": "3단계: UI 연출 및 엔딩 분기 구현",
+            "deliverable_and_check_ko": "자존심 게이지 과부하에 따른 엔딩 화면 전환 구현. 모바일 빌드 후 터치 반응 속도 및 레이아웃 점검."
+          }
+        ],
+        "possible_extensions_ko": "추후 다채로운 성격을 가진 상사/펫 캐릭터 추가, 오피스 배경 커스텀 아이템, 텍스트 볼륨 확장 및 사운드/효과음 도입.",
+        "risks_and_open_decisions_ko": [
+          "원버튼 방식의 단순함으로 인해 플레이 지속 시간이 짧을 수 있으므로, 텍스트의 풍자적 재미와 빠른 템포 조정이 필수적임.",
+          "입력 타이밍의 판정 난이도와 게이지 증감 수치는 실제 프로토타입 테스트를 통해 최적값을 결정해야 하는 미확정 과제로 남김."
+        ],
+        "draft_status_ko": "본 문서는 '상사 같은 반려동물: 원버튼 갑을관계 시뮬레이터'의 개념을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않은 계획 단계의 자료입니다."
+      },
+      "plan_at": "2026-12-05T09:39:18+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1767,
+        "candidatesTokenCount": 1575,
+        "totalTokenCount": 6081,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1767
+          }
+        ],
+        "thoughtsTokenCount": 2739,
+        "serviceTier": "standard"
+      }
+    },
+    "google:net.commseed.gp.sa010001": {
+      "app_key": "google:net.commseed.gp.sa010001",
+      "name": "[グリパチ]オールスターII",
+      "developer": "CommSeed Corporation",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.commseed.gp.sa010001&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:net.commseed.gp.sa010001",
+        "product_kind": "game",
+        "original_experience_ko": "1989년 출시된 농구 테마의 하네모노 파칭코 기기를 디지털 환경에서 재현하고, 온라인 플랫폼(그리파치)을 통해 가상 홀 경험을 제공하는 시뮬레이션 게임입니다. 원본의 공개된 사실은 1989년 SANKYO의 기기라는 점이며, 물리 엔진을 통한 구슬의 움직임과 가상 홀의 소셜 요소가 핵심 경험으로 해석됩니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 1989년 등장한 농구 테마의 하네모노 파칭코 기기 올스타II의 시뮬레이션 앱이며, 그리파치 온라인 홀 플랫폼에 종속되어 있음.",
+          "스토어 확인 사실: Android 9 이상, RAM 4GB 이상 요구, 약 190MB 용량 및 Wi-Fi 권장.",
+          "해석의 한계: 구체적인 물리 엔진의 구현 방식, 내부 확률 로직, 플랫폼 연동 API 세부 사항은 스토어 설명만으로 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "하네모노 특유의 기믹 구조: 핀에 부딪히며 구슬이 튀는 예측 불허의 물리 운동과 특정 조건(개폐 구조) 달성 시 득점하는 재미.",
+          "레트로 테마와 감성: 1989년 농구 테마라는 독특한 시각적 컨셉과 향수 자극."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "바스켓 피직스 볼트",
+            "core_idea_ko": "하네모노 파칭코의 핀볼 물리 요소를 활용해, 유저가 직접 발사 각도와 핀 배치를 조절하며 골을 넣는 스테이지 클리어형 물리 퍼즐 게임입니다.",
+            "what_to_keep_ko": "구슬이 핀에 부딪히며 튀는 물리적 연산과 득점 시 열리는 하네모노 특유의 개폐 기믹 구조를 계승합니다.",
+            "what_to_change_ko": "단순 도박성 시뮬레이션에서 탈피하여, 각 스테이지별 미션을 해결하는 물리 퍼즐 및 슈팅 게임으로 규칙을 변경합니다.",
+            "mobile_use_or_play_ko": "스테이지에 진입해 장애물 배치를 확인하고, 터치 드래그로 발사 파워와 각도를 설정한 뒤 구슬을 쏴 득점 목표를 달성합니다.",
+            "key_features_ko": [
+              "2D 물리 엔진 기반의 구슬 반사 및 궤적 시뮬레이션",
+              "하네모노 개폐 기믹을 활용한 스테이지별 퍼즐 요소",
+              "스테이지 클리어에 따른 커스텀 핀 부품 해제"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 2D 물리 엔진을 활용해 기본 발사 및 충돌 처리 시스템을 구축하고, 10개의 기본 스테이지를 구현하는 범위로 1인 개발이 가능합니다.",
+            "strengths_limits_ko": "직관적인 조작과 높은 대중성을 가지나, 퍼즐 기믹이 단조로워질 경우 플레이 루프가 지루해질 수 있는 약점이 있습니다."
+          },
+          {
+            "title_ko": "메카닉 바스켓 덱파치",
+            "core_idea_ko": "파칭코의 구슬 낙하 재미와 로그라이크 덱빌딩을 결합하여, 매 라운드 특수 핀과 구슬을 수집해 보드를 커스터마이징하고 고득점을 노리는 전략 게임입니다.",
+            "what_to_keep_ko": "구슬이 보드 위를 떨어지며 벌어지는 무작위성과 특수 구조물과의 상호작용에서 오는 카타르시스를 계승합니다.",
+            "what_to_change_ko": "정적이고 고정된 기기 시뮬레이션에서 벗어나, 매 판 무작위로 등장하는 부품을 조합해 자신만의 파칭코 보드를 만드는 전략성을 추가합니다.",
+            "mobile_use_or_play_ko": "상점에서 특수 핀과 구슬을 드래프트하여 보드에 배치한 뒤 구슬을 발사하고, 누적된 점수로 적의 웨이브를 돌파합니다.",
+            "key_features_ko": [
+              "무작위 핀 및 특수 구슬 드래프트 시스템",
+              "보드 커스터마이징을 통한 시너지 조합",
+              "웨이브 클리어 및 성장 로그라이크 루프"
+            ],
+            "solo_mvp_and_effort_ko": "기본 파칭코 물리 판정 위에 간단한 카드/아이템 드래프트 UI와 3개 웨이브의 스테이지 구성을 결합하여 구현합니다.",
+            "strengths_limits_ko": "뛰어난 리플레이성과 전략적 재미를 제공하지만, 밸런스 조정과 확률 체감 설계에 많은 개발 공수가 소요됩니다."
+          },
+          {
+            "title_ko": "레트로 홀 타이쿤: 바스켓 1989",
+            "core_idea_ko": "1989년 레트로 파칭코 홀을 운영하는 경영 시뮬레이션으로, 다양한 하네모노 기기를 배치하고 손님을 모아 홀을 확장하는 방치형 타이쿤 게임입니다.",
+            "what_to_keep_ko": "1989년 농구 테마 하네모노 기기라는 원작의 고유한 소재와 레트로 아케이드 감성을 계승합니다.",
+            "what_to_change_ko": "유저가 직접 구슬을 조작하는 플레이어가 아니라, 기기를 수집하고 홀을 꾸미는 경영자 시점으로 전환하여 방치형 성장 구조를 도입합니다.",
+            "mobile_use_or_play_ko": "홀에 하네모노 기기를 설치하고 손님의 자동 플레이를 지켜보며 수입을 모아 인테리어와 신규 기기를 업그레이드합니다.",
+            "key_features_ko": [
+              "레트로 하네모노 기기 수집 및 업그레이드",
+              "홀 인테리어 커스터마이징 시스템",
+              "방치형 재화 수집 및 자동 진행 루프"
+            ],
+            "solo_mvp_and_effort_ko": "기본 재화 생산 타이머와 픽셀 아트 기기 배치 UI, 간단한 수치 성장 공식을 중심으로 1인 개발이 용이합니다.",
+            "strengths_limits_ko": "대중적인 장르로 개발 난이도가 낮고 진입장벽이 적지만, 파칭코 고유의 실시간 물리 조작 손맛이 희석된다는 한계가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 물리 퍼즐을 통해 즉각적인 조작의 재미를 주며, 두 번째 아이디어는 로그라이크를 통해 높은 리플레이성을 확보하고, 세 번째 아이디어는 방치형 경영을 통해 캐주얼한 접근성을 제공합니다. 제작 부담은 세 번째가 가장 낮고, 두 번째가 가장 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 '구슬의 물리적 움직임과 득점 기믹'을 가장 직관적으로 살리면서도 도박성 시뮬레이션의 한계를 벗어나 대중적인 퍼즐 게임으로 발전시켰습니다. 2D 물리 엔진 기반으로 1인 모바일 개발이 현실적으로 가능하며 불확실성을 최소화할 수 있습니다.",
+        "next_questions_ko": [
+          "2D 물리 엔진에서 하네모노 특유의 튕김 궤적을 유저가 예측하기 쉽게 시각화할 수 있는가?",
+          "퍼즐 스테이지의 목표가 단순 득점을 넘어 반복 플레이할 동기를 충분히 제공하는가?"
+        ]
+      },
+      "brief_at": "2026-12-05T10:02:50+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1518,
+        "candidatesTokenCount": 1911,
+        "totalTokenCount": 7415,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1518
+          }
+        ],
+        "thoughtsTokenCount": 3986,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:net.commseed.gp.sa010001",
+        "product_kind": "game",
+        "selected_concept_title_ko": "바스켓 피직스 볼트",
+        "project_goal_and_audience_ko": "하네모노 파칭코의 핀볼 물리 요소를 활용해, 유저가 직접 발사 각도와 핀 배치를 조절하며 골을 넣는 스테이지 클리어형 물리 퍼즐 게임입니다. 레트로 감성을 선호하며 직관적인 조작으로 가벼운 두뇌 플레이와 타격감을 즐기는 캐주얼 게이머를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 구슬의 물리적 반사 운동과 하네모노 특유의 개폐 기믹 구조를 계승하되, 도박성 시뮬레이션 요소를 완전히 배제하고 전략적 궤적 계산과 퍼즐 클리어 중심의 게임플레이로 재해석했습니다.",
+        "core_user_experience_ko": "유저는 화면 하단에서 터치 앤 드래그로 구슬의 발사 각도와 파워를 조절합니다. 손을 떼면 구슬이 발사되어 핀들에 부딪히며 튀어 오르고, 특정 핀을 타격해 하네모노 골대 셔터를 개방한 뒤 최종적으로 바스켓에 구슬을 골인시켜 스테이지를 클리어하는 쾌감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "2D 물리 기반 발사 및 반사 시스템",
+            "user_action_and_behavior_ko": "유저가 드래그 거리와 각도로 벡터를 지정하면 구슬이 발사되며, 물리 엔진이 핀과의 충돌, 반발력, 중력을 계산해 실시간 궤적을 보여줍니다.",
+            "practical_implementation_ko": "Unity 2D의 Rigidbody2D와 PhysicsMaterial2D를 활용해 반발 계수를 설정하고, LineRenderer를 이용해 발사 전 예상 반사 궤적 가이드를 시각화합니다."
+          },
+          {
+            "feature_ko": "하네모노 개폐 기믹 퍼즐 연동",
+            "user_action_and_behavior_ko": "구슬이 특정 스위치 핀에 명중하면 골대를 막고 있던 셔터가 일정 시간 열리며, 이 타이밍에 맞춰 골인시키면 스테이지가 클리어됩니다.",
+            "practical_implementation_ko": "충돌 감지 트리거(Trigger Collider)와 상태 관리 스크립트를 연결하여, 조건 만족 시 애니메이션 트리거 작동 및 콜라이더 활성/비활성화를 제어합니다."
+          },
+          {
+            "feature_ko": "스테이지 클리어 및 커스텀 부품 해제",
+            "user_action_and_behavior_ko": "스테이지를 클리어한 성과(별점, 남은 구슬 수)에 따라 다음 스테이지가 열리고 특수 반사 핀 등의 부품을 해제할 수 있습니다.",
+            "practical_implementation_ko": "JSON 기반 스테이지 레벨 디자인 데이터를 로드하고, PlayerPrefs 또는 로컬 SQLite를 통해 유저의 클리어 기록과 해제 상태를 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 월드맵 화면",
+            "contents_and_actions_ko": "레트로 농구장 컨셉의 스테이지 셀렉트 맵. 클리어한 스테이지와 별점 표시, 스테이지 아이콘 터치 시 플레이 화면으로 진입."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "상단에 목표 점수 및 남은 구슬 수 HUD, 중앙에 핀과 하네모노 기믹 배치, 하단에 드래그 조작 영역. 골인 시 클리어 팝업 노출."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 개발이 용이하고 2D 물리 엔진(Box2D)이 안정적으로 내장된 Unity 엔진을 선택합니다. UI는 uGUI를 활용해 가볍고 빠르게 구성하며, 1인 개발 환경에서 빌드 및 디버깅 주기를 최소화합니다.",
+        "data_and_storage_ko": [
+          "StageData: 스테이지 번호, 핀 위치 좌표 및 타입, 목표 골인 횟수, 제한 구슬 수를 담은 정적 JSON 데이터.",
+          "UserData: 플레이어가 달성한 최고 별점, 해제된 스테이지 인덱스, 획득한 커스텀 부품 리스트를 PlayerPrefs를 통해 로컬 저장."
+        ],
+        "mvp_scope_ko": "기초적인 2D 물리 반사, 하네모노 개폐 기믹 1종, 10개의 기본 스테이지와 로컬 세이브 기능만 포함한 최소 기능 제품(MVP)을 구성합니다. 사운드와 화려한 파티클 효과는 MVP 이후로 미룹니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 물리 엔진 및 발사 프로토타입 구축",
+            "deliverable_and_check_ko": "Unity 프로젝트 생성, 터치 드래그에 따른 구슬 발사 및 핀 충돌 반사 구현. 조작감과 물리 속도가 직관적인지 에디터에서 확인."
+          },
+          {
+            "stage_ko": "2단계: 하네모노 기믹 및 스테이지 로직 구현",
+            "deliverable_and_check_ko": "스위치 핀 충돌 시 골대 개폐 기능 및 골인 판정 시스템 추가. 3개의 테스트 스테이지를 제작해 클리어 루프 검증."
+          },
+          {
+            "stage_ko": "3단계: UI 및 로컬 데이터 저장 연동",
+            "deliverable_and_check_ko": "메인 월드맵, 플레이 HUD, 클리어 팝업 UI 연결 및 스테이지 진행 상태 저장/로드 테스트 수행."
+          }
+        ],
+        "possible_extensions_ko": "유저가 직접 핀을 배치하고 스테이지를 공유하는 '스테이지 에디터' 기능과 다양한 특수 효과를 가진 특수 구슬 아이템의 도입.",
+        "risks_and_open_decisions_ko": [
+          "기기별 프레임 변동에 따른 물리 연산 오차 발생 가능성 (FixedUpdate를 통한 물리 스텝 고정으로 완화 검토).",
+          "하네모노 기믹의 개폐 타이밍과 퍼즐 난이도의 밸런스 조정 필요.",
+          "레트로 농구 테마의 시각적 가시성과 조작의 직관성 간 균형 유지 방안."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 모바일 게임 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T10:03:08+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2152,
+        "candidatesTokenCount": 1631,
+        "totalTokenCount": 5961,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2152
+          }
+        ],
+        "thoughtsTokenCount": 2178,
+        "serviceTier": "standard"
+      }
     }
   }
 }

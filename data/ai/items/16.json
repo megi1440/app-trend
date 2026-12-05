@@ -16450,6 +16450,634 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-03"
+    },
+    "apple:6766267906": {
+      "app_key": "apple:6766267906",
+      "name": "Tiny Bookshop",
+      "developer": "Skystone Games Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/tiny-bookshop/id6766267906?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:47:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "TRY BEFORE YOU BUY You can try the first three days of the game for free! And if you like it, the full Tiny Bookshop experience is only a one-time purchase away! There are no ads or micro transactions in the game. Leave everything behind and open a tiny bookshop by the sea in this cozy narrative management game. Stock your tiny bookshop with different books and items, set up your own shop in scenic locations, and run your second-hand bookshop while getting to know the locals. Tiny Bookshop is an indie game made with love by a small team of book lovers, meant to bring a tiny utopia where bookselling dreams can come true to YOUR screens! HIGHLIGHTS * Decorate your Tiny Bookshop with the items you collect. Are you into absolutely plastering it with plants? Maybe a spooky candle-lit atmosphere is more your style? Every item also has an effect on your customers and can introduce new mechanics. * Recommend real books to your customers, match the right book to the right person – or try to expand their literary horizon! Sometimes they just need a little help finding a book they will love! * Befriend Bookstonbury's quirky cast of characters and help each other out! * Stock books of different genres to satisfy the locals’ reading habits and watch your customers trickle in. Every place around town attracts a slightly different crowd, so get to know your audience and become a master bookseller! * Explore the scenic places of charming Bookstonbury-by-the-Sea and learn the ins and outs of the town. Discover its long history – what happened at the Castle Ruins? And who was the mysterious St. Bookston really? * Discover secrets, collect items and grow your stamp collection as you explore the nooks and crannies of Bookstonbury. Who knows what else you'll find?",
+      "analysis": {
+        "app_key": "apple:6766267906",
+        "summary_ko": "Tiny Bookshop은 바닷가 마을에서 작은 서점을 운영하는 서사 중심의 경영 게임입니다. 플레이어는 서점을 꾸미고 손님에게 책을 추천하며 마을 사람들과 관계를 맺습니다. 아늑한 분위기 속에서 서점 운영의 꿈을 실현하는 경험을 제공합니다.",
+        "features_ko": [
+          "다양한 아이템을 수집하여 서점 내부를 자유롭게 꾸밀 수 있습니다.",
+          "손님의 취향에 맞는 책을 추천하여 문학적 경험을 확장합니다.",
+          "마을 주민들과 교류하며 그들의 이야기를 듣고 도움을 주고받습니다.",
+          "다양한 장르의 책을 구비하여 마을 사람들의 독서 습관을 만족시킵니다.",
+          "마을 곳곳을 탐험하며 숨겨진 역사와 비밀을 발견합니다."
+        ],
+        "noteworthy_ko": "경영 요소와 서사적 상호작용을 결합한 점이 흥미롭습니다. 아이템 배치가 손님에게 영향을 주는 메커니즘은 단순한 경영을 넘어 전략적 재미를 더할 것으로 추정됩니다.",
+        "development_ko": "대화 시스템과 아이템 배치에 따른 데이터 관리 구조가 핵심입니다. 마을 주민들의 퀘스트와 서점 경영 데이터를 연결하는 로직이 필요하며, 아늑한 분위기를 위한 아트워크와 사운드 제작 부담이 큽니다. 밸런스보다는 서사의 흐름을 유지하는 테스트가 중요합니다.",
+        "idea_ko": "손님의 대화 키워드를 분석하여 그에 맞는 책을 자동으로 추천해 주는 AI 기반 추천 시스템을 도입하면 몰입감이 높아질 것입니다.",
+        "highlights_ko": [
+          "아이템 배치에 따라 손님 반응이 달라지는 경영 시스템이 있습니다.",
+          "마을 주민들과의 상호작용을 통해 서사가 진행됩니다."
+        ],
+        "systems_ko": [
+          "아이템 배치 및 인테리어 시스템",
+          "손님 취향 분석 및 책 추천 로직",
+          "대화 및 퀘스트 관리 시스템",
+          "재고 및 판매 데이터 관리",
+          "마을 탐험 및 수집 요소 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "경영 게임의 기본 로직은 구현하기 어렵지 않으나, 서사 중심의 게임이므로 대화 스크립트와 퀘스트 데이터의 양이 많아 관리가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "서점 아이템 배치 기능",
+            "책 판매 및 재고 관리",
+            "기본적인 대화 시스템"
+          ],
+          "defer": [
+            "복잡한 마을 탐험 요소",
+            "방대한 퀘스트 분기"
+          ],
+          "risks": [
+            "콘텐츠(책, 대화) 제작의 높은 노동력",
+            "반복적인 경영 루프의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중고 악기점 경영",
+            "concept": "책 대신 악기를 수리하고 판매하는 경영 게임입니다. 악기 상태에 따라 연주 소리가 달라지는 요소를 추가합니다.",
+            "first_step": "악기 상태값에 따른 판매가 산정 로직 구현."
+          },
+          {
+            "title": "희귀 식물원 경영",
+            "concept": "식물을 키우고 손님에게 맞는 식물을 추천하는 게임입니다. 식물마다 관리 난이도가 다릅니다.",
+            "first_step": "식물 성장 주기와 환경 데이터 관리 시스템."
+          }
+        ],
+        "recommendation_ko": "서사 중심의 경영 게임을 만들고 싶은 개발자에게 추천합니다. 데이터 기반의 상호작용 시스템을 설계하는 법을 배우기에 적합합니다.",
+        "source_limitations_ko": "게임 내 구체적인 책 추천 알고리즘이나 대화 분기 시스템의 구조는 확인되지 않았습니다. 인앱 결제나 광고 제거 기능의 구현 방식은 설명에 없습니다.",
+        "name": "Tiny Bookshop",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/tiny-bookshop/id6766267906?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:1096040508": {
+      "app_key": "apple:1096040508",
+      "name": "ＴＯＨＯシネマズ　公式アプリ",
+      "developer": "TOHOシネマズ株式会社",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/%EF%BD%94%EF%BD%8F%EF%BD%88%EF%BD%8F%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%BA-%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id1096040508",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:51:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "国内最大級の映画館チェーン「ＴＯＨＯシネマズ」の公式アプリ！ 映画がもっと日常になる情報・機能が満載です！ ◆いつでもどこでも簡単チケット購入 個人情報を事前登録することで、チケット購入がさらに簡単・便利になりました。 また、気になる映画をマイリストに登録しておけば、スムーズに作品情報の確認もできます。 ◆お得なクーポン アプリだけのお得なクーポンが満載！ ◆チケットを購入して抽選キャンペーンに挑戦！ チケットをアプリから購入して劇場で飲食やグッズを購入すると、抽選キャンペーンに挑戦することができます！ 映画ご鑑賞券や割引クーポン獲得のチャンス！ ◆気になる作品は友達にシェア 気になる作品をシェアした後、シェアされた人が、あなたが送ったURLからチケット購入すれば、おトクなクーポン獲得のチャンス！ ※シェアされた人が映画鑑賞後、シェアした人にクーポンが 付与されます。 ※受け取れるクーポンは1作品につき1つまでとなります。 ◆Yahoo!映画作品ユーザーレビューと連携 ＴＯＨＯシネマズで映画を観た後は、Yahoo!映画で感想をレビューしよう！ ◆ＴＯＨＯシネマズマガジン 映画の最新情報が満載の「ＴＯＨＯシネマズマガジン」の記事を読むことができます。 ※iPadはサポートしておりません。",
+      "analysis": {
+        "app_key": "apple:1096040508",
+        "summary_ko": "TOHO 시네마즈 공식 앱은 영화 예매와 최신 영화 정보를 제공하는 서비스입니다. 사용자는 앱을 통해 티켓을 예매하고, 마이리스트를 통해 관심 작품을 관리할 수 있습니다. 또한 앱 전용 쿠폰과 캠페인 참여 기회를 제공합니다.",
+        "features_ko": [
+          "사전 등록된 정보를 통해 간편하게 영화 티켓을 예매할 수 있습니다.",
+          "관심 있는 영화를 마이리스트에 등록하여 정보를 확인할 수 있습니다.",
+          "앱 전용 쿠폰을 제공하여 할인 혜택을 받을 수 있습니다.",
+          "티켓 구매 후 캠페인에 응모하여 경품을 받을 수 있습니다.",
+          "친구와 영화 정보를 공유하고 쿠폰을 획득할 수 있습니다."
+        ],
+        "noteworthy_ko": "영화 예매라는 핵심 기능에 소셜 공유와 캠페인 요소를 결합하여 사용자 참여를 유도하는 전략이 흥미롭습니다. 리뷰 플랫폼과의 연동을 통해 생태계를 확장한 점도 주목할 만합니다.",
+        "development_ko": "실시간 좌석 예매 시스템과 결제 API 연동이 핵심입니다. 사용자별 쿠폰 관리 및 캠페인 응모 로직이 필요하며, 소셜 공유를 위한 딥링크 구현이 중요합니다. 많은 사용자가 동시에 접속하는 예매 오픈 시점의 서버 부하 처리가 기술적 관건입니다.",
+        "idea_ko": "사용자의 영화 관람 취향을 분석하여 비슷한 장르의 영화가 개봉할 때 알림을 보내주는 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "간편한 예매 시스템으로 사용자 편의성을 극대화했습니다.",
+          "소셜 공유와 캠페인을 결합하여 사용자 참여를 활성화합니다."
+        ],
+        "systems_ko": [
+          "실시간 좌석 예매 및 결제 시스템",
+          "사용자 마이리스트 관리 시스템",
+          "쿠폰 및 캠페인 관리 시스템",
+          "소셜 공유 및 딥링크 시스템",
+          "영화 정보 및 리뷰 연동 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 좌석 예매 시스템은 데이터 정합성이 매우 중요하며, 결제 및 보안 처리가 복잡하여 1인 개발자가 구현하기에 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "영화 목록 조회",
+            "좌석 선택 및 예매 로직",
+            "사용자 로그인"
+          ],
+          "defer": [
+            "캠페인 응모 시스템",
+            "소셜 공유 쿠폰 기능",
+            "외부 리뷰 플랫폼 연동"
+          ],
+          "risks": [
+            "예매 데이터 동기화 오류",
+            "결제 보안 및 개인정보 보호",
+            "서버 트래픽 처리"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영화 관람 기록장",
+            "concept": "관람한 영화에 대한 별점과 짧은 감상평을 기록하고 나만의 영화 다이어리를 만듭니다.",
+            "first_step": "영화 관람 기록을 저장하고 목록으로 보여주는 기능을 구현합니다."
+          },
+          {
+            "title": "좌석 추천 서비스",
+            "concept": "사용자의 선호 좌석 위치(중앙, 통로 등)를 분석하여 예매 시 우선 추천해 줍니다.",
+            "first_step": "사용자별 선호 좌석 데이터를 저장하고 예매 시 해당 좌석을 강조하는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "예매 시스템의 기본 로직과 사용자 참여 유도 전략을 배우기에 좋습니다. 다만, 실제 서비스는 높은 수준의 서버 안정성과 보안이 요구됩니다.",
+        "source_limitations_ko": "소개문에는 예매 시스템의 데이터베이스 구조, 결제 API 명세, 서버 부하 분산 전략에 대한 정보가 없습니다.",
+        "name": "ＴＯＨＯシネマズ　公式アプリ",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%EF%BD%94%EF%BD%8F%EF%BD%88%EF%BD%8F%E3%82%B7%E3%83%8D%E3%83%9E%E3%82%BA-%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id1096040508",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 95,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:1012298403": {
+      "app_key": "apple:1012298403",
+      "name": "Don't Starve: Pocket Edition",
+      "developer": "Klei",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/dont-starve-pocket-edition/id1012298403?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:53:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "***NOTE: Don't Starve requires iOS 8 and at least an iPhone 5, iPad 3, or iPad mini 2. Due to memory constraints, it will not run on older devices.*** Don’t Starve: Pocket Edition, brings the hit PC game enjoyed by over 4 million players to the iPhone and iPad. Now you can experience the uncompromising wilderness survival game full of science and magic on the go! Play as Wilson, an intrepid Gentleman Scientist who has been trapped and transported to a mysterious wilderness world. Wilson must learn to exploit his environment and its inhabitants if he ever hopes to escape and find his way back home. Enter a strange and unexplored world full of strange creatures, dangers, and surprises. Gather resources to craft items and structures that match your survival style. Play your way as you unravel the mysteries of this strange land. ******************************************************** Awards: - Independent Games Festival: Grand Prize Nominee - Independent Games Festival: Excellence in Design Nominee - Independent Games Festival: Audience Award Nominee - Capsule Computers: Editor’s Choice - Indie Game Reviewer: Game of the Year Key Features: Optimized for Touch: New intuitive touch interface lets you explore, fight, craft and manage inventory with ease. Uncompromising Survival & World Exploration: No instructions. No help. No hand holding. Start with nothing and craft, hunt, research, farm and fight to survive. Dark and Whimsical Visuals: 2D characters and odd creatures inhabiting a unique 3D world. Randomly Generated New Worlds: Want a new map? No problem! At any time you can generate a new living and breathing world that hates you and wants you to die.",
+      "analysis": {
+        "app_key": "apple:1012298403",
+        "summary_ko": "Don't Starve: Pocket Edition은 과학과 마법이 공존하는 미지의 야생에서 살아남는 생존 게임입니다. 플레이어는 윌슨이라는 과학자가 되어 낯선 세계에 갇힌 채 자원을 수집하고 도구를 제작하며 생존해야 합니다. 별도의 튜토리얼 없이 스스로 환경을 탐험하며 위험을 극복하는 것이 핵심 경험입니다.",
+        "features_ko": [
+          "터치 인터페이스에 최적화된 조작으로 탐험, 전투, 제작, 인벤토리 관리를 수행합니다.",
+          "튜토리얼이나 도움말 없이 플레이어가 직접 생존 방식을 터득해야 합니다.",
+          "자원을 수집하고 사냥, 연구, 농사 등을 통해 생존에 필요한 도구와 구조물을 제작합니다.",
+          "2D 캐릭터와 독특한 3D 세계가 결합된 어둡고 기발한 시각적 스타일을 제공합니다.",
+          "플레이할 때마다 무작위로 생성되는 새로운 세계에서 생존을 시도합니다."
+        ],
+        "noteworthy_ko": "튜토리얼을 배제한 불친절한 게임 디자인이 플레이어의 탐구심을 자극하는 핵심 요소입니다. 2D 캐릭터와 3D 배경의 시각적 조화는 기술적으로 흥미로운 구성이며, 무작위 맵 생성 시스템이 높은 반복 플레이 가치를 제공합니다.",
+        "development_ko": "핵심 구현 기술로는 절차적 맵 생성 알고리즘과 아이템 조합 시스템이 중요합니다. 콘텐츠 제작 측면에서는 다양한 생존 아이템과 생물 개체군을 설계하는 데 많은 시간이 소요됩니다. 밸런스 측면에서는 플레이어의 생존 난이도를 적절히 조절하는 것이 가장 큰 과제입니다.",
+        "idea_ko": "생존 자원을 관리하며 기지를 확장하는 '타일 기반 생존 전략' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "무작위로 생성되는 생존 환경으로 매번 새로운 도전이 가능합니다.",
+          "과학과 마법이 섞인 독특한 세계관과 어두운 아트 스타일이 특징입니다."
+        ],
+        "systems_ko": [
+          "절차적 맵 생성 시스템",
+          "아이템 제작 및 조합 시스템",
+          "상태 이상 및 생존 수치 관리 시스템",
+          "실시간 전투 및 AI 행동 트리",
+          "인벤토리 및 자원 관리 UI"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "생존 게임은 다양한 아이템 간의 상호작용과 복잡한 밸런스 조정이 필요합니다. 1인 개발 시 방대한 콘텐츠 양과 시스템 간의 유기적인 연결을 구현하는 데 높은 숙련도가 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 상호작용",
+            "자원 수집 및 인벤토리",
+            "간단한 제작 시스템",
+            "시간 흐름에 따른 생존 수치 감소"
+          ],
+          "defer": [
+            "복잡한 마법 시스템",
+            "다양한 생물군계",
+            "멀티플레이어 기능"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 짧은 플레이 타임",
+            "시스템 간 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "타일 생존 전략",
+            "concept": "타일로 구성된 맵을 탐험하며 자원을 확보하고 기지를 방어하는 전략 게임입니다. 각 타일마다 다른 환경과 자원이 배치되어 전략적 선택이 중요합니다.",
+            "first_step": "타일 맵 생성과 캐릭터 이동 및 자원 채집 시스템을 프로토타입으로 구현합니다."
+          },
+          {
+            "title": "계절별 생존 일지",
+            "concept": "계절 변화에 따라 생존 방식이 완전히 바뀌는 생존 시뮬레이션입니다. 겨울에는 난방, 여름에는 식량 보존 등 계절별 특수 과제를 해결해야 합니다.",
+            "first_step": "계절에 따른 환경 변화와 그에 따른 자원 획득 확률 변화 시스템을 설계합니다."
+          }
+        ],
+        "recommendation_ko": "생존 게임의 핵심 메커니즘인 '자원 수집-제작-생존'의 순환 구조를 배우기에 좋습니다. 시스템 간의 유기적인 연결을 고민하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 내부 코드 구조나 데이터 관리 방식이 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능에 대한 정보는 확인되지 않습니다.",
+        "name": "Don't Starve: Pocket Edition",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/dont-starve-pocket-edition/id1012298403?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:1134371550": {
+      "app_key": "apple:1134371550",
+      "name": "PASS by KT",
+      "developer": "KT Corporation",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/pass-by-kt/id1134371550",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "※ iPhone SE(1세대) 이상부터 이용 가능 [서비스 소개] - PASS앱을 통해 쉽고 빠른 인증부터 금융상품 비교까지 다양한 생활서비스를 누리세요. [서비스 대상] - KT 모바일/KT MVNO(알뜰폰) 고객 ※ 만 14세 이상의 모바일 이용고객이라면 누구나 편리하게 이용 가능합니다. ※ 휴대폰 본인확인이 가능한 외국인 및 법인명의 본인확인 서비스에 가입한 법인고객도 이용 가능합니다. (단, 만 19세 및 법인명의 휴대폰은 휴대폰 소액결제 이용불가) [주요 기능] - 간편본인확인: PASS에 등록한 PIN 6자리, 지문, Face ID로 스미싱 걱정 없이 안전하게 휴대폰인증 하세요. - 휴대폰 결제: 휴대폰 결제내역 조회와 바코드 결제를 사용할 수 있습니다. - 운전면허증 모바일 확인서비스: 운전면허증이 내 휴대폰 속으로, 실물 운전면허 정보를 PASS에 등록할 수 있습니다. - 주민등록증 모바일 확인서비스: 실물 주민등록증 없이도 주민등록증에 수록된 정보를 PASS에서 확인 할 수 있습니다. - PASS 인증서: 전자서명인증사업권을 획득한 인증서로 더 안전하게, 더 간편하게 사용할 수 있습니다. - 금융상품 : 대출, 카드, 보험, 예적금 상품까지 다양한 금융상품 정보를 제공합니다. - 대출비교 : 내 조건에 맞는 대출상품 금리와 한도를 간편하게 비교할 수 있습니다. (신용, 주택 담보, 자동차 담보) [유의사항] - 패드류/스마트폰 보조기기/WiFi Only 단말에서는 서비스를 지원하지 않습니다. - 3G/LTE 환경에서 앱 설치 및 실행 시 요금제에 따라 데이터 통화료가 차감 또는 부과될 수 있습니다. - 해외에서 이용 시 WiFi 환경이 아니라면 데이터 로밍 요금이 부과될 수 있습니다. ※ 기타 궁금하신 점이나 건의사항은 ktauth@ktsmap.com으로 문의주시면 빠르고 정확한 답변 드릴 수 있도록 하겠습니다. [PASS의 접근 권한 항목 및 필요 사유] 1.선택적 접근 권한 #Face ID : Face ID 인증 시 사용합니다. #카메라 : QR코드로 인증 및 운전면허증 등록, 운전면허증/주민등록증 안면인증 등록 시, 신분증 검증 시, PASS지갑 프로필 설정 및 증명서 이용 시, 펫케어 슬개골 탈구 검사 시, 오피스도우미 문서 작성 시, 투데이 AI손금 분석을 위한 손바닥 촬영 시, 시민증 프로필 등록 시, 헬스케어 건강검진 결과지 촬영 업로드 시 사용됩니다. #사진 : 발행된 전자영수증 저장, 펫상조 가입 증명서 저장 시, 오피스도우미 문서 작성, 마인드케어 컨텐츠 저장 시 사용됩니다. #위치정보: 운전면허증 확인증 전송 시 기기의 위치 확인, 펫세권 위치 기반 주변 반려동물 출입 장소 조회 시, 시민증 지역 기반 시민 혜택 제공 시 사용됩니다. 휴대폰의 “설정>개인정보보호>카메라, 위치서비스”에서 PASS의 권한 변경이 가능합니다. #알림 : Push 발송을 위해 필요합니다. #연락처 : PASS지갑 증명서 만들기 시 수신자 이름 및 전화번호 입력, PASS머니 기프트샵 선물하기 기능 이용 시 사용됩니다. #건강 및 피트니스 : 헬스케어 기능에 건강(Health) 앱의 걸음 수 데이터를 불러와 사용됩니다. #마이크 : 오피스도우미 문서 작성 시, 톡트임 영어 학습 중 사용자의 발음을 녹음하는 데 사용됩니다. #음성 인식 : 톡트임 영어 학습 중 사용자의 발음을 인식하고 피드백을 제공하는 데 사용됩니다. * 선택적 접근권한의 허용에는 동의하지 않아도 서비스의 이용이 가능합니다.",
+      "analysis": {
+        "app_key": "apple:1134371550",
+        "summary_ko": "PASS by KT는 KT 고객을 위한 통합 인증 및 생활 편의 서비스 앱입니다. 휴대폰 본인확인, 전자서명 인증서, 모바일 신분증 확인 기능을 제공합니다. 또한 금융상품 비교와 휴대폰 결제 내역 조회 등 다양한 생활 밀착형 서비스를 지원합니다.",
+        "features_ko": [
+          "PIN, 지문, Face ID를 이용한 간편 본인확인 서비스를 제공합니다.",
+          "실물 운전면허증과 주민등록증 정보를 모바일에서 확인하는 기능을 지원합니다.",
+          "전자서명법에 따른 PASS 인증서를 통해 안전한 전자서명을 수행합니다.",
+          "대출, 카드, 보험 등 다양한 금융상품 정보를 비교하고 조회할 수 있습니다.",
+          "휴대폰 결제 내역을 조회하고 바코드를 통해 결제할 수 있습니다."
+        ],
+        "noteworthy_ko": "다양한 공공 및 금융 서비스를 하나의 앱으로 통합하여 사용자 편의성을 극대화한 점이 흥미롭습니다. 특히 모바일 신분증과 같은 민감한 개인정보를 다루는 보안 아키텍처가 핵심일 것으로 추정됩니다.",
+        "development_ko": "본인확인 및 금융 연동을 위해 고도의 보안 기술과 외부 API 연동이 필수적입니다. 신분증 검증을 위한 OCR 및 안면 인식 기술이 포함되어 콘텐츠 제작 부담이 큽니다. 금융 데이터의 무결성을 보장하기 위한 엄격한 테스트와 보안 검증이 요구됩니다.",
+        "idea_ko": "개인 개발자에게는 복잡한 금융/인증 시스템 대신, 특정 커뮤니티 내에서만 사용 가능한 '디지털 회원증'이나 '간편 출입 인증' 시스템을 구현하는 것이 적합합니다.",
+        "highlights_ko": [
+          "모바일 신분증 확인 서비스를 통해 실물 신분증 없이도 정보 확인이 가능합니다.",
+          "금융상품 비교부터 결제까지 일상생활에 필요한 다양한 기능을 통합적으로 제공합니다."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 세션 관리 시스템",
+          "외부 API 연동 및 데이터 암호화 모듈",
+          "신분증 정보 저장을 위한 보안 데이터베이스",
+          "UI/UX 기반의 간편 결제 인터페이스",
+          "푸시 알림 및 이벤트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 및 신분증 관련 서비스는 높은 수준의 보안 인증과 법적 규제 준수가 필요합니다. 개인 개발자가 실제 서비스 수준의 보안성을 확보하는 것은 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 로그인 및 프로필 관리",
+            "간편 인증(PIN) 로직",
+            "데이터 암호화 저장"
+          ],
+          "defer": [
+            "금융상품 비교 서비스",
+            "실물 신분증 OCR 연동",
+            "외부 결제 게이트웨이 연동"
+          ],
+          "risks": [
+            "개인정보 유출 및 보안 취약점",
+            "법적 규제 준수 실패",
+            "서버 인프라의 안정성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "로컬 디지털 멤버십",
+            "concept": "특정 소규모 모임이나 동아리에서 사용할 수 있는 디지털 회원증 앱입니다. QR 코드를 통해 출석을 체크하고 회원 정보를 확인합니다.",
+            "first_step": "QR 코드 생성 및 스캔 기능을 구현한 프로토타입 제작."
+          },
+          {
+            "title": "개인 자산 기록장",
+            "concept": "외부 금융 연동 없이 사용자가 직접 수기로 자산과 지출을 기록하는 보안 앱입니다. 로컬 암호화 기술을 사용하여 데이터를 보호합니다.",
+            "first_step": "로컬 데이터베이스 암호화 및 PIN 잠금 기능 구현."
+          }
+        ],
+        "recommendation_ko": "보안이 중요한 앱의 구조를 학습하기에 좋으나, 실제 금융 서비스 구현은 비추천합니다. 데이터 암호화와 사용자 인증 로직을 연습하는 용도로 활용하세요.",
+        "source_limitations_ko": "소개문에는 보안 아키텍처의 구체적인 구현 방식이나 외부 API 연동 규격이 명시되어 있지 않습니다. 실제 금융 서비스 연동을 위해서는 관련 법규와 금융기관의 API 가이드라인을 별도로 확인해야 합니다.",
+        "name": "PASS by KT",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/pass-by-kt/id1134371550",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 88,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:68d740dd95332f147afd": {
+      "app_key": "itch:68d740dd95332f147afd",
+      "name": "Halfsies [Free] [Other]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://laiyon.itch.io/halfsies",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Two players, one pen. Draw together, guess together.",
+      "analysis": {
+        "app_key": "itch:68d740dd95332f147afd",
+        "summary_ko": "Halfsies는 두 명의 플레이어가 하나의 펜을 공유하여 함께 그림을 그리고 추측하는 게임입니다. 협동과 소통을 중심으로 하는 독특한 방식의 게임입니다. 구체적인 게임 규칙은 설명되지 않았습니다.",
+        "features_ko": [
+          "두 명의 플레이어가 하나의 펜을 공유하는 협동 방식입니다.",
+          "그림을 그리고 추측하는 상호작용 규칙을 가집니다.",
+          "소통을 기반으로 하는 멀티플레이어 경험을 제공합니다."
+        ],
+        "noteworthy_ko": "하나의 펜을 공유한다는 설정은 로컬 멀티플레이어 환경에서 매우 흥미로운 사용자 경험을 제공합니다. 입력 장치를 공유할 때 발생하는 동기화 문제를 어떻게 해결했는지가 개발 관점에서 중요합니다.",
+        "development_ko": "입력 장치 공유를 위한 로컬 멀티플레이어 구현이 핵심입니다. 그림 데이터의 실시간 동기화와 추측을 위한 UI 구현이 필요하며, 플레이어 간의 소통을 돕는 시스템 설계가 중요합니다.",
+        "idea_ko": "그림을 그리는 시간 제한을 두거나, 특정 키워드를 제시하여 추측의 난이도를 조절하는 모드를 추가하는 아이디어를 추천합니다.",
+        "highlights_ko": [
+          "펜 공유라는 독특한 협동 방식을 채택했습니다.",
+          "그림과 추측을 결합하여 소통을 유도합니다."
+        ],
+        "systems_ko": [
+          "로컬 멀티플레이어 입력 처리",
+          "캔버스 그리기 시스템",
+          "데이터 동기화 및 상태 관리",
+          "UI 및 키워드 제시 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "그리기 시스템과 로컬 멀티플레이어 구현은 비교적 명확한 기술적 과제입니다. 다만 플레이어 간의 상호작용을 매끄럽게 만드는 UI 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "그리기 기능",
+            "로컬 입력 공유 처리",
+            "추측 입력 UI"
+          ],
+          "defer": [
+            "온라인 멀티플레이어 지원",
+            "다양한 그리기 도구"
+          ],
+          "risks": [
+            "입력 장치 공유 시의 조작 불편함",
+            "그림 데이터 저장 및 처리 성능"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "시간 제한 모드",
+            "concept": "그림을 그리는 시간을 제한하여 긴박감을 주는 모드입니다. 짧은 시간 내에 핵심을 그려야 합니다.",
+            "first_step": "타이머 UI를 만들고 시간이 종료되면 그리기 기능을 비활성화하는 로직을 구현합니다."
+          },
+          {
+            "title": "키워드 카드 시스템",
+            "concept": "무작위 키워드를 제시하여 그 키워드에 맞는 그림을 그리게 하는 시스템입니다. 추측의 기준을 명확히 합니다.",
+            "first_step": "키워드 리스트를 배열로 만들고 게임 시작 시 무작위로 하나를 화면에 표시합니다."
+          }
+        ],
+        "recommendation_ko": "로컬 멀티플레이어 게임의 입력 처리와 UI 설계를 배우기에 좋습니다. 협동 게임 제작에 관심 있는 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 승리 조건, 키워드 제시 방식, 그림 데이터 처리 등 상세 규칙이 설명문에 없습니다.",
+        "name": "Halfsies [Free] [Other]",
+        "source": "itch",
+        "detail_url": "https://laiyon.itch.io/halfsies",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:4e5b98cee7787c92f6a5": {
+      "app_key": "itch:4e5b98cee7787c92f6a5",
+      "name": "Alma Salvaje [Free] [Role Playing] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://iacosta.itch.io/alma-salvaje",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:56:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Domestica dinosaurios, lidera tu tribu y pelea en línea en un mundo 3D",
+      "analysis": {
+        "app_key": "itch:4e5b98cee7787c92f6a5",
+        "summary_ko": "공룡을 길들이고 부족을 이끄는 3D 롤플레잉 게임입니다. 온라인 환경에서 다른 플레이어들과 상호작용하며 전투를 즐길 수 있습니다. 부족 단위의 협력과 공룡 육성이 핵심 경험입니다.",
+        "features_ko": [
+          "야생 공룡을 길들여 자신의 동료로 삼을 수 있습니다.",
+          "부족을 결성하고 리더로서 세력을 확장합니다.",
+          "온라인 환경에서 다른 플레이어와 전투를 수행합니다.",
+          "3D 오픈 월드 환경을 탐험합니다."
+        ],
+        "noteworthy_ko": "공룡과 부족이라는 테마는 1인 개발자가 구현하기에 규모가 매우 큽니다. 온라인 멀티플레이어 요소가 포함되어 있어 서버 인프라와 동기화 기술이 필수적입니다.",
+        "development_ko": "3D 캐릭터 애니메이션과 공룡 AI 구현이 가장 큰 도전 과제입니다. 온라인 멀티플레이어 동기화는 매우 높은 기술적 난이도를 요구하며, 대규모 월드 최적화가 필요합니다.",
+        "idea_ko": "온라인 멀티플레이어 대신 공룡과 함께하는 싱글 플레이어 생존 모험으로 범위를 축소하는 것을 제안합니다.",
+        "highlights_ko": [
+          "공룡 길들이기 및 육성 시스템.",
+          "부족 단위의 커뮤니티 및 전투 요소."
+        ],
+        "systems_ko": [
+          "네트워크 동기화 및 서버 관리",
+          "공룡 AI 및 상태 머신",
+          "캐릭터 및 공룡 육성 데이터 관리",
+          "3D 전투 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "멀티플레이어 환경과 3D 공룡 AI, 방대한 월드 구현은 1인 개발자가 감당하기에 매우 높은 난이도입니다. 시스템의 복잡도가 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동 및 기본 공격",
+            "공룡 길들이기 기본 로직",
+            "간단한 3D 지형"
+          ],
+          "defer": [
+            "온라인 멀티플레이어",
+            "복잡한 부족 시스템"
+          ],
+          "risks": [
+            "3D 에셋 제작 및 애니메이션의 과도한 시간 소요",
+            "네트워크 동기화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "공룡 목장 경영",
+            "concept": "전투보다는 공룡을 돌보고 번식시키는 경영 시뮬레이션으로 전환합니다. 부족 간의 경쟁 대신 공룡 품종 개량에 집중합니다.",
+            "first_step": "공룡의 상태(배고픔, 행복도)를 관리하는 UI와 시스템을 구현합니다."
+          },
+          {
+            "title": "공룡 라이더 레이싱",
+            "concept": "공룡을 타고 경주하는 레이싱 게임입니다. 공룡마다 다른 속도와 스태미나를 활용한 전략적 레이싱을 제공합니다.",
+            "first_step": "공룡의 이동 속도와 스태미나 소모 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "멀티플레이어 게임 개발의 기초를 배우고 싶다면 추천하지만, 규모가 너무 커서 MVP 단계부터 철저한 축소가 필요합니다. 3D 게임 개발의 전반적인 파이프라인을 경험하기에 좋습니다.",
+        "source_limitations_ko": "온라인 멀티플레이어의 구체적인 방식(서버 구조, 동기화 방식)은 알 수 없습니다. 공룡의 종류나 전투 시스템의 상세 내용은 확인되지 않습니다.",
+        "name": "Alma Salvaje [Free] [Role Playing] [Windows]",
+        "source": "itch",
+        "detail_url": "https://iacosta.itch.io/alma-salvaje",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:cc0dc1433a69a501d3d2": {
+      "app_key": "itch:cc0dc1433a69a501d3d2",
+      "name": "Ashwarden Boss Practice Lab — Free Browser Preview [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://mtw1man2.itch.io/ashwarden-boss-practice-lab",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:57:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Jump to Phase 3, retry the same boss cast and practise interrupt timing in your browser.",
+      "analysis": {
+        "app_key": "itch:cc0dc1433a69a501d3d2",
+        "summary_ko": "Ashwarden Boss Practice Lab은 보스전의 특정 페이즈를 반복 연습할 수 있는 브라우저 기반 도구입니다. 플레이어는 3단계로 바로 이동하여 보스의 기술을 연습하고 인터럽트 타이밍을 익힐 수 있습니다. 보스전 숙련도를 높이는 데 최적화된 연습용 환경입니다.",
+        "features_ko": [
+          "보스전의 특정 페이즈(3단계)로 즉시 이동하는 기능을 제공합니다.",
+          "보스의 기술을 반복적으로 시전하여 연습할 수 있습니다.",
+          "인터럽트 타이밍을 연습할 수 있는 환경을 제공합니다."
+        ],
+        "noteworthy_ko": "게임 전체를 플레이하지 않고 특정 구간만 반복 연습하게 하는 구조는 고난도 액션 게임 개발 시 매우 유용한 기능입니다. 연습용 도구로서의 편의성을 어떻게 극대화할지가 개발의 핵심입니다.",
+        "development_ko": "핵심 기술은 게임 상태 저장 및 불러오기, 그리고 보스 AI의 특정 패턴 트리거입니다. 콘텐츠 제작 부담은 보스 패턴의 정교한 구현에 집중됩니다. 테스트 시에는 인터럽트 판정의 정확도를 검증하는 것이 필수적입니다.",
+        "idea_ko": "연습 결과를 기록하여 인터럽트 성공률을 통계로 보여주는 대시보드 기능을 추가하는 것이 적합합니다.",
+        "highlights_ko": [
+          "특정 페이즈 반복 연습을 통한 숙련도 향상.",
+          "웹 브라우저 기반의 접근성."
+        ],
+        "systems_ko": [
+          "게임 상태 저장 및 로드 시스템",
+          "보스 AI 패턴 제어기",
+          "입력 판정 및 타이밍 검증 시스템",
+          "연습용 UI 및 설정 메뉴"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "보스 패턴 구현과 상태 제어는 일반적인 게임 개발 범주에 속하지만, 정교한 판정 시스템을 만드는 데 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "보스 패턴 시뮬레이터",
+            "인터럽트 판정 로직",
+            "페이즈 선택 UI"
+          ],
+          "defer": [
+            "전체 게임 모드",
+            "다양한 보스 캐릭터"
+          ],
+          "risks": [
+            "판정 로직의 프레임 단위 오차",
+            "웹 환경에서의 성능 최적화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "슬로우 모션 연습",
+            "concept": "인터럽트 타이밍을 익히기 위해 게임 속도를 늦추거나 멈추는 기능을 제공합니다.",
+            "first_step": "Time.timeScale 조절 기능 구현."
+          },
+          {
+            "title": "패턴 시각화",
+            "concept": "보스의 공격 범위를 미리 시각적으로 표시하여 플레이어가 대응을 준비할 수 있게 합니다.",
+            "first_step": "공격 범위 표시용 기즈모(Gizmo) 구현."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 보스전 설계와 판정 로직을 공부하기에 매우 좋습니다. 특정 구간 반복 연습 도구는 게임의 완성도를 높이는 데 큰 도움이 됩니다.",
+        "source_limitations_ko": "사용된 엔진이나 구체적인 인터럽트 판정 방식은 소개문에 없습니다. 브라우저 환경에서의 입력 지연 문제에 대한 정보가 부족합니다.",
+        "name": "Ashwarden Boss Practice Lab — Free Browser Preview [Free]",
+        "source": "itch",
+        "detail_url": "https://mtw1man2.itch.io/ashwarden-boss-practice-lab",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

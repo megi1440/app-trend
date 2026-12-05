@@ -16668,6 +16668,455 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "apple:6737783441": {
+      "app_key": "apple:6737783441",
+      "name": "(Not Boring) Camera",
+      "developer": "Not Boring Software LLC",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/not-boring-camera/id6737783441",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:45:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "\"The most fun camera app I've used in forever.\" — The Verge \"My go-to for iPhone photography\" — Washington Post \"It’s so fun to use.\" —MKBHD Capture unique, honest, inspiring photos like the Pros in a fun, playful camera. SUPER RAW™ No AI or over-processed photos. Just natural grain, sharper images, & film-like exposures. Save Raw digital negative files (DNG) for processing in other tools like Darkroom, Lightroom, or Photoshop. Or capture using Apple's professional-level ProRaw. SKIP THE EDITS From snap to share. !Camera is the first camera app to enable professional color grading with 3D LUTs (”lookup tables”) used in high-end workflows by professional photographers to achieve realistic film simulations and unique cinematic looks. Use !Camera’s presets, add LUTs from your favorite creators, or make & import your own! New Styles and pro collaborations released every season. MAKE IT YOURS Customize every part of your camera to fit your vibe. Share colorways with others. HDR Extend your photo’s dynamic range with HDR to save additional highlight detail and color depth. LOVE THE FEEL Click. Tick. Snap. First fully-3D camera interface with dynamic lighting, sounds, & custom haptics that evokes the feel of holding a real camera. PRO CONTROL Use Auto mode for easy captures or switch to Manual for full control over exposure, shutter speed, ISO, white balance, and focus with pro-level tools like focus peaking, histogram, and zebra stripes. ONE-TAP FAST From lock screen to first snap in under 1 second. Add shortcuts to your lock screen, home screen, widgets, camera control, control settings, wherever. 100% PRIVATE We collect nothing. We store nothing. We share nothing. Plans: https://notbor.ing/plans Support: https://notbor.ing/support Terms: https://notbor.ing/terms Privacy: https://notbor.ing/privacy",
+      "analysis": {
+        "app_key": "apple:6737783441",
+        "summary_ko": "(Not Boring) Camera는 전문적인 사진 촬영 경험을 재미있고 직관적인 인터페이스로 제공하는 카메라 앱입니다. AI 보정을 배제하고 자연스러운 질감과 필름 느낌의 결과물을 지향합니다. 3D LUT를 활용한 색 보정과 수동 제어 기능을 통해 사용자가 원하는 스타일의 사진을 촬영할 수 있습니다.",
+        "features_ko": [
+          "RAW 및 ProRaw 형식으로 사진을 저장하여 전문적인 후반 작업이 가능합니다.",
+          "3D LUT를 적용하여 촬영 단계에서부터 영화 같은 색감을 구현할 수 있습니다.",
+          "노출, 셔터 속도, ISO, 화이트 밸런스 등을 조절하는 수동 모드를 지원합니다.",
+          "포커스 피킹, 히스토그램, 제브라 패턴 등 전문 촬영 보조 도구를 제공합니다.",
+          "3D 인터페이스와 햅틱 피드백을 통해 실제 카메라를 조작하는 듯한 물리적 경험을 제공합니다."
+        ],
+        "noteworthy_ko": "카메라 인터페이스를 3D로 구현하고 햅틱과 사운드를 결합하여 디지털 기기에서 아날로그적 손맛을 재현하려는 시도가 흥미롭습니다. 이는 사용자 경험(UX) 측면에서 단순한 기능 제공을 넘어 감성적인 만족감을 극대화하려는 전략으로 추정됩니다.",
+        "development_ko": "핵심 기술로는 iOS의 AVFoundation 프레임워크를 활용한 카메라 제어와 Metal을 이용한 실시간 LUT 적용이 필요합니다. 3D 인터페이스와 햅틱 피드백 구현은 높은 수준의 그래픽 최적화와 정밀한 하드웨어 제어 능력을 요구하며, 다양한 기기에서의 일관된 성능 확보가 제작의 핵심 부담입니다.",
+        "idea_ko": "특정 장소나 시간대에만 활성화되는 필터 시스템을 도입하여, 사용자가 그 순간의 분위기를 기록하도록 유도하는 '시간 기반 감성 카메라' 아이디어를 추천합니다.",
+        "highlights_ko": [
+          "AI 보정을 거치지 않은 자연스러운 결과물을 강조하는 철학을 가지고 있습니다.",
+          "잠금 화면에서 1초 이내에 촬영이 가능한 빠른 접근성을 제공합니다."
+        ],
+        "systems_ko": [
+          "카메라 하드웨어 제어 시스템",
+          "실시간 이미지 프로세싱 엔진",
+          "3D UI 및 햅틱 피드백 시스템",
+          "사용자 설정 데이터 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "iOS 카메라 API의 깊은 이해와 실시간 이미지 처리 성능 최적화가 필수적입니다. 특히 3D UI와 하드웨어 제어를 결합하는 과정에서 높은 수준의 기술적 숙련도가 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 카메라 촬영 및 RAW 저장 기능",
+            "수동 노출 및 초점 조절 UI",
+            "기본 LUT 적용 기능"
+          ],
+          "defer": [
+            "사용자 정의 LUT 가져오기",
+            "복잡한 3D 인터페이스 애니메이션"
+          ],
+          "risks": [
+            "기기별 카메라 API 호환성 문제",
+            "실시간 처리 시 발생하는 발열 및 배터리 소모"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "장소 기반 필터 자동 적용",
+            "concept": "GPS 위치 정보를 활용하여 특정 장소에 도착하면 그곳의 분위기에 맞는 LUT가 자동으로 활성화됩니다. 사용자는 장소의 기억을 색감으로 기록할 수 있습니다.",
+            "first_step": "특정 좌표에 진입했을 때 알림을 띄우는 간단한 위치 기반 트리거를 구현합니다."
+          },
+          {
+            "title": "아날로그 릴 로그",
+            "concept": "촬영한 사진들을 필름 롤 형태로 시각화하여 시간 순서대로 나열하고, 각 사진의 촬영 설정값을 함께 보여줍니다. 사진의 기술적 데이터를 기록물로 활용합니다.",
+            "first_step": "사진의 메타데이터(EXIF)를 읽어와 리스트 형태로 출력하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "iOS의 하드웨어 기능을 최대한 활용하는 앱을 만들고 싶은 개발자에게 추천합니다. 카메라 API와 실시간 그래픽 처리를 학습하기에 좋은 사례입니다.",
+        "source_limitations_ko": "소개문에는 구체적인 기술 스택이나 내부 이미지 처리 알고리즘에 대한 정보가 없습니다. 결제 시스템이나 외부 클라우드 연동 여부는 확인되지 않았습니다.",
+        "name": "(Not Boring) Camera",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/not-boring-camera/id6737783441",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 321,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "JP",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.zeptolab.ctr.remastered": {
+      "app_key": "google:com.zeptolab.ctr.remastered",
+      "name": "Cut the Rope Remastered",
+      "developer": "ZeptoLab",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered&hl=en&gl=US",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:46:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ONE ADVENTURE. THE BEST OF CUT THE ROPE. Finally on Google Play! THE GREATEST HITS. Inspired by the most beloved games in the series. NEW WAYS TO PLAY. Exclusive levels with Om Nom’s family. EVERY PAGE A SURPRISE. Fresh worlds, new mechanics, and clever puzzles. PREMIUM THROUGHOUT. No ads. No interruptions. PLAY ANYWHERE. Offline support. More than 1.8 billion players have fed Om Nom. Now experience his sweetest adventure yet. Enjoy the premium physics puzzle adventure featuring logic puzzles, brain teasers, satisfying rope-cutting gameplay, cute characters, and family-friendly fun for kids, adults, and puzzle lovers alike.",
+      "analysis": {
+        "app_key": "google:com.zeptolab.ctr.remastered",
+        "summary_ko": "물리 퍼즐 게임 Cut the Rope 시리즈의 리마스터 버전입니다. 줄을 자르고 장애물을 피하며 캐릭터에게 사탕을 먹이는 게임입니다. 광고 없는 프리미엄 환경을 제공합니다.",
+        "features_ko": [
+          "줄을 자르는 물리 기반의 퍼즐 메커니즘을 제공합니다.",
+          "다양한 장애물과 새로운 퍼즐 요소를 포함합니다.",
+          "오프라인 플레이를 지원하여 어디서든 즐길 수 있습니다.",
+          "광고 없는 프리미엄 환경을 제공합니다."
+        ],
+        "noteworthy_ko": "물리 엔진을 활용한 퍼즐 게임의 정석을 보여줍니다. 단순한 조작으로 복잡한 퍼즐을 해결하는 경험은 물리 엔진의 활용법을 배우기에 매우 좋습니다.",
+        "development_ko": "2D 물리 엔진(Box2D 등)의 정밀한 설정이 핵심입니다. 줄의 탄성, 사탕의 무게, 장애물과의 충돌 판정을 최적화해야 합니다. 레벨 디자인을 통해 난이도를 점진적으로 높이는 설계가 중요합니다.",
+        "idea_ko": "사용자가 직접 퍼즐을 설계하고 공유하는 에디터 모드입니다.",
+        "highlights_ko": [
+          "물리 엔진을 활용한 직관적이고 만족스러운 퍼즐 메커니즘.",
+          "광고 없는 쾌적한 플레이 환경."
+        ],
+        "systems_ko": [
+          "2D 물리 엔진 설정",
+          "줄 자르기 및 충돌 판정 로직",
+          "레벨 데이터 관리 시스템",
+          "UI 및 게임 상태 관리",
+          "오프라인 데이터 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진의 이해가 필요하지만, 핵심 메커니즘은 명확하여 1인 개발로 구현 가능합니다. 레벨 디자인에 많은 시간이 소요될 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "물리 기반 줄 자르기 메커니즘",
+            "기본 레벨 5~10개",
+            "사탕 획득 판정 로직"
+          ],
+          "defer": [
+            "복잡한 물리 장애물",
+            "레벨 에디터"
+          ],
+          "risks": [
+            "물리 엔진의 불안정한 충돌 판정",
+            "레벨 디자인의 재미 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중력 반전 퍼즐",
+            "concept": "특정 구역에서 중력이 반전되어 사탕이 위로 올라가는 퍼즐입니다.",
+            "first_step": "물리 엔진의 중력 벡터를 실시간으로 변경하는 로직 구현."
+          },
+          {
+            "title": "사탕 경로 그리기",
+            "concept": "사탕이 이동할 경로를 미리 그려두고 줄을 자르는 타이밍을 맞추는 퍼즐입니다.",
+            "first_step": "경로를 따라 사탕이 이동하도록 물리 힘을 가하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 개발을 배우고 싶은 개발자에게 강력 추천합니다. 단순한 메커니즘을 깊이 있게 발전시키는 과정을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 종류, 구체적인 레벨 설계 방식, 데이터 저장 구조에 대한 정보가 없습니다. 외부 연동 기능은 명시되지 않았습니다.",
+        "name": "Cut the Rope Remastered",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.zeptolab.ctr.remastered&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.doghowlgames.EasyDeliveryCo": {
+      "app_key": "google:com.doghowlgames.EasyDeliveryCo",
+      "name": "Easy Delivery Co.",
+      "developer": "Doghowl Games Ltd",
+      "source": "google",
+      "country": "KR",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.doghowlgames.EasyDeliveryCo&hl=ko&gl=KR",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:50:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Easy Delivery Co.에 잘 오셨습니다. 비밀 같은 건 하나도 없는... 편안한 운전 모험 게임이죠. Steam: 압도적으로 긍정적, 96%. 당신은 과거에 활기찼지만 지금은 기묘한 날씨와 더욱 기묘한 주민들에 둘러싸인 산간 마을에 새로 배치된 배달 기사입니다. 경치 좋은 도로를 따라 다니면서, 주민들을 만나고, 마을 뒤에 숨겨진 (100% 확실하게 평범한) 이야기를 확인하세요. 돈을 벌고, 겁나 큰 바가지를 씌운 기름값을 내고, 믿음직한 경트럭을 업그레이드하고, 여러분만의 속도에 따라 배달 임무를 수행하세요. 안정을 찾으로 오셨건 마을에 숨겨진 비밀을 찾으러 오셨건, 어디를 가도 예상치 못한 곳으로 이어질 것입니다. 주요 기능: 소포 배달과 수입, \"\"완전히 평범한\"\" 주민들과의 대화 감상할 수도, (교통 안전을 무시하고) 과속할 수도 있는 경치 좋은 산길 업그레이드하고 새로운 길을 해금할 수 있는 경트럭 간단한 조작법, 고전적인 그래픽, 아늑한 분위기 단언컨대 기묘한 비밀이나 숨겨진 설정 같은 건 없습니다",
+      "analysis": {
+        "app_key": "google:com.doghowlgames.EasyDeliveryCo",
+        "summary_ko": "Easy Delivery Co.는 기묘한 산간 마을에서 배달 기사가 되어 소포를 배달하고 주민들과 교류하는 운전 모험 게임입니다. 플레이어는 경트럭을 운전하며 마을의 비밀을 파헤치고, 차량을 업그레이드하며 자신만의 속도로 게임을 즐길 수 있습니다. 아늑한 분위기와 고전적인 그래픽이 특징인 힐링 중심의 게임입니다.",
+        "features_ko": [
+          "소포를 배달하여 수익을 얻고 차량을 업그레이드합니다.",
+          "마을 주민들과 대화하며 마을에 숨겨진 이야기를 확인합니다.",
+          "경치 좋은 산길을 따라 자유롭게 운전하며 배달 임무를 수행합니다.",
+          "차량 업그레이드를 통해 새로운 길을 해금할 수 있습니다.",
+          "간단한 조작법을 통해 누구나 쉽게 게임을 즐길 수 있습니다."
+        ],
+        "noteworthy_ko": "일상적인 배달 업무와 마을의 미스터리 요소를 결합하여 플레이어에게 탐험의 동기를 부여하는 구성이 흥미롭습니다. 힐링 게임 장르에 미스터리 서사를 섞어 단순 반복을 방지한 점이 개발 관점에서 주목할 만합니다.",
+        "development_ko": "차량 물리 엔진 구현과 오픈 월드 형태의 맵 구성이 핵심입니다. 주민과의 대화 시스템 및 퀘스트 관리 로직이 필요하며, 고전적인 그래픽 스타일을 유지하면서도 아늑한 분위기를 연출하는 아트워크 제작 부담이 있습니다.",
+        "idea_ko": "배달 경로를 플레이어가 직접 설계하고 최적화하는 퍼즐 요소를 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "아늑한 분위기와 고전적인 그래픽으로 편안한 게임 경험을 제공합니다.",
+          "배달 업무와 마을의 비밀 탐색이라는 두 가지 핵심 재미 요소를 결합했습니다."
+        ],
+        "systems_ko": [
+          "차량 물리 및 조작 시스템",
+          "퀘스트 및 배달 관리 시스템",
+          "NPC 대화 및 이벤트 트리거",
+          "차량 업그레이드 및 데이터 저장",
+          "맵 스트리밍 및 환경 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "차량 물리 엔진의 조작감을 구현하는 것은 높은 숙련도를 요구합니다. 또한 맵 전체의 최적화와 NPC 상호작용 시스템을 1인이 모두 구현하기에는 제작 범위가 넓습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 차량 운전 및 물리",
+            "배달 목적지 설정 및 완료 로직",
+            "간단한 대화 시스템"
+          ],
+          "defer": [
+            "복잡한 차량 업그레이드 트리",
+            "방대한 마을의 미스터리 서사",
+            "고급 그래픽 효과"
+          ],
+          "risks": [
+            "차량 물리 엔진의 버그 발생",
+            "반복적인 배달 업무로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "배달 경로 최적화 챌린지",
+            "concept": "제한된 연료로 가장 효율적인 경로를 찾아 배달을 완료하는 퍼즐 중심의 배달 게임입니다.",
+            "first_step": "지도상에 여러 지점을 찍고 최단 경로를 계산하는 알고리즘 시제품 구현."
+          },
+          {
+            "title": "계절별 배달 서비스",
+            "concept": "계절마다 변하는 도로 환경(눈, 비, 낙엽)에 따라 차량의 조작감이 달라지는 배달 게임입니다.",
+            "first_step": "날씨에 따라 차량의 마찰력을 변경하는 물리 설정 구현."
+          }
+        ],
+        "recommendation_ko": "운전 물리 엔진과 서사 중심의 게임 구조를 배우고 싶은 개발자에게 추천합니다. 다만, 1인 개발 시에는 맵의 크기를 작게 제한하여 제작 부담을 줄이는 것이 좋습니다.",
+        "source_limitations_ko": "마을의 구체적인 비밀 내용, 차량 업그레이드의 세부 수치, 대화 시스템의 분기 구조 등은 소개문만으로 확인이 불가능합니다.",
+        "name": "Easy Delivery Co.",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.doghowlgames.EasyDeliveryCo&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:08cb42d8762f601e6a72": {
+      "app_key": "itch:08cb42d8762f601e6a72",
+      "name": "Orange Blocks [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://maolabs.itch.io/orange-blocks",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Stack the little blocks all the way to space",
+      "analysis": {
+        "app_key": "itch:08cb42d8762f601e6a72",
+        "summary_ko": "Orange Blocks는 블록을 쌓아 우주까지 도달하는 퍼즐 게임입니다. 사용자는 블록을 정확하게 쌓아 높이를 높여야 합니다. 단순한 규칙을 통해 누구나 쉽게 즐길 수 있는 게임입니다.",
+        "features_ko": [
+          "블록을 쌓아 높이를 높이는 퍼즐 게임입니다.",
+          "정확한 타이밍에 블록을 배치하여 안정적으로 쌓아야 합니다.",
+          "우주까지 도달하는 것을 목표로 하는 도전적인 게임 플레이를 제공합니다."
+        ],
+        "noteworthy_ko": "단순한 규칙을 가진 게임일수록 물리 엔진의 정교함과 시각적 피드백이 중요합니다. 블록이 쌓일 때의 긴장감을 어떻게 구현했는지가 이 게임의 핵심입니다.",
+        "development_ko": "블록의 충돌 판정과 물리 엔진 설정이 가장 중요합니다. 블록이 쌓일 때의 흔들림이나 무너짐을 제어하는 밸런스 작업이 필요합니다. 단순한 그래픽을 보완할 수 있는 효과적인 애니메이션 제작이 필요합니다.",
+        "idea_ko": "개인 개발자에게는 블록 쌓기 외에, 블록의 모양을 바꾸거나 특수 효과를 가진 블록을 추가하여 변주를 주는 것이 적합합니다.",
+        "highlights_ko": [
+          "우주까지 쌓는다는 명확한 목표가 게임의 동기를 부여합니다.",
+          "단순한 규칙으로 누구나 쉽게 접근할 수 있는 퍼즐 게임입니다."
+        ],
+        "systems_ko": [
+          "블록 생성 및 배치 시스템",
+          "물리 충돌 판정 시스템",
+          "높이 측정 및 점수 관리 시스템",
+          "카메라 팔로우 및 줌 시스템",
+          "게임 오버 및 재시작 로직"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 매우 단순하여 1인 개발자가 단기간에 구현하기에 적합합니다. 물리 엔진의 기본 기능만 활용해도 충분히 재미있는 게임을 만들 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 생성 및 배치 로직",
+            "충돌 판정",
+            "높이 측정 시스템"
+          ],
+          "defer": [
+            "다양한 블록 모양",
+            "특수 효과 블록",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "단조로운 게임 플레이",
+            "카메라 연출의 어색함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "색깔 맞추기 블록 쌓기",
+            "concept": "같은 색깔의 블록을 연속으로 쌓으면 보너스 점수를 얻는 퍼즐 게임입니다. 색깔 조합을 고민하는 전략적 요소가 추가됩니다.",
+            "first_step": "블록 색상 관리 및 점수 계산 로직 구현."
+          },
+          {
+            "title": "흔들리는 탑 쌓기",
+            "concept": "바람이나 지진 같은 외부 요인으로 탑이 흔들리는 환경에서 블록을 쌓는 게임입니다. 난이도가 높아져 긴장감이 배가됩니다.",
+            "first_step": "외부 힘(Force)을 적용한 물리 엔진 설정."
+          }
+        ],
+        "recommendation_ko": "물리 엔진의 기초를 배우고 퍼즐 게임의 핵심 메커니즘을 구현하기에 최적입니다. 단순한 게임을 어떻게 재미있게 확장할지 고민하는 연습으로 추천합니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 설정값이나 블록의 충돌 판정 방식이 명시되어 있지 않습니다. 실제 구현 시에는 블록이 무너지지 않게 하는 안정성과 게임의 난이도 곡선을 직접 테스트하며 검증해야 합니다.",
+        "name": "Orange Blocks [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://maolabs.itch.io/orange-blocks",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:2edfb9111272697cd1e2": {
+      "app_key": "itch:2edfb9111272697cd1e2",
+      "name": "Nonogram [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://microsas.itch.io/nonogram-picture-puzzle",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Picture logic puzzles with a daily nonogram, hints that explain each move and challenge links.",
+      "analysis": {
+        "app_key": "itch:2edfb9111272697cd1e2",
+        "summary_ko": "그림 논리 퍼즐인 노노그램을 즐길 수 있는 게임입니다. 매일 제공되는 퍼즐과 각 움직임에 대한 힌트 기능을 통해 퍼즐 해결을 돕습니다.",
+        "features_ko": [
+          "숫자 정보를 바탕으로 그림을 완성하는 노노그램 규칙을 따릅니다.",
+          "매일 새로운 퍼즐이 제공되는 데일리 모드가 있습니다.",
+          "퍼즐 해결을 돕는 힌트 시스템이 포함되어 있습니다.",
+          "도전 과제와 연동된 링크를 제공합니다."
+        ],
+        "noteworthy_ko": "힌트 시스템을 통해 초보자도 논리적 추론 과정을 학습할 수 있게 설계된 점이 교육적입니다. 데일리 콘텐츠를 통해 지속적인 접속을 유도하는 구성이 흥미롭습니다.",
+        "development_ko": "퍼즐 생성 알고리즘과 논리적 해결 가능성 검증이 핵심입니다. 사용자 입력에 따른 그리드 상태 관리와 힌트 로직 구현이 개발의 주요 부담입니다.",
+        "idea_ko": "사용자가 직접 퍼즐을 제작하고 공유하는 커뮤니티 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "논리적 추론을 요구하는 노노그램 퍼즐을 제공합니다.",
+          "힌트 시스템을 통해 사용자 경험을 개선했습니다."
+        ],
+        "systems_ko": [
+          "그리드 데이터 관리",
+          "퍼즐 해결 검증 로직",
+          "힌트 생성 알고리즘",
+          "데일리 퍼즐 스케줄러"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 생성 알고리즘과 논리적 검증 로직을 구현하는 것이 다소 까다로울 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "그리드 입력 시스템",
+            "정답 판정 로직",
+            "기본 퍼즐 데이터"
+          ],
+          "defer": [
+            "퍼즐 에디터",
+            "온라인 공유 기능"
+          ],
+          "risks": [
+            "퍼즐 생성 알고리즘의 복잡성",
+            "사용자 경험을 해치는 힌트 로직의 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "멀티 컬러 노노그램",
+            "concept": "단색이 아닌 여러 색상을 사용하여 더 복잡한 그림을 완성하는 방식입니다.",
+            "first_step": "그리드 셀에 다중 색상 데이터 저장 구조 구현."
+          },
+          {
+            "title": "퍼즐 대결 모드",
+            "concept": "동일한 퍼즐을 누가 더 빨리 완성하는지 겨루는 실시간 대결 모드입니다.",
+            "first_step": "타이머와 실시간 상태 동기화 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 로직 구현과 데이터 구조 설계를 공부하기에 매우 좋습니다. 논리적 알고리즘을 다루는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 퍼즐의 최대 크기, 힌트의 정확한 작동 원리, 데일리 퍼즐의 데이터 업데이트 방식에 대한 정보가 없습니다.",
+        "name": "Nonogram [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://microsas.itch.io/nonogram-picture-puzzle",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

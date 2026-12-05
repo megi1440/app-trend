@@ -33359,6 +33359,357 @@
         "thoughtsTokenCount": 2469,
         "serviceTier": "standard"
       }
+    },
+    "apple:922865689": {
+      "app_key": "apple:922865689",
+      "name": "セカンドストリート｜リユースショップ",
+      "developer": "GEO CORPORATION",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%82%BB%E3%82%AB%E3%83%B3%E3%83%89%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88-%E3%83%AA%E3%83%A6%E3%83%BC%E3%82%B9%E3%82%B7%E3%83%A7%E3%83%83%E3%83%97/id922865689",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:922865689",
+        "product_kind": "app",
+        "original_experience_ko": "일본의 대형 리유즈 숍 '세컨드 스트리트'의 공식 앱으로, 온오프라인을 유기적으로 연계(O2O)하여 중고 의류 및 생활용품의 구매, 매장 회원증 제시, 포인트 적립, 택배 매입 신청 등을 통합 제공하는 쇼핑 및 리사이클 서비스 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문 기반 사실: 전용 회원증 제시를 통한 포인트 적립, 온라인 스토어 상품 구매 및 매장 수령, 조건 설정 기반 입고 알림, 택배 매입 서비스, 매장 찾기 기능 제공.",
+          "한계점: 실제 백엔드 재고 동기화 시스템, 결제 게이트웨이 연동 방식, 오프라인 POS 연동 구조나 보안 인증 세부 사항은 스토어 설명만으로는 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "온라인 스토어와 오프라인 매장의 재고 및 서비스를 유기적으로 연결하여 사용자가 집에서 둘러보고 매장에서 직접 확인할 수 있는 O2O 연계 경험",
+          "사용자의 관심 조건을 등록해 두면 입고 시 알려주는 맞춤형 알림 기능으로 재방문을 유도하는 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로컬 빈티지 & 크리에이터 큐레이션 마켓",
+            "core_idea_ko": "대기업 중심의 대형 리유즈 숍 구조를 탈피하여, 동네 소규모 빈티지 숍과 개인 큐레이터들이 참여해 실시간 큐레이션과 AR 쇼룸으로 중고 물품을 거래하는 지역 밀착형 O2O 마켓 앱.",
+            "what_to_keep_ko": "온라인 탐색 후 오프라인/지정 장소에서 실물을 확인하거나 수령하는 O2O 연계 흐름과 관심사 기반 입고/큐레이션 알림 기능 계승.",
+            "what_to_change_ko": "중앙화된 재고 관리에서 벗어나 소상공인과 개인이 직접 상세 태깅과 AR 3D 모델링으로 상품 상태를 투명하게 공유하고 직거래/로컬 픽업을 연계하는 기능으로 고도화.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 관심 빈티지 카테고리를 설정하고 등록된 상품의 AR 프리뷰를 확인한 뒤, 가까운 로컬 큐레이션 숍 픽업함에서 실물 확인 후 최종 구매 확정.",
+            "key_features_ko": [
+              "AR 3D 상품 프리뷰 및 상태 상세 태깅 시스템",
+              "지역 소상공인/큐레이터 큐레이션 피드 및 예약 시스템",
+              "로컬 픽업 및 스마트 락커 기반 비대면 수령 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 실시간 라이브 스트리밍 서버나 복잡한 결제 인프라 대신 고해상도 사진 갤러리, AR 퀵 뷰, 단순 예약 기능 중심의 MVP로 축소 구현 필요.",
+            "strengths_limits_ko": "장점은 차별화된 시각 정보와 지역 소상공인과의 상생이지만, 초기 입점자(셀러) 확보와 물류/반품 처리를 개인이 관리하기 어려운 점이 한계."
+          },
+          {
+            "title_ko": "에코 패스포트: 자원 순환 및 스마트 리셀 트래커",
+            "core_idea_ko": "사용자의 물품 구매와 매각 이력을 데이터화하여 자원 순환 기여도(탄소 절감량)를 시각화하고, 간단한 시세 확인을 통해 최적의 리셀 타이밍에 매입 신청을 하는 친환경 라이프스타일 앱.",
+            "what_to_keep_ko": "집에서 간편하게 신청하는 택배 매입 서비스와 온오프라인 통합 회원증/포인트 적립의 유저 루프 계승.",
+            "what_to_change_ko": "단순한 중고 매매를 넘어 사용자의 물품 소유 이력을 기록관리하고, 환경적 가치(ESG)와 연계한 리워드 및 시세 변동 알림 기능 추가.",
+            "mobile_use_or_play_ko": "사용자가 소장한 물품을 사진으로 찍어 앱에 등록하면 예상 탄소 절감량이 계산되고, 시세 변동이나 매각 적기일 때 푸시 알림을 받아 원클릭으로 택배 매입을 신청.",
+            "key_features_ko": [
+              "개인 소장품 등록 및 자산 가치/리셀 타이밍 알림",
+              "자원 순환 기여도(탄소 절감량) 시각화 및 에코 배지 리워드",
+              "원클릭 택배 매입 프로세스 및 상태 추적 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "정교한 AI 시세 예측 모델 대신 외부 중고 플랫폼 API나 수동 시세 입력 데이터베이스 기반의 간단한 가치 산정 및 알림 툴 형태로 MVP 구축.",
+            "strengths_limits_ko": "환경 가치와 실용적 경제 이익을 결합해 흥미를 유발할 수 있으나, 중고 시세 데이터베이스를 지속적으로 업데이트해야 하는 유지보수 부담이 존재."
+          },
+          {
+            "title_ko": "스마트 클로젯 & 릴레이 오토 체인저",
+            "core_idea_ko": "사용자의 의류 옷장을 디지털로 관리하면서 입지 않는 옷의 착용 빈도를 분석하고, 주기적으로 자동 정리를 유도하여 중고 마켓 등록부터 위탁 판매까지 원스톱으로 처리하는 의류 전용 순환 관리 앱.",
+            "what_to_keep_ko": "온라인 스토어 및 매장 재고 연동, 원하는 조건의 상품 찾기 및 위탁/매입 연계의 편리한 사용자 흐름 계승.",
+            "what_to_change_ko": "범용 종합 쇼핑 앱에서 패션 의류 카테고리로 좁혀, 개인 옷장 데이터(가상 드레스룸)와 중고 리유즈 서비스를 유기적으로 연결하여 '사고 파는 것'을 넘어 '비우고 순환시키는' 프로세스에 집중.",
+            "mobile_use_or_play_ko": "사용자가 옷장 속 의류를 등록하여 가상 코디를 구성하다가 일정 기간 입지 않은 옷에 대해 앱이 리셀 제안을 하면, 원클릭으로 위탁 판매 신청을 하여 가까운 제휴 매장으로 발송.",
+            "key_features_ko": [
+              "디지털 가상 옷장 및 의류 착용 빈도 자동 트래킹",
+              "안 입는 의류 감지 및 맞춤형 리셀/기부 추천 알고리즘",
+              "제휴 매장 연계 위탁 판매 및 정산 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "의류 자동 인식(배경 제거 및 AI 분류) 기능의 구현 난이도가 높으므로, 초기에는 사용자가 카테고리와 브랜드를 수동 입력하는 가상 옷장 기능과 간단한 매입 신청 폼 형태로 MVP 개발.",
+            "strengths_limits_ko": "타겟층이 명확하고 패션 리유즈 수요에 직접 부합하지만, 사용자가 의류를 직접 등록해야 하는 초기 온보딩 피로도가 높음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 지역 소상공인과 AR 기술을 결합하여 오프라인 쇼핑의 현장감을 강화한 반면, 두 번째 아이디어는 환경적 가치와 개인 자산 관리에 집중했습니다. 세 번째 아이디어는 의류 디지털 옷장과 연계해 개인의 소유물 순환 주기를 자동 관리하는 데 초점을 맞추었습니다. 세 안 모두 세컨드 스트리트의 O2O 매입구매 핵심 구조를 유지하면서 각각 지역 커뮤니티, 친환경 데이터, 패션 옷장이라는 차별화된 앵글을 더했습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "스마트 클로젯 & 릴레이 오토 체인저는 종합 리유즈 숍 앱의 방대한 카테고리 중 패션 및 의류 영역에 집중하여, 사용자가 평소에 옷장을 관리하는 유용성과 중고 매각이라는 목적을 자연스럽게 연결합니다. 1인 개발 관점에서 옷장 데이터 관리와 제휴 매입 신청 폼을 결합하는 MVP 구현이 현실적이며, 원본의 O2O 서비스 핵심 가치를 패션 도메인에 특화하여 높은 몰입감을 제공할 수 있습니다.",
+        "next_questions_ko": [
+          "사용자가 자신의 의류를 직접 등록하는 온보딩 과정을 얼마나 간소화할 수 있는가?",
+          "오프라인 제휴 매장이나 택배 물류 시스템과의 연동을 1인 개발 범위에서 API나 외부 서비스로 어떻게 대체할 것인가?",
+          "중고 시세 및 정산 데이터를 투명하게 관리하기 위한 최소한의 데이터베이스 구조는 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:56:51+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1730,
+        "candidatesTokenCount": 2027,
+        "totalTokenCount": 7462,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1730
+          }
+        ],
+        "thoughtsTokenCount": 3705,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:922865689",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스마트 클로젯 & 릴레이 오토 체인저",
+        "project_goal_and_audience_ko": "본 앱은 옷장이 포화 상태인 2030 직장인 및 패션 관심층을 타겟으로 합니다. 사용자는 자신의 디지털 옷장을 관리하며 입지 않는 옷을 파악하고, 원클릭으로 중고 매각 및 위탁 판매를 진행할 수 있습니다. 옷장 정리의 스트레스를 줄이고 방치된 의류를 현금이나 포인트로 순환시키는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본인 세컨드스트리트 앱의 온오프라인 연계 리유즈 경험, 매입/위탁 서비스 신청, 맞춤형 알림 구조를 계승합니다. 차별점은 종합 리유즈 숍의 방대한 카테고리에서 패션 의류에만 집중하여, 개인의 옷장 데이터와 중고 리유즈 프로세스를 유기적으로 결합한 점입니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하여 보유한 옷을 등록하고 관리합니다. 일정 기간 착용 기록이 없는 의류가 감지되면 앱이 리셀 제안 알림을 보냅니다. 사용자가 제안을 수락하고 매각을 원하면, 앱 내에서 간편하게 위탁 신청을 하고 제휴 매장으로 발송하는 바코드를 발급받습니다. 시스템은 수거 상태와 정산 금액을 대시보드로 실시간 반영합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "디지털 가상 옷장 및 의류 등록",
+            "user_action_and_behavior_ko": "사용자가 의류 사진을 촬영하고 브랜드, 카테고리, 구매 시기를 입력하면 옷장 데이터베이스에 저장됩니다. 메인 화면에서 등록된 옷들을 카테고리별로 조회하여 소장 의류 현황을 한눈에 파악합니다.",
+            "practical_implementation_ko": "1인 개발 관점에서 AI 자동 배경 제거 및 이미지 인식 부담을 줄이고자, 로컬 사진 업로드 후 기본 메타데이터 수동 태깅 방식을 채택합니다. 로컬 SQLite/Room DB에 의류 정보를 저장합니다."
+          },
+          {
+            "feature_ko": "입지 않는 의류 감지 및 리셀 추천",
+            "user_action_and_behavior_ko": "최근 3~6개월간 착용 기록을 기반으로 시스템이 방치된 의류를 자동 분류하여 알림을 띄웁니다. 사용자는 해당 의류를 유지할지, 리셀할지 선택할 수 있습니다.",
+            "practical_implementation_ko": "날짜 기반 필터링 로직을 구현하여 앱 실행 시점에 최종 착용일과 현재 날짜를 비교해 조건에 부합하는 아이템 리스트를 추출합니다."
+          },
+          {
+            "feature_ko": "제휴 매장 연계 위탁 판매 및 정산 관리",
+            "user_action_and_behavior_ko": "리셀을 선택한 의류를 모아 제휴 매장으로의 위탁을 신청합니다. 접수 번호가 발급되며, 이후 매장 검수 완료 및 판매 정산 내역을 대시보드에서 확인할 수 있습니다.",
+            "practical_implementation_ko": "RESTful API를 통해 위탁 신청 데이터를 서버로 전송하고, 상태값(접수중, 검수중, 판매완료, 정산완료)을 JSON 형태로 받아와 화면에 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 옷장 메인 화면",
+            "contents_and_actions_ko": "현재 등록된 총 의류 수, 카테고리별 비율, 최근 미착용 아이템 하이라이트 표시. '+' 버튼을 눌러 새 의류 등록 화면으로 이동."
+          },
+          {
+            "screen_ko": "의류 상세 및 착용 기록 관리 화면",
+            "contents_and_actions_ko": "의류 사진, 브랜드, 메모, 착용 횟수, 마지막 착용일 확인. '오늘 입음' 버튼으로 착용일 갱신, '리셀 신청' 버튼으로 위탁 프로세스 진입."
+          },
+          {
+            "screen_ko": "위탁 판매 신청 및 대시보드 화면",
+            "contents_and_actions_ko": "매각할 의류 선택, 수거 방식 선택, 접수 바코드 확인. 하단에 진행 중인 위탁 건의 상태 및 정산 금액 표시."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin, Jetpack Compose)를 사용하여 가볍고 반응성 높은 UI를 구현합니다. 로컬 데이터 관리는 Room DB를 활용하고, 서버 통신은 Ktor를 사용합니다. 백엔드는 Firebase를 활용해 빠르고 안정적으로 데이터 동기화와 인증을 처리합니다.",
+        "data_and_storage_ko": [
+          "UserObject: user_id, nickname, registration_date. Local/Remote sync via Firebase Auth.",
+          "ClothingItemObject: item_id, user_id, image_uri, category, brand, purchase_date, last_worn_date, wear_count, status. Stored in Room DB and synced to Firestore.",
+          "ConsignmentOrderObject: order_id, user_id, item_ids[], drop_off_method, tracking_number, status, settlement_amount. Managed via Server API."
+        ],
+        "mvp_scope_ko": "MVP 범위는 의류 수동 등록 및 목록 조회 기능, 착용일 갱신 기능, 그리고 간단한 리셀 매입 신청 폼 제출 기능으로 한정합니다. 자동 AI 이미지 분석, 복잡한 커뮤니티 기능은 초기 버전에서 제외하여 핵심 루프 완성도에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계 - 프로젝트 세팅 및 로컬 옷장 DB 구축",
+            "deliverable_and_check_ko": "Jetpack Compose 기본 레이아웃 구성, Room DB 기반 의류 CRUD 기능 구현 및 테스트."
+          },
+          {
+            "stage_ko": "2단계 - 착용 기록 및 미착용 감지 로직 구현",
+            "deliverable_and_check_ko": "날짜 계산 로직 및 착용 횟수 갱신 버튼 동작 확인, 미착용 아이템 하이라이트 UI 검증."
+          },
+          {
+            "stage_ko": "3단계 - 위탁 판매 신청 폼 및 백엔드 연동",
+            "deliverable_and_check_ko": "Firebase 연동을 통한 위탁 신청 데이터 전송 및 접수 바코드 생성 화면 구현 확인."
+          },
+          {
+            "stage_ko": "4단계 - UI 다듬기 및 통합 테스트",
+            "deliverable_and_check_ko": "전반적인 사용자 흐름 테스트, 예외 상황 처리 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 확장 기능으로는 인공지능 기반 의류 이미지 자동 배경 제거 및 브랜드 태그 추천, 제휴 브랜드 쇼핑몰 연동 쿠폰 시스템, 다른 사용자와의 중고 직거래 마켓플레이스 연계 등이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "사용자가 직접 의류 사진을 찍고 정보를 입력해야 하는 온보딩 장벽이 높을 수 있어, 향후 이미지 자동 인식 도입 여부를 지속 검토해야 합니다.",
+          "제휴 매장과의 실제 물류 연동 및 정산 시스템 구축은 법적/사업적 제휴가 필요하므로 초기 MVP 단계에서는 목업 데이터와 수동 접수 폼으로 대체합니다.",
+          "로컬 DB와 클라우드 동기화 시 데이터 충돌 방지 전략은 추후 확정 과제로 남겨 둡니다."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 앱 구현, 사용자 테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-05T09:57:11+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2454,
+        "candidatesTokenCount": 1894,
+        "totalTokenCount": 7517,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2454
+          }
+        ],
+        "thoughtsTokenCount": 3169,
+        "serviceTier": "standard"
+      }
+    },
+    "google:net.apex_designs.payback2": {
+      "app_key": "google:net.apex_designs.payback2",
+      "name": "Payback 2 - The Battle Sandbox",
+      "developer": "Apex Designs Games LLP",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.apex_designs.payback2&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:net.apex_designs.payback2",
+        "product_kind": "game",
+        "original_experience_ko": "다양한 탈것과 무기를 활용하여 레이스, 총격전, 갱단 전투 등 다채로운 모드를 즐기는 오픈월드 샌드박스 액션 게임입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어에서 50개의 캠페인 이벤트, 7개의 도시, 9개의 게임 모드, 커스텀 모드 지원을 확인함",
+          "물리 엔진, 네트워크 라이브러리, 서버 구조 등의 기술적 세부 사항은 스토어 정보에 포함되어 있지 않음"
+        ],
+        "valuable_elements_ko": [
+          "짧은 시간 안에 다양한 규칙과 탈것을 경험할 수 있는 높은 리플레이성",
+          "사용자가 직접 이벤트를 조합할 수 있는 샌드박스 자유도"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "도시 난장판: 택시 패닉",
+            "core_idea_ko": "복잡한 오픈월드 대신 탑뷰 시점에서 차량을 조종하며 극한의 배달과 파괴를 수행하는 아케이드 샌드박스 게임입니다.",
+            "what_to_keep_ko": "다양한 차량을 활용한 난폭한 주행과 무작위 규칙의 미션 진행 방식을 계승합니다.",
+            "what_to_change_ko": "3D 오픈월드 갱단 액션에서 탑뷰 2D/2.5D 물리 기반 아케이드 카오스 주행으로 전환하여 개발 복잡도를 낮췄습니다.",
+            "mobile_use_or_play_ko": "화면 좌우 터치로 차량을 조종하며 제한 시간 내에 목표물을 파괴하거나 손님을 배달하고 연쇄 폭발을 일으킵니다.",
+            "key_features_ko": [
+              "탑뷰 물리 기반 차량 충돌 시스템",
+              "무작위 돌발 미션 생성기",
+              "로그라이크 형태의 주행 장비 강화"
+            ],
+            "solo_mvp_and_effort_ko": "2D/2.5D 엔진을 활용하여 물리 연산 부하를 줄이고 단일 기기 플레이 위주의 MVP로 개발 부담을 최소화합니다.",
+            "strengths_limits_ko": "조작이 단순하고 개발 난도가 낮지만 원작의 넓은 오픈월드 탐험 감성이 줄어들 수 있습니다."
+          },
+          {
+            "title_ko": "미니 아레나 크래프트",
+            "core_idea_ko": "플레이어가 직접 1분 분량의 초소형 아레나 맵과 함정을 설계하고 다른 사용자의 생존을 시험하는 비동기 UGC 샌드박스 게임입니다.",
+            "what_to_keep_ko": "커스텀 모드를 통해 자신만의 규칙과 이벤트를 만드는 창조적 재미를 계승합니다.",
+            "what_to_change_ko": "실시간 오픈월드 멀티플레이 대신 그리드 기반 맵 에디터와 비동기 공유 방식을 채택했습니다.",
+            "mobile_use_or_play_ko": "타일을 배치해 함정과 탈것이 있는 미니 아레나를 만든 후 테스트 플레이를 거쳐 클라우드에 공유합니다.",
+            "key_features_ko": [
+              "그리드 기반 오브젝트 및 함정 배치 에디터",
+              "비동기 맵 클리어 타임 도전 모드",
+              "자동 채점 및 밸런스 피드백 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 그리드 에디터와 JSON 기반 맵 데이터 저장 기능만으로도 완성도 높은 MVP 구현이 가능합니다.",
+            "strengths_limits_ko": "서버 비용과 네트워크 동기화 부담이 적고 창의적 재미가 크나 활성 유저 콘텐츠 생성에 의존합니다."
+          },
+          {
+            "title_ko": "드론 배틀 스쿼드",
+            "core_idea_ko": "협소한 도시 협곡을 배경으로 커스텀 전투 드론을 조종하여 레이스, 태그, 타겟 파괴를 수행하는 공중 샌드박스 게임입니다.",
+            "what_to_keep_ko": "다양한 게임 모드를 빠르게 전환하며 즐기는 속도감 있는 규칙을 계승합니다.",
+            "what_to_change_ko": "지상 탈것과 보행자 전투를 배제하고 3D 수직 공간 드론 비행에 집중하여 에셋 제작 부담을 줄였습니다.",
+            "mobile_use_or_play_ko": "가상 스틱으로 드론의 고도와 이동을 제어하며 제한 시간 안에 적 드론을 격추하거나 체크포인트를 통과합니다.",
+            "key_features_ko": [
+              "3D 수직 공간 비행 및 물리 제어",
+              "라운드마다 변경되는 동적 규칙 시스템",
+              "모듈형 드론 외형 및 성능 커스터마이징"
+            ],
+            "solo_mvp_and_effort_ko": "싱글 플레이어 중심의 AI 봇 매치부터 구현하여 네트워크 멀티플레이어 동기화 복잡도를 회피합니다.",
+            "strengths_limits_ko": "시각적으로 독창적이고 재미있으나 모바일 터치 화면에서 3D 비행 조작의 피로감이 높을 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 탑뷰 아케이드로 주행과 파괴의 재미에 집중하고, 두 번째 아이디어는 비동기 UGC 에디터로 제작 부담을 낮추며 창의성을 극대화합니다. 세 번째 아이디어는 3D 드론 비행으로 시각적 차별화를 꾀합니다. 1인 개발 관점에서는 네트워크 동기화 부담이 적은 두 번째 아이디어가 가장 실현 가능성이 높습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "미니 아레나 크래프트는 원작의 커스텀 모드 가치를 계승하면서도 1인 개발의 최대 난제인 실시간 네트워크 동기화를 비동기 UGC로 해결합니다. 모바일에서 직관적인 에디터 조작이 가능하며 리플레이성이 뛰어납니다.",
+        "next_questions_ko": [
+          "비동기 맵 공유를 위한 클라우드 저장소 및 서버 비용을 어떻게 최소화할 것인가?",
+          "모바일 터치 화면에서 피로감을 줄이는 직관적인 맵 에디터 UI를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T10:00:59+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1538,
+        "candidatesTokenCount": 1358,
+        "totalTokenCount": 6732,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1538
+          }
+        ],
+        "thoughtsTokenCount": 3836,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:net.apex_designs.payback2",
+        "product_kind": "game",
+        "selected_concept_title_ko": "미니 아레나 크래프트",
+        "project_goal_and_audience_ko": "본 게임은 모바일 환경에서 직관적인 조작으로 단 1분 분량의 초소형 아레나 맵과 함정을 직접 설계하고, 다른 사용자의 생존 도전 결과를 비동기로 공유하는 UGC 샌드박스 게임입니다. 창의적인 맵 디자인과 아케이드 액션 생존의 재미를 동시에 추구하는 캐주얼 및 하드코어 모바일 게이머를 타겟으로 하며, 복잡한 실시간 멀티플레이 없이도 무한한 리플레이성을 즐길 수 있도록 기획되었습니다.",
+        "source_relation_and_difference_ko": "원작 Payback 2의 커스텀 모드가 제공하는 다양한 규칙과 이벤트를 직접 조합하는 창조적 재미라는 핵심 경험을 충실히 계승합니다. 차별점으로는 실시간 오픈월드 멀티플레이의 높은 기술적 장벽과 서버 비용 문제를 극복하기 위해, 그리드 기반 맵 에디터와 비동기 클리어 타임 도전 방식으로 전환하여 1인 개발자가 안정적으로 구현하고 운영할 수 있도록 최적화했습니다.",
+        "core_user_experience_ko": "사용자는 모바일 화면에서 그리드 맵 에디터를 통해 바닥, 벽, 이동식 함정, 탈것(미니 차량), 스폰 지점을 터치와 드래그로 배치하여 아레나를 완성합니다. 이후 테스트 플레이 버튼을 눌러 자신이 만든 맵을 직접 클리어하여 루트가 성립함을 증명하고 클라우드에 업로드합니다. 다른 사용자는 이 맵을 다운로드하여 제한 시간 내에 함정을 피해 생존하고 탈출하는 아케이드 액션을 즐기며, 클리어 타임과 생존 여부가 랭킹과 피드백으로 환원됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "그리드 기반 오브젝트 및 함정 배치 에디터",
+            "user_action_and_behavior_ko": "사용자가 터치/드래그로 맵 그리드 위에 타일, 함정, 탈것을 배치 및 회전시킵니다. 시스템은 배치 규칙을 검증하고 유효한 맵 데이터를 생성하여 사용자에게 시각적 만족감을 제공합니다.",
+            "practical_implementation_ko": "Unity 엔진의 타일맵(Tilemap) 시스템과 2D 그리드 레이캐스트를 활용합니다. 오브젝트 데이터는 스크립터블 오브젝트로 관리하여 메모리 효율을 높입니다."
+          },
+          {
+            "feature_ko": "비동기 맵 클리어 타임 도전 모드",
+            "user_action_and_behavior_ko": "다른 유저가 제작한 맵을 다운로드하여 플레이하고, 제한 시간 내 탈출 시 클리어 기록이 서버에 전송됩니다. 시스템은 랭킹 보드를 갱신하고 제작자에게 플레이어들의 생존율 통계를 제공합니다.",
+            "practical_implementation_ko": "Firebase Realtime Database 또는 Supabase를 활용하여 맵 메타데이터와 리더보드 점수를 비동기식으로 읽고 쓰는 REST API 연동을 구현합니다."
+          },
+          {
+            "feature_ko": "자동 밸런스 및 클리어 가능성 검증 시스템",
+            "user_action_and_behavior_ko": "제작자가 맵을 등록하기 전, 반드시 시스템이 지정한 테스트 주행을 완료해야 합니다. 불가능한 맵의 등록을 원천 차단하여 사용자 경험을 보호합니다.",
+            "practical_implementation_ko": "맵 저장 시점의 경로 탐색 알고리즘을 가볍게 수행하여 입구와 출구 간 물리적 이동 가능 경로가 존재하는지 검증합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 맵 탐색 화면",
+            "contents_and_actions_ko": "인기 맵, 신규 맵 리스트 조회, 맵 검색 및 플레이 시작, 에디터 모드 진입 버튼 제공."
+          },
+          {
+            "screen_ko": "그리드 에디터 화면",
+            "contents_and_actions_ko": "하단 팔레트에서 타일/함정 선택 후 그리드 터치 배치, 지우개, 회전, 맵 설정 및 테스트/업로드 진입."
+          },
+          {
+            "screen_ko": "아레나 플레이 화면",
+            "contents_and_actions_ko": "가상 조이스틱과 액션 버튼으로 탑뷰 이동, 탈것 탑승, 함정 회피, 제한 시간 타이머 및 탈출구 도달 시 결과 화면 출력."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진(C#)을 메인 기술 스택으로 선택합니다. 모바일 크로스 플랫폼 빌드가 용이하고, 탑뷰 액션과 그리드 기반 맵 에디터 구현에 필요한 풍부한 에셋과 라이브러리를 지원하기 때문입니다. 백엔드는 서버 구축 부담을 줄이기 위해 BaaS를 연동하여 맵 JSON 데이터 저장과 리더보드를 처리합니다.",
+        "data_and_storage_ko": [
+          "MapData 객체: map_id, creator_id, grid_width, grid_height, tile_list, spawn_point, goal_point. 기기 로컬 저장소와 클라우드 백엔드 간 직렬화/역직렬화 방식으로 송수신됨.",
+          "PlayerRecord 객체: record_id, map_id, player_id, clear_time, is_cleared, played_at. 맵 플레이 종료 시점에 업로드되어 랭킹 산정에 사용됨.",
+          "UserSession 객체: user_id, nickname, created_maps_count, cleared_maps_count. 로컬 암호화된 스토리지에 유지 관리됨."
+        ],
+        "mvp_scope_ko": "MVP는 클라우드 연동 없이 로컬에서 그리드 맵을 만들고 직접 플레이 및 저장/불러오기가 가능한 로컬 에디터 및 샌드박스 싱글 플레이 모드에 집중합니다. 네트워크 공유 기능은 프로토타입 안정성 검증 후 2단계로 분리합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 에디터 및 타일 배치 구현",
+            "deliverable_and_check_ko": "그리드 타일맵 생성, 터치 기반 오브젝트 배치/삭제 기능 구현. 에디터 화면에서 맵을 배치하고 세이브/로드되는지 로컬 단위에서 검증."
+          },
+          {
+            "stage_ko": "2단계: 플레이어 조작 및 액션 루프 구현",
+            "deliverable_and_check_ko": "탑뷰 플레이어 이동, 함정 충돌 판정, 탈것 탑승 및 이동 물리 구현. 배치된 맵 위에서 플레이어가 조작을 통해 목적지에 도달하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 맵 데이터 직렬화 및 BaaS 연동",
+            "deliverable_and_check_ko": "맵 데이터를 JSON으로 변환하여 클라우드 서버에 업로드하고, 다른 환경에서 다운로드하여 플레이할 수 있는지 통합 테스트 수행."
+          }
+        ],
+        "possible_extensions_ko": "추후 협동 제작 모드, 시즌별 테마 타일 팩, UGC 맵 좋아요 및 후원 시스템, 커스텀 규칙 확장 요소를 고려할 수 있으나 필수 범위에서는 제외합니다.",
+        "risks_and_open_decisions_ko": [
+          "기술적 위험: 모바일 터치 환경에서 정밀한 그리드 에디터 조작의 사용자 피로도 증가 가능성 (확대/축소 및 스냅 기능으로 완화 예정)",
+          "기획적 위험: 악성 맵 유입으로 인한 유저 이탈 (필수 테스트 클리어 검증 규칙 도입으로 대응)",
+          "미확정 제안: 서버 유지 비용을 최소화하기 위해 맵 데이터 용량을 압축해야 할지 여부는 실제 데이터 부하 테스트 후 결정"
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 제품 구현, 플레이테스트, 서버 성능 측정이 완료되지 않은 아이디어 검증 단계의 기술·기획 문서입니다."
+      },
+      "plan_at": "2026-12-05T10:01:21+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2033,
+        "candidatesTokenCount": 1962,
+        "totalTokenCount": 7229,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2033
+          }
+        ],
+        "thoughtsTokenCount": 3234,
+        "serviceTier": "standard"
+      }
     }
   }
 }

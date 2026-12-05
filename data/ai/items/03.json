@@ -16435,6 +16435,543 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "apple:6761811652": {
+      "app_key": "apple:6761811652",
+      "name": "ダレカレ",
+      "developer": "Kodansha Ltd.",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%83%80%E3%83%AC%E3%82%AB%E3%83%AC/id6761811652?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:45:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "父親がいるはずの部屋に、見知らぬ男がいる――。『ダレカレ』は登場人物たちの視点を通して、人の認識の「歪み」を体験するインタラクティブノベルです。全3章約1時間でプレイ可能です。数々のゲームアワードを受賞した本作をお楽しみください。 ・購入前の注意 本作はフィクションですが、現実を思い起こさせるような表現を含んでいます。 人によっては心に重く感じられることがあるため、安心できる環境で、 心に余裕のあるときにプレイされることをおすすめします。 プレイ中に心がつらくなったときは、無理をせず中断してください。 ・ストーリー 眠たい目をこすりながら起き上がった少女。いつも通りのことに何か違和感を感じながら、朝の支度が始まります。 普段なら父親が仕事の準備をしているリビング— しかし、そこには見知らぬ男が寝ていました。 起き上がった男は、少女を見て大きなため息。 戸惑う少女に男は物憂げな様子で呟きます。 「・・・準備があるからな」 恐怖を感じ、必死の思いで家から逃げ出す少女。 男は何者なのか、父親はどこに行ってしまったのか。 ひとりの少女に寄り添い、その先の物語を体験してください。 こんな人におすすめ ・ゲームならではの表現で描かれる、切なく感動的な物語を楽しみたい ・登場人物のセリフや演出から物語を考察するのが好き ・短い時間でサクッと映画のような濃密な没入体験を味わいたい ・難しい操作やアクションがなく、簡単な操作で楽しめるアドベンチャーゲーム（ノベルゲーム）を探している",
+      "analysis": {
+        "app_key": "apple:6761811652",
+        "summary_ko": "인식의 왜곡을 주제로 한 인터랙티브 노벨 게임입니다. 소녀의 시점에서 일어나는 기묘한 사건을 통해 미스터리한 이야기를 경험합니다. 약 1시간 분량의 몰입감 있는 서사를 제공합니다.",
+        "features_ko": [
+          "등장인물의 시점을 통해 이야기를 전개합니다.",
+          "선택이나 상호작용을 통해 서사가 진행되는 노벨 게임 형식을 취합니다.",
+          "약 1시간 분량의 짧고 굵은 서사 경험을 제공합니다."
+        ],
+        "noteworthy_ko": "심리적 긴장감을 활용한 연출이 돋보입니다. 노벨 게임에서 텍스트와 연출만으로 공포와 미스터리를 어떻게 전달하는지 분석하기 좋은 사례입니다.",
+        "development_ko": "핵심 기술은 텍스트 엔진과 연출 스크립트 시스템입니다. 시나리오의 완성도가 가장 중요하며, 연출을 위한 이미지와 사운드 리소스 제작 부담이 있습니다.",
+        "idea_ko": "플레이어의 선택에 따라 인식의 왜곡이 심화되거나 해소되는 멀티 엔딩 시스템을 도입하는 것이 좋습니다.",
+        "highlights_ko": [
+          "인식의 왜곡을 다룬 심리 미스터리 노벨입니다.",
+          "영화 같은 몰입감을 강조한 짧은 플레이 타임이 특징입니다."
+        ],
+        "systems_ko": [
+          "텍스트 출력 및 대화 시스템",
+          "스크립트 기반 연출 엔진",
+          "세이브/로드 시스템",
+          "선택지 분기 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기술적 구현은 어렵지 않으나, 몰입감을 주는 시나리오 작성과 연출의 조화가 높은 수준의 기획력을 요구하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "텍스트 출력 시스템",
+            "이미지 배경 전환",
+            "기본 선택지 분기"
+          ],
+          "defer": [
+            "복잡한 애니메이션 연출",
+            "다국어 지원"
+          ],
+          "risks": [
+            "시나리오의 재미가 부족할 경우 몰입도 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기억의 조각 찾기",
+            "concept": "노벨 게임 진행 중 특정 단어를 클릭하여 기억의 조각을 수집하고, 이를 조합해 진실을 파헤치는 시스템입니다.",
+            "first_step": "텍스트 내 특정 단어를 클릭하면 인벤토리에 아이템이 추가되는 기능을 구현합니다."
+          },
+          {
+            "title": "왜곡된 시점",
+            "concept": "동일한 사건을 두 명의 캐릭터 시점에서 번갈아 보며 서로 다른 진실을 확인하는 구조입니다.",
+            "first_step": "캐릭터 시점을 전환할 수 있는 버튼과 그에 따른 텍스트 스크립트 교체 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "스토리텔링과 연출을 통해 플레이어의 감정을 조절하는 방법을 배우기에 최적입니다. 노벨 게임 장르의 기본기를 다지기에 추천합니다.",
+        "source_limitations_ko": "게임 내 구체적인 선택지 메커니즘이나 퍼즐 요소의 존재 여부는 확인되지 않았습니다.",
+        "name": "ダレカレ",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E3%83%80%E3%83%AC%E3%82%AB%E3%83%AC/id6761811652?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 339,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "JP",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6831483491": {
+      "app_key": "apple:6831483491",
+      "name": "銀次チャーハン道 -益々荘おもてなし生活-",
+      "developer": "YOSHIMOTO KOGYO CO.,LTD.",
+      "source": "apple",
+      "country": "JP",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/jp/app/%E9%8A%80%E6%AC%A1%E3%83%81%E3%83%A3%E3%83%BC%E3%83%8F%E3%83%B3%E9%81%93-%E7%9B%8A%E3%80%85%E8%8D%98%E3%81%8A%E3%82%82%E3%81%A6%E3%81%AA%E3%81%97%E7%94%9F%E6%B4%BB/id6831483491?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:49:23+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "「それいけ益々荘」の銀次チャーハンを、あなたの手で。 中華鍋を振って、腹ぺこの益田を満腹に。作るほど益田が育っていく、チャーハン育成ゲームです。 【3つの工程で、1皿を仕上げる】 ・工程1 油ならし:光の輪に指を入れて、鍋に油をなじませる ・工程2 炒める:火加減のゲージを、ちょうどいい所でピタッと止める ・工程3 鍋振り:左右に動かして「返す!」。PERFECTを重ねるとフィーバー 仕上がりは C〜SS のランクで判定。手早く、正確に作るほど高いランクに。 条件がそろった時だけ見られる、特別な演出「鍋振りの極」も。 【銀のネギ油で、銀次の名がつく】 銀次チャーハンの決め手は、自家製のネギ油。弱火をキープしてじっくり仕込みます。 ネギ油を入れると「銀次」の名がつくチャーハンになり、ランクも1つ上がります。 【作るほど、益田が育つ】 チャーハンを食べるたびに、益田の体重がどんどん増えていきます。 食べ続けると、益田の姿が「弐の型」「参の型」へと変わることも。 益田の「食べたい物リスト」を全部かなえると、特別な演出が待っています。 【チャーハン図鑑をそろえよう】 選ぶ材料とランクで、できあがる料理の名前が変わります。 初代・弐の型・参の型の3つの章に、たまにしか出ないレアな名前の料理も。全47品をめざそう。 益田の本物のリアクションを集める「リアクション図鑑」もあります。 図鑑をすべてそろえた人には、とっておきの「正装の儀」が。 【益々荘の暮らし】 ・キッチンとリビングを、家具や飾りで自分好みにもようがえ ・銀次の着せかえ。いつものTシャツから、ステージ衣装まで ・山添がいる日はコインが多め。小橋がふらっと遊びに来ることも ・冷蔵庫の材料は、差し入れで届きます 【買い出し・鍋の手入れ・ランキング】 ・買い出し:限られた歩数でスーパーを歩き回り、メモの品を集める ・中華鍋の手入れ:使った鍋をみがいて育てると、料理の点数にボーナス ・鍋ふりチャレンジ:鍋振りの腕前を、毎週のランキングで競う 【こんな人におすすめ】 ・「それいけ益々荘」を見ている人 ・チャーハンや料理が好きな人 ・コツコツ集める、育てるゲームが好きな人 ・すき間時間に、さくっと1皿作りたい人 【ご注意】 ・ランキングとお知らせなど、一部の機能は通信が必要です ・アプリ内課金があります ・ゲーム内の内容は、予告なく変わる事があります 監修:FANY GAMES 制作・開発:株式会社ファクトリー",
+      "analysis": {
+        "app_key": "apple:6831483491",
+        "summary_ko": "중화요리 볶음밥을 만드는 과정을 담은 볶음밥 육성 시뮬레이션 게임입니다. 기름 두르기, 볶기, 냄비 흔들기 등 3단계 과정을 통해 볶음밥을 완성하고, 이를 통해 캐릭터 '마스다'를 육성합니다. 다양한 재료와 랭크를 통해 볶음밥 도감을 채우는 재미를 제공합니다.",
+        "features_ko": [
+          "기름 두르기, 볶기, 냄비 흔들기 3단계 조리 과정을 수행합니다.",
+          "조리 결과에 따라 C부터 SS까지 랭크가 결정됩니다.",
+          "완성된 볶음밥을 먹여 캐릭터 마스다를 성장시킵니다.",
+          "재료와 랭크 조합으로 47가지 볶음밥 도감을 완성합니다.",
+          "주방과 거실을 꾸미고 캐릭터의 의상을 변경할 수 있습니다."
+        ],
+        "noteworthy_ko": "요리 과정을 세분화하여 미니게임화하고, 이를 캐릭터 육성과 연결한 점이 흥미롭습니다. 도감 수집과 캐릭터 변화라는 보상 체계가 사용자의 지속적인 플레이를 유도합니다.",
+        "development_ko": "핵심 기술로는 조리 과정의 타이밍 판정 시스템과 캐릭터 상태 변화 로직이 필요합니다. 콘텐츠 제작 부담은 다양한 볶음밥 종류와 캐릭터 애니메이션 제작에 집중됩니다. 밸런스 측면에서는 조리 난이도와 캐릭터 성장 속도를 적절히 조절하여 성취감을 유지하는 것이 중요합니다.",
+        "idea_ko": "완성된 볶음밥을 다른 사용자와 공유하고 평가받는 '볶음밥 콘테스트' 시스템을 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "요리 과정을 3단계 미니게임으로 구현하여 조작의 재미를 제공합니다.",
+          "캐릭터 육성과 도감 수집을 결합하여 높은 몰입도를 제공합니다."
+        ],
+        "systems_ko": [
+          "조리 타이밍 판정 엔진",
+          "캐릭터 상태 및 성장 관리 시스템",
+          "도감 수집 및 데이터 관리",
+          "아이템 및 의상 커스터마이징",
+          "사용자 인터페이스(UI) 및 상호작용"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "미니게임 구현과 캐릭터 육성 시스템은 1인 개발자가 충분히 구현 가능한 수준이며, 데이터 관리와 UI 설계에 집중하면 됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 3단계 조리 미니게임",
+            "캐릭터 성장 로직",
+            "기본 볶음밥 도감 시스템"
+          ],
+          "defer": [
+            "주방 꾸미기 및 의상 변경",
+            "온라인 랭킹 시스템"
+          ],
+          "risks": [
+            "조리 미니게임의 반복으로 인한 지루함",
+            "캐릭터 성장 콘텐츠의 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "볶음밥 콘테스트",
+            "concept": "사용자가 만든 볶음밥을 다른 사용자와 비교하여 순위를 매기는 비동기식 경쟁 시스템입니다.",
+            "first_step": "볶음밥 랭크 데이터를 서버에 저장하고 불러오는 간단한 기능을 구현합니다."
+          },
+          {
+            "title": "재료 조합 실험실",
+            "concept": "기본 재료 외에 특수 재료를 조합하여 새로운 효과를 가진 볶음밥을 개발하는 연구 모드입니다.",
+            "first_step": "재료 조합에 따른 결과물 데이터베이스를 설계합니다."
+          }
+        ],
+        "recommendation_ko": "미니게임과 육성 시스템을 결합하는 방식을 배우기에 좋습니다. 수집 요소와 캐릭터 성장을 통해 사용자의 동기를 부여하는 방법을 고민하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 조리 판정 로직, 캐릭터 성장 데이터 구조, 서버 통신 상세, 인앱 결제 항목이 명시되어 있지 않습니다.",
+        "name": "銀次チャーハン道 -益々荘おもてなし生活-",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E9%8A%80%E6%AC%A1%E3%83%81%E3%83%A3%E3%83%BC%E3%83%8F%E3%83%B3%E9%81%93-%E7%9B%8A%E3%80%85%E8%8D%98%E3%81%8A%E3%82%82%E3%81%A6%E3%81%AA%E3%81%97%E7%94%9F%E6%B4%BB/id6831483491?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.heart.beatly.health.tracker": {
+      "app_key": "google:com.heart.beatly.health.tracker",
+      "name": "Beatly: Blood Pressure & Sugar",
+      "developer": "Ark Mobile Tech",
+      "source": "google",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.heart.beatly.health.tracker&hl=en&gl=US",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:50:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Your health numbers are easier to understand when they are organized. Beatly helps you record blood pressure, blood sugar, heart rate, weight, and BMI in a clean health diary made for everyday use. 🩺 Use Beatly to replace paper logs, keep daily readings together, and review your wellness trends with simple charts. It is designed for people who want a practical way to stay aware of their body, habits, and long-term progress. Daily Health Tracking • Blood pressure diary Log systolic pressure, diastolic pressure, and pulse. Keep a clear history of your BP records and review changes over time. • Blood sugar log Record glucose levels by timing, such as fasting, before meals, after meals, or general daily checks. • Heart rate records Add heart rate values to your wellness diary and view them with your other health data. • Weight and BMI tracker Record weight, follow BMI changes, and support healthier lifestyle routines. • Simple trend charts Turn daily records into easy-to-read charts. Check patterns across days, weeks, months, and years. • Smart reminders Build a steady routine with reminders for logging readings and checking your health journal. • Private by design Beatly keeps tracking simple and personal. No account is required, and your health records remain under your control. Made For • People tracking blood pressure or blood sugar • Users building healthier daily routines • Adults and seniors who prefer a simple health log • Caregivers who need organized wellness records • Anyone who wants clear charts instead of paper notes Beatly is not just a blood pressure tracker or blood sugar tracker. It is a private health diary for daily records, wellness trends, reminders, and personal progress. Important Disclaimer: Beatly does not measure blood pressure, blood sugar, heart rate, or any medical data directly. Enter readings from approved health devices when needed. This app is for wellness tracking and personal reference only. It is not a medical device and does not replace professional medical advice, diagnosis, or treatment. Download Beatly and keep your blood pressure, glucose, heart rate, weight, and BMI records organized in one simple app. 📈",
+      "analysis": {
+        "app_key": "google:com.heart.beatly.health.tracker",
+        "summary_ko": "Beatly는 혈압, 혈당, 심박수, 체중, BMI 등 건강 데이터를 기록하고 관리하는 개인 건강 다이어리 앱입니다. 사용자는 매일의 건강 수치를 기록하여 추세를 차트로 확인하고, 스마트 알림을 통해 건강한 습관을 유지할 수 있습니다. 개인 정보 보호를 위해 계정 없이도 사용할 수 있도록 설계되었습니다.",
+        "features_ko": [
+          "혈압, 혈당, 심박수, 체중, BMI를 기록하고 관리합니다.",
+          "기록된 데이터를 바탕으로 건강 추세 차트를 생성합니다.",
+          "건강 기록을 잊지 않도록 스마트 알림 기능을 제공합니다.",
+          "계정 생성 없이 로컬에서 데이터를 관리하여 개인 정보를 보호합니다."
+        ],
+        "noteworthy_ko": "복잡한 의료 기기 연동 대신 사용자가 직접 수치를 입력하는 방식을 택하여 앱의 범용성을 높였습니다. 계정 없이 로컬에서 데이터를 관리한다는 점은 개인정보 보호를 중시하는 사용자들에게 큰 매력 포인트입니다.",
+        "development_ko": "데이터베이스 설계와 차트 시각화 라이브러리 활용이 핵심입니다. 사용자가 입력한 데이터를 기반으로 다양한 통계치를 계산하는 로직이 필요하며, 데이터 백업 및 복원 기능 구현이 중요합니다.",
+        "idea_ko": "기록된 데이터를 바탕으로 사용자의 건강 상태를 간단히 요약해주는 리포트 생성 기능이 적합합니다.",
+        "highlights_ko": [
+          "다양한 건강 지표를 한곳에서 관리할 수 있는 통합 다이어리입니다.",
+          "계정 없이 로컬에서 작동하여 개인정보 보호를 강화했습니다."
+        ],
+        "systems_ko": [
+          "로컬 데이터베이스(SQLite 등)",
+          "데이터 시각화 차트 엔진",
+          "알림 스케줄러",
+          "데이터 통계 및 분석 모듈",
+          "UI/UX 데이터 입력 폼"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터 입력과 차트 출력은 표준적인 기능입니다. 다만, 건강 데이터의 정확한 통계 처리와 사용자 친화적인 UI 구성에 집중해야 합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "건강 수치 입력 폼",
+            "데이터 저장 및 조회",
+            "기본 차트 시각화"
+          ],
+          "defer": [
+            "스마트 알림 시스템",
+            "데이터 백업 및 복원",
+            "다양한 건강 지표 확장"
+          ],
+          "risks": [
+            "데이터 입력의 번거로움으로 인한 사용자 이탈",
+            "의료 데이터 관리의 법적 책임(면책 조항 필수)"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "건강 습관 챌린지",
+            "concept": "건강 수치 기록을 꾸준히 하면 배지를 획득하는 등 게임화 요소를 도입합니다.",
+            "first_step": "연속 기록 일수를 계산하고 배지를 표시하는 UI 구현."
+          },
+          {
+            "title": "식단 연동 건강 일기",
+            "concept": "혈당 기록 시 식단 사진을 함께 저장하여 식단과 혈당의 상관관계를 분석합니다.",
+            "first_step": "기록 항목에 사진 첨부 기능을 추가하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "데이터베이스 관리와 차트 시각화 기술을 배우고 싶은 개발자에게 추천합니다. 건강 관련 앱이므로 면책 조항을 명확히 하는 것이 중요합니다.",
+        "source_limitations_ko": "데이터 분석 알고리즘의 구체적인 방식, 차트 라이브러리의 종류, 데이터 백업 방식 등은 소개문만으로 확인이 불가능합니다.",
+        "name": "Beatly: Blood Pressure & Sugar",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.heart.beatly.health.tracker&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.aicunning.game": {
+      "app_key": "google:com.aicunning.game",
+      "name": "AI커닝을 잡아라!",
+      "developer": "MEGAMOON",
+      "source": "google",
+      "country": "KR",
+      "category": "game_puzzle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.aicunning.game&hl=ko&gl=KR",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:52:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "증거가 보이는 순간, 찰칵! 커닝범을 현행범으로 잡아라! 틀린그림찾기처럼 수상한 행동을 찾아내는 범인찾기 추리게임입니다. AI 안경, 펜 카메라, 초소형 이어폰, 스마트워치, 필통 홀로그램, 초소형 드론까지… 요즘 수험생들은 최첨단 AI 기기로 커닝합니다. 당신은 이제 막 들어온 신입 감독관! 불빛이 깜빡이거나 정답이 비치는 바로 그 순간, 그 학생을 톡 눌러 잡으세요. 관찰력과 순발력, 반응속도로 승부하는 두뇌게임입니다. ■ 이런 게임이에요 • 동네 학원 쪽지시험부터 수능, 국가고시, 닌자 마을, 마법사 길드, 우주정거장까지 — 100교시 • 4명에서 100명까지 점점 커지는 고사실 — 숨은그림찾기처럼 많은 학생 사이에서 범인을 찾아요 • 커닝 기기 15가지 + 뒤돌아보기·어깨 너머·쪽지 같은 '옛날 방식' 커닝범 • 그냥 안경을 고쳐 쓰거나 귀를 긁는 결백한 학생은 함정! 억울한 지목은 학부모 민원, 3번이면 감독관 교체 • 증거 없이 동작만 하는 '떠보기'도 조심 — 진짜 증거를 가려내는 탐정 추리 • 감독관의 비밀 도구 — 헛기침 \"어험!\", 전파 탐지기 • 잡을 때마다 폰 카메라로 찰칵! 커닝 장면이 증거 사진으로 남습니다 • 결과는 '고사실 일보' 신문 1면으로 — 별 3개에 도전하세요 • 인터넷이 없어도 플레이할 수 있어요 (광고를 보고 쓰는 아이템은 인터넷 필요) • 한국어 · English · 日本語 · 繁體中文 지원 ■ 이런 분께 추천해요 • 짧게 즐기는 순발력·관찰력·집중력 게임, 킬링타임 미니게임을 찾는 분 • 틀린그림찾기, 숨은그림찾기, 다른그림찾기를 좋아하는 분 • 범인찾기, 추리게임, 탐정게임을 좋아하는 분 • 시험 시간에 선생님 몰래 컨닝하던 친구가 떠오르는 분, 시험 감독의 추억이 있는 분 회원가입 없이 바로 시작하고, 진행 기록은 기기 안에만 저장됩니다. ---- 개발자 연락처 : 메가문(주) 대한민국 17006 경기도 용인시 기흥구 동백죽전대로 444, 씨608-에이114호(중동, 쥬네브썬월드) 474-86-03347 111213131 3131",
+      "analysis": {
+        "app_key": "google:com.aicunning.game",
+        "summary_ko": "다양한 시험 환경에서 커닝하는 학생들을 찾아내는 틀린그림찾기 방식의 추리 게임입니다. 관찰력과 순발력을 발휘하여 커닝 기기를 사용하는 학생을 지목해야 합니다. 100교시 이상의 스테이지와 다양한 커닝 방식을 통해 긴장감 넘치는 재미를 제공합니다.",
+        "features_ko": [
+          "틀린그림찾기처럼 많은 학생 사이에서 수상한 행동을 하는 범인을 찾아냅니다.",
+          "AI 기기부터 고전적인 쪽지 커닝까지 15가지 이상의 다양한 커닝 방식을 구현했습니다.",
+          "억울한 학생을 지목하면 민원이 발생하며, 3번의 실수 시 게임이 종료됩니다.",
+          "잡은 커닝 장면은 증거 사진으로 남으며 신문 1면 형식으로 결과를 보여줍니다.",
+          "인터넷 연결 없이도 플레이할 수 있는 오프라인 환경을 지원합니다."
+        ],
+        "noteworthy_ko": "시험 감독관이라는 독특한 테마를 틀린그림찾기 장르에 접목한 점이 매우 참신합니다. 단순한 찾기 게임에 '민원'과 '증거'라는 요소를 추가하여 추리 게임의 재미를 극대화한 점이 흥미롭습니다.",
+        "development_ko": "다양한 스테이지 구성을 위한 레벨 디자인과 학생들의 애니메이션 패턴 제작이 핵심입니다. 오답 판정 로직과 민원 시스템의 밸런스 조정이 필요합니다. 100교시라는 방대한 콘텐츠를 효율적으로 관리하기 위한 데이터 구조 설계가 중요합니다.",
+        "idea_ko": "사용자가 직접 커닝 상황을 만들고 다른 사용자가 맞히는 '커닝 스테이지 제작 모드'가 개인 개발자에게 적합합니다.",
+        "highlights_ko": [
+          "시험 감독관이라는 몰입감 높은 테마와 추리 요소의 결합.",
+          "다양한 커닝 방식과 증거 사진 수집을 통한 성취감 제공."
+        ],
+        "systems_ko": [
+          "스테이지 레벨 디자인 시스템",
+          "오브젝트 클릭 판정 로직",
+          "게임 상태 관리(민원, 점수)",
+          "이미지 및 애니메이션 관리",
+          "로컬 데이터 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 핵심 메커니즘이 틀린그림찾기 기반으로 명확하며, 1인 개발자가 구현하기에 적합한 규모입니다. 복잡한 서버 연동 없이도 완성도 높은 게임을 만들 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "스테이지 뷰어",
+            "클릭 판정 로직",
+            "오답/정답 처리 시스템"
+          ],
+          "defer": [
+            "100교시 전체 구현",
+            "다양한 언어 지원"
+          ],
+          "risks": [
+            "스테이지 반복에 따른 지루함",
+            "클릭 판정의 정밀도 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "감독관의 비밀 도구 업그레이드",
+            "concept": "게임을 진행하며 얻은 보상으로 전파 탐지기나 안경 등 감독관의 도구를 업그레이드합니다.",
+            "first_step": "도구 사용 시 힌트를 제공하는 간단한 로직을 구현합니다."
+          },
+          {
+            "title": "커닝범 도감",
+            "concept": "잡은 커닝범들의 유형과 사용한 기기를 수집하는 도감을 제공합니다.",
+            "first_step": "수집한 데이터를 저장하고 보여주는 UI를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "캐주얼 게임의 기획과 레벨 디자인을 배우기에 매우 좋은 사례입니다. 1인 개발자가 시도하기에 가장 현실적이고 재미있는 프로젝트입니다.",
+        "source_limitations_ko": "스테이지별 구체적인 난이도 설계 방식, 이미지 리소스 제작 과정, 광고 수익 모델의 상세 구현은 확인되지 않습니다.",
+        "name": "AI커닝을 잡아라!",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.aicunning.game&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:894443858": {
+      "app_key": "apple:894443858",
+      "name": "MegaBox",
+      "developer": "Megabox Ltd.",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/megabox/id894443858",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "MEET PLAY SHARE, MEGABOX 1. 돌비시네마 돌비의 기술로 구현한 드라마틱한 이미지, 입체적인 사운드의 돌비 시네마를 메가박스에서 만날 수 있어요. 영화 그대로, 온전히 몰입할 수 있는 공간을 지금 경험해 보세요. 2. 바로예매 보고 싶은 극장과 영화를 바로 선택하고 바로 예매할 수 있어요. 자주 가는 극장은 즐겨찾기로 저장해 둘 수 있어요. 보고 싶은 상영작들과 함께 상영관에서 기다리고 있을게요. 3. 바로주문 매점을 그대로 옮겨 놓은 모바일 오더로 줄없이 바로 주문하고 바로 픽업하세요. 나만의 꿀조합은 나만의 메뉴로 저장하고 바로 주문해 보세요. 4. 바로입장 티켓 출력 없이 모바일 티켓으로 바로 입장 할 수 있어요. 입장 30분 전 알림 기능으로 여유 있는 시간을 보내고 만나요. 5. 이벤트 아낌없이 나누고 싶은 다양한 이벤트는 현재 진행 중. 빵원티켓 이벤트 최신 상영작을 무료로 관람할 수 있어요. 매점에서 팝콘과 함께 기다리고 있을게요. 6. 멤버십 혜택 메가박스 회원에게만 제공되는 혜택들을 담았어요. 영화, 매점 할인권부터 포인트 적립까지. 축하하는 마음을 가득 담은 생일 쿠폰도 준비했어요. ※ 메가박스 앱 서비스 이용시 유의할 점 - 메가박스 앱은 정보보안관리 심사 대상으로 루팅한 폰에서는 이용이 불가합니다. - 원활한 서비스 이용을 위해 항상 최신 OS 버전을 유지해주시기 바랍니다. * 페이스북 : https://www.facebook.com/megaboxon * 인스타그램 : https://www.instagram.com/megaboxon ※ 메가박스 앱 접근 권한 안내 1. 필수적 접근권한 - 없음 2. 선택적 접근권한 - 알림 : 이벤트 및 혜택 알림, 쿠폰/관람권/스토어교환권/포인트 알림, 예매한 영화 입장전 알림, 좋아요한 영화 개봉알림, 모바일오더 주문 알림 - 위치 : 위치기반 서비스를 이용한 가까운 극장 안내, 모바일오더 주문 - 카메라 : 바코드 스캔, 포토카드 제작, 앱 개선문의, 분실물 문의 사진 등록 - 연락처 : 스토어 상품, 포인트 선물, 티켓나누기 사용 중 주소록 검색 - 파일 및 미디어 : 영화 포스터 스틸컷 저장, 포토카드 제작, 프로필 사진 변경 * 서비스 제공에 선택적 접근권한이 필요한 경우에만 동의를 받고 있으며, 비허용시에도 서비스 이용이 가능합니다.",
+      "analysis": {
+        "app_key": "apple:894443858",
+        "summary_ko": "메가박스 앱은 영화 예매, 매점 주문, 모바일 티켓 확인 등 극장 이용을 위한 통합 서비스를 제공합니다. 사용자는 원하는 영화와 극장을 선택하여 빠르게 예매할 수 있습니다. 또한 모바일 오더를 통해 줄을 서지 않고 매점 상품을 주문하고 픽업할 수 있습니다.",
+        "features_ko": [
+          "원하는 극장과 영화를 선택하여 즉시 예매할 수 있습니다.",
+          "모바일 오더를 통해 매점 상품을 미리 주문하고 픽업할 수 있습니다.",
+          "모바일 티켓을 사용하여 별도의 출력 없이 바로 입장할 수 있습니다.",
+          "자주 가는 극장을 즐겨찾기로 저장하여 빠르게 접근할 수 있습니다.",
+          "멤버십 혜택을 통해 포인트 적립 및 할인 쿠폰을 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "온라인 예매와 오프라인 매점 주문을 결합한 O2O(Online to Offline) 서비스의 전형적인 사례입니다. 입장 알림 및 모바일 티켓 시스템은 사용자 경험을 최적화하는 데 중요한 역할을 합니다.",
+        "development_ko": "실시간 좌석 정보와 재고 데이터를 동기화하는 백엔드 시스템 구축이 핵심입니다. 모바일 오더를 위한 결제 시스템 연동과 위치 기반 서비스 구현이 필요합니다. 사용자 트래픽이 몰리는 예매 시점의 서버 안정성 확보가 가장 큰 부담입니다.",
+        "idea_ko": "개인 개발자라면 특정 소규모 공연장이나 카페를 위한 예약 및 주문 시스템을 축소하여 구현하는 것이 실현 가능합니다.",
+        "highlights_ko": [
+          "돌비 시네마와 같은 특수 상영관 정보를 제공하여 몰입감 있는 영화 경험을 지원합니다.",
+          "모바일 티켓과 입장 알림 기능을 통해 극장 이용의 편의성을 높였습니다."
+        ],
+        "systems_ko": [
+          "실시간 좌석 예약 시스템",
+          "모바일 결제 및 티켓 생성 시스템",
+          "위치 기반 극장 검색 시스템",
+          "사용자 멤버십 및 포인트 관리 시스템",
+          "푸시 알림 및 이벤트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 데이터 동기화와 결제 시스템은 높은 기술적 난이도를 요구합니다. 특히 대규모 사용자를 수용하기 위한 서버 아키텍처 설계는 1인 개발자에게 매우 도전적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "영화 목록 및 상세 정보 조회",
+            "좌석 선택 및 예매 로직",
+            "모바일 티켓 생성"
+          ],
+          "defer": [
+            "모바일 오더 및 결제 시스템",
+            "실시간 위치 기반 서비스",
+            "복잡한 멤버십 포인트 연동"
+          ],
+          "risks": [
+            "데이터 동기화 오류로 인한 중복 예매",
+            "결제 시스템의 보안 취약점",
+            "서버 부하 관리 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "소규모 공연장 예약 앱",
+            "concept": "동네 소규모 공연장이나 스터디룸을 위한 예약 시스템입니다. 좌석이나 공간을 선택하고 예약 확정 알림을 받는 기능에 집중합니다.",
+            "first_step": "공간 선택 및 예약 상태를 관리하는 간단한 데이터베이스 설계."
+          },
+          {
+            "title": "영화 기록 및 공유 앱",
+            "concept": "사용자가 본 영화를 기록하고 평점을 남기는 앱입니다. 예매 기능 대신 영화 리뷰와 추천에 집중하여 커뮤니티 기능을 강화합니다.",
+            "first_step": "영화 데이터 API를 활용한 영화 목록 및 리뷰 작성 기능 구현."
+          }
+        ],
+        "recommendation_ko": "O2O 서비스의 흐름을 이해하고 실시간 데이터 처리를 연습하기에 좋습니다. 다만 실제 결제 시스템 구현보다는 예약 로직과 UI 설계에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 결제 게이트웨이 연동 방식이나 서버 인프라에 대한 정보가 없습니다. 실제 서비스 구현 시에는 외부 결제 API 연동과 서버 보안 정책을 별도로 검증해야 합니다.",
+        "name": "MegaBox",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/megabox/id894443858",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 94,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:083cfec3557c9d3d33a8": {
+      "app_key": "itch:083cfec3557c9d3d33a8",
+      "name": "Escape the Office [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://weveanagames.itch.io/escape-the-office",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:56:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Sneak past guards, cameras and lasers in a dreamlike voxel office. Is this reality?",
+      "analysis": {
+        "app_key": "itch:083cfec3557c9d3d33a8",
+        "summary_ko": "꿈같은 복셀 스타일의 사무실을 배경으로 하는 잠입 액션 게임입니다. 플레이어는 경비원, 카메라, 레이저를 피해 사무실을 탈출해야 합니다. 현실과 꿈의 경계를 넘나드는 독특한 분위기를 제공합니다.",
+        "features_ko": [
+          "복셀 그래픽으로 구현된 사무실 환경에서 잠입 플레이를 수행합니다.",
+          "경비원의 시야를 피해 이동하는 잠입 메커니즘이 포함되어 있습니다.",
+          "감시 카메라와 레이저 보안 장치를 회피해야 합니다."
+        ],
+        "noteworthy_ko": "복셀 스타일의 시각적 표현과 잠입 장르의 결합이 흥미롭습니다. 현실과 꿈이라는 테마를 통해 레벨 디자인의 비현실적인 요소를 극대화할 수 있는 잠재력이 있습니다.",
+        "development_ko": "복셀 기반의 3D 환경 구축과 잠입을 위한 AI 경로 탐색 구현이 핵심입니다. 시각적 스타일을 유지하면서도 긴장감을 주는 레벨 디자인이 중요하며, 1인 개발 시 복셀 에셋 제작 부담을 고려해야 합니다.",
+        "idea_ko": "꿈이라는 설정을 활용해 매번 구조가 바뀌는 절차적 생성 사무실 탈출 모드를 제안합니다.",
+        "highlights_ko": [
+          "복셀 그래픽을 활용한 독특한 미적 스타일.",
+          "잠입 장르의 긴장감을 극대화하는 보안 요소 배치."
+        ],
+        "systems_ko": [
+          "잠입 AI 경로 탐색 시스템",
+          "시야각 및 감지 범위 판정",
+          "복셀 기반 3D 환경 렌더링",
+          "게임 상태 관리(탈출 성공/실패)"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "잠입 게임의 핵심인 AI 감지 로직과 레벨 디자인의 밸런스를 맞추는 과정이 필요합니다. 복셀 에셋 제작은 비교적 효율적이나 시스템 구현의 정교함이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동 및 잠입 조작",
+            "경비원 시야 감지 로직",
+            "기본적인 사무실 레벨"
+          ],
+          "defer": [
+            "복잡한 스토리텔링",
+            "다양한 캐릭터 스킨"
+          ],
+          "risks": [
+            "AI 감지 로직의 버그 발생",
+            "단조로운 레벨 디자인"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "꿈의 사무실 무한 루프",
+            "concept": "탈출할 때마다 사무실 구조가 바뀌는 로그라이크 잠입 게임입니다. 꿈이라는 설정을 이용해 비현실적인 공간 연결을 시도합니다.",
+            "first_step": "방 단위의 모듈을 제작하고 이를 무작위로 연결하는 시스템을 구현합니다."
+          },
+          {
+            "title": "그림자 숨기기",
+            "concept": "빛과 그림자를 활용해 특정 구역에서만 투명해지는 메커니즘을 추가합니다. 조명을 끄거나 켜서 경로를 확보하는 퍼즐 요소를 강화합니다.",
+            "first_step": "조명 상태에 따른 플레이어의 가시성 판정 로직을 개발합니다."
+          }
+        ],
+        "recommendation_ko": "잠입 게임의 기초적인 AI와 레벨 디자인을 학습하기에 좋습니다. 복셀 스타일을 선호하는 개발자에게 적합한 프로젝트입니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 게임 플레이 메커니즘이나 스토리의 깊이는 확인되지 않습니다. 멀티플레이어 여부나 구체적인 플랫폼 지원 범위는 추가 검증이 필요합니다.",
+        "name": "Escape the Office [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://weveanagames.itch.io/escape-the-office",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

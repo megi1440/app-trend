@@ -29106,6 +29106,1068 @@
         "thoughtsTokenCount": 2725,
         "serviceTier": "standard"
       }
+    },
+    "itch:51ffb9a3cac6d86d9c72": {
+      "app_key": "itch:51ffb9a3cac6d86d9c72",
+      "name": "Dead Weight [$3.00] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://noir-boyy.itch.io/dead-weight",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:51ffb9a3cac6d86d9c72",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문인 'Pull a block. Outplay The Host. Keep your fingers.'에 기반할 때, 원본은 블록을 조작하여 퍼즐을 풀고 '호스트'와 대결하며, 신체적 위험(손가락 부상)의 긴장감을 유발하는 독특한 콘셉트의 퍼즐 게임으로 해석됩니다. 단, 구체적인 퍼즐 규칙과 상호작용 방식은 알려지지 않았습니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 스토어 명칭 및 설명에 '블록 당기기(Pull a block)', '호스트와의 대결(Outplay The Host)', '신체적 위험 요소(Keep your fingers)'라는 핵심 키워드가 존재함.",
+          "미확인 사항: 실제 퍼즐의 구체적 규칙, 호스트의 형태나 방해 방식, 그래픽 및 사운드 연출, 손가락 위험 요소가 물리적 메커니즘인지 상징적 연출인지 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "단순한 퍼즐 풀이를 넘어 '실수하면 대가를 치른다'는 심리적 긴장감과 위험 요소를 부여한 점.",
+          "플레이어와 대척점에 있는 '호스트'라는 존재를 상정하여 일방적인 퍼즐이 아닌 대결 구도를 만든 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "데인저러스 풀 (Dangerous Pull)",
+            "core_idea_ko": "AI 호스트와 교대로 블록을 뽑아내며, 함정이 숨겨진 블록을 건드리면 페널티를 받는 턴제 심리 스릴러 퍼즐 게임.",
+            "what_to_keep_ko": "블록을 당겨야 하는 인터랙션과 '손가락을 다친다'는 위험/긴장감 요소를 계승.",
+            "what_to_change_ko": "단독 퍼즐 해소 방식에서 벗어나 AI 호스트와 턴을 주고받는 경쟁 및 심리전(블러핑) 요소 추가.",
+            "mobile_use_or_play_ko": "플레이어가 터치 드래그로 특정 블록을 선택해 당기면, 호스트가 반응하고 다음 턴으로 넘어가는 방식. 안전 블록과 위험 블록의 확률을 계산해 가며 생존.",
+            "key_features_ko": [
+              "호스트의 심리적 압박 연출 및 대사 시스템",
+              "확률 기반의 위험 블록 배치 및 스택 구조",
+              "제한 시간 내 선택을 유도하는 압박 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반의 타일 배치 및 터치 인터랙션 구현. 미니멀한 아트워크와 사운드로 1인 개발 시 3주 이내 MVP 완성 가능.",
+            "strengths_limits_ko": "직관적인 긴장감이 장점이나, AI의 행동 패턴이 단조로우면 리플레이성이 떨어질 수 있음."
+          },
+          {
+            "title_ko": "타임 투 엑시트 (Time to Exit)",
+            "core_idea_ko": "제한 시간 안에 블록 구조물을 해체하되, 잘못된 순서로 당기면 터지는 트랩을 피하는 실시간 긴장감 퍼즐 게임.",
+            "what_to_keep_ko": "'위험을 감수하고 블록을 당긴다'는 핵심 액션과 몰입도 높은 스릴 요소 계승.",
+            "what_to_change_ko": "턴제 심리전 대신 타이밍과 물리 구조 파악을 강조하는 실시간 반응형 퍼즐로 변경.",
+            "mobile_use_or_play_ko": "화면 하단에서 블록을 위로 슬라이드하여 빼내는 순간, 진동과 효과음으로 위험도를 피드백하며 스테이지를 클리어하는 방식.",
+            "key_features_ko": [
+              "물리 연동 블록 붕괴 시스템",
+              "긴장감을 높이는 사운드 및 햅틱 피드백",
+              "스테이지별 제약 조건 및 회수 제한"
+            ],
+            "solo_mvp_and_effort_ko": "가벼운 2D 물리 엔진(Box2D 등)을 활용한 블록 드래그 구조. 물리 버그 예외 처리에 다소 시간이 소요될 수 있음.",
+            "strengths_limits_ko": "모바일 터치 손맛이 좋고 직관적이나, 물리 연동 오류로 인한 플레이어 스트레스 관리 필요."
+          },
+          {
+            "title_ko": "호스트의 패 (The Host's Hand)",
+            "core_idea_ko": "호스트가 남긴 단서를 바탕으로 어떤 블록이 안전한지 추리하고, 잘못 선택하면 치명적인 결과로 이어지는 스토리텔링형 퍼즐.",
+            "what_to_keep_ko": "'호스트와의 대결'이라는 대립 구도와 신중함을 요구하는 플레이 스타일 계승.",
+            "what_to_change_ko": "순발력이나 확률을 넘어서 대화 및 단서 분석을 통한 논리적 추리 요소 결합.",
+            "mobile_use_or_play_ko": "호스트의 대사를 읽고 힌트를 얻은 뒤, 화면 상의 블록 중 하나를 터치해 진실 여부를 확인하는 방식.",
+            "key_features_ko": [
+              "호스트와의 텍스트 기반 인터랙션",
+              "단서 조합 퍼즐 로직",
+              "멀티 엔딩 시나리오 구조"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 UI, 대화 시스템, 단순 클릭형 퍼즐 구조라 구현 난이도가 낮아 기획력에 집중 가능.",
+            "strengths_limits_ko": "몰입감 있는 내러티브가 장점이지만 텍스트 번역 및 콘텐츠 소모 속도가 빠른 단점 존재."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(데인저러스 풀)는 원본의 호스트 대결과 위험 요소를 턴제 심리전으로 직관적으로 풀어냈고, 두 번째 아이디어(타임 투 엑시트)는 모바일 터치 및 물리 손맛에 집중했으며, 세 번째 아이디어(호스트의 패)는 내러티브 추리에 방점을 두었습니다. 1번은 긴장감과 대결 구도가 가장 선명합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'호스트를 이긴다'와 '손가락을 지킨다'라는 원작의 대립적 긴장감을 가장 밀접하게 모바일 턴제 심리전으로 재해석했기 때문입니다. 개발 난이도도 2D 그리드 및 확률 제어로 1인 개발에 적합합니다.",
+        "next_questions_ko": [
+          "호스트와의 대결에서 플레이어가 느낄 '위험'의 직관적 시각/촉각 피드백을 어떻게 모바일에서 극대화할 것인가?",
+          "단순 확률 게임을 넘어 플레이어가 실력으로 호스트를 이긴다는 효능감을 줄 수 있는 최소한의 규칙은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:16:45+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1152,
+        "candidatesTokenCount": 1747,
+        "totalTokenCount": 5505,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1152
+          }
+        ],
+        "thoughtsTokenCount": 2606,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:51ffb9a3cac6d86d9c72",
+        "product_kind": "game",
+        "selected_concept_title_ko": "데인저러스 풀 (Dangerous Pull)",
+        "project_goal_and_audience_ko": "AI 호스트와 블록을 주고받으며 심리적 긴장감을 즐기는 모바일 턴제 심리 스릴러 퍼즐 게임. 가벼운 규칙 속에서 짜릿한 스릴과 몰입감을 원하는 퍼즐 및 스릴러 장르 팬을 타겟으로 함.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 블록을 당겨야 하는 인터랙션과 손가락을 다친다는 위험 및 긴장감 요소. 새로운 개선 요소: 단독 퍼즐 해소 방식에서 벗어나 AI 호스트와 턴을 주고받는 경쟁 및 심리전(블러핑) 요소 추가.",
+        "core_user_experience_ko": "플레이어가 화면 하단의 그리드에서 특정 블록을 터치 및 드래그하여 당기면, 시스템이 해당 블록의 안전 또는 위험 여부를 판정하고 시각 및 청각적 피드백을 제공합니다. AI 호스트가 이에 반응해 대사와 함께 다음 행동을 취하며, 생존할수록 긴장감이 고조됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "블록 드래그 및 풀링 인터랙션",
+            "user_action_and_behavior_ko": "플레이어가 터치 드래그로 블록을 선택하고 당기면 애니메이션과 함께 블록이 추출됨. 안전 블록이면 점수 획득, 위험 블록이면 손가락 부상 연출 및 패배 판정.",
+            "practical_implementation_ko": "Godot 또는 Unity 엔진의 2D 레이캐스트와 터치 이벤트 처리, DOTween을 활용한 간단한 드래그 및 당기기 연출 구현."
+          },
+          {
+            "feature_ko": "AI 호스트 대화 및 심리 압박 시스템",
+            "user_action_and_behavior_ko": "플레이어의 선택 결과나 턴 경과에 따라 호스트가 도발하거나 불안감을 유발하는 대사를 출력하여 심리적 압박 제공.",
+            "practical_implementation_ko": "텍스트 타이핑 효과 및 상태 머신(FSM) 기반의 조건부 대사 출력 로직 구현."
+          },
+          {
+            "feature_ko": "확률 기반 위험 블록 배치 및 스택 구조",
+            "user_action_and_behavior_ko": "매 게임 혹은 턴마다 안전 블록과 위험 블록의 배치 확률이 변동되어 매번 새로운 선택을 강요.",
+            "practical_implementation_ko": "C# 또는 GDScript의 난수 생성기와 확률 배열 관리 클래스 구현."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 화면",
+            "contents_and_actions_ko": "게임 로고, 게임 시작 버튼, 사운드 설정. 시작 버튼 누르면 게임 플레이 화면으로 전환."
+          },
+          {
+            "screen_ko": "게임 플레이 화면 (메인 아레나)",
+            "contents_and_actions_ko": "상단에 AI 호스트 아바타 및 대화창, 중앙에 블록 스택 그리드, 하단에 플레이어 손가락 상태 표시. 블록 터치 드래그로 플레이 진행."
+          },
+          {
+            "screen_ko": "결과 및 승패 판정 화면",
+            "contents_and_actions_ko": "승리 또는 부상 애니메이션, 점수 요약, 재도전 및 메인으로 돌아가기 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Godot 또는 Unity 2D 엔진 사용. 가벼운 2D 그리드 레이아웃과 터치 반응에 최적화되어 있으며 1인 개발 시 빠르고 가벼운 프로토타이핑이 가능하기 때문. 대안으로는 웹 기반 Phaser.js 구현도 고려 가능.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 최고 점수, 생존 횟수, 해금된 호스트 스킨. SharedPreferences 또는 JSON 파일 형태로 로컬 저장.",
+          "GameSessionState: 남은 블록 리스트, 현재 위험 블록 위치, 턴 번호, 호스트 긴장도 수치. 메모리 내 객체로 관리.",
+          "HostDialogueData: 상황별 대사 텍스트 배열을 담은 JSON 설정 파일."
+        ],
+        "mvp_scope_ko": "기본 2D 블록 그리드 터치 드래그 메커니즘, 고정 확률의 위험 블록 판정, 텍스트 기반의 단순 AI 호스트 도발 연출을 포함하는 단일 모드 구현. 사운드 세부 효과나 다양한 호스트 스킨은 후속 확장으로 제외.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 2D 그리드 및 터치 인터랙션 구현",
+            "deliverable_and_check_ko": "화면에 블록을 배치하고 터치 드래그로 당기는 동작 확인. 프로토타이पिing을 통한 조작감 검증."
+          },
+          {
+            "stage_ko": "2단계: 위험 블록 판정 및 턴 로직 구축",
+            "deliverable_and_check_ko": "블록을 당겼을 때 안전 또는 위험 여부에 따른 상태 변화와 게임 오버 및 생존 판정 로직 구현."
+          },
+          {
+            "stage_ko": "3단계: AI 호스트 대화 연출 및 UI 결합",
+            "deliverable_and_check_ko": "호스트 대사 시스템과 결과 화면을 연결하여 전체 게임 루프 완성."
+          }
+        ],
+        "possible_extensions_ko": "다양한 성향의 AI 호스트 추가, 특수 능력을 가진 특수 블록 도입, 글로벌 리더보드 연동.",
+        "risks_and_open_decisions_ko": [
+          "AI 호스트의 심리적 압박감이 단순 반복으로 느껴질 위험이 있어 대사 패턴과 연출의 다양성 확보 방안 연구 필요.",
+          "터치 드래그 조작 시 직관성과 손맛을 극대화할 방안을 실제 프로토타입 테스트를 통해 확인해야 함.",
+          "확률에만 의존할 경우 플레이어의 실력 개입 여지가 적어질 수 있어 선택의 유도 장치 보완 여부 결정 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T08:17:02+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1722,
+        "candidatesTokenCount": 1360,
+        "totalTokenCount": 5749,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1722
+          }
+        ],
+        "thoughtsTokenCount": 2667,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.easybrain.arrow.puzzle3d": {
+      "app_key": "google:com.easybrain.arrow.puzzle3d",
+      "name": "Arrow Puzzle 3D - パズルゲーム",
+      "developer": "Easybrain",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.easybrain.arrow.puzzle3d&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.easybrain.arrow.puzzle3d",
+        "product_kind": "game",
+        "original_experience_ko": "3D 공간에 배치된 화살표 오브젝트를 장애물을 피해 올바른 순서로 탭하여 제거하고, 보드의 상태 변화를 유도하며 공간을 확보하는 입체 퍼즐 경험입니다. 스토어 정보에 따르면 직관적인 조작과 점진적 난이도 상승, 차분하고 깔끔한 비주얼이 특징이며, AI 해석을 통해 동적 상태 관리와 공간 퍼즐 로직이 핵심임을 알 수 있습니다.",
+        "source_facts_and_limitations_ko": [
+          "구글플레이 스토어 기준: 3D 보드에서 화살표를 올바른 순서로 탭하여 제거하는 무료 퍼즐 게임, 오프라인 플레이 가능, 막힐 때 사용하는 힌트 기능 제공.",
+          "한계점: 구체적인 3D 엔진 정보, 레벨 생성 알고리즘, 세부 데이터 구조 및 밸런싱 데이터는 스토어 정보에 명시되어 있지 않음."
+        ],
+        "valuable_elements_ko": [
+          "방향성이 있는 오브젝트를 순서대로 제거하여 공간적 제약을 해결하는 명확하고 직관적인 퍼즐 규칙.",
+          "한 번의 탭이 보드 전체의 상태를 동적으로 변화시켜 새로운 경로를 열어주는 즉각적인 상호작용 피드백.",
+          "복잡하지 않은 원터치 조작으로 언제 어디서나 가볍게 몰입할 수 있는 접근성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "패킹 익스프레스: 물류 센터 탈출",
+            "core_idea_ko": "3D 물류 창고 팔레트에 쌓인 화물 상자들을 화살표 방향대로 슬라이딩하여 트럭에 싣는 퍼즐 게임입니다. 상자들의 적재 구조와 충돌 판정을 고려하여 올바른 순서로 출고해야 합니다.",
+            "what_to_keep_ko": "방향성이 지정된 오브젝트를 순서대로 탭하여 공간을 비우는 핵심 메커니즘과 공간적 깊이감.",
+            "what_to_change_ko": "추상적인 도형 대신 실제 물류 상자와 컨베이어 벨트라는 친숙한 테마를 적용하고, 상자 간 간섭 제약을 추가하여 퍼즐의 전략성을 높임.",
+            "mobile_use_or_play_ko": "사용자가 3D 창고 화면에서 출고 가능한 화살표 방향의 상자를 탭하면, 상자가 슬라이딩하며 트럭에 실리고 빈 공간이 생겨 다음 상자의 경로가 열리는 과정을 반복합니다.",
+            "key_features_ko": [
+              "화물 상자의 방향성 기반 슬라이딩 탈출 퍼즐 로직",
+              "물류 센터 환경을 구현한 저폴리 3D 비주얼과 오브젝트 상호작용",
+              "공간 제한 내에서 최적의 출고 순서를 찾는 스테이지 클리어 구조"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 Godot 기반의 3D 그리드 및 레이캐스트 충돌 판정 구현. 프리미티브 3D 모델을 활용해 1인 개발자가 약 4~6주 내에 기본 스테이지 30개를 포함한 MVP 제작 가능.",
+            "strengths_limits_ko": "직관적인 물류 테마로 대중성이 높으나, 기존 스토어의 수많은 블록 슬라이딩 퍼즐과 차별화되는 고유의 조작감이나 추가 기믹이 필수적임."
+          },
+          {
+            "title_ko": "던전 다이브: 영웅들의 탈출 경로",
+            "core_idea_ko": "함정이 가득한 3D 던전 속에서 서로 다른 방향을 바라보는 파티원들을 올바른 순서로 터치하여 탈출구로 인도하는 전술 탈출 퍼즐 게임입니다.",
+            "what_to_keep_ko": "장애물과 방향 제약 속에서 순서대로 오브젝트를 해제하는 논리적 사고 흐름.",
+            "what_to_change_ko": "정적인 블록 대신 각 캐릭터마다 고유의 이동 규칙을 부여하여 퍼즐의 복잡도와 RPG적 재미를 결합.",
+            "mobile_use_or_play_ko": "플레이어가 던전 맵을 회전하며 탈출 경로가 확보된 영웅을 탭하면, 해당 영웅이 이동하여 문을 통과하고 그 자리에 있던 장애물이 사라지며 파티 전체가 탈출하게 됩니다.",
+            "key_features_ko": [
+              "캐릭터별 고유 이동 규칙 및 방향성 매커니즘",
+              "턴 제약 및 함정 배치를 통한 퍼즐 난이도 다변화",
+              "판타지 컨셉의 아기자기한 3D 캐릭터 애니메이션"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 에셋을 활용한 그리드 기반 유닛 이동 시스템과 상태 머신 구현. 1인 개발로 6~8주 소요 예상.",
+            "strengths_limits_ko": "캐릭터성과 서브컬처적 매력을 더해 몰입감을 높일 수 있으나, 캐릭터 규칙이 복잡해질 경우 원작의 가벼운 '릴랙스 퍼즐' 정체성이 흐려질 위험이 있음."
+          },
+          {
+            "title_ko": "네온 서킷: 레이저 리디렉트",
+            "core_idea_ko": "사이버펑크풍의 3D 회로 기판 위에서 레이저의 반사 방향을 결정하는 노드들을 올바른 순서로 제거하거나 조작하여 코어 전력망을 활성화하는 퍼즐 게임입니다.",
+            "what_to_keep_ko": "3D 공간 배치, 탭을 통한 순차적 상태 변경, 보드 전체에 미치는 연쇄적 변화.",
+            "what_to_change_ko": "단순히 '빼내는' 것에서 나아가 노드를 조작할 때 레이저 굴절 경로와 에너지 흐름이 실시간으로 변하는 물리·논리 결합형 퍼즐로 확장.",
+            "mobile_use_or_play_ko": "유저가 3D 회로 보드에서 간섭 없는 노드를 탭하여 제거하면, 레이저 빔의 경로가 변경되어 새로운 연결선이 활성화되고 최종 목표 지점에 도달하게 됩니다.",
+            "key_features_ko": [
+              "레이저 경로 계산 및 노드 제거에 따른 실시간 광원 렌더링/상태 갱신",
+              "사이버펑크 및 네온 스타일의 깔끔하고 몰입감 있는 3D 비주얼",
+              "점진적으로 추가되는 반사판, 차단벽 등 복잡한 기믹"
+            ],
+            "solo_mvp_and_effort_ko": "LineRenderer와 Raycast를 활용한 레이저 반사 알고리즘 구현. UI와 기본 퍼즐 에디터 구축에 약 5주 소요.",
+            "strengths_limits_ko": "시각적 만족도가 높고 퍼즐 애호가들에게 어필할 수 있으나, 빛의 반사 계산 로직에서 발생할 수 있는 버그 디버깅에 시간이 소요될 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '패킹 익스프레스'는 대중적인 물류 테마로 진입 장벽이 낮지만 원작과의 차별화 요소가 약할 수 있습니다. 두 번째 '던전 다이브'는 캐릭터 규칙을 통해 재미를 확장하지만 퍼즐의 간결함이 희석될 우려가 있습니다. 세 번째 '네온 서킷'은 원작의 순차적 제거 및 상태 변화 메커니즘을 가장 기술적으로 흥미롭게 발전시키면서도 명확한 시각적 피드백을 제공합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "네온 서킷은 원작이 가진 '탭에 따른 보드의 동적 변화와 순차적 해결'이라는 핵심 장점을 가장 세련되게 계승하면서도, 레이저와 빛이라는 시각적 피드백을 통해 단순한 탈출을 넘어선 몰입감을 줍니다. 1인 개발 환경에서도 Raycast와 간단한 기하학적 연산만으로 탄탄한 MVP를 구축할 수 있어 구현 가능성과 완성도 측면에서 가장 유리합니다.",
+        "next_questions_ko": [
+          "레이저 반사 경로 계산 알고리즘이 복잡해질 때 퍼즐의 정답 판정을 어떻게 효율적으로 보장할 것인가?",
+          "모바일 화면에서 3D 회로 보드를 회전하고 터치하는 조작감이 원작만큼 직관적이고 부드럽게 느껴지는가?",
+          "플레이어가 막혔을 때 제공할 힌트 시스템이 레이저 경로 퍼즐에서 논리적으로 작동하는 방식을 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:38:42+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1969,
+        "candidatesTokenCount": 2093,
+        "totalTokenCount": 7576,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1969
+          }
+        ],
+        "thoughtsTokenCount": 3514,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.easybrain.arrow.puzzle3d",
+        "product_kind": "game",
+        "selected_concept_title_ko": "네온 서킷: 레이저 리디렉트",
+        "project_goal_and_audience_ko": "사이버펑크풍의 3D 회로 기판 위에서 레이저 반사 노드를 조작하여 전력망을 활성화하는 퍼즐 게임입니다. 짧은 휴식 시간에도 직관적으로 몰입할 수 있는 퍼즐을 찾는 모바일 게이머와 시각적 만족도가 높은 두뇌 플레이를 선호하는 유저를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작인 Arrow Puzzle 3D의 핵심인 3D 공간 배치, 장애물이 없는 오브젝트를 순서대로 조작하는 규칙, 보드 전체의 동적 변화를 계승했습니다. 차이점으로는 단순한 방향성 화살표 제거를 넘어, 노드를 제거하거나 회전할 때 레이저 빛의 굴절 경로와 에너지 흐름이 실시간으로 변하는 물리·논리 결합형 퍼즐로 발전시켰습니다.",
+        "core_user_experience_ko": "유저는 3D 회로 보드에서 간섭받지 않는 네온 노드를 터치하여 제거하거나 회전시킵니다. 노드가 조작되면 레이저 빔의 반사각이 실시간으로 변경되어 새로운 회로 연결선을 활성화하고, 최종적으로 코어 전력 수신부까지 빛이 도달하면 레벨이 클리어되며 화려한 네온 시각 효과와 함께 강한 성취감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 레이저 경로 연산 및 시각화 시스템",
+            "user_action_and_behavior_ko": "유저가 노드를 탭하여 제거하거나 회전할 때, 시스템이 즉시 레이저 발사 지점에서 Raycast를 쏘아 반사각을 계산하고 네온 라인 렌더러를 갱신합니다. 유저는 즉각적인 광원 변화를 통해 자신의 수수가 올바른지 시각적으로 확인합니다.",
+            "practical_implementation_ko": "Unity의 LineRenderer와 커스텀 Raycast 반사 루프를 활용해 최대 반사 횟수 제한 내에서 선분을 그리고, 충돌 지점에 네온 입자 파티클 효과를 연동합니다."
+          },
+          {
+            "feature_ko": "동적 3D 노드 배치 및 간섭 판정 시스템",
+            "user_action_and_behavior_ko": "다른 오브젝트나 차단벽이 경로를 막고 있는 노드는 터치 불가 상태로 비활성화되고, 간섭이 해제된 노드는 터치 시 보드에서 사라지거나 회전하여 보드 상태를 동적으로 변화시킵니다.",
+            "practical_implementation_ko": "각 노드의 3D 좌표와 방향 벡터를 3차원 그리드 데이터로 관리하고, 유저 입력 시 인접 노드의 가시성 플래그를 업데이트하는 상태 관리 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "스테이지 힌트 및 가이드 시스템",
+            "user_action_and_behavior_ko": "막히는 구간에서 힌트 버튼을 누르면 다음에 조작해야 할 올바른 노드가 네온 가이드라인으로 강조 표시되어 플레이 흐름이 끊기지 않도록 돕습니다.",
+            "practical_implementation_ko": "레벨 데이터에 미리 정의된 정답 경로 스택을 활용하거나, 현재 상태에서 유효한 다음 단계를 역추적하는 경량화된 백트래킹 알고리즘을 적용합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "사이버펑크풍 네온 UI를 통해 스테이지 목록을 확인하고 원하는 레벨을 선택하여 게임플레이 화면으로 진입합니다."
+          },
+          {
+            "screen_ko": "3D 게임플레이 보드 화면",
+            "contents_and_actions_ko": "3D 회로 보드 회전 및 핀치 줌 조작, 유효 노드 탭을 통한 상호작용, 실시간 레이저 연결 상태 확인, 상단 일시정지 및 힌트 버튼 제공."
+          },
+          {
+            "screen_ko": "스테이지 클리어 결과 팝업",
+            "contents_and_actions_ko": "전력망 연결 성공 시 네온 폭발 이펙트와 함께 클리어 축하 문구가 출력되며, 다음 스테이지로 이동하거나 로비로 돌아갈 수 있습니다."
+          }
+        ],
+        "implementation_approach_ko": "모바일 3D 퍼즐 제작에 최적화된 Unity 엔진과 C#을 채택합니다. 모바일 성능 최적화를 위해 무거운 실시간 광원 대신 가벼운 LineRenderer와 셰이더 기반 네온 글로우 효과를 사용하며, 대안으로 2D 투영 방식을 검토할 수 있으나 3D 공간감이 주는 몰입감을 위해 3D 방식을 고수합니다.",
+        "data_and_storage_ko": [
+          "StageData JSON 객체: 레벨 ID, 초기 노드 배열(위치, 타입, 회전값), 목표 수신부 위치 정보. 파일럿 레벨 데이터 파일로 로컬 저장.",
+          "UserProgress 저장: 클리어한 최고 스테이지 번호, 보유 힌트 갯수를 로컬 SharedPreferences 또는 JSON 파일로 저장.",
+          "결정 과제: 클라우드 세이브 연동은 추후 확장 단계로 미루고 초기 버전은 로컬 저장소만 활용."
+        ],
+        "mvp_scope_ko": "총 15개의 기본 3D 레벨, 레이저 반사 및 노드 제거·회전 핵심 로직, 기본 네온 비주얼과 사운드 효과만 포함하여 1인 개발이 5주 안에 완성할 수 있는 최소 기능 제품군을 구성합니다. 복잡한 커스텀 에디터나 멀티플레이 요소는 제외합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 레이저 반사 프로토타입",
+            "deliverable_and_check_ko": "Unity 프로젝트 세팅, 3D 오브젝트 배치 및 Raycast 기반 레이저 반사 LineRenderer 테스트 구현. 에디터 상에서 빛이 노드에 올바르게 반사되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 노드 상호작용 및 보드 동적 변화 시스템 개발",
+            "deliverable_and_check_ko": "노드 탭 시 제거/회전 및 인접 노드 간섭 판정 로직 구현. 터치 입력에 따라 레이저 경로가 실시간으로 갱신되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 레벨 데이터 구조화 및 UI/UX 결합",
+            "deliverable_and_check_ko": "JSON 기반 레벨 로더 구현, 스테이지 선택 화면, 메인 게임 화면, 클리어 팝업 UI 결합. 1~5번 스테이지 플레이 테스트 진행."
+          },
+          {
+            "stage_ko": "4단계: 폴리싱, 최적화 및 Android APK 빌드",
+            "deliverable_and_check_ko": "네온 글로우 셰이더 적용, 터치 반응 속도 최적화, Android 단말기 APK 빌드 후 실행 안정성 점검."
+          }
+        ],
+        "possible_extensions_ko": "시간 제한 모드, 유저가 직접 레벨을 제작하고 공유할 수 있는 커스텀 렙 에디터, 특수 기믹(컬러 레이저 분할 및 혼합, 원격 스위치) 추가.",
+        "risks_and_open_decisions_ko": [
+          "복잡한 3D 레벨에서 레이저 반사 연산이 많아질 경우 모바일 프레임 드랍 발생 가능성 확인 필요.",
+          "작은 모바일 화면에서 3D 노드 터치 정확도를 높이기 위한 터치 콜라이더 크기 조정 방안 검토.",
+          "원작의 난이도 곡선 데이터가 없으므로 자체 플레이테스트를 통해 레벨 디자인 난이도 조절 필요."
+        ],
+        "draft_status_ko": "본 문서는 '네온 서킷: 레이저 리디렉트'의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 제안 단계의 자료입니다."
+      },
+      "plan_at": "2026-12-05T08:39:03+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2651,
+        "candidatesTokenCount": 2012,
+        "totalTokenCount": 8022,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2651
+          }
+        ],
+        "thoughtsTokenCount": 3359,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.luckystargame.fs": {
+      "app_key": "google:com.luckystargame.fs",
+      "name": "Clover Tales: Idle Adventure",
+      "developer": "LUCKYSTAR NETWORK LIMITED",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.luckystargame.fs&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.luckystargame.fs",
+        "product_kind": "game",
+        "original_experience_ko": "Clover Tales: Idle Adventure는 판타지 대륙을 배경으로 클래스 조합과 오프라인 성장(방치형)을 결합한 RPG입니다. 플레이어는 다양한 직업을 조합해 팀을 짜고, 자동으로 진행되는 전투와 탐험을 통해 캐릭터를 성장시키는 경험을 제공받습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 판타지 세계관, 클래스 시너지 및 전략적 팀 전투, 오프라인 방치 보상, 클래스 잠금 해제, 월드 탐험 요소가 존재함을 확인했습니다.",
+          "구체적인 전투 알고리즘, 수치 밸런스 공식, 서버 아키텍처 및 인앱 결제 구조 등은 스토어 정보만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "직업(클래스) 조합에 따른 전략적 시너지 요소는 단순 방치형 게임의 지루함을 줄여주는 핵심 재미입니다.",
+          "오프라인 상태에서도 자원이 누적되는 성장 루프는 모바일 환경에서 플레이어의 피로도를 낮추고 지속적인 접속 동기를 부여합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "길드 마스터의 클로버 원정대",
+            "core_idea_ko": "직접 캐릭터를 조작하는 전투 대신, 다양한 클래스의 영웅들로 구성된 원정대를 미지의 지역에 파견하고 길드를 운영하는 경영 방치형 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "클래스 조합에 따른 시너지 효과와 오프라인 상태에서도 자원이 쌓이는 성장 루프를 계승합니다.",
+            "what_to_change_ko": "실시간 전투 조작이나 배치 위주의 진행에서 벗어나, 파견 지역의 특성에 맞는 클래스 매칭과 길드 시설 확장 경영이라는 전략적 선택에 집중합니다.",
+            "mobile_use_or_play_ko": "사용자가 원정 지역과 파견 클래스를 설정하면 시간이 흘러 탐험 보고서와 함께 자원이 수집되고, 이를 통해 길드 건물을 업그레이드하거나 새로운 상위 클래스를 해제합니다.",
+            "key_features_ko": [
+              "지역 특성별 클래스 최적화 파견 시스템",
+              "길드 시설 확장을 통한 패시브 버프 획득",
+              "오프라인 탐험 결과 리포트 및 자원 정산"
+            ],
+            "solo_mvp_and_effort_ko": "2D UI 중심의 경영 시뮬레이션 형태로 구현하여 실시간 전투 AI 개발 부담을 낮추고, 로컬 저장 및 간단한 데이터 구조로 1인 개발이 용이합니다.",
+            "strengths_limits_ko": "복잡한 전투 연출 구현 없이도 전략적 재미를 줄 수 있으나, 직접 전투를 보는 시각적 타격감이 부족할 수 있습니다."
+          },
+          {
+            "title_ko": "클로버 로그: 무한의 숲",
+            "core_idea_ko": "방치형 RPG의 자동 성장 기본 뼈대에 로그라이크 요소와 카드/스킬 드래프트 시스템을 결합하여 매번 다른 전투 경험을 제공하는 모바일 게임입니다.",
+            "what_to_keep_ko": "오프라인 및 자동 진행을 기본으로 하는 편안한 성장 구조와 판타지 탐험 테마를 유지합니다.",
+            "what_to_change_ko": "단순 반복되는 스테이지 진행에 무작위 스킬 카드 드래프트와 돌발 이벤트를 추가하여 매 플레이마다 조합의 재미를 다변화합니다.",
+            "mobile_use_or_play_ko": "영웅이 자동으로 전투하며 전진하는 동안, 특정 체크포인트에 도달하면 3가지 무작위 스킬 중 하나를 선택해 즉시 빌드를 강화하며 나아갑니다.",
+            "key_features_ko": [
+              "자동 방치 전투 중 실시간 로그라이크 스킬 드래프트",
+              "탐험 중 조우하는 무작위 선택지 이벤트",
+              "다회차 플레이를 통한 영구 특성 해제"
+            ],
+            "solo_mvp_and_effort_ko": "단일 플레이어 중심의 클라이언트 구조로 서버 연동 부담이 적으며, 2D 스프라이트와 간단한 카드 UI로 1인 개발 범위 내에서 구현 가능합니다.",
+            "strengths_limits_ko": "반복 플레이의 몰입감을 크게 높일 수 있으나, 방치형의 편안함과 로그라이크의 적극적 선택 사이의 밸런스 조율이 까다롭습니다."
+          },
+          {
+            "title_ko": "클로버 캠프: 함께 만드는 길",
+            "core_idea_ko": "개인의 방치 성장을 넘어 다른 플레이어들과 느슨하게 협력하여 거대한 공동 캠프를 건설하고 월드 보스를 토벌하는 비동기 협동 모바일 게임입니다.",
+            "what_to_keep_ko": "동반자들과 함께 미지의 대륙을 탐험하고 성장한다는 원작의 협력 서사와 성장 방향성을 계승합니다.",
+            "what_to_change_ko": "폐쇄적인 싱글플레이 위주의 방치 구조에서 벗어나, 비동기식 자원 기여와 공동 캠프 발전이라는 협동 요소를 전면에 내세웁니다.",
+            "mobile_use_or_play_ko": "플레이어가 방치로 수집한 자원을 공동 캠프에 기부하여 건물을 완성하고, 주간 단위로 열리는 비동기 월드 보스 레이드에 참여해 기여도에 따른 보상을 받습니다.",
+            "key_features_ko": [
+              "비동기식 공동 캠프 건설 및 자원 기부",
+              "파티원 간 패시브 버프 공유 네트워크",
+              "주간 통합 월드 보스 협동 레이드"
+            ],
+            "solo_mvp_and_effort_ko": "백엔드 서버를 통한 최소한의 데이터 동기화가 필요하며, 1인 개발 시 서버 로직 구현과 동기화 오류 처리로 인해 앞선 두 안보다 개발 난이도가 높습니다.",
+            "strengths_limits_ko": "커뮤니티 요소를 통한 장기 잔존율 확보에 유리하지만, 초기 유저풀 부족 시 협동 콘텐츠의 재미가 반감될 위험이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 안(길드 마스터의 원정대)은 경영과 파견에 집중해 전투 연출 부담을 줄이고 전략성에 집중했으며, 두 번째 안(클로버 로그)은 로그라이크 드래프트로 매 판의 재미를 극대화했습니다. 세 번째 안(클로버 캠프)은 비동기 협동을 강조해 소셜성을 높였으나 서버 구현 부담이 큽니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안인 '길드 마스터의 클로버 원정대'는 1인 개발 환경에서 구현 부담이 가장 낮으면서도 원작의 클래스 조합 및 방치 성장이라는 핵심 재미를 경영 시뮬레이션 형태로 참신하게 재해석했기 때문입니다. 복잡한 실시간 전투 AI 없이도 텍스트와 UI 중심으로 깊이 있는 전략을 제공할 수 있습니다.",
+        "next_questions_ko": [
+          "원정 파견 시스템에서 플레이어가 개입하는 빈도를 어느 정도로 설정해야 지루하지 않고 흥미를 유지할 수 있는가?",
+          "길드 시설 업그레이드와 클래스 해제 루프의 경제 시스템(재화 소모 및 획득 주기)을 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:07:59+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1501,
+        "candidatesTokenCount": 1825,
+        "totalTokenCount": 6861,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1501
+          }
+        ],
+        "thoughtsTokenCount": 3535,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.luckystargame.fs",
+        "product_kind": "game",
+        "selected_concept_title_ko": "길드 마스터의 클로버 원정대",
+        "project_goal_and_audience_ko": "복잡한 실시간 컨트롤 없이 방치형 성장과 전략적 경영의 재미를 동시에 느끼고 싶은 모바일 게이머를 대상으로 합니다. 길드 마스터가 되어 영웅들을 파견하고 자원을 모아 길드를 확장하는 만족감을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 클래스 조합에 따른 전략적 시너지와 오프라인 성장 루프를 그대로 계승합니다. 차이점은 직접 조작하는 실시간 전투를 배제하고, 지역 특성에 맞는 클래스 파견과 길드 경영 시뮬레이션 형태로 재해석한 것입니다.",
+        "core_user_experience_ko": "플레이어는 길드 메인 화면에서 보유한 영웅 클래스들을 조합하여 원정 지역에 파견합니다. 시간이 흐르거나 앱을 종료한 뒤 재접속하면 탐험 결과 리포트와 함께 자원이 수집되며, 이를 통해 길드 건물을 업그레이드하거나 새로운 상위 클래스를 해제하여 더 높은 난이도의 지역에 도전합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "지역 특성별 클래스 최적화 파견 시스템",
+            "user_action_and_behavior_ko": "플레이어가 원정 지역을 선택하고, 지역의 속성에 맞춰 영웅들을 드래그 앤 드롭으로 배치합니다. 시스템은 파견 조합의 시너지 점수를 계산하여 성공 확률과 보상 배율을 산출합니다.",
+            "practical_implementation_ko": "각 클래스의 속성 태그와 지역 요구 속성을 비교하는 점수 산출 함수를 C#으로 구현하며, 복잡한 물리나 AI 없이 데이터 매칭 중심 로직으로 가볍게 처리합니다."
+          },
+          {
+            "feature_ko": "길드 시설 확장을 통한 패시브 버프 획득",
+            "user_action_and_behavior_ko": "탐험으로 획득한 자원을 사용해 훈련소, 창고 등의 길드 건물을 건설하거나 업그레이드합니다. 시설 레벨에 따라 자원 생산량 증가, 파견 시간 단축 등의 패시브 효과가 적용됩니다.",
+            "practical_implementation_ko": "시설별 레벨, 비용, 효과 계수를 정의한 데이터 테이블을 구축하고, 레벨업 시 상태 값이 즉시 반영되도록 구현합니다."
+          },
+          {
+            "feature_ko": "오프라인 탐험 결과 리포트 및 자원 정산",
+            "user_action_and_behavior_ko": "앱이 백그라운드에 있거나 종료된 동안 경과된 시간을 측정하여, 파견 중이던 원정대의 탐험 결과를 자동 정산합니다. 재접속 시 팝업 리포트로 획득한 자원과 경험치를 요약 표시합니다.",
+            "practical_implementation_ko": "앱 종료 시점을 로컬에 저장하고, 앱 재구동 시 현재 시간과의 차이를 계산하여 최대 보상 상한선 내에서 자원 누적량을 일괄 계산합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "길드 메인 로비",
+            "contents_and_actions_ko": "현재 보유 자원 표시, 길드 시설 아이콘 배치, 원정대 관리 화면으로 이동하는 버튼 제공."
+          },
+          {
+            "screen_ko": "원정대 편성 및 파견 화면",
+            "contents_and_actions_ko": "탐험 가능한 지역 리스트 선택, 해당 지역 정보 확인, 보유 영웅 중 파견할 멤버를 선택하여 슬롯에 배치하고 파견 개시 버튼 조작."
+          },
+          {
+            "screen_ko": "탐험 결과 리포트 팝업",
+            "contents_and_actions_ko": "오프라인 시간 동안 획득한 자원 내역, 탐험 성공 여부, 영웅 경험치 획득 요약 확인 및 수령 버튼."
+          },
+          {
+            "screen_ko": "길드 시설 및 클래스 관리 화면",
+            "contents_and_actions_ko": "건설된 시설의 업그레이드 비용 및 효과 확인, 신규 클래스 해제 조건 확인 및 잠금 해제 조작."
+          }
+        ],
+        "implementation_approach_ko": "유니티 엔진과 C#을 활용합니다. 2D UI 중심의 경영 시뮬레이션에 최적화되어 있으며, 풍부한 UI 컴포넌트와 모바일 플랫폼 빌드 편의성이 높습니다. 핵심 모듈은 시간 계산 매니저, 데이터 저장/로드 매니저, 원정 확률 계산 모듈로 구성됩니다.",
+        "data_and_storage_ko": [
+          "플레이어 데이터: 보유 자원, 길드 레벨",
+          "영웅/클래스 데이터: 해제 여부, 레벨, 클래스 ID, 파견 상태",
+          "원정대/지역 데이터: 지역 ID, 요구 클래스 조건, 파견 중인 영웅 ID 목록, 파견 시작 및 완료 예정 시간",
+          "길드 시설 데이터: 시설 ID, 현재 레벨",
+          "저장 방식: 로컬 JSON 파일 또는 PlayerPrefs를 활용하여 앱 상태 변경 시 자동 직렬화 저장"
+        ],
+        "mvp_scope_ko": "기본 클래스 3종, 원정 지역 2곳, 자원 정산 시스템, 길드 시설 2종 업그레이드로 한정합니다. 실시간 전투 애니메이션이나 복잡한 이벤트 체인은 제외하여 1인 개발 기간을 단축하고 핵심 루프의 재미를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 데이터 구조 및 UI 와이어프레임 구축",
+            "deliverable_and_check_ko": "자원 관리 및 로컬 저장 모듈 구현, 메인 로비 UI 배치. 데이터가 정상적으로 저장되고 불러와지는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 원정 파견 및 시간 경과 정산 로직 구현",
+            "deliverable_and_check_ko": "영웅 파견 슬롯 및 시간 계산 모듈 구현. 앱 종료 후 재접속 시 오프라인 보상이 올바르게 계산되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 길드 시설 업그레이드 및 클래스 해제 연동",
+            "deliverable_and_check_ko": "자원 소비에 따른 시설 레벨업 및 패시브 적용, 신규 클래스 해제 기능 구현. 정상적으로 상호작용하는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 밸런싱 및 폴리싱",
+            "deliverable_and_check_ko": "파견 성공 확률과 자원 획득량 수치 조정, UI 피드백 개선. 빌드 생성 및 구동 테스트."
+          }
+        ],
+        "possible_extensions_ko": "추후 영웅 장비 장착 시스템, 랜덤 이벤트 카드 발생, 길드 랭킹 시스템, 시즌별 특수 원정 지역 추가 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "클래스 시너지에 따른 성공 확률 공식이 너무 단순할 경우 플레이의 깊이가 떨어질 수 있으므로, 향후 테스트를 통해 복잡도를 조정해야 합니다.",
+          "오프라인 시간 계산 시 기기 시각 조작에 대한 방어 로직 검토가 필요합니다.",
+          "텍스트와 UI 중심 설계로 인해 시각적 타격감이 부족할 수 있어 일러스트나 사운드 연출로 보완하는 방안을 열어둡니다."
+        ],
+        "draft_status_ko": "본 문서는 길드 마스터의 클로버 원정대 기획을 바탕으로 작성된 1인 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-05T09:08:22+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2105,
+        "candidatesTokenCount": 1889,
+        "totalTokenCount": 7279,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2105
+          }
+        ],
+        "thoughtsTokenCount": 3285,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.playdigious.cultist": {
+      "app_key": "google:com.playdigious.cultist",
+      "name": "Cultist Simulator",
+      "developer": "Playdigious",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.playdigious.cultist&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.playdigious.cultist",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문에 따르면 1920년대 배경의 러브크래프트풍 서사 카드 게임이며, 튜토리얼 없이 카드를 조합하고 시간 경과에 따른 자원 관리를 통해 지식을 탐구하는 로그라이크 경험을 제공합니다. AI 해석에 따르면 이는 튜토리얼 배제와 무작위성으로 인해 초기 진입 장벽이 높지만 강한 몰입감을 주는 구조입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 1920년대 배경, 로그라이크 서사 카드 게임, 카드 조합을 통한 스토리 전개, 타이머 기반 이벤트 및 자원 관리 요소, 튜토리얼 부재.",
+          "미확인 사항 및 한계: 구체적인 카드 데이터 구조, 내부 수치 밸런스, 각 카드 간의 상호작용 규칙은 스토어 상에서 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "카드를 슬롯에 드래그하여 상호작용을 유도하는 직관적이고 아날로그적인 조작 방식.",
+          "타이머 틱(Tick)에 따라 자원이 소모되고 위기가 다가오는 긴장감 넘치는 시간 관리 흐름.",
+          "단순한 텍스트 출력을 넘어 플레이어의 선택에 따라 이야기가 누적되고 확장되는 서사 시스템."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "알케미스트 아카이브",
+            "core_idea_ko": "19세기 박물관을 배경으로 고대 유물을 복원하고 연금술 공식을 발견하는 지식 탐구 및 자원 관리 카드 게임입니다.",
+            "what_to_keep_ko": "카드를 조합하여 새로운 규칙과 지식을 발견해 나가는 핵심 발견형 게임플레이와 시간 흐름에 따른 자원 소모 루프를 계승합니다.",
+            "what_to_change_ko": "잔혹하고 난해한 컬트 종교 소재 대신 지적 호기심을 자극하는 유물 복원과 학술 연구 테마로 바꾸고, 무자비한 사망 페널티 대신 연구 실패와 시간 지연이라는 부드러운 페널티로 조정하여 진입 장벽을 낮춥니다.",
+            "mobile_use_or_play_ko": "플레이어가 고대 석판 카드와 용제 카드를 연구 슬롯에 드래그하면 타이머가 작동하고, 시간이 지나면 새로운 연금술 공식 카드나 자금이 산출되는 방식으로 진행됩니다.",
+            "key_features_ko": [
+              "유물 및 연금술 재료의 다단계 조합 시스템",
+              "학술적 명성과 자금 자원을 관리하는 생존 지표",
+              "실패 시 단서를 남기는 점진적 지식 해금 로그라이크 트리"
+            ],
+            "solo_mvp_and_effort_ko": "2D 정적 UI와 텍스트 데이터베이스 중심이므로 1인 개발 시 씬 전환을 최소화하고 JSON 기반 데이터 구조화에 집중하여 3~4개월 내 MVP 구현이 가능합니다.",
+            "strengths_limits_ko": "장점은 잔혹성이 낮아 대중적이며 지적 성취감이 높다는 점입니다. 약점은 원작의 압도적인 공포 분위기와 카리스마가 약화될 수 있다는 점입니다."
+          },
+          {
+            "title_ko": "스페이스 프리즌 로그",
+            "core_idea_ko": "우주 교도소의 고참 교도관이 되어 죄수들을 관리하고 위험한 외계 밀거래를 통제하는 SF 생존 카드 게임입니다.",
+            "what_to_keep_ko": "시간에 따라 소모되는 자원(식량, 치안력)과 카드를 슬롯에 배치하여 이벤트를 해결하는 타이머 기반 실시간 의사결정 구조를 계승합니다.",
+            "what_to_change_ko": "오컬트 서사 대신 하드보일드 SF 감성을 적용하고, 죄수와 밀수품이라는 명확하고 시각적인 자원 갈등 구조를 도입하여 플레이어의 즉각적인 선택과 결과를 강화합니다.",
+            "mobile_use_or_play_ko": "교도관 대시보드에 '폭동 위험 죄수' 카드와 '보안 장비' 카드를 조합하여 경보를 진압하고, 매 턴마다 발생하는 자원 부족 위기를 관리합니다.",
+            "key_features_ko": [
+              "죄수 성향과 시설 모듈 간의 상호작용 카드 매칭",
+              "부패도와 치안도를 줄타기하는 이중 자원 관리",
+              "무작위로 발생학 폭동과 사보타주 위기 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "SF 테마의 아이콘과 카드 템플릿 제작이 필요하며, 이벤트 스크립팅 엔진을 가볍게 구현하는 데 4개월 안팎의 노력 소요.",
+            "strengths_limits_ko": "장점은 독특한 장르적 재미와 높은 긴장감입니다. 약점은 복잡한 텍스트 가독성을 모바일 화면 크기에 맞게 최적화하는 UI/UX 과제가 남는다는 것입니다."
+          },
+          {
+            "title_ko": "마기코-테크 수사국",
+            "core_idea_ko": "마법과 현대 기술이 공존하는 도시에서 마법 범죄를 수사하고 증거를 조합해 진실을 밝혀내는 서사 중심 수사 카드 게임입니다.",
+            "what_to_keep_ko": "단서 카드들을 결합해 새로운 이야기나 조사 구역을 해금하는 서사 중심의 진행 방식과 힌트가 불친절한 탐구형 규칙을 계승합니다.",
+            "what_to_change_ko": "막연한 죽음과 종교적 광기 대신 명확한 '사건 해결률'과 '증거 신뢰도'라는 추리 구조를 도입하고, 수사 보드에 단서를 핀으로 연결하는 비주얼 노드 방식을 결합합니다.",
+            "mobile_use_or_play_ko": "용의자 증언 카드와 물증 카드를 조사 슬롯에 올리면 시간 경과 후 사건 진척도나 새로운 의문점 카드가 생성되어 수사 범위를 넓혀갑니다.",
+            "key_features_ko": [
+              "증거 카드와 목격자 진술의 논리적 조합 메커니즘",
+              "제한된 업무 시간 내에 사건을 해결해야 하는 타이머 시스템",
+              "멀티 엔딩으로 이어지는 에피소드형 수사 브랜치"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 수사 보드 UI가 핵심이므로 기획 데이터 양이 많아 5개월 이상의 시나리오 작성 및 프로그래밍 노력이 요구됩니다.",
+            "strengths_limits_ko": "장점은 추리물의 재미와 카드 조합이 잘 어우러진다는 점입니다. 약점은 시나리오 분기 양이 방대해 1인 개발 시 콘텐츠 볼륨 확보가 어렵다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '알케미스트 아카이브'는 접근성과 성취감에 초점을 맞추어 진입 장벽을 낮추었고, 두 번째 '스페이스 프리즌 로그'는 빠른 템포와 긴장감을 강조했습니다. 세 번째 '마기코-테크 수사국'은 추리 장르와의 결합으로 서사의 밀도를 높였습니다. 세 기획 모두 원본의 카드 조합과 타이머 루프를 유지하면서도 테마와 페널티 구조를 차별화했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'알케미스트 아카이브'는 원작의 독창적인 '발견하는 재미'를 계승하면서도, 가혹하고 불친절한 공포 테마를 지적 탐구와 유물 복원이라는 친숙한 테마로 바꾸어 1인 모바일 개발 시 플레이어의 피로도를 낮추고 대중성을 확보하기 가장 유리하기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 세로 화면에서 카드 드래그 앤 드롭과 타이머 슬롯 배치가 얼마나 직관적으로 작동하는지 프로토타입 테스트가 필요합니다.",
+          "텍스트 중심 게임에서 모바일 이용자의 가독성을 보장할 폰트 크기와 UI 레이아웃 기준을 어떻게 정할 것인가?",
+          "플레이어가 규칙을 스스로 알아가는 재미를 주면서도 무분별한 이탈을 막는 최소한의 힌트 제공선의 기준은 어디인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:16:47+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1638,
+        "candidatesTokenCount": 2056,
+        "totalTokenCount": 4982,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1638
+          }
+        ],
+        "thoughtsTokenCount": 1288,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.playdigious.cultist",
+        "product_kind": "game",
+        "selected_concept_title_ko": "알케미스트 아카이브",
+        "project_goal_and_audience_ko": "19세기 박물관을 배경으로 고대 유물을 복원하고 연금술 공식을 발견하는 지식 탐구 및 자원 관리 카드 게임입니다. 복잡하고 잔혹한 공포 테마 대신 지적 호기심과 유물 복원이라는 매력적인 테마를 선호하는 모바일 게이머를 타깃으로 하며, 제한된 자원 속에서 카드를 조합해 새로운 공식을 찾아내는 성취감과 시간 관리의 긴장감을 제공합니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 카드를 슬롯에 드래그하여 상호작용하는 직관적인 아날로그적 조작감과, 시간 흐름(Tick)에 따라 자원이 소모되고 이벤트가 발생하는 긴장감 넘치는 루프. 새로운 개선 요소: 가혹하고 불친절한 공포 테마를 지적 탐구와 유물 복원 테마로 전환하여 진입 장벽을 낮추고, 사망 페널티를 연구 실패 및 시간 지연으로 부드럽게 조정하여 대중성을 확보했습니다.",
+        "core_user_experience_ko": "플레이어는 메인 화면에서 유물 조각 카드와 용제 카드를 확인합니다. 연구하고자 하는 카드를 중앙의 연구 슬롯에 드래그 앤 드롭하면 타이머가 작동하고, 시간이 완료되는 순간 시스템은 조합 규칙을 판정하여 새로운 연금술 공식 카드나 자금 카드를 생성해 인벤토리로 반환합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "연금술 카드 조합 및 연구 슬롯 시스템",
+            "user_action_and_behavior_ko": "플레이어가 인벤토리의 카드를 연구 슬롯에 배치하면 타이머가 시작되고, 완료 시 정해진 공식에 따라 결과 카드 생성 및 슬롯 초기화. 직관적인 조합의 재미 제공.",
+            "practical_implementation_ko": "Unity의 UI Canvas와 EventSystem을 활용한 Draggable 컴포넌트 구현. 카드 데이터는 JSON 파일로 관리하여 슬롯에 드롭된 ID 조합을 키로 검색."
+          },
+          {
+            "feature_ko": "학술 자원 및 생존 지표 관리",
+            "user_action_and_behavior_ko": "시간이 흐를 때마다 연구 유지 비용(자금)과 연구원의 체력(건강)이 주기적으로 소모되며, 부족할 경우 페널티 발생. 자원 관리를 통한 전략적 긴장감 부여.",
+            "practical_implementation_ko": "Global GameClock 매니저 클래스를 두어 틱(Tick) 단위로 자원 소모 로직 실행 및 UI 실시간 갱신 처리."
+          },
+          {
+            "feature_ko": "점진적 지식 해금 및 연구 트리",
+            "user_action_and_behavior_ko": "연구 성공 또는 실패 경험이 데이터로 누적되어 다음 시도에 힌트나 단서 카드를 제공, 반복 플레이 동기 부여.",
+            "practical_implementation_ko": "로컬 저장소(PlayerPrefs 또는 SQLite)를 활용해 해금된 카드 ID 리스트 및 연구 히스토리 관리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 연구실 대시보드",
+            "contents_and_actions_ko": "연구 슬롯, 활성화된 카드 목록(인벤토리), 상단 자원 게이지(자금, 명성, 건강). 카드를 슬롯으로 드래그하여 연구 개시."
+          },
+          {
+            "screen_ko": "유물 보관함 및 서고 팝업",
+            "contents_and_actions_ko": "보유 중인 전체 카드 목록을 분류별(재료, 도서, 유물)로 확인하고 상세 텍스트 설명 열람."
+          },
+          {
+            "screen_ko": "연구 결과 보고 및 이벤트 창",
+            "contents_and_actions_ko": "타이머 완료 시 팝업으로 새로운 발견 내용과 획득 카드 표시, 확인 시 인벤토리로 카드 편입."
+          }
+        ],
+        "implementation_approach_ko": "모바일 2D 환경에서 정밀한 터치 드래그와 다수의 UI 카드를 효율적으로 처리하기 위해 Unity 엔진(C#)을 선택합니다. UI 드래그 앤 드롭 성능 최적화를 위해 불필요한 레이아웃 재계산을 최소화하고, 게임 로직은 데이터 지향적 설계(JSON 데이터베이스)로 분리하여 유지보수성을 높입니다.",
+        "data_and_storage_ko": [
+          "CardData 객체: id, name, type, description, tier, tagList 필드를 포함하며 외부 JSON 파일로 정적 관리.",
+          "PlayerState 객체: currentFunds, currentReputation, currentHealth, unlockedCardIds 리스트를 포함하며 로컬 저장소에 영속화.",
+          "데이터 저장 시점: 연구 완료 시점 및 앱 일시정지(OnApplicationPause) 감지 시 로컬 JSON으로 자동 저장."
+        ],
+        "mvp_scope_ko": "핵심 드래그 앤 드롭 연구 루프, 기본 자원 타이머 소모 메커니즘, 15종의 기본 카드와 5종의 연금술 공식 조합식만 포함합니다. 화려한 연출이나 방대한 시나리오 분기는 제외하여 3개월 내에 플레이 가능한 프로토타입을 완성합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: UI 레이아웃 및 드래그 앤 드롭 구현",
+            "deliverable_and_check_ko": "메인 대시보드 UI 구성 및 카드를 드래그하여 슬롯에 장착하고 해제하는 기본 상호작용 검증."
+          },
+          {
+            "stage_ko": "2단계: 타이머 및 카드 조합 엔진 구축",
+            "deliverable_and_check_ko": "슬롯에 카드 배치 시 타이머 작동, 종료 시 JSON 데이터 기반의 조합 결과 매칭 및 카드 생성 로직 검증."
+          },
+          {
+            "stage_ko": "3단계: 자원 관리 및 상태 루프 연결",
+            "deliverable_and_check_ko": "시간 경과에 따른 자원 소모, 부족 시 페널티 및 저장/로드 기능 구현 확인."
+          }
+        ],
+        "possible_extensions_ko": "조수 캐릭터 고용 시스템, 박물관 전시실 경영 요소, 특정 역사적 배경을 다룬 스토리 시나리오 확장팩 추가.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면 크기에서 다수의 카드가 겹칠 때 터치 조작의 정확도 저하 위험 -> 카드 정렬 자동화(스냅) 기능 도입 검토",
+          "튜토리얼이 없는 원작 특성을 차용할 때 모바일 유저의 이탈률 증가 우려 -> 최소한의 첫 연구 단서 제공 여부 결정 필요",
+          "데이터 구조화(JSON)와 밸런스 조정의 작업량 추정치 검증 필요"
+        ],
+        "draft_status_ko": "본 문서는 실제 구현 및 플레이테스트, 성능 측정이 완료되지 않은 1인 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T09:17:08+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2305,
+        "candidatesTokenCount": 1734,
+        "totalTokenCount": 7211,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2305
+          }
+        ],
+        "thoughtsTokenCount": 3172,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.ssicosm.dungeon_princess_4_free": {
+      "app_key": "google:com.ssicosm.dungeon_princess_4_free",
+      "name": "던전 공주 4! : 육성&수집 게임",
+      "developer": "Ssicosm",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.ssicosm.dungeon_princess_4_free&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.ssicosm.dungeon_princess_4_free",
+        "product_kind": "game",
+        "original_experience_ko": "다양한 클래스와 매력을 지닌 여성 모험가들을 수집하고 육성하며, 층수별 던전을 공략하고 장비를 파밍하는 방치형 성장 및 캐릭터 커스터마이징 RPG입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에서 35명의 모험가, 11가지 직업, 175편의 스토리, 최대 30성 성장, 52종의 의상 및 1,800가지 의상 조합, 5개의 던전 환경, 경매장 및 서버 보스 레이드를 확인할 수 있습니다.",
+          "실제 서버 아키텍처, 네트워크 동기화 방식, 정확한 수치 밸런스나 BM(수익 모델)의 세부 설계는 스토어 설명만으로 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "수많은 캐릭터와 의상을 자유롭게 조합하여 나만의 비주얼을 만드는 깊은 커스터마이징 요소.",
+          "깊은 층수에 도달할 때마다 해금되는 방대한 개인 스토리와 몰입 유도 구조.",
+          "장비 강화, 증폭, 펫 육성 및 오프라인 원정 등 다층적인 성장 루프."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스타일리시 던전: 패션 워리어즈",
+            "core_idea_ko": "복잡한 수동 조작과 대규모 서버 멀티플레이를 배제하고, 캐릭터 의상 조합의 시각적 즐거움과 스킬 덱 빌딩에 집중한 세로형 방치형 오토배틀러 게임입니다.",
+            "what_to_keep_ko": "다양한 모험가 캐릭터 수집, 30성까지의 성장 단계, 1,800가지가 넘는 의상 및 무기 스킨 커스터마이징의 재미를 계승합니다.",
+            "what_to_change_ko": "실시간 수동 조작이나 서버 경매장 같은 고난도 멀티플레이 요소를 과감히 제거하고, 의상 시너지와 5개 스킬 조합이 자동 전투 결과에 직각으로 반영되도록 규칙을 간소화합니다.",
+            "mobile_use_or_play_ko": "플레이어가 캐릭터와 의상, 5종의 스킬을 조합해 던전에 배치하면, 캐릭터들이 자동으로 전투를 치르고 획득한 재화로 장비를 강화하여 더 높은 층으로 진출합니다.",
+            "key_features_ko": [
+              "전투 능력치와 외형이 동시에 변하는 1,800가지 의상 레이어링 시스템",
+              "직관적인 5개 스킬 덱 구성으로 완성하는 전술적 자동 전투",
+              "오프라인 방치 보상과 신속한 층수 돌파를 지원하는 스피드전 모드"
+            ],
+            "solo_mvp_and_effort_ko": "서버 통신이 필요한 경매장과 실시간 레이드를 제외하고 로컬 저장 기반 싱글 게임으로 설계하여, 1인 개발자가 애니메이션 상태 머신과 UI 중심으로 빠르게 MVP를 구현할 수 있습니다.",
+            "strengths_limits_ko": "꾸미기 욕구와 수집 루프를 가볍고 직관적으로 즐길 수 있으나, 컨트롤의 손맛이 부족하고 단순 방치형 게임과의 차별성을 명확히 증명해야 하는 과제가 있습니다."
+          },
+          {
+            "title_ko": "아카이브 던전: 미지의 기록관",
+            "core_idea_ko": "전투의 화려함보다는 캐릭터들의 사연과 탐사 보고서, 그리고 자원 관리 경영에 초점을 맞춘 텍스트·시각 중심의 싱글 원정대 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "35명의 모험가가 가진 개별 사연과 층수 달성 시 열리는 스토리 해금 구조, 오프라인 원정 시스템을 계승합니다.",
+            "what_to_change_ko": "실시간 액션 전투 규칙을 제거하고, 탐사지에 캐릭터를 파견한 뒤 돌아오는 보고서와 돌발 이벤트 선택지를 통해 이야기를 풀어나가는 경영·내러티브 중심으로 전환합니다.",
+            "mobile_use_or_play_ko": "사서가 되어 모험가들을 각기 다른 속성의 던전으로 파견하고, 실시간 탐사 로그를 확인하며 획득한 유물과 재화로 도서관과 장비를 업그레이드합니다.",
+            "key_features_ko": [
+              "캐릭터별 호감도와 숨겨진 사연이 순차적으로 해금되는 비주얼 아카이브",
+              "탐사 중 발생하는 무작위 이벤트와 선택지 기반의 로그라이크형 자원 관리",
+              "벤치 멤버의 효율적 활용을 극대화하는 원정대 파견 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 3D 그래픽이나 실시간 멀티플레이 네트워크 없이 2D 일러스트, 텍스트 UI, 로컬 데이터베이스만으로 구현 가능하여 1인 개발 부담이 매우 낮습니다.",
+            "strengths_limits_ko": "몰입감 있는 스토리와 안정적인 싱글플레이 구현이 강점이지만, 액션성이 낮아 타격감과 빠른 성장을 선호하는 유저층에게는 소극적으로 다가갈 수 있습니다."
+          },
+          {
+            "title_ko": "던전 로그: 딜레마의 탑",
+            "core_idea_ko": "수치 누적형 방치 성장에서 벗어나, 매 판 무작위로 주어지는 스킬 조각과 장비 옵션을 조합해 탑을 오르는 턴제 덱빌딩 로그라이크 게임입니다.",
+            "what_to_keep_ko": "다양한 직업군, 환경 변화(밤낮, 속성), 그리고 장비 파밍 및 증폭의 성장 재미를 계승합니다.",
+            "what_to_change_ko": "영구적인 수치 성장의 비중을 낮추고, 매 탐사 시마다 카드를 드로우하듯 스킬을 선택하고 전략적 턴제 전투를 벌이는 로그라이크 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "캐릭터를 골라 던전에 진입한 후 턴 단위 전투를 치르며 매 층마다 보상을 선택해 장비를 증폭하고, 전투 불능 시 남겨진 유품으로 다음 세대의 성장을 도모합니다.",
+            "key_features_ko": [
+              "스킬 카드와 장비 옵션 조합을 극대화하는 턴제 전투 시스템",
+              "낮과 밤, 속성 지형에 따라 달라지는 전술적 제약과 보너스",
+              "사망 후에도 계승되는 유물과 유품을 활용한 세대 간 성장 메커니즘"
+            ],
+            "solo_mvp_and_effort_ko": "오프라인 싱글 플레이 환경에서 완결되므로 서버 구축 비용이 들지 않으나, 카드 밸런스와 전투 규칙 설계에 많은 검증 리소스가 필요합니다.",
+            "strengths_limits_ko": "높은 리플레이성과 전략적 재미를 제공하지만, 원작의 방치형 육성 및 꾸미기 위주의 플레이를 기대한 유저층과는 타겟 매칭이 어긋날 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(스타일리시 던전)는 의상 꾸미기와 자동 전투 루프를 가볍고 대중적으로 구현했고, 두 번째 아이디어(아카이브 던전)는 내러티브와 싱글 경영에 집중했으며, 세 번째 아이디어(던전 로그)는 턴제 덱빌딩의 전략적 깊이를 강조합니다. 세 안 모두 원작의 과도한 서버 멀티플레이 부담을 덜어내어 1인 개발 현실성을 높였습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 가장 강력한 셀링 포인트인 '수많은 캐릭터와 의상 조합을 통한 시각적 꾸미기'라는 핵심 경험을 모바일 환경에서 가장 직관적이고 중독성 있는 방치형 오토배틀러 형태로 구현할 수 있기 때문입니다. 복잡한 네트워크 통신 없이도 1인 개발이 가능하며 방치 루프의 재미를 극대화할 수 있습니다.",
+        "next_questions_ko": [
+          "1,800가지의 의상 조합을 모바일 환경에서 효율적으로 렌더링하고 메모리를 최적화할 구체적인 리소스 구조는 무엇인가?",
+          "방치형 오토배틀러 장르에서 유저가 지속적으로 접속하게 만드는 핵심 동기부여(성장 체감 주기)는 어떻게 설계할 것인가?",
+          "전투 연출의 시각적 화려함을 유지하면서도 모바일 배터리 소모와 발열을 방지할 최적화 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:27:41+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 2337,
+        "candidatesTokenCount": 2134,
+        "totalTokenCount": 7346,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2337
+          }
+        ],
+        "thoughtsTokenCount": 2875,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.ssicosm.dungeon_princess_4_free",
+        "product_kind": "game",
+        "selected_concept_title_ko": "스타일리시 던전: 패션 워리어즈",
+        "project_goal_and_audience_ko": "캐릭터 커스터마이징과 수집, 방치형 RPG 성장을 선호하는 모바일 게이머를 위한 세로형 오토배틀러 게임입니다. 복잡한 수동 조작 대신 의상 조합과 스킬 덱 빌딩에 집중하여 시각적 만족감과 빠른 성장의 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심 경험인 35명의 모험가 수집, 30성 성장, 1,800가지 이상의 의상 커스터마이징 요소를 계승하되, 실시간 서버 경매장과 복잡한 멀티플레이 요소를 과감히 배제하고 싱글 플레이어 방치형 오토배틀러 구조로 간소화했습니다.",
+        "core_user_experience_ko": "사용자는 메인 화면에서 모험가를 선택하고 52종 이상의 의상, 헤어, 눈동자 색 및 무기 스킨을 조합하여 외형을 꾸민 뒤 20종의 스킬 중 5개를 골라 덱을 구성합니다. 이후 던전 탐사를 시작하면 시스템이 자동으로 전투를 진행하고, 의상 조합에 따른 시너지와 스킬 연출을 화면에 표시합니다. 전투 승리로 획득한 재화로 장비를 강화하며 더 깊은 층으로 진출하는 루프를 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "1,800+ 레이어드 의상 커스터마이징 시스템",
+            "user_action_and_behavior_ko": "사용자가 캐릭터의 의상, 헤어, 눈, 장식을 선택하면 실시간으로 아바타 레이어가 합성되어 외형과 전투 능력치가 동시에 변경되며 시각적 개성과 수집 욕구를 자극합니다.",
+            "practical_implementation_ko": "2D 스프라이트 기반으로 부위별 아틀라스 분할 및 Z-index 레이어 렌더링을 구현하고 JSON 구조로 의상 착용 데이터를 매핑합니다."
+          },
+          {
+            "feature_ko": "5개 스킬 덱 빌딩 기반 자동 전투",
+            "user_action_and_behavior_ko": "보유한 스킬 풀 중 5개를 선택해 스킬 덱을 구성하면 전투 중 쿨타임에 따라 자동으로 스킬이 발동하며 컷인 연출과 타격감을 제공합니다.",
+            "practical_implementation_ko": "상태 패턴 기반의 간단한 오토배틀러 AI 로직을 구현하고 스킬 데이터를 배열 형태로 관리하여 타이머 기반으로 트리거를 작동시킵니다."
+          },
+          {
+            "feature_ko": "오프라인 방치 및 층수 돌파 루프",
+            "user_action_and_behavior_ko": "게임을 종료한 동안에도 자동으로 던전을 탐사하고 재화를 누적하며 접속 시 보상을 정산받아 장비 강화와 층수 확장에 재투자합니다.",
+            "practical_implementation_ko": "로컬 타임스탬프 차이를 계산하여 오프라인 경과 시간을 산출하고 초당 획득 재화 공식에 적용하여 보상 데이터를 생성합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "로비 및 커스터마이징 화면",
+            "contents_and_actions_ko": "보유 캐릭터 목록, 현재 장착된 의상/스킨 변경 UI, 스탯 요약 확인, 던전 입장 버튼 제공."
+          },
+          {
+            "screen_ko": "스킬 덱 빌딩 및 장비 강화 화면",
+            "contents_and_actions_ko": "20종 스킬 중 5개 선택 장착 슬롯, 장비 강화(+30) 및 증폭 관리, 전투력 프리뷰 제공."
+          },
+          {
+            "screen_ko": "던전 자동 전투 화면",
+            "contents_and_actions_ko": "세로형 배경에서 캐릭터와 몬스터의 자동 교전, 스킬 컷인 및 대미지 텍스트 출력, 현재 층수 및 보상 획득 현황 표시."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진을 활용하여 모바일 크로스 플랫폼 개발을 진행하며, UI 중심의 방치형 장르에 적합한 uGUI와 2D 렌더링 파이프라인을 활용합니다. 서버 통신 없이 로컬 환경에서 완벽히 작동하는 아키텍처를 채택하여 1인 개발의 인프라 및 운영 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "CharacterData: character_id, level, star_grade(최대 30성), equipped_skin_ids (부위별 의상 ID 배열)",
+          "EquipmentData: equipment_id, upgrade_level(최대 +30), amplification_stage, stats",
+          "저장 시점: 앱 종료 시점, 전투 승리 및 층수 갱신 시점, 장비 강화 완료 시점에 PlayerPrefs 또는 로컬 SQLite를 통해 JSON 형태로 직렬화하여 저장합니다."
+        ],
+        "mvp_scope_ko": "서버 통신이 필요한 경매장과 실시간 보스 레이드를 완전히 제외하고, 캐릭터 5명과 기본 의상 20종, 5개 스킬 조합, 100층 규모의 던전 탐사 및 장비 강화 루프까지만 구현하여 로컬 단독 플레이로 방치형 성장의 코어 루프를 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 캐릭터 및 의상 레이어링 프로토타입",
+            "deliverable_and_check_ko": "스프라이트 아틀라스를 이용해 캐릭터 부위별 의상 교체 UI 및 렌더링을 구현하고 외형 변경이 오류 없이 반영되는지 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 오토배틀러 전투 및 스킬 덱 시스템",
+            "deliverable_and_check_ko": "5개 스킬 선택 덱과 자동 전투 루프를 구현하고 캐릭터 AI와 스킬 쿨타임에 따라 전투가 정상 진행되는지 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 장비 강화 및 방치 보상 시스템 구축",
+            "deliverable_and_check_ko": "오프라인 시간 계산을 통한 방치 보상 지급 로직과 장비 강화 수치 반영을 확인하고 데이터 저장/복구 안정성을 검증합니다."
+          }
+        ],
+        "possible_extensions_ko": "추후 업데이트를 통해 펫 육성 시스템 도입, 1,800가지 풀 의상 컬렉션 확장, 스토리 감상용 던전 마일스톤 및 로컬 비동기 랭킹 시스템을 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "1인 개발 환경에서 1,800가지가 넘는 의상 리소스의 관리 및 용량 최적화 문제 (아틀라스 분할 및 에셋 분할 다운로드 전략 검토 필요)",
+          "방치형 장르 특유의 단조로움을 해소하기 위한 초반부 층수 돌파 속도 및 보상 밸런스 설계의 적정성",
+          "서버가 없는 로컬 단독 저장 구조에서 데이터 변조 방지를 위한 암호화 적용 여부 결정"
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 모바일 게임 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T09:28:13+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 3051,
+        "candidatesTokenCount": 1832,
+        "totalTokenCount": 7548,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3051
+          }
+        ],
+        "thoughtsTokenCount": 2665,
+        "serviceTier": "standard"
+      }
+    },
+    "google:net.mobigame.zombietsunami": {
+      "app_key": "google:net.mobigame.zombietsunami",
+      "name": "Zombie Tsunami",
+      "developer": "Mobigame SAS",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.mobigame.zombietsunami&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:net.mobigame.zombietsunami",
+        "product_kind": "game",
+        "original_experience_ko": "좀비 쓰나미는 보행자를 포섭해 무리를 키우고 장애물을 파괴하며 달리는 횡스크롤 엔드리스 러너 게임입니다. 대규모 군집이 화면을 질주하는 시각적 쾌감과 간단한 조작이 핵심입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문 기반 사실: 원터치 조작으로 좀비 무리를 제어하며, 보행자를 감염시켜 무리를 키우고 자동차, 버스 등의 장애물을 파괴할 수 있습니다.",
+          "스토어 소개문 기반 사실: 10가지 특수 보너스(닌자, 드래곤, UFO 등), 300개 이상의 미션, 11개의 세계가 포함되어 있습니다.",
+          "한계점: 구체적인 물리 엔진 구현 방식, 네트워크 연결 여부, 인앱 결제 구조 등은 스토어 텍스트만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "군집 규모에 따라 변화하는 조작 난이도와 파괴의 쾌감 결합.",
+          "복잡한 입력 없이 터치 하나로 대규모 무리를 다루는 직관성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "물량공세 택배 대작전",
+            "core_idea_ko": "원터치 러너 방식에 물류 수송 요소를 결합하여, 늘어나는 배달원 무리를 이끌고 장애물을 피해 물건을 안전하게 운반하는 아케이드 게임입니다.",
+            "what_to_keep_ko": "터치 하나로 무리를 조작하고 스테이지를 진행하며 규모를 키우는 직관적인 군집 확장 재미를 계승합니다.",
+            "what_to_change_ko": "파괴와 공격 중심의 플레이에서 벗어나, 좁은 골목과 다양한 지형에서 무리의 분산과 유지를 관리하는 전략적 경로 선택 요소를 강화합니다.",
+            "mobile_use_or_play_ko": "플레이어가 화면을 터치해 배달원 무리를 점프시키며 골목길을 달리고, 길 위의 아르바이트생을 포섭해 인원을 늘리며 장애물을 피해 최종 목적지에 도달합니다.",
+            "key_features_ko": [
+              "군집 규모에 따른 라우팅 분기 시스템",
+              "지형 장애물 회피 및 인원 손실 관리",
+              "배달 장비 업그레이드 및 특수 이동 수단"
+            ],
+            "solo_mvp_and_effort_ko": "2D 사이드뷰 횡스크롤 엔진을 활용해 최대 군집 수 10명으로 제한한 프로토타입 구현, 물리 연산 최적화에 집중.",
+            "strengths_limits_ko": "대중적인 아케이드 러너 형식으로 접근성이 높으나, 기존 러닝 게임과의 차별화를 명확히 보여주지 못하면 단순 스킨 변경으로 보일 위험이 있음."
+          },
+          {
+            "title_ko": "유닛 스웜 디펜스: 군집의 요새",
+            "core_idea_ko": "몰려오는 적의 공세에 맞서 실시간으로 유닛을 증원하고 진형을 유지하며 기지를 방어하는 웨이브 서바이벌 게임입니다.",
+            "what_to_keep_ko": "화면을 가득 채우는 유닛 무리의 규모감과 직관적인 증원 메커니즘을 그대로 가져옵니다.",
+            "what_to_change_ko": "끝없이 달리는 러닝 포맷을 탈피하여 고정된 전장에서 적의 웨이브를 막아내는 디펜스 및 진형 전투 규칙으로 전환합니다.",
+            "mobile_use_or_play_ko": "화면 하단의 소환 버튼을 터치해 방어 유닛을 계속 늘리고, 드래그로 진형의 방향을 조절해 다가오는 적 떼와 충돌하며 전투를 치릅니다.",
+            "key_features_ko": [
+              "실시간 군집 소환 및 진형 유지 알고리즘",
+              "웨이브 단위 스테이지 클리어 구조",
+              "특수 영웅 유닛 시너지 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "탑뷰 또는 사이드뷰 2D 환경에서 기본 유닛 3종과 5개 웨이브 스테이지로 구성된 미니멀 MVP 제작.",
+            "strengths_limits_ko": "전투 몰입감과 전략적 재미가 크지만, 다수의 유닛 AI 경로 설정과 충돌 처리 구현 난이도가 높음."
+          },
+          {
+            "title_ko": "에코 스웜: 쓰레기 청소 대작전",
+            "core_idea_ko": "오염된 필드를 달리며 청소 로봇 무리를 증원해 쓰레기를 흡수하고 환경을 정화하는 힐링 아케이드 액션 게임입니다.",
+            "what_to_keep_ko": "간단한 원터치로 이동하며 무리의 규모를 키워나가는 핵심 플레이 루프를 유지합니다.",
+            "what_to_change_ko": "파괴와 파괴의 대상이 되는 요소를 제거하고, 필드를 깨끗하게 정화하고 자원을 수집하는 긍정적이고 밝은 테마로 변경합니다.",
+            "mobile_use_or_play_ko": "원터치로 점프하며 필드의 쓰레기 파편을 흡수해 청소 로봇 무리를 늘리고, 거대한 오염물 더미를 마주하면 합체 공격으로 정화합니다.",
+            "key_features_ko": [
+              "군집 크기에 비례하는 흡수 범위 확장",
+              "구역별 정화 게이지 및 클리어 시스템",
+              "특수 청소 장비 파워업 및 커스텀"
+            ],
+            "solo_mvp_and_effort_ko": "2D 횡스크롤 러너 베이스에 간단한 오브젝트 흡수 판정과 3개의 스테이지만 구현하여 가볍게 테스트.",
+            "strengths_limits_ko": "친근한 테마로 대중적 소구력이 높으나, 액션 게임 특유의 타격감이나 긴장감이 다소 약할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 원작의 러닝 구조를 유지하면서 물류 요소를 가미해 친숙함을 주지만 차별화가 약할 수 있습니다. 두 번째 아이디어는 디펜스로 장르를 확장해 전투 재미를 극대화하지만 구현 난이도가 높습니다. 세 번째 아이디어는 정화 테마로 타겟층을 넓히고 캐주얼한 재미를 주지만 긴장감이 다소 떨어질 수 있습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "유닛 스웜 디펜스는 원작의 군집 확장 재미를 유지하면서도 러닝 게임의 단순함을 탈피해 디펜스 전략이라는 뚜렷한 신선함을 제공합니다. 모바일 환경에서 직관적인 터치 조작과 웨이브 단위의 명확한 목표를 제공하므로 1인 개발 시 몰입감 높은 결과물을 만들 수 있습니다. 단, 군집 AI 최적화는 신중히 다루어야 합니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 수십 개의 유닛이 동시에 움직일 때 성능 저하를 방지할 최적화 방안은 무엇인가?",
+          "웨이브 방어 전투에서 플레이어가 느끼는 조작의 손맛을 극대화할 수 있는 핵심 피드백 요소는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T10:03:30+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1448,
+        "candidatesTokenCount": 1815,
+        "totalTokenCount": 6824,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1448
+          }
+        ],
+        "thoughtsTokenCount": 3561,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:net.mobigame.zombietsunami",
+        "product_kind": "game",
+        "selected_concept_title_ko": "유닛 스웜 디펜스: 군집의 요새",
+        "project_goal_and_audience_ko": "본 게임은 원작 'Zombie Tsunami'의 대규모 군집 제어와 파괴적 쾌감이라는 핵심 재미를 계승하되, 무한 러닝 포맷을 탈피하여 전략적 방어 디펜스로 재해석한 모바일 캐주얼 전략 게임입니다. 대규모 유닛 무리를 손쉽게 늘리고 진형을 조율하며 밀려오는 적을 섬멸하는 직관적이고 시원한 전투를 선호하는 모바일 게이머를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본에서 유지한 핵심 경험은 화면을 가득 채우는 유닛 무리의 규모감과 터치 한 번으로 유닛이 늘어나는 직관적인 증원 메커니즘입니다. 새로운 개선 요소는 끊임없이 달리는 러닝 장르에서 벗어나, 고정된 전장에서 적의 공세를 방어하는 웨이브 서바이벌 및 진형 전투 규칙을 도입하여 전략성과 몰입감을 높인 점입니다.",
+        "core_user_experience_ko": "사용자는 화면 하단의 소환 버튼을 터치하여 실시간으로 방어 유닛을 증원하고, 화면 드래그 조작을 통해 유닛 무리의 이동 방향과 방어 진형을 조절합니다. 시스템은 소환된 유닛들이 군집 이동 알고리즘에 따라 밀집하여 움직이도록 처리하며, 다가오는 적 웨이브와 충돌할 때 전투 판정을 발생시켜 파괴와 승리의 시각적·청각적 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 군집 소환 및 진형 유지 시스템",
+            "user_action_and_behavior_ko": "하단 버튼 터치 시 자원을 소모하여 유닛이 즉시 증원되며, 드래그 입력으로 군집의 이동 방향을 제어하여 적의 공격을 회피하거나 정면 충돌합니다.",
+            "practical_implementation_ko": "가벼운 거리 유지 및 응집력을 계산하는 간이 플록킹(Boids) 알고리즘을 적용하고, 오브젝트 풀링을 활용해 다수의 유닛이 생성되어도 성능 저하가 없도록 최적화합니다."
+          },
+          {
+            "feature_ko": "웨이브 단위 스테이지 서바이벌 구조",
+            "user_action_and_behavior_ko": "정해진 시간 동안 몰려오는 적의 웨이브를 모두 방어하거나 보스를 처치하면 스테이지가 클리어되며 다음 단계로 진입합니다.",
+            "practical_implementation_ko": "스크립터블 오브젝트(ScriptableObject) 또는 JSON 기반으로 웨이브별 적 출현 타이밍과 종류 데이터를 분리하여 관리하고 스테이지 관리 매니저로 제어합니다."
+          },
+          {
+            "feature_ko": "특수 영웅 유닛 및 시너지 효과",
+            "user_action_and_behavior_ko": "특정 조건이나 자원을 통해 강력한 능력을 가진 특수 영웅 유닛을 소환하여 광역 공격이나 방어 버프 등 전투의 판도를 바꿉니다.",
+            "practical_implementation_ko": "기본 유닛과의 상속 구조를 활용해 특수 영웅 클래스를 구현하고, 쿨타임 및 지속 시간 관리 컴포넌트를 부착하여 간단하게 관리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "플레이어 보유 재화 표시, 스테이지 목록 선택, 유닛 업그레이드 진입 버튼 제공."
+          },
+          {
+            "screen_ko": "전투 플레이 화면",
+            "contents_and_actions_ko": "상단 웨이브 진행도 및 자원 표시, 중앙 전장 영역에서 유닛 군집과 적의 실시간 전투, 하단 유닛 소환 버튼 및 진형 조작 영역."
+          },
+          {
+            "screen_ko": "전투 결과 화면",
+            "contents_and_actions_ko": "승리/패배 판정, 획득 재화 정산, 로비 복귀 또는 다음 스테이지 진행 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Godot Engine 또는 Unity 2D 환경을 활용합니다. 가벼운 2D 스프라이트와 2D 물리 엔진의 단순 충돌 판정(Circle Collider)을 사용하여 모바일 환경에서 가볍고 빠르게 구동되도록 설계합니다. 복잡한 서버 연동 없이 로컬 저장소를 활용해 싱글플레이 중심의 쾌적한 환경을 구축합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 플레이어 재화(골드), 해금된 스테이지 정보, 유닛 강화 레벨을 관리하며 로컬 JSON 파일 또는 PlayerPrefs로 저장.",
+          "StageData: 웨이브별 적 구성, 출현 간격, 보스 등장 여부를 정의하는 데이터 객체 배열.",
+          "UnitStats: 기본 유닛 및 특수 영웅의 체력, 공격력, 이동 속도, 소환 비용 등의 스펙 데이터 관리."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 2D 탑뷰/사이드뷰 환경에서 기본 유닛 1종과 특수 영웅 1종, 총 5개의 웨이브 스테이지로 구성된 미니멀한 전투 루프를 구현합니다. 터치 소환과 드래그 방향 조작, 기본 승패 판정만 완성하여 핵심 군집 조작의 재미를 검증하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 군집 이동 프로토타입",
+            "deliverable_and_check_ko": "2D 씬 구성, 터치/드래그 입력에 따라 리더를 따라오는 기본 유닛 군집 이동 로직 구현 및 시각적 테스트."
+          },
+          {
+            "stage_ko": "2단계: 전투 및 웨이브 매니저 구현",
+            "deliverable_and_check_ko": "적 스폰 시스템, 유닛과 적 간의 충돌 및 데미지 계산, 웨이브 클리어 조건 판정 로직 구현."
+          },
+          {
+            "stage_ko": "3단계: UI 및 로비 연결, 데이터 저장소 구축",
+            "deliverable_and_check_ko": "로비 화면, 스테이지 선택, 전투 결과 창 연동 및 로컬 데이터 저장/로드 기능 구현."
+          },
+          {
+            "stage_ko": "4단계: 밸런싱 및 폴리싱",
+            "deliverable_and_check_ko": "유닛 소환 비용, 적 체력 및 공격력 수치 조정, 이펙트 및 사운드 효과 추가를 통한 타격감 개선."
+          }
+        ],
+        "possible_extensions_ko": "추후 다양한 특수 능력을 가진 유닛 추가, 무한 웨이브 챌린지 모드, 장비 및 스킬 트리 시스템, 보스 패턴 다양화를 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "다수의 유닛이 동시에 이동하고 충돌할 때 발생하는 모바일 성능(프레임 드랍) 이슈 리스크 -> 오브젝트 풀링 적용 및 물리 연산 최소화로 해결 검토.",
+          "군집 조작의 직관성과 디펜스 전략성 사이의 적정 난이도 밸런스 -> 플레이테스트를 통해 소환 자원 수급 속도와 적 공세 주기를 조정할 예정."
+        ],
+        "draft_status_ko": "본 문서는 기획 방향성과 구현 가능성을 검토하기 위해 작성된 개발 설계 초안으로, 실제 코딩, 플레이테스트 및 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-05T10:03:52+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2015,
+        "candidatesTokenCount": 1868,
+        "totalTokenCount": 7303,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2015
+          }
+        ],
+        "thoughtsTokenCount": 3420,
+        "serviceTier": "standard"
+      }
     }
   }
 }

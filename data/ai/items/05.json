@@ -14822,6 +14822,546 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-03"
+    },
+    "itch:33735432052205023ee8": {
+      "app_key": "itch:33735432052205023ee8",
+      "name": "Block Drift [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://wegis-silveira.itch.io/block-drift",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:45:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drag blocks onto a conveyor board and clear lines before the red edge swallows them.",
+      "analysis": {
+        "app_key": "itch:33735432052205023ee8",
+        "summary_ko": "Block Drift는 컨베이어 보드 위로 블록을 드래그하여 배치하고, 블록이 화면 끝에 도달하기 전에 라인을 제거하는 퍼즐 게임입니다. 제한 시간 내에 블록을 정리해야 하는 긴박한 게임 플레이를 제공합니다.",
+        "features_ko": [
+          "블록을 보드 위로 드래그하여 배치하는 조작 방식을 사용합니다.",
+          "특정 라인을 완성하면 블록이 제거되는 규칙을 가집니다.",
+          "화면의 붉은 경계선에 블록이 닿지 않도록 관리해야 합니다."
+        ],
+        "noteworthy_ko": "단순한 드래그 앤 드롭 메커니즘과 시간 제한 요소를 결합하여 긴장감을 유발하는 방식이 흥미롭습니다. 퍼즐의 복잡도보다는 반응 속도와 공간 관리 능력을 시험하는 구조로 보입니다.",
+        "development_ko": "핵심 구현 기술로는 드래그 앤 드롭 입력 처리와 그리드 기반의 충돌 판정 시스템이 필요합니다. 콘텐츠 제작 부담은 낮으나, 블록 생성 속도와 난이도 곡선을 조절하는 밸런스 작업이 중요합니다.",
+        "idea_ko": "블록의 모양을 변형하거나 특수 효과를 가진 블록을 추가하여 전략적 깊이를 더하는 방식을 추천합니다.",
+        "highlights_ko": [
+          "직관적인 드래그 조작으로 누구나 쉽게 접근할 수 있습니다.",
+          "실패 조건이 명확하여 게임의 목표가 분명합니다."
+        ],
+        "systems_ko": [
+          "그리드 기반 보드 시스템",
+          "입력 판정 및 드래그 시스템",
+          "게임 상태 관리(점수, 시간)",
+          "블록 생성 및 제거 로직"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 핵심 메커니즘이 단순하고 구현해야 할 시스템의 범위가 좁습니다. 1인 개발자가 단기간에 프로토타입을 완성하기에 적합한 구조입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 드래그 및 배치 기능",
+            "라인 제거 로직",
+            "게임 오버 판정"
+          ],
+          "defer": [
+            "다양한 블록 모양 추가",
+            "점수 랭킹 시스템"
+          ],
+          "risks": [
+            "입력 판정의 정확도 문제",
+            "단조로운 게임 플레이로 인한 낮은 리플레이 가치"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중력 반전 모드",
+            "concept": "일정 시간마다 보드의 중력 방향이 바뀌어 블록들이 이동합니다. 기존의 정적인 퍼즐에 동적인 변수를 추가합니다.",
+            "first_step": "보드 내 블록들의 위치를 90도 회전시키는 로직을 구현합니다."
+          },
+          {
+            "title": "연쇄 폭발 블록",
+            "concept": "특정 블록을 제거하면 주변 블록까지 함께 제거되는 연쇄 효과를 도입합니다. 콤보를 통해 높은 점수를 얻는 재미를 강화합니다.",
+            "first_step": "블록 제거 시 인접한 블록을 확인하는 알고리즘을 작성합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기초적인 로직과 그리드 시스템을 학습하기에 매우 좋은 프로젝트입니다. 간단한 게임을 완성해보고 싶은 초보 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 게임 모드, 그래픽 스타일, 사운드 요소 등에 대한 정보가 부족합니다. 추가적인 게임 규칙이나 특수 기능은 확인되지 않았습니다.",
+        "name": "Block Drift [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://wegis-silveira.itch.io/block-drift",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 308,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.pureai.com": {
+      "app_key": "google:com.pureai.com",
+      "name": "Exposr klar Product scan",
+      "developer": "Pure Scan AI :Good Health for all",
+      "source": "google",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.pureai.com&hl=en&gl=US",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:48:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Klar is the ultimate food scanner, cosmetic scanner, and ingredient checker designed to help you avoid hidden toxins, harmful additives, seed oils, and skincare irritants. Point your camera at any barcode or ingredient label to get an instant health score and clean product alternatives. Ever wondered what is really hiding inside the groceries and beauty products you buy every day? Klar upgrades your shopping experience with an AI-powered food scanner and cosmetic scanner that translates confusing chemical names into clear, science-backed health insights in seconds. 🔍 DUAL SCANNING: BARCODE & AI LABEL RECOGNITION • Instant Barcode Scanner: Use our fast barcode scanner on millions of grocery items, snacks, beverages, and makeup products to reveal instant ratings and safety breakdowns. • AI Ingredient Checker & OCR Photo Scan: No barcode? No problem. Snap a photo of any package's ingredient list and Klar’s AI ingredient checker automatically reads, extracts, and analyzes every compound on the spot. 🧪 YOUR ALL-IN-ONE ADDITIVE CHECKER & SKINCARE SCANNER Most product labels hide inflammatory compounds behind technical jargon. Klar works as your personal additive checker and skincare scanner by delivering: • Clear 0–100 Health & Safety Scores for every food and beauty item. • Plain-English explanations of complex chemicals, preservatives, and emulsifiers. • Unbiased, publicly available scientific safety references. • Smarter, cleaner product swaps when a food or cosmetic item scores poorly. 🚨 INGREDIENTS, TOXINS & DIETS DETECTED Use Klar as your daily food scanner and ingredient checker to flag: • Food Compounds Flagged: Seed oils (canola, soybean, sunflower, palm oil), artificial food dyes (Red 40, Yellow 5, Blue 1), titanium dioxide, high-fructose corn syrup, artificial sweeteners, carrageenan, nitrates, MSG, and ultra-processed foods (NOVA 4). • Cosmetic & Beauty Compounds Flagged: Parabens, sulfates (SLS/SLES), phthalates, endocrine disruptors, formaldehydes, PEGs, silicones, synthetic fragrances, and comedogenic pore-cloggers. • Dietary & Allergy Filters: Gluten-free, dairy-free, vegan, vegetarian, keto, low-FODMAP, nut-free, soy-free, and pregnancy-safe routines. ⚙️ PERSONALIZED FOR YOUR HEALTH GOALS Everyone’s body and skin are unique. Customize your cosmetic scanner and additive checker profile to match your lifestyle: ✓ Set custom alerts for personal allergens, skin sensitivities, and dietary restrictions. ✓ Save favorite clean groceries and build a non-toxic skincare routine. ✓ Compare products side-by-side in the grocery aisle. ✓ Sleek, eye-friendly Dark Mode support for effortless scanning anywhere. 🛍️ SHOP CLEANER & LIVE HEALTHIER Stop guessing in the supermarket and beauty aisle. Whether you need a reliable food scanner for your family’s groceries, a skincare scanner for acne-safe routines, or a complete ingredient checker and additive checker, Klar puts total transparency in your pocket. Download Klar today—scan smarter, ditch toxic ingredients, and take control of your health! ⚠️ Important Notice: Klar provides educational information about product ingredients based on publicly available scientific sources. This barcode scanner and skincare scanner is intended for informational purposes only and does not provide medical advice, diagnosis, or treatment.",
+      "analysis": {
+        "app_key": "google:com.pureai.com",
+        "summary_ko": "Klar는 식품, 화장품, 성분 정보를 분석하여 유해 성분과 첨가물을 확인해 주는 건강 관리 앱입니다. 카메라로 바코드나 성분표를 촬영하면 즉시 건강 점수와 안전성 분석 결과를 제공합니다. 사용자는 개인별 알레르기나 식단 제한에 맞춰 안전한 제품을 선택할 수 있습니다.",
+        "features_ko": [
+          "바코드를 스캔하여 식품 및 화장품의 즉각적인 건강 점수와 안전성 분석을 제공합니다.",
+          "OCR 기술을 사용하여 제품 패키지의 성분표를 촬영하면 포함된 화합물을 자동으로 추출하고 분석합니다.",
+          "복잡한 화학 성분명을 이해하기 쉬운 언어로 설명하고 과학적 근거를 제시합니다.",
+          "점수가 낮은 제품 대신 사용할 수 있는 더 건강한 대체 제품을 추천합니다.",
+          "글루텐 프리, 비건, 저포드맵 등 개인의 식단 및 알레르기 요구 사항에 맞춘 필터링 기능을 지원합니다."
+        ],
+        "noteworthy_ko": "OCR을 활용한 성분 분석은 바코드가 없는 제품까지 커버할 수 있어 사용자 편의성이 높습니다. 과학적 근거를 기반으로 한 점수 산정 방식은 신뢰도를 높이는 핵심 요소로 보입니다.",
+        "development_ko": "핵심 기술은 이미지 내 텍스트를 추출하는 OCR 엔진과 성분 데이터베이스 매칭 알고리즘입니다. 성분 데이터의 정확성과 최신 과학적 근거를 유지하는 것이 지속적인 운영의 핵심입니다. UI는 복잡한 성분 정보를 직관적인 점수와 색상으로 시각화하는 데 집중해야 합니다.",
+        "idea_ko": "사용자가 직접 냉장고 속 식재료를 등록하고 유통기한과 성분 안전성을 통합 관리하는 '스마트 식재료 관리' 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "바코드 스캔과 OCR 사진 분석을 결합한 이중 스캔 시스템을 제공합니다.",
+          "식품과 화장품의 유해 성분을 0~100점의 점수로 명확하게 시각화합니다."
+        ],
+        "systems_ko": [
+          "이미지 처리 및 OCR 엔진",
+          "성분 데이터베이스 관리 시스템",
+          "사용자 프로필 및 알레르기 설정 관리",
+          "제품 점수 산정 알고리즘",
+          "대체 제품 추천 엔진"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "방대한 성분 데이터베이스 구축과 최신 과학적 근거를 유지하는 데이터 관리가 매우 어렵습니다. OCR 인식률을 높이는 것 또한 기술적 난도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "바코드 스캔 기능",
+            "기본 성분 데이터베이스",
+            "안전 점수 출력 UI"
+          ],
+          "defer": [
+            "OCR 성분표 분석",
+            "개인별 맞춤형 식단 필터링",
+            "대체 제품 추천 시스템"
+          ],
+          "risks": [
+            "데이터베이스의 정확성 및 신뢰성 문제",
+            "OCR 인식 오류로 인한 잘못된 정보 제공"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "냉장고 성분 알림이",
+            "concept": "사용자가 보유한 식재료를 등록하면 성분 안전성과 유통기한을 함께 관리해 줍니다. 안전하지 않은 성분이 포함된 식재료가 있으면 알림을 보냅니다.",
+            "first_step": "식재료 이름과 성분 정보를 저장하는 로컬 데이터베이스를 구축합니다."
+          },
+          {
+            "title": "성분 비교 챌린지",
+            "concept": "두 제품의 성분을 나란히 비교하여 어떤 제품이 더 건강한지 점수 차이를 보여줍니다. 사용자가 더 나은 선택을 하도록 유도합니다.",
+            "first_step": "두 제품의 데이터를 불러와 점수를 비교하는 화면을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "데이터베이스 설계와 API 연동 경험을 쌓기에 좋습니다. 다만, 건강 관련 정보는 정확성이 생명이므로 신뢰할 수 있는 데이터 소스 확보가 필수적입니다.",
+        "source_limitations_ko": "소개문에는 데이터베이스의 출처나 구체적인 성분 분석 알고리즘의 작동 방식이 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능에 대한 언급은 없습니다.",
+        "name": "Exposr klar Product scan",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.pureai.com&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 168,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:1071976327": {
+      "app_key": "apple:1071976327",
+      "name": "Lords Mobile: Kingdom Wars",
+      "developer": "IGG SINGAPORE PTE. LTD.",
+      "source": "apple",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:48:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Are you ready for a REAL fight? The true Emperor has fallen. We need a real hero, a true Lord who can unite the Kingdoms. Recruit heroes from various backgrounds, from dwarves and mermaids to dark elves and steampunk robots, and assemble your army in this magical world! Fight and conquer to establish your empire in one of the strategy games! [Game Features]: ▶▶ Embark on the Guild Expedition ◀◀ Experience a grand Guild vs Guild battle, where multiple guilds compete against each other to expand their territory. Troops will not perish in this special battleground, allowing you to unleash your full potential without any worries! Unite your guild and strategize to conquer the battlefield! ▶ ▶ Collect Artifacts! ◀◀ Discover ancient Artifacts in the Artifact Hall. Upgrade and enhance them to unlock their true power! ▶ ▶ Build Your Own Kingdom ◀◀ Upgrade buildings, conduct research, train your troops, level your Heroes and lead your Kingdom well to prosper in this strategy game! ▶ ▶ Utilize Troop Formations ◀◀ 4 different troop types, and 6 different troop formations for you to choose from! Plan your lineups, take advantage of the counter system, and pair your troops with the right Heroes! Perfect your strategy to defeat your enemies! ▶ ▶ Powerful Heroes Await ◀◀ Create a strong team of 5 Heroes to fight through an RPG-style campaign! Let them lead your kingdom to glory as war generals! ▶ ▶ Forge Alliances ◀◀ Join a guild to fight alongside your allies! Ride into war together to conquer various exhilarating events: Guild Wars, Kingdom Versus Kingdom battles, Battle Royals, Wonder Wars, Darknest Invasions, and much more! ▶ ▶ Clash Online with Global Players ◀◀ Brawl with millions of players from all over the world, and defeat those who stand in your way! Seize the throne and rule over all in this amazing strategy game! ▶ ▶ Animated Battles ◀◀ Experience the thrill of war as your armies clash in beautiful 3D graphics! Watch as your Heroes unleash their skills and harness their mystical power! ===Information=== TikTok: https://www.tiktok.com/@lordsmobile_official Facebook: https://www.facebook.com/LordsMobile/ Instagram: https://www.instagram.com/lordsmobile/ YouTube: https://www.youtube.com/LordsMobile/ Discord: https://discord.com/invite/lordsmobile/ Note: This game requires an internet connection to play. Customer Service: ihelp.lordsmobile@igg.com Subscription Details: ● Monthly subscription period - Familiar Support (US$9.99/month): Subscribe to get Familiar-related benefits. - Turf Club (US$9.99/month): Subscribe to get: Research Speed/Construction Speed/Player EXP Boost +25%, Auto-completes Admin Quests and Guild Quests and allows one-tap collection of rewards - Mirage Realm (US$4.99/month): Subscribe to gain access to unlimited Lunite Cavern gathering, Auto Hunt any Monster, and unlimited Resource Tile gathering ● Weekly subscription period - 7-Day Dash Bundle (US$1.99/week): Subscribe to claim the items: Artifact Coins, Speed Up, Speed Up Training, and Resources. - 7-Day Familiar Bundle (US$2.99/week): Subscribe to claim the items: EXP Elixirs, EXP Potions, Speed Up Merging, Anima, and Fragments. Please note: ● Payment will be charged to iTunes Account at confirmation of purchase ● Subscription automatically renews unless auto-renew is turned off at least 24-hours before the end of the current period ● Account will be charged for renewal within 24 hours prior to the end of the current period, and identify the cost of the renewal ● Subscriptions may be managed by the user and auto-renewal may be turned off by going to the user's Account Settings after purchase Terms of Service: https://www.igg.com/member/agreement.php",
+      "analysis": {
+        "app_key": "apple:1071976327",
+        "summary_ko": "Lords Mobile은 영웅을 모집하고 왕국을 건설하여 다른 플레이어와 경쟁하는 전략 RPG 게임입니다. 다양한 병종과 진형을 활용한 전투가 핵심이며, 길드에 가입하여 대규모 전쟁에 참여할 수 있습니다. 3D 그래픽으로 구현된 전투를 통해 왕국을 확장하고 영토를 정복하는 경험을 제공합니다.",
+        "features_ko": [
+          "건물 업그레이드, 연구, 병력 훈련을 통해 자신만의 왕국을 건설합니다.",
+          "다양한 배경을 가진 영웅을 모집하여 5인 팀을 구성하고 RPG 캠페인을 진행합니다.",
+          "4가지 병종과 6가지 진형을 활용한 전략적인 전투 시스템을 제공합니다.",
+          "길드에 가입하여 길드전, 왕국 대 왕국 전투 등 대규모 이벤트에 참여합니다.",
+          "고대 유물을 수집하고 강화하여 영웅과 왕국의 능력을 향상시킵니다."
+        ],
+        "noteworthy_ko": "전략 시뮬레이션과 RPG 요소를 결합하여 플레이어에게 지속적인 성장 목표를 제시합니다. 길드 중심의 콘텐츠는 커뮤니티 활성화를 통해 게임의 수명을 연장하는 핵심 전략으로 보입니다.",
+        "development_ko": "대규모 멀티플레이어 환경을 위한 서버 아키텍처와 실시간 데이터 동기화가 필수적입니다. 다양한 영웅과 병종의 밸런스를 맞추는 작업이 매우 방대하며, 지속적인 콘텐츠 업데이트가 요구됩니다. 3D 그래픽 최적화와 모바일 기기에서의 성능 유지도 중요한 과제입니다.",
+        "idea_ko": "특정 지역의 지형지물을 활용한 전술적 전투 모드를 추가하여 전략의 깊이를 더하는 아이디어가 가능합니다.",
+        "highlights_ko": [
+          "길드 간의 협력과 경쟁을 강조한 다양한 대규모 전쟁 콘텐츠를 제공합니다.",
+          "3D 그래픽으로 구현된 화려한 전투 연출과 영웅 스킬 시스템이 특징입니다."
+        ],
+        "systems_ko": [
+          "왕국 건설 및 자원 관리 시스템",
+          "영웅 성장 및 스킬 트리 시스템",
+          "병종 상성 및 진형 전투 엔진",
+          "길드 및 커뮤니티 관리 시스템",
+          "실시간 멀티플레이어 서버 동기화"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "복잡한 경제 시스템, 수많은 유닛 간의 밸런스, 서버 기반의 멀티플레이어 구현은 1인 개발자가 감당하기에 매우 높은 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 건물 건설 및 자원 생산",
+            "영웅 모집 및 레벨업",
+            "간단한 턴제 전투 시스템"
+          ],
+          "defer": [
+            "길드 시스템",
+            "실시간 멀티플레이어 전투",
+            "복잡한 유물 수집 시스템"
+          ],
+          "risks": [
+            "게임 밸런스 붕괴",
+            "서버 비용 및 운영 부담",
+            "콘텐츠 부족으로 인한 빠른 이탈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영웅 탐험대",
+            "concept": "왕국 건설 대신 영웅들로만 구성된 탐험대를 보내 자원을 획득하는 로그라이크 방식의 모험 모드입니다.",
+            "first_step": "영웅의 능력치와 탐험지 난이도를 설정하는 간단한 로직을 구현합니다."
+          },
+          {
+            "title": "전략 퍼즐 전투",
+            "concept": "정해진 병력으로 적의 진형을 격파해야 하는 퍼즐 형태의 전투 모드입니다.",
+            "first_step": "병종 상성을 적용한 1대1 전투 시뮬레이터를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "대규모 전략 게임의 시스템 구조를 학습하기에 좋습니다. 다만, 1인 개발 시에는 범위를 대폭 축소하여 핵심 재미 요소에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구독 서비스의 구체적인 구현 방식이나 서버 인프라에 대한 정보는 없습니다. 실제 게임 내 밸런스 수치나 데이터 구조는 확인할 수 없습니다.",
+        "name": "Lords Mobile: Kingdom Wars",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/lords-mobile-kingdom-wars/id1071976327?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6742409028": {
+      "app_key": "apple:6742409028",
+      "name": "Bingo Billions: Win Real Cash!",
+      "developer": "Wild Koala Inc",
+      "source": "apple",
+      "country": "US",
+      "category": "game_board",
+      "detail_url": "https://apps.apple.com/us/app/bingo-billions-win-real-cash/id6742409028?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:48:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Enjoy Fun, Skill-Based Bingo! Welcome to Bingo Billions, a relaxing yet exciting bingo game where your skills help you win big! Whether you're new to bingo or a seasoned player, you'll love the engaging gameplay and the chance to earn real rewards! Win Real Rewards: Compete in fun multiplayer tournaments and have the chance to win real money prizes! With each tournament, you’ll earn tickets and bonuses to increase your chances of success. Features You’ll Love: Skill-Based Gameplay: Play bingo with a twist! Use your strategy to fill your card and win big. Multiplayer Tournaments: Join fun and friendly tournaments with amazing cash prizes. Secure deposits using PayPal, Credit Cards, and Apple Pay. Real Money Rewards: Earn real rewards that are paid out safely. Smooth and Fun: Enjoy a user-friendly design, vibrant visuals, and fast-paced action. Free to Play: Play as much as you want for free before diving into cash tournaments. Cash actions are not permitted in the following states: Arizona; Iowa; Louisiana; Michigan; and South Carolina. More Great Features: Track your progress with fun leaderboards and see how you’re doing compared to others! Enjoy special challenges and surprises to keep things fresh and exciting. Cash out your earnings easily through PayPal, Apple Pay, or your credit card. Start Winning Today: Ready to test your bingo skills? Bingo Billions is free to play, and you can start earning real rewards while having tons of fun. Download now and enjoy a fun, skillful bingo experience! Play Now for Free and Start Earning Real Rewards!",
+      "analysis": {
+        "app_key": "apple:6742409028",
+        "summary_ko": "Bingo Billions는 실력을 겨루는 멀티플레이어 빙고 게임으로, 승리 시 실제 현금 보상을 받을 수 있는 기회를 제공합니다. 사용자는 전략적으로 빙고 카드를 채워 토너먼트에서 경쟁하며, 다양한 결제 수단을 통해 안전하게 보상을 관리할 수 있습니다. 무료로 플레이할 수 있으며 실력 기반의 공정한 게임 환경을 지향합니다.",
+        "features_ko": [
+          "전략을 활용하여 빙고 카드를 채우는 실력 기반의 게임 플레이를 제공합니다.",
+          "다른 플레이어와 경쟁하는 멀티플레이어 토너먼트 시스템을 운영합니다.",
+          "PayPal, 신용카드, Apple Pay를 통한 안전한 입출금 기능을 지원합니다.",
+          "리더보드를 통해 자신의 순위를 확인하고 다른 플레이어와 비교할 수 있습니다.",
+          "무료로 플레이할 수 있는 연습 모드를 제공하여 실력을 쌓을 수 있습니다."
+        ],
+        "noteworthy_ko": "현금 보상을 결합한 게임은 사용자 참여도가 높지만, 법적 규제와 보안이 매우 중요합니다. 실력 기반의 매칭 시스템은 공정성을 유지하는 핵심 기술입니다.",
+        "development_ko": "실시간 멀티플레이어 매칭 서버와 공정한 난수 생성기(RNG) 구현이 필수적입니다. 금융 거래를 다루므로 높은 수준의 보안 아키텍처와 결제 API 연동이 필요합니다. 각 지역별 법적 규제를 준수하는 시스템 설계가 가장 큰 개발 부담입니다.",
+        "idea_ko": "빙고 카드에 특수 능력을 부여하는 '스킬 카드' 시스템을 도입하여 전략적 변수를 늘리는 아이디어가 가능합니다.",
+        "highlights_ko": [
+          "실제 현금 보상을 획득할 수 있는 경쟁적인 토너먼트 환경을 제공합니다.",
+          "사용자 친화적인 인터페이스와 빠른 페이스의 게임 진행이 특징입니다."
+        ],
+        "systems_ko": [
+          "실시간 멀티플레이어 매칭 서버",
+          "공정한 난수 생성 및 빙고 로직",
+          "결제 및 금융 거래 보안 시스템",
+          "사용자 순위 및 리더보드 시스템",
+          "지역별 법적 규제 준수 필터링"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 거래와 관련된 보안, 법적 규제 준수, 실시간 서버 운영은 1인 개발자가 다루기에 매우 위험하고 복잡한 영역입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 빙고 게임 로직",
+            "연습 모드",
+            "사용자 프로필 관리"
+          ],
+          "defer": [
+            "현금 입출금 시스템",
+            "멀티플레이어 토너먼트",
+            "보안 결제 API 연동"
+          ],
+          "risks": [
+            "금융 관련 법적 문제",
+            "보안 사고 발생 시 책임",
+            "서버 운영 비용 및 기술적 난도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "싱글 빙고 챌린지",
+            "concept": "현금 보상 없이 다양한 미션을 수행하며 빙고를 완성하는 싱글 플레이어 모드입니다.",
+            "first_step": "다양한 미션이 포함된 빙고 카드를 생성하는 로직을 구현합니다."
+          },
+          {
+            "title": "테마 빙고",
+            "concept": "매주 바뀌는 테마에 맞춰 빙고 카드의 디자인과 규칙이 변하는 이벤트 모드입니다.",
+            "first_step": "테마별로 다른 아이콘과 규칙을 적용하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "비추천합니다. 금융 거래가 포함된 게임은 개인 개발자가 감당하기 어려운 법적, 보안적 리스크가 매우 큽니다. 일반적인 퍼즐 게임으로 개발 방향을 전환하는 것을 권장합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 보안 기술이나 법적 규제 대응 방식이 명시되어 있지 않습니다. 현금 보상과 관련된 구체적인 운영 정책은 확인이 필요합니다.",
+        "name": "Bingo Billions: Win Real Cash!",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/bingo-billions-win-real-cash/id6742409028?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:550221096": {
+      "app_key": "apple:550221096",
+      "name": "STARZ",
+      "developer": "Starz Entertainment, LLC",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/starz/id550221096",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:51:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Family fun has its time and place. This isn't it. Switch on to STARZ and say hello to bold entertainment that doesn't hold back. Welcome to a world of boundary breaking entertainment where characters are bolder, the heat burns hotter and thrillers are – well, thrilling. Whether on iPhone, iPad, or Apple TV...We like it when you watch, wherever you watch. STARZ. We're All Adults Here. WITH STARZ YOU GET: - Ad-Free Streaming - Offline viewing (via download) - Watch on multiple devices simultaneously STARZ has groundbreaking original series including: Outlander, the World of Spartacus, P-Valley, Power, Power Book II: Ghost, Power Book III: Raising Kanan, Power Book IV: Force, The Spanish Princess, The White Queen, Black Sails, Survivor’s Remorse, & more Blockbuster hit movies like Michael, Mutiny, Oscar Shaw & More If you’re already a STARZ subscriber through your TV provider, you can download the app and enjoy at no additional charge through your TV subscription. Otherwise, simply create an account within the app and start watching. STARZ SUBSCRIPTION DETAILS: - You can subscribe monthly or annually. Both subscriptions give you unlimited streaming of all content - Payment will be charged to iTunes Account at confirmation of purchase-Subscription automatically renews unless auto-renew is turned off at least 24-hours before the end of the current period - Account will be charged for renewal within 24-hours prior to the end of the current period - You may manage your subscriptions and auto-renewal may be turned off by going to Account Settings after purchase - Any unused portion of a free trial period, if offered, will be forfeited when the user purchases a subscription to that publication, where applicable STARZ online services are only accessible through participating partners in the U.S. and certain U.S. territories where a high-speed broadband connection is available. Service automatically rolls to month-to-month or annual subscription unless canceled prior to expiration of free trial. Subscription is non-refundable. Prices may vary. STARZ and related service marks are the property of Starz Entertainment, LLC. Privacy Policy -https://www.starz.com/privacypolicy Terms of Use -https://www.starz.com/termsofservice",
+      "analysis": {
+        "app_key": "apple:550221096",
+        "summary_ko": "STARZ는 영화와 오리지널 시리즈를 스트리밍으로 제공하는 엔터테인먼트 플랫폼입니다. 사용자는 iPhone, iPad, Apple TV 등 다양한 기기에서 콘텐츠를 시청할 수 있습니다. 광고 없는 스트리밍과 오프라인 다운로드 기능을 지원합니다.",
+        "features_ko": [
+          "광고 없는 콘텐츠 스트리밍 서비스를 제공합니다.",
+          "콘텐츠를 다운로드하여 오프라인 환경에서 시청할 수 있습니다.",
+          "여러 기기에서 동시에 계정을 사용하여 시청이 가능합니다.",
+          "기존 TV 구독 정보를 연동하여 추가 비용 없이 이용할 수 있습니다."
+        ],
+        "noteworthy_ko": "기존 TV 구독자와 신규 가입자를 모두 수용하는 하이브리드 인증 모델이 특징입니다. 개발 관점에서는 다양한 기기 간의 동기화 및 오프라인 재생을 위한 DRM 처리가 핵심적인 기술적 도전 과제로 추정됩니다.",
+        "development_ko": "콘텐츠 스트리밍을 위한 안정적인 CDN 연동과 사용자 인증 시스템이 핵심입니다. 오프라인 재생을 위한 암호화된 데이터 저장 및 관리 기능이 필요하며, 다양한 기기 환경에서의 UI 일관성 유지가 중요합니다. 결제 및 구독 관리 시스템은 보안이 매우 중요하므로 외부 결제 API를 안정적으로 연동해야 합니다.",
+        "idea_ko": "사용자의 시청 기록을 기반으로 유사한 장르의 영화나 시리즈를 추천해 주는 개인화 큐레이션 기능을 강화하는 것이 적합합니다.",
+        "highlights_ko": [
+          "다양한 기기 간의 끊김 없는 시청 경험을 제공합니다.",
+          "오프라인 다운로드 기능을 통해 네트워크 환경에 구애받지 않는 시청을 지원합니다."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 구독 상태 관리 시스템",
+          "콘텐츠 스트리밍 및 CDN 연동 시스템",
+          "오프라인 데이터 다운로드 및 DRM 관리 시스템",
+          "다중 기기 동기화 시스템",
+          "결제 및 구독 자동 갱신 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "대규모 영상 콘텐츠를 안정적으로 스트리밍하기 위한 서버 인프라와 보안 기술이 필수적입니다. 또한 복잡한 구독 결제 시스템과 DRM 구현은 1인 개발자가 완성하기에 매우 높은 난이도를 가집니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 로그인 및 구독 상태 확인",
+            "영상 재생 플레이어",
+            "콘텐츠 목록 조회"
+          ],
+          "defer": [
+            "오프라인 다운로드 기능",
+            "다중 기기 동시 접속 제어",
+            "결제 자동 갱신 시스템"
+          ],
+          "risks": [
+            "콘텐츠 저작권 및 보안 문제",
+            "서버 트래픽 비용 증가",
+            "다양한 기기 호환성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "시청 기록 기반 큐레이션",
+            "concept": "사용자가 본 콘텐츠의 장르와 배우를 분석하여 취향에 맞는 작품을 추천합니다. 시청 완료율을 기반으로 선호도를 계산합니다.",
+            "first_step": "사용자의 시청 기록을 로컬 데이터베이스에 저장하고 간단한 추천 알고리즘을 구현합니다."
+          },
+          {
+            "title": "커뮤니티 시청 파티",
+            "concept": "친구들과 실시간으로 같은 영상을 보며 채팅할 수 있는 기능을 제공합니다. 동기화된 재생 제어가 핵심입니다.",
+            "first_step": "웹소켓을 이용해 재생 위치와 상태를 실시간으로 동기화하는 프로토타입을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "스트리밍 서비스의 기본 구조와 사용자 인증 흐름을 학습하기에 좋습니다. 다만, 실제 서비스 운영을 위해서는 고도의 보안과 인프라 지식이 필요하므로 학습용으로만 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 스트리밍 프로토콜, 서버 인프라, 보안 기술, 결제 연동 방식에 대한 기술적 세부 사항이 명시되어 있지 않습니다.",
+        "name": "STARZ",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/starz/id550221096",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 74,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:a325131dcb21216d0037": {
+      "app_key": "itch:a325131dcb21216d0037",
+      "name": "Lumi Logic: Light Up Puzzle [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://beonn.itch.io/lumi-logic",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:57:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A cozy Akari puzzle. Place lanterns, light every tile, and dress up a little ghost.",
+      "analysis": {
+        "app_key": "itch:a325131dcb21216d0037",
+        "summary_ko": "Lumi Logic은 아늑한 분위기의 아카리(Akari) 퍼즐 게임입니다. 플레이어는 등불을 배치하여 모든 타일을 밝히고, 귀여운 유령 캐릭터를 꾸밀 수 있습니다. 퍼즐 해결과 캐릭터 커스터마이징이 결합된 힐링 경험을 제공합니다.",
+        "features_ko": [
+          "격자판 위에 등불을 배치하여 모든 타일을 밝히는 퍼즐 규칙을 따릅니다.",
+          "유령 캐릭터를 꾸밀 수 있는 커스터마이징 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "고전적인 논리 퍼즐인 아카리에 캐릭터 꾸미기 요소를 더해 감성적인 경험을 강화했습니다. 퍼즐의 정적인 성격과 캐릭터 수집의 동기부여가 어떻게 조화를 이루는지 확인하는 것이 흥미롭습니다.",
+        "development_ko": "핵심 구현 기술로는 격자 기반의 퍼즐 로직과 등불 배치 알고리즘이 필요합니다. 콘텐츠 제작 부담은 퍼즐 레벨 디자인과 캐릭터 의상 에셋 제작에 집중될 것입니다. 밸런스 측면에서는 퍼즐의 난이도 곡선을 설계하는 것이 중요합니다.",
+        "idea_ko": "퍼즐 해결을 통해 얻은 재화로 유령의 집을 꾸미는 하우징 시스템을 결합하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "아카리 퍼즐의 논리적 재미와 캐릭터 꾸미기라는 감성적 요소의 결합.",
+          "아늑한 분위기를 강조한 비주얼 스타일."
+        ],
+        "systems_ko": [
+          "격자 기반 퍼즐 로직",
+          "등불 배치 및 조명 범위 계산 시스템",
+          "캐릭터 커스터마이징 데이터 관리",
+          "레벨 데이터 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 로직 자체는 명확하지만, 다양한 레벨을 생성하고 캐릭터 꾸미기 시스템과 연동하는 과정에서 데이터 구조 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 아카리 퍼즐 로직",
+            "등불 배치 및 타일 조명 시스템",
+            "레벨 로딩 기능"
+          ],
+          "defer": [
+            "캐릭터 꾸미기 시스템",
+            "다양한 의상 에셋"
+          ],
+          "risks": [
+            "퍼즐 레벨 디자인의 반복성",
+            "조명 계산 알고리즘의 성능 최적화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "유령의 정원 가꾸기",
+            "concept": "퍼즐을 풀 때마다 얻는 빛으로 정원의 식물을 키우는 시스템입니다. 식물이 자라나면 유령이 쉴 수 있는 공간이 확장됩니다.",
+            "first_step": "퍼즐 성공 시 식물 성장 수치가 증가하는 간단한 로직 구현."
+          },
+          {
+            "title": "시간 제한 모드",
+            "concept": "정해진 시간 내에 등불을 배치해야 하는 긴박한 모드입니다. 연속 성공 시 콤보 점수를 획득합니다.",
+            "first_step": "타이머 UI와 게임 오버 로직 추가."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 핵심 로직과 부가적인 꾸미기 요소를 결합하는 구조를 배우기에 좋습니다. 단순한 퍼즐에 자신만의 테마를 입히는 기획력을 기를 수 있습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 퍼즐의 구체적인 규칙 변형이나 캐릭터 꾸미기의 상세 기능은 확인되지 않습니다. 외부 에셋 사용 여부나 퍼즐 생성 알고리즘의 상세 내용은 알 수 없습니다.",
+        "name": "Lumi Logic: Light Up Puzzle [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://beonn.itch.io/lumi-logic",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

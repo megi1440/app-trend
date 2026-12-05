@@ -15226,6 +15226,280 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "google:air.com.darkdome.everlasting.curse": {
+      "app_key": "google:air.com.darkdome.everlasting.curse",
+      "name": "Everlasting Curse",
+      "developer": "Dark Dome",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=air.com.darkdome.everlasting.curse&hl=ko&gl=KR",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:46:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Years ago, the witch of Hidden Town mysteriously disappeared. Adria has followed her trail and finally discovered her new hideout. Enter the witch’s house and break the curse that keeps Delian and Meridia trapped. This may be your last chance to defeat her. Do you dare face her? Explore strange worlds hidden within the house in the swamp, switch between day and night, and solve puzzles to move forward. Every place hides clues, secrets, and new pieces of a story that is far from over. But reaching the witch won’t be easy… and she may already be waiting for your return. Explore new locations, discover parallel worlds, and face completely new mechanisms, puzzles, and minigames. Every place within the house has its own rules, secrets, and dangers. New Mechanics, New Worlds In Everlasting Curse, you’ll discover new ways to solve puzzles and progress through the story. Switch between day and night, interact with strange mechanisms, and venture into parallel worlds where the same place may hide something entirely different. Pay attention to every detail, experiment with the objects you find, and discover how the different locations are connected. Some answers will be right in front of you. Others will require you to see the world from a completely different perspective. A New Visual Evolution for Dark Dome Step into an adventure with a completely renewed and immersive art style, featuring more detailed environments, more polished animations, and a visual atmosphere designed to bring every corner of the witch’s house to life. Original Soundtrack The adventure features a completely original soundtrack, specially created to accompany every location, every discovery, and every moment of tension. The music evolves alongside the story and the places you visit, building a mysterious atmosphere that will follow you throughout your journey. Shadow Challenge Nine shadows are hidden in the most unexpected places. Some will be right in front of you, while others will demand your full attention. Find them all as you explore the house and its strange worlds. If you want to complete the challenge, you’ll need to search every corner. Free the 9 Trapped Souls Throughout the adventure, you’ll also encounter nine souls that have yet to leave this world behind. Each one has its own small story and a special challenge. Find them, complete their minigames, and help them finally find peace. Will you be able to find all 9 shadows and 9 souls before leaving the house? How to Play Explore the environments, interact with objects, find clues, and combine items to solve the different puzzles. Pay attention to everything around you: even the smallest detail may hide the solution you need. Download Everlasting Curse and experience a new adventure filled with mystery, puzzles, and secrets in Hidden Town. Dive back into the universe of Dark Dome escape games and discover a story that continues to expand the mysteries of Hidden Town. Learn more about Dark Dome at darkdome.com Follow us: @dark_dome",
+      "analysis": {
+        "app_key": "google:air.com.darkdome.everlasting.curse",
+        "summary_ko": "Everlasting Curse는 마녀의 집을 탐험하며 저주를 풀고 갇힌 영혼들을 구출하는 탈출 게임입니다. 낮과 밤을 전환하고 평행 세계를 오가며 퍼즐을 해결하는 독특한 메커니즘을 제공합니다. 몰입감 있는 아트 스타일과 오리지널 사운드트랙이 특징입니다.",
+        "features_ko": [
+          "낮과 밤을 전환하여 같은 장소에서 다른 단서를 찾는 퍼즐 메커니즘이 있습니다.",
+          "평행 세계를 탐험하며 숨겨진 비밀과 연결된 장소들을 발견할 수 있습니다.",
+          "9개의 그림자를 찾고 9개의 영혼을 구출하는 도전 과제가 포함되어 있습니다.",
+          "아이템을 조합하고 상호작용하여 퍼즐을 해결하는 어드벤처 방식을 따릅니다."
+        ],
+        "noteworthy_ko": "시간 전환과 평행 세계라는 두 가지 축을 활용한 퍼즐 설계가 매우 흥미롭습니다. 이는 플레이어에게 공간을 다각도로 관찰하게 만드는 훌륭한 장치입니다.",
+        "development_ko": "핵심 기술은 상태 전환에 따른 오브젝트 활성화/비활성화 관리와 아이템 조합 시스템입니다. 아트와 사운드 제작 부담이 크며, 퍼즐의 논리적 흐름을 검증하는 테스트가 매우 중요합니다. 1인 개발 시 퍼즐의 난이도 곡선을 세밀하게 조정해야 합니다.",
+        "idea_ko": "시간 전환을 과거와 미래로 확장하여, 과거의 행동이 미래의 지형을 바꾸는 퍼즐을 추가하는 아이디어가 좋습니다.",
+        "highlights_ko": [
+          "낮과 밤, 평행 세계를 활용한 입체적인 퍼즐 구성이 돋보입니다.",
+          "몰입감을 높이는 아트 스타일과 오리지널 사운드트랙이 특징입니다."
+        ],
+        "systems_ko": [
+          "오브젝트 상호작용 및 인벤토리 시스템",
+          "시간/세계 상태 관리 시스템",
+          "아이템 조합 로직",
+          "퍼즐 트리거 및 이벤트 관리",
+          "사운드 및 배경음악 제어 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 게임은 물리 엔진보다는 논리적인 데이터 구조 설계가 중요합니다. 상태 관리 시스템만 잘 구축하면 1인 개발로도 충분히 완성도 높은 결과물을 낼 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "아이템 획득 및 사용 로직",
+            "낮/밤 전환 시스템",
+            "기본 퍼즐 3종"
+          ],
+          "defer": [
+            "9개의 영혼 구출 퀘스트 전체",
+            "복잡한 평행 세계 연동",
+            "오리지널 사운드트랙 제작"
+          ],
+          "risks": [
+            "퍼즐의 논리적 오류",
+            "플레이어의 길 찾기 어려움",
+            "상태 전환 시 데이터 동기화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기억의 파편 퍼즐",
+            "concept": "특정 아이템을 사용하면 과거의 잔상을 보고 퍼즐의 힌트를 얻는 방식입니다.",
+            "first_step": "특정 위치에서 과거의 오브젝트를 보여주는 레이어 전환 기능을 구현합니다."
+          },
+          {
+            "title": "그림자 조작 퍼즐",
+            "concept": "광원을 움직여 그림자의 모양을 바꾸고, 그 그림자가 실제 지형이 되는 퍼즐입니다.",
+            "first_step": "광원 위치에 따른 그림자 생성 및 충돌 판정을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "논리적인 퍼즐 설계와 상태 관리 시스템을 배우기에 최적의 앱입니다. 플레이어의 경험을 설계하는 기획력을 기르고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문만으로는 퍼즐의 구체적인 난이도나 아이템 조합의 복잡도를 알 수 없습니다. 외부 서비스 연동이나 결제 기능은 명시되지 않았습니다.",
+        "name": "Everlasting Curse",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=air.com.darkdome.everlasting.curse&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 225,
+        "reasons": [
+          "multi_country"
+        ],
+        "best_rank": 10,
+        "countries": [
+          "JP",
+          "KR",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.Konsordo.MissileEvolve": {
+      "app_key": "google:com.Konsordo.MissileEvolve",
+      "name": "Missile Evolve-Evolution game",
+      "developer": "VOODOO",
+      "source": "google",
+      "country": "KR",
+      "category": "game_casual",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.Konsordo.MissileEvolve&hl=ko&gl=KR",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:46:30+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "다양한 시대의 강력한 미사일을 조종하고 비행의 기술을 마스터하세요. 발사는 시작일 뿐입니다. 엔진 출력을 높이고 이륙하여 하늘을 가로지르며 미사일을 조종하세요. 각 미사일은 고유한 물리 법칙을 가지고 있습니다. 속도, 운동량, 연료, 궤적을 관리하여 목표물을 명중시키세요. 비행 및 조종 미사일의 무게와 관성을 느껴보세요. 가속하고, 선회하고, 급강하하고, 다양한 환경을 헤쳐나가세요. 미사일 진화 단순한 초기 설계로 시작하여 더 빠르고 강력하며 다양한 시대의 첨단 미사일로 업그레이드하세요. 방어 회피 적의 대공 방어망이 당신을 기다리고 있습니다. 궤적을 변경하고, 저공비행하고, 위험한 기동을 펼치고, 특수 미사일을 사용하여 수중으로 잠수하여 요격을 피하세요. 목표 파괴 지상 목표물, 함선, 잠수함 등 다양한 목표물을 명중시키세요. 비행과 명중률이 높을수록 더 큰 보상을 얻을 수 있습니다. 업그레이드하고 더 멀리 나아가세요! 임무를 성공적으로 완수하여 상금을 획득하고 엔진, 연료 용량, 기동성, 속도 및 출력을 향상시키세요. 당신의 미사일은 어디까지 진화할 수 있을까요? 발사하고, 조종하고, 진화시키세요.",
+      "analysis": {
+        "app_key": "google:com.Konsordo.MissileEvolve",
+        "summary_ko": "다양한 시대의 미사일을 조종하여 목표물을 파괴하는 물리 기반 비행 게임입니다. 엔진 출력, 연료, 궤적 등을 관리하며 적의 방어망을 회피하는 것이 핵심입니다. 임무를 완수하고 보상을 획득하여 미사일을 더 빠르고 강력하게 진화시킬 수 있습니다.",
+        "features_ko": [
+          "미사일의 물리 법칙을 활용하여 속도, 궤적, 연료를 관리하며 비행합니다.",
+          "초기 설계부터 첨단 미사일까지 업그레이드하며 진화시킬 수 있습니다.",
+          "적의 대공 방어망을 회피하기 위해 저공비행이나 특수 기동을 수행합니다.",
+          "지상 목표물, 함선, 잠수함 등 다양한 타겟을 파괴합니다.",
+          "임무 성공 보상으로 엔진, 연료 용량, 기동성 등을 향상시킵니다.",
+          "다양한 환경에서 미사일을 조종하며 비행 기술을 마스터합니다."
+        ],
+        "noteworthy_ko": "미사일이라는 단일 객체에 물리 법칙을 적용하고 이를 진화시키는 성장 요소가 결합된 점이 흥미롭습니다. 비행 궤적을 직접 조종하는 조작감이 게임의 핵심 재미로 보입니다.",
+        "development_ko": "물리 엔진을 활용한 미사일 비행 제어 로직 구현이 가장 중요합니다. 다양한 환경과 적의 방어망을 구현하기 위한 레벨 디자인과 밸런스 조정이 필요합니다. 미사일 진화에 따른 능력치 변화와 보상 체계를 설계하는 데이터 관리가 핵심입니다.",
+        "idea_ko": "사용자가 직접 미사일의 부품을 조합하여 자신만의 독특한 비행 궤적을 가진 미사일을 설계하는 '커스텀 미사일 제작' 모드가 적합합니다.",
+        "highlights_ko": [
+          "미사일의 물리적 특성을 반영한 정교한 비행 조종 경험을 제공합니다.",
+          "업그레이드를 통해 미사일의 성능을 진화시키는 성장 시스템을 갖췄습니다."
+        ],
+        "systems_ko": [
+          "물리 기반 비행 제어 엔진",
+          "미사일 업그레이드 및 데이터 관리 시스템",
+          "레벨 디자인 및 목표물 배치 시스템",
+          "적 방어망 AI 및 회피 로직",
+          "보상 및 경제 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 조작감 구현이 관건이지만, 게임의 범위가 미사일 조종으로 한정되어 있어 수집형 RPG보다 구현 난이도는 낮습니다. 물리 연산의 최적화가 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 미사일 비행 및 조종 로직",
+            "목표물 타격 판정 시스템",
+            "기본적인 업그레이드 메뉴"
+          ],
+          "defer": [
+            "다양한 환경 및 적 AI 패턴",
+            "복잡한 물리 효과 및 파괴 연출",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "물리 엔진 설정에 따른 조작감의 불편함",
+            "단조로운 게임 플레이로 인한 빠른 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미사일 커스텀 설계실",
+            "concept": "날개 모양, 엔진 종류 등을 조합하여 비행 성능이 달라지는 미사일을 직접 설계하는 모드입니다.",
+            "first_step": "부품 조합에 따라 물리 파라미터가 변경되는 시스템 구현."
+          },
+          {
+            "title": "미사일 레이싱 모드",
+            "concept": "파괴가 아닌 정해진 코스를 가장 빠르게 통과하는 레이싱 형태의 비행 모드입니다.",
+            "first_step": "체크포인트 통과 로직과 시간 기록 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 개발 기초를 배우기에 매우 좋습니다. 조작감과 성장 요소의 밸런스를 맞추는 경험을 쌓기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 물리 엔진의 종류나 업그레이드 수치 체계가 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능은 확인되지 않았습니다.",
+        "name": "Missile Evolve-Evolution game",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.Konsordo.MissileEvolve&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 201,
+        "reasons": [
+          "multi_country"
+        ],
+        "best_rank": 18,
+        "countries": [
+          "JP",
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.virtupn.kai": {
+      "app_key": "google:com.virtupn.kai",
+      "name": "Kai VPN",
+      "developer": "Zen-one",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.virtupn.kai&hl=en&gl=US",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:49:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Kai VPN makes it easy to start and manage your VPN connection. With simple controls and automatic server selection, you can get started without choosing a server yourself. Stay informed throughout your session with clear connection status, server details, and a connection timer. • One-tap connection Start your connection with a tap and disconnect just as easily when you're finished. • Automatic server selection Let Kai VPN find a server for you, without scrolling through server lists. • Clear connection status Follow the app as it finds a server and connects. Visual indicators help you see whether you're disconnected, connecting, or connected. • Session details at a glance Check your current server and see how long your connection has been active. • Spin for more time Need a longer session? Use the built-in wheel to get extra connection time. Kai VPN keeps the experience straightforward, with a clean interface and the connection information you need in one place. Connect to Freedom.",
+      "analysis": {
+        "app_key": "google:com.virtupn.kai",
+        "summary_ko": "Kai VPN은 사용자가 복잡한 설정 없이 원탭으로 VPN 연결을 관리할 수 있게 돕는 도구입니다. 자동 서버 선택 기능을 통해 사용자가 직접 서버를 고를 필요가 없으며, 연결 상태와 시간을 직관적으로 확인할 수 있습니다. 추가 연결 시간을 얻기 위한 보상형 휠 기능을 포함하고 있습니다.",
+        "features_ko": [
+          "한 번의 탭으로 VPN 연결 및 해제가 가능한 원탭 인터페이스를 제공합니다.",
+          "사용자가 서버를 직접 선택하지 않아도 최적의 서버를 자동으로 연결합니다.",
+          "연결 상태와 현재 서버 정보를 시각적으로 표시하여 상태를 쉽게 파악할 수 있습니다.",
+          "연결 시간을 연장할 수 있는 보상형 휠 기능을 내장하고 있습니다."
+        ],
+        "noteworthy_ko": "VPN 연결이라는 기술적 과정을 사용자 친화적인 UI로 단순화한 점이 특징입니다. 특히 보상형 휠을 통해 연결 시간을 연장하는 방식은 유틸리티 앱에 게이미피케이션 요소를 도입한 흥미로운 사례입니다.",
+        "development_ko": "핵심 기술은 VPN 프로토콜(OpenVPN, WireGuard 등)을 제어하는 네트워크 라이브러리 연동입니다. UI는 연결 상태 변화에 따른 실시간 피드백을 구현하는 것이 중요합니다. 보안 관련 기능이므로 네트워크 트래픽 처리의 안정성과 개인정보 보호 정책 준수가 필수적입니다.",
+        "idea_ko": "사용자의 위치나 네트워크 속도에 따라 자동으로 서버를 변경하는 스마트 최적화 기능을 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "복잡한 설정 없이 자동 서버 선택을 지원하는 사용자 편의성.",
+          "보상형 휠을 통한 연결 시간 연장이라는 독특한 인터페이스."
+        ],
+        "systems_ko": [
+          "VPN 프로토콜 연결 관리자",
+          "네트워크 상태 모니터링 시스템",
+          "사용자 인터페이스(UI) 상태 관리",
+          "보상형 휠 로직 및 타이머 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "VPN 연결은 네트워크 보안과 관련된 복잡한 프로토콜 처리가 필요하며, 플랫폼별 보안 정책을 준수해야 하므로 개인 개발자에게는 기술적 난도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 VPN 연결/해제 기능",
+            "연결 상태 표시 UI",
+            "서버 리스트 자동 선택 로직"
+          ],
+          "defer": [
+            "보상형 휠 기능",
+            "상세 서버 설정 옵션"
+          ],
+          "risks": [
+            "네트워크 보안 취약점 발생 가능성",
+            "플랫폼 정책 위반으로 인한 스토어 심사 거절"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스마트 네트워크 스위처",
+            "concept": "네트워크 속도가 저하될 때 자동으로 가장 빠른 서버로 전환하여 끊김 없는 연결을 유지합니다.",
+            "first_step": "네트워크 속도 측정 API를 활용하여 특정 임계값 이하일 때 재연결을 시도하는 로직 구현."
+          },
+          {
+            "title": "앱별 VPN 설정",
+            "concept": "특정 앱을 사용할 때만 VPN이 활성화되도록 설정하여 데이터 사용량을 최적화합니다.",
+            "first_step": "안드로이드의 앱 실행 감지 기능을 사용하여 VPN 연결 상태를 제어하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "네트워크 프로토콜과 보안 관련 앱 개발에 관심이 있다면 좋은 학습 사례입니다. 다만, 보안 앱은 신뢰도가 중요하므로 충분한 기술적 검증이 선행되어야 합니다.",
+        "source_limitations_ko": "소개문에는 실제 사용되는 VPN 프로토콜의 종류, 보안 암호화 방식, 서버 인프라 구성에 대한 정보가 없습니다. 앱의 실제 보안 수준을 검증할 수 없습니다.",
+        "name": "Kai VPN",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.virtupn.kai&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

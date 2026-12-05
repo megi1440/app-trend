@@ -15539,6 +15539,447 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-03"
+    },
+    "itch:9f6b05a5df927fc28a87": {
+      "app_key": "itch:9f6b05a5df927fc28a87",
+      "name": "ROTOЯ [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://rotorpuzzle.itch.io/rotor",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:44:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Flip your block, fit your shape, beat the clock. A fast puzzle game.",
+      "analysis": {
+        "app_key": "itch:9f6b05a5df927fc28a87",
+        "summary_ko": "블록을 뒤집고 모양을 맞추며 제한 시간 내에 해결하는 빠른 속도의 퍼즐 게임입니다. 사용자는 주어진 시간 안에 블록을 조작하여 목표를 달성해야 합니다.",
+        "features_ko": [
+          "블록을 뒤집어 특정 모양에 맞추는 퍼즐 메커니즘을 제공합니다.",
+          "제한 시간 내에 퍼즐을 완료해야 하는 긴박한 게임 플레이를 지원합니다."
+        ],
+        "noteworthy_ko": "매우 단순한 핵심 메커니즘을 기반으로 하여 빠른 템포의 게임 플레이를 구현한 점이 흥미롭습니다. 퍼즐의 복잡도보다는 반응 속도와 정확한 조작에 집중한 설계로 보입니다.",
+        "development_ko": "핵심 구현 기술로는 블록의 회전 및 충돌 판정 로직이 필요합니다. 콘텐츠 제작 부담은 낮으나, 제한 시간과 난이도 곡선을 조절하는 밸런스 테스트가 중요합니다.",
+        "idea_ko": "블록을 뒤집을 때마다 주변 지형이 변하는 퍼즐 요소를 추가하여 전략성을 높이는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "빠른 속도감을 강조한 퍼즐 게임 구성.",
+          "직관적인 조작과 명확한 목표 제시."
+        ],
+        "systems_ko": [
+          "입력 판정 시스템",
+          "게임 상태 관리",
+          "타이머 및 점수 시스템",
+          "UI 및 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하여 1인 개발로도 충분히 구현 가능합니다. 복잡한 그래픽이나 서사 없이 퍼즐 로직에만 집중할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 회전 및 배치 로직",
+            "제한 시간 타이머",
+            "승패 판정 시스템"
+          ],
+          "defer": [
+            "다양한 스테이지 테마",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "단조로운 게임 플레이로 인한 짧은 리플레이 가치"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "지형 변환 퍼즐",
+            "concept": "블록을 뒤집을 때마다 바닥의 타일 색상이 바뀌어 이동 경로가 제한되는 퍼즐입니다. 공간 지각력과 전략적 순서가 중요합니다.",
+            "first_step": "타일의 상태를 변경하는 간단한 그리드 시스템을 구현합니다."
+          },
+          {
+            "title": "중력 반전 퍼즐",
+            "concept": "블록을 뒤집으면 중력 방향이 바뀌어 블록이 떨어지는 위치가 달라집니다. 중력을 활용해 목표 지점에 도달하는 것이 목표입니다.",
+            "first_step": "물리 엔진을 활용한 블록 낙하 테스트를 수행합니다."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘을 완성도 있게 다듬는 과정을 배우기에 좋습니다. 퍼즐 게임의 핵심 재미를 구현하는 연습용으로 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식, 스테이지 구성, 그래픽 스타일 등을 확인할 수 없습니다. 실제 게임의 깊이와 콘텐츠 양은 검증이 필요합니다.",
+        "name": "ROTOЯ [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://rotorpuzzle.itch.io/rotor",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6761653552": {
+      "app_key": "apple:6761653552",
+      "name": "Renoise: AI 영상 디렉터",
+      "developer": "Arco AI",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/kr/app/renoise-ai-%EC%98%81%EC%83%81-%EB%94%94%EB%A0%89%ED%84%B0/id6761653552?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:52:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Renoise는 나만의 AI 영상 디렉터입니다. 아이디어만 말하면 Renoise Agent가 감독처럼 제작 전체를 맡아요. 캐릭터를 설정하고, 스토리를 스토리보드로 나누고, 컷마다 가장 잘 맞는 AI 모델로 영상을 만든 뒤, 자막·전환 효과·배경음악까지 넣은 완성 영상으로 편집합니다. 단순한 AI 영상 생성 앱이 아니라, 아이디어부터 완성본까지 하나의 앱에서 끝낼 수 있어요. 영상 제작 전체를 맡는 Agent • 텍스트나 음성으로 만들고 싶은 것을 말하세요. Agent가 필요한 내용을 되묻고 프롬프트도 대신 써 줍니다 • 먼저 캐릭터와 장면을 정하고, 컷을 구성한 뒤 컷마다 가장 적합한 모델을 고릅니다 • Agent와의 대화와 기획 상담은 무료예요. 크레딧은 생성할 때만 쓰이고, 필요한 크레딧을 먼저 보여 줍니다. 확인하기 전까지는 차감되지 않고, 실패한 작업의 크레딧은 돌려드립니다 • 컷이 모두 준비되면 자막·전환 효과·배경음악을 넣은 완성 영상으로 편집합니다 • Notion, Figma, GitHub, Canva를 연결해 대본과 디자인을 바로 소재로 쓸 수 있어요 캐릭터도 제품도 그대로 캐릭터 사진이나 제품 이미지를 참고 자료로 추가하면, 컷과 장면이 바뀌어도 얼굴·의상·제품이 그대로 유지됩니다. 숏드라마 연속 에피소드나 시리즈 제품 광고도 안심하고 만들 수 있어요. 최고의 AI 모델을 한곳에서 • AI 영상: Seedance 2.5, MAGI-2, Kling 4.0 Omni, Wan 3.0, Gemini Omni Flash, Grok Imagine Video, MiniMax H3, Vidu Q4, FLUX 3 Video, OmniHuman 2.0 • AI 이미지: GPT Image 2.6, Nano Banana Pro, Nano Banana 2.1, Midjourney V8.2, Seedream 5.5, Qwen-Image 3.0, Grok Imagine Image • 음성·음악: Suno V6, ElevenLabs, Seed Audio, Lyria 3 Pro 텍스트로 동영상 만들기, 이미지로 동영상 만들기, AI 이미지 생성, AI 아바타 영상까지 하나의 앱에서. 인기 템플릿을 원탭으로 Explore에서 요즘 인기 있는 이미지·영상 효과를 둘러보세요. 마음에 드는 것을 고르고 내 사진을 넣으면 나만의 버전이 완성됩니다. 이런 영상을 만들 수 있어요 • AI 숏드라마, 스토리가 있는 단편 영상 • 애니메이션, 애니풍 영상 • 뮤직비디오 • 제품 광고, UGC 스타일 영상, 커머스 영상 • 설명 영상, 교육·지식 콘텐츠 • AI 아바타 토킹 영상, 직접 찍은 토킹 영상 편집 • 틱톡, 인스타그램 릴스, 유튜브 쇼츠 콘텐츠 • AI 프로필 사진, 포스터, 크리에이티브 이미지 언제든 다운로드하고 공유하기 모든 작품은 라이브러리에 저장되고, 원탭으로 다운로드하거나 공유할 수 있어요. 크레딧과 구독 생성에는 크레딧이 사용됩니다. 앱에서 Starter, Standard, Advanced 플랜을 구독하거나 크레딧 팩을 언제든 구매할 수 있어요. Advanced 플랜과 Standard 연간 플랜에는 매달 Unlimited Gens 기간이 있어, 지정 모델은 크레딧 없이 생성할 수 있습니다. 구독은 해지할 때까지 자동으로 갱신되며, Apple 계정 설정에서 언제든 관리하거나 해지할 수 있어요. 웹사이트: https://renoise.ai/ 문의 및 의견: support@renoise.ai 이용약관: https://renoise.ai/terms 개인정보처리방침: https://renoise.ai/privacy 언급된 서드파티 모델명은 각 소유자의 상표입니다.",
+      "analysis": {
+        "app_key": "apple:6761653552",
+        "summary_ko": "사용자의 아이디어를 바탕으로 AI가 영상 제작의 전 과정을 수행하는 영상 디렉터 앱입니다. 캐릭터 설정부터 스토리보드 구성, 영상 생성, 편집까지 하나의 앱에서 해결할 수 있습니다. 다양한 AI 모델을 선택하여 고품질의 영상 콘텐츠를 제작할 수 있습니다.",
+        "features_ko": [
+          "텍스트나 음성 명령을 통해 AI 에이전트가 영상 기획 및 프롬프트 작성을 지원합니다.",
+          "캐릭터와 제품 이미지를 고정하여 일관성 있는 영상 시리즈 제작이 가능합니다.",
+          "영상 생성, 이미지 생성, 음성 및 배경음악 제작을 위한 다양한 AI 모델을 통합 제공합니다.",
+          "Notion, Figma 등 외부 툴과 연동하여 대본과 디자인 소스를 불러올 수 있습니다.",
+          "자막, 전환 효과, 배경음악을 포함한 완성된 영상 편집 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "단순 생성형 AI 도구를 넘어 '디렉터'라는 역할을 부여하여 기획부터 편집까지의 워크플로우를 자동화한 점이 매우 흥미롭습니다. 여러 모델을 통합하여 사용자가 최적의 결과를 선택하게 한 점은 플랫폼으로서의 확장성을 보여줍니다.",
+        "development_ko": "다양한 외부 AI API와의 연동 및 크레딧 관리 시스템 구현이 핵심입니다. 영상 편집을 위한 타임라인 로직과 렌더링 엔진의 성능 최적화가 필요합니다. 사용자 데이터와 외부 툴 간의 API 연동 안정성 확보가 중요합니다.",
+        "idea_ko": "영상 제작 과정에서 사용자가 선택한 모델의 결과물을 비교하고 투표하는 'AI 모델 벤치마크 커뮤니티' 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "기획부터 편집까지 영상 제작 전 과정을 아우르는 통합 워크플로우.",
+          "다양한 최신 AI 모델을 한곳에서 활용할 수 있는 접근성."
+        ],
+        "systems_ko": [
+          "AI 모델 API 연동 및 관리",
+          "영상 편집 타임라인 엔진",
+          "크레딧 결제 및 구독 관리",
+          "외부 서비스 API 연동(Notion 등)",
+          "사용자 라이브러리 및 클라우드 스토리지"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 AI 모델 API를 연동하고 영상 편집 엔진을 구현하는 것은 1인 개발자에게 매우 높은 기술적 난이도를 요구합니다. 서버 비용과 API 호출 비용 관리도 큰 부담입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "텍스트 기반 프롬프트 입력",
+            "단일 AI 모델 영상 생성",
+            "결과물 다운로드"
+          ],
+          "defer": [
+            "외부 툴 연동",
+            "고급 영상 편집 기능"
+          ],
+          "risks": [
+            "API 비용 관리 실패",
+            "영상 생성 품질의 일관성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스토리보드 자동 생성기",
+            "concept": "텍스트 대본을 입력하면 장면별로 어울리는 이미지와 컷 구성을 자동으로 제안합니다.",
+            "first_step": "텍스트를 분석하여 장면을 나누고 이미지 프롬프트를 생성하는 로직을 만듭니다."
+          },
+          {
+            "title": "AI 캐릭터 일관성 도구",
+            "concept": "캐릭터의 특징을 저장하고 어떤 프롬프트에서도 동일한 외형이 유지되도록 가이드라인을 제공합니다.",
+            "first_step": "캐릭터 특징을 저장하는 데이터 구조와 이를 프롬프트에 자동으로 삽입하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "생성형 AI API를 활용한 서비스 기획과 워크플로우 자동화에 관심 있는 개발자에게 추천합니다. 기술적 난이도가 높으므로 작은 단위의 기능부터 구현하는 것이 좋습니다.",
+        "source_limitations_ko": "각 AI 모델의 구체적인 API 연동 방식, 영상 렌더링 엔진의 상세 구현, 서버 비용 구조는 확인되지 않습니다.",
+        "name": "Renoise: AI 영상 디렉터",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/renoise-ai-%EC%98%81%EC%83%81-%EB%94%94%EB%A0%89%ED%84%B0/id6761653552?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:05c1d7ea44acc838d6f5": {
+      "app_key": "itch:05c1d7ea44acc838d6f5",
+      "name": "Farmtown Skies [Free] [Adventure] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://mirko-parola.itch.io/farmtown-skies",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Grow a farm above the clouds, restore old sky routes, and sail into a procedural archipelago.",
+      "analysis": {
+        "app_key": "itch:05c1d7ea44acc838d6f5",
+        "summary_ko": "Farmtown Skies는 구름 위에서 농장을 운영하고 하늘길을 복구하며 군도들을 탐험하는 어드벤처 게임입니다. 절차적으로 생성되는 하늘 섬들을 항해하며 자원을 수집하고 농장을 확장할 수 있습니다. 평화롭고 탐험 중심적인 게임 플레이를 제공합니다.",
+        "features_ko": [
+          "구름 위에서 농작물을 재배하고 농장을 관리할 수 있습니다.",
+          "하늘길을 복구하여 새로운 지역으로 이동할 수 있습니다.",
+          "절차적으로 생성되는 군도를 탐험하며 자원을 발견할 수 있습니다.",
+          "하늘을 나는 배를 타고 섬 사이를 항해할 수 있습니다."
+        ],
+        "noteworthy_ko": "절차적 생성(Procedural Generation)을 통해 매번 새로운 탐험 경험을 제공하는 점이 흥미롭습니다. 농장 경영과 탐험이라는 두 가지 장르를 결합하여 게임의 깊이를 더했습니다.",
+        "development_ko": "절차적 지형 생성 알고리즘 구현이 가장 큰 기술적 과제입니다. 농장 경영을 위한 자원 관리 시스템과 항해를 위한 물리 엔진 설정이 필요합니다. 콘텐츠의 다양성을 확보하기 위한 에셋 제작 부담이 큽니다.",
+        "idea_ko": "개인 개발자에게는 전체 오픈월드 대신, 단일 섬에서의 농장 경영과 제한된 항해 구역을 구현하는 것이 적합합니다.",
+        "highlights_ko": [
+          "구름 위라는 독특한 배경 설정이 시각적인 매력을 제공합니다.",
+          "절차적 생성을 통해 매번 다른 지형을 탐험하는 재미를 느낄 수 있습니다."
+        ],
+        "systems_ko": [
+          "절차적 지형 생성 시스템",
+          "농작물 재배 및 성장 로직",
+          "자원 수집 및 인벤토리 관리 시스템",
+          "항해 물리 엔진 및 이동 시스템",
+          "퀘스트 및 진행 상황 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "절차적 생성은 난이도가 있지만, 기본적인 농장 경영과 이동 시스템은 1인 개발자가 구현하기에 적절한 수준입니다. 오픈월드 규모를 조절하면 충분히 완성할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 농장 타일 배치 및 작물 재배",
+            "플레이어 이동 및 상호작용",
+            "간단한 자원 수집 시스템"
+          ],
+          "defer": [
+            "복잡한 절차적 지형 생성",
+            "하늘을 나는 배의 물리 엔진",
+            "방대한 퀘스트 라인"
+          ],
+          "risks": [
+            "지형 생성 알고리즘의 복잡성",
+            "게임 밸런스 조정의 어려움",
+            "에셋 제작 시간 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "구름 위 작은 정원",
+            "concept": "하나의 작은 섬에서 농작물을 키우고 수확하는 힐링 게임입니다. 항해 대신 섬을 꾸미는 데 집중합니다.",
+            "first_step": "농작물 배치 및 성장 타이머 구현."
+          },
+          {
+            "title": "하늘 배 배달부",
+            "concept": "섬과 섬 사이를 이동하며 물건을 배달하는 게임입니다. 항해와 간단한 퍼즐 요소에 집중합니다.",
+            "first_step": "배의 이동 및 물건 싣기/내리기 로직 구현."
+          }
+        ],
+        "recommendation_ko": "절차적 생성과 경영 게임의 결합을 배우기에 좋은 프로젝트입니다. 작은 규모로 시작하여 점진적으로 기능을 확장하는 방식을 추천합니다.",
+        "source_limitations_ko": "소개문에는 절차적 생성의 구체적인 알고리즘이나 게임의 물리 엔진 정보가 없습니다. 실제 구현 시에는 지형 생성의 무작위성과 게임 플레이의 일관성을 맞추는 검증이 필요합니다.",
+        "name": "Farmtown Skies [Free] [Adventure] [Windows] [macOS] [Linux]",
+        "source": "itch",
+        "detail_url": "https://mirko-parola.itch.io/farmtown-skies",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:a53c1a4c71da7177950d": {
+      "app_key": "itch:a53c1a4c71da7177950d",
+      "name": "Solitaire [Free] [Card Game]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://microsas.itch.io/klondike-solitaire-winnable",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:56:19+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Classic Klondike solitaire with draw 1 or 3, hints, undo and deals that can always be won.",
+      "analysis": {
+        "app_key": "itch:a53c1a4c71da7177950d",
+        "summary_ko": "클래식 Klondike 솔리테어 게임입니다. 1장 또는 3장 뽑기 모드를 지원하며 힌트와 되돌리기 기능을 포함합니다. 항상 승리 가능한 덱을 제공하는 것이 특징입니다.",
+        "features_ko": [
+          "전통적인 Klondike 규칙을 충실히 구현했습니다.",
+          "사용자 편의를 위한 힌트 및 되돌리기 기능을 제공합니다.",
+          "항상 승리할 수 있는 덱 생성 알고리즘을 사용합니다."
+        ],
+        "noteworthy_ko": "솔리테어는 규칙이 명확하여 로직 구현 연습에 적합합니다. 특히 '항상 승리 가능한 덱'을 생성하는 알고리즘은 수학적 설계 능력을 요구하는 흥미로운 과제입니다.",
+        "development_ko": "카드 덱 셔플링과 승리 가능 여부 판별 알고리즘이 핵심입니다. UI는 단순하지만 카드 이동 애니메이션의 부드러움이 사용자 경험을 결정합니다. 테스트 시 모든 경우의 수를 검증해야 합니다.",
+        "idea_ko": "승리 가능한 덱 생성 알고리즘을 활용한 퍼즐 모드 추가가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "클래식한 게임 플레이 경험을 제공합니다.",
+          "승리 가능한 덱 보장으로 사용자 스트레스를 줄였습니다."
+        ],
+        "systems_ko": [
+          "카드 덱 생성 및 셔플 알고리즘",
+          "게임 상태 관리(Undo/Redo)",
+          "카드 드래그 앤 드롭 UI",
+          "승리 판정 로직"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "규칙이 정형화되어 있어 구현 난이도가 낮습니다. 다만 승리 가능 덱 생성 알고리즘은 별도의 학습이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카드 배치 및 이동 로직",
+            "기본 규칙 검증",
+            "승리/패배 판정"
+          ],
+          "defer": [
+            "힌트 기능",
+            "다양한 카드 테마"
+          ],
+          "risks": [
+            "카드 이동 시의 버그",
+            "승리 불가능한 덱 생성 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "타임 어택 솔리테어",
+            "concept": "제한 시간 내에 솔리테어를 완료해야 하는 모드입니다. 콤보를 쌓으면 시간을 추가로 획득합니다.",
+            "first_step": "타이머 UI와 게임 종료 로직 연동."
+          },
+          {
+            "title": "카드 수집형 솔리테어",
+            "concept": "게임 승리 시 획득한 포인트로 새로운 카드 뒷면 디자인을 구매합니다. 수집 요소를 통해 반복 플레이를 유도합니다.",
+            "first_step": "포인트 저장 및 스킨 변경 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "게임 로직 구현과 알고리즘 설계의 기초를 다지기에 매우 좋습니다. 단순한 프로젝트부터 시작하려는 초보 개발자에게 추천합니다.",
+        "source_limitations_ko": "승리 가능한 덱을 만드는 구체적인 알고리즘 방식은 알 수 없습니다. 결제나 광고 등 수익화 관련 기능은 명시되지 않았습니다.",
+        "name": "Solitaire [Free] [Card Game]",
+        "source": "itch",
+        "detail_url": "https://microsas.itch.io/klondike-solitaire-winnable",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:d6625587a14be24aa834": {
+      "app_key": "itch:d6625587a14be24aa834",
+      "name": "Whodunit [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://microsas.itch.io/whodunit-logic-mystery",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:56:19+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A logic mystery: use the clues to place every suspect in the house and find who was alone with the victim.",
+      "analysis": {
+        "app_key": "itch:d6625587a14be24aa834",
+        "summary_ko": "논리 추리 퍼즐 게임입니다. 제공된 단서를 사용하여 용의자들의 위치를 파악하고 범인을 찾아야 합니다. 논리적 사고를 요구하는 미스터리 장르입니다.",
+        "features_ko": [
+          "단서를 조합하여 용의자의 위치를 추리하는 논리 퍼즐을 제공합니다.",
+          "범인을 특정하기 위한 단계별 추리 과정을 포함합니다.",
+          "제한된 정보 내에서 정답을 찾아내는 추리 게임입니다."
+        ],
+        "noteworthy_ko": "논리 퍼즐은 데이터 구조와 조건문 설계 능력을 기르기에 최적입니다. 추리 과정의 시각화가 사용자 경험의 핵심이 될 것으로 보입니다.",
+        "development_ko": "퍼즐의 논리적 무결성을 검증하는 것이 가장 중요합니다. 단서와 정답 간의 관계를 데이터베이스화해야 합니다. UI는 텍스트와 선택지를 명확하게 보여주는 것이 핵심입니다.",
+        "idea_ko": "단서가 부족할 때 특정 아이템을 사용하여 힌트를 얻는 시스템 추가가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "논리적 추리에 집중한 퍼즐 게임입니다.",
+          "미스터리한 분위기의 추리 과정을 제공합니다."
+        ],
+        "systems_ko": [
+          "논리 퍼즐 엔진",
+          "단서 데이터 관리 시스템",
+          "선택지 및 대화 UI",
+          "추리 결과 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐의 논리적 설계가 어렵습니다. 1인 개발 시 시나리오와 퍼즐의 개연성을 맞추는 작업이 큰 비중을 차지합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "단서 표시 UI",
+            "용의자 배치 로직",
+            "정답 확인 시스템"
+          ],
+          "defer": [
+            "복잡한 스토리 연출",
+            "다양한 미니게임"
+          ],
+          "risks": [
+            "퍼즐의 논리적 오류",
+            "반복적인 플레이의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "단서 조합 퍼즐",
+            "concept": "두 가지 단서를 조합하여 새로운 사실을 발견합니다. 조합에 따라 추리 방향이 달라집니다.",
+            "first_step": "단서 아이템 조합 로직 구현."
+          },
+          {
+            "title": "시간 제한 추리",
+            "concept": "범인이 도망치기 전까지 모든 단서를 찾아야 합니다. 긴박한 분위기를 조성합니다.",
+            "first_step": "타이머와 추리 단계 연동."
+          }
+        ],
+        "recommendation_ko": "논리적인 게임 구조를 설계하고 싶은 개발자에게 추천합니다. 텍스트 기반의 게임을 효율적으로 만드는 법을 배울 수 있습니다.",
+        "source_limitations_ko": "퍼즐의 난이도나 시나리오의 분량은 확인되지 않습니다. 외부 연동이나 보안 기능은 없습니다.",
+        "name": "Whodunit [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://microsas.itch.io/whodunit-logic-mystery",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

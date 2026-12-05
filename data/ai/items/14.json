@@ -16611,6 +16611,455 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "google:com.wargame.lastking.gp": {
+      "app_key": "google:com.wargame.lastking.gp",
+      "name": "Last Throne",
+      "developer": "Tuyoo Games (HK) Limited",
+      "source": "google",
+      "country": "US",
+      "category": "game_strategy",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wargame.lastking.gp&hl=en&gl=US",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:49:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The kingdom has fallen. Rebels have risen against the crown. Rally your troops, build a mighty army, and take back the realm! In Last Throne, every choice can turn the tide of battle. Lead your soldiers forward, rally reinforcements, and strengthen your forces to break the rebel lines. Rebuild a fallen medieval realm and rise from a lone lord to the king who unites the land. Your crown awaits—but only the strongest can claim it. ▼ Strengthen Your Troops, Break the Rebel Lines Choose your path, reinforce your ranks, and grow your army as you advance. Avoid deadly traps, gain the upper hand, and lead an unstoppable charge against wave after wave of rebel soldiers. One decision can turn certain defeat into a glorious victory! ▼ Build Your Medieval Kingdom Rebuild a realm shattered by war. Gather resources, construct powerful buildings, research new technologies, and train battle-ready troops. Transform a humble settlement into an unbreakable medieval stronghold. ▼ Recruit Heroes and Command Your Army Fearless knights, deadly archers, and legendary commanders are ready to answer your call. Recruit powerful heroes, develop their unique abilities, and create strategic formations to defeat every enemy. ▼ Reclaim Your Realm Beyond your castle walls, the land has fallen into chaos. Rebel camps dot the countryside, warbands raid helpless villages, and forgotten treasures wait to be found. Defeat the rebel warlords, free your people, and restore order to the kingdom. ▼ Forge Alliances and Conquer Together Join forces with lords from around the world. Support your allies, coordinate attacks, defend your lands, and fight in massive wars against rival kingdoms. Only those who stand together can rule the realm. ▼ Claim the Last Throne Expand your territory, develop your kingdom, and command an ever-growing army. Defeat the darkness, conquer your rivals, and prove that you are worthy of the throne. Rally your forces. Conquer your enemies. Rule the realm. Download Last Throne now and begin your rise to power!",
+      "analysis": {
+        "app_key": "google:com.wargame.lastking.gp",
+        "summary_ko": "Last Throne은 멸망한 왕국을 재건하고 반란군을 진압하여 왕좌를 되찾는 전략 게임입니다. 자원 수집, 건물 건설, 병력 훈련을 통해 영지를 발전시키고 영웅을 모집하여 전략적인 전투를 수행합니다. 전 세계 플레이어와 연맹을 맺고 대규모 전쟁에 참여할 수 있습니다.",
+        "features_ko": [
+          "자원을 수집하고 건물을 건설하여 영지를 확장하는 시뮬레이션 요소를 포함합니다.",
+          "다양한 병종과 영웅을 모집하여 전략적인 부대를 편성할 수 있습니다.",
+          "반란군을 진압하고 맵 곳곳의 보물을 찾는 탐험 요소가 있습니다.",
+          "전 세계 플레이어와 연맹을 맺고 협동 공격 및 방어 전쟁을 수행합니다."
+        ],
+        "noteworthy_ko": "영지 경영과 전략 전투를 결합한 전형적인 4X 전략 게임의 구조를 따르고 있습니다. 개인 개발 관점에서는 방대한 콘텐츠 양으로 인해 구현 난도가 매우 높으며, 시스템 간의 유기적인 연결이 핵심입니다.",
+        "development_ko": "핵심 기술은 서버-클라이언트 간의 실시간 데이터 동기화와 대규모 유닛의 경로 탐색입니다. 콘텐츠 제작 부담이 매우 크며, 영웅과 유닛 간의 밸런스 조정이 게임의 성패를 좌우합니다. 테스트 단계에서 다수의 유닛이 충돌하는 상황의 성능 최적화가 필수적입니다.",
+        "idea_ko": "영지 경영의 복잡도를 줄이고, 특정 영웅의 시점에서 진행하는 로그라이크 전략 전투 모드를 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "영지 건설과 전략 전투가 결합된 복합적인 게임 플레이.",
+          "연맹 시스템을 통한 플레이어 간의 협동 및 경쟁 요소."
+        ],
+        "systems_ko": [
+          "영지 건설 및 자원 생산 시스템",
+          "유닛 훈련 및 영웅 육성 시스템",
+          "월드 맵 탐색 및 전투 엔진",
+          "연맹 및 채팅 시스템",
+          "데이터 동기화 및 서버 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "건설, 전투, 멀티플레이어 연맹 등 구현해야 할 시스템의 범위가 매우 넓고, 서버 기반의 데이터 관리가 필수적이어서 1인 개발로는 매우 도전적인 프로젝트입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 건물 건설 및 자원 수집",
+            "간단한 유닛 전투 시스템",
+            "영웅 모집 기능"
+          ],
+          "defer": [
+            "연맹 및 실시간 멀티플레이어 전쟁",
+            "복잡한 월드 맵 탐색",
+            "고도화된 영웅 스킬 시스템"
+          ],
+          "risks": [
+            "콘텐츠 양 조절 실패로 인한 개발 지연",
+            "서버 비용 및 관리 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영웅 중심의 전략 디펜스",
+            "concept": "영지를 경영하는 대신, 영웅을 중심으로 몰려오는 적을 막아내는 디펜스 게임으로 장르를 축소합니다.",
+            "first_step": "영웅의 이동과 스킬 사용, 적 유닛의 웨이브 스폰 로직 구현."
+          },
+          {
+            "title": "자원 관리 퍼즐",
+            "concept": "전투 요소를 배제하고, 제한된 자원으로 영지를 최적화하여 배치하는 퍼즐 게임으로 재해석합니다.",
+            "first_step": "건물 배치에 따른 자원 생산량 변화를 계산하는 그리드 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "전략 게임의 복잡한 시스템 구조를 이해하고 싶다면 추천합니다. 다만, 1인 개발 시에는 범위를 대폭 축소하여 핵심 재미 요소에 집중하는 전략이 필요합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 전투 메커니즘, 자원 생산 공식, 멀티플레이어 서버 아키텍처에 대한 정보가 없습니다. 실제 게임의 밸런스나 기술적 구현 방식을 검증할 수 없습니다.",
+        "name": "Last Throne",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.wargame.lastking.gp&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:1244444150": {
+      "app_key": "apple:1244444150",
+      "name": "Indic Keyboard",
+      "developer": "Reeba Sebastian",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/jp/app/indic-keyboard/id1244444150?uo=2",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:54:44+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Type how it sounds. Get your language. Example: Write \"namaste\" in English letters — get नमस्ते. Also, Voice support within the keyboard. 21 Indian languages. Works offline in every app. Indic Keyboard makes typing in Indian languages as easy as texting in Manglish, Hinglish, or Tanglish. Simply type phonetically using standard English letters & Voice input, and watch your words instantly convert into authentic native scripts. No complex layouts to memorize—just type how it sounds. SUPPORTED TRANSLITERATION MODES (21 LANGUAGES) Hindi (Hinglish): Type \"Namaste\" -> नमस्ते Malayalam (Manglish): Type \"Namaskaram\" -> നമസ്കാരം Tamil (Tanglish): Type \"Vanakkam\" -> வணக்கம் Telugu (Tenglish): Type \"Namaskaram\" -> నమస్కారం Kannada (Kanglish): Type \"Namaskara\" -> ನಮಸ್ಕಾರ Bengali (Bonglish / Banglish): Type \"Nomoshkar\" -> নমস্কার Marathi (Maranglish): Type \"Namaskar\" -> नमस्कार Gujarati (Gujlish): Type \"Namaste\" -> નમસ્તે Punjabi (Punglish): Type \"Sat Sri Akal\" -> ਸਤਿ ਸ਼੍ਰੀ ਅਕਾਲ Urdu (Roman Urdu / Urdish): Type \"Adaab\" -> آداب Nepali (Neplish), Assamese (Asminglish), Odia (Odglish), Sinhala (Singlish), Konkani (Konkglish), Sanskrit (Sanglish), Kashmiri (Koshur English), Sindhi (Sindhglish), Maithili (Maithglish), Bodo (Bodoglish), and Manipuri (Meiteiglish). KEY FEATURES Smart Transliteration: Instant phonetic-to-script conversion powered by on-device machine learning. Voice Typing: Speech to text support. Offline Support: Works without internet Intelligent Word Predictions: Real-time next-word suggestions keep your typing fast and fluid. Universal App Support: Works seamlessly across WhatsApp, Instagram, iMessage, Gmail, Notes, and Safari. Native iOS Look and Feel: Familiar layout with fast one-tap globe switching. Custom Stickers and Fonts: Create custom photo stickers and style your messages with expressive fonts. Terms of use & Privacy Policy https://reeba256.github.io/privacypolicy/",
+      "analysis": {
+        "app_key": "apple:1244444150",
+        "summary_ko": "사용자가 입력하는 영문 발음을 기반으로 21개 인도 언어의 문자로 변환해주는 키보드 앱입니다. 음성 입력 기능을 지원하며 오프라인 환경에서도 모든 앱에서 원활하게 작동합니다. 복잡한 레이아웃을 외울 필요 없이 발음대로 입력하여 현지 언어로 빠르게 변환할 수 있습니다.",
+        "features_ko": [
+          "영문 발음을 입력하면 즉시 해당 언어의 문자로 변환하는 스마트 음차 기능을 제공합니다.",
+          "음성을 텍스트로 변환하는 음성 입력 기능을 지원합니다.",
+          "인터넷 연결 없이도 오프라인에서 모든 앱과 호환되어 작동합니다.",
+          "실시간으로 다음 단어를 예측하여 입력 속도를 높여줍니다.",
+          "사용자 정의 사진 스티커 제작 및 메시지용 폰트 스타일링 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "온디바이스 머신러닝을 활용하여 오프라인에서 실시간 변환을 처리하는 점이 기술적으로 흥미롭습니다. 다양한 언어별 음차 규칙을 데이터베이스화하여 키보드 확장 프로그램으로 구현한 구조로 추정됩니다.",
+        "development_ko": "핵심 기술은 iOS 키보드 확장(Keyboard Extension) 구현과 온디바이스 머신러닝 모델의 최적화입니다. 21개 언어에 대한 음차 규칙 데이터셋 구축이 가장 큰 콘텐츠 제작 부담이 될 것입니다. 다양한 앱 환경에서의 입력 호환성 테스트와 지연 시간 최소화가 주요 과제입니다.",
+        "idea_ko": "특정 방언이나 신조어를 표준어로 자동 변환해주는 '신조어 번역 키보드'를 구현하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "21개 인도 언어를 지원하는 광범위한 음차 데이터베이스를 갖추고 있습니다.",
+          "별도의 인터넷 연결 없이 기기 내에서 즉각적인 변환이 가능합니다."
+        ],
+        "systems_ko": [
+          "iOS 키보드 확장 인터페이스",
+          "음차 변환 엔진(머신러닝 모델)",
+          "실시간 단어 예측 알고리즘",
+          "사용자 설정 및 데이터 저장소",
+          "음성 인식 API 연동"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "iOS 키보드 확장은 메모리 제한이 엄격하여 고성능의 변환 엔진을 탑재하기 어렵습니다. 또한 다국어 음차 규칙을 정확하게 처리하는 알고리즘 설계와 최적화에 높은 수준의 개발 역량이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 키보드 레이아웃 구현",
+            "단일 언어 음차 변환 엔진",
+            "입력 텍스트 실시간 치환 기능"
+          ],
+          "defer": [
+            "음성 입력 기능",
+            "사용자 정의 스티커 제작",
+            "다양한 폰트 스타일링"
+          ],
+          "risks": [
+            "iOS 키보드 메모리 제한으로 인한 앱 강제 종료",
+            "다국어 변환 정확도 확보의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "사투리 표준어 변환기",
+            "concept": "사용자가 지역 방언으로 입력하면 표준어로 자동 변환하여 입력해주는 키보드입니다. 메신저에서 사투리를 자주 쓰는 사용자에게 유용합니다.",
+            "first_step": "특정 지역 방언 50개를 표준어로 매핑한 사전 데이터셋을 구축합니다."
+          },
+          {
+            "title": "약어 자동 완성 키보드",
+            "concept": "자주 사용하는 긴 문장을 짧은 약어로 입력하면 전체 문장으로 치환해줍니다. 업무 효율을 높이는 데 특화되어 있습니다.",
+            "first_step": "사용자가 약어와 전체 문장을 직접 등록하고 관리하는 로컬 저장소 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "iOS 시스템 수준의 확장 기능인 키보드 개발 경험을 쌓기에 좋습니다. 다만, 메모리 관리와 성능 최적화가 매우 중요하므로 가벼운 기능부터 단계적으로 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 머신러닝 모델의 종류나 데이터 처리 방식이 명시되어 있지 않습니다. 또한 외부 서버와의 통신 여부나 개인정보 처리의 구체적인 기술적 보안 조치는 확인되지 않습니다.",
+        "name": "Indic Keyboard",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/indic-keyboard/id1244444150?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6448634850": {
+      "app_key": "apple:6448634850",
+      "name": "Split Pay: Split Bills in Two",
+      "developer": "Visible Ideas",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/split-pay-split-bills-in-two/id6448634850",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:55:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Split Pay turns your biggest bills into two smaller payments, timed to your paychecks. Same total, smarter timing. There's no credit check, and it works with any landlord or lender. Less pressure. More room to breathe. Split rent, mortgage, or car payments to fit your paycheck rhythm, not the other way around. Your landlord or lender gets paid in full on day one. Download Split Pay to put rent, mortgage, and car payments on your own schedule. SPLIT PAY APP FEATURES: WHY 200,000+ HOUSEHOLDS CHOOSE SPLIT PAY: One bill, two payments, smarter timing. Works with any landlord, lender, or servicer. No building integration, no virtual cards, no workarounds. No established credit history? You can still apply. Eligibility is based on factors such as income and cash flow, not your credit score. Split Pay's dedicated support team gives you access to real humans when you need them, not just a chatbot. Build credit history with reported rent payments. PAY BILLS IN TWO PAYMENTS Choose a bill to split into two: rent, mortgage, or your car payment. Apply in minutes, no credit check. Once you're approved, you'll receive virtual account and routing numbers to add to your payment portal, just like a bank account. Your landlord, lender, or servicer gets paid in full and on the due date. You pay in two smaller parts. That's it. You get more room to breathe every month. WHAT BILLS CAN I SPLIT? Pay rent Pay your mortgage Pay car payments Pay other bills coming soon SIMPLE, TRANSPARENT PRICING Split Pay costs $9.99/month plus 1.5% transaction fee on the amount you split. That's it. The fee is the same no matter how your bill is split. Income arrives on a schedule. Bills don't. Banks move money. Split Pay moves timing. Download Split Pay to put rent, mortgage, and car payments on your own schedule. Split Pay is a financial technology company, not a bank. Banking services are provided by Evolve Bank & Trust, Members FDIC.",
+      "analysis": {
+        "app_key": "apple:6448634850",
+        "summary_ko": "Split Pay는 월세, 대출금 등 큰 금액의 청구서를 급여일에 맞춰 두 번의 분할 납부로 나눌 수 있게 해주는 금융 서비스입니다. 신용 점수 조회 없이 소득과 현금 흐름을 기반으로 승인 여부를 결정합니다. 사용자는 가상 계좌 번호를 통해 납부처에 전액을 지불하고, 본인은 두 번에 나누어 결제할 수 있습니다.",
+        "features_ko": [
+          "큰 금액의 청구서를 두 번의 분할 납부로 나눌 수 있습니다.",
+          "신용 점수 조회 없이 소득과 현금 흐름을 기반으로 승인합니다.",
+          "가상 계좌 번호를 제공하여 기존 납부처에 전액 결제가 가능합니다.",
+          "월세 납부 내역을 보고하여 신용 기록을 쌓을 수 있습니다.",
+          "고객 지원 팀을 통해 실제 상담원과 소통할 수 있습니다."
+        ],
+        "noteworthy_ko": "금융 기술을 활용하여 사용자의 현금 흐름을 최적화한다는 점이 매우 혁신적입니다. 신용 점수 대신 현금 흐름을 평가 기준으로 삼는 방식은 금융 소외 계층에게 유용한 모델이 될 수 있습니다.",
+        "development_ko": "가상 계좌 발급 및 금융기관 연동을 위한 복잡한 백엔드 인프라가 필요합니다. 사용자의 소득 및 현금 흐름을 분석하는 알고리즘 개발이 핵심입니다. 금융 보안 규제 준수와 데이터 무결성 확보가 개발의 가장 큰 난관입니다.",
+        "idea_ko": "개인 개발자는 금융 서비스 대신, 친구들끼리 비용을 나누는 '정산 관리 앱'이나 '소규모 공동 구매 관리 앱'으로 응용하는 것이 적합합니다.",
+        "highlights_ko": [
+          "급여일에 맞춰 결제 일정을 조정하여 사용자의 경제적 부담을 줄여줍니다.",
+          "신용 점수와 무관하게 소득 기반으로 서비스를 이용할 수 있는 포용적 금융 모델입니다."
+        ],
+        "systems_ko": [
+          "사용자 소득 및 현금 흐름 분석 엔진",
+          "가상 계좌 발급 및 관리 시스템",
+          "결제 일정 관리 및 알림 시스템",
+          "금융 데이터 보안 및 암호화 시스템",
+          "고객 지원 채팅 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 서비스는 법적 규제와 보안 요구사항이 매우 엄격합니다. 개인 개발자가 가상 계좌 발급이나 금융기관 연동을 직접 구현하는 것은 사실상 불가능에 가깝습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 소득 입력 및 관리",
+            "청구서 분할 일정 계산기",
+            "결제 예정일 알림"
+          ],
+          "defer": [
+            "가상 계좌 발급",
+            "실제 금융기관 연동",
+            "신용 기록 보고 시스템"
+          ],
+          "risks": [
+            "금융 보안 사고 및 개인정보 유출",
+            "법적 규제 위반",
+            "사용자 신뢰도 확보 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "친구 정산 도우미",
+            "concept": "여행이나 식사 후 비용을 나누고 정산 내역을 관리하는 앱입니다. 누가 누구에게 얼마를 보내야 하는지 계산하고 알림을 보냅니다.",
+            "first_step": "비용 분할 계산 로직 및 정산 내역 저장 기능 구현."
+          },
+          {
+            "title": "개인 예산 관리자",
+            "concept": "사용자의 수입과 지출을 기록하고, 고정 지출을 제외한 가용 예산을 계산해 주는 앱입니다. 예산 초과 시 경고 알림을 제공합니다.",
+            "first_step": "수입/지출 입력 및 월간 예산 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "금융 서비스의 비즈니스 모델을 이해하는 데는 도움이 되나, 실제 구현은 비추천합니다. 대신 개인 자산 관리나 정산 로직을 연습하는 프로젝트로 활용하세요.",
+        "source_limitations_ko": "소개문에는 가상 계좌 발급을 위한 금융기관과의 구체적인 연동 방식이 명시되어 있지 않습니다. 실제 금융 서비스 구현을 위해서는 관련 금융법과 보안 인증 절차를 별도로 검증해야 합니다.",
+        "name": "Split Pay: Split Bills in Two",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/split-pay-split-bills-in-two/id6448634850",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 97,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:87e80a3a66a2dcf81baf": {
+      "app_key": "itch:87e80a3a66a2dcf81baf",
+      "name": "Fantasy Maiden Solo Raid Battle [Demo] | Touhou Fangame [Free] [Role Playing]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://sergeant118.itch.io/genso-raid-battle",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:56:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Build your Touhou team, conquer powerful bosses and their Spell Cards. Your team. Your strategy. Your path to victory.",
+      "analysis": {
+        "app_key": "itch:87e80a3a66a2dcf81baf",
+        "summary_ko": "Fantasy Maiden Solo Raid Battle은 Touhou Project를 기반으로 한 팬 게임으로, 팀을 구성하여 강력한 보스와 스펠 카드를 공략하는 RPG입니다. 사용자는 자신만의 전략을 세워 승리를 향한 경로를 개척해야 합니다. 캐릭터 조합과 전략적 선택이 게임의 핵심입니다.",
+        "features_ko": [
+          "Touhou Project 캐릭터로 팀을 구성합니다.",
+          "강력한 보스 몬스터와 전투를 벌입니다.",
+          "스펠 카드를 활용하여 전략적인 전투를 수행합니다.",
+          "자신만의 전략으로 승리 경로를 찾아가는 RPG 요소가 포함되어 있습니다."
+        ],
+        "noteworthy_ko": "기존 IP를 활용한 팬 게임으로서 캐릭터의 특성을 어떻게 게임 시스템으로 녹여냈는지 분석하는 것이 흥미롭습니다. 턴제 또는 실시간 전투 시스템에서의 스펠 카드 구현 방식이 개발 관점에서 중요한 포인트입니다.",
+        "development_ko": "캐릭터별 능력치와 스펠 카드 데이터베이스 구축이 핵심입니다. 전투 시스템의 밸런스 조정과 보스 패턴 설계가 중요하며, 팬 게임으로서 원작의 느낌을 살리는 아트워크와 연출이 필요합니다. 1인 개발 시 방대한 캐릭터 데이터를 관리하는 효율적인 구조가 필요합니다.",
+        "idea_ko": "캐릭터 간의 시너지를 극대화하는 조합 시스템을 강화하여 전략의 폭을 넓히는 것이 좋습니다.",
+        "highlights_ko": [
+          "Touhou Project IP를 활용한 전략적 팀 구성 게임입니다.",
+          "스펠 카드라는 원작의 핵심 요소를 전투 시스템으로 구현했습니다."
+        ],
+        "systems_ko": [
+          "전투 시스템(턴제 또는 실시간)",
+          "캐릭터 및 스펠 카드 데이터 관리",
+          "보스 패턴 AI",
+          "팀 구성 및 인벤토리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "RPG의 기본 시스템을 구현하는 것은 가능하지만, 캐릭터별 밸런스와 보스 패턴 설계는 반복적인 테스트와 조정이 필요합니다. 데이터 중심의 개발이 핵심입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 전투 로직",
+            "캐릭터 팀 구성 기능",
+            "스펠 카드 발동 시스템"
+          ],
+          "defer": [
+            "방대한 캐릭터 라인업",
+            "복잡한 스토리 모드",
+            "멀티플레이어 기능"
+          ],
+          "risks": [
+            "전투 밸런스 붕괴",
+            "캐릭터 간 능력치 불균형"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스펠 카드 콤보 시스템",
+            "concept": "특정 스펠 카드를 순서대로 사용하면 추가 효과가 발생하는 콤보 메커니즘입니다.",
+            "first_step": "스펠 카드 사용 순서를 기록하는 배열을 구현합니다."
+          },
+          {
+            "title": "보스 약점 분석 모드",
+            "concept": "전투 중 보스의 패턴을 분석하여 약점을 찾아내는 전략적 탐색 모드입니다.",
+            "first_step": "보스의 체력과 패턴 상태를 UI로 시각화합니다."
+          }
+        ],
+        "recommendation_ko": "RPG 전투 시스템과 캐릭터 밸런스 설계를 배우고 싶은 개발자에게 추천합니다. 팬 게임 개발을 통해 기존 IP를 활용한 시스템 구현 능력을 키울 수 있습니다.",
+        "source_limitations_ko": "전투 방식(턴제/실시간), 구체적인 스펠 카드 메커니즘, 캐릭터 수, 게임의 전체적인 규모 등은 확인되지 않았습니다.",
+        "name": "Fantasy Maiden Solo Raid Battle [Demo] | Touhou Fangame [Free] [Role Playing]",
+        "source": "itch",
+        "detail_url": "https://sergeant118.itch.io/genso-raid-battle",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:faebce74a190450663cb": {
+      "app_key": "itch:faebce74a190450663cb",
+      "name": "Candy Plop: Sort & Merge (Android playtest) [Free] [Puzzle] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://candyplopplaytest.itch.io/candy-plop",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:57:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Sort falling candies into the right tube and merge them mid-air. 100 levels. Free Android playtest.",
+      "analysis": {
+        "app_key": "itch:faebce74a190450663cb",
+        "summary_ko": "Candy Plop은 떨어지는 사탕을 올바른 튜브에 분류하고 공중에서 합치는 퍼즐 게임입니다. 총 100개의 레벨을 제공하며 현재 안드로이드 플레이테스트를 진행 중입니다. 분류와 병합이라는 두 가지 메커니즘을 결합한 퍼즐 경험을 제공합니다.",
+        "features_ko": [
+          "떨어지는 사탕을 적절한 튜브로 분류하는 규칙을 가집니다.",
+          "공중에서 사탕을 합치는 병합 메커니즘을 포함합니다.",
+          "총 100개의 레벨로 구성된 퍼즐 콘텐츠를 제공합니다."
+        ],
+        "noteworthy_ko": "분류와 병합이라는 단순한 메커니즘을 결합하여 퍼즐의 깊이를 더했습니다. 100개의 레벨을 구현하는 과정에서 난이도 조절과 레벨 디자인의 체계적인 접근이 흥미로운 관전 포인트입니다.",
+        "development_ko": "핵심 기술은 물리 기반의 사탕 낙하 처리와 병합 로직입니다. 콘텐츠 제작 부담은 100개 레벨의 난이도 설계와 밸런스 조정에 있습니다. 테스트 시에는 다양한 기기에서의 터치 반응성과 물리 연산의 일관성을 검증해야 합니다.",
+        "idea_ko": "특정 사탕을 합치면 주변 사탕을 한꺼번에 제거하는 특수 아이템 시스템을 추가하는 것이 적합합니다.",
+        "highlights_ko": [
+          "분류와 병합이 결합된 퍼즐 메커니즘.",
+          "100개의 레벨을 통한 풍부한 플레이 타임."
+        ],
+        "systems_ko": [
+          "물리 기반 낙하 시스템",
+          "사탕 병합 로직",
+          "레벨 데이터 관리 시스템",
+          "터치 입력 및 드래그 제어"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 퍼즐 구현은 비교적 직관적이나, 100개의 레벨을 지루하지 않게 설계하는 것은 상당한 기획력이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사탕 낙하 및 분류 로직",
+            "사탕 병합 시스템",
+            "기본 레벨 시스템"
+          ],
+          "defer": [
+            "100개 레벨 전체 구현",
+            "다양한 특수 사탕 효과"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "레벨 디자인의 단조로움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "튜브 회전 모드",
+            "concept": "튜브가 고정되어 있지 않고 일정 시간마다 회전하여 분류 난이도를 높이는 모드입니다.",
+            "first_step": "튜브 위치 변경 로직 구현."
+          },
+          {
+            "title": "연쇄 병합 콤보",
+            "concept": "사탕을 연속으로 병합하면 점수가 배가되는 콤보 시스템입니다.",
+            "first_step": "연속 병합 카운터 및 점수 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 기반 퍼즐 게임의 기초를 다지기에 좋습니다. 레벨 디자인의 확장성과 밸런스 조절을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "물리 엔진의 종류나 병합 로직의 구체적인 규칙은 소개문에 없습니다. 안드로이드 최적화 관련 정보도 부족합니다.",
+        "name": "Candy Plop: Sort & Merge (Android playtest) [Free] [Puzzle] [Android]",
+        "source": "itch",
+        "detail_url": "https://candyplopplaytest.itch.io/candy-plop",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }

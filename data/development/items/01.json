@@ -30313,6 +30313,1240 @@
         "thoughtsTokenCount": 2205,
         "serviceTier": "standard"
       }
+    },
+    "google:com.komorebi.simplenotes": {
+      "app_key": "google:com.komorebi.simplenotes",
+      "name": "シンプルノート - メモ帳・ノート管理(めも帳)のメモアプリ",
+      "developer": "Komorebi Inc.",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.komorebi.simplenotes&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.komorebi.simplenotes",
+        "product_kind": "app",
+        "original_experience_ko": "심플노트는 오프라인 환경에서 텍스트와 사진을 활용해 빠르고 직관적으로 기록하고, 폴더, 색상, 캘린더, 사진 앨범 등 다양한 축으로 노트를 탐색하는 생산성 메모 앱 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 24색 폴더 분류, 캘린더 및 사진 앨범 연동, 이미지/PDF 공유, 구글 드라이브 백업, 최대 10만 글자 지원 기능이 명시되어 있습니다.",
+          "해석의 한계: 로컬 데이터베이스의 구체적인 구조나 암호화 방식, 프리미엄 인앱 결제 모듈의 작동 방식은 스토어 설명만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "단순 텍스트 나열을 넘어 캘린더와 사진 앨범이라는 시각적 접근 방식을 통해 과거 기록을 쉽게 찾도록 한 탐색 구조",
+          "인터넷 연결 없이도 작동하는 오프라인 우선 설계와 로컬 저장소 기반의 가벼운 구동 방식",
+          "폴더 색상 지정과 1-tap PDF 변환 등 사용자의 시각적 만족도와 공유 편의성을 높인 기능"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "하루조각: 캘린더 기반 비주얼 일상 라이프로그 앱",
+            "core_idea_ko": "원작의 캘린더 및 사진 앨범 탐색 방식을 일상 기록에 특화시켜, 날짜별 한 장의 사진과 짧은 단상, 감정 상태를 모아 한눈에 월간 스토리를 확인하는 라이프로그 앱입니다.",
+            "what_to_keep_ko": "오프라인 우선 구동, 캘린더 그리드 뷰를 통한 날짜별 기록 탐색, 사진 앨범 연동 기능.",
+            "what_to_change_ko": "자유 양식의 긴 글 위주 메모에서 벗어나, 하루 당 정해진 슬롯(사진 1장, 한 줄 일기, 감정 태그)을 채우는 구조화된 일상 기록 규칙으로 개편합니다.",
+            "mobile_use_or_play_ko": "앱 실행 시 오늘의 캘린더 셀이 선택됨 -> 탭하여 당일 사진 촬영 및 감정 이모지와 한 줄 기록 입력 -> 홈 캘린더 화면에서 한 달간의 색상별 감정 흐름을 시각적으로 확인.",
+            "key_features_ko": [
+              "날짜별 사진 및 감정 태그 매핑 시스템",
+              "월간 캘린더 기반의 시각적 라이프로그 요약 뷰",
+              "로컬 저장소 기반의 빠르고 안전한 오프라인 일기 작성",
+              "한 달간의 기록을 한 장의 포토 카드 이미지로 추출하는 공유 기능"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 로컬 DB(Room)와 기본 캘린더 UI 커스텀에 집중하며, 복잡한 서버 동기화 없이 로컬 백업/복원 기능만 구현하여 1인 개발자가 3~4주 내에 MVP를 완성할 수 있습니다.",
+            "strengths_limits_ko": "장점은 직관적인 시각적 피드백과 가벼운 용량이며, 약점은 기존 다이어리 앱과의 차별화를 위한 강력한 타이핑 외의 가치를 증명해야 한다는 점입니다."
+          },
+          {
+            "title_ko": "스터디스냅: 사진 중심 자료 수집 및 복습 퀴즈 노트",
+            "core_idea_ko": "학생들을 타깃으로 수업 자료나 칠판 사진을 찍어 보관하는 원작의 흐름에, 사진 속 주요 텍스트를 인식하고 자동으로 복습용 플래시카드(퀴즈)를 생성해 주는 학습 특화 노트 앱입니다.",
+            "what_to_keep_ko": "노트 내 카메라 촬영 및 사진 첨부 기능, 폴더별 분류 체계, 오프라인 저장 방식.",
+            "what_to_change_ko": "단순 보관에 그치지 않고 사진 속 핵심 키워드를 추출하거나 사용자가 지정한 텍스트를 기반으로 암기용 단답형 퀴즈를 자동 생성하는 학습 루프를 추가합니다.",
+            "mobile_use_or_play_ko": "강의 칠판을 사진으로 촬영하여 폴더에 저장 -> 앱이 이미지 내 텍스트 영역을 인식해 핵심 용어 추출 -> '복습 모드' 버튼을 눌러 객관식·단답형 퀴즈 풀이 진행.",
+            "key_features_ko": [
+              "사진 첨부와 연동된 온디바이스 텍스트 추출 보조 기능",
+              "폴더 및 과목별 학습 노트 관리 체계",
+              "노트 내용을 기반으로 한 자가 진단 퀴즈 모드",
+              "학습 성취도 및 복습 주기 알림 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 인식(OCR) 라이브러리를 가볍게 연동하고 로컬 DB의 노트-퀴즈 매핑 구조를 설계하는 수준으로, UI 구현 포함 4~5주의 개발 공수가 필요합니다.",
+            "strengths_limits_ko": "장점은 명확한 타깃(학생)과 학습 유용성이 높다는 점이며, 약점은 온디바이스 OCR의 정확도 유지와 복잡한 학습 관리 기능으로 인한 피로감 조절입니다."
+          },
+          {
+            "title_ko": "사이트체크: 현장 사진·위치 기반 업무 점검 보고서 앱",
+            "core_idea_ko": "현장 근무자나 공인중개사를 위해 원작의 폴더 관리와 1-tap PDF 변환 기능을 발전시켜, 촬영한 사진에 GPS 위치 정보와 음성 메모를 자동으로 결합해 공식 점검 보고서 PDF를 즉시 생성하는 앱입니다.",
+            "what_to_keep_ko": "폴더 및 색상별 분류, 1-tap 이미지 및 PDF 변환 공유 기능, 깔끔한 오프라인 UI.",
+            "what_to_change_ko": "일반 텍스트 입력 대신 현장 점검에 최적화된 위치 메타데이터 자동 삽입, 음성-텍스트 변환, 그리고 정형화된 점검 보고서 양식의 PDF 내보내기로 규칙을 변경합니다.",
+            "mobile_use_or_play_ko": "현장 도착 후 새 점검 노트 생성 -> 카메라 촬영 시 GPS 좌표와 타임스탬프가 사진 위에 오버레이됨 -> 음성 메모로 특이사항 녹음 후 1탭으로 회사 제출용 PDF 보고서 출력.",
+            "key_features_ko": [
+              "GPS 위치 및 타임스탬프 자동 메타데이터 결합",
+              "음성 메모 기록 및 텍스트 요약 지원",
+              "현장 점검 맞춤형 템플릿 기반 PDF 보고서 내보내기",
+              "프로젝트/현장별 폴더 색상 분류 관리"
+            ],
+            "solo_mvp_and_effort_ko": "위치 권한 및 카메라 메타데이터 처리, PDF 렌더링 라이브러리 연동이 핵심이며 1인 개발 시 4주 가량의 집중 구현이 요구됩니다.",
+            "strengths_limits_ko": "장점은 실무에서 확실한 시간 단축 효과를 준다는 점이고, 약점은 PDF 템플릿의 다양성 요구와 기기별 위치 정확도 편차를 극복해야 하는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 기획(하루조각)은 범용적인 일상 기록과 감성적 UI로 진입 장벽이 낮고 대중성이 높은 반면, 두 번째 기획(스터디스냅)은 학생층의 학습 효율에 집중하고, 세 번째 기획(사이트체크)은 현장 업무 사용자의 PDF 보고서 생성이라는 뚜렷한 실무 목적을 가집니다. 일상 라이프로그는 개발 난이도가 가장 낮으나 차별화 포인트 확보가 필요하고, 학습 및 현장 점검 노트는 도메인 특화 기능 구현에 따라 개발 공수가 늘어납니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작 앱의 가장 독특한 장점이었던 캘린더 그리드와 사진 앨범 탐색 방식을 가장 직관적이고 완성도 높게 확장할 수 있기 때문입니다. 서버 연동 부담 없이 로컬 데이터베이스와 UI 완성도에만 집중할 수 있어 1인 개발자가 가장 안정적으로 MVP를 검증하고 출시할 수 있는 최적의 방향입니다.",
+        "next_questions_ko": [
+          "캘린더 화면에서 수개월 치의 사진과 데이터를 끊김 없이 로딩하기 위해 로컬 DB 인덱싱을 어떻게 최적화할 것인가?",
+          "사용자가 앱을 삭제하거나 기기를 변경할 때 구글 드라이브 외에 로컬 파일 직접 백업 기능을 얼마나 쉽게 제공할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:06:06+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 2993,
+        "candidatesTokenCount": 2155,
+        "totalTokenCount": 7615,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2993
+          }
+        ],
+        "thoughtsTokenCount": 2467,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.komorebi.simplenotes",
+        "product_kind": "app",
+        "selected_concept_title_ko": "하루조각: 캘린더 기반 비주얼 일상 라이프로그 앱",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 복잡한 일기 작성의 부담을 줄이고, 사진과 감정 태그 중심의 간단한 조작으로 한 달간의 삶의 흐름을 시각적으로 파악하고 싶은 현대인과 1인 가구를 위한 모바일 라이프로그 앱입니다. 사용자는 매일 1분 만에 오늘의 순간을 기록하고 캘린더를 통해 성취감과 정서적 안정감을 느낄 수 있습니다.",
+        "source_relation_and_difference_ko": "원작의 오프라인 우선 구동 방식과 캘린더 그리드 뷰, 사진 앨범 연동이라는 핵심 탐색 경험을 유지했습니다. 차별점은 자유 양식의 무제한 텍스트 메모 구조에서 벗어나, 하루 당 사진 1장, 한 줄 단상, 감정 태그로 구성된 구조화된 슬롯 입력 규칙을 도입하여 기록의 지속성을 높인 점입니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하면 이번 달 월간 캘린더 그리드가 메인 화면으로 노출되며, 오늘 날짜 셀에 하이라이트가 적용됩니다. 사용자가 오늘 날짜 셀을 탭하여 기록 입력 화면으로 진입한 뒤 카메라 촬영 또는 갤러리 사진 선택, 5가지 감정 이모지 중 하나 선택, 한 줄 텍스트 입력을 수행할 수 있습니다. 저장 버튼을 누르면 캘린더 해당 날짜 셀에 작은 썸네일 사진과 감정 이모지가 즉시 반영되어 시각적 만족감을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "날짜별 구조화된 라이프로그 입력",
+            "user_action_and_behavior_ko": "캘린더 셀을 탭하여 사진 1장, 감정 이모지, 한 줄 단상을 입력하고 저장하면 로컬 DB에 날짜 키(YYYY-MM-DD)로 매핑되어 저장됩니다.",
+            "practical_implementation_ko": "Android Jetpack Room DB를 활용해 Date를 Primary Key로 하는 DailyLog 엔티티를 설계하고, 이미지 파일은 앱 내부 저장소에 저장한 후 파일 경로만 DB에 문자열로 기록합니다."
+          },
+          {
+            "feature_ko": "월간 캘린더 비주얼 요약 뷰",
+            "user_action_and_behavior_ko": "월별 달력 화면에서 각 날짜마다 사용자가 기록한 사진의 썸네일과 감정 이모지가 그리드 셀 내부에 표시되어, 한 달간의 감정 흐름과 일상을 한눈에 조망할 수 있습니다.",
+            "practical_implementation_ko": "RecyclerView 기반의 그리드 어댑터를 구현하여 각 날짜 셀에 썸네일 이미지뷰와 이모지 텍스트뷰를 동적으로 바인딩하고 가벼운 성능을 유지합니다."
+          },
+          {
+            "feature_ko": "포토 카드 이미지 공유",
+            "user_action_and_behavior_ko": "특정 월의 기록들을 모아 한 장의 카드 형식 이미지로 변환하고, 시스템 공유 시트를 통해 외부 메신저나 SNS로 공유할 수 있습니다.",
+            "practical_implementation_ko": "ConstraintLayout 기반의 숨겨진 뷰 그룹을 코드상에서 Bitmap으로 렌더링하고, FileProvider를 통해 안전하게 외부 앱으로 공유합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "월간 캘린더 메인 화면",
+            "contents_and_actions_ko": "상단 월 이동 버튼, 월간 캘린더 그리드(사진 썸네일 및 감정 이모지 포함), 설정 진입 버튼. 날짜 셀 탭 시 상세 및 입력 화면으로 이동."
+          },
+          {
+            "screen_ko": "일일 기록 입력 및 상세 화면",
+            "contents_and_actions_ko": "선택된 날짜 표시, 사진 추가 영역(카메라/갤러리 선택), 감정 선택 이모지 5종, 한 줄 텍스트 입력창, 저장 및 삭제 버튼."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin)와 View 기반의 XML을 선택하되, 가볍고 빠른 로컬 구동을 위해 Room DB와 Coroutines 조합을 채택합니다. 서버 통신 없이 오프라인에서 모든 데이터가 처리되므로 앱 실행 속도가 빠르고 1인 개발자가 유지보수하기에 가장 안정적입니다.",
+        "data_and_storage_ko": [
+          "DailyLog 엔티티: date(String, Primary Key), photoPath(String), emotion(Int), memo(String), updatedAt(Long). 날짜별 단건 조회를 위해 date를 키로 사용합니다.",
+          "이미지 파일 저장소: 앱 전용 내부 저장소(context.filesDir)에 YYYYMMDD.jpg 형태로 이미지 파일을 저장하고, 경로는 DB에 보관합니다.",
+          "로컬 백업 및 복원: Room DB 데이터를 JSON 형태로 직렬화하여 내부 스토리지 또는 SAF(Storage Access Framework)를 통해 사용자가 지정한 폴더에 파일로 내보내고 가져오기를 구현합니다."
+        ],
+        "mvp_scope_ko": "월간 캘린더 그리드 뷰, 날짜별 사진 및 감정/한 줄 메모 입력 기능, 로컬 Room DB 저장, 내부 저장소 기반 파일 백업/복원까지만 구현합니다. 클라우드 연동, 소셜 로그인 등의 부가 기능은 제외하여 1인 개발자가 3~4주 안에 핵심 경험을 완성하고 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 세팅 및 DB 구조 설계",
+            "deliverable_and_check_ko": "Kotlin 기반 안드로이드 프로젝트 생성, Room DB 엔티티 및 DAO 구현. 로그를 통해 날짜별 데이터 CRUD가 정상 작동하는지 확인."
+          },
+          {
+            "stage_ko": "월간 캘린더 UI 및 날짜별 기록 연결",
+            "deliverable_and_check_ko": "캘린더 그리드 어댑터 구현, 날짜 셀 클릭 시 입력 화면 연결, 사진 선택 및 파일 저장 로직 구현 후 UI 반영 확인."
+          },
+          {
+            "stage_ko": "공유 기능 및 백업/복원 구현",
+            "deliverable_and_check_ko": "월간 요약 이미지 생성 및 공유 기능, JSON 백업/복원 기능 구현 후 에뮬레이터에서 파일 생성 여부 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자의 선택에 따라 감정 변화 추이를 보여주는 월간 통계 그래프, 앱 잠금(비밀번호/생체 인증) 기능, 다크 모드 테마 추가 등을 고려할 수 있으나 초기 MVP 단계에서는 제외합니다.",
+        "risks_and_open_decisions_ko": [
+          "기기별 갤러리 및 카메라 권한 정책 변화에 따른 런타임 권한 처리의 안정성 확보 방안 검토 필요",
+          "대용량 사진 파일이 로컬에 지속 쌓일 경우의 저장소 용량 압박 문제에 대한 이미지 압축 및 리사이징 정책 결정 필요",
+          "사용자가 날짜를 건너뛰고 기록할 때의 UI 피드백 방식에 대한 UX 검증 필요"
+        ],
+        "draft_status_ko": "본 문서는 원작 앱의 핵심 가치를 발전시켜 작성한 1인 모바일 앱 개발 설계 초안이며, 실제 구현 및 사용자 테스트, 성능 최적화는 향후 프로토타입 제작 과정에서 진행되어야 합니다."
+      },
+      "plan_at": "2026-12-05T08:06:39+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 3731,
+        "candidatesTokenCount": 1833,
+        "totalTokenCount": 8568,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3731
+          }
+        ],
+        "thoughtsTokenCount": 3004,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:1317652970": {
+      "app_key": "apple:1317652970",
+      "name": "Connect IQ™ Store",
+      "developer": "Garmin",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/connect-iq-store/id1317652970?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1317652970",
+        "product_kind": "app",
+        "original_experience_ko": "특정 하드웨어 생태계(Garmin 스마트워치) 내에서 앱, 위젯, 워치 페이스, 음악 스트리밍 서비스 등을 검색하고 다운로드하여 기기의 기능을 확장하고 개인화하는 통합 스토어 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 Uber, SmartThings 등 외부 앱과 음악 스트리밍, 위젯, 워치 페이스의 다운로드 및 관리 기능을 제공함을 확인함.",
+          "Garmin 하드웨어와의 통신 프로토콜, 비공개 API 사용 여부, 보안 인증 방식은 스토어 설명에서 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "단일 기기 플랫폼에 머무르지 않고 서드파티 개발자가 참여하여 기능을 확장할 수 있는 생태계 및 다운로드 관리 구조.",
+          "사용자가 위젯이나 워치 페이스를 통해 기기를 자신만의 스타일로 개인화할 수 있는 커스터마이징 허브 역할."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "오픈 워치페이스 & 미니 위젯 캔버스",
+            "core_idea_ko": "특정 하드웨어 종속성을 제거하고, 일반 스마트폰 및 범용 스마트워치(Wear OS 등)의 홈 화면 및 커버 디스플레이를 위한 커스텀 위젯과 미니 앱을 제작·공유하는 오픈 마켓플레이스 앱.",
+            "what_to_keep_ko": "다양한 서드파티 크리에이터가 만든 위젯/워치 페이스를 유저가 다운로드하고 원클릭으로 적용하는 스토어 및 관리 구조.",
+            "what_to_change_ko": "폐쇄적인 제조사 전용 생태계에서 벗어나, 범용 OS(Android/Wear OS) 환경에서 노코드/로우코드로 누구나 위젯을 만들고 공유할 수 있는 오픈 플랫폼으로 전환.",
+            "mobile_use_or_play_ko": "사용자가 앱 실행 후 인기 위젯 템플릿 탐색 -> 마음에 드는 위젯 선택 후 스타일 커스텀 -> '내 폰에 적용' 버튼 클릭 시 즉시 홈 화면에 위젯 추가.",
+            "key_features_ko": [
+              "노코드 위젯 디자인 및 커스텀 툴",
+              "크리에이터 마켓플레이스 및 다운로드 관리",
+              "원클릭 시스템 위젯 배포 엔진"
+            ],
+            "solo_mvp_and_effort_ko": "표준 Android App Widget API를 활용하여 커스텀 위젯을 다운로드하고 홈 화면에 배치하는 기본 스토어 및 런처 연동 기능 구현. 난이도 보통.",
+            "strengths_limits_ko": "장점은 확장성과 크리에이터 참여도가 높다는 점이며, 약점은 OS별 위젯 갱신 주기 및 백그라운드 제한 정책에 따른 성능 제약."
+          },
+          {
+            "title_ko": "퀵세팅 마이크로 플러그인 허브",
+            "core_idea_ko": "스마트폰의 알림창 및 빠른 설정(Quick Settings) 영역에서 작동하는 미니 유틸리티(메모, 계산기, 빠른 실행 등)를 다운로드하고 관리하는 플러그인 스토어 앱.",
+            "what_to_keep_ko": "작고 실용적인 기능(데이터 필드 및 유틸리티)을 모듈화하여 필요한 것만 골라 쓰는 허브 구조.",
+            "what_to_change_ko": "하드웨어 기기용 위젯이 아닌, 스마트폰 자체의 접근성 영역(알림창, 퀵 세팅 타일)을 타깃으로 하여 일상적인 접근성을 대폭 강화.",
+            "mobile_use_or_play_ko": "앱에서 퀵세팅 전용 미니 계산기 플러그인 다운로드 -> 시스템 알림창 설정에서 타일 추가 -> 언제든 화면을 내려 원터치로 실행.",
+            "key_features_ko": [
+              "퀵세팅 타일 및 알림창 연동 마이크로 패키징",
+              "간편 다운로드 및 업데이트 관리",
+              "경량 리소스 모니터링 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Android TileService API를 이용해 커스텀 퀵세팅 버튼을 다운로드하고 제어하는 기본 기능 구현. 난이도 보통.",
+            "strengths_limits_ko": "장점은 실용성이 높고 접근이 빠르다는 점, 약점은 최신 안드로이드 OS의 백그라운드 실행 및 타일 개수 제한."
+          },
+          {
+            "title_ko": "모바일 마이크로 오케스트레이터",
+            "core_idea_ko": "다양한 스마트 디바이스와 앱 서비스 간의 연동 자동화 레시피 및 미니 플러그인을 다운로드하여 실행하는 조건부 자동화 허브 앱.",
+            "what_to_keep_ko": "외부 서비스 연동을 통한 확장 기능 및 통합 관리 시스템.",
+            "what_to_change_ko": "단순 다운로드 스토어를 넘어, 유저가 직접 조건-실행 규칙(Trigger-Action)을 스토어 형태로 공유하고 조합하는 자동화 전용 플랫폼으로 진화.",
+            "mobile_use_or_play_ko": "스토어에서 '위치 기반 블루투스 자동 온오프' 레시피 다운로드 -> 세부 조건(집 위치) 설정 -> 백그라운드에서 조건 충족 시 자동 실행 확인.",
+            "key_features_ko": [
+              "조건-결과 매칭 엔진",
+              "서드파티 자동화 레시피 공유 스토어",
+              "실행 로그 및 에러 관리 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 기기 상태(Wi-Fi, 배터리 등)를 감지하여 지정된 동작을 수행하는 기본 자동화 규칙 실행기 구현. 난이도 높음.",
+            "strengths_limits_ko": "장점은 강력한 유틸리티성과 확장성, 약점은 배터리 소모 및 OS 권한(위치, 백그라운드) 승인 허들."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 범용 위젯/워치페이스 커스텀에 집중하여 시각적 만족도와 크리에이터 생태계 구축에 유리하며, 두 번째 아이디어는 퀵세팅을 통한 실용적 접근성과 빠른 조작성이 강점입니다. 세 번째 아이디어는 자동화 레시피로 확장성이 가장 높으나 권한 관리와 구현 복잡도가 큽니다. 세 안 모두 하드웨어 종속성을 탈피해 모바일 단독 또는 범용 OS 환경에서 구현 가능하도록 재설계되었습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 '오픈 워치페이스 & 미니 위젯 캔버스'는 원본의 시각적 개인화 및 마켓플레이스 경험을 가장 직관적으로 계승하면서도, 특정 제조사 하드웨어 없이 안드로이드 기기 및 Wear OS 환경에서 1인 개발자가 MVP를 검증하기 가장 현실적입니다. 노코드 위젯 빌더 요소를 결합하여 사용자 참여를 유도할 수 있습니다.",
+        "next_questions_ko": [
+          "안드로이드 표준 App Widget API를 통해 동적 위젯 생성 및 스타일링을 어디까지 구현할 수 있는가?",
+          "크리에이터가 생성한 위젯 패키지를 안전하게 다운로드하고 실행하는 샌드박스 구조의 기술적 타당성은 어떠한가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:15:18+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1277,
+        "candidatesTokenCount": 1814,
+        "totalTokenCount": 6683,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1277
+          }
+        ],
+        "thoughtsTokenCount": 3592,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1317652970",
+        "product_kind": "app",
+        "selected_concept_title_ko": "오픈 워치페이스 & 미니 위젯 캔버스",
+        "project_goal_and_audience_ko": "안드로이드 스마트폰 및 스마트워치 사용자를 위한 개방형 커스텀 위젯 및 미니 앱 마켓플레이스입니다. 특정 하드웨어 제조사에 얽매이지 않고, 누구나 자신만의 독창적인 홈 화면 위젯을 만들거나 다른 사용자의 창작물을 다운로드하여 기기를 꾸미는 재미와 실용적 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 Connect IQ 스토어의 핵심 경험인 외부 크리에이터가 만든 컨텐츠를 마켓에서 다운로드하여 기기를 개인화하고 통합 관리하는 구조를 계승합니다. 차별점으로는 특정 하드웨어 전용 폐쇄형 생태계를 벗어나 안드로이드 표준 App Widget과 범용 OS 환경을 지원하며, 개발 지식이 없는 일반 유저도 노코드 빌더를 통해 직접 위젯을 제작해 공유할 수 있는 오픈 플랫폼으로 확장했습니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하여 홈 화면이나 마켓에서 인기 위젯 및 워치 페이스 디자인을 탐색합니다. 마음에 드는 항목을 선택한 뒤 텍스트, 색상, 배치 등을 간편하게 수정하고 내 폰에 적용 버튼을 누릅니다. 시스템은 즉시 표준 안드로이드 위젯 인스턴스를 생성하여 사용자의 스마트폰 홈 화면에 배치하고, 백그라운드 데이터 동기화를 통해 위젯의 실시간 정보를 갱신합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "노코드 위젯 빌더 및 템플릿 커스텀",
+            "user_action_and_behavior_ko": "사용자가 기본 위젯 템플릿(시계, 배터리, 날씨, 메모 등)을 선택하고 색상, 폰트, 배경 이미지 레이아웃을 시각적으로 편집합니다. 편집 완료 시 JSON 기반의 위젯 레이아웃 데이터로 변환되어 로컬에 저장되며 미리보기 화면에 즉시 반영됩니다.",
+            "practical_implementation_ko": "Flutter 또는 React Native 환경에서 Canvas API 또는 커스텀 UI 렌더링 컴포넌트를 활용해 드래그 앤 드롭 및 스타일 속성 변경 패널을 구현합니다."
+          },
+          {
+            "feature_ko": "오픈 마켓플레이스 및 다운로드 관리",
+            "user_action_and_behavior_ko": "다른 사용자들이 공유한 위젯 디자인을 카테고리별(인기, 최신, 미니멀 등)로 탐색하고 다운로드합니다. 다운로드한 위젯은 내 보관함에 저장되며 언제든지 수정하거나 삭제할 수 있습니다.",
+            "practical_implementation_ko": "Firebase Firestore를 활용하여 위젯 메타데이터(제목, 크리에이터, 좋아요 수, JSON 레이아웃 다운로드 링크)를 관리하고 페이징 조회 기능 구현."
+          },
+          {
+            "feature_ko": "원클릭 시스템 위젯 배포 엔진",
+            "user_action_and_behavior_ko": "마켓이나 빌더에서 만든 위젯을 사용자의 스마트폰 홈 화면에 안드로이드 시스템 네이티브 위젯 형태로 직접 등록합니다. 적용 버튼 클릭 시 OS의 AppWidgetManager를 통해 홈 화면 위젯 추가 요청 팝업이 호출됩니다.",
+            "practical_implementation_ko": "Android Native Platform Channel을 통해 Kotlin으로 작성된 AppWidgetProvider 모듈과 연동하여 동적 뷰(RemoteViews) 생성 및 갱신 처리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 마켓플레이스 탭",
+            "contents_and_actions_ko": "인기/최신 위젯 썸네일 피드 제공. 검색 및 카테고리 필터링 기능. 위젯 카드 터치 시 상세 정보 및 다운로드/적용 화면으로 이동."
+          },
+          {
+            "screen_ko": "노코드 빌더 캔버스 화면",
+            "contents_and_actions_ko": "선택한 템플릿의 실시간 미리보기 제공. 하단 속성 패널에서 색상, 텍스트, 위젯 크기 조정. 저장 및 마켓 공유 버튼 제공."
+          },
+          {
+            "screen_ko": "내 보관함 및 설정 화면",
+            "contents_and_actions_ko": "다운로드 및 직접 제작한 위젯 목록 관리. 홈 화면에 이미 배치된 위젯 상태 확인 및 삭제/업데이트 관리."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크(Flutter)를 사용하여 iOS/Android 공통 UI 및 마켓플레이스 로직을 빠르게 구축하고, 안드로이드 홈 화면 위젯 연동을 위해 Native Kotlin 코드로 AppWidgetProvider 인터페이스를 구현합니다. 가볍고 빠른 상태관리를 위해 Provider 또는 Riverpod을 도입하며, 백엔드는 Firebase(Auth, Firestore, Cloud Storage)를 사용하여 서버 구축 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "WidgetTemplate (id, title, creatorId, layoutJson, previewImageUrl, downloadCount): 마켓에 등록된 위젯의 메타데이터로 Firebase Firestore에 저장 및 실시간 조회.",
+          "UserLocalWidget (localId, templateId, customSettingsJson, isInstalled): 사용자가 다운로드하거나 수정한 위젯의 로컬 상태로 SQLite/Room 또는 SharedPreferences에 저장하여 오프라인에서도 보관함 유지.",
+          "AppWidgetState: 안드로이드 홈 화면에 배치된 실제 위젯 인스턴스 ID와 연결된 위젯 데이터 매핑 정보로 SharedPreferences에 저장."
+        ],
+        "mvp_scope_ko": "1인 개발 MVP는 3가지 기본 템플릿(디지털 시계, 날씨 요약, 미니 메모)을 제공하는 노코드 커스텀 빌더와, 제작한 위젯을 안드로이드 홈 화면에 시스템 위젯으로 등록하는 핵심 배포 기능에 집중합니다. 서버 마켓플레이스 공유 기능은 샘플 공유 형태로 축소하고, 추후 업데이트에서 클라우드 마켓플레이스를 본격 도입합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 위젯 렌더링 및 네이티브 연동 프로토타입",
+            "deliverable_and_check_ko": "Flutter에서 생성한 커스텀 JSON 레이아웃을 Android AppWidgetProvider(RemoteViews)를 통해 홈 화면에 정상적으로 렌더링하고 갱신할 수 있는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 노코드 빌더 및 커스텀 UI 구현",
+            "deliverable_and_check_ko": "사용자가 앱 내에서 위젯의 배경색, 폰트, 표시 항목을 변경하면 실시간 미리보기에 반영되고 로컬에 저장되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 마켓플레이스 연동 및 MVP 완성",
+            "deliverable_and_check_ko": "Firebase를 연동하여 샘플 위젯 목록을 불러오고, 다운로드 후 홈 화면에 원클릭으로 배치하는 전체 사용자 흐름 테스트."
+          }
+        ],
+        "possible_extensions_ko": "Wear OS 기반 스마트워치 커버 디스플레이 위젯 지원 확대, 크리에이터 수익화(프리미엄 위젯 마켓), 애니메이션 효과가 포함된 다이나믹 위젯 템플릿 추가.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 백그라운드 프로세스 제한 및 위젯 갱신 주기(AppWidgetManager 제한)로 인한 실시간 데이터 동기화 지연 가능성 확인 필요.",
+          "사용자가 직접 생성한 레이아웃 JSON이 악성 코드나 비정상적인 메모리 점유를 유발하지 않도록 렌더링 파서의 안전성 검증 방안 결정 필요.",
+          "현재 설계는 개발 설계 초안이며 실제 기기별 최적화 및 배포 테스트는 수행되지 않음."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T08:15:38+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1917,
+        "candidatesTokenCount": 1938,
+        "totalTokenCount": 6705,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1917
+          }
+        ],
+        "thoughtsTokenCount": 2850,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:1630710367": {
+      "app_key": "apple:1630710367",
+      "name": "BUMP - ショートドラマ / Short Drama",
+      "developer": "emole株式会社",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/bump-%E3%82%B7%E3%83%A7%E3%83%BC%E3%83%88%E3%83%89%E3%83%A9%E3%83%9E-short-drama/id1630710367",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1630710367",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 소개문에 따르면, BUMP는 1~3분 분량의 세로/가로형 숏폼 드라마와 애니메이션을 스트리밍하는 서비스입니다. 사용자는 출퇴근이나 대기 시간 등의 틈새 시간에 자극적이고 몰입감 있는 서사를 소비하며, '기다리면 무료'나 광고 시청 모델을 통해 비용 부담 없이 콘텐츠를 즐깁니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 500만 다운로드 돌파, 1~3분 분량의 숏폼 드라마 및 애니메이션 제공, 기다리면 무료 및 광고 시청 기반 무료 시청 구조, 다양한 장르(불륜, 복수, 로맨스 등) 포함.",
+          "한계점: 영상 스트리밍 인프라의 구체적 기술 사양, 저작권 계약 조건, 실제 서버 트래픽 비용 및 상세한 수익 정산 구조는 스토어 정보만으로 파악 불가."
+        ],
+        "valuable_elements_ko": [
+          "1~3분의 극단적으로 짧은 호흡: 현대인의 자투리 시간에 최적화되어 이탈률을 낮추고 높은 몰입감을 유발함.",
+          "기다리면 무료 및 광고 연동 모델: 결제 저항감을 낮추면서도 지속적인 앱 체류를 유도하는 효과적인 리텐션 장치.",
+          "갈등 중심의 후크 서사: 시작하자마자 긴장감을 주는 스토리텔링 구조로 다음 화 시청을 강하게 유도함."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마이크로 비즈니스 드라마 러닝",
+            "core_idea_ko": "1~3분 길이의 직장 내 갈등 및 협상 드라마를 시청하고, 결정적인 순간에 사용자가 직접 대화 선택지를 골라 결과를 확인하는 인터랙티브 마이크로 러닝 앱입니다.",
+            "what_to_keep_ko": "1~3분의 짧은 영상 포맷과 긴장감 있는 갈등 상황 중심의 스토리텔링 구조를 계승하여 학습의 지루함을 없애고 몰입도를 높입니다.",
+            "what_to_change_ko": "단순 시청에서 벗어나 분기점 선택에 따른 인터랙티브 요소를 도입하고, 오락성 콘텐츠를 직무 역량 및 소프트 스킬 향상 콘텐츠로 전환합니다.",
+            "mobile_use_or_play_ko": "앱을 켜고 2분짜리 상사와의 갈등 상황 드라마를 시청하다가 중반부에 제시되는 두 가지 대응 선택지 중 하나를 터치하면, 곧바로 선택에 따른 피드백 영상이 재생되고 역량 포인트가 적립됩니다.",
+            "key_features_ko": [
+              "분기형 인터랙티브 숏폼 재생기",
+              "일일 3분 직무 역량 미션 및 보상 체계",
+              "선택지별 통계 및 전문가 해설 클립"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 고비용의 실사 촬영 대신 시나리오 기반 텍스트와 일러스트, 가벼운 TTS를 조합한 인터랙티브 비주얼 노벨 형태로 MVP를 구축하여 서버 및 제작 비용을 대폭 절감합니다.",
+            "strengths_limits_ko": "장점은 실용성과 재미를 동시에 잡아 학습 앱의 고질적인 이탈률을 낮출 수 있으나, 약점은 고품질의 콘텐츠를 지속적으로 수급하거나 제작하는 리소스가 크다는 점입니다."
+          },
+          {
+            "title_ko": "스토리텔링 로컬 다이닝 가이드",
+            "core_idea_ko": "동네 숨은 맛집의 창업 비화나 메뉴 개발 스토리를 1~3분 미니 다큐멘터리 쇼츠로 감상하고, 시청 완료 시 발급되는 '비밀 쿠폰'으로 현장 방문을 유도하는 로컬 미식 앱입니다.",
+            "what_to_keep_ko": "짧고 강렬한 후크가 있는 내러티브 중심의 쇼츠 포맷과 다음 콘텐츠 해금을 위한 시청 연계 보상 메커니즘을 유지합니다.",
+            "what_to_change_ko": "가상 드라마 시청에서 실제 로컬 상권의 소상공인 마케팅 및 오프라인 예약·할인 혜택 연계로 사용 목적을 실용적으로 전환합니다.",
+            "mobile_use_or_play_ko": "출근 길에 2분짜리 동네 수제버거 가게 사장님의 흑역사 극복기 영상을 보고, 영상 끝에 해금된 '시크릿 사이드 메뉴 쿠폰'을 받아 주말에 매장을 방문해 사용합니다.",
+            "key_features_ko": [
+              "로컬 상점 밀착형 숏폼 피드",
+              "영상 시청 완료 시 해금되는 타임리밋 쿠폰",
+              "위치 기반 맛집 지도 및 즉시 예약 연계"
+            ],
+            "solo_mvp_and_effort_ko": "지역 소상공인들과 직접 제휴하여 스마트폰으로 촬영한 가벼운 숏폼 영상으로 초기 데이터베이스를 채우고, 복잡한 스트리밍 서버 대신 가벼운 클라우드 영상 저장소를 활용해 1인 개발 부담을 줄입니다.",
+            "strengths_limits_ko": "장점은 소상공인 광고 수요와 연계하여 명확한 비즈니스 모델을 그릴 수 있지만, 초기 영업 및 지역별 콘텐츠 확보를 위한 발품과 유지보수 공수가 크다는 한계가 있습니다."
+          },
+          {
+            "title_ko": "1분 오피스 케이스 스터디 토론",
+            "core_idea_ko": "직장에서 흔히 발생하는 소통 오류나 부당한 상황을 1분 만에 극화한 숏폼을 보고, 다른 사용자들과 투표 및 댓글로 의견을 나누며 정답을 찾아가는 커뮤니티형 앱입니다.",
+            "what_to_keep_ko": "일상적이면서도 공감대를 강하게 자극하는 갈등 상황 묘사 방식과 짧은 호흡의 영상 소비 패턴을 그대로 가져옵니다.",
+            "what_to_change_ko": "일방향 시청에 머무는 기존 스트리밍과 달리, 시청 후 사용자 간 의견 대립과 투표 결과 공유 등 커뮤니티 인터랙션을 핵심 서비스 흐름으로 확장합니다.",
+            "mobile_use_or_play_ko": "점심 시간에 1분짜리 직장 내 메신저 오해 상황 쇼츠를 보고, '누가 더 잘못했나' 투표에 참여한 뒤 다른 사용자들의 다양한 댓글과 의견을 확인하며 공감대를 형성합니다.",
+            "key_features_ko": [
+              "직장인 공감형 1분 갈등 숏폼",
+              "실시간 투표 및 입장별 커뮤니티 토론장",
+              "인기 사연 리포트 및 주간 베스트 토론 선정"
+            ],
+            "solo_mvp_and_effort_ko": "고비용의 드라마 제작 대신 애니메이션 툴이나 재연 웹툰 컷신에 TTS를 결합한 라이트한 영상 제작 방식을 채택하고, 커뮤니티 백엔드는 BaaS를 활용하여 1인이 빠르게 구현합니다.",
+            "strengths_limits_ko": "장점은 높은 바이럴성과 자발적인 유저 참여를 기대할 수 있으나, 약점은 커뮤니티 내 과도한 분쟁이나 악성 댓글 관리를 위한 모니터링 체계가 필수적이라는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 학습 및 자기계발에 초점을 맞추어 실용성을 높였으나 영상 제작 난이도가 높고, 두 번째 아이디어는 로컬 커머스와 연계하여 수익화 가능성이 뚜렷한 반면 영업 부담이 큽니다. 세 번째 아이디어는 커뮤니티 참여를 유도해 바이럴에 유리하지만 건전한 토론 문화 유지 관리가 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "마이크로 비즈니스 드라마 러닝 아이디어는 원본 BUMP의 '몰입감 있는 1~3분 서사 구조'와 '기다림/해금 메커니즘'의 강점을 가장 직관적으로 계승하면서도, 단순한 오락 소비를 넘어 실질적인 역량 향상이라는 가치를 더해 1인 개발자가 차별성을 확보하기에 가장 매력적이고 균형 잡힌 기획입니다. 단, 고품질 영상 수급 문제를 해결하기 위해 초기에는 텍스트와 일러스트 중심의 인터랙티브 형태로 가볍게 시작하는 타협이 필요합니다.",
+        "next_questions_ko": [
+          "1인 개발 환경에서 대용량 숏폼 비디오 스트리밍 서버 비용과 트래픽 부하를 어떻게 최소화할 것인가?",
+          "사용자가 직접 참여하는 인터랙티브 선택지 시스템의 데이터 구조와 상태 관리를 효율적으로 설계할 방안은 무엇인가?",
+          "초기 콘텐츠 수급을 위해 자체 제작과 외부 크리에이터 제휴 중 어떤 방식을 우선할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:32:39+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 2262,
+        "candidatesTokenCount": 2182,
+        "totalTokenCount": 8048,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2262
+          }
+        ],
+        "thoughtsTokenCount": 3604,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1630710367",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마이크로 비즈니스 드라마 러닝",
+        "project_goal_and_audience_ko": "바쁜 출퇴근 시간이나 자투리 시간을 활용하는 직장인 및 취업 준비생을 타깃으로 합니다. 지루한 이론 학습 대신 1~3분 분량의 직장 내 갈등 상황 드라마를 통해 비즈니스 소프트 스킬(협상, 소통 등)을 흥미롭고 직관적으로 체득할 수 있도록 돕는 모바일 앱입니다.",
+        "source_relation_and_difference_ko": "원본 BUMP의 핵심 경험인 '1~3분의 극단적으로 짧은 호흡', '긴장감 있는 갈등 중심의 서사 구조', '기다림 및 광고 시청을 통한 콘텐츠 해금 모델'을 그대로 계승했습니다. 차별점으로는 단순 오락성 시청에서 벗어나 사용자가 직접 분기점의 대화 선택지를 고르는 인터랙티브 요소를 결합하고, 콘텐츠를 직무 역량 향상이라는 실용적 가치로 전환했습니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행해 오늘의 추천 직무 갈등 시나리오를 선택합니다. 2분 분량의 대화 및 상황극(일러스트 및 텍스트 기반)을 몰입해서 시청하다가 중반부에 도달하면 상사나 동료의 압박에 대응할 두 가지 선택지 중 하나를 터치합니다. 선택 즉시 상대방의 반응과 전문가의 해설 피드백이 출력되며, 역량 포인트가 적립되어 성취감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "분기형 인터랙티브 숏폼 재생기",
+            "user_action_and_behavior_ko": "사용자가 시나리오 영상을 시청하는 동안 특정 시점에서 일시 정지되며 두 개의 선택지 버튼이 활성화됩니다. 버튼을 누르면 즉시 결과 분기로 이동하여 피드백 화면을 보여줍니다.",
+            "practical_implementation_ko": "Jetpack Compose의 상태 관리(State)를 활용해 타임라인에 따른 UI 전환을 구현하고, 시나리오 노드 구조를 정의한 JSON 파일을 파싱하여 화면 흐름을 제어합니다."
+          },
+          {
+            "feature_ko": "일일 3분 미션 및 보상 체계",
+            "user_action_and_behavior_ko": "매일 새로운 직무 시나리오가 해금되며, 이를 완료하면 역량 포인트와 뱃지를 획득하여 연속 학습 기록을 유지할 수 있습니다.",
+            "practical_implementation_ko": "로컬 SQLite(Room) 데이터베이스를 활용하여 사용자의 마지막 접속일, 클리어한 시나리오 ID, 누적 포인트를 안전하게 저장하고 갱신합니다."
+          },
+          {
+            "feature_ko": "선택지 통계 및 해설 피드백",
+            "user_action_and_behavior_ko": "선택을 마친 후 다른 사용자들이 어떤 선택을 했는지 비율 통계를 확인하고, 올바른 대응 방식에 대한 짧은 전문가 해설 텍스트를 읽습니다.",
+            "practical_implementation_ko": "MVP 단계에서는 로컬에 사전 정의된 가상 통계 데이터를 표시하고, 향후 백엔드 API 연동을 위한 인터페이스 구조를 미리 설계합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 / 시나리오 목록 화면",
+            "contents_and_actions_ko": "오늘의 추천 미션 카드, 카테고리별 시나리오 리스트, 상단에 누적 포인트 및 연속 학습 일수 표시. 터치 시 시나리오 상세로 이동."
+          },
+          {
+            "screen_ko": "인터랙티브 드라마 플레이어 화면",
+            "contents_and_actions_ko": "캐릭터 일러스트, 대사 텍스트, 가벼운 효과음/오디오 재생. 중반부 도달 시 하단에 2개의 선택지 버튼 노출 및 터치 시 분기 전환."
+          },
+          {
+            "screen_ko": "결과 및 해설 피드백 화면",
+            "contents_and_actions_ko": "선택에 따른 상대방의 반응 결과 영상/애니메이션, 타 사용자 선택 비율 통계, 전문가 해설 제공. '완료' 버튼 터치 시 홈으로 복귀."
+          },
+          {
+            "screen_ko": "마이페이지 / 통계 화면",
+            "contents_and_actions_ko": "사용자 누적 역량 포인트, 획득한 소프트 스킬 뱃지 목록, 학습 히스토리 확인."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브 환경에서 Kotlin과 Jetpack Compose를 사용하여 가볍고 반응성이 뛰어난 UI를 구현합니다. 대규모 동영상 스트리밍 서버 구축의 부담을 줄이기 위해, 초기 MVP는 고비용 실사 영상 대신 일러스트와 텍스트, 가벼운 오디오를 조합한 비주얼 노벨 방식으로 시나리오를 구성합니다. 상태 관리는 ViewModel을 활용하여 UI와 비즈니스 로직을 깔끔하게 분리합니다.",
+        "data_and_storage_ko": [
+          "UserProfile: 사용자 고유 ID, 닉네임, 누적 역량 포인트, 연속 학습일 (Room DB 저장)",
+          "ScenarioContent: 시나리오 ID, 타이틀, 대사 노드 리스트, 선택지 및 분기 조건 (로컬 JSON 파일로 관리)",
+          "UserProgress: 시나리오별 클리어 여부, 선택한 선택지 기록, 획득 일시 (Room DB 저장)"
+        ],
+        "mvp_scope_ko": "실사 영상 제작 및 서버 인프라 구축 비용을 배제하기 위해, 일러스트와 텍스트 기반의 인터랙티브 시나리오 플레이어 형태로 구현합니다. 총 3개의 핵심 직무 시나리오, 기본 선택지 분기, 포인트 및 로컬 저장 기능만 포함하여 1인 개발자가 단기간에 완성하고 핵심 재미를 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 UI 구조 및 JSON 시나리오 파서 구현",
+            "deliverable_and_check_ko": "Jetpack Compose를 이용한 홈 화면과 플레이어 기본 레이아웃 구성. JSON 파일로부터 대사와 선택지 데이터를 정상적으로 불러오는가 확인."
+          },
+          {
+            "stage_ko": "2단계: 인터랙티브 분기 플레이어 로직 구현",
+            "deliverable_and_check_ko": "선택지 터치에 따라 다음 노드로 매끄럽게 전환되고 결과 화면이 출력되는지 상태 관리 로직 테스트."
+          },
+          {
+            "stage_ko": "3단계: 일일 미션 및 로컬 DB 저장 연동",
+            "deliverable_and_check_ko": "Room DB를 이용해 시나리오 클리어 상태와 획득 포인트가 앱 재시작 후에도 유지되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: UI 폴리싱 및 전체 사용자 흐름 검토",
+            "deliverable_and_check_ko": "애니메이션 효과와 사운드를 보완하고, 앱 실행부터 시나리오 완료까지의 흐름에 어색함이 없는지 점검."
+          }
+        ],
+        "possible_extensions_ko": "정식 실사 영상 클립 도입, 사용자 참여형 시나리오 창작 및 공유 플랫폼, 동료들과 함께 토론하는 커뮤니티 기능.",
+        "risks_and_open_decisions_ko": [
+          "고품질 시나리오 콘텐츠 수급의 지속성 문제 (해결 방안: 기획 초기 단계에서 확장 가능한 템플릿 구조를 마련하고 직접 작성 또는 AI 보조 활용 검토)",
+          "학습 목적과 오락적 재미 사이의 균형 조절 (확인 방법: 소규모 플레이테스트를 통해 지루하지 않고 긴장감이 유지되는지 지속 검증)"
+        ],
+        "draft_status_ko": "본 문서는 원본 앱 BUMP의 숏폼 몰입 경험을 참고하여 기획된 1인 모바일 개발 설계 초안이며, 실제 구현 및 사용자 테스트는 아직 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-05T08:33:08+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 3014,
+        "candidatesTokenCount": 1952,
+        "totalTokenCount": 7650,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3014
+          }
+        ],
+        "thoughtsTokenCount": 2684,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:336377331": {
+      "app_key": "apple:336377331",
+      "name": "UPS",
+      "developer": "UPS",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/ups/id336377331",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:336377331",
+        "product_kind": "app",
+        "original_experience_ko": "UPS 앱은 배송 중인 패키지의 위치와 상태를 투명하게 추적하고 관리하여 사용자에게 안심을 제공하는 물류 서비스입니다. 스토어 설명에 따르면 깔끔하고 반응성 좋은 UI와 핵심에 집중한 기능을 통해 사용성을 극대화합니다. AI 해석에 따르면 실시간 추적, 푸시 알림, 직관적인 UI가 장점이나, 실제 백엔드 연동 및 API 보안 구조는 확인되지 않습니다.",
+        "source_facts_and_limitations_ko": [
+          "사실: 스토어 소개문에서 앱이 배우기 쉽고 현대적이며 반응형 UX를 제공하며 패키지 상태 추적 기능을 지원한다고 명시함.",
+          "한계: 실제 물류 시스템 연동 방식, 데이터 업데이트 주기, API 제공 여부, 보안 처리에 대한 정보는 스토어 내용만으로 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 물류 데이터를 직관적인 타임라인으로 단순화하여 한눈에 파악하게 하는 UI 설계",
+          "상태 변화에 따른 적시 푸시 알림을 통해 배송 과정의 불안감을 해소하는 경험",
+          "단일 목적(패키지 추적)에 집중하여 군더더기 없이 빠르고 명확한 사용 흐름 제공"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "당근이동부",
+            "core_idea_ko": "개인 간 중고 거래 시 물품의 직거래 이동 경로, 택배 발송 상태, 정산 단계를 통합 추적하고 관리하는 앱.",
+            "what_to_keep_ko": "단일 목적의 추적 흐름, 타임라인 형태의 시각화, 상태 변화 알림 기능을 계승합니다.",
+            "what_to_change_ko": "일반 택배뿐 아니라 직거래 장소 이동 및 거래금액 정산 단계까지 포함하여 물류와 거래 과정을 결합한 확장된 규칙을 적용합니다.",
+            "mobile_use_or_play_ko": "사용자가 거래 등록 후 송장번호 또는 직거래 위치를 입력하면, 지도 및 타임라인으로 상대방의 이동과 배송 상황이 갱신되며 알림을 받습니다.",
+            "key_features_ko": [
+              "거래 단계별 타임라인 시각화",
+              "직거래 실시간 위치 공유 연동",
+              "정산 완료 알림 및 상태 변경 관리"
+            ],
+            "solo_mvp_and_effort_ko": "외부 택배 API 연동 대신 사용자가 직접 상태를 입력하거나 수동으로 갱신하는 기능부터 시작하는 MVP. 난이도는 보통이며 로컬 DB와 푸시 알림 구현이 필요합니다.",
+            "strengths_limits_ko": "중고 거래의 불안함을 해소하는 명확한 장점이 있으나, 상대방의 협조나 수동 입력 의존도가 높다는 한계가 있습니다."
+          },
+          {
+            "title_ko": "무빙패스",
+            "core_idea_ko": "이사 과정이나 대형 가전·가구 배송 및 설치 일정을 단계별로 실시간 추적하고 일정 지연을 방지하는 라이프사이클 관리 앱.",
+            "what_to_keep_ko": "불안감을 없애주는 투명한 상태 시각화와 적시 알림 시스템을 계승합니다.",
+            "what_to_change_ko": "단순한 단건 패키지 이동을 넘어, 여러 업체의 복합 일정(사다리차, 본품 배송, 설치)을 병렬 타임라인으로 관리합니다.",
+            "mobile_use_or_play_ko": "사용자가 이사 일정을 등록하면 각 공정(출발, 도착, 사다리차 대기, 설치 완료)별로 타임라인이 갱신되며 푸시로 진행 상황을 파악합니다.",
+            "key_features_ko": [
+              "멀티 타임라인 병렬 관리",
+              "현장 담당자 직통 연락 및 상태 변경",
+              "D-day 기반 리마인더 알림"
+            ],
+            "solo_mvp_and_effort_ko": "사용자가 직접 체크리스트 형태로 단계를 갱신하는 수동 입력형 앱으로 MVP 구축. 1인 개발이 가능하며 UI/UX 완성도가 핵심입니다.",
+            "strengths_limits_ko": "이사라는 특수 상황에서 높은 유용성을 제공하지만, B2B 물류 업체와의 데이터 제휴가 없어 수동 입력에 의존해야 할 수 있습니다."
+          },
+          {
+            "title_ko": "리턴패스",
+            "core_idea_ko": "해외 직구 상품의 국제 배송, 까다로운 세관 통관, 그리고 번거로운 반품·교환 프로세스 전체를 통합 추적하는 전문 앱.",
+            "what_to_keep_ko": "복잡한 프로세스를 단순화하여 안심을 주는 UI와 상태 변화 추적 메커니즘을 계승합니다.",
+            "what_to_change_ko": "일반 배송 조회를 넘어 통관 조회(관세청 연동)와 반품 역배송 서류 생성 기능을 핵심으로 결합합니다.",
+            "mobile_use_or_play_ko": "해외 쇼핑몰 주문 번호를 입력하면 국제 운송장과 세관 통관 단계를 거쳐 국내 배송까지 원스톱으로 추적하고, 반품 시 역방향 프로세스를 안내받습니다.",
+            "key_features_ko": [
+              "국제 물류 및 관세청 통관 단계 상세 분할 조회",
+              "반품 서류 안내 및 수거 일정 관리",
+              "시차 고려한 실시간 상태 푸시"
+            ],
+            "solo_mvp_and_effort_ko": "공개된 통관 조회 오픈 API 및 수동 운송장 등록을 활용한 앱 형태로 MVP 구축. 데이터 파싱 공수가 듭니다.",
+            "strengths_limits_ko": "해외 직구족에게 강력한 차별점을 제공하나, 국가별/택배사별 파서 유지보수 부담이 큽니다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 모두 UPS의 '상태 추적 및 불안 해소'라는 핵심 경험을 계승하되, 대상 도메인을 각각 중고 거래(당근이동부), 이사/대형 설치(무빙패스), 해외 직구/반품(리턴패스)으로 확장했습니다. 당근이동부는 일상적 범용성과 접근성이 좋고, 무빙패스는 복합 일정 관리에 강점이 있으며, 리턴패스는 전문적인 통관·반품 처리에 특화되어 있습니다. 제작 부담 측면에서는 수동 입력 기반의 MVP로 시작할 수 있어 모두 1인 개발이 가능합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "당근이동부는 최근 활성화된 개인 간 거래 시장에서 실질적인 안전과 투명성 니즈를 정확히 공략합니다. 복잡한 외부 물류 API에 전적으로 의존하지 않고 수동 입력 및 위치 권한 등을 조합한 MVP로 시작할 수 있어 1인 개발 현실성이 높고, UPS의 핵심 가치인 '안심'을 가장 직관적으로 확장할 수 있습니다.",
+        "next_questions_ko": [
+          "중고 거래 시 사용자가 자발적으로 상태를 업데이트하거나 위치를 공유할 동기를 어떻게 부여할 것인가?",
+          "외부 택배사 API 없이 수동 입력만으로 사용자의 지속적인 재방문을 유도할 수 있는 추가 가치는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T08:37:55+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1203,
+        "candidatesTokenCount": 1795,
+        "totalTokenCount": 5547,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1203
+          }
+        ],
+        "thoughtsTokenCount": 2549,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:336377331",
+        "product_kind": "app",
+        "selected_concept_title_ko": "당근이동부",
+        "project_goal_and_audience_ko": "개인 간 중고 거래 시 물품의 직거래 이동 경로와 택배 발송, 정산 과정을 한눈에 추적하고 관리하여 거래 과정의 불안감을 해소하고자 하는 중고 거래 이용자들을 위한 모바일 앱입니다.",
+        "source_relation_and_difference_ko": "UPS 앱에서 영감받은 단일 목적의 추적 흐름, 타임라인 시각화, 상태 변화 알림 기능을 유지하면서, 단순 물류 배송을 넘어 직거래 이동 경로 공유와 정산 단계까지 C2C 거래 전 과정을 통합 관리하도록 확장했습니다.",
+        "core_user_experience_ko": "사용자는 거래 등록 시 직거래 위치나 택배 송장번호를 입력합니다. 시스템은 타임라인 형태로 현재 거래 단계를 시각화하며, 상대방의 위치 갱신이나 상태 변경 시 푸시 알림을 보내어 투명한 소통과 안전한 거래를 유도합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "거래 단계별 타임라인 시각화",
+            "user_action_and_behavior_ko": "사용자가 거래 시작, 이동 중, 도착, 정산 완료 등의 상태를 선택하거나 갱신하면, UI 타임라인이 실시간으로 갱신되어 현재 진행 상황을 명확하게 파악할 수 있습니다.",
+            "practical_implementation_ko": "Flutter 또는 React Native를 활용해 컴포넌트 기반 타임라인 UI를 구현하고, 상태 코드를 기반으로 아이콘과 색상이 동적으로 변하도록 설계합니다."
+          },
+          {
+            "feature_ko": "직거래 실시간 위치 연동",
+            "user_action_and_behavior_ko": "직거래 시 양측이 위치 공유를 허용하면 지도 상에서 상대방의 대략적인 접근 경로와 거리를 확인하여 약속 장소 지각 등의 불안감을 줄입니다.",
+            "practical_implementation_ko": "Geolocator 패키지와 로컬 상태 관리(또는 간이 WebSocket/Polling)를 활용해 일정 주기마다 위치 좌표를 갱신하고 지도 SDK에 마커로 표시합니다."
+          },
+          {
+            "feature_ko": "정산 및 상태 변경 알림",
+            "user_action_and_behavior_ko": "거래 완료 버튼 누름 또는 송금 완료 시 상대방에게 즉시 알림이 전송되며, 전체 거래 내역이 완료 상태로 아카이빙됩니다.",
+            "practical_implementation_ko": "Firebase Cloud Messaging(FCM)을 연동하여 상태 변경 이벤트 발생 시 타기팅 푸시 알림을 발송합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "거래 목록 및 대시보드 화면",
+            "contents_and_actions_ko": "현재 진행 중인 중고 거래 카드 목록 표시, 각 거래의 요약 상태 및 타임라인 요약 제공, 신규 거래 등록 버튼 배치."
+          },
+          {
+            "screen_ko": "거래 상세 및 타임라인 화면",
+            "contents_and_actions_ko": "선택한 거래의 상세 정보(송장번호 또는 직거래 위치), 단계별 타임라인, 상태 변경 버튼 및 위치 공유 지도 뷰어 제공."
+          },
+          {
+            "screen_ko": "거래 등록 및 수정 화면",
+            "contents_and_actions_ko": "거래 방식(직거래/택배) 선택, 상대방 정보 입력, 직거래 장소 지정 또는 송장번호 입력 후 저장."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 선택하여 안드로이드 환경에서 빠른 UI 프로토타이핑과 원활한 위치/알림 패키지 연동을 도모합니다. 상태관리는 Provider 또는 Riverpod을 사용하고, 초기 단계는 외부 대형 서버 없이 로컬 SQLite/Hive 저장소와 간이 백엔드(또는 Firebase Firestore)를 결합하여 구현합니다.",
+        "data_and_storage_ko": [
+          "TradeObject: id, title, trade_type(direct/delivery), status(registered, moving, arrived, settled), tracking_number, location_coords, updated_at 필드를 포함합니다.",
+          "Local Storage: 앱 실행 시 SQLite(sqflite) 또는 Hive를 통해 오프라인 환경에서도 거래 목록과 타임라인 상태가 유지되도록 저장 및 로드합니다.",
+          "Cloud Sync: 멀티유저 간 실시간 연동을 위해 Firebase Firestore의 문서 구독(snapshot listener)을 활용해 상태 변화를 실시간 동기화합니다."
+        ],
+        "mvp_scope_ko": "외부 택배 API 연동이나 복잡한 결제 모듈 연동을 배제하고, 사용자가 직접 거래 상태를 수동으로 변경하거나 위치 정보를 입력하는 기능, 로컬 DB 기반의 타임라인 및 알림 기능만 포함하여 1인이 빠르게 제작 가능한 최소 유효 제품을 구성합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 데이터 모델 정의",
+            "deliverable_and_check_ko": "Flutter 프로젝트 생성, SQLite/Hive 스키마 작성 및 기본 거래 목록 UI 스텁 구현. 앱 구동 시 로컬 데이터가 정상 로드되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 타임라인 UI 및 상태 변경 로직 구현",
+            "deliverable_and_check_ko": "거래 상세 타임라인 화면 제작, 상태 버튼 클릭 시 단계별 UI 전환 및 로컬 DB 저장 확인."
+          },
+          {
+            "stage_ko": "3단계: 위치 권한 및 알림 연동 테스트",
+            "deliverable_and_check_ko": "지도 SDK 연동 및 로컬 푸시 알림 트리거 구현. 에뮬레이터 환경에서 위치 변경 및 알림 수신 흐름 검증."
+          }
+        ],
+        "possible_extensions_ko": "정식 택배사 API 연동, 간편송금 서비스(토스/카카오페이) 딥링크 연동, 거래 후기 및 평가 시스템, 위치 기반 사기 이력 조회 연동.",
+        "risks_and_open_decisions_ko": [
+          "상대방이 앱을 설치하지 않았거나 수동 입력에 협조하지 않을 경우 데이터 갱신이 누락될 수 있는 인적 한계 존재.",
+          "위치 정보 공유 시 프라이버시 및 배터리 소모 이슈에 대한 최적화 방안 추가 검토 필요.",
+          "Firebase 무료 티어의 제한 사항을 고려한 데이터 구조 최적화 결정 과제."
+        ],
+        "draft_status_ko": "본 문서는 '당근이동부' 앱의 1인 개발을 위한 설계 초안이며, 실제 실기기 테스트, 위치 정확도 최적화, 보안성 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-05T08:38:12+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1787,
+        "candidatesTokenCount": 1637,
+        "totalTokenCount": 5879,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1787
+          }
+        ],
+        "thoughtsTokenCount": 2455,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6817019580": {
+      "app_key": "apple:6817019580",
+      "name": "Door Kickers 2",
+      "developer": "KILLHOUSE GAMES SRL",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/us/app/door-kickers-2/id6817019580?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6817019580",
+        "product_kind": "game",
+        "original_experience_ko": "중동을 배경으로 특수 작전 부대를 지휘하는 탑다운 전술 시뮬레이션 게임으로, 실시간 진행 중 언제든 일시 정지하여 정밀한 이동 및 진입 경로를 계획하는 몰입감 넘치는 지휘 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 실시간 일시 정지 전술, 3가지 특수 부대, 파괴 가능한 환경, 90개 이상의 수제 미션 제공.",
+          "해석의 한계: AI의 세부 경로 탐색 알고리즘이나 모바일 터치 최적화 UI의 실제 구동 방식은 스토어 설명만으로 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "실시간 일시 정지(Pause-at-will)를 통한 정밀한 전술 수립 메커니즘",
+          "벽 파괴 및 창문 깨기를 통한 비선형적 침투 경로 개척",
+          "개성 있는 부대별 운용 교리와 장비 특성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "네온 사이버 인필트레이터",
+            "core_idea_ko": "사이버펑크 도시를 배경으로 해커와 안드로이드 분대를 지휘하여 기업 시설에 잠입하고 데이터를 탈취하는 탑다운 잠입 전술 게임.",
+            "what_to_keep_ko": "실시간 일시 정지 기반의 경로 설정 및 분대원 동시 작전 지휘 시스템.",
+            "what_to_change_ko": "물리적 벽 파괴 대신 카메라 해킹, 경비 로봇 교란, 홀로그램 은폐 등 디지털 전술과 잠입 중심 플레이로 전환.",
+            "mobile_use_or_play_ko": "터치 드래그로 분대의 침투 경로를 그리고 해킹 구역에 정지 명령을 배치한 뒤 재생 버튼을 눌러 잠입 과정을 감상 및 수정.",
+            "key_features_ko": [
+              "실시간 타임라인 일시 정지 및 명령 대기열",
+              "해킹 및 교란 오브젝트 인터랙션",
+              "경비 시야각(FOV) 기반 잠입 감지 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반 맵과 단순화된 시야각 체크를 활용하여 1인 개발 가능 범위로 구현 난도 조절.",
+            "strengths_limits_ko": "독창적인 사이버펑크 테마와 시각적 매력도가 높으나, 해킹 상호작용의 밸런스 조정이 과제임."
+          },
+          {
+            "title_ko": "타임라인 택틱스: 역사 속 구출 작전",
+            "core_idea_ko": "시간 여행을 테마로 중세 전장이나 고대 성채에 소규모 특공대를 투입해 아티팩트를 회수하는 탑다운 전술 게임.",
+            "what_to_keep_ko": "일시 정지 상태에서 명령을 내리고 동시에 실행하는 동기화 전술의 재미.",
+            "what_to_change_ko": "총기 중심의 현대전에서 근접 무기, 투사체 방패, 중세 공성 도구 등을 활용한 고전 전술 및 트랩 회피 요소로 변경.",
+            "mobile_use_or_play_ko": "화면상에서 대원들의 이동선을 잇고 방패 벽 세우기 명령을 내린 뒤, 재생을 눌러 적의 화살과 근접 공격을 피하며 진격.",
+            "key_features_ko": [
+              "동기화 명령 예약 시스템",
+              "지형지물 이용 엄폐 및 근접 공방",
+              "투사체 궤적 예측 시각화"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 물리 파괴 대신 정해진 오브젝트 활성화/비활성화 방식으로 구현 부담을 낮춤.",
+            "strengths_limits_ko": "친숙한 역사적 테마로 대중성을 확보할 수 있으나, 근접 전투 타격감 구현의 완성도가 중요함."
+          },
+          {
+            "title_ko": "마르스 메딕 소방대: 화성 재난 구조",
+            "core_idea_ko": "화성 기지에서 재난 발생 시 로봇 구조대와 구급 요원을 지휘하여 인명 구조와 시설을 복구하는 탑다운 전술 시뮬레이션.",
+            "what_to_keep_ko": "제한된 자원과 인원을 적재적소에 배치하고 동선을 최적화하는 실시간 계획 지휘 메커니즘.",
+            "what_to_change_ko": "전투와 테러리스트 제압 대신 구조, 화재 진압, 유독가스 차단 등 비전투 재난 구조 메커니즘으로 완전 전환.",
+            "mobile_use_or_play_ko": "무너진 화성 기지 도면에서 대원들의 진입 경로를 지정하고 소화 장비 사용 시점을 예약한 후 재난 확산을 막음.",
+            "key_features_ko": [
+              "재난 확산 시뮬레이션(불길, 가스 유출)",
+              "구조 장비 및 로봇 유닛 특화",
+              "실시간 구조 동선 최적화"
+            ],
+            "solo_mvp_and_effort_ko": "전투 AI 구현 대신 단순화된 확산 및 상태 변화 로직으로 1인 개발 부담을 크게 줄임.",
+            "strengths_limits_ko": "전투 피로도가 낮아 넓은 유저층 소화가 가능하나, 긴장감 유발 요소를 재난 연출로 대체해야 함."
+          }
+        ],
+        "concept_comparison_ko": "1안(사이버펑크 잠입)은 시각적 매력도가 높고 원작의 긴장감을 잘 이어받으나 해킹 밸런스 조정이 까다로우며, 2안(중세 타임라인)은 대중적 친숙함이 있으나 타격감 검증이 필요함. 3안(화성 재난 구조)은 폭력성 없는 독창적 테마로 접근성이 좋으나 긴장감 유지가 과제임.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 실시간 일시 정지 기반 전술 수립과 비선형 침투 경험을 사이버펑크 잠입이라는 매력적이고 차별화된 테마로 완벽히 계승하면서도, 총격전 중심의 폭력성을 낮추고 해킹 및 교란이라는 신선한 메커니즘을 결합하여 모바일 플레이어에게 색다른 재미를 줄 수 있기 때문.",
+        "next_questions_ko": [
+          "모바일 터치 환경에서 복잡한 다중 대원 드래그 경로 지정 UI가 얼마나 직관적으로 작동하는가?",
+          "시야각(FOV) 계산과 해킹 상호작용의 연산 부하가 모바일 기기에서 원활하게 유지되는가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:34:35+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1978,
+        "candidatesTokenCount": 1544,
+        "totalTokenCount": 6730,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1978
+          }
+        ],
+        "thoughtsTokenCount": 3208,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6817019580",
+        "product_kind": "game",
+        "selected_concept_title_ko": "네온 사이버 인필트레이터",
+        "project_goal_and_audience_ko": "사이버펑크 도시를 배경으로 해커와 안드로이드 분대를 지휘하여 거대 기업 시설에 잠입하고 데이터를 탈취하는 모바일 탑다운 잠입 전술 게임입니다. 빠르고 복잡한 조작 대신, 깊이 있는 전술 계획과 실시간 일시 정지 메커니즘을 선호하는 전략 게임 팬층을 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작 'Door Kickers 2'의 핵심 경험인 '실시간 일시 정지 기반의 정밀한 경로 설정 및 분대원 동시 작전 지휘' 시스템을 그대로 계승합니다. 차별점으로는 물리적인 벽 파괴와 총격전 중심의 폭력성 대신, 카메라 해킹, 경비 로봇 교란, 홀로그램 은폐 등 디지털 전술과 잠입 중심의 플레이로 전환하여 모바일 플랫폼에 어울리는 세련된 사이버펑크 테마를 구축합니다.",
+        "core_user_experience_ko": "플레이어는 탑다운 시점의 2D 시설 맵에서 각 분대원의 이동 경로를 손가락 드래그로 그립니다. 특정 구역에 도달했을 때 수행할 해킹이나 은폐 등의 행동 명령을 배치하고 플레이 버튼을 누르면 분대원들이 동시에 움직입니다. 경비병의 시야각(FOV)에 노출되거나 위험 상황이 발생하면 언제든 화면을 일시 정지하여 경로를 수정하고 위기를 돌파하는 쾌감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 타임라인 일시 정지 및 명령 대기열",
+            "user_action_and_behavior_ko": "플레이어가 언제든 일시 정지 버튼을 눌러 게임을 멈추고, 드래그로 이동 경로와 대기 지점을 설정합니다. 일시 정지를 해제하면 대기열에 입력된 순서대로 분대원이 이동하여 몰입감 높은 전술 실행을 경험합니다.",
+            "practical_implementation_ko": "상태 패턴(State Machine)을 활용하여 각 에이전트의 행동 상태(대기, 이동, 해킹, 경계)를 관리하고, 명령을 큐(Queue) 구조로 저장하여 시간 축에 따라 순차 실행하는 매니저 모듈을 구현합니다."
+          },
+          {
+            "feature_ko": "경비 시야각(FOV) 및 디지털 교란 시스템",
+            "user_action_and_behavior_ko": "경비 로봇과 카메라가 부채꼴 시야각으로 구역을 스캔합니다. 플레이어는 교란 드론이나 해킹 툴을 사용해 경비의 시야를 일시적으로 차단하거나 패트롤 루틴을 변경하여 들키지 않고 잠입합니다.",
+            "practical_implementation_ko": "2D 그리드 또는 벡터 기반의 시야각 레이캐스트(Raycast) 연산을 통해 플레이어 에이전트가 시야 내에 들어왔는지 판정하고, 교란 아이템 사용 시 해당 경비의 상태를 일정 시간 '혼란' 상태로 전환합니다."
+          },
+          {
+            "feature_ko": "구역 해킹 및 단말기 인터랙션",
+            "user_action_and_behavior_ko": "분대원이 목표 단말기에 도달하면 해킹 명령이 활성화됩니다. 단말기 해킹 완료까지 소요되는 시간 동안 경비의 접근을 막거나 방어 태세를 유지해야 하며, 성공 시 보안문이 열리고 다음 구역으로 진입합니다.",
+            "practical_implementation_ko": "위치 좌표 기반의 트리거 컴포넌트를 배치하여 에이전트가 단말기 반경 내에 정지하면 타이머를 작동시키고, 프로그레스 바 UI를 갱신하며 완료 시 상호작용 가능한 문 객체의 상태를 변경합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 미션 선택 화면",
+            "contents_and_actions_ko": "사이버펑크 기업 빌딩들의 침투 미션 리스트를 확인하고 난이도와 목표를 파악한 뒤 특정 미션을 터치하여 작전 계획 화면으로 진입합니다."
+          },
+          {
+            "screen_ko": "작전 계획 및 전술 맵 화면",
+            "contents_and_actions_ko": "탑다운 2D 맵 전체를 조망하며 분대원의 시작 위치를 확인합니다. 손가락 드래그로 이동 경로를 그리거나 터치 메뉴로 해킹 명령을 배치하고, 상단의 재생/일시 정지 버튼으로 전술 실행을 제어합니다."
+          },
+          {
+            "screen_ko": "미션 결과 및 보상 창",
+            "contents_and_actions_ko": "미션 성공 또는 실패 여부, 소요 시간, 경보 발령 횟수 등을 표시하고, 보상으로 획득한 크레딧을 통해 새로운 해킹 툴이나 장비를 해금합니다."
+          }
+        ],
+        "implementation_approach_ko": "모바일 환경에서 2D 그래픽과 터치 입력 최적화가 용이한 유니티(Unity 2D) 엔진을 채택합니다. C# 스크립트를 통해 에이전트 경로 탐색(A* Pathfinding), 실시간 상태 머신, 터치 제스처 인식 모듈을 구현합니다. 웹 기반 캔버스 구현도 대안이 될 수 있으나 모바일 터치 반응 속도와 패키징 안정성을 위해 유니티 엔진이 가장 적합합니다.",
+        "data_and_storage_ko": [
+          "AgentProfile: 에이전트 ID, 역할(해커/인필트레이터), 이동 속도, 해킹 속도 등 능력치 정보를 담은 JSON 데이터 구조.",
+          "MissionData: 미션 맵 그리드 좌표, 경비 스폰 위치, 단말기 위치, 승리 조건 등이 포함된 레벨 설정 파일.",
+          "SaveData: 플레이어 보유 크레딧, 해금된 장비 리스트, 클리어한 미션 기록을 기기 내부 Local JSON 파일(Application.persistentDataPath)에 저장하고 불러오는 방식."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 2종의 분대원(해커, 인필트레이터), 기본 시야각 FOV를 가진 경비 로봇, 수제작된 3개의 잠입 미션 맵, 그리고 실시간 일시 정지 및 경로 그리기 기능으로 한정합니다. 절차적 생성 캠페인이나 복잡한 멀티스토리 브랜치는 MVP 범위에서 제외하여 1인 개발의 실현 가능성을 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 맵 및 터치 경로 입력 구현",
+            "deliverable_and_check_ko": "2D 그리드 맵을 화면에 렌더링하고, 터치 드래그로 에이전트가 이동할 경로 선을 그리는 프로토타입 제작. 터치 좌표가 정확히 경로 좌표로 변환되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 실시간 일시 정지와 명령 대기열 시스템",
+            "deliverable_and_check_ko": "일시 정지 상태에서 명령을 입력하고 플레이 시 에이전트가 순차적으로 이동하는 상태 머신 로직 구현. 일시 정지/재개 시뮬레이션의 정합성 확인."
+          },
+          {
+            "stage_ko": "3단계: 경비 시야각 및 해킹 상호작용 구현",
+            "deliverable_and_check_ko": "경비의 시야각 내에 에이전트 진입 시 감지되는 판정 로직과 단말기 해킹 타이머 상호작용 구현. 감지 시 알람 상태 전환 확인."
+          },
+          {
+            "stage_ko": "4단계: UI 연동, 미션 결과 및 세이브 시스템",
+            "deliverable_and_check_ko": "미션 성공/실패 화면, 크레딧 보상 지급, 로컬 저장 및 불러오기 기능 통합 후 전체 플레이 흐름 검증."
+          }
+        ],
+        "possible_extensions_ko": "핵심 경험인 일시 정지 잠입 전술을 유지하면서, 절차적으로 무작위 생성되는 엔드리스 기업 침투 모드, 드론 정찰 장비 커스터마이징, 멀티플랫폼 클라우드 세이브 연동 등을 추후 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "작은 모바일 화면에서 복수 에이전트의 복잡한 경로를 세밀하게 드래그하기 어려울 수 있으므로, 웨이포인트 미세 조정 핸들 UI의 UX 설계가 중요 과제입니다.",
+          "다수의 경비 로봇이 동시에 시야각 연산을 수행할 때의 모바일 성능 저하 여부를 프로토타입 단계에서 프로파일링하여 최적화해야 합니다.",
+          "해킹 대기 시간과 경비 패트롤 주기의 밸런스는 실제 플레이테스트를 통해 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 문서입니다."
+      },
+      "plan_at": "2026-12-05T09:35:16+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2544,
+        "candidatesTokenCount": 2208,
+        "totalTokenCount": 6659,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2544
+          }
+        ],
+        "thoughtsTokenCount": 1907,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:f10b754bbffdc7c2cbe4": {
+      "app_key": "itch:f10b754bbffdc7c2cbe4",
+      "name": "Harvest the Field [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://braendie.itch.io/harvest-the-field",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:f10b754bbffdc7c2cbe4",
+        "product_kind": "game",
+        "original_experience_ko": "들판을 경작하고 수확물을 저장소에 채우며 장비를 업그레이드하는 농업 시뮬레이션 경험에, 폭발 위험이라는 돌발 변수를 더해 긴장감과 효율성 관리를 유도하는 게임입니다. (출처: 스토어 소개문 및 AI 해석)",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 콤바인 장비로 들판을 깎고 저장소를 채우며 업그레이드하고 폭발을 피해야 한다는 사실을 확인할 수 있습니다.",
+          "폭발 메커니즘의 구체적인 트리거, 게임의 시점(탑다운, 3D 등), 조작 방식의 상세 내용은 스토어 텍스트만으로는 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "반복적인 수확 작업에 자원 관리와 업그레이드 루프를 결합해 성장 재미를 주는 구조",
+          "단순 파밍에 폭발 위험이라는 리스크를 부여하여 단순 반복 작업을 방지하고 집중도를 높이는 설계"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "에너지 수확자: 과부하 위험",
+            "core_idea_ko": "미래 지구 주변의 우주 쓰레기나 에너지 결정 들판을 로봇 수확기로 깎아내고, 수송선 저장고를 채우면서 장비를 업그레이드하는 탑다운 아케이드 시뮬레이션 게임입니다. 과열(폭발) 게이지를 관리하는 타이밍 요소가 핵심입니다.",
+            "what_to_keep_ko": "들판을 깎는 수확 루프, 저장소 적재, 장비 업그레이드, 과열/폭발이라는 긴장 요소 계승.",
+            "what_to_change_ko": "단순 농경 소재에서 SF 우주 자원 채굴 콘셉트로 바꾸고, 과열 게이지를 플레이어가 직접 조절하는 액션 타이밍 메커니즘을 강화.",
+            "mobile_use_or_play_ko": "화면 가상 조이스틱으로 로봇을 이동해 에너지 결정을 수확하고, 저장고가 차기 전 기지로 돌아와 비우며, 과열 게이지가 한계에 달하기 전 쿨다운을 수행하는 흐름.",
+            "key_features_ko": [
+              "과열 및 폭발 리스크 관리 게이지",
+              "수확 효율 및 용량 업그레이드 시스템",
+              "구역별 자원 밀도와 위험도가 다른 맵 스테이지"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑다운 뷰로 구현하며, 플레이어 이동, 충돌 감지, 자원 수집, 업그레이드 UI를 Unity나 Godot으로 구현. 1인 개발 시 아예 3D 물리 대신 간소화된 2D 그리드/탑다운으로 제작 난이도 낮춤.",
+            "strengths_limits_ko": "직관적인 플레이 흐름과 긴장감이 장점이나, 단순 수확/방치형 게임들과의 차별화를 위해 조작의 손맛과 리스크 관리의 깊이를 확보해야 하는 과제가 있음."
+          },
+          {
+            "title_ko": "네온 셰프: 폭발하는 주방",
+            "core_idea_ko": "제한 시간 내에 컨베이어나 조리대 위 재료를 빠르게 손질하고 저장 컨테이너를 채우되, 과도한 화력 조절 실패로 주방이 터지지 않도록 관리하는 타임어셈블리 아케이드 게임입니다.",
+            "what_to_keep_ko": "자원을 모아 컨테이너를 채우고, 장비 업그레이드를 통해 효율을 올리며, 실수 시 폭발하는 리스크 관리 구조 계승.",
+            "what_to_change_ko": "농경/차량 시뮬레이션을 요리/주방 경영 퍼즐 액션으로 전환하고, 동선 이동보다 타이밍과 자원 배분에 집중.",
+            "mobile_use_or_play_ko": "화면 터치로 재료를 드래그해 냄비나 조리기에 넣고, 가득 차기 전에 포장대에 옮기며, 화력 게이지가 너무 높아지면 불을 줄여 폭발을 막는 흐름.",
+            "key_features_ko": [
+              "화력 과열에 따른 폭발 페널티 시스템",
+              "조리 속도 및 용량 업그레이드 상점",
+              "연속 성공 시 보너스 콤보 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 기반의 고정 화면으로 구현하여 차량 물리 엔진 개발 부담을 줄이고 타이밍 중심의 로직에 집중. 1인 개발로 단기간에 MVP 완성 가능.",
+            "strengths_limits_ko": "대중적인 요리 소재로 접근성이 높으나 기존 요리 게임들과 차별화되는 폭발 긴장감을 얼마나 직관적으로 전달할지가 핵심 과제."
+          },
+          {
+            "title_ko": "스위퍼 타이쿤: 지뢰밭 정화 작전",
+            "core_idea_ko": "위험한 미지의 구역에서 지뢰 제거 차량을 몰아 지형을 청소하고 자원을 회수하며, 위험물을 건드려 폭발하기 전에 기지로 복귀하는 모바일 아케이드 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "차량을 이용한 들판(지형) 클리어, 저장고 확보, 장비 업그레이드, 폭발의 위협 계승.",
+            "what_to_change_ko": "평화로운 농업 수확 대신 미지 구역 탐색과 폭발물 회피라는 명확한 생존/퍼즐적 요소를 강화하여 긴장감을 극대화.",
+            "mobile_use_or_play_ko": "가속/방향 조작으로 제설차를 움직여 지뢰밭을 밀어내며 안전지대로 자원을 운반하고, 업그레이드로 탐지 범위를 넓혀가는 흐름.",
+            "key_features_ko": [
+              "지뢰 및 폭발물 회피 탐지 시스템",
+              "차량 장갑 및 수용량 업그레이드 트리",
+              "안전 경로 설계와 타임어택 결합"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑다운 레이캐스트 혹은 간단한 물리 기반 이동으로 구현. 맵 타일 기반으로 폭발 판정을 처리하여 개발 공수 최소화.",
+            "strengths_limits_ko": "원본의 폭발 콘셉트를 가장 직관적이고 스릴 있게 확장할 수 있으나, 조작 난도가 너무 높으면 피로감이 커질 수 있어 조율이 필요함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(에너지 수확자)는 원본의 SF적 변주와 자원 관리의 재미를 고스란히 살렸고, 두 번째(네온 셰프)는 장르를 요리로 변경해 대중성을 높였으나 차량 이동의 맛이 희석됨. 세 번째(스위퍼 타이쿤)는 원본의 폭발 리스크를 가장 직관적으로 발전시켜 차별화된 긴장감을 제공함.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "스위퍼 타이쿤은 원본의 핵심인 들판 깎기와 폭발 피하기의 정체성을 가장 잘 유지하면서도, 지뢰 제거라는 명확한 콘셉트로 긴장감과 차별성을 극대화합니다. 2D 탑다운 방식으로 1인 개발이 용이하며, 업그레이드와 리스크 관리의 루프가 명확하여 모바일 환경에 적합합니다.",
+        "next_questions_ko": [
+          "지뢰 제거 차량의 조작감이 가상 조이스틱에서 충분히 직관적이고 스트레스 없는 수준으로 구현될 수 있는가?",
+          "폭발 리스크가 플레이어에게 불합리한 패배가 아니라 도전 과제로 느껴지도록 밸런스를 어떻게 조정할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:43:19+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1196,
+        "candidatesTokenCount": 1734,
+        "totalTokenCount": 7401,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1196
+          }
+        ],
+        "thoughtsTokenCount": 4471,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:f10b754bbffdc7c2cbe4",
+        "product_kind": "game",
+        "selected_concept_title_ko": "스위퍼 타이쿤: 지뢰밭 정화 작전",
+        "project_goal_and_audience_ko": "본 게임은 위험한 지뢰밭을 누비며 지형을 정화하고 자원을 회수하는 모바일 아케이드 시뮬레이션 게임입니다. 짧은 시간 동안 긴장감 넘치는 조작과 성장의 재미를 동시에 추구하는 캐주얼 게이머를 타겟으로 합니다. 플레이어는 제한된 연료와 폭발 위험 속에서 효율적인 경로로 지뢰를 제거하고 기지로 복귀하는 스릴을 느끼며, 수집한 자원으로 차량을 업그레이드해 더 넓고 위험한 구역에 도전하는 성취감을 얻습니다.",
+        "source_relation_and_difference_ko": "원본의 '들판 깎기, 저장고 채우기, 장비 업그레이드, 폭발 위험'이라는 핵심 경험을 그대로 계승합니다. 차이점으로는 평화로운 농경 수확이라는 테마를 미지 구역의 지뢰 제거 작전이라는 긴장감 넘치는 생존 및 퍼즐 테마로 발전시켰으며, 단순한 작업 반복을 넘어 타이머와 폭발물 회피라는 명확한 리스크 관리 요소를 강화하여 모바일 환경에 어울리는 몰입감을 제공합니다.",
+        "core_user_experience_ko": "플레이어는 스마트폰 화면 하단의 가상 조이스틱이나 터치 드래그로 지뢰 제거 차량을 조종합니다. 차량이 이동한 자리는 지형이 청소되며 지뢰나 자원이 수집됩니다. 화면 상단에는 현재 탑재된 자원량, 차량 내구도, 남은 연료 및 제한 시간이 표시되며, 지뢰나 부비트랩을 건드릴 경우 경고음과 함께 폭발 판정이 발생하여 미션이 실패할 수 있습니다. 수집한 자원을 안심하고 기지에 하역하면 골드가 정산되며, 이를 통해 차량의 장갑, 수용량, 탐지 센서를 업그레이드할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "지뢰밭 타일 청소 및 자원 회수 시스템",
+            "user_action_and_behavior_ko": "플레이어가 차량을 이동시켜 맵의 타일을 지나가면 해당 타일의 지형이 클리어되고 자원이 획득됩니다. 숨겨진 지뢰 타일에 진입하면 즉시 폭발하거나 내구도가 감소하는 판정이 일어납니다.",
+            "practical_implementation_ko": "2D 그리드 기반 배열이나 타일맵을 활용하여 각 좌표별 상태를 정수형 배열로 관리하고, 차량의 충돌 박스와 타일 좌표를 매칭하여 효율적으로 처리합니다."
+          },
+          {
+            "feature_ko": "차량 성능 업그레이드 및 장비 관리 트리",
+            "user_action_and_behavior_ko": "기지로 돌아와 획득한 골드를 소모하여 차량의 속도, 화물 수용량, 지뢰 탐지 센서 범위를 업그레이드합니다. 업그레이드 시 다음 미션에서 더 많은 자원을 안전하게 수집할 수 있습니다.",
+            "practical_implementation_ko": "JSON 기반의 데이터 구조체로 업그레이드 레벨별 비용과 성능 증가치를 정의하고, 로컬 저장소에 플레이어의 재화 및 업그레이드 상태를 영구 저장합니다."
+          },
+          {
+            "feature_ko": "위험 감지 및 긴장감 유발 알림 시스템",
+            "user_action_and_behavior_ko": "지뢰가 근접했을 때 화면 테두리 진동이나 오디오 비프음을 통해 플레이어에게 위험을 경고합니다. 제한 시간이 임박할수록 긴장감을 고조시키는 연출이 재생됩니다.",
+            "practical_implementation_ko": "차량 좌표와 반경 N 이내의 지뢰 타일을 일정 주기(0.2초)로 검사하여 거리에 비례한 사운드 피치 조절 및 UI 이펙트를 트리거합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 차고 화면",
+            "contents_and_actions_ko": "현재 보유 골드, 차량 스펙 확인, 업그레이드 버튼 및 작전 시작 버튼 제공. 상점 메뉴로 이동 가능."
+          },
+          {
+            "screen_ko": "지뢰밭 작전 필드 화면",
+            "contents_and_actions_ko": "2D 탑다운 시점의 필드, 하단 이동 조작부, 상단에 연료 게이지, 화물 적재량, 체력 바 표시. 기지 복귀 버튼 제공."
+          },
+          {
+            "screen_ko": "결과 정산 및 보상 화면",
+            "contents_and_actions_ko": "작전 성공 시 획득한 자원량과 골드 정산 내역 표시, 실패 시 패널티 안내 후 차고 화면으로 복귀."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 모바일 아케이드 시뮬레이션 구현에 최적화된 Unity 엔진 또는 Godot 엔진을 선택합니다. 2D 물리 엔진의 무거운 연산 대신 가벼운 그리드 기반 충돌 및 벡터 거리 계산을 사용하여 모바일 저사양 기기에서도 부드러운 프레임을 유지하도록 설계합니다. 핵심 로직은 차량 이동 모듈, 타일 관리 모듈, 업그레이드 시스템 모듈로 분리하여 1인 개발 시 유지보수와 디버깅을 용이하게 합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 소지금, 해금된 차량 스킨, 총 플레이 횟수 등을 관리하며 로컬 JSON 파일로 영구 저장.",
+          "UpgradeData: 스펙별 현재 레벨, 다음 레벨 업그레이드 비용 정보를 정의하는 정적 데이터 테이블.",
+          "StageMapData: 각 스테이지별 지뢰 배치 좌표 및 자원 분포를 담은 2D 배열 혹은 맵 구조체 데이터."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP 버전에서는 1개의 고정된 맵 크기, 기본 차량 이동 및 타일 클리어 로직, 3종의 업그레이드, 그리고 단순 지뢰 폭발 및 기지 복귀 루프만을 구현합니다. 사운드 이펙트나 복잡한 애니메이션, 다양한 스테이지 테마는 제외하여 개발 공수를 최소화하고 코어 루프의 재미를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 이동 및 타일 클리어 프로토타입",
+            "deliverable_and_check_ko": "가상 조이스틱으로 차량을 이동시키고, 지나간 타일의 상태가 변하며 자원이 카운트되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 지뢰 배치 및 폭발/복귀 시스템 구축",
+            "deliverable_and_check_ko": "맵에 지뢰를 무작위 배치하고, 차량이 지뢰에 닿았을 때 폭발 판정 및 기지 복귀 처리가 정상 작동하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 업그레이드 루프 및 UI/UX 통합",
+            "deliverable_and_check_ko": "획득한 자원으로 차고에서 차량 스펙을 업그레이드하고 다음 판에 반영되는지 로컬 저장소 연동 테스트 진행."
+          }
+        ],
+        "possible_extensions_ko": "핵심 재미를 검증한 후, 특수 능력을 가진 다양한 차량 추가, 돌발 날씨 변화로 인한 시야 제한, 시간이 지나면 이동하는 동적 지뢰, 주간 랭킹전 등의 콘텐츠 확장을 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "조작 피로도 위험: 모바일 가상 조이스틱 조작이 미숙한 유저에게 지뢰 회피가 과도한 스트레스를 줄 수 있으므로, 조작 감도 조절 옵션 및 자동 감속 보조 기능 도입 여부를 추후 테스트에서 결정해야 함.",
+          "밸런스 미확정: 업그레이드 비용과 자원 획득량의 경제적 균형은 실제 프로토타입 플레이 테스트를 거치며 수치를 조정해야 하는 열린 과제임.",
+          "원작 정보 한계: 원작의 구체적인 폭발 메커니즘 정보를 알 수 없으므로, 본 기획은 독자적인 아케이드 밸런스 규칙을 기준으로 설계됨."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트, 성능 측정이 아직 완료되지 않은 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-05T09:43:40+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 1799,
+        "candidatesTokenCount": 2067,
+        "totalTokenCount": 7120,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1799
+          }
+        ],
+        "thoughtsTokenCount": 3254,
+        "serviceTier": "standard"
+      }
+    },
+    "google:jp.co.kusuriaoki.android.public": {
+      "app_key": "google:jp.co.kusuriaoki.android.public",
+      "name": "クスリのアオキ公式アプリ",
+      "developer": "クスリのアオキ",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.co.kusuriaoki.android.public&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:jp.co.kusuriaoki.android.public",
+        "product_kind": "app",
+        "original_experience_ko": "일본의 드럭스토어 쿠스리노 아오키의 공식 앱으로, 오프라인 매장 방문을 유도하는 멤버십 포인트와 쿠폰, 전단지 조회 기능에 처방전 사전 전송 및 복약 수첩 관리 같은 헬스케어 유틸리티를 결합한 O2O 쇼핑 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 회원 바코드, 포인트 적립, 전용 쿠폰, 처방전 사진 전송, 가족 복약 수첩, 전단지 및 매장 검색 기능이 제공됨을 확인했습니다.",
+          "처방전 처리 관련 의료 법규 준수 방식, 포인트 결제 시스템의 기술적 상세 내용 및 서버 보안 아키텍처는 스토어 정보만으로는 확인할 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "일상적인 오프라인 소비와 필수적인 건강 관리를 하나의 앱으로 통합하여 사용자의 지속적인 방문 리텐션을 확보하는 점",
+          "가족 구성원 단위의 복약 관리와 알람 기능을 통해 일상 유틸리티로서의 효용을 높인 점"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "우리동네 스마트 패밀리 헬스케어 및 상비약 공유 앱",
+            "core_idea_ko": "가정 내 상비약 관리와 가족 간 처방전 대리 수령, 그리고 이웃 간 상비약 정보 교류를 돕는 범용 모바일 헬스케어 유틸리티 앱입니다.",
+            "what_to_keep_ko": "원본의 핵심 기능인 가족 복약 수첩, 복약 알람, 그리고 주변 약국 및 매장 연동 구조를 계승합니다.",
+            "what_to_change_ko": "특정 기업의 폐쇄적 포인트 멤버십 대신, 가정 내 의약품 유효기간 관리와 불필요한 약 폐기 방지, 가족 간 처방 수령 조율 기능으로 실생활 협업 가치를 강화합니다.",
+            "mobile_use_or_play_ko": "사용자가 홈 화면에서 가정 내 상비약 바코드를 스캔하여 유효기간을 등록하고, 가족 구성원의 복약 알람을 확인하며, 처방전 사전 접수 가능 약국을 지도에서 검색하여 방문 일정을 조율합니다.",
+            "key_features_ko": [
+              "가정 내 상비약 바코드 스캔 및 유효기간 관리 시스템",
+              "가족 구성원별 복약 알람 및 복용 기록 동기화",
+              "근처 약국 처방전 전송 및 방문 예약 매칭 인터페이스"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite를 활용한 상비약 DB 구축, 카메라 기반 바코드 스캔 및 로컬 푸시 알람 구현을 중심으로 1인 개발이 가능하며, 외부 결제 연동 부담이 없어 난이도가 낮습니다.",
+            "strengths_limits_ko": "오프라인 유틸리티로서 실용성이 높지만, 의약품 데이터베이스 구축과 의료 정보 프라이버시 관리에 대한 철저한 설계가 과제입니다."
+          },
+          {
+            "title_ko": "에코 헬스케어 마켓 및 폐의약품 수거 허브 앱",
+            "core_idea_ko": "사용자가 안 쓰는 폐의약품을 안전하게 수거하는 주변 약국을 찾고, 친환경 건강 제품 구매 시 에코 포인트를 적립받는 지속 가능한 헬스케어 쇼핑 앱입니다.",
+            "what_to_keep_ko": "매장 위치 검색, 할인 쿠폰, 처방전 전송 및 포인트 적립 구조를 계승합니다.",
+            "what_to_change_ko": "단순 상업적 할인 혜택을 넘어 친환경 약국 참여, 폐의약품 수거 인증, 친환경 헬스 상품 연계로 가치 소비 중심의 사용자 경험을 구축합니다.",
+            "mobile_use_or_play_ko": "사용자가 지도에서 폐의약품 수거 참여 약국을 확인하고, 수거함 QR을 촬영하여 에코 포인트를 적립한 뒤, 이를 활용해 친환경 영양제 할인 쿠폰을 발급받아 매장에서 사용합니다.",
+            "key_features_ko": [
+              "폐의약품 안전 수거 약국 위치 및 수거 인증 QR 시스템",
+              "친환경 가치 소비 연계 에코 포인트 적립 및 쿠폰 교환",
+              "스마트 처방전 전송 및 조제 완료 알림 연동"
+            ],
+            "solo_mvp_and_effort_ko": "위치 기반 지도 API 연동, 로컬 QR 코드 생성/인증, 단순 포인트 계산 로직으로 구성하여 1인 개발 MVP로 구현하기에 적합합니다.",
+            "strengths_limits_ko": "환경 보호와 건강 관리를 결합한 차별성이 있으나, 실제 약국들과의 폐의약품 수거 협력 체계 구축 여부가 서비스 성패의 핵심 제약입니다."
+          },
+          {
+            "title_ko": "AI 증상 맞춤 셀프 케어 및 드럭스토어 내비게이터",
+            "core_idea_ko": "사용자가 입력한 증상을 바탕으로 적절한 일반의약품이나 건강기능식품 카테고리를 안내하고, 실시간 매장 재고와 연결해 주는 지능형 쇼핑 헬스케어 앱입니다.",
+            "what_to_keep_ko": "매장 전단지 및 상품 정보 확인, 쿠폰 발급, 약국 및 매장 검색 기능을 계승합니다.",
+            "what_to_change_ko": "수동적인 상품 탐색과 전단지 열람에서 벗어나, AI 문진을 통한 증상 기반 상품 추천과 매장별 실시간 재고 확인을 결합하여 탐색 효율을 극대화합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에 증상을 입력하여 추천 제품군을 확인하고, 인근 매장의 실시간 재고를 조회한 뒤, 모바일 할인 쿠폰을 적용하여 해당 상품을 예약 구매합니다.",
+            "key_features_ko": [
+              "증상 기반 일반의약품 및 건기식 가이드 엔진",
+              "매장별 실시간 상품 재고 연동 및 검색 시스템",
+              "맞춤형 모바일 할인 쿠폰 및 방문 예약 기능"
+            ],
+            "solo_mvp_and_effort_ko": "규칙 기반(Rule-based) 증상 진단 트리와 목업(Mockup) 재고 데이터베이스를 활용해 구현할 수 있으며, AI 연동 서버 구축 비용과 관리 공수가 소요됩니다.",
+            "strengths_limits_ko": "사용자 편의성이 매우 높지만, 의료 조언 법규 준수 검토와 실시간 재고 연동을 위한 백엔드 인프라 구축 난이도가 높습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 가정 내 상비약 관리와 가족 간 협업에 집중하여 1인 개발에 가장 유리하며, 두 번째 아이디어는 친환경 가치를 결합해 공익적 차별성을 띱니다. 세 번째 아이디어는 AI 증상 진단과 재고 연동으로 편의성을 극대화하지만 서버 구축 부담이 큽니다. 전체적으로 첫 번째가 실용성과 제작 난이도 면에서 가장 균형 잡혀 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심 유틸리티인 '가족 복약 수첩'과 '매장/약국 연동' 경험을 계승하면서도, 특정 기업의 멤버십이라는 한계를 넘어 가정 내 상비약 관리와 가족 간 처방 대행이라는 범용적이고 실용적인 가치로 확장했기 때문입니다. 외부 결제 서버 연동 의존도를 낮추고 로컬 중심의 유틸리티로 구현할 수 있어 1인 모바일 개발자가 MVP를 검증하기에 가장 현실적입니다.",
+        "next_questions_ko": [
+          "가정 내 상비약 바코드 스캔 시 활용할 공공 의약품 표준 데이터베이스 연동 방안은 무엇인가?",
+          "가족 간 처방전 대리 수령 및 공유 기능 구현 시 요구되는 최소한의 보안 및 프라이버시 처리 기준은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-05T09:54:31+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1629,
+        "candidatesTokenCount": 1824,
+        "totalTokenCount": 6103,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1629
+          }
+        ],
+        "thoughtsTokenCount": 2650,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:jp.co.kusuriaoki.android.public",
+        "product_kind": "app",
+        "selected_concept_title_ko": "우리동네 스마트 패밀리 헬스케어 및 상비약 공유 앱",
+        "project_goal_and_audience_ko": "가정 내 상비약 관리와 가족 복약 관리를 필요로 하는 1인 가구 및 영유아/노부모 동거 가정을 대상으로, 유효기간 만료 전 약품 교체 및 복약 누락 방지를 돕는 모바일 헬스케어 유틸리티 앱입니다.",
+        "source_relation_and_difference_ko": "원작의 핵심 경험인 가족 복약 수첩 및 처방전/약국 연동 기능을 계승하되, 특정 드럭스토어의 폐쇄적 포인트 멤버십을 배제하고 가정 내 상비약 유효기간 관리 및 가족 간 헬스케어 정보 공유라는 보편적이고 실용적인 가치로 개선했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 카메라로 가정 내 비상약 바코드를 스캔하여 유효기간과 잔여량을 등록하고, 가족 구성원의 복약 시간에 맞추어 로컬 푸시 알람을 받으며, 근처 제휴 약국에 처방전을 사전 전송하여 조제 완료 안내를 받는 상호작용을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "가정 내 상비약 바코드 스캔 및 유효기간 관리",
+            "user_action_and_behavior_ko": "사용자가 카메라로 약품 포장의 바코드를 인식하면 품목명과 유효기간 입력창이 자동 활성화되며, 등록된 약품은 목록화되어 만료 임박 시 시각적 경고를 제공하여 안전한 가정 상비약 관리를 돕습니다.",
+            "practical_implementation_ko": "Android ML Kit Barcode Scanning API를 활용하여 오프라인 환경에서도 바코드를 빠르게 인식하고, 로컬 SQLite(Room DB)에 데이터를 저장하여 1인 개발로 구현합니다."
+          },
+          {
+            "feature_ko": "가족 구성원별 복약 알람 및 기록 동기화",
+            "user_action_and_behavior_ko": "가족 구성원의 이름을 등록하고 각각의 약 복용 시간과 주기를 설정하면, 지정된 시간에 알람이 울리고 복용 여부를 체크하여 기록을 누적할 수 있습니다.",
+            "practical_implementation_ko": "AlarmManager와 NotificationCompat을 사용하여 앱이 백그라운드에 있거나 종료된 상태에서도 정확한 시간에 푸시 알람을 발생시키고 로컬 DB에 기록을 업데이트합니다."
+          },
+          {
+            "feature_ko": "인근 약국 처방전 전송 및 방문 예약",
+            "user_action_and_behavior_ko": "종이 처방전을 카메라로 촬영해 앱 내에서 주변 약국으로 전송하고 조제 완료 예상 시간을 확인하여 대기 시간을 절약할 수 있습니다.",
+            "practical_implementation_ko": "CameraX를 활용한 문서 촬영 인터페이스를 구현하고, 위치 기반 약국 리스트 출력을 위해 내부 모의 API 또는 오픈 API 연동 구조를 설계합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 대시보드 화면",
+            "contents_and_actions_ko": "등록된 상비약 중 유효기간 임박 품목 요약, 오늘 복약해야 할 가족 일정 리스트, 빠른 처방전 전송 버튼을 제공하며 각 항목 터치 시 상세 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "상비약 보관함 화면",
+            "contents_and_actions_ko": "카테고리별 상비약 목록 표시, 상단 바코드 스캔 버튼을 통한 신규 약품 등록, 품목 상세 정보 수정 및 삭제 기능을 제공합니다."
+          },
+          {
+            "screen_ko": "복약 관리 및 알람 설정 화면",
+            "contents_and_actions_ko": "가족 구성원 프로필 추가, 약품별 복용 시간 및 주기 설정, 당일 복용 완료 체크박스 인터페이스를 제공합니다."
+          },
+          {
+            "screen_ko": "처방전 접수 및 약국 찾기 화면",
+            "contents_and_actions_ko": "처방전 사진 촬영 및 미리보기, 지도 기반 주변 약국 검색 및 선택, 전송 상태 확인 메시지를 표시합니다."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin, Jetpack Compose) 환경을 채택하여 가볍고 직관적인 UI를 구현합니다. 개인 의료 정보와 상비약 데이터는 외부 서버 유출 우려를 낮추기 위해 로컬 Room DB에 안전하게 암호화 저장하며, 향후 확장성을 고려해 모듈러 구조로 설계합니다.",
+        "data_and_storage_ko": [
+          "Medicine Entity: id, name, expiry_date, quantity, category 필드를 포함하며 Room DB를 통해 로컬에 저장 및 관리됩니다.",
+          "MedicationSchedule Entity: id, member_name, medicine_id, schedule_time, taken_status 필드를 포함하며 알람 매니저와 연동됩니다.",
+          "Prescription Entity: id, image_path, pharmacy_name, status 필드를 포함하며 촬영된 이미지 파일 경로와 전송 상태를 관리합니다."
+        ],
+        "mvp_scope_ko": "외부 결제 시스템, 클라우드 서버 연동, 복잡한 커뮤니티 기능을 모두 제외하고, 로컬 Room DB 기반의 상비약 유효기간 관리, 카메라 바코드 스캔, 그리고 로컬 푸시 알람 기능만 포함하는 독립 실행형 프로토타입 범위로 한정합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 DB 설계",
+            "deliverable_and_check_ko": "Jetpack Compose 기반 기본 레이아웃 구성 및 Room DB 엔티티/DAO 작성. 앱 실행 시 로컬 데이터 생성 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 상비약 바코드 스캔 및 관리 구현",
+            "deliverable_and_check_ko": "ML Kit 연동 카메라 바코드 스캔 기능 구현 및 상비약 리스트 추가/삭제 테스트. 정상적으로 목록에 반영되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 복약 알람 및 푸시 시스템 구축",
+            "deliverable_and_check_ko": "AlarmManager를 활용한 지정 시간 알람 기능 구현. 백그라운드 상태에서 알람 및 노티피케이션이 정상 동작하는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 처방전 촬영 및 UI 통합",
+            "deliverable_and_check_ko": "CameraX를 이용한 처방전 촬영 화면 구현과 전체 화면 간 내비게이션 연결. 각 화면 간 데이터 전달 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "핵심 유틸리티 안정화 이후, 동네 이웃 간 유효기간 임박 상비약 나눔 기능, 클라우드 기반 가족 계정 실시간 동기화, 그리고 공공데이터포털 의약품 정보 API 연동을 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "시중의 모든 의약품 바코드 데이터베이스를 자체 구축하기 어려우므로 수동 입력 기능을 반드시 보완해야 합니다.",
+          "의료 및 건강 관련 정보의 프라이버시 보호를 위해 로컬 저장소 암호화(SQLCipher 등) 적용 여부를 검토해야 합니다.",
+          "실제 약국 처방전 전송 기능은 법적 규제 및 제휴 API 연동 여부에 따라 프로토타입 단계에서는 모의 전송(Mock)으로 대체해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 구상 단계의 아이디어를 기반으로 작성된 1인 개발 설계 초안이며, 실제 구현, 사용자 테스트 및 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-05T09:54:49+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2304,
+        "candidatesTokenCount": 1888,
+        "totalTokenCount": 6038,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2304
+          }
+        ],
+        "thoughtsTokenCount": 1846,
+        "serviceTier": "standard"
+      }
     }
   }
 }

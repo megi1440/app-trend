@@ -17267,6 +17267,721 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-02"
+    },
+    "google:jp.co.gwt.ailife": {
+      "app_key": "google:jp.co.gwt.ailife",
+      "name": "AI LIFE - 生活シミュレーション",
+      "developer": "GWT GAMES",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.co.gwt.ailife&hl=ja&gl=JP",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:47:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "AI LIFE（エーアイライフ）は、4.5畳の部屋から、仕事と作品づくりで収入と実績を積み、次の住まいと表彰を目指す生活シミュレーションです。 仕事を選び、完了して報酬を得る。食事や睡眠でコンディションを整え、自作ブログなどの作品をつくる。時間、所持金、元気、満腹を見ながら選ぶ毎日の行動が、暮らしの変化につながります。 ■ 仕事と作品づくり 受注仕事に取り組んで報酬を得たり、自分の企画とテーマを選んで作品をつくったりできます。 ■ 毎日の暮らし 所持金と収支を確認し、食事、睡眠、外出でコンディションを整えます。訪問者との会話や小さな出来事も起こります。 ■ 次の住まいと表彰 収入と実績を積み、条件を満たすと新しい住まいへの引っ越しやコンテストに挑戦できます。 ■ 保存とデータ 進行データはアプリ内の保存領域に保持されます。ゲーム記録のJSON書き出し／読み込みにも対応しています。Androidの設定により、暗号化可能なバックアップや端末移行の対象になる場合があります。 ゲーム内の一部イベントには、ゲーム内通貨を使い結果が確率で変わるものがあります。現金、換金可能な通貨、現実の賞品、購入できるランダム商品はありません。 アプリ内広告、追加のアプリ内購入、外部ログインはありません。 対応OS: Android 14以上",
+      "analysis": {
+        "app_key": "google:jp.co.gwt.ailife",
+        "summary_ko": "AI LIFE는 4.5평의 작은 방에서 시작하여 일과 작품 활동을 통해 수익과 실적을 쌓아가는 생활 시뮬레이션 게임입니다. 사용자는 시간, 돈, 체력, 허기 수치를 관리하며 매일의 행동을 선택해야 합니다. 목표는 더 나은 주거지로 이사하고 각종 콘테스트에서 수상하는 것입니다.",
+        "features_ko": [
+          "다양한 업무를 수주하여 보상을 획득하고 수익을 관리합니다.",
+          "블로그 등 자신만의 테마를 정해 작품을 제작할 수 있습니다.",
+          "식사, 수면, 외출을 통해 캐릭터의 컨디션 상태를 조절합니다.",
+          "방문자와의 대화 및 일상적인 이벤트가 발생합니다.",
+          "조건 달성 시 더 좋은 주거지로 이사하거나 콘테스트에 도전합니다."
+        ],
+        "noteworthy_ko": "제한된 자원 관리와 생활 시뮬레이션 요소가 결합된 점이 흥미롭습니다. 특히 게임 데이터를 JSON 형식으로 내보내거나 불러올 수 있는 기능은 개인 개발자가 세이브 시스템을 구현할 때 참고할 만한 좋은 사례입니다.",
+        "development_ko": "핵심 구현 기술로는 상태 관리 시스템과 이벤트 트리거 로직이 중요합니다. 콘텐츠 제작 부담은 다양한 이벤트와 아이템 데이터를 구성하는 데 집중될 것입니다. 밸런스 조정은 자원 소모와 보상 간의 적절한 비율을 찾는 것이 핵심입니다.",
+        "idea_ko": "특정 직업군에 특화된 생활 시뮬레이션으로, 예를 들어 '프리랜서 개발자의 마감 사수기'와 같은 테마로 좁혀서 개발하는 것이 적합합니다.",
+        "highlights_ko": [
+          "4.5평이라는 한정된 공간에서 시작하는 몰입감 있는 생활 시뮬레이션 구성.",
+          "JSON 기반의 데이터 저장 및 불러오기 기능을 통한 유연한 데이터 관리."
+        ],
+        "systems_ko": [
+          "시간 흐름 및 상태 관리 시스템",
+          "재화 및 자원 관리 시스템",
+          "이벤트 발생 및 대화 로직",
+          "데이터 저장 및 불러오기(JSON)",
+          "UI 기반의 행동 선택 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "복잡한 물리 엔진은 필요 없으나, 다양한 상태값과 이벤트 간의 유기적인 연결을 구현하는 로직 설계가 필요합니다. 데이터 구조를 체계적으로 잡는 것이 개발의 핵심입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 상태 관리(돈, 체력, 시간)",
+            "업무 및 작품 제작 기능",
+            "데이터 저장/불러오기"
+          ],
+          "defer": [
+            "방문자 이벤트 시스템",
+            "콘테스트 및 이사 시스템"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 반복적인 플레이의 지루함",
+            "밸런스 조절 실패로 인한 게임 난이도 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "디지털 노마드 생존기",
+            "concept": "전 세계를 여행하며 원격 근무로 돈을 벌고, 각 지역의 문화적 특징을 작품으로 남기는 시뮬레이션입니다.",
+            "first_step": "지역별로 다른 수익률과 체력 소모 데이터를 정의하는 프로토타입 제작."
+          },
+          {
+            "title": "1인 개발자 마감 시뮬레이터",
+            "concept": "마감 기한 내에 게임을 완성하기 위해 건강과 개발 속도를 조절하는 극한의 생활 시뮬레이션입니다.",
+            "first_step": "시간 단위로 진행되는 개발 진척도와 건강 수치 감소 로직 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 기반의 게임 설계와 상태 관리 시스템을 학습하기에 매우 좋습니다. 단순한 구조에서 시작해 점진적으로 기능을 확장하는 개발 방식을 익히기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 이벤트 발생 확률이나 데이터 구조의 상세 내용은 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능은 없다고 명시되었으나, 실제 구현 시 필요한 데이터 검증 로직은 직접 설계해야 합니다.",
+        "name": "AI LIFE - 生活シミュレーション",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=jp.co.gwt.ailife&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 189,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:jp.nclony.mamono": {
+      "app_key": "google:jp.nclony.mamono",
+      "name": "まものダンジョン＋　モンスター育成＆バトルやりこみ放置ゲーム",
+      "developer": "clony, Inc.",
+      "source": "google",
+      "country": "JP",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.nclony.mamono&hl=ja&gl=JP",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:47:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "「まものダンジョン＋」は、モンスターを育てて放置とタップで対戦する、やりこみ要素満載の放置・育成ゲームです！ ◆放置・育成ゲーム「まものダンジョン+」の特徴 ・ざこバトルで対戦＆育成！ ざこバトルでは放置とタップでモンスターと対戦！コインや経験値を稼いでお気に入りのモンスターを育成しよう！バトルは放置もよし、タップ（連打）で追撃もよし！ ・ボスバトルで強敵と対戦！ ボスバトルは本格コマンドバトル！スキルや装備を駆使し、強敵との対戦に挑もう！ボスが強ければモンスターを育成！ガチャを回せば更に強力なモンスターをゲットできる！強力なモンスターを育成できたら放置でオートでも戦えるよ！ ・やりこみ要素満載！ モンスター強化の鍵は育成と装備にあり！モンスター同士を合成すればスキルを継承してさらに強力に！モンスターに合った装備をカスタマイズすれば対戦でも優位に戦えるよ！自分だけのモンスターを育成して相手を圧倒しよう！ ・白熱のマルチバトル！ 強敵にはユーザーと協力して対戦するマルチプレイが可能。仲間と助け合って対戦を優位に進めよう！他にもユーザー同士で対戦するアリーナやリアルタイムバトルなど、対戦の種類も豊富！放置とタップで自分だけのモンスターを育成し、ランク上位を目指そう！ ◆「まものダンジョン+」はこんな人におすすめの放置・育成ゲーム ・やりこみ要素の多いゲームをプレイしてみたい ・モンスターが育成できる放置ゲームを探している ・友達と一緒に遊べて、対戦できるゲームをプレイしたい ・コマンド選択など自由度の高い放置ゲームをプレイしたい ・モンスターの種類が豊富なゲームで遊びたい 放置とタップで遊べるやりこみ要素満載の放置・育成ゲーム「まものダンジョン＋」で白熱のモンスター対戦を楽しもう！ ※一定時間ごとにポップアップ広告が表示されます。 ※アプリ内課金をすることでポップアップ広告を削除することができます。 ※Androidバージョン7.1.1以下はサポート対象外とさせていただきます。 ▼音楽 魔王魂 OtoLogic",
+      "analysis": {
+        "app_key": "google:jp.nclony.mamono",
+        "summary_ko": "몬스터를 육성하고 방치와 탭을 통해 전투를 즐기는 RPG 게임입니다. 몬스터를 합성하고 장비를 커스터마이징하여 자신만의 강력한 팀을 구성할 수 있습니다. 보스전에서는 본격적인 커맨드 배틀을 즐길 수 있으며, 멀티플레이를 통해 다른 유저와 협력하거나 대결할 수 있습니다.",
+        "features_ko": [
+          "방치와 탭을 활용하여 몬스터를 육성하고 경험치를 획득합니다.",
+          "몬스터 합성을 통해 스킬을 계승하고 더 강력한 몬스터를 만듭니다.",
+          "보스전에서는 스킬과 장비를 활용한 커맨드 배틀을 진행합니다.",
+          "다른 유저와 협력하는 멀티 배틀과 유저 간 대결하는 아레나를 제공합니다."
+        ],
+        "noteworthy_ko": "방치형 게임의 간편함과 RPG의 육성 및 전략적 전투 요소를 결합한 점이 특징입니다. 몬스터 합성 시스템을 통해 성장의 재미를 극대화한 점이 개발 관점에서 흥미롭습니다.",
+        "development_ko": "방치형 게임의 핵심인 데이터 관리와 오프라인 보상 계산 시스템이 중요합니다. 몬스터 합성 및 스킬 계승 로직을 설계하는 것이 콘텐츠의 깊이를 결정합니다. 서버와의 데이터 동기화 및 멀티플레이어 대전 시스템 구현이 개발 부담의 큰 부분을 차지합니다.",
+        "idea_ko": "몬스터의 성격에 따라 합성 결과가 달라지는 랜덤 합성 시스템.",
+        "highlights_ko": [
+          "방치형과 커맨드 배틀의 조화.",
+          "몬스터 합성 및 스킬 계승을 통한 육성 자유도."
+        ],
+        "systems_ko": [
+          "방치형 보상 계산 시스템",
+          "몬스터 합성 및 스킬 계승 로직",
+          "커맨드 배틀 엔진",
+          "데이터 저장 및 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "방치형 게임의 기본 구조는 비교적 구현하기 쉽지만, 멀티플레이어 요소와 복잡한 합성 시스템을 추가하면 난이도가 상승합니다. 1인 개발 시 핵심 루프에 집중하면 충분히 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "몬스터 육성 및 방치 보상 시스템",
+            "기본 전투 시스템"
+          ],
+          "defer": [
+            "실시간 멀티플레이어 대전",
+            "복잡한 장비 커스터마이징"
+          ],
+          "risks": [
+            "콘텐츠 소모 속도가 빨라질 위험",
+            "밸런스 조정의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "몬스터 탐험대",
+            "concept": "몬스터를 탐험에 보내 자원을 수집하고 새로운 몬스터를 발견하는 방치형 모험 게임입니다.",
+            "first_step": "탐험 시간 계산과 보상 획득 로직을 구현합니다."
+          },
+          {
+            "title": "몬스터 도감 수집가",
+            "concept": "전투보다는 몬스터를 수집하고 도감을 완성하는 것에 초점을 맞춘 수집형 게임입니다.",
+            "first_step": "몬스터 도감 UI와 수집 확인 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 데이터 구조와 육성 시스템을 배우기에 좋습니다. 멀티플레이어 기능은 나중에 추가하는 것을 추천하며, 우선 싱글 플레이의 재미를 완성하는 데 집중하세요.",
+        "source_limitations_ko": "소개문에는 광고 제거 결제 외의 구체적인 수익 모델이나 서버 운영 방식에 대한 정보가 없습니다. Android 7.1.1 이하 지원 중단에 대한 언급 외의 기술적 제약 사항은 확인되지 않습니다.",
+        "name": "まものダンジョン＋　モンスター育成＆バトルやりこみ放置ゲーム",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=jp.nclony.mamono&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 180,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "google:com.ham.onetapcleaner": {
+      "app_key": "google:com.ham.onetapcleaner",
+      "name": "One Tap Phone Cleaner",
+      "developer": "dev-style",
+      "source": "google",
+      "country": "KR",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.ham.onetapcleaner&hl=ko&gl=KR",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:49:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "원탭 폰 클리너는 원치 않는 파일을 검토하고, 용량이 큰 파일을 찾고, 중복된 사진과 스크린샷을 정리하여 저장 공간을 확보하는 데 도움을 줍니다. 스캔 결과를 검토한 후 삭제할 파일을 선택하세요. 내장된 도구를 통해 설치된 앱을 관리하고, 배터리 정보를 확인하고, 네트워크 연결을 테스트할 수도 있습니다.",
+      "analysis": {
+        "app_key": "google:com.ham.onetapcleaner",
+        "summary_ko": "원탭 폰 클리너는 스마트폰의 저장 공간을 확보하기 위한 관리 도구입니다. 불필요한 파일 검토, 대용량 파일 탐색, 중복 사진 및 스크린샷 정리를 지원합니다. 또한 설치된 앱 관리, 배터리 정보 확인, 네트워크 연결 테스트 기능을 포함합니다.",
+        "features_ko": [
+          "저장 공간을 차지하는 불필요한 파일을 스캔하고 삭제할 수 있습니다.",
+          "중복된 사진과 스크린샷을 찾아 정리하여 용량을 확보합니다.",
+          "설치된 앱을 관리하고 배터리 상태 정보를 확인할 수 있습니다.",
+          "네트워크 연결 상태를 테스트하는 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "사용자의 기기 관리 부담을 줄여주는 유틸리티 앱으로, 파일 시스템 접근 권한을 활용한 데이터 분석이 핵심입니다. 단순한 기능의 집합이지만, 사용자가 직관적으로 용량을 확보할 수 있도록 돕는 UI 설계가 중요합니다.",
+        "development_ko": "핵심 기술은 파일 시스템 접근 권한을 활용한 파일 탐색 및 삭제 로직입니다. 배터리 및 네트워크 정보는 안드로이드 시스템 API를 통해 수집합니다. 파일 삭제 시 중요한 데이터를 실수로 지우지 않도록 하는 안전장치 구현이 필수적입니다.",
+        "idea_ko": "파일의 종류나 생성 날짜를 기준으로 자동 정리 규칙을 설정하는 스마트 클리닝 기능을 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "파일 정리, 앱 관리, 배터리 정보 등 통합 관리 도구.",
+          "중복 사진 및 스크린샷 정리를 통한 효율적인 용량 확보."
+        ],
+        "systems_ko": [
+          "파일 시스템 스캔 및 분석 엔진",
+          "앱 관리 및 배터리 정보 수집 시스템",
+          "네트워크 연결 테스트 모듈",
+          "사용자 인터페이스(UI) 및 파일 삭제 관리자"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "파일 시스템 접근과 시스템 정보 수집은 표준 API로 가능하지만, 권한 관리와 안전한 파일 삭제 로직 구현에 주의가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파일 스캔 및 목록 표시",
+            "파일 삭제 기능",
+            "기본 UI"
+          ],
+          "defer": [
+            "네트워크 테스트 기능",
+            "배터리 정보 상세 분석"
+          ],
+          "risks": [
+            "사용자 데이터 실수 삭제 위험",
+            "최신 안드로이드 버전의 파일 접근 권한 제한"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스마트 파일 분류기",
+            "concept": "파일을 용도별(문서, 영상, 이미지)로 자동 분류하여 사용자가 쉽게 정리할 수 있도록 돕습니다.",
+            "first_step": "파일 확장자를 기반으로 파일을 분류하고 리스트로 보여주는 기능 구현."
+          },
+          {
+            "title": "정기 클리닝 알림",
+            "concept": "저장 공간이 일정 수준 이하로 떨어지면 자동으로 정리를 제안하는 알림 시스템을 도입합니다.",
+            "first_step": "기기 저장 공간 상태를 모니터링하고 임계값 도달 시 알림을 보내는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "시스템 권한을 활용한 유틸리티 앱 개발을 경험하고 싶은 개발자에게 추천합니다. 파일 접근 권한과 관련된 보안 정책을 학습하기에 좋습니다.",
+        "source_limitations_ko": "소개문에는 파일 스캔 알고리즘의 상세 방식, 배터리 정보 수집의 정확도, 네트워크 테스트의 구체적인 방법이 명시되어 있지 않습니다.",
+        "name": "One Tap Phone Cleaner",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.ham.onetapcleaner&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6759582307": {
+      "app_key": "apple:6759582307",
+      "name": "캔들나이트",
+      "developer": "Youngdal Kim",
+      "source": "apple",
+      "country": "KR",
+      "category": "game_action",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%BA%94%EB%93%A4%EB%82%98%EC%9D%B4%ED%8A%B8/id6759582307?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:52:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "[세상의 어둠을 밝힐 단 하나의 불꽃, 캔들나이트] 빛이 사라진 혼돈의 시대, 세상을 정화할 마지막 희망은 당신의 불꽃뿐입니다. 캔들나이트가 되어 어둠에 물든 몬스터를 물리치고 빛을 되찾으세요! ※직관적인 컨트롤로 즐기는 박진감 넘치는 액션 - 이동, 공격, 스킬! 누구나 쉽게 적응할 수 있는 직관적인 조작법을 제공합니다. - 전장에서 획득한 무기를 즉시 교체하며 나만의 독창적인 전투 스타일을 완성하세요. ※16종의 개성 넘치는 캔들 - 세상을 정화할수록 매력적인 캔들 동료들이 당신의 여정에 합류합니다. - 캐릭터별 고유 무기와 전용 스킬을 강화하여 나만의 특별한 캔들을 완성해 보세요. ※끝없이 펼쳐지는 정화의 여정과 모험 - 획득한 별에 따라 보상이 쏟아집니다! 다양한 모험 스테이지를 돌파하며 풍성한 보상을 획득하세요. - 매번 달라지는 성장 경험과 예측 불가능한 로그라이크 던전이 당신을 기다립니다. - 숙련도에 맞는 난이도의 던전을 플레이하고 최적의 보상을 쟁취해 보세요. ※17가지 테마와 50종 이상의 보스 - 각기 다른 컨셉의 다양한 테마와 당신을 위협하는 100종 이상의 몬스터가 등장합니다. - 난이도에 맞추어 더욱 강력한 패턴으로 무장하는 다양한 보스를 공략하세요. ※압도적인 스케일의 커스터마이징 - 회복용 작은 물약병부터 화면 전체를 타격하는 미사일까지! 다양한 공격 방식과 유니크한 효과를 지닌 196종의 무기를 만나보세요. - 심플한 효과의 음식부터 비밀 레시피로 만드는 유니크 음식까지, 75종의 음식을 활용해 나만의 필승 빌드를 설계해보세요. - 전투를 서포트하는 20종의 사역마와 매번 새로운 변수를 만드는 37종의 NPC가 당신의 여정을 더욱 강력하게 지원합니다. ※콘텐츠에 따른 다채로운 보상 임무 - 클리어한 콘텐츠에 따라 보상을 획득하는 메인 임무로 쉴 틈 없는 성장 지원! - 캐릭터마다 준비된 전용 캔들 임무를 통해 다양한 보상을 획득할 수 있습니다. - 여정에서 마주친 무기, 음식, NPC, 몬스터까지! 모든 기록을 백과사전에 등록하고 특별한 수집 보상을 쟁취하세요. ----------------------------------------------- [접근 권한 안내] - [선택적 접근 권한] 사진, 미디어, 파일 엑세스 - (저장소 접근) 1:1문의 응대 지원을 위해 단말기 내에 저장된 사진, 미디어 및 파일 정보에 접근하기 위해 이 권한이 필요합니다. [선택적 접근 권한] - 게임 정보성 및 광고성 알림 수신을 위해 이 권한이 필요합니다. - 선택적 접근을 허용하지 않아도 서비스 이용이 가능하며, 접근권한 동의 후 접근 권한을 재설정하거나 철회 할 수 있습니다. 2026 CopyrightⓒTRUESOFT. All Right Reserved",
+      "analysis": {
+        "app_key": "apple:6759582307",
+        "summary_ko": "캔들나이트는 어둠에 잠긴 세상을 정화하기 위해 불꽃이 되어 모험하는 액션 게임입니다. 플레이어는 다양한 무기와 스킬을 가진 캔들 캐릭터를 조작하여 몬스터를 물리치고 빛을 되찾아야 합니다. 로그라이크 요소가 포함된 던전 탐험을 통해 매번 새로운 성장 경험을 제공합니다.",
+        "features_ko": [
+          "이동, 공격, 스킬 사용이 가능한 직관적인 액션 조작을 지원합니다.",
+          "전장에서 획득한 무기를 실시간으로 교체하며 전투 스타일을 변경할 수 있습니다.",
+          "16종의 캐릭터별 고유 무기와 전용 스킬을 강화하여 성장시킬 수 있습니다.",
+          "로그라이크 방식으로 구성된 던전에서 매번 달라지는 모험을 즐길 수 있습니다.",
+          "196종의 무기와 75종의 음식, 20종의 사역마를 활용해 나만의 빌드를 구성합니다."
+        ],
+        "noteworthy_ko": "방대한 수집 요소와 로그라이크 던전의 결합이 특징입니다. 무기, 음식, NPC 등 수집 항목이 매우 많아 콘텐츠의 깊이를 더하며, 난이도에 따라 보스 패턴이 변화하는 시스템이 도전 욕구를 자극할 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 로그라이크 던전 생성 알고리즘과 다양한 아이템 데이터를 관리할 데이터베이스 설계가 중요합니다. 콘텐츠 제작 부담은 196종의 무기와 50종 이상의 보스 등 방대한 리소스 제작으로 인해 매우 높을 것으로 보입니다. 밸런스 측면에서는 수많은 아이템 조합 간의 효율을 맞추는 작업이 핵심입니다.",
+        "idea_ko": "특정 테마의 무기나 음식 조합을 완성하면 발동하는 '세트 효과' 시스템을 강화하여 수집의 재미를 극대화하는 방안이 적합합니다.",
+        "highlights_ko": [
+          "196종의 무기와 75종의 음식 등 방대한 아이템을 통한 빌드 커스터마이징.",
+          "난이도에 따라 변화하는 100종 이상의 몬스터와 50종 이상의 보스 패턴."
+        ],
+        "systems_ko": [
+          "로그라이크 던전 생성 시스템",
+          "아이템 데이터베이스 및 인벤토리 관리",
+          "실시간 액션 전투 및 스킬 판정",
+          "캐릭터 성장 및 숙련도 시스템",
+          "수집 요소 기록을 위한 백과사전 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "방대한 아이템 데이터와 로그라이크 던전 구조, 다양한 보스 패턴을 1인이 모두 구현하고 밸런스를 맞추는 것은 매우 높은 기술적, 시간적 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 공격 액션",
+            "로그라이크 던전 생성 로직",
+            "아이템 수집 및 장착 시스템"
+          ],
+          "defer": [
+            "196종의 모든 무기 구현",
+            "사역마 및 NPC 시스템",
+            "복잡한 백과사전 기능"
+          ],
+          "risks": [
+            "방대한 콘텐츠 제작으로 인한 개발 기간 지연",
+            "아이템 간 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "캔들 융합 시스템",
+            "concept": "두 가지 무기를 융합하여 새로운 속성의 무기를 만드는 시스템입니다. 무기 간의 상성을 고려하여 전략적인 선택을 유도합니다.",
+            "first_step": "두 개의 아이템 데이터를 결합하여 새로운 아이템을 생성하는 로직을 구현합니다."
+          },
+          {
+            "title": "빛의 영역 확장",
+            "concept": "전투 중 획득한 빛으로 맵의 어둠을 밝히면 숨겨진 보상이나 지름길이 나타나는 탐험 요소입니다.",
+            "first_step": "플레이어 주변의 가시 범위를 제어하는 셰이더나 마스크 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "다양한 아이템과 로그라이크 시스템을 결합하는 구조를 배우기에 좋습니다. 다만, 콘텐츠 양이 방대하므로 개인 개발 시에는 핵심 메커니즘을 먼저 완성하는 전략이 필요합니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 결제 시스템, 서버 통신 방식, 구체적인 로그라이크 알고리즘의 작동 원리는 확인되지 않습니다.",
+        "name": "캔들나이트",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%BA%94%EB%93%A4%EB%82%98%EC%9D%B4%ED%8A%B8/id6759582307?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 100,
+        "reasons": [],
+        "best_rank": 1,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6761884631": {
+      "app_key": "apple:6761884631",
+      "name": "PopMaker - Creator AI Tool",
+      "developer": "Chongqing Cuyi Technology Co., Ltd",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/kr/app/popmaker-creator-ai-tool/id6761884631?uo=2",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T07:53:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Popmaker is a content production platform built for social media creators. Combining cutting-edge technology with intelligent image generation and seamless video production, it offers a one-stop creative toolkit and a variety of AI models to help influencers effortlessly produce high-quality content. Whether you're a full-time creator or focusing on niche content in your spare time, Popmaker empowers you to quickly build a vertical social media presence and enhance both audience value and engagement. Creative Highlights: [AI Pet Talk Show] Leveraging industry-leading visual understanding and rendering inference algorithms, Popmaker rapidly generates high-definition images and visual content from text or image prompts. Paired with speech synthesis and emotional tone matching, it enables pet characters to deliver dialogues that are not only contextually accurate but also humorous and clever. Simply upload a conversation script, choose a pet character and background scene, and AI will generate a lifelike pet dialogue video—making it easy to create engaging pet podcast content. [Endless Possibilities with Pets] Harnessing the latest AI video generation technology, Popmaker can generate a wide variety of human-like behaviors—from cats doing nails and dogs scrolling on phones to animals practicing yoga. Every motion is rendered naturally and smoothly, offering creators a highly customizable content experience. [AI Text-to-Vlog] Make narration and performance more authentic and natural. Turn any script into a vlog video in no time. Creators simply upload a script, select a virtual character and voice, and AI will generate vlog content—with facial expressions and gestures shifting dynamically based on the content—helping you break through traditional content creation barriers and achieve efficient, precise creation. [Why Choose Us?] Popmaker continuously evolves with the latest advancements in AI, offering cutting-edge creative tools and AI models. Every feature is tailored to meet the demands of industry trends and vertical account needs, ensuring you always have access to the newest tools that enhance your creative output, streamline your workflow, and elevate the professionalism of your content. Join Popmaker to harness advanced AI creation support, break through technical barriers, rapidly expand your creative horizons, build a dedicated vertical channel, connect with your core audience, and unlock new opportunities in content creation. Unlock premium features and receive video generation credits with a Weekly or Annual subscription. Additional credits may be required once your included credits are used up. • Payment will be charged to your iTunes account immediately upon purchase confirmation. • You can manage your subscription and disable auto-renewal at any time through your App Store Account Settings. • Subscriptions automatically renew unless auto-renew is turned off at least 24 hours before the current period ends. • Your account will be charged for renewal within 24 hours prior to the end of the current period. • If you cancel, your access remains active until the end of the billing cycle. Auto-renewal will be stopped, but no refunds are provided for the current term. • Any unused portion of a free trial, if offered, will be forfeited upon purchasing a subscription. Terms of Service: https://www.popmakerai.com/user.html Privacy Policy: https://www.popmakerai.com/privacy.html",
+      "analysis": {
+        "app_key": "apple:6761884631",
+        "summary_ko": "PopMaker는 소셜 미디어 크리에이터를 위한 AI 기반 콘텐츠 제작 플랫폼입니다. 이미지 생성, 영상 제작, 음성 합성 기술을 결합하여 인플루언서가 고품질 콘텐츠를 효율적으로 만들 수 있도록 돕습니다. 텍스트나 이미지를 입력하여 캐릭터 영상이나 브이로그를 생성하는 기능을 제공합니다.",
+        "features_ko": [
+          "텍스트나 이미지 프롬프트를 입력하여 고해상도 이미지와 시각적 콘텐츠를 생성합니다.",
+          "음성 합성 및 감정 톤 매칭을 통해 캐릭터가 자연스럽게 대화하는 영상을 만듭니다.",
+          "AI 영상 생성 기술을 활용해 동물이나 캐릭터의 동작을 자연스럽게 렌더링합니다.",
+          "스크립트를 입력하면 가상 캐릭터와 음성을 사용하여 브이로그 영상을 자동으로 생성합니다.",
+          "구독 모델을 통해 영상 생성 크레딧을 제공하고 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "AI 기술을 활용해 크리에이터의 제작 시간을 단축하는 워크플로우 자동화가 핵심입니다. 특히 텍스트 기반의 영상 생성은 콘텐츠 제작의 진입 장벽을 낮추는 흥미로운 접근 방식입니다.",
+        "development_ko": "고도화된 AI 모델 연동을 위한 API 서버 구축과 영상 렌더링 최적화가 핵심 기술입니다. 사용자 경험을 위해 직관적인 UI/UX 설계가 필수적이며, AI 모델의 결과물 품질을 유지하는 것이 중요합니다. 서버 비용과 AI 모델 사용료에 대한 테스트 및 최적화 부담이 큽니다.",
+        "idea_ko": "특정 테마의 숏폼 영상을 자동으로 생성해 주는 '테마별 AI 숏폼 생성기' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "AI를 활용한 텍스트-영상 자동 변환 기능으로 제작 효율을 극대화합니다.",
+          "캐릭터의 표정과 제스처를 스크립트에 맞춰 동적으로 생성합니다."
+        ],
+        "systems_ko": [
+          "AI 모델 API 연동 시스템",
+          "사용자 스크립트 처리 및 파싱 시스템",
+          "영상 렌더링 및 편집 엔진",
+          "구독 및 크레딧 관리 시스템",
+          "사용자 데이터 및 프로젝트 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AI 모델을 직접 개발하거나 API를 안정적으로 연동하는 것은 매우 높은 기술적 난이도를 요구합니다. 영상 처리와 서버 비용 관리 등 운영 측면의 부담이 매우 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "텍스트 입력 및 AI API 연동",
+            "기본 영상 생성 및 결과물 확인",
+            "사용자 계정 관리"
+          ],
+          "defer": [
+            "복잡한 캐릭터 커스터마이징",
+            "실시간 영상 편집 도구",
+            "다양한 소셜 미디어 공유 기능"
+          ],
+          "risks": [
+            "AI API 사용 비용의 불확실성",
+            "생성된 영상의 품질 제어 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "AI 숏폼 큐레이터",
+            "concept": "사용자가 입력한 키워드를 바탕으로 관련 뉴스나 정보를 요약하여 숏폼 영상으로 자동 제작합니다. 정보 전달 중심의 콘텐츠 제작에 특화되어 있습니다.",
+            "first_step": "텍스트 요약 API와 영상 생성 API를 연동하는 간단한 웹 서비스를 만듭니다."
+          },
+          {
+            "title": "감정 기반 캐릭터 대화기",
+            "concept": "사용자의 텍스트 입력에 따라 캐릭터의 표정과 목소리 톤이 실시간으로 변하는 대화형 영상 생성 도구입니다. 감정 표현이 중요한 스토리텔링에 유용합니다.",
+            "first_step": "텍스트의 감정을 분석하는 모델과 캐릭터 표정을 매칭하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "최신 AI 기술을 활용한 서비스 기획과 API 연동 경험을 쌓기에 좋습니다. 다만, 높은 서버 비용과 기술적 난이도로 인해 개인 개발보다는 팀 단위 프로젝트에 더 적합합니다.",
+        "source_limitations_ko": "소개문에는 사용된 구체적인 AI 모델의 종류나 영상 처리 알고리즘에 대한 상세 정보가 없습니다. 결제 시스템의 보안 및 개인정보 처리 방식에 대한 검증이 필요합니다.",
+        "name": "PopMaker - Creator AI Tool",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/popmaker-creator-ai-tool/id6761884631?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:605722237": {
+      "app_key": "apple:605722237",
+      "name": "오피지지",
+      "developer": "OP.GG",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%98%A4%ED%94%BC%EC%A7%80%EC%A7%80/id605722237",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:54:44+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "전 세계 5500만의 선택, OP.GG! 여러분께 더 빨라지고 놀랍도록 새로워진 OP.GG 앱을 소개합니다. [리그오브레전드] - 신규기능 홈 - 다양한 정보를 한눈에 ! \"내 소환사부터 패치노트까지 전부 한눈에!\" 이제 홈에서 조금 더 다양한 정보를 확인하실 수 있습니다. 내 소환사, 즐겨찾기, 1티어 챔피언, 패치노트, 로테이션 챔피언 그리고 오늘의 TMI 까지 ! 더 풍부해지고 다양한 정보를 가진 홈을 취향에 맞게 변경하며 사용해보세요. 요즘 어때? - 최근 20경기 상세 분석 “요즘 나 좀 잘하는 것 같은데 ?“ 여러분의 최근 20경기를 분석하여 플레이 스타일을 알려드립니다. KDA, 오브젝트, 시야, 데미지 등 다양한 기준의 플레이 스타일을 확인해 보세요 ! 챔피언 분석 - 지피지기백전백승(知彼知己百戰百勝) \"적을 알고 나를 알면 백번 싸워도 백번 이길 수 있다!\" 상대 챔피언과의 매치업 데이터를 통해 유리한 타이밍, 불리한 타이밍을 확인하고 전장에서 승리하세요 ! 다크모드 - 오래 기다렸다… \"불 좀 꺼줄래..? \" 드디어 많은 분들이 기다리시던 다크모드가 업데이트 되었습니다. 밤에도 편안하게 OP.GG 앱을 확인 하실 수 있습니다. 이메일 문의 service@op.gg 앱 접근권한 (필수 및 선택적 접근권한) 안내 필수적 접근권한 기기 및 앱 기록 권한 : 안정성 있는 앱 서비스를 위한 사용최적화 및 오류 확인 휴대전화 권한 : 푸시 서비스 제공 기기 ID 및 통화 정보 권한 : 기기 ID, 푸시 서비스 제공 2. 선택적 접근권한 사진/저장소 : 전적캡쳐 다운로드시 사용 *선택적 접근 권한은 해당 기능을 사용할 때 동의를 받고 있으며, 동의하지 않아도 해당 기능 외 서비스 이용이 가능합니다.",
+      "analysis": {
+        "app_key": "apple:605722237",
+        "summary_ko": "리그 오브 레전드 게임의 전적 분석 및 정보를 제공하는 서비스입니다. 소환사 전적 검색, 챔피언 분석, 패치 노트 확인 등 게임 플레이에 필요한 다양한 데이터를 한눈에 볼 수 있습니다. 다크 모드 지원과 개인화된 홈 화면을 통해 사용자 편의성을 높였습니다.",
+        "features_ko": [
+          "소환사 전적 검색을 통해 최근 20경기 상세 분석 및 플레이 스타일을 알려줍니다.",
+          "챔피언별 매치업 데이터를 통해 유리한 타이밍과 전략 정보를 제공합니다.",
+          "패치 노트, 로테이션 챔피언 등 게임 최신 정보를 실시간으로 확인 가능합니다.",
+          "사용자 취향에 맞게 홈 화면을 구성하여 즐겨찾는 정보를 우선 배치할 수 있습니다.",
+          "다크 모드를 지원하여 야간에도 편안하게 앱을 사용할 수 있습니다."
+        ],
+        "noteworthy_ko": "방대한 게임 데이터를 시각화하여 사용자에게 유의미한 인사이트를 제공하는 점이 핵심입니다. 특히 플레이 스타일 분석과 같은 데이터 가공 기술이 사용자 유지율을 높이는 데 기여하는 것으로 추정됩니다.",
+        "development_ko": "핵심은 게임사 API를 통한 대규모 데이터 수집 및 처리입니다. 수집된 데이터를 분석하여 사용자에게 보여주는 백엔드 로직과 이를 모바일 환경에 최적화하여 보여주는 UI 구현이 중요합니다. 실시간 데이터 업데이트를 위한 서버 인프라와 트래픽 관리가 큰 부담입니다.",
+        "idea_ko": "사용자의 전적 데이터를 기반으로 다음 게임에서 추천하는 챔피언과 아이템 빌드를 제안하는 'AI 코칭 시스템'을 도입하는 것이 좋습니다.",
+        "highlights_ko": [
+          "리그 오브 레전드의 방대한 데이터를 분석하여 플레이 스타일을 시각화합니다.",
+          "사용자 맞춤형 홈 화면과 다크 모드를 통해 최적의 사용자 경험을 제공합니다."
+        ],
+        "systems_ko": [
+          "게임 데이터 API 연동 및 파싱 시스템",
+          "사용자 전적 데이터베이스",
+          "데이터 분석 및 통계 처리 엔진",
+          "개인화된 대시보드 UI",
+          "실시간 푸시 알림 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "데이터 수집을 위한 API 연동과 방대한 데이터를 효율적으로 처리하는 서버 기술이 필요합니다. 또한 데이터 분석 알고리즘 설계와 모바일 앱의 성능 최적화가 동시에 요구되므로 개인 개발자에게는 높은 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "소환사 전적 검색 기능",
+            "기본 경기 결과 상세 보기",
+            "챔피언 정보 조회"
+          ],
+          "defer": [
+            "복잡한 플레이 스타일 분석",
+            "사용자 맞춤형 홈 화면 커스터마이징",
+            "실시간 푸시 알림"
+          ],
+          "risks": [
+            "게임사 API 정책 변경으로 인한 서비스 중단",
+            "서버 비용 및 데이터 처리 성능 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "나만의 챔피언 숙련도 트래커",
+            "concept": "특정 챔피언의 승률과 KDA 변화를 그래프로 기록하여 숙련도 향상을 시각적으로 보여줍니다.",
+            "first_step": "특정 챔피언의 경기 데이터를 필터링하여 시계열 그래프로 그리는 기능을 구현합니다."
+          },
+          {
+            "title": "매치업 승률 계산기",
+            "concept": "현재 팀 조합과 상대 팀 조합을 입력하면 승률을 예측하고 추천 밴픽을 제안합니다.",
+            "first_step": "챔피언 간 상성 데이터를 기반으로 승률을 계산하는 간단한 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "데이터 기반 서비스의 기획과 API 연동 경험을 쌓기에 매우 좋습니다. 다만, 서버 운영과 데이터 처리 비용에 대한 현실적인 고려가 필요합니다.",
+        "source_limitations_ko": "소개문에는 어떤 API를 사용하는지, 데이터 업데이트 주기가 어느 정도인지 명시되어 있지 않습니다. 또한 개인정보 보호를 위한 데이터 처리 방식에 대한 구체적인 정보는 확인되지 않습니다.",
+        "name": "오피지지",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%98%A4%ED%94%BC%EC%A7%80%EC%A7%80/id605722237",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 76,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "apple:6740095566": {
+      "app_key": "apple:6740095566",
+      "name": "플로우 가계부",
+      "developer": "Plum Co.",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%A1%9C%EC%9A%B0-%EA%B0%80%EA%B3%84%EB%B6%80/id6740095566",
+      "data_date": "2026-12-04",
+      "analysed_at": "2026-12-05T07:54:44+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "플로우 가계부로 지출과 수입의 흐름을 한눈에 파악하세요. 간편하게 지출, 수입을 입력하고 예산을 설정해 보세요. 반복적인 지출과 수입은 한 번의 설정으로 자동 등록됩니다. 간편한 지출, 수입 기록 • 앱을 실행하자마자 빠르게 가계부를 작성할 수 있어요. • 스마트 AI 기능으로 더욱 쉽게 등록할 수 있어요. • 반복적이거나 고정적인 지출과 수입은 반복 기능으로 관리하세요. 해당 날짜가 되면 자연스럽게 등록됩니다. 요약과 추세 • 가계부 기록을 기반으로 지출, 수입, 자산을 한눈에 확인할 수 있어요. • 지출과 수입을 카테고리별로 쉽게 비교할 수 있어요. • 추세를 통해 지출과 수입의 월별 변화율을 확인할 수 있어요. 데이터 관리 • 별도로 데이터를 백업하거나 할 필요없이 iCloud 동기화만 켜놓으면 자동으로 데이터가 저장됩니다. • 앱을 삭제하고 다시 설치해도 기존의 데이터가 자연스럽게 나타납니다. • iPhone, iPad, Mac에서 모두 실시간으로 동기화 됩니다. This app complies with Apple’s standard EULA. https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "analysis": {
+        "app_key": "apple:6740095566",
+        "summary_ko": "지출과 수입을 간편하게 기록하고 예산을 관리할 수 있는 가계부 앱입니다. 반복적인 거래의 자동 등록과 AI 기능을 활용한 쉬운 입력이 특징입니다. iCloud 동기화를 통해 여러 기기에서 데이터를 실시간으로 관리할 수 있습니다.",
+        "features_ko": [
+          "앱 실행 즉시 지출과 수입을 빠르게 기록할 수 있습니다.",
+          "스마트 AI 기능을 통해 데이터 입력을 더욱 쉽게 도와줍니다.",
+          "반복적인 지출과 수입을 설정하여 자동으로 등록되도록 관리합니다.",
+          "카테고리별 지출 및 수입 추세를 시각화하여 한눈에 파악할 수 있습니다.",
+          "iCloud 동기화를 통해 iPhone, iPad, Mac 간 실시간 데이터 연동을 지원합니다."
+        ],
+        "noteworthy_ko": "사용자의 입력 부담을 줄이기 위한 반복 자동 등록과 AI 기능이 핵심 차별점입니다. 데이터의 영속성을 iCloud 동기화로 해결하여 사용자 신뢰도를 높인 구조가 돋보입니다.",
+        "development_ko": "로컬 데이터베이스 관리와 iCloud 동기화 구현이 핵심입니다. AI 입력 기능은 간단한 자연어 처리나 패턴 인식 모델을 활용할 수 있습니다. 사용자 데이터를 안전하게 보호하기 위한 보안 설계와 직관적인 통계 시각화 UI 구현이 중요합니다.",
+        "idea_ko": "영수증 사진을 찍으면 자동으로 금액과 항목을 분류해주는 'OCR 영수증 스캔' 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "iCloud 동기화를 통해 기기 간 완벽한 데이터 연동을 제공합니다.",
+          "반복 거래 자동 등록으로 사용자의 기록 번거로움을 최소화했습니다."
+        ],
+        "systems_ko": [
+          "로컬 데이터베이스(Core Data 등)",
+          "iCloud 동기화 모듈",
+          "지출/수입 통계 분석 엔진",
+          "반복 거래 스케줄러",
+          "데이터 입력 UI 및 AI 보조 기능"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터 관리와 동기화가 핵심이지만, iOS에서 제공하는 프레임워크를 활용하면 비교적 구현이 가능합니다. 복잡한 서버 개발 없이 iCloud를 활용할 수 있어 개인 개발자에게 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "지출/수입 기록 기능",
+            "카테고리별 통계 보기",
+            "iCloud 동기화"
+          ],
+          "defer": [
+            "스마트 AI 입력 기능",
+            "반복 거래 자동 등록",
+            "다양한 차트 시각화"
+          ],
+          "risks": [
+            "데이터 동기화 충돌 문제",
+            "사용자 입력 데이터의 정확성 확보"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "예산 초과 알림 서비스",
+            "concept": "사용자가 설정한 예산에 도달하면 푸시 알림을 보내 지출을 조절하도록 돕습니다.",
+            "first_step": "일일/월간 예산 설정 기능과 현재 지출액을 비교하는 로직을 구현합니다."
+          },
+          {
+            "title": "자산 흐름 예측기",
+            "concept": "현재까지의 지출 패턴을 분석하여 월말 예상 잔액을 예측해줍니다.",
+            "first_step": "과거 데이터를 기반으로 평균 지출액을 계산하여 미래 잔액을 추정하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "데이터 관리와 동기화, 그리고 사용자 경험을 고려한 UI 설계 능력을 키우기에 좋습니다. 실용적인 앱을 만들고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 AI 기능의 구체적인 작동 방식이나 데이터 보안에 대한 상세 내용이 없습니다. 또한 금융권 연동(오픈뱅킹 등) 여부는 명시되지 않았습니다.",
+        "name": "플로우 가계부",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%ED%94%8C%EB%A1%9C%EC%9A%B0-%EA%B0%80%EA%B3%84%EB%B6%80/id6740095566",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 86,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
+    },
+    "itch:74e5c1d24a5966c1f600": {
+      "app_key": "itch:74e5c1d24a5966c1f600",
+      "name": "Trong Cong Duong [$1.99] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://hvdhavietduc.itch.io/trong-cong-duong",
+      "data_date": "2026-12-03",
+      "analysed_at": "2026-12-05T07:56:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Solve mysteries in historical Vietnam. Question witnesses, uncover lies, and deliver justice.",
+      "analysis": {
+        "app_key": "itch:74e5c1d24a5966c1f600",
+        "summary_ko": "역사적 배경의 베트남을 무대로 미스터리를 해결하는 게임입니다. 증인을 심문하고 거짓말을 찾아내어 정의를 구현해야 합니다. 추리와 대화 중심의 게임 플레이를 제공합니다.",
+        "features_ko": [
+          "역사적 베트남을 배경으로 한 미스터리 사건을 해결합니다.",
+          "증인들을 심문하여 정보를 수집합니다.",
+          "대화 속에서 거짓말을 찾아내는 추리 메커니즘이 있습니다.",
+          "정의를 구현하기 위한 선택지를 제공합니다."
+        ],
+        "noteworthy_ko": "역사적 배경을 활용한 추리 게임이라는 점이 독특합니다. 대화 트리와 증거 대조 시스템이 게임의 핵심이며, 텍스트 기반의 서사 구조가 중요합니다.",
+        "development_ko": "복잡한 대화 트리와 논리적 추리 시스템 구현이 핵심입니다. 역사적 고증을 바탕으로 한 시나리오 작성 부담이 크며, 플레이어의 선택에 따른 분기 처리가 중요합니다.",
+        "idea_ko": "심문 과정에서 증인의 표정이나 태도를 관찰하는 미니 게임을 추가하여 추리의 재미를 높이는 것을 제안합니다.",
+        "highlights_ko": [
+          "역사적 배경을 활용한 몰입감 있는 서사.",
+          "거짓말을 찾아내는 추리 메커니즘."
+        ],
+        "systems_ko": [
+          "대화 트리 및 분기 시스템",
+          "증거 데이터베이스 및 대조 로직",
+          "심문 시스템 및 판정 로직",
+          "게임 상태 및 선택지 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기술적인 구현보다는 시나리오 작성과 논리적인 대화 트리 설계에 많은 노력이 필요합니다. 1인 개발 시 서사적 완성도가 관건입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 대화 시스템",
+            "증거 수집 및 제시 기능",
+            "간단한 사건 시나리오"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "다양한 분기 엔딩"
+          ],
+          "risks": [
+            "시나리오의 논리적 허점",
+            "플레이어의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "심리 관찰 심문",
+            "concept": "심문 중 증인의 미세한 표정 변화를 포착하는 시스템입니다. 거짓말을 할 때 나타나는 특정 징후를 찾아내야 합니다.",
+            "first_step": "대화 중 특정 키워드에서 표정 변화를 트리거하는 시스템을 만듭니다."
+          },
+          {
+            "title": "증거 조합 추리",
+            "concept": "수집한 증거들을 조합하여 새로운 단서를 찾아내는 시스템입니다. 두 증거를 결합해 모순을 증명합니다.",
+            "first_step": "두 개의 증거를 선택하여 조합 결과를 확인하는 UI를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "서사 중심의 게임 개발을 배우고 싶은 개발자에게 추천합니다. 논리적인 게임 설계와 시나리오 작성 능력을 기를 수 있습니다.",
+        "source_limitations_ko": "게임의 구체적인 사건 규모나 분기점의 개수는 확인되지 않습니다. 역사적 고증의 정확성이나 대화 시스템의 깊이는 직접 플레이해봐야 알 수 있습니다.",
+        "name": "Trong Cong Duong [$1.99] [Windows] [macOS] [Linux]",
+        "source": "itch",
+        "detail_url": "https://hvdhavietduc.itch.io/trong-cong-duong",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }
