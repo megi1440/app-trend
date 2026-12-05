@@ -34665,6 +34665,190 @@
         "thoughtsTokenCount": 3072,
         "serviceTier": "standard"
       }
+    },
+    "apple:6836381482": {
+      "app_key": "apple:6836381482",
+      "name": "Rudolph, Snowman and Santa",
+      "developer": "Cristian Loloiu",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/rudolph-snowman-and-santa/id6836381482",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6836381482",
+        "product_kind": "app",
+        "original_experience_ko": "원본은 Apple Watch를 위한 크리스마스 테마의 감성적 애니메이션 시계 앱으로, 시각적 즐거움과 시간, 날씨, 건강 데이터 등의 유용한 정보를 동시에 제공하는 경험을 선사합니다. 공개된 근거에 따르면 애니메이션 시각 효과와 사용자 맞춤형 테마가 중심이며, 해석에 따르면 웨어러블 디바이스의 제한된 리소스 내에서 엔터테인먼트와 유틸리티를 결합한 형태입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보 확인 사실: 크리스마스 테마의 애니메이션 시각 효과(눈 내림, 루돌프, 눈사람, 산타 인터랙션), 30가지 컬러 테마, 애플 워치 컴플리케이션 및 아이폰 컴패니언 앱 연동 기능을 제공함.",
+          "한계 및 미확인 사실: 구체적인 기술 스택이나 배터리 최적화 알고리즘, 실제 사용자 유지율이나 상호작용 빈도 데이터는 스토어 정보만으로 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "감성적 몰입감을 주는 일러스트 애니메이션: 단순한 시계나 위젯을 넘어 계절감과 정서적 만족감을 제공하는 시각적 요소.",
+          "유틸리티와 엔터테인먼트의 조화: 시간, 날씨, 건강 정보 등 실용적 데이터와 가벼운 탭 상호작용을 매끄럽게 결합한 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "사계절 감성 위젯: 메이트 날씨 & 루틴",
+            "core_idea_ko": "안드로이드 스마트폰 홈 화면에서 작동하는 사계절 기반의 인터랙티브 감성 날씨·위젯 앱으로, 실시간 날씨와 사용자의 일상 데이터를 반영하여 움직이는 캐릭터와 소통하는 경험을 제공합니다.",
+            "what_to_keep_ko": "계절감을 살린 애니메이션 캐릭터의 시각적 매력과 날씨·건강 데이터를 한눈에 보여주는 유틸리티성을 계승합니다.",
+            "what_to_change_ko": "워치 전용 앱에서 벗어나 안드로이드 Jetpack Glance 기반의 홈 화면 위젯 및 라이브 배경화면 형태로 확장하고, 크리스마스 한정에서 사계절 테마 시스템으로 확장합니다.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰 홈 화면을 켤 때마다 현재 날씨에 맞춰 눈이나 비가 내리는 애니메이션 배경 속 캐릭터를 확인하고, 화면을 탭하여 간단한 오늘의 걸음 수와 격려 메시지를 확인합니다.",
+            "key_features_ko": [
+              "안드로이드 Jetpack Glance 기반 반응형 위젯 렌더링",
+              "실시간 날씨 API 및 Health Connect 데이터 연동",
+              "사계절별 인터랙티브 캐릭터 애니메이션 시스템",
+              "30가지 이상의 커스텀 컬러 및 테마 팔레트"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 단일 계절 테마를 적용한 기본 위젯 1종과 탭 상호작용 로직을 먼저 구현하는 MVP로 개발하며, 복잡한 실시간 렌더링 대신 최적화된 Lottie 애니메이션이나 벡터 드로잉을 활용하여 개발 공수를 줄입니다.",
+            "strengths_limits_ko": "안드로이드 사용자의 홈 화면 점유율을 높이고 감성적 만족을 줄 수 있으나, 안드로이드 OS의 백그라운드 제한 및 위젯 갱신 주기 제약으로 인해 매끄러운 실시간 애니메이션 유지에 기술적 제약이 있을 수 있습니다."
+          },
+          {
+            "title_ko": "포켓 데일리 펫: 감성 루틴 메이트",
+            "core_idea_ko": "사용자의 실제 일상 루틴과 연동되어 성장하고 반응하는 모바일 캐릭터 컴패니언 앱입니다.",
+            "what_to_keep_ko": "사용자의 일상 데이터를 시각적으로 표현하고 캐릭터와의 가벼운 터치 상호작용을 통해 정서적 유대감을 주는 요소를 유지합니다.",
+            "what_to_change_ko": "단순한 시계 화면 디스플레이를 넘어 실제 건강 및 루틴 습관 형성을 돕는 게이미피케이션 유틸리티로 목적성을 구체화합니다.",
+            "mobile_use_or_play_ko": "사용자가 아침에 앱을 열어 캐릭터에게 인사를 건네고, 하루 동안 달성한 걸음 수와 물 마시기 기록에 따라 캐릭터가 기뻐하거나 성장하는 모습을 관찰합니다.",
+            "key_features_ko": [
+              "Health Connect 기반 실시간 건강 데이터 수집",
+              "루틴 달성도에 따른 캐릭터 상태 변화 시스템",
+              "개인화된 일일 알림 및 격려 메시지",
+              "다양한 스타일의 의상 및 배경 아이템 수집 기능"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 DB를 활용한 간단한 데이터 저장과 3가지 상태의 정적 및 애니메이션 스프라이트 조합으로 MVP를 구성하여 1인 개발 부담을 낮춥니다.",
+            "strengths_limits_ko": "지속적인 사용자 리텐션을 확보하기 좋으나, 단순 감성 앱에 비해 루틴 관리 기능의 유용성과 콘텐츠 볼륨을 지속해서 유지해야 하는 부담이 있습니다."
+          },
+          {
+            "title_ko": "포커스 로파이 클락: 감성 데스크 공간",
+            "core_idea_ko": "태블릿이나 스마트폰을 거치해 두고 사용하는 탁상시계 형태의 앱으로, 감성적인 계절 일러스트와 함께 뽀모도로 집중 타이머와 로파이 백색소음을 제공합니다.",
+            "what_to_keep_ko": "시각적으로 매력적인 시계 디스플레이와 차분한 분위기를 연출하는 일러스트 레이아웃을 계승합니다.",
+            "what_to_change_ko": "단순 시계 및 상태 표시에서 벗어나 생산성 도구와 결합하여 실용성을 극대화합니다.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰을 거치대에 놓고 앱을 실행하면, 아늑한 겨울 풍경 속에서 시간이 표시되며 타이머 버튼을 눌러 집중 공부 세션을 시작합니다.",
+            "key_features_ko": [
+              "안드로이드 데스크 및 풀스크린 모드 최적화 UI",
+              "뽀모도로 방식의 집중 및 휴식 타이머 시스템",
+              "내장 로파이 및 자연 환경 백색소음 플레이어",
+              "계절별 프리미엄 테마 및 시계 폰트 설정"
+            ],
+            "solo_mvp_and_effort_ko": "Jetpack Compose를 이용한 풀스크린 뷰 구성과 미디어 플레이어 라이브러리를 활용해 타이머와 사운드 재생 기능을 결합한 형태로 최소 구현합니다.",
+            "strengths_limits_ko": "학습 및 업무 환경에서 타겟층의 몰입도를 높일 수 있으나, 기존에 유사한 스탠바이 및 데스크 클락 앱들이 많아 차별화된 비주얼이나 사운드 퀄리티가 요구됩니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 홈 화면 위젯을 통해 일상적인 접근성을 높인 감성 날씨 위젯이며, 두 번째 아이디어는 건강 데이터를 연동한 루틴 게이미피케이션 펫 앱이고, 세 번째 아이디어는 데스크 환경에 최적화된 생산성 집중 타이머 앱입니다. 첫 번째는 원본의 감성적 시각 경험과 유틸리티성을 가장 직관적으로 계승하며, 두 번째는 리텐션을 강화한 확장형, 세 번째는 실용적 목적을 결합한 형태입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 사계절 감성 위젯은 원본의 핵심인 감성적인 애니메이션 시각 효과와 날씨 및 건강 유틸리티의 결합이라는 장점을 가장 충실하게 안드로이드 플랫폼 특성으로 살려낼 수 있습니다. 1인 개발 관점에서 과도한 게임 메커니즘이나 복잡한 서버 연동 없이 위젯 라이브러리와 애니메이션 리소스만으로 구현할 수 있어 MVP 개발 타당성이 가장 높습니다.",
+        "next_questions_ko": [
+          "안드로이드 Jetpack Glance 위젯에서 배터리 소모를 최소화하면서 애니메이션 프레임을 부드럽게 렌더링할 수 있는 최적의 구현 방식은 무엇인가?",
+          "Health Connect API 연동 시 사용자의 권한 승인 마찰을 줄이기 위한 온보딩 UI는 어떻게 설계해야 하는가?"
+        ]
+      },
+      "brief_at": "2026-12-05T10:26:55+09:00",
+      "brief_quota_day": "2026-12-05",
+      "brief_usage": {
+        "promptTokenCount": 1882,
+        "candidatesTokenCount": 2083,
+        "totalTokenCount": 8024,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1882
+          }
+        ],
+        "thoughtsTokenCount": 4059,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6836381482",
+        "product_kind": "app",
+        "selected_concept_title_ko": "사계절 감성 위젯: 메이트 날씨 & 루틴",
+        "project_goal_and_audience_ko": "안드로이드 스마트폰 사용자를 대상으로, 홈 화면에서 날씨와 일상 건강 데이터를 감성적인 사계절 일러스트 및 캐릭터 애니메이션과 함께 확인하고 가벼운 상호작용으로 정서적 안정과 실용적 유틸리티를 동시에 얻고자 하는 사용자를 위한 앱입니다.",
+        "source_relation_and_difference_ko": "원본 애플 워치용 크리스마스 감성 시계 앱의 핵심 경험인 '계절감을 주는 애니메이션 캐릭터'와 '날씨·건강 데이터의 실시간 유틸리티 결합'을 계승합니다. 차별점으로는 애플 워치 전용 환경에서 벗어나 안드로이드 홈 화면 위젯(Jetpack Glance) 및 라이브 배경화면 형태로 확장하고, 크리스마스 한정 테마를 봄·여름·가을·겨울 사계절 테마 시스템으로 확장하여 범용성과 지속성을 높였습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 홈 화면을 켤 때마다 현재 날씨 상태(맑음, 비, 눈 등)와 연동된 사계절 캐릭터가 움직이는 배경을 마주합니다. 위젯을 탭하면 캐릭터가 반응하며 격려 대사나 제스처를 보여주고, 오늘의 걸음 수와 기온 정보가 즉시 갱신되어 표시됩니다. 사용자는 복잡한 앱을 실행하지 않고 홈 화면에서 시각적 즐거움과 필수 정보를 동시에 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "안드로이드 홈 화면 위젯 렌더링",
+            "user_action_and_behavior_ko": "사용자가 홈 화면에 위젯을 추가하면 최신 안드로이드 표준인 Jetpack Glance 기반으로 구성된 가볍고 반응형인 위젯 UI가 렌더링되며, 상태 변화에 따라 즉시 갱신됩니다.",
+            "practical_implementation_ko": "Jetpack Glance 라이브러리를 활용하여 선언적 UI로 위젯을 구현하고, BroadcastReceiver를 통해 탭 이벤트 및 주기적 갱신 로직을 처리합니다."
+          },
+          {
+            "feature_ko": "실시간 날씨 및 Health Connect 데이터 연동",
+            "user_action_and_behavior_ko": "외부 날씨 API와 기기 내 Health Connect를 통해 사용자의 현재 위치 날씨와 당일 걸음 수를 안전하게 읽어와 위젯에 반영합니다.",
+            "practical_implementation_ko": "Retrofit을 이용한 REST API 호출과 Android Health Connect SDK를 연동하여 필요한 권한 요청 및 데이터 파싱 모듈을 구현합니다."
+          },
+          {
+            "feature_ko": "사계절 인터랙티브 캐릭터 애니메이션",
+            "user_action_and_behavior_ko": "계절별 테마에 맞는 배경과 캐릭터의 미세한 움직임을 감상하고, 위젯을 탭할 때마다 캐릭터의 대사가 변경되는 상호작용을 제공합니다.",
+            "practical_implementation_ko": "무거운 동영상 대신 최적화된 Lottie 애니메이션 또는 Android Canvas 드로잉을 활용하여 배터리 소모를 최소화합니다."
+          },
+          {
+            "feature_ko": "커스텀 테마 및 컬러 팔레트 관리",
+            "user_action_and_behavior_ko": "사용자가 메인 설정 앱에서 30가지 이상의 컬러 테마와 사계절 배경을 선택하고 미리보기를 통해 자신만의 홈 화면 분위기를 꾸밀 수 있습니다.",
+            "practical_implementation_ko": "Jetpack Compose로 설정 화면 UI를 구성하고, 선택된 테마 설정값을 DataStore에 비동기로 저장하여 위젯과 연동합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 화면 (위젯 뷰)",
+            "contents_and_actions_ko": "현재 시간, 날씨 아이콘, 걸음 수, 애니메이션 캐릭터 표시. 위젯 영역 탭 시 캐릭터 대사 변경 및 상호작용 피드백 제공."
+          },
+          {
+            "screen_ko": "메인 설정 앱 (컴패니언 액티비티)",
+            "contents_and_actions_ko": "사계절 테마 선택, 날씨 및 Health Connect 권한 요청, 위젯 스타일 커스텀 미리보기 제공."
+          },
+          {
+            "screen_ko": "테마 상세 및 색상 커스텀 화면",
+            "contents_and_actions_ko": "30가지 컬러 테마 및 배경 요소(눈, 비 효과 등) 온오프 설정 후 저장 기능."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin 및 Jetpack Compose, Jetpack Glance 기술 스택을 채택합니다. 위젯은 Glance를 활용해 배터리 효율적인 렌더링을 구현하고, 메인 설정 화면은 Compose로 직관적인 UI를 구성합니다. 애니메이션은 경량화된 Lottie 포맷을 사용하여 시스템 부하를 줄입니다. 대안으로 WebView 기반 위젯을 검토했으나 성능과 OS 네이티브 통합성 측면에서 Glance와 Native Canvas 조합이 가장 적합합니다.",
+        "data_and_storage_ko": [
+          "사용자 설정 데이터 (Jetpack DataStore): 선택한 테마 ID, 12/24시간제 설정, 애니메이션 효과 켜기/끄기 상태를 키-값 형태로 비동기 저장 및 로드.",
+          "날씨 및 건강 캐시 데이터 (Room 또는 내부 메모리): API 호출 횟수를 줄이기 위해 마지막으로 가져온 날씨 정보와 Health Connect 걸음 수를 로컬에 임시 저장하고 주기적으로 갱신."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP에서는 4개 계절 중 '겨울' 단일 테마와 기본 위젯 1종, 탭 상호작용 및 간단한 걸음 수 연동 기능만 구현합니다. 30가지 전체 테마와 복잡한 라이브 배경화면 모드는 후속 버전으로 미루어, 1인 개발자가 단기간에 핵심 애니메이션과 위젯 갱신 로직의 안정성을 검증할 수 있도록 범위를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계 (프로젝트 기본 구조 및 권한 설정)",
+            "deliverable_and_check_ko": "Jetpack Compose 및 Glance 기본 설정, 위치 권한 및 Health Connect 권한 요청 모듈 구현. 확인 방법: 앱 빌드 성공 및 권한 다이얼로그 정상 호출 확인."
+          },
+          {
+            "stage_ko": "2단계 (날씨 및 건강 데이터 연동 모듈)",
+            "deliverable_and_check_ko": "외부 날씨 API 연동 및 로컬 데이터 파싱, Health Connect API를 통한 걸음 수 데이터 읽기 로직 구현. 확인 방법: Logcat을 통해 날씨 및 걸음 수 데이터가 정상 수신되는지 확인."
+          },
+          {
+            "stage_ko": "3단계 (위젯 UI 및 애니메이션 구현)",
+            "deliverable_and_check_ko": "Jetpack Glance를 이용한 위젯 레이아웃 구성, Lottie 또는 Canvas 기반 캐릭터 애니메이션 및 탭 이벤트 리스너 연결. 확인 방법: 안드로이드 에뮬레이터/실기기 홈 화면에 위젯 추가 후 탭 상호작용 동작 확인."
+          },
+          {
+            "stage_ko": "4단계 (설정 화면 및 테마 관리)",
+            "deliverable_and_check_ko": "사용자가 테마를 변경하고 설정을 저장할 수 있는 설정 액티비티 구현 및 위젯 상태 반영. 확인 방법: 설정 변경 시 위젯 UI가 실시간 또는 주기적으로 동기화되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "사계절 전용 테마 전체 확장(30종 이상), 라이브 배경화면(Live Wallpaper) 모드 추가, 날씨 변화에 따른 실시간 알림(예: 비 올 때 우산 챙기기 알림), 사용자 커스텀 캐릭터 업로드 기능.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 위젯 갱신 주기 제한(Battery Optimization)으로 인해 실시간 애니메이션이나 날씨 갱신이 지연될 수 있는 기술적 리스크. (주기적 WorkManager 도입으로 완화 예정)",
+          "Health Connect 권한 정책 및 기기별 지원 여부에 따른 데이터 수집 예외 처리 방안 미확정. (테스트 기기별 검증 필요)",
+          "라이브 배경화면 구현 시 배터리 소모량 증가에 대한 최적화 기준 미확정."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 프로토타입 빌드 및 배터리/성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-05T10:27:14+09:00",
+      "plan_quota_day": "2026-12-05",
+      "plan_usage": {
+        "promptTokenCount": 2616,
+        "candidatesTokenCount": 2095,
+        "totalTokenCount": 7162,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2616
+          }
+        ],
+        "thoughtsTokenCount": 2451,
+        "serviceTier": "standard"
+      }
     }
   }
 }

@@ -17411,6 +17411,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-05"
+    },
+    "apple:6836381482": {
+      "app_key": "apple:6836381482",
+      "name": "Rudolph, Snowman and Santa",
+      "developer": "Cristian Loloiu",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/rudolph-snowman-and-santa/id6836381482",
+      "data_date": "2026-12-05",
+      "analysed_at": "2026-12-05T10:25:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Bring a little Christmas magic to your Apple Watch. Rudolph, Snowman & Santa is an Apple Watch app with a cozy Christmas night scene: a cheerful snowman winds a string of fairy lights around Rudolph's antlers while the snow falls. The lights twinkle, Rudolph's red nose glows, and when you tap the screen, Santa slides in, waves at you and says \"Ho ho ho!\". A big snowy-capped clock, the date, the weather and your daily stats are always at hand. FEATURES • Animated Christmas scene with Rudolph and a snowman • Twinkling fairy lights and Rudolph's glowing red nose • Falling snow over the whole scene • Tap the screen and Santa slides in to wave, with a \"Ho ho ho\" (the sound can be turned off) • Big festive clock with snow on the digits • 30 Christmas color themes for the time, date and stats • Current weather with day and night icons • Heart rate, steps and battery at a glance • 12-hour or 24-hour time • Dimmed always-on look that keeps the time and date easy to read CUSTOMIZE FROM YOUR IPHONE Open the app on your watch, then use the companion iPhone app to pick one of 30 color themes. A live preview shows the look before you send it to the watch. You can also turn the falling snow, the twinkling lights, Rudolph's glowing nose, Santa's sound and the weather on or off, and choose 12-hour or 24-hour time. WATCH APP AND WATCH FACE Rudolph, Snowman & Santa is a watch app: the animated scene shows while the app is open on your Apple Watch. From the iPhone app you can also install a matching Apple photo watch face with two pictures of the snowy scene, one of them with Santa waving. It includes a complication that opens the app with a single tap. You can also add the complication to your favorite watch face or to the Smart Stack. Tip: to keep the app on screen longer, open Settings on your watch, go to General, then Return to Clock, and choose After 1 hour. WEATHER AND HEALTH DATA The weather comes from Apple Weather and uses your watch's location while the app is open. Rudolph, Snowman & Santa reads your steps and heart rate from Apple Health to show them on your watch. Your data stays on your devices. HELP AND SUPPORT The iPhone app includes a FAQ section with answers to common questions and a contact page if you need us. The More tab shows our other animated watch faces. REQUIREMENTS Apple Watch with watchOS 10 or newer, paired with an iPhone running iOS 17 or newer. Merry Christmas!",
+      "analysis": {
+        "app_key": "apple:6836381482",
+        "summary_ko": "Rudolph, Snowman and Santa는 Apple Watch를 위한 크리스마스 테마의 애니메이션 시계 앱입니다. 눈 내리는 밤 풍경 속에서 루돌프와 눈사람이 움직이는 장면을 감상할 수 있으며, 화면을 탭하면 산타가 등장합니다. 시간, 날짜, 날씨 및 건강 데이터를 한눈에 확인할 수 있는 컴플리케이션을 제공합니다.",
+        "features_ko": [
+          "루돌프와 눈사람이 포함된 크리스마스 테마의 애니메이션 장면을 시계 화면에 표시합니다.",
+          "화면을 탭하면 산타가 나타나며 효과음과 함께 인사하는 상호작용 기능을 제공합니다.",
+          "Apple Health와 연동하여 심박수와 걸음 수를 실시간으로 표시합니다.",
+          "Apple Weather를 통해 현재 위치의 날씨 정보를 아이콘으로 보여줍니다.",
+          "30가지의 다양한 크리스마스 컬러 테마를 선택하여 시계 디자인을 변경할 수 있습니다."
+        ],
+        "noteworthy_ko": "Apple Watch의 제한된 리소스를 활용하여 애니메이션과 건강 데이터를 결합한 점이 흥미롭습니다. 특히 시계 화면(Watch Face)과 앱 간의 연동을 통해 사용자 경험을 확장한 방식은 웨어러블 앱 개발의 좋은 예시입니다.",
+        "development_ko": "애니메이션 최적화와 배터리 소모 관리가 핵심입니다. Apple HealthKit을 통한 데이터 연동과 Apple Weather API 활용이 필요하며, watchOS의 제약 사항 내에서 부드러운 화면 전환을 구현하는 것이 중요합니다. 테스트 시에는 다양한 Apple Watch 모델에서의 성능과 배터리 효율을 검증해야 합니다.",
+        "idea_ko": "사용자의 활동량에 따라 눈사람의 크기가 커지거나 루돌프의 움직임이 빨라지는 '활동량 연동형 애니메이션'을 추천합니다.",
+        "highlights_ko": [
+          "Apple Watch의 특성을 살린 크리스마스 분위기의 애니메이션 시계 화면을 제공합니다.",
+          "건강 및 날씨 데이터를 시각적으로 통합하여 정보 전달과 심미성을 동시에 잡았습니다."
+        ],
+        "systems_ko": [
+          "애니메이션 렌더링 시스템",
+          "HealthKit 데이터 연동 시스템",
+          "날씨 API 연동 시스템",
+          "사용자 설정 및 테마 관리 시스템",
+          "컴플리케이션 업데이트 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "watchOS의 API를 활용하여 데이터를 가져오고 간단한 애니메이션을 구현하는 것은 표준적인 개발 과정에 속합니다. 다만, 배터리 효율을 고려한 최적화와 다양한 기기 해상도 대응이 필요하므로 초급자에게는 다소 까다로울 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 애니메이션 장면",
+            "시간 및 날짜 표시",
+            "테마 컬러 설정 기능"
+          ],
+          "defer": [
+            "건강 데이터 연동",
+            "날씨 정보 표시",
+            "산타 상호작용 효과음"
+          ],
+          "risks": [
+            "배터리 소모 과다",
+            "애니메이션 프레임 드랍"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "활동량 기반 눈사람 성장기",
+            "concept": "사용자의 일일 걸음 수에 따라 눈사람이 점점 커지거나 장식이 추가되는 시스템입니다. 목표 달성 시 눈사람이 축하 춤을 춥니다.",
+            "first_step": "HealthKit에서 걸음 수 데이터를 가져와 특정 수치마다 눈사람 이미지를 교체하는 로직을 구현합니다."
+          },
+          {
+            "title": "날씨 반응형 배경",
+            "concept": "실제 날씨에 따라 배경의 눈 내리는 속도나 조명이 변하는 시스템입니다. 비가 오면 눈사람이 우산을 쓰는 등의 디테일을 추가합니다.",
+            "first_step": "날씨 API를 호출하여 현재 날씨 상태를 받아오고 배경 애니메이션 파라미터를 변경하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "웨어러블 기기용 앱 개발을 시작하려는 개발자에게 추천합니다. 시스템 데이터(건강, 날씨)를 UI에 어떻게 녹여내는지 배우기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 애니메이션 구현 방식(SpriteKit, SwiftUI 등)이나 배터리 최적화를 위한 구체적인 기술적 조치에 대한 정보가 없습니다. 또한 Apple Health 데이터 접근 권한 요청 및 처리 로직은 상세히 알 수 없습니다.",
+        "name": "Rudolph, Snowman and Santa",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/rudolph-snowman-and-santa/id6836381482",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-05"
     }
   }
 }
