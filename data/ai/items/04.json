@@ -17117,6 +17117,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-05"
+    },
+    "apple:1149210891": {
+      "app_key": "apple:1149210891",
+      "name": "FloSports: Watch Live Sports",
+      "developer": "FloSports Inc",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/flosports-watch-live-sports/id1149210891",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T07:33:15+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The FloSports app is the best way to watch your favorite sports. Stream thousands of live events per year across more than 20 different sports. Watch unlimited highlights, full replays, exclusive coverage, and original content. The FloSports App gives you the ability to: - Stream Anywhere: watch thousands of live-streaming sports events from your phone - Personalize Your Experience: favorite the sports, teams, series, leagues, and tracks you care about most - Stay Updated: expert news editorial, highlights, and in-depth coverage for your favorite sports - Improved Search: quickly find event schedules, results, and rankings - Original Content: watch original films, series, interviews, and more - Data at Your Fingertips: access unparalleled data and statistics for both players and teams - Watch on the Big Screen: cast live streams from your device to your TV using AirPlay Sign up for FloSports to enjoy access to the sports across the FloSports network: Dirt Racing, Pavement Racing, Drag Racing, College Sports, Wrestling, Grappling, Hockey, Football, Basketball, Softball, Soccer, Volleyball, Cheerleading, Track, Long-Distance Running, Cross-Country Running, Marching Band, Lacrosse, Rugby, Cycling, Gymnastics, Field Hockey, Swimming, and more! - Watch events from our partners like High Limit Racing, Lucas Oil Late Model Dirt Series, NASCAR, Chili Bowl, CARS Tour, Snowball Derby, USA Wrestling, United World Wrestling, NCAA Conferences, Beat the Streets, ADCC, IBJJF, Who’s Number One, AHL, ECHL, USHL, Varsity, UCA, UDA, NCA, Cheerleading & Dance Worlds, Wanda Diamond League, Penn Relays, AAU, DCI, WGI, Tour de France, UCI, La Vuelta, USA Rugby, Rugby Europe, SANZAAR, PGF, and many other top-tier leagues and organizations. - A FloSports subscription grants you access to the FloSports network, which includes FloRacing, FloWrestling, FloCollege, FloHockey, FloCheer, Varsity.TV, FloGrappling, FloTrack, MileSplit, FloMarching, FloRugby, FloBikes, FloElite, FloFootball, FloHoops, FloBaseball, FloSoftball, FloFC, FloVolleyball, FloLive, FloGymnastics, and FloSwimming.",
+      "analysis": {
+        "app_key": "apple:1149210891",
+        "summary_ko": "FloSports는 다양한 스포츠 경기를 실시간으로 스트리밍하고 관련 콘텐츠를 제공하는 스포츠 전문 앱입니다. 20개 이상의 스포츠 종목에 대한 라이브 중계, 하이라이트, 통계 데이터 등을 제공합니다. 사용자는 선호하는 팀이나 리그를 설정하여 맞춤형 스포츠 정보를 확인할 수 있습니다.",
+        "features_ko": [
+          "다양한 스포츠 종목의 라이브 스트리밍을 제공합니다.",
+          "경기 하이라이트, 다시 보기, 독점 콘텐츠를 시청할 수 있습니다.",
+          "선호하는 스포츠, 팀, 리그를 설정하여 개인화된 경험을 제공합니다.",
+          "전문 뉴스, 경기 일정, 결과 및 순위 데이터를 제공합니다.",
+          "AirPlay를 통해 TV 등 대형 화면으로 경기를 시청할 수 있습니다."
+        ],
+        "noteworthy_ko": "방대한 스포츠 데이터를 실시간으로 제공하고 다양한 종목을 아우르는 통합 플랫폼이라는 점이 흥미롭습니다. 데이터 시각화와 실시간 스트리밍 기술의 결합이 서비스의 핵심입니다.",
+        "development_ko": "실시간 스트리밍 인프라와 대규모 스포츠 데이터베이스 연동이 핵심입니다. 경기 결과 및 통계 데이터의 실시간 업데이트 시스템이 필요하며, 사용자 맞춤형 알림 서비스가 중요합니다. 1인 개발 시 데이터 수급과 서버 운영 비용이 매우 큰 장벽입니다.",
+        "idea_ko": "특정 아마추어 스포츠 리그의 경기 기록을 사용자들이 직접 입력하고 공유하는 '커뮤니티 기반 스포츠 기록 앱'이 적합합니다.",
+        "highlights_ko": [
+          "20개 이상의 다양한 스포츠 종목을 한곳에서 즐길 수 있는 통합 플랫폼입니다.",
+          "경기 통계와 데이터를 실시간으로 제공하여 스포츠 팬들에게 깊이 있는 정보를 전달합니다."
+        ],
+        "systems_ko": [
+          "실시간 영상 스트리밍",
+          "스포츠 데이터 API 연동",
+          "사용자 맞춤형 콘텐츠 추천",
+          "경기 일정 및 결과 관리",
+          "알림 및 푸시 서비스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 스트리밍과 방대한 스포츠 데이터의 실시간 처리는 1인 개발자가 구현하기 매우 어렵습니다. 데이터 수급을 위한 외부 API 비용과 서버 운영 부담이 매우 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "경기 일정 조회",
+            "경기 결과 기록"
+          ],
+          "defer": [
+            "실시간 영상 스트리밍",
+            "통계 데이터 시각화"
+          ],
+          "risks": [
+            "데이터 수급의 지속성",
+            "서버 운영 비용"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우리 동네 리그 기록부",
+            "concept": "동호회나 아마추어 리그의 경기 결과를 기록하고 순위를 매기는 앱입니다.",
+            "first_step": "경기 결과 입력 폼을 만들고 순위를 자동으로 계산하는 로직 구현."
+          },
+          {
+            "title": "스포츠 경기 알리미",
+            "concept": "관심 있는 팀의 경기 시작 전 알림을 보내주는 단순한 앱입니다.",
+            "first_step": "경기 일정 데이터를 입력하고 시간 맞춰 푸시 알림을 보내는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "스포츠 데이터 관리와 API 활용 능력을 키우기에 좋으나, 영상 스트리밍 서비스는 1인 개발자에게 적합하지 않습니다. 데이터 중심의 커뮤니티 앱으로 방향을 잡는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 데이터 제공처, 스트리밍 서버 기술, 결제 시스템에 대한 정보가 없습니다. 실제 서비스 구현을 위해서는 신뢰할 수 있는 스포츠 데이터 API 확보가 필수적입니다.",
+        "name": "FloSports: Watch Live Sports",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/flosports-watch-live-sports/id1149210891",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 92,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

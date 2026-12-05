@@ -32792,6 +32792,356 @@
         "thoughtsTokenCount": 3060,
         "serviceTier": "standard"
       }
+    },
+    "itch:5bd951b2aa9be0fb9e13": {
+      "app_key": "itch:5bd951b2aa9be0fb9e13",
+      "name": "Newfound Courage [50% Off] [$4.49] [Adventure] [Windows] [macOS]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://cafe-empty.itch.io/newfound-courage",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:5bd951b2aa9be0fb9e13",
+        "product_kind": "game",
+        "original_experience_ko": "원본은 세상이 붕괴하는 위기 속에서 주인공과 가장 친한 친구 사이의 감정적 교류와 관계 변화를 다루는 스토리 중심 어드벤처 게임이다. 공개된 정보에 따르면 감정적 서사와 선택지가 중심이 되지만, 구체적인 퍼즐 규칙이나 조작 방식은 스토어 설명만으로는 명확히 알 수 없다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에 따르면 세상의 붕괴라는 배경과 주인공이 친구와 사랑에 빠지는 서사 중심의 어드벤처 장르라는 사실은 확인된다.",
+          "카테고리가 퍼즐로 분류되어 있으나, 구체적인 조작법, 스테이지 구조, 대화 분기 방식, 플레이 타임 등은 스토어 텍스트만으로는 검증할 수 없는 한계가 있다."
+        ],
+        "valuable_elements_ko": [
+          "위기 상황(세상의 붕괴)과 내밀한 감정(친구와의 사랑)을 대조시켜 서사의 몰입감을 높이는 구도.",
+          "캐릭터 간의 관계 변화와 선택에 따른 감정적 여운을 주는 스토리텔링 방식."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메모리 체인: 종말의 멜로디",
+            "core_idea_ko": "세상이 붕괴하는 재난 속에서 통신 장비 하나로 연결된 동료와의 대화를 통해 기억 조각을 복원하고 관계를 깊게 만드는 모바일 비주얼 노벨 및 선택지 기반 퍼즐 게임.",
+            "what_to_keep_ko": "극한의 외부 위기와 인물 간의 정서적 교류를 결합한 서사 구조와 선택에 따른 관계 변화 요소를 계승한다.",
+            "what_to_change_ko": "직접 이동하는 어드벤처 방식 대신 모바일 환경에 적합한 단문 메시지와 무선 통신 UI를 활용한 실시간 상호작용 및 파편화된 기억 맞추기 퍼즐 규칙으로 변경한다.",
+            "mobile_use_or_play_ko": "화면에 나타나는 동료의 메시지를 읽고 제한 시간 내에 적절한 답변이나 기억 단서를 선택해 보내면, 이에 따라 호감도와 생존 확률이 변동되는 흐름.",
+            "key_features_ko": [
+              "무선 통신풍의 대화 및 실시간 선택지 시스템",
+              "기억 조각을 조합해 감정의 진실을 밝히는 미니 퍼즐",
+              "동료와의 관계 변화에 따라 달라지는 멀티 엔딩 플로우"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 데이터와 기본 UI, 간단한 대화 분기 엔진을 구현하는 1인 개발 MVP. 아트워크는 미니멀한 일러스트와 UI 위주로 제작하여 리소스 부담을 줄인다.",
+            "strengths_limits_ko": "스마트폰 메신저 UI와 유사해 몰입감이 높지만, 서사의 깊이나 텍스트 분량에 따라 개발 공수가 크게 늘어날 수 있다."
+          },
+          {
+            "title_ko": "우리의 마지막 아틀라스",
+            "core_idea_ko": "세계가 무너지는 동안 지도에 남겨진 마지막 장소들을 함께 탐색하며 오브젝트를 배치하고 공간을 연결해 길을 찾는 모바일 2D 그리드 퍼즐 어드벤처 게임.",
+            "what_to_keep_ko": "황폐화된 세계관 속에서 두 인물이 함께 여정을 떠나는 동반자적 관계성과 서사를 계승한다.",
+            "what_to_change_ko": "대화 중심의 전개에서 벗어나, 두 캐릭터의 위치와 특성을 활용해 무너지는 지형을 수리하고 연결하는 물리 및 그리드 퍼즐 메커니즘을 전면에 내세운다.",
+            "mobile_use_or_play_ko": "터치로 두 캐릭터를 번갈아 조작하여 붕괴하는 타일을 건너고, 특정 지점에서 서로에게 말을 걸어 아이템을 교환하며 다음 맵으로 이동하는 방식.",
+            "key_features_ko": [
+              "두 캐릭터의 협동 이동 및 스위치 조작 그리드 퍼즐",
+              "맵 이동 사이 발생하는 감정적 스크립트 및 회화 이벤트",
+              "시간 경과에 따라 지형이 변하는 종말 연출 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 맵 에디터와 기본 캐릭터 이동 및 상호작용 스크립트 구현이 중심. 타일셋과 간단한 스프라이트 애니메이션을 활용해 개발 난이도를 낮춤.",
+            "strengths_limits_ko": "퍼즐과 서사의 결합도가 높아 플레이 재미가 명확하지만, 퍼즐 디자인과 스토리 템포의 조율이 까다로움."
+          },
+          {
+            "title_ko": "나란히 걷는 단절의 도시",
+            "core_idea_ko": "도시 전체가 단절되고 무너지는 상황에서 두 주인공이 서로의 손을 잡고 균형을 유지하며 장애물을 피해 끝까지 도달하는 원터치 타이밍 및 감성 내러티브 게임.",
+            "what_to_keep_ko": "위기 상황 속에서 두 주인공이 서로 의지하며 관계를 깊게 쌓아가는 감정적 서사를 계승한다.",
+            "what_to_change_ko": "복잡한 텍스트 선택지나 퍼즐 대신, 모바일에 최적화된 원터치 타이밍 조작으로 서로의 보폭을 맞추는 행위를 게임 플레이 규칙으로 시각화한다.",
+            "mobile_use_or_play_ko": "화면을 터치하고 유지하여 두 캐릭터의 거리를 조절하고, 위험 요소가 나타날 때 정확한 타이밍에 손을 떼어 회피하며 대화의 흐름을 이어가는 방식.",
+            "key_features_ko": [
+              "원터치로 구현하는 두 캐릭터의 보폭 및 거리 조절 메커니즘",
+              "플레이 호흡에 맞춰 실시간으로 출력되는 짧은 대사와 내레이션",
+              "도전 과제 형태의 감성적 기억 파편 수집"
+            ],
+            "solo_mvp_and_effort_ko": "단일 화면 내에서 타이밍 기반 판정과 간단한 텍스트 출력 로직만 구현하면 되므로 1인 개발 MVP 범위가 가장 좁고 직관적이다.",
+            "strengths_limits_ko": "조작이 단순해 모바일 접근성이 뛰어나지만, 서사의 깊이를 짧은 타이밍 플레이 속에 충분히 녹여내기 어렵다는 한계가 존재함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 감정과 선택지 위주의 비주얼 노벨 및 메신저 형식으로 몰입감이 높으나 텍스트 제작 부담이 크고, 두 번째 아이디어는 그리드 퍼즐을 통해 게임성을 강화했으나 레벨 디자인 공수가 크며, 세 번째 아이디어는 원터치 타이밍으로 모바일 최적화와 제작 효율이 가장 높으나 서사 전달력이 상대적으로 제한적이다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "메모리 체인: 종말의 멜로디는 원본의 강점인 종말적 위기와 감정적 서사의 결합을 스마트폰 환경에 가장 잘 어울리는 메신저 및 통신 UI로 재해석했다. 물리 엔진이나 복잡한 레벨 디자인 없이도 텍스트와 분기 로직 중심의 1인 개발이 가능하며, 원본이 가진 서사적 매력을 충실히 모바일로 옮겨올 수 있다. 다만 텍스트 시나리오의 품질과 분기 설계의 완성도가 핵심 과제로 남는다.",
+        "next_questions_ko": [
+          "모바일 화면에서 텍스트와 대화 연출만으로 사용자의 감정적 몰입을 충분히 이끌어낼 수 있는가?",
+          "퍼즐 요소 없이 대화와 선택지만으로 게임으로서의 플레이 재미를 유지할 수 있는 최소 분량은 얼마인가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:36:30+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1175,
+        "candidatesTokenCount": 1949,
+        "totalTokenCount": 5670,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1175
+          }
+        ],
+        "thoughtsTokenCount": 2546,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:5bd951b2aa9be0fb9e13",
+        "product_kind": "game",
+        "selected_concept_title_ko": "메모리 체인: 종말의 멜로디",
+        "project_goal_and_audience_ko": "세상의 붕괴라는 극한의 상황 속에서 통신 장비를 통해 동료와 교감하는 서사 중심의 모바일 비주얼 노벨 게임으로, 깊이 있는 감정적 몰입과 선택의 긴장감을 즐기는 스토리 게임 유저를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본의 강점인 외부 위기와 내밀한 감정적 교류의 결합을 계승하되, 직접 탐험하는 어드벤처 방식 대신 모바일 메신저 및 무선 통신 UI를 활용한 실시간 상호작용과 파편화된 기억 맞추기 퍼즐 규칙으로 변경하여 모바일 최적화를 이뤘습니다.",
+        "core_user_experience_ko": "사용자는 화면에 수신되는 동료의 메시지와 상황 묘사를 읽고, 제한 시간 내에 대답이나 행동 지침을 선택합니다. 선택에 따라 동료와의 호감도와 생존 수치가 변화하며, 특정 시점에는 흩어진 기억 조각을 조합하는 퍼즐을 풀어 숨겨진 진실에 접근합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "무선 통신풍 대화 및 실시간 선택지",
+            "user_action_and_behavior_ko": "메시지 수신 시 타이핑 연출과 함께 분기형 선택지가 노출되며, 사용자의 선택에 따라 대화 흐름과 캐릭터 호감도 상태가 즉시 갱신됩니다.",
+            "practical_implementation_ko": "JSON 기반의 대화 스크립트 파서를 구현하고, 상태 관리 클래스를 통해 선택지에 따른 변수(호감도, 생존치)를 실시간 반영합니다."
+          },
+          {
+            "feature_ko": "기억 조각 조합 미니 퍼즐",
+            "user_action_and_behavior_ko": "스토리 진행 중 획득한 파편화된 기억 키워드나 이미지를 올바른 위치에 드래그하여 연결하면 과거의 진실이 밝혀지는 서사적 보상을 제공합니다.",
+            "practical_implementation_ko": "간단한 터치 드래그 앤 드롭 UI 컴포넌트를 활용하고, 슬롯 좌표와 아이템 ID 매칭 로직으로 정답 여부를 판정합니다."
+          },
+          {
+            "feature_ko": "멀티 엔딩 분기 관리자",
+            "user_action_and_behavior_ko": "누적된 호감도와 주요 선택지 기록에 따라 엔딩 분기가 결정되며, 클리어 후 다른 선택을 유도하는 회고 화면을 제공합니다.",
+            "practical_implementation_ko": "조건식 판정 함수를 포함한 엔딩 조건 테이블을 구성하고 SharedPreferences로 진행 상태를 영구 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "타이틀 및 메인 로비",
+            "contents_and_actions_ko": "게임 로고와 배경 음악, 이어하기 및 새로운 게임 시작 버튼 배치, 설정 메뉴 접근."
+          },
+          {
+            "screen_ko": "통신 메신저 화면",
+            "contents_and_actions_ko": "상단에 동료의 상태 표시, 중앙에 대화 텍스트 로그 스크롤, 하단에 선택지 버튼 영역 배치."
+          },
+          {
+            "screen_ko": "기억 조각 퍼즐 화면",
+            "contents_and_actions_ko": "화면 하단에 기억 파편 슬롯, 상단에 퍼즐 판이 표시되며 드래그로 조각을 맞추는 인터페이스."
+          },
+          {
+            "screen_ko": "엔딩 및 결과 화면",
+            "contents_and_actions_ko": "도달한 엔딩 타이틀, 요약 서사, 다음 플레이를 위한 힌트 및 타이틀 복귀 버튼."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발이 용이하고 UI 애니메이션 구현에 적합한 Flutter 또는 Unity(UI 중심)를 채택하며, 텍스트 데이터의 효율적 관리를 위해 JSON 파싱 기반 스크립트 엔진을 구축합니다. 대안으로는 웹 기반의 가벼운 렌더링 방식도 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "DialogScript Object: 텍스트 ID, 발신자, 텍스트 내용, 다음 스크립트 ID, 연결된 선택지 목록을 포함하며 JSON으로 로드합니다.",
+          "PlayerState Object: 현재 진행 중인 챕터 ID, 호감도 정수 값, 생존 확률, 획득한 기억 조각 리스트를 관리합니다.",
+          "Storage Method: 로컬 SharedPreferences 또는 SQLite를 사용하여 앱 종료 시에도 플레이 상태와 해금된 엔딩 정보를 유지합니다."
+        ],
+        "mvp_scope_ko": "1개 챕터 분량의 대화 스크립트, 3개의 핵심 선택지 분기, 1종의 기억 조각 퍼즐, 그리고 단일 엔딩으로 구성된 프로토타입. 화려한 그래픽을 배제하고 타이포그래피와 사운드 연출에 집중하여 1인 개발 공수를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터 구조 및 스크립트 엔진 구축",
+            "deliverable_and_check_ko": "JSON 형태의 대화 데이터 파일을 읽어 화면에 순차적으로 출력하는 기본 텍스트 렌더링 모듈 구현 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 선택지 및 상태 변수 연동",
+            "deliverable_and_check_ko": "사용자 선택에 따라 호감도와 분기 플래그가 정상적으로 변동하고 다음 대화로 분기되는지 로직 검증."
+          },
+          {
+            "stage_ko": "3단계: 기억 조각 퍼즐 및 화면 레이아웃 완성",
+            "deliverable_and_check_ko": "드래그 앤 드롭 퍼즐 인터페이스와 메신저 UI 디자인을 결합하여 전체 플레이 루프 완성도 점검."
+          }
+        ],
+        "possible_extensions_ko": "추후 챕터 확장, 캐릭터 일러스트레이션 다양화, 성우 보이스 및 효과음 추가, 서브 캐릭터 시나리오 DLC 도입.",
+        "risks_and_open_decisions_ko": [
+          "텍스트 분량 대비 시나리오 품질 유지의 어려움이 존재하므로 챗봇 형태의 압축적인 대화 구조로 분량을 조절해야 함.",
+          "선택지에 따른 지연 시간이나 긴장감 연출이 모바일 환경에서 지루하게 느껴지지 않는지 향후 플레이테스트로 검증 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-06T07:36:47+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 1851,
+        "candidatesTokenCount": 1508,
+        "totalTokenCount": 6507,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1851
+          }
+        ],
+        "thoughtsTokenCount": 3148,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.auto.clear.photo.video": {
+      "app_key": "google:com.auto.clear.photo.video",
+      "name": "AutoClear",
+      "developer": "Khurram Niazi Pvt limited",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.auto.clear.photo.video&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.auto.clear.photo.video",
+        "product_kind": "app",
+        "original_experience_ko": "원본 앱 'AutoClear'는 스토어 설명과 해석을 바탕으로 할 때, 스마트폰 내부의 불필요한 이미지, 동영상, 오디오 파일 등을 스캔하고 대용량 파일을 감지하여 삭제함으로써 저장 공간을 확보하고 기기 성능을 최적화하는 유틸리티 앱입니다.",
+        "source_facts_and_limitations_ko": [
+          "[사실] 이미지, 동영상, 오디오 등의 파일 스캔 및 삭제 기능이 스토어 소개에 명시되어 있음.",
+          "[사실] 주요 기능 사용을 위해 '모든 파일에 대한 접근' 권한이 필수적임.",
+          "[한계] 구체적인 파일 스캔 알고리즘, 인공지능 분류 정확도, 결제 모델이나 광고 탑재 여부는 스토어 설명만으로는 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 직관적으로 용량을 많이 차지하는 대용량 및 불필요 파일을 인지하게 만드는 시각적 피드백 구조",
+          "복잡한 폴더 구조를 직접 탐색하지 않고 앱이 자동으로 카테고리별(이미지, 동영상 등)로 분류해주는 편의성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메모리 다이어트 챌린지",
+            "core_idea_ko": "단순 파일 삭제를 넘어, 스마트폰 용량 정리를 게이미피케이션 요소와 결합하여 주기적인 정리 습관을 형성하게 돕는 리워드형 정리 앱.",
+            "what_to_keep_ko": "파일 카테고리별 스캔 및 불필요 파일 감지 구조.",
+            "what_to_change_ko": "수동적인 일회성 삭제에서 벗어나, 정기적으로 용량 확보 목표를 달성하면 가상 뱃지나 커스텀 테마를 얻는 챌린지 규칙 도입.",
+            "mobile_use_or_play_ko": "앱 실행 후 스캔 시작 -> 용량 상태 확인 -> 정리 추천 항목 선택 및 일괄 정리 -> 챌린지 달성 보상 획득.",
+            "key_features_ko": [
+              "용량 감축 챌린지 및 등급 시스템",
+              "카테고리별 맞춤 정리 가이드",
+              "정리 리포트 위젯 제공"
+            ],
+            "solo_mvp_and_effort_ko": "Android Storage Access Framework 및 MediaStore API 활용, 간단한 UI 구성. 1인 개발 시 약 3~4주 소요. 권한 예외 처리가 핵심 난이도.",
+            "strengths_limits_ko": "사용자의 지속적인 재방문을 유도할 수 있으나, 유틸리티 앱에 챌린지 요소가 과도하면 피로감을 줄 수 있음."
+          },
+          {
+            "title_ko": "중복 유사 사진 스마트 클리너",
+            "core_idea_ko": "일반적인 파일 삭제를 넘어, 스마트폰에 쌓인 유사 사진, 연속 촬영본, 흔들린 사진을 로컬 알고리즘으로 정밀 비교하여 가장 잘 나온 사진만 남기고 자동 추천해 주는 갤러리 정리 전문 앱.",
+            "what_to_keep_ko": "파일 시스템 스캔 및 불필요 데이터 일괄 제거의 핵심 흐름.",
+            "what_to_change_ko": "단순 용량 크기 기준이 아닌, 이미지 유사도 분석을 통한 '의미 없는 중복 자산' 제거에 집중.",
+            "mobile_use_or_play_ko": "갤러리 접근 -> 유사 이미지 그룹핑 스캔 -> AI 추천 베스트 컷 확인 -> 한 번에 정리 및 용량 확보.",
+            "key_features_ko": [
+              "로컬 이미지 해시 기반 유사도 검출",
+              "베스트 컷 자동 추천",
+              "삭제 전 안전 휴지통 기능"
+            ],
+            "solo_mvp_and_effort_ko": "OpenCV 라이브러리나 Android 네이티브 비전 API를 활용한 로컬 이미지 비교 구현. 1인 개발 약 4~5주 소요.",
+            "strengths_limits_ko": "사용자가 가장 큰 용량 부담을 느끼는 사진 영역을 타겟팅하여 실용성이 높으나, 유사도 판정 정확도에 따라 오작동 위험 관리 필요."
+          },
+          {
+            "title_ko": "디지털 스토리지 로거",
+            "core_idea_ko": "스마트폰 파일 용량의 증감 추이를 날짜별/앱별로 기록하고, 어떤 앱이나 파일 유형이 내 저장 공간을 소모하는지 시각적 통계로 분석해주는 대시보드형 관리 앱.",
+            "what_to_keep_ko": "파일 시스템 스캔을 통한 데이터 분석 및 최적화 목적.",
+            "what_to_change_ko": "단순 삭제 기능에서 탈피하여 '내 스마트폰 용량 소비 패턴 분석'이라는 리포팅과 용량 한도 관리 기능 제공.",
+            "mobile_use_or_play_ko": "백그라운드 주기적 스캔 -> 용량 변화 그래프 확인 -> 공간을 많이 먹는 원인 파악 및 맞춤형 압축/정리 제안.",
+            "key_features_ko": [
+              "용량 변화 시계열 차트",
+              "앱별/확장자별 점유율 통계",
+              "용량 임계치 초과 경고 알림"
+            ],
+            "solo_mvp_and_effort_ko": "파일 메타데이터 수집 및 로컬 SQLite 저장, 오픈소스 차트 라이브러리 연동. 1인 개발 약 3주 소요.",
+            "strengths_limits_ko": "데이터 가시성이 뛰어나나, 단순 '삭제'라는 즉각적 효용에 비해 체감 만족도가 늦을 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(메모리 다이어트 챌린지)는 흥미 요소를 더해 지속성을 높이고, 두 번째 아이디어(중복 유사 사진 스마트 클리너)는 가장 직관적인 실용성(사진 정리)에 집중하며, 세 번째 아이디어(디지털 스토리지 로거)는 분석과 통계에 초점을 맞춥니다. 세 가지 모두 파일 스캔이라는 원본의 기술적 기반을 공유하지만, 사용자의 동기부여 방식에서 차별화됩니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "원본의 파일 스캔 및 정리 목적을 충실히 계승하면서도, 단순 대용량 파일 나열에서 벗어나 '유사 이미지·베스트 컷 판정'이라는 차별화된 기능으로 유틸리티의 가치를 극대화할 수 있습니다. 안드로이드 로컬 라이브러리를 활용해 1인 개발로도 충분히 구현 가능하며, 사용자에게 가장 명확한 문제 해결 경험을 제공합니다.",
+        "next_questions_ko": [
+          "로컬 디바이스 내에서 이미지 유사도 알고리즘을 구동할 때 모바일 기기의 배터리 소모와 연산 속도가 실사용에 무리가 없는가?",
+          "사용자가 실수로 중요한 사진을 삭제했을 때를 대비한 안전장치(로컬 휴지통 기간 설정 등)를 어느 수준까지 설계해야 하는가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:43:49+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1259,
+        "candidatesTokenCount": 1735,
+        "totalTokenCount": 5381,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1259
+          }
+        ],
+        "thoughtsTokenCount": 2387,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.auto.clear.photo.video",
+        "product_kind": "app",
+        "selected_concept_title_ko": "중복 유사 사진 스마트 클리너",
+        "project_goal_and_audience_ko": "스마트폰 저장 공간 부족으로 고통받으면서도 방대한 사진 라이브러리를 직접 정리하기 귀찮아하는 일반 스마트폰 유저를 위한 앱. 단순 대용량 파일 삭제를 넘어 유사 사진, 연사 촬영본, 흔들린 사진을 로컬 알고리즘으로 자동 그룹화하고 베스트 컷을 추천받아 쉽고 안전하게 갤러리를 최적화할 수 있는 유틸리티 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 파일 시스템 스캔, 카테고리별 분류, 불필요한 데이터 일괄 정리라는 자동화된 유틸리티 흐름. 새로운 개선 요소: 단순 용량 크기 기준이 아닌 이미지 해시(dHash/pHash) 기반 유사도 분석을 도입하여 의미 없는 중복 자산 제거에 특화된 정밀 정리 제공.",
+        "core_user_experience_ko": "사용자가 앱을 실행하고 파일 접근 권한을 허용하면, 앱은 로컬 갤러리를 백그라운드에서 스캔하여 유사한 이미지 그룹을 감지합니다. 시스템은 각 그룹별로 해상도, 선명도 등을 평가해 '베스트 컷'을 자동 선정하고 마크를 부여합니다. 사용자는 그룹별 비교 화면에서 추천된 베스트 컷을 확인하고, 한 번의 터치로 나머지 유사 사진들을 안전 휴지통으로 이동시켜 용량을 확보합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "로컬 이미지 해시 기반 유사도 검출",
+            "user_action_and_behavior_ko": "사용자가 스캔 시작 버튼을 누르면 기기 내 저장된 이미지 메타데이터와 썸네일을 로드하여 해시 비교를 수행합니다. 유사한 이미지끼리 그룹으로 묶여 화면에 즉시 표시되며, 예상 절감 용량이 시각적으로 제공됩니다.",
+            "practical_implementation_ko": "Android MediaStore API를 통해 이미지 URI 목록을 조회하고, Kotlin Coroutines를 활용해 백그라운드 스레드에서 가벼운 픽셀 비교 알고리즘을 실행합니다. 성능 부하를 줄이기 위해 저해상도 썸네일 기준 해시값 연산을 수행합니다."
+          },
+          {
+            "feature_ko": "베스트 컷 자동 추천",
+            "user_action_and_behavior_ko": "유사 그룹 내에서 가장 선명하고 흔들리지 않은 사진을 시스템이 판별하여 대표 베스트 컷으로 지정하고 배지를 부착합니다. 사용자는 수동으로 고를 필요 없이 추천 결과대로 한 번에 정리할 수 있습니다.",
+            "practical_implementation_ko": "이미지 파일 크기, 해상도, 그리고 간이 선명도 측정 로직(Laplacian 분산 값 등)을 활용해 최고 점수 파일을 베스트 컷으로 자동 선정합니다."
+          },
+          {
+            "feature_ko": "삭제 전 안전 휴지통 기능",
+            "user_action_and_behavior_ko": "정리 대상 사진을 바로 영구 삭제하지 않고 앱 내부 휴지통으로 이동시켜, 사용자가 실수로 중요한 사진을 지웠을 때 즉시 원복할 수 있는 심리적 안정감을 제공합니다.",
+            "practical_implementation_ko": "실제 영구 삭제 대신 앱 전용 내부 디렉토리로 파일을 이동하거나 일정 기간 보관하는 정책을 적용하여 사용자가 최종 확인 후 일괄 삭제하도록 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 스캔 대시보드",
+            "contents_and_actions_ko": "현재 기기 저장소 사용량 및 사진 차지 비율 표시. '유사 사진 스캔 시작' 버튼 배치. 스캔 진행 중 프로그레스 바와 상태 안내."
+          },
+          {
+            "screen_ko": "유사 그룹 비교 및 정리 화면",
+            "contents_and_actions_ko": "그룹화된 유사 사진들이 카드 형태로 나열되며 시스템 추천 베스트 컷에 체크마크가 표시됨. 사용자가 선택을 조정하거나 '추천 항목 일괄 정리' 버튼을 눌러 휴지통으로 이동."
+          },
+          {
+            "screen_ko": "안전 휴지통 관리 화면",
+            "contents_and_actions_ko": "휴지통으로 이동된 사진 목록 확인 및 전체 복구 또는 영구 삭제 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin + Jetpack Compose) 기반으로 개발. 갤러리 접근에 최적화된 MediaStore API와 비동기 처리를 위한 Kotlin Coroutines, 이미지 캐싱을 위한 Coil 라이브러리 사용. 무거운 이미지 연산 처리는 백그라운드 스레드를 통해 메인 스레드 블로킹 방지. 1인 개발 환경에서 네이티브 API 직접 제어의 안정성을 확보하기 위해 선택함.",
+        "data_and_storage_ko": [
+          "ImageMetadata 모델: fileUri, fileSize, width, height, hashValue, isBestShot 등 이미지 고유 식별 및 분석 필드, Room DB에 로컬 캐싱하여 매번 재스캔 방지.",
+          "CleanGroup 모델: groupId, representativeUri, memberUris 목록을 관리하여 유사 그룹 구조화.",
+          "읽고 쓰는 시점: 앱 실행 시 MediaStore 변경 감지하여 증분 스캔 수행, 사용자의 휴지통 이동 시 파일 I/O 및 DB 상태 업데이트."
+        ],
+        "mvp_scope_ko": "핵심 기능인 'MediaStore 이미지 스캔 -> 해시 기반 유사 그룹핑 -> 베스트 컷 자동 추천 -> 안전 휴지통 이동'까지만 구현. 고급 편집 기능, 클라우드 연동, 동영상 유사도 분석 등은 MVP 이후로 제외하여 4~5주 내 완성도 확보.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 처리 및 MediaStore 연동 스캔 구현",
+            "deliverable_and_check_ko": "Scoped Storage 권한 요청 흐름 구축 및 기기 내 이미지 URI 목록 추출 프로토타입 작성. 로그를 통해 이미지 메타데이터가 정상 수집되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 로컬 유사도 알고리즘 및 그룹핑 구현",
+            "deliverable_and_check_ko": "이미지 해시 연산 로직 구현 및 유사도 거리 계산. 테스트 이미지 세트를 통해 그룹핑 결과가 올바르게 묶이는지 UI 리스트 확인."
+          },
+          {
+            "stage_ko": "3단계: 베스트 컷 추천 및 휴지통 정리 흐름 UI 구현",
+            "deliverable_and_check_ko": "Jetpack Compose를 이용한 그룹 비교 카드 UI 구현, 추천 배지 표시 및 휴지통 이동 로직 연동. 사용자 조작에 따른 상태 변화 확인."
+          }
+        ],
+        "possible_extensions_ko": "동영상 파일 내 유사 프레임/중복 구간 감지 기능, 스크린샷 자동 분류 및 일괄 정리 탭 추가, 대용량 파일 정렬 기능 결합.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전별 Scoped Storage 정책 변화에 따른 파일 접근 권한 예외 처리 방안 (미결정: 최신 안드로이드 포토 Picker API 연동 범위 검토 필요).",
+          "유사도 판정 임계값 설정에 따라 오작동 가능성 존재 (확인 방법: 다양한 테스트 기기로 오탐지율 실측 테스트 필요).",
+          "대용량 사진 라이브러리 스캔 시 메모리 부족 발생 위험 (해결 방안: 썸네일 디코딩 시 적절한 샘플링 적용)."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 앱 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-06T07:44:07+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 1820,
+        "candidatesTokenCount": 1876,
+        "totalTokenCount": 6635,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1820
+          }
+        ],
+        "thoughtsTokenCount": 2939,
+        "serviceTier": "standard"
+      }
     }
   }
 }

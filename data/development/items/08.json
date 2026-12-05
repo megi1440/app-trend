@@ -35979,6 +35979,188 @@
         "thoughtsTokenCount": 2220,
         "serviceTier": "standard"
       }
+    },
+    "google:com.fastvieweir.pdfreaditudfitu": {
+      "app_key": "google:com.fastvieweir.pdfreaditudfitu",
+      "name": "빠른 PDF 뷰어",
+      "developer": "L & D WELLNESS CENTER, INC",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.fastvieweir.pdfreaditudfitu&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.fastvieweir.pdfreaditudfitu",
+        "product_kind": "app",
+        "original_experience_ko": "원작 앱은 모바일 환경에서 PDF 문서를 열람하고, 텍스트 추가·서명·그리기·밑줄 등의 주석을 달며, 카메라 스캔 및 이미지 변환을 통해 문서를 생성·관리하는 실용적 경험을 제공합니다. 스토어에 명시된 기능들을 통해 문서 검토부터 간단한 편집까지 모바일 단독으로 처리할 수 있음을 알 수 있으며, 이는 문서 생산성 앱의 전형적인 핵심 경험에 해당합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: PDF 파일 목록 조회, 선명한 미리보기, 텍스트 추가, 손글씨 서명, 펜 그리기, 밑줄 및 강조, 종이 문서 스캔, 이미지의 PDF 변환 기능이 포함되어 있음.",
+          "확인되지 않은 한계: 내부적으로 사용된 PDF 렌더링 엔진의 종류, 스캔 이미지 처리 및 OCR 알고리즘의 성능, 클라우드 연동 및 문서 보안 암호화 지원 여부는 스토어 설명만으로 파악할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "문서 열람과 주석 편집, 그리고 카메라를 통한 스캔 및 이미지 변환 기능을 단일 앱 내에서 끊김 없이 연결하여 모바일 문서 처리 동선을 압축한 점.",
+          "별도의 PC 전송 없이 스마트폰 자체에서 서명과 그리기 기능을 통해 즉각적인 문서 피드백이 가능하게 한 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스터디바인드 PDF",
+            "core_idea_ko": "PDF 교재나 학습 자료를 보며 하이라이트한 핵심 문장을 터치 한 번으로 암기용 플래시카드로 자동 변환하고, 간격 반복 알고리즘으로 복습을 지원하는 학습 특화 PDF 뷰어.",
+            "what_to_keep_ko": "PDF 파일 로컬 관리, 선명한 미리보기, 펜 그리기 및 밑줄/강조 기능 등 원본의 기본 문서 열람 및 주석 기반을 계승.",
+            "what_to_change_ko": "단순 문서 보관 및 수동 서명에서 벗어나, 학습용 텍스트 추출과 주석을 구조화된 암기 데이터베이스와 연동하여 학습 효율을 실질적으로 개선.",
+            "mobile_use_or_play_ko": "사용자가 PDF 전공 서적을 열고 중요 정의에 밑줄을 긋는다 -> 하이라이트된 텍스트가 자동으로 플래시카드 덱으로 등록된다 -> 홈 화면이나 알림을 통해 주기적으로 퀴즈 형태의 복습을 수행한다.",
+            "key_features_ko": [
+              "하이라이트 텍스트의 플래시카드 자동 추출",
+              "간격 반복(Spaced Repetition) 기반 복습 스케줄러",
+              "페이지별 학습 진도율 및 암기 상태 시각화"
+            ],
+            "solo_mvp_and_effort_ko": "Android PdfRenderer 기반의 기본 뷰어에 로컬 SQLite DB를 결합하여 하이라이트 데이터를 저장하는 구조로 구현 난이도는 중간 수준이며 1인 개발이 충분히 가능.",
+            "strengths_limits_ko": "수험생과 대학생 타겟에게 명확한 효용을 제공하지만, 복잡한 PDF 레이아웃 속 텍스트 블록 인식 정확도에 따라 사용자 경험이 좌우될 수 있음."
+          },
+          {
+            "title_ko": "보이스노트 PDF 프로",
+            "core_idea_ko": "업무 기획서나 계약서 PDF 위에 텍스트 주석 대신 특정 좌표에 오디오 마커를 남겨, 음성으로 상세한 피드백을 녹음하고 공유할 수 있는 협업형 문서 뷰어.",
+            "what_to_keep_ko": "PDF 파일 목록 관리, 페이지 탐색, 드로잉 및 서명 추가 기능 등 문서 내 시각적 위치 지정 방식을 계승.",
+            "what_to_change_ko": "모바일 자판 입력의 한계를 극복하기 위해 텍스트 주석을 음성 녹음 클립으로 대체하고, PDF 문서 좌표계와 오디오 타임라인을 동기화.",
+            "mobile_use_or_play_ko": "기획서 PDF를 열어 수정이 필요한 단락을 터치한다 -> 음성 녹음 버튼을 눌러 '여기 디자인 여백을 더 늘려주세요'라고 말한다 -> 해당 위치에 스피커 아이콘 마커가 생성되고 파일로 저장된다.",
+            "key_features_ko": [
+              "PDF 문서 좌표 기반 오디오 클립 첨부 시스템",
+              "녹음 파일의 로컬 압축 및 인덱싱 관리",
+              "마커 터치 시 즉시 재생되는 오디오 플레이어 바"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaRecorder API와 PdfRenderer를 연동하는 방식으로, 오디오 파일과 PDF 좌표 매핑 로직 구현이 핵심이며 개발 난이도 중급.",
+            "strengths_limits_ko": "모바일에서 긴 타이핑 없이 직관적인 피드백이 가능하나, 원본 PDF 파일을 타인에게 공유할 때 오디오 재생 호환성 문제를 해결할 자체 포맷이나 내보내기 방식 검토가 필요함."
+          },
+          {
+            "title_ko": "빌스캔 패스",
+            "core_idea_ko": "종이 영수증, 청구서, 세금계산서 스캔에 특화되어 촬영 즉시 온디바이스 OCR로 금액과 날짜를 자동 추출하고, 월별 지출 리포트 PDF로 자동 묶어주는 문서 관리 앱.",
+            "what_to_keep_ko": "종이 문서 카메라 스캔 기능, 이미지의 PDF 변환 기능, 파일 목록 관리 및 정리 기능을 계승.",
+            "what_to_change_ko": "범용 문서 뷰어에서 벗어나 재정/지출 증빙 관리에 특화하여, 단순 스캔을 넘어선 자동 텍스트 파싱 및 카테고리별 PDF 리포트 자동 생성 기능 도입.",
+            "mobile_use_or_play_ko": "카메라로 카페 영수증을 촬영한다 -> 앱이 자동으로 엣지를 검출하여 스캔 후 OCR로 금액(5,000원)과 날짜를 읽어낸다 -> 해당 영수증이 월간 지출 PDF 보고서에 자동 편입된다.",
+            "key_features_ko": [
+              "카메라 기반 자동 영수증 엣지 검출 및 보정",
+              "온디바이스 텍스트 인식(OCR)을 통한 금액/날짜 파싱",
+              "카테고리별/월별 지출 PDF 리포트 자동 일괄 생성"
+            ],
+            "solo_mvp_and_effort_ko": "Google ML Kit Text Recognition과 Android PdfDocument API를 결합하여 구현하며, OCR 정확도 튜닝에 공수가 소요되나 1인 개발 완성 가능.",
+            "strengths_limits_ko": "프리랜서, 소상공인, 직장인의 실제 지출 증빙 페인포인트를 정확히 타격하나, 구겨진 영수증이나 조명이 불완전한 환경에서의 OCR 인식 오류에 대한 대책이 과제임."
+          }
+        ],
+        "concept_comparison_ko": "1안(스터디바인드 PDF)은 암기 및 학습 효율성에 집중해 수험생을 타겟으로 하며, 2안(보이스노트 PDF 프로)은 음성 주석을 통해 모바일 업무 피드백의 편의성을 높입니다. 3안(빌스캔 패스)은 스캔과 PDF 변환이라는 원본의 물리적 문서 처리 기능을 극대화하여 지출 증빙 자동화라는 명확한 실용적 가치를 제공합니다. 1안과 2안은 주석의 형태를 확장하는 방향이며, 3안은 스캔 및 파일 변환 기능을 특정 도메인(가계부/세무)으로 깊게 파고듭니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "빌스캔 패스는 원작 앱의 핵심 강점인 '스캔 및 이미지 PDF 변환' 기능을 가장 잘 발전시켰으며, 단순 열람을 넘어 '지출 증빙 자동화'라는 확실한 실용적 효용을 제공합니다. 스마트폰 카메라와 PDF 파일 생성이라는 모바일 디바이스 특성을 온전히 살리면서도 타겟 사용자(직장인, 프리랜서)의 업무 페인포인트를 직접 해결합니다. OCR 정확도 보정과 같은 기술적 불확실성이 존재하지만 MVP 단계에서 규칙 기반 필터링으로 충분히 완화할 수 있습니다.",
+        "next_questions_ko": [
+          "온디바이스 OCR 라이브러리(예: ML Kit)를 적용했을 때 저사양 안드로이드 기기에서의 처리 속도와 인식률이 실용적인 수준인가?",
+          "생성된 월간 지출 리포트 PDF가 외부 회계 프로그램이나 사용자의 이메일 전송 환경에서 깨짐 없이 호환되는가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:48:30+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1488,
+        "candidatesTokenCount": 2147,
+        "totalTokenCount": 5874,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1488
+          }
+        ],
+        "thoughtsTokenCount": 2239,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.fastvieweir.pdfreaditudfitu",
+        "product_kind": "app",
+        "selected_concept_title_ko": "빌스캔 패스",
+        "project_goal_and_audience_ko": "프리랜서, 소상공인, 직장인을 위한 스마트 지출 증빙 및 영수증 자동 관리/리포트 생성 앱입니다. 종이 영수증을 스마트폰 카메라로 촬영하면 온디바이스 OCR 기술을 통해 금액과 날짜를 자동으로 추출하고, 이를 월별 지출 리포트 PDF로 자동 묶어주어 수기 정산의 번거로움과 증빙 누락 페인포인트를 해결합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 기능인 '종이 문서 카메라 스캔', '이미지의 PDF 변환', '파일 목록 관리'라는 모바일 문서 처리의 강점을 그대로 계승하면서, 범용 문서 뷰어라는 기존 성격을 탈피하여 재정 및 지출 증빙 관리에 특화된 자동 텍스트 파싱 및 카테고리별 PDF 리포트 자동 생성 기능을 결합하여 차별화된 실용적 효용을 제공합니다.",
+        "core_user_experience_ko": "사용자가 지출 발생 시 앱을 켜서 카메라로 영수증을 촬영하면, 시스템이 실시간으로 영수증 외곽선을 감지하고 자동 크롭하여 보정합니다. 이어 온디바이스 OCR 엔진이 이미지에서 금액과 날짜를 파싱해 입력 폼에 자동으로 채워주며, 사용자가 이를 확인 및 수정하여 저장하면 로컬 데이터베이스에 누적됩니다. 월말에는 사용자가 버튼 한 번만 누르면 이 데이터들이 정돈된 표 형식의 월간 지출 PDF 보고서로 자동 컴파일되어 즉시 확인 및 공유가 가능해집니다.",
+        "features_ko": [
+          {
+            "feature_ko": "카메라 기반 자동 영수증 엣지 검출 및 보정",
+            "user_action_and_behavior_ko": "사용자가 영수증을 비추면 카메라 프리뷰 상에서 엣지가 실시간 검출되어 자동 촬영되거나 수동 촬영 후 사각 영역을 반듯하게 보정하여 왜곡을 없애고 선명한 스캔본을 획득합니다.",
+            "practical_implementation_ko": "Android CameraX API를 활용해 카메라 스트림을 처리하고, OpenCV 라이브러리 또는 자체 가벼운 윤곽선 검출 알고리즘을 적용하여 실시간으로 사각형 영역을 인식하고 워프 변환(Perspective Transformation)을 수행합니다."
+          },
+          {
+            "feature_ko": "온디바이스 텍스트 인식(OCR)을 통한 금액/날짜 파싱",
+            "user_action_and_behavior_ko": "스캔된 이미지에서 텍스트를 추출하여 정규식(Regex) 필터링을 통해 총금액, 부가세, 날짜, 가맹점 정보를 자동으로 인식해 입력 필드에 자동 매핑합니다.",
+            "practical_implementation_ko": "Google ML Kit Text Recognition API를 활용하여 인터넷 연결 없이 온디바이스로 빠르게 텍스트를 추출하고, 추출된 텍스트 토큰 중 통화 기호나 날짜 포맷 패턴을 탐색하는 파싱 규칙 엔진을 구현합니다."
+          },
+          {
+            "feature_ko": "카테고리별/월별 지출 PDF 리포트 자동 일괄 생성",
+            "user_action_and_behavior_ko": "저장된 개별 영수증 데이터와 이미지들을 사용자가 지정한 월별, 카테고리별로 분류하여 표와 영수증 이미지가 포함된 깔끔한 지출 증빙 PDF 문서로 자동 컴파일합니다.",
+            "practical_implementation_ko": "Android PdfDocument API를 활용하여 캔버스 기반으로 표, 텍스트, 축소된 영수증 이미지를 레이아웃에 맞춰 그리며, 생성된 PDF 파일을 앱 내부 스토리지에 저장하고 인텐트를 통해 외부 공유 및 인쇄를 지원합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 월별 지출 목록 화면",
+            "contents_and_actions_ko": "이번 달 총 지출 요약, 카테고리별 지출 비율 그래프, 최근 스캔된 영수증 목록을 표시하며, 하단의 플로팅 촬영 버튼을 통해 스캔 화면으로 즉시 진입합니다."
+          },
+          {
+            "screen_ko": "카메라 스캔 및 자동 캡처 화면",
+            "contents_and_actions_ko": "실시간 가이드라인과 엣지 검출 박스를 제공하며, 자동/수동 촬영 후 크롭 영역을 미세 조정할 수 있는 편집 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "OCR 결과 확인 및 편집 화면",
+            "contents_and_actions_ko": "스캔된 이미지 미리보기와 함께 OCR이 자동 추출한 금액, 날짜, 가맹점명이 입력된 폼을 보여주며, 사용자가 오인식된 부분을 터치하여 수정하고 카테고리를 선택한 뒤 저장합니다."
+          },
+          {
+            "screen_ko": "월별 PDF 리포트 미리보기 및 공유 화면",
+            "contents_and_actions_ko": "선택한 월의 지출 내역이 요약된 PDF 문서를 뷰어로 미리 확인하고, 카카오톡이나 이메일 등으로 PDF 파일을 즉시 내보내거나 공유할 수 있습니다."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브 환경에서 Kotlin과 Jetpack Compose를 사용하여 현대적이고 반응성 높은 UI를 구축합니다. 아키텍처는 MVVM 패턴을 적용하여 UI와 비즈니스 로직을 철저히 분리하며, 1인 개발의 효율성을 극대화하기 위해 카메라 제어는 CameraX, 텍스트 인식은 Google ML Kit, 로컬 데이터 저장은 Room DB를 조합하여 외부 서버 의존성을 최소화하고 오프라인에서도 완벽하게 동작하는 온디바이스 앱으로 설계합니다.",
+        "data_and_storage_ko": [
+          "ReceiptEntity: id(PK), date, amount, merchant, category, imagePath, createdAt 필드를 가지는 Room DB 테이블로 개별 영수증 메타데이터 관리.",
+          "CategoryEntity: id(PK), name, iconRes로 사용자 정의 지출 카테고리 관리.",
+          "Image File Storage: 앱 내부 전용 디렉토리에 스캔된 영수증 원본 및 크롭된 이미지를 고유 파일명으로 저장하고 파일 경로만 DB에 보관.",
+          "PDF Document Storage: 월별 리포트 생성 시 임시 디렉토리에 PDF 파일을 빌드한 후 공유 시점에 제공하며, 장기 보관 여부는 사용자가 결정."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 카메라 영수증 촬영, 엣지 보정, ML Kit 기반 OCR 금액/날짜 자동 파싱, Room DB 저장, 그리고 기본적인 월별 PDF 리포트 생성 및 파일 공유 기능까지로 제한합니다. 클라우드 자동 동기화, 사용자 정의 템플릿, 복잡한 회계 소프트웨어 연동 등은 초기 복잡도를 낮추기 위해 제외하며, 단일 스마트폰 내에서 영수증 정리부터 PDF 출력까지의 완결된 페인포인트 해결에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 카메라 스캔 및 엣지 보정 모듈 구현",
+            "deliverable_and_check_ko": "CameraX를 이용한 카메라 프리뷰 구현 및 OpenCV 기반 사각형 외곽선 검출 및 크롭 기능 개발. 프로토타입 실행 후 실제 영수증을 촬영했을 때 외곽선이 올바르게 잡히는지 기기에서 직접 테스트 확인."
+          },
+          {
+            "stage_ko": "2단계: 온디바이스 OCR 및 파싱 로직 구현",
+            "deliverable_and_check_ko": "Google ML Kit Text Recognition 연동 및 추출된 텍스트에서 금액/날짜 패턴을 찾아내는 정규식 파서 구현. 다양한 영수증 샘플 이미지를 입력했을 때 금액과 날짜가 폼에 정확히 매핑되는지 로그 및 화면으로 확인."
+          },
+          {
+            "stage_ko": "3단계: 로컬 DB 연동 및 PDF 리포트 생성 구현",
+            "deliverable_and_check_ko": "Room DB를 통한 영수증 데이터 CRUD 구현 및 Android PdfDocument API를 활용한 월별 지출 리포트 PDF 빌드 로직 개발. 데이터 저장 후 PDF 내보내기 버튼을 눌러 정돈된 리포트 파일이 정상 생성되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: UI/UX 통합 및 예외 처리 고도화",
+            "deliverable_and_check_ko": "Jetpack Compose 기반의 전체 화면 플로우 연결 및 OCR 오인식 시 수동 수정 UI 편의성 개선. 예외 상황(저조도, 흐린 영수증) 발생 시 안내 메시지 처리 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 확장 기능으로는 사용자 영수증 패턴을 학습하는 머신러닝 기반 자동 카테고리 분류 고도화, 이메일로 수신되는 전자 영수증(PDF/HTML) 자동 가져오기, 그리고 세무사 전송용 엑셀(CSV) 포맷 내보내기 기능 등을 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "구겨진 영수증이나 빛 반사가 심한 환경에서 ML Kit OCR의 인식률 저하 문제에 대한 예외 처리 UI 마련 여부",
+          "사용자가 직접 금액이나 날짜를 수동으로 수정해야 할 때의 입력 인터페이스가 사용자 경험을 해치지 않는지 확인 필요",
+          "다양한 영수증 양식(세로형, 가로형, 간이영수증 등)에 대응하는 보편적 정규식 파싱 규칙의 한계와 보완 방법 결정 과제"
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-06T07:48:50+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 2197,
+        "candidatesTokenCount": 2372,
+        "totalTokenCount": 8560,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2197
+          }
+        ],
+        "thoughtsTokenCount": 3991,
+        "serviceTier": "standard"
+      }
     }
   }
 }

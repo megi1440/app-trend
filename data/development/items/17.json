@@ -34398,6 +34398,184 @@
         "thoughtsTokenCount": 3145,
         "serviceTier": "standard"
       }
+    },
+    "google:com.anime.shimeji.petonscreen": {
+      "app_key": "google:com.anime.shimeji.petonscreen",
+      "name": "Emoji Battery & Shimeji Pet",
+      "developer": "Tools for Everyday - AI Tasks",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.anime.shimeji.petonscreen&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.anime.shimeji.petonscreen",
+        "product_kind": "app",
+        "original_experience_ko": "안드로이드 스마트폰 화면 위에 귀여운 애니메이션 캐릭터(시메지 펫)를 오버레이로 띄워 사용자가 다른 앱을 이용할 때도 캐릭터가 걷거나 기어오르는 등의 행동을 수행하게 하고, 이모지 형태의 배터리 아이콘으로 상태 표시줄을 꾸밀 수 있는 개인화 앱 경험을 제공한다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: '다른 앱 위에 그리기(Display over other apps)' 권한을 활용하여 화면 오버레이로 애니메이션 캐릭터를 상시 표시하며, 펫의 크기, 속도, 수량 조절 및 스웜/혼합 모드, 이모지 배터리 아이콘 커스텀 기능을 제공한다.",
+          "한계점: 배터리 소모량 최적화 수준, 백그라운드 서비스의 시스템 강제 종료 방어 방식, 캐릭터 애니메이션의 구체적인 구현 기술(예: 자체 뷰 vs 웹뷰)은 스토어 설명만으로는 확인하기 어렵다."
+        ],
+        "valuable_elements_ko": [
+          "다른 앱을 사용하는 동안에도 방해 없이 화면 위에서 독자적으로 움직이는 오버레이 캐릭터 인터페이스는 사용자에게 지속적인 소소한 애착과 정서적 교감을 준다.",
+          "사용자가 직접 펫의 크기, 속도, 수량을 조절하여 화면의 분위기를 능동적으로 연출할 수 있는 자유로운 커스텀 환경은 개인화 앱의 몰입도를 높이는 핵심 장점이다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포커스 메이트 오버레이",
+            "core_idea_ko": "공부나 업무 중 스마트폰 화면을 볼 때, 타이머나 집중 상태에 따라 반응하는 오버레이 캐릭터가 사용자의 집중을 돕고 동기부여를 제공하는 생산성 유틸리티 앱.",
+            "what_to_keep_ko": "화면 위에 떠다니며 사용자에게 시각적 즐거움을 주는 오버레이 캐릭터 메커니즘과 가벼운 커스텀 요소를 계승한다.",
+            "what_to_change_ko": "단순한 무작위 배회에서 벗어나, 뽀모도로 타이머나 앱 사용 시간 제한과 연동해 캐릭터가 졸거나, 열심히 일하거나, 응원 메시지를 띄우는 등 생산성 행동 규칙과 유기적으로 결합한다.",
+            "mobile_use_or_play_ko": "사용자가 집중 모드를 켜면 캐릭터가 책상에 앉아 공부하는 애니메이션으로 전환되고, 목표 시간에 도달하면 기뻐하는 애니메이션과 함께 보상 리포트를 제공한다.",
+            "key_features_ko": [
+              "집중 타이머 연동형 캐릭터 상태 변화",
+              "사용자 앱 사용 패턴 모니터링 및 격려 오버레이",
+              "성취도에 따른 캐릭터 코스튬 및 아이템 해제"
+            ],
+            "solo_mvp_and_effort_ko": "Foreground Service와 Window Manager를 활용해 기본 타이머와 연동되는 단일 캐릭터 오버레이를 구현하며, 1인 개발 시 복잡한 애니메이션 대신 프레임 기반 스프라이트 몇 종으로 MVP를 축소해 개발한다.",
+            "strengths_limits_ko": "단순 장식용 앱을 넘어 실질적인 유용성(생산성 보조)을 더해 차별성이 높으나, 백그라운드 타이머 안정성과 배터리 최적화 검증이 필요하다."
+          },
+          {
+            "title_ko": "스카이 위스퍼 펫",
+            "core_idea_ko": "현재 사용자의 위치 날씨와 시간대에 따라 오버레이 캐릭터의 의상, 대사, 행동 패턴이 실시간으로 변화하여 날씨 정보를 직관적이고 감성적으로 전달하는 날씨/위젯 앱.",
+            "what_to_keep_ko": "화면 전면에 상시 노출되어 사용자의 폰 사용 경험을 아기자기하게 채워주는 멀티펫 오버레이 감성을 유지한다.",
+            "what_to_change_ko": "날씨 API 및 시간 데이터와 캐릭터 상태를 직접 연동하여, 비가 오면 우산을 쓰고 눈이 오면 눈사람을 만드는 등 외부 환경 정보를 반영하는 동적 인터랙션 규칙으로 확장한다.",
+            "mobile_use_or_play_ko": "사용자가 화면을 켤 때 외부 날씨 상태에 맞춰 오버레이 캐릭터가 우산을 펼치거나 땀을 흘리는 등의 반응을 보여주고, 탭하면 상세 날씨 브리핑 팝업이 호출된다.",
+            "key_features_ko": [
+              "실시간 날씨 API 연동형 캐릭터 상태 전환",
+              "시간대별 조명 및 캐릭터 수면 패턴 동기화",
+              "날씨 변화에 따른 긴급 알림 오버레이 마스크"
+            ],
+            "solo_mvp_and_effort_ko": "공개 날씨 API 연동과 기본적인 위치 권한, 단일 오버레이 뷰를 결합하며, 날씨 조건별 에셋 리소스를 간소화하여 1인 개발의 리소스를 최소화한다.",
+            "strengths_limits_ko": "감성적 디자인과 실용적 정보가 결합되어 매력적이지만, 외부 API 호출 빈도 관리와 네트워크 에러 처리에 대한 견고한 설계가 요구된다."
+          },
+          {
+            "title_ko": "마인드 가드너",
+            "core_idea_ko": "사용자의 그날그날 감정 상태를 기록하면, 화면 오버레이 속 미니 정원과 캐릭터가 감정에 따라 자라거나 꽃을 피우며 정서적 안정을 유도하는 힐링 다이어리 앱.",
+            "what_to_keep_ko": "스마트폰 화면 구석에서 유저와 교감하는 귀여운 아바타와 쾌적한 오버레이 인터페이스 경험을 그대로 가져온다.",
+            "what_to_change_ko": "시각적 장식에 머무르지 않고, 사용자의 감정 입력과 일일 체크인 데이터를 기반으로 오버레이 캐릭터의 성장과 정원 환경이 변화하는 인터랙티브 감정 케어 루틴을 구축한다.",
+            "mobile_use_or_play_ko": "알림이나 위젯을 통해 오늘 기분을 간단히 입력하면, 오버레이 속 캐릭터가 물을 주거나 씨앗을 심는 애니메이션을 재생하며 위로의 메시지를 건넨다.",
+            "key_features_ko": [
+              "일일 감정 입력 및 캐릭터 리액션 연동",
+              "감정 기록 누적에 따른 오버레이 정원 꾸미기 요소",
+              "사용자 맞춤형 위로/격려 푸시 메시지 제공"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 기반의 간단한 감정 저장소와 오버레이 뷰를 연동하고, 복잡한 3D나 고용량 애니메이션 대신 2D 도트 스프라이트를 사용하여 개발 공수를 낮춘다.",
+            "strengths_limits_ko": "타겟 사용자층에게 강한 정서적 유대감을 줄 수 있으나, 일일 사용을 지속적으로 유도하는 리텐션 장치가 부족하면 단발성 앱으로 그칠 위험이 있다."
+          }
+        ],
+        "concept_comparison_ko": "제안된 세 아이디어는 원본의 '화면 오버레이 캐릭터와 커스텀'이라는 핵심 장점을 계승하면서 각각 생산성(포커스 메이트), 실용적 정보(스카이 위스퍼), 정서적 힐링(마인드 가드너)으로 차별화되었습니다. 포커스 메이트는 유용성을 극대화하여 실생활 활용도가 높지만 타이머 로직 관리의 부담이 있고, 스카이 위스퍼는 외부 API 연동의 재미를 주나 네트워크 의존성이 큽니다. 마인드 가드너는 감성적 만족감이 크나 장기 리텐션 유도가 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 '포커스 메이트 오버레이'는 단순한 배경 장식 앱에서 벗어나 사용자의 실제 스마트폰 사용 습관(집중력 향상)에 직접적인 도움을 주는 유용성을 더했다는 점에서 원본의 한계를 가장 실용적으로 극복합니다. 오버레이 메커니즘과 타이머 기능의 결합은 1인 개발 환경에서도 안드로이드 Foreground Service API를 활용해 비교적 안정적으로 구현할 수 있으며, 명확한 사용 목적 덕분에 사용자 매력도가 높습니다. 단, 백그라운드 실행 시 배터리 최적화 및 OS별 절전 모드 정책에 대한 예외 처리가 불확실성으로 남습니다.",
+        "next_questions_ko": [
+          "안드로이드 최신 버전에서 오버레이 권한(SYSTEM_ALERT_WINDOW) 유지 시 배터리 절전 모드로 인한 프로세스 강제 종료를 어떻게 방어할 것인가?",
+          "다수의 캐릭터 애니메이션 프레임을 로드할 때 메모리 누수나 버벅임을 방지하기 위해 어떤 리소스 관리 전략을 쓸 것인가?",
+          "사용자가 다른 앱을 전체 화면으로 실행할 때 오버레이 투명도나 숨김 처리 UX를 어떻게 직관적으로 제공할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:42:41+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1871,
+        "candidatesTokenCount": 2203,
+        "totalTokenCount": 7069,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1871
+          }
+        ],
+        "thoughtsTokenCount": 2995,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.anime.shimeji.petonscreen",
+        "product_kind": "app",
+        "selected_concept_title_ko": "포커스 메이트 오버레이",
+        "project_goal_and_audience_ko": "스마트폰 과다 사용으로 집중력이 흐트러지기 쉬운 수험생, 대학생 및 직장인을 타겟으로 합니다. 단순한 화면 장식을 넘어 뽀모도로 타이머와 연동되는 오버레이 캐릭터가 사용자의 집중 상태를 시각적으로 반영하고 격려함으로써, 즐겁고 지속 가능한 자기 관리와 몰입을 돕는 생산성 유틸리티 앱입니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 다른 앱 위에 항상 떠있으면서 사용자와 정서적 교감을 나누는 플로팅 오버레이 캐릭터 메커니즘을 계승했습니다. 새로운 개선 요소: 단순한 무작위 배회 및 장식 기능에서 탈피하여, 뽀모도로 집중 타이머 및 앱 사용 습관과 유기적으로 결합해 캐릭터가 공부, 졸음, 응원 등의 상태로 변화하는 실질적 생산성 보조 기능을 더했습니다.",
+        "core_user_experience_ko": "사용자가 앱에서 뽀모도로 타이머(예: 25분 집중)를 설정하고 '집중 시작' 버튼을 누르면, 시스템은 홈 화면이나 타 앱 위에 띄워진 오버레이 캐릭터를 책상에 앉아 공부하는 애니메이션 상태로 전환합니다. 집중 시간 동안 사용자가 스마트폰을 만지지 않고 버티면 캐릭터가 응원 대사를 띄우고, 타이머가 완료되면 축하 메시지와 함께 보상 포인트를 지급합니다. 반대로 이탈 시 캐릭터가 걱정하거나 조는 모습으로 반응하여 시각적 경각심을 줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "집중 타이머 연동형 캐릭터 상태 변화",
+            "user_action_and_behavior_ko": "사용자가 타이머 시간을 설정하고 시작하면, Foreground Service를 통해 백그라운드에서도 타이머가 유지되며 오버레이 캐릭터의 애니메이션 상태(집중, 휴식, 졸음)가 실시간 동기화됩니다.",
+            "practical_implementation_ko": "Android Coroutine과 CountDownTimer를 활용해 타이머 로직을 구현하고, 상태 변화에 따라 Drawable 리소스(프레임 애니메이션)를 교체합니다."
+          },
+          {
+            "feature_ko": "오버레이 캐릭터 상호작용 및 커스텀",
+            "user_action_and_behavior_ko": "사용자가 화면에 떠 있는 캐릭터를 터치하거나 드래그하여 위치를 조정할 수 있으며, 설정 메뉴에서 캐릭터 크기, 투명도, 종류를 변경할 수 있습니다.",
+            "practical_implementation_ko": "WindowManager의 LayoutParams를 사용하여 TYPE_APPLICATION_OVERLAY 권한 기반의 터치/드래그 이벤트를 처리하고 뷰 위치를 업데이트합니다."
+          },
+          {
+            "feature_ko": "집중 성취도 리포트 및 보상 시스템",
+            "user_action_and_behavior_ko": "집중 세션을 완료할 때마다 포인트가 적립되며, 이를 통해 새로운 캐릭터 코스튬이나 배경 아이템을 해제할 수 있습니다.",
+            "practical_implementation_ko": "Room DB를 활용해 사용자 집중 세션 기록과 보유 아이템 목록을 로컬에 안전하게 저장하고 관리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "대시보드 및 타이머 설정 화면",
+            "contents_and_actions_ko": "집중/휴식 시간 설정, 타이머 시작 버튼, 현재 장착된 캐릭터 프리뷰 표시, 설정 메뉴 진입."
+          },
+          {
+            "screen_ko": "오버레이 집중 모드",
+            "contents_and_actions_ko": "타 앱 위로 떠 있는 미니 캐릭터 뷰, 타이머 남은 시간 표시 툴팁, 터치 시 간단한 위로/격려 대사 말풍선 출력."
+          },
+          {
+            "screen_ko": "통계 및 상점 화면",
+            "contents_and_actions_ko": "일일/주간 집중 시간 통계 확인, 집중 보상 포인트로 새로운 캐릭터 코스튬 및 아이템 구매/장착."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin + Jetpack Compose)를 채택합니다. 시스템 오버레이 및 백그라운드 타이머 제어에 있어 안드로이드 플랫폼 API와의 호환성이 가장 뛰어나기 때문입니다. 핵심 처리 모듈은 Foreground Service 기반의 타이머 관리자, WindowManager 기반 오버레이 뷰 컨트롤러, Room DB 기반 데이터 저장소로 분리합니다. 대안으로는 Flutter나 React Native를 고려할 수 있으나, 시스템 레벨의 부드러운 플로팅 오버레이와 네이티브 권한 제어 안정성을 위해 네이티브 구현이 가장 유리합니다.",
+        "data_and_storage_ko": [
+          "UserSetting(id, selected_character_id, volume, transparency) - 앱 설정 및 사용자 커스텀 옵션 저장 (SharedPreferences 또는 Room)",
+          "FocusSessionLog(id, start_time, duration_minutes, success_status) - 집중 완료 기록 및 통계 데이터 (Room DB)",
+          "CharacterItem(item_id, item_type, is_unlocked) - 해제된 코스튬 및 상점 아이템 상태 관리 (Room DB)"
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 뽀모도로 타이머(기본 25분) 기능과, 화면 위에 떠서 대기/공부/완료 상태를 보여주는 단일 오버레이 캐릭터, 그리고 기본 집중 완료 기록 저장 기능으로 한정합니다. 복잡한 상점 시스템, 다중 캐릭터 스웜 모드, 소셜 공유 기능은 제외하여 핵심 생산성 보조 루프를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 세팅 및 권한 처리",
+            "deliverable_and_check_ko": "SYSTEM_ALERT_WINDOW 권한 요청 흐름 구현 및 기본 Compose UI 대시보드 구축. 프로토타입 실행 시 권한 허용 후 홈 화면으로 정상 진입하는지 확인."
+          },
+          {
+            "stage_ko": "오버레이 뷰 및 터치 이동 구현",
+            "deliverable_and_check_ko": "WindowManager를 통해 화면 위에 항상 떠 있는 캐릭터 뷰 생성 및 터치 드래그로 위치 이동 기능 구현. 타 앱 사용 중에도 오버레이가 유지되는지 확인."
+          },
+          {
+            "stage_ko": "타이머 연동 및 상태 머신 구축",
+            "deliverable_and_check_ko": "Foreground Service 기반의 타이머 로직과 캐릭터 애니메이션 상태(공부/휴식) 연동. 타이머 종료 시 캐릭터가 성공 애니메이션으로 전환되는지 확인."
+          },
+          {
+            "stage_ko": "데이터 저장 및 MVP 마무리",
+            "deliverable_and_check_ko": "Room DB를 이용한 집중 기록 저장 및 설정값 유지 확인. 앱 재시작 후에도 설정이 유지되는지 테스트."
+          }
+        ],
+        "possible_extensions_ko": "나중에 추가할 수 있는 확장 기능으로는 다수의 캐릭터가 화면을 돌아다니는 '집중 스웜 모드', 친구와 함께 집중 시간을 공유하는 소셜 랭킹, 그리고 집중 시간에 어울리는 백그라운드 Lo-Fi 음악 재생 기능이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "최신 안드로이드 OS의 백그라운드 프로세스 제한 및 배터리 최적화 정책으로 인해 Foreground Service가 강제 종료될 리스크가 있으며, 이에 대한 예외 처리 가이드라인 확정이 필요합니다.",
+          "오버레이 권한 거부 비율이 높을 경우 핵심 기능 진입 장벽이 될 수 있으므로, 권한 요청 전 사용자 교육 화면의 UX 디자인 보완 방안을 결정해야 합니다.",
+          "다양한 스마트폰 화면 비율과 해상도에서 오버레이 뷰의 터치 영역 오작동 여부를 실제 기기 환경에서 광범위하게 검증해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 '포커스 메이트 오버레이' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현 및 사용자 플레이테스트, 배터리 효율성 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-06T07:42:58+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 2617,
+        "candidatesTokenCount": 1984,
+        "totalTokenCount": 7719,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2617
+          }
+        ],
+        "thoughtsTokenCount": 3118,
+        "serviceTier": "standard"
+      }
     }
   }
 }

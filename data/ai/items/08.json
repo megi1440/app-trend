@@ -17982,6 +17982,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-05"
+    },
+    "google:com.fastvieweir.pdfreaditudfitu": {
+      "app_key": "google:com.fastvieweir.pdfreaditudfitu",
+      "name": "빠른 PDF 뷰어",
+      "developer": "L & D WELLNESS CENTER, INC",
+      "source": "google",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.fastvieweir.pdfreaditudfitu&hl=ko&gl=KR",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T07:32:31+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "빠른 PDF 뷰어는 언제 어디서든 PDF 파일을 보고, 관리하고, 주석을 달고, 만들 수 있도록 돕는 간단하고 실용적인 PDF 리더 및 편집기입니다. 업무 문서나 학습 자료를 검토해야 할 때, 빠른 PDF 뷰어 하나로 필요한 모든 기능을 이용할 수 있습니다. 주요 기능: • PDF 파일 목록: 기기에 저장된 PDF 파일을 쉽게 찾아보고 관리 • PDF 미리보기: PDF 문서를 선명하고 부드럽게 열람 • PDF 편집: PDF 파일에 바로 새로운 텍스트 추가 • PDF 서명: 문서에 손글씨 서명 추가 • PDF에 그리기: 펜 도구를 사용하여 페이지에 쓰고, 그리고, 표시 • 밑줄 및 강조: 중요한 텍스트와 핵심 정보 강조 • PDF로 스캔: 종이 문서를 스캔하여 PDF 파일로 저장 • 이미지 PDF 변환: 사진 및 이미지를 PDF 문서로 변환 빠른 PDF 뷰어와 함께라면 PDF 작업이 쉬워집니다. 휴대폰에서 바로 파일을 읽고, 편집하고, 서명하고, 스캔하고, 변환해 보세요.",
+      "analysis": {
+        "app_key": "google:com.fastvieweir.pdfreaditudfitu",
+        "summary_ko": "빠른 PDF 뷰어는 PDF 파일을 열람, 관리, 편집할 수 있는 실용적인 도구입니다. 텍스트 추가, 서명, 그리기, 밑줄 등 기본적인 문서 편집 기능을 제공합니다. 또한 종이 문서를 스캔하거나 이미지를 PDF로 변환하는 기능을 포함합니다.",
+        "features_ko": [
+          "기기에 저장된 PDF 파일을 목록으로 불러와 관리할 수 있습니다.",
+          "펜 도구를 사용하여 문서에 직접 그리거나 주석을 달 수 있습니다.",
+          "중요한 텍스트에 밑줄을 긋거나 강조 표시를 할 수 있습니다.",
+          "손글씨 서명 기능을 통해 문서에 서명을 추가할 수 있습니다.",
+          "카메라를 이용해 종이 문서를 스캔하여 PDF로 저장할 수 있습니다.",
+          "이미지 파일을 PDF 문서로 변환하는 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "문서 관리와 편집, 스캔 기능을 하나의 앱에 통합하여 생산성을 높였습니다. 1인 개발 시 각 기능의 안정적인 구현과 파일 시스템 접근 권한 관리가 중요합니다.",
+        "development_ko": "PDF 렌더링 엔진 라이브러리 활용이 필수적이며, 이미지 처리 및 스캔 기능 구현을 위한 카메라 API 연동이 필요합니다. 파일 입출력 관리와 사용자 인터페이스의 직관성이 개발의 핵심입니다.",
+        "idea_ko": "PDF 내 특정 키워드를 검색하여 자동으로 하이라이트 해주는 스마트 검색 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "문서 열람부터 편집, 스캔까지 통합된 PDF 작업 환경.",
+          "펜 도구 및 서명 기능을 통한 직관적인 문서 수정."
+        ],
+        "systems_ko": [
+          "PDF 렌더링 및 편집 엔진",
+          "파일 시스템 접근 및 관리",
+          "카메라 및 이미지 처리 모듈",
+          "사용자 주석 데이터 저장 시스템",
+          "UI/UX 레이아웃"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "PDF 파일의 복잡한 구조를 다루는 렌더링 엔진 구현은 매우 어렵습니다. 또한 다양한 기기에서의 파일 호환성 및 스캔 이미지 처리의 품질 확보가 까다롭습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "PDF 파일 열람 및 렌더링",
+            "기본 주석(그리기) 기능",
+            "파일 목록 관리"
+          ],
+          "defer": [
+            "이미지 PDF 변환",
+            "고급 문서 편집 기능"
+          ],
+          "risks": [
+            "PDF 렌더링 호환성 문제",
+            "파일 접근 권한 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자동 목차 생성기",
+            "concept": "PDF 문서 내 제목 스타일을 분석하여 자동으로 목차를 생성해주는 기능입니다.",
+            "first_step": "PDF 텍스트 레이어에서 폰트 크기나 굵기를 추출하는 로직 구현."
+          },
+          {
+            "title": "문서 요약 도우미",
+            "concept": "PDF의 내용을 분석하여 핵심 내용을 요약해주는 기능입니다.",
+            "first_step": "PDF 텍스트 추출 후 외부 요약 API와 연동하는 테스트."
+          }
+        ],
+        "recommendation_ko": "파일 시스템과 외부 라이브러리 활용 능력을 기르기에 좋습니다. 문서 처리 앱은 사용자의 신뢰가 중요하므로 안정성 테스트의 중요성을 배울 수 있습니다.",
+        "source_limitations_ko": "사용된 PDF 렌더링 엔진의 종류나 스캔 이미지 처리 알고리즘은 명시되지 않았습니다. 보안 기능이나 클라우드 연동 여부는 확인되지 않았습니다.",
+        "name": "빠른 PDF 뷰어",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.fastvieweir.pdfreaditudfitu&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

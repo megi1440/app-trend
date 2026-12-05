@@ -29736,6 +29736,360 @@
         "thoughtsTokenCount": 3184,
         "serviceTier": "standard"
       }
+    },
+    "apple:6776180188": {
+      "app_key": "apple:6776180188",
+      "name": "MultiShorts",
+      "developer": "Mu Shahil A Rashid",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/multishorts/id6776180188",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6776180188",
+        "product_kind": "app",
+        "original_experience_ko": "MultiShorts는 로맨스, 복수, 미스터리 등 다양한 장르의 짧은 드라마 시리즈를 빠른 전개로 제공하여, 사용자가 짧은 휴식 시간에 에피소드 단위로 완결된 이야기와 높은 몰입감을 즐기도록 설계된 모바일 스트리밍 앱입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 확인된 사실: 로맨스, 복수, 미스터리 등의 장르를 포함한 숏폼 드라마 스트리밍 서비스이며, 에피소드 단위 시청, 이어보기(Continue Watching), 즐겨찾기, 맞춤형 추천 기능을 제공합니다.",
+          "확인되지 않은 한계: 구체적인 영상 호스팅 및 스트리밍 인프라 구축 방식, 저작권 관리 체계, 결제 및 구독 모델, 추천 알고리즘의 구체적 작동 방식은 스토어 설명에 명시되어 있지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "바쁜 일상 속 짧은 휴식 시간에 완결된 몰입감을 제공하는 마이크로 모멘트 타겟팅 설계",
+          "빠른 전개와 강렬한 극적 긴장감을 유지하는 에피소드 분할 구조",
+          "시청 흐름을 끊지 않고 직관적으로 이어보기를 지원하는 사용자 경험(UX) 흐름"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "초이스웨이브 (ChoiceWave)",
+            "core_idea_ko": "시청자가 숏드라마 재생 도중 중요한 분기점마다 양자택일 선택을 내려 주인공의 운명과 결말을 실시간으로 바꾸는 인터랙티브 숏폼 드라마 스트리밍 앱입니다.",
+            "what_to_keep_ko": "빠른 전개의 에피소드형 스토리텔링과 마이크로 모멘트에 최적화된 짧은 시청 호흡을 그대로 계승합니다.",
+            "what_to_change_ko": "단순 수동 시청에서 벗어나, 시청 중 사용자의 개입(선택지 투표 및 분기 시청)을 추가하여 능동적 참여와 멀티 엔딩 경험을 제공합니다.",
+            "mobile_use_or_play_ko": "앱 실행 -> 선호 장르 선택 -> 2분 분량의 숏드라마 시청 -> 영상 클라이맥스 지점에서 두 가지 선택지 중 터치 -> 선택에 따라 분기된 다음 에피소드 영상 즉시 재생 및 결과 확인",
+            "key_features_ko": [
+              "실시간 분기 선택형 비디오 플레이어 (클라이언트 캐싱을 통한 빠른 전환)",
+              "사용자 선택 통계 시각화 (다른 사용자들의 선택 비율 제공)",
+              "멀티 엔딩 및 분기 루트 북마크 (이전에 보지 않은 다른 선택지 탐색 유도)"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 고비용 대규모 영상 제작 대신, 짧은 모션 콤보나 텍스트+일러스트 조합 혹은 소규모 클립 기반의 인터랙티브 엔진을 활용하여 구현 범위를 줄이고, Firebase와 클라우드 스토리지를 활용해 최소한의 스트리밍 구조를 구축합니다.",
+            "strengths_limits_ko": "장점은 높은 몰입감과 리플레이 가치이나, 약점은 분기별 영상 제작 및 관리 리소스가 일반 숏드라마보다 훨씬 많이 소요된다는 점입니다."
+          },
+          {
+            "title_ko": "이어팟 오디오 드라마 (EarPot Audio Drama)",
+            "core_idea_ko": "영상 트래픽 비용과 제작 부담을 낮추고, 눈이 피로한 출퇴근 길이나 멀티태스킹 중에 몰입할 수 있도록 사운드와 입체 음향 중심의 3분 오디오 숏드라마 스트리밍 앱입니다.",
+            "what_to_keep_ko": "로맨스, 복수, 미스터리 등의 흥미진진한 장르 서사와 에피소드 단위 빠른 전개, 이어보기 및 즐겨찾기 기능을 계승합니다.",
+            "what_to_change_ko": "시각적 영상 스트리밍 대신 고음질 오디오와 실시간 대사 자막, 일러스트 카드를 조합하여 서버 대역폭 부담을 대폭 낮추고 사용자 접근성을 높입니다.",
+            "mobile_use_or_play_ko": "앱 실행 -> 오디오 드라마 리스트 탐색 -> 재생 버튼 터치 -> 배경 음악 및 성우 연기를 들으며 화면의 전환되는 분위기별 일러스트와 핵심 대사 자막 감상 -> 백그라운드 재생으로 이어폰을 통해 이동 중 청취",
+            "key_features_ko": [
+              "백그라운드 오디오 플레이어 및 락스크린 컨트롤러",
+              "오디오 타임라인별 대사 자막 싱크 및 일러스트 자동 슬라이드쇼",
+              "에피소드별 청취 기록 및 자동 이어듣기 재생목록 관리"
+            ],
+            "solo_mvp_and_effort_ko": "대규모 영상 서버 인프라 없이 일반 오디오 파일(MP3/AAC) 호스팅과 가벼운 이미지 에셋만으로 구현 가능하여 1인 개발 난이도가 상대적으로 낮습니다.",
+            "strengths_limits_ko": "개발 및 서버 비용이 저렴한 반면, 시각적 자극을 선호하는 숏폼 유저층을 오디오만으로 얼마나 유입시킬 수 있는지가 주요 과제입니다."
+          },
+          {
+            "title_ko": "인사이트 컷 (InsightCut)",
+            "core_idea_ko": "지루한 긴 강의 대신 비즈니스, 심리학, 역사 속 극적 사건을 3분 핵심 다큐 숏클립으로 압축 전달하고, 학습 노트와 퀴즈를 연동한 마이크로 러닝 앱입니다.",
+            "what_to_keep_ko": "스토리 중심의 흡입력 있는 전개, 에피소드 기반 콘텐츠 구성, 시청 기록 및 즐겨찾기 저장 기능을 계승합니다.",
+            "what_to_change_ko": "단순 오락용 엔터테인먼트를 넘어 지식 습득과 자기계발 목적에 맞게 재구성하고, 시청 후 요약 카드와 1분 퀴즈 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "앱 실행 -> 오늘의 지식 주제 선택 -> 3분 숏폼 영상 시청 -> 영상 종료 후 핵심 요약 카드 확인 및 간단한 OX 퀴즈 풀이로 지식 정착 -> 내 서재에 요약 노트 저장",
+            "key_features_ko": [
+              "3분 숏다큐 영상 스트리밍 및 배속 재생 제어",
+              "시청 후 자동 생성되는 핵심 요약 노트 아카이브",
+              "맞춤형 일일 지식 큐레이션 및 학습 스트릭(Streak) 관리"
+            ],
+            "solo_mvp_and_effort_ko": "퍼블릭 도메인 또는 큐레이션된 교육용 오픈 소스 비디오/오디오 소스를 활용하고, 로컬 데이터베이스와 간단한 서버 연동으로 MVP를 구축할 수 있어 개발 부담이 적습니다.",
+            "strengths_limits_ko": "엔터테인먼트 숏폼 대비 명확한 유용성을 제공하지만, 사용자의 학습 동기를 지속적으로 유지시키는 게릴라성 보상이나 콘텐츠 업데이트 주기가 중요합니다."
+          }
+        ],
+        "concept_comparison_ko": "초이스웨이브는 시청자의 적극적 개입을 통한 몰입감을 극대화하지만 분기별 영상 제작 리소스가 크고, 이어팟 오디오 드라마는 저비용 고효율 구조로 오디오 소비층을 타겟팅하지만 시각적 자극의 한계가 있으며, 인사이트 컷은 실용적 지식 전달로 가치를 더하지만 학습 동기 유지가 과제입니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "MultiShorts의 핵심인 장르별 숏폼 서사와 에피소드 몰입 구조를 완벽히 계승하면서도, 1인 개발자가 가장 큰 부담을 느끼는 대규모 영상 스트리밍 서버 비용과 저작권 문제를 오디오 및 텍스트·일러스트 중심의 가벼운 아키텍처로 해결할 수 있어 현실적인 구현 가능성이 가장 높습니다.",
+        "next_questions_ko": [
+          "오디오 드라마 제작을 위한 성우 및 작가 협업 파이프라인을 어떻게 효율적으로 구축할 것인가?",
+          "백그라운드 재생 및 락스크린 제어 시 OS별(안드로이드/iOS) 백그라운드 제한 정책을 어떻게 안정적으로 우회·대응할 것인가?",
+          "시각적 자극 없이 오디오만으로 사용자 체류 시간을 확보하기 위한 UX 장치의 실효성은 얼마나 되는가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:46:50+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1469,
+        "candidatesTokenCount": 2097,
+        "totalTokenCount": 7600,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1469
+          }
+        ],
+        "thoughtsTokenCount": 4034,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6776180188",
+        "product_kind": "app",
+        "selected_concept_title_ko": "이어팟 오디오 드라마 (EarPot Audio Drama)",
+        "project_goal_and_audience_ko": "출퇴근길이나 멀티태스킹 환경에서 눈의 피로 없이 3분 내외의 짧은 몰입형 서사를 즐기고 싶은 모바일 유저를 위한 오디오 숏드라마 스트리밍 앱입니다. 대규모 영상 트래픽 비용을 절감하는 동시에 고품질 사운드와 성우 연기를 통해 오디오 숏폼 콘텐츠의 새로운 즐거움을 제공합니다.",
+        "source_relation_and_difference_ko": "원작 MultiShorts의 장르별 빠른 서사 구조, 에피소드 분할 방식, 즐겨찾기 및 이어보기 흐름을 그대로 계승합니다. 반면, 무거운 실시간 비디오 스트리밍 방식 대신 가벼운 오디오 파일과 일러스트 슬라이드쇼를 조합하여 1인 개발 현실에 맞게 아키텍처를 전면 개선했습니다.",
+        "core_user_experience_ko": "사용자는 홈 화면에서 로맨스, 복수, 미스터리 등 선호하는 장르의 오디오 드라마 에피소드를 선택합니다. 재생 버튼을 누르면 성우의 생생한 연기와 배경음악이 흘러나오며, 오디오 타임라인에 맞춰 극의 분위기를 전달하는 일러스트 카드와 핵심 대사 자막이 화면에 부드럽게 전환됩니다. 앱을 닫거나 화면이 잠겨도 백그라운드 재생으로 이어폰을 통해 연속 청취가 가능합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "백그라운드 오디오 플레이어 및 락스크린 컨트롤러",
+            "user_action_and_behavior_ko": "사용자가 다른 앱을 쓰거나 화면을 꺼도 오디오가 끊기지 않고 재생되며, 알림창과 잠금 화면에서 재생/일시정지/탐색 조작을 할 수 있어 이동 중 청취 편의성을 제공합니다.",
+            "practical_implementation_ko": "Flutter의 audioplayers 패키지와 audio_service 패키지를 연동하여 Android Foreground Service를 구현하고 시스템 미디어 세션과 동기화합니다."
+          },
+          {
+            "feature_ko": "타임라인 싱크 자막 및 일러스트 자동 슬라이드쇼",
+            "user_action_and_behavior_ko": "오디오 재생 시간에 맞춰 화면의 일러스트가 페이드인/아웃되며 전환되고 주요 대사가 자막 형태로 출력되어 시각적 몰입감을 보조합니다.",
+            "practical_implementation_ko": "JSON 형식으로 타임스탬프와 일러스트 이미지 URL, 자막 텍스트를 정의하고, 플레이어의 현재 position 밀리초(ms) 값과 실시간 비교하여 UI를 갱신합니다."
+          },
+          {
+            "feature_ko": "에피소드별 청취 기록 및 자동 이어듣기 관리",
+            "user_action_and_behavior_ko": "사용자가 시청하다 중단한 지점을 기억하여 다음에 접속했을 때 '이어보기' 목록에서 바로 이어서 재생할 수 있도록 상태를 유지합니다.",
+            "practical_implementation_ko": "로컬 SQLite(sqflite) 또는 Hive DB를 활용해 각 에피소드별 마지막 재생 위치(seconds)와 완료 여부를 저장하고 앱 실행 시 동기화합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 탐색 탭",
+            "contents_and_actions_ko": "장르별 오디오 드라마 배너, 인기 에피소드 목록 표시. 특정 아이템 터치 시 상세 페이지로 이동."
+          },
+          {
+            "screen_ko": "드라마 상세 및 에피소드 목록",
+            "contents_and_actions_ko": "작품 시놉시스, 회차별 목록, 즐겨찾기 추가 버튼. 특정 에피소드 선택 시 플레이어 화면으로 전환."
+          },
+          {
+            "screen_ko": "오디오 플레이어 화면",
+            "contents_and_actions_ko": "일러스트 슬라이드, 대사 자막, 재생/일시정지, 프로그레스 바, 백그라운드 전환 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "클라이언트 측은 단일 코드베이스로 빠른 UI 구현이 가능한 Flutter를 사용합니다. 오디오 리소스와 이미지는 AWS S3와 같은 저비용 클라우드 스토리지에 정적 파일로 호스팅하며, 가벼운 메타데이터 관리를 위해 Node.js Express와 Supabase(PostgreSQL) 기반의 REST API 서버를 구축합니다.",
+        "data_and_storage_ko": [
+          "Series 객체: id, title, genre, cover_image_url, description",
+          "Episode 객체: id, series_id, episode_number, audio_url, duration, subtitle_json_url",
+          "UserHistory 객체: user_id, episode_id, last_position_seconds, updated_at",
+          "로컬 저장소(Hive): 즐겨찾기 목록과 최근 재생 기록을 캐싱하여 오프라인 환경에서도 일부 이어보기 지원"
+        ],
+        "mvp_scope_ko": "추천 알고리즘, 사용자 로그인, 인앱 결제 같은 복잡한 부가 기능은 제외하고, 고정된 3개 작품(총 15개 에피소드)에 대한 탐색, 오디오 재생, 싱크 자막, 로컬 이어보기 기능만 구현하여 오디오 스트리밍 핵심 경험을 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터 모델 및 서버 구축",
+            "deliverable_and_check_ko": "Supabase에 드라마/에피소드 테이블 생성 및 샘플 MP3/일러스트 파일 S3 업로드. API 호출을 통해 데이터가 정상 수신되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 오디오 플레이어 및 백그라운드 구현",
+            "deliverable_and_check_ko": "Flutter에서 audioplayers를 이용해 오디오 재생 및 백그라운드 락스크린 제어 기능 구현. 앱 백그라운드 진입 시 소리 지속 여부 테스트."
+          },
+          {
+            "stage_ko": "3단계: 타임라인 자막 및 UI 슬라이드 결합",
+            "deliverable_and_check_ko": "오디오 재생 시간과 JSON 자막 데이터를 연동하여 일러스트와 텍스트가 정확한 시점에 바뀌는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 이어보기 및 로컬 저장소 연동",
+            "deliverable_and_check_ko": "재생 중단 시점 저장 및 앱 재실행 시 해당 지점부터 복원되는지 테스트."
+          }
+        ],
+        "possible_extensions_ko": "성우 및 작가 창작자 후원 시스템, 유저 참여형 사운드 댓글, 장르별 맞춤형 AI 오디오 추천 시스템 도입",
+        "risks_and_open_decisions_ko": [
+          "오디오 전용 콘텐츠가 시각 중심의 기존 숏폼 유저층을 충분히 사로잡을 수 있는지 사용자 반응 검증 필요",
+          "성우 음원 및 배경음악 저작권 확보 방안에 대한 구체적인 비즈니스 모델 수립 미확정",
+          "백그라운드 재생 시 Android OS의 메모리 관리 정책으로 인한 프로세스 강제 종료 예외 처리 검토 필요"
+        ],
+        "draft_status_ko": "본 문서는 기획 아이디어를 기반으로 작성된 개발 설계 초안이며, 실제 구현 및 프로토타입 플레이테스트, 성능 측정은 아직 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-06T07:47:00+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 2154,
+        "candidatesTokenCount": 1841,
+        "totalTokenCount": 3995,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2154
+          }
+        ],
+        "serviceTier": "standard"
+      }
+    },
+    "google:jp.co.geonetworks.reuse.app": {
+      "app_key": "google:jp.co.geonetworks.reuse.app",
+      "name": "セカンドストリート｜リユースショップ",
+      "developer": "株式会社 ゲオ",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.co.geonetworks.reuse.app&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:jp.co.geonetworks.reuse.app",
+        "product_kind": "app",
+        "original_experience_ko": "일본 전역의 대형 리유즈(중고) 숍 '세컨드 스트리트'의 공식 O2O 앱으로, 모바일 회원증과 포인트 적립, 전국 매장 재고 연동 및 온라인 구매, 택배 매입 신청을 통합하여 오프라인과 온라인을 넘나드는 중고 거래 경험을 제공함.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 일본 내 900개 이상의 오프라인 매장을 보유한 세컨드 스트리트의 공식 앱으로 패션, 가전, 잡화 등 다양한 중고 상품 구매 및 매입 서비스 제공, 디지털 회원증 및 Ponta 포인트 적립, 매장 상품 배송/수령, 맞춤형 검색 알림 기능 포함.",
+          "한계 사항: 대규모 재고 데이터베이스의 백엔드 아키텍처, 실시간 재고 동기화 API의 세부 명세, 결제 및 물류 처리 프로세스의 구체적인 내부 구현 방식은 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "온라인에서 탐색한 상품을 오프라인 매장으로 가져와 직접 확인하고 수령할 수 있는 강력한 O2O 연계 흐름.",
+          "원하는 브랜드나 상품의 입고 소식을 실시간으로 받아볼 수 있는 맞춤형 알림 시스템.",
+          "오프라인 매장 방문 및 온라인 거래 시 모두 활용할 수 있는 통합 디지털 회원증과 포인트 적립 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "옷장정리사: AI 스마트 옷장 및 간편 의류 처분 플래너",
+            "core_idea_ko": "사용자가 안 입는 의류를 스마트폰으로 촬영하면 AI가 브랜드, 상태, 예상 시세를 자동 진단하고, 집에서 택배나 가까운 편의점/무인 락커를 통해 간편하게 매각할 수 있는 O2O 자원순환 플랫폼.",
+            "what_to_keep_ko": "원작의 '택배 및 오프라인 연계를 통한 간편한 중고 매입(판매) 경험'을 계승하여 사용자의 번거로움을 최소화함.",
+            "what_to_change_ko": "종합 리유즈 숍의 방대한 상품 검색 기능 대신, 의류 처분에 특화하여 AI 시세 산정과 무인 수거처 연계로 매입 프로세스를 극적으로 간소화함.",
+            "mobile_use_or_play_ko": "옷 사진 촬영 -> AI 기반 품목 분류 및 예상 매입가 즉시 확인 -> 수거 방법 선택(택배 또는 인근 무인 락커 지정) -> 검수 후 자동 정산 완료 피드백 수신.",
+            "key_features_ko": [
+              "이미지 기반 의류 상태 판독 및 시세 자동 산정",
+              "동네 편의점 및 무인 락커 물류망 연동 수거 예약",
+              "개인 옷장 자산 가치 변동 리포트 및 처분 알림"
+            ],
+            "solo_mvp_and_effort_ko": "거대 AI 모델 직접 구축 대신 경량 비전 API와 기본 결제·물류 연동 모듈을 활용. 1인 개발 시 프론트엔드와 기본 DB 구축에 집중하고 물류 파트너십은 수동 접수 형태로 시작하여 공수 조절.",
+            "strengths_limits_ko": "명확한 페인포인트(안 입는 옷 처분)를 해결하고 진입 장벽을 낮추나, 실물 검수 과정에서의 가격 변동으로 인한 사용자 불만 관리와 물류비용 최적화가 과제임."
+          },
+          {
+            "title_ko": "기어노마드: 아웃도어·취미 장비 렌탈-투-바이 O2O",
+            "core_idea_ko": "캠핑 장비나 악기 등 가격이 높고 구매 전 체험이 필수적인 고관여 취미 용품을 인근 전문 오프라인 스토어에서 단기 대여해 써본 뒤 구매로 전환할 수 있는 O2O 플랫폼.",
+            "what_to_keep_ko": "원작의 '온라인 상품 탐색 후 인근 오프라인 매장 연계 및 상품 수령'이라는 O2O 핵심 흐름을 계승함.",
+            "what_to_change_ko": "단순 중고 판매를 넘어 '대여 후 구매(Rent-to-Buy)' 규칙을 도입하여 고관여 품목의 구매 리스크를 낮추고 매장별 실시간 대여 재고 관리 시스템을 적용함.",
+            "mobile_use_or_play_ko": "앱에서 인근 제휴 매장의 캠핑 장비 검색 -> 주말 대여 예약 및 결제 -> 오프라인 매장 방문 수령 -> 사용 후 반납 또는 차액 지불 후 소유권 이전.",
+            "key_features_ko": [
+              "매장별 실시간 대여 가능 장비 재고 동기화",
+              "렌탈 이력 기반 구매 전환 할인 자동 정산",
+              "장비 상태 사전 점검 리포트 및 대여 일정 알림"
+            ],
+            "solo_mvp_and_effort_ko": "소규모 지역 매장 1~2곳과 협력하여 웹뷰 기반의 예약 및 재고 관리 시스템을 구현. 복잡한 물류망 대신 점주 대면 수령 방식을 택해 백엔드 부담을 최소화함.",
+            "strengths_limits_ko": "고관여 소비자의 니즈를 정확히 공략하나, 초기 제휴 매장 확보의 어려움과 대여 물품의 파손·분실 리스크 관리 체계 마련이 필수적임."
+          },
+          {
+            "title_ko": "로컬바이브: 동네 빈티지 큐레이션 및 팝업 매칭",
+            "core_idea_ko": "대기업형 대형 중고 숍 대신 동네의 개성 있는 개인 셀러들과 빈티지 애호가를 연결하고, 지역 소상공인 유휴 공간(카페 등)과 연계해 주말 플리마켓 및 팝업 스토어를 개최하는 플랫폼.",
+            "what_to_keep_ko": "원작의 '내 주변 매장/팝업 찾기'와 '관심 브랜드/스타일 입고 알림' 기능을 계승함.",
+            "what_to_change_ko": "대기업 유통망 중심의 물류에서 벗어나 지역 소상공인 공간을 활용한 단기 팝업 예약 시스템과 개인 셀러 중심의 큐레이션 피드로 차별화함.",
+            "mobile_use_or_play_ko": "선호하는 빈티지 스타일 설정 -> 동네 셀러의 신상품 입고 및 인근 카페 팝업 소식 푸시 알림 수신 -> 방문 예약 및 현장 결제.",
+            "key_features_ko": [
+              "지역 소상공인 유휴 공간 기반 팝업 위치 지도 연동",
+              "셀러 팔로우 및 신상품 입고 실시간 알림",
+              "안심 에스크로 결제 및 팝업 방문 예약 🎫"
+            ],
+            "solo_mvp_and_effort_ko": "위치 기반 지도 API, 푸시 알림, 단순 게시판 및 예약 기능 조합으로 구현 가능하여 1인 개발 난이도가 가장 낮음. 결제는 외부 표준 PG 모듈 활용.",
+            "strengths_limits_ko": "초기 인프라 비용이 적고 커뮤니티 확장이 용이하나, 개인 셀러들의 상품 품질 표준화와 팝업 노쇼(No-show) 관리의 어려움이 존재함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(옷장정리사)는 의류 처분이라는 강력한 생활 속 페인포인트를 AI와 무인 수거로 해결하여 대중성이 높고, 두 번째 아이디어(기어노마드)는 취미 용품 렌탈-투-바이로 객단가가 높지만 제휴 허들이 있음. 세 번째 아이디어(로컬바이브)는 개발 난이도가 가장 낮고 커뮤니티 성격이 강하나 수익 모델 고도화가 과제임.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작 앱이 가진 '간편한 중고 매입 및 온오프라인 연계'의 장점을 가장 직관적으로 발전시켰으며, 현대 모바일 사용자의 가장 큰 불편함인 '안 입는 옷 처분' 과정을 AI와 무인 수거로 혁신하여 실용성과 모바일 제작 가능성 측면에서 가장 균형 잡힌 기획임.",
+        "next_questions_ko": [
+          "AI 이미지 인식만으로 중고 의류의 오염도와 브랜드 정품 여부를 판별할 때 허용 가능한 오차 범위는 어디까지인가?",
+          "택배 물류비용이나 무인 락커 제휴 수수료를 감안했을 때 소액 의류 매입 구조에서 유닛 이코노믹스(Unit Economics)가 성립하는가?",
+          "초기 서비스 론칭 시 사용자가 직접 물건을 보내는 참여율을 높이기 위한 인센티브 구조는 무엇으로 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-06T07:58:54+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1603,
+        "candidatesTokenCount": 2186,
+        "totalTokenCount": 6365,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1603
+          }
+        ],
+        "thoughtsTokenCount": 2576,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:jp.co.geonetworks.reuse.app",
+        "product_kind": "app",
+        "selected_concept_title_ko": "옷장정리사: AI 스마트 옷장 및 간편 의류 처분 플래너",
+        "project_goal_and_audience_ko": "옷장에 안 입는 옷이 가득 쌓여 처리에 곤란을 겪는 20~40대 스마트폰 사용자를 위한 O2O 의류 자산 관리 및 간편 처분 앱입니다. 사진 한 장으로 옷장 가치를 가늠하고 번거로운 중고 거래 과정 없이 택배나 무인 락커로 쉽고 빠르게 처분하여 실용적 효용을 얻도록 돕습니다.",
+        "source_relation_and_difference_ko": "원작의 '택배 및 오프라인 연계를 통한 간편한 중고 매입(판매)'이라는 핵심 O2O 경험을 계승하되, 종합 리유즈 숍의 방대한 상품 검색 기능 대신 의류 처분에 특화하여 AI 시세 산정과 무인 수거처 연계로 매입 프로세스를 극적으로 간소화한 점이 차별점입니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 카메라로 안 입는 의류를 촬영하면 앱이 이미지를 분석해 브랜드, 스타일, 상태를 판독하고 예상 매입가를 즉시 산정합니다. 매각을 원할 경우 자택 수거(택배)나 인근 편의점/무인 락커를 선택해 예약하고, 물류센터 검수 후 정산금을 받는 흐름입니다.",
+        "features_ko": [
+          {
+            "feature_ko": "이미지 기반 의류 상태 판독 및 시세 자동 산정",
+            "user_action_and_behavior_ko": "사용자가 옷 전체 사진을 촬영하고 브랜드 라벨이나 상태를 입력하면, AI가 품목을 분류하고 최근 중고 시세를 기반으로 예상 매입가를 화면에 즉시 표시하여 자산 가치를 인식하게 함.",
+            "practical_implementation_ko": "Flutter 기반 클라이언트에서 카메라 캡처 후 경량 비전 API를 호출하여 라벨 텍스트와 의류 카테고리를 추출하고 내부 가격 매핑 테이블과 연동."
+          },
+          {
+            "feature_ko": "동네 편의점 및 무인 락커 물류망 연동 수거 예약",
+            "user_action_and_behavior_ko": "예상 매입가 확인 후 매각을 선택하면, 사용자의 위치 기반으로 주변 편의점이나 무인 락커를 지도에서 선택해 수거 접수를 완료하고 바코드/예약 번호를 발급받음.",
+            "practical_implementation_ko": "Geolocator 패키지를 통한 현재 위치 탐색, 지도 API를 활용한 인근 수거 거점 마커 표시 및 예약 접수 백엔드 API 연동."
+          },
+          {
+            "feature_ko": "개인 옷장 자산 가치 변동 리포트 및 처분 알림",
+            "user_action_and_behavior_ko": "등록된 의류 리스트를 '옷장' 형태로 시각화하고 총자산 가치를 보여주며, 오래 안 입은 옷이 감가상각되기 전 처분을 권장하는 푸시 알림을 제공함.",
+            "practical_implementation_ko": "로컬 SQLite를 활용하여 사용자의 옷장 데이터(사진 경로, 등록일, 시세)를 구조화하고, Firebase Cloud Messaging(FCM)을 통한 주기적 알림 스케줄링."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 옷장 홈 화면",
+            "contents_and_actions_ko": "현재 등록된 의류 목록, 총 옷장 자산 가치 요약, '새 의류 추가/촬영' 버튼, 하단 내비게이션(옷장, 시세조회, 수거내역, 마이페이지)."
+          },
+          {
+            "screen_ko": "AI 촬영 및 진단 화면",
+            "contents_and_actions_ko": "카메라 뷰파인더 및 가이드라인, 촬영 버튼, AI 분석 중 로딩 애니메이션, 분석 결과(브랜드, 상태, 예상 매입가) 확인 및 '수거 신청하기' 전환."
+          },
+          {
+            "screen_ko": "수거 방법 선택 및 예약 화면",
+            "contents_and_actions_ko": "택배 수거 vs 인근 무인 락커/편의점 선택, 지도 기반 위치 지정, 수거 접수 완료 바코드/예약 번호 발급 및 안내."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 개발 효율성과 풍부한 UI 패키지 활용을 위해 Flutter를 채택합니다. 로컬 데이터 처리는 SQLite를 사용하고 백엔드는 Firebase Auth와 Firestore를 활용해 1인 개발자가 서버 인프라 구축 부담을 줄이면서 빠르게 O2O 흐름을 구현합니다.",
+        "data_and_storage_ko": [
+          "User 객체: user_id, nickname, point_balance, created_at (Firebase Auth 및 Firestore에 저장)",
+          "WardrobeItem 객체: item_id, user_id, image_local_path, brand, category, estimated_price, status, registered_at (로컬 SQLite 및 원격 동기화)",
+          "PickupOrder 객체: order_id, user_id, item_ids, method(택배/무인락커), location_id, status(접수중/수거완료/검수중/정산완료), created_at (Firestore에 저장 및 상태 변경 시 실시간 반영)"
+        ],
+        "mvp_scope_ko": "AI를 통한 의류 촬영 및 예상 시세 산정, 로컬 SQLite 기반 옷장 목록 관리, 그리고 간편 편의점/택배 수거 예약 접수 기능까지를 MVP 범위로 합니다. 결제 연동 및 복잡한 소셜 공유 기능은 제외하고 실물 검수 후 수동 포인트/계좌 정산 흐름으로 대체하여 초기 개발 공수를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프론트엔드 UI 및 로컬 옷장 구조 설계",
+            "deliverable_and_check_ko": "Flutter 기본 프로젝트 셋업, 메인 옷장 홈 화면 및 카메라 촬영 UI 구현. 로컬 SQLite를 이용해 촬영한 이미지를 옷장 리스트에 저장하고 불러올 수 있는지 확인."
+          },
+          {
+            "stage_ko": "2단계: AI 시세 판독 및 수거 예약 모듈 연동",
+            "deliverable_and_check_ko": "비전 API 연동을 통한 품목 인식 및 예상 매입가 산정 로직 연결. 지도 API를 활용한 인근 수거 장소 마커 표시 및 수거 예약 접수 폼 완성 후 데이터 저장 확인."
+          },
+          {
+            "stage_ko": "3단계: 수거 상태 추적 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "Firestore 기반의 수거 상태(접수-검수-정산) 변경 흐름 구현 및 알림 기능 점검. 에뮬레이터와 실기기에서 전체 O2O 사용자 플로우가 매끄럽게 동작하는지 검증."
+          }
+        ],
+        "possible_extensions_ko": "사용자 간 직접 거래(중고마켓 기능) 추가, 패션 트렌드 기반 스타일링 추천, 의류 재활용 기부 시 세액 공제 연계 서비스 확장.",
+        "risks_and_open_decisions_ko": [
+          "AI가 판정한 예상 시세와 실제 실물 검수 결과 간의 괴리로 인한 사용자 불만 발생 가능성 (해결책: 검수 기준 가이드라인 명확화)",
+          "개인 개발자가 물류 파트너(편의점 택배 API 등)와 직접 제휴하기 어려운 한계 (해결책: 초기에는 일반 택배 예약 서비스나 수동 접수 형태로 우회 검토)",
+          "대용량 이미지 파일 저장 및 서버 비용 관리 방안에 대한 미확정 과제"
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 제품 구현, 물류 파트너십 제휴, 그리고 플레이테스트나 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-06T07:59:10+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 2320,
+        "candidatesTokenCount": 1944,
+        "totalTokenCount": 7116,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2320
+          }
+        ],
+        "thoughtsTokenCount": 2852,
+        "serviceTier": "standard"
+      }
     }
   }
 }
