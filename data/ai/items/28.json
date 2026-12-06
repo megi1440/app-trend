@@ -16367,6 +16367,181 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:4b856b0c37ddae936a2c": {
+      "app_key": "itch:4b856b0c37ddae936a2c",
+      "name": "Chronoportals [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "puzzle",
+      "detail_url": "https://frarodfo.itch.io/chronoportals",
+      "data_date": "2026-12-07",
+      "analysed_at": "2026-12-07T07:31:51+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A fixed-timeline time travel game. Nothing is scripted: the game finds every self-consistent history.",
+      "analysis": {
+        "app_key": "itch:4b856b0c37ddae936a2c",
+        "summary_ko": "Chronoportals는 고정된 타임라인을 기반으로 하는 퍼즐 게임입니다. 스크립트된 이벤트 없이 게임이 스스로 일관된 역사를 찾아내는 독특한 메커니즘을 제공합니다. 플레이어는 시간 여행을 통해 논리적인 퍼즐을 해결해야 합니다.",
+        "features_ko": [
+          "고정된 타임라인 내에서 시간 여행을 수행하며 퍼즐을 해결합니다.",
+          "스크립트가 아닌 시스템이 스스로 일관된 역사를 계산하여 결과를 도출합니다."
+        ],
+        "noteworthy_ko": "스크립트 없이 논리적 일관성을 유지하는 시간 여행 시스템은 개발 관점에서 매우 흥미로운 도전입니다. 상태 관리와 타임라인의 인과관계를 어떻게 프로그래밍적으로 해결했는지에 대한 기술적 구현이 핵심일 것으로 추정됩니다.",
+        "development_ko": "시간 여행의 인과관계를 처리하기 위한 데이터 구조 설계가 가장 중요합니다. 콘텐츠 제작보다는 시스템의 논리적 오류를 검증하는 테스트 과정에 많은 시간이 소요될 것으로 보입니다.",
+        "idea_ko": "특정 행동이 과거에 미치는 영향을 시각화하여 보여주는 퍼즐 게임을 제안합니다.",
+        "highlights_ko": [
+          "스크립트가 없는 자율적인 역사 생성 시스템.",
+          "고정된 타임라인이라는 제약 조건을 활용한 퍼즐 설계."
+        ],
+        "systems_ko": [
+          "타임라인 데이터 관리 시스템",
+          "인과관계 검증 엔진",
+          "상태 되돌리기(Undo/Redo) 시스템",
+          "퍼즐 논리 판정기"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "시간 여행의 인과관계가 꼬이지 않도록 논리적 무결성을 유지하는 알고리즘 구현이 매우 복잡합니다. 1인 개발자가 모든 경우의 수를 테스트하고 디버깅하는 데 상당한 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "시간 여행 상태 저장 시스템",
+            "인과관계 충돌 판정 로직"
+          ],
+          "defer": [
+            "복잡한 그래픽 연출",
+            "다양한 레벨 에디터"
+          ],
+          "risks": [
+            "논리적 모순 발생 시 게임 진행 불가",
+            "복잡도 증가에 따른 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "과거의 그림자",
+            "concept": "플레이어의 이전 행동이 그림자처럼 과거에 남아 현재의 퍼즐을 방해하거나 돕는 방식입니다. 과거의 나를 활용해 협동 퍼즐을 해결합니다.",
+            "first_step": "플레이어의 위치 데이터를 기록하고 재생하는 간단한 시스템 구현."
+          },
+          {
+            "title": "시간의 파편",
+            "concept": "시간을 멈추고 특정 사물의 시간만 되돌려 퍼즐을 푸는 게임입니다. 사물의 상태 변화를 타임라인별로 관리합니다.",
+            "first_step": "객체의 상태를 시간대별로 저장하는 리스트 구조 설계."
+          }
+        ],
+        "recommendation_ko": "복잡한 시스템 로직을 설계하고 검증하는 능력을 기르고 싶은 개발자에게 추천합니다. 다만, 논리적 오류를 잡는 과정이 매우 고통스러울 수 있습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 게임 플레이 방식이나 조작법, 시각적 스타일을 확인할 수 없습니다. 실제 시스템이 어떻게 작동하는지 검증이 필요합니다.",
+        "name": "Chronoportals [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://frarodfo.itch.io/chronoportals",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-07"
+    },
+    "google:com.zentrix.bus.idle": {
+      "app_key": "google:com.zentrix.bus.idle",
+      "name": "Route Venture Idle",
+      "developer": "ZENTRIXPLAYVERSE",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.zentrix.bus.idle&hl=ja&gl=JP",
+      "data_date": "2026-12-07",
+      "analysed_at": "2026-12-07T07:33:57+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "楽しいドライビング＆パーク建設アドベンチャーへようこそ！ バスを操縦し、様々な場所から乗客を乗せて、安全にパークまで送り届けましょう。運行を成功させるたびに報酬を獲得でき、それを使ってパークを成長・発展させることができます。新しいエリアをアンロックしたり、アトラクションを追加したりして、あなたの目的地が活気あふれる人気のスポットへと成長していく様子を見守りましょう。 しかし、冒険はそこで終わりではありません！スピード、コントロール、そして素早い判断力が勝利の鍵となる、エキサイティングなレースチャレンジでドライビングスキルを試してみましょう。",
+      "analysis": {
+        "app_key": "google:com.zentrix.bus.idle",
+        "summary_ko": "버스를 운전하여 승객을 목적지인 파크까지 안전하게 수송하는 드라이빙 및 경영 시뮬레이션 게임입니다. 운행 보상으로 파크를 확장하고 새로운 시설을 추가하여 인기 명소로 성장시킵니다. 레이싱 챌린지를 통해 드라이빙 실력을 시험할 수도 있습니다.",
+        "features_ko": [
+          "버스를 직접 운전하여 승객을 수송하는 드라이빙 게임플레이를 제공합니다.",
+          "운행 보상을 사용하여 파크를 성장시키고 시설을 추가합니다.",
+          "새로운 지역을 언락하여 파크의 규모를 확장합니다.",
+          "레이싱 챌린지를 통해 드라이빙 기술을 테스트할 수 있습니다."
+        ],
+        "noteworthy_ko": "드라이빙 시뮬레이션과 경영 게임을 결합한 하이브리드 장르라는 점이 흥미롭습니다. 운전의 재미와 경영의 성취감을 동시에 제공하려는 시도로 보입니다.",
+        "development_ko": "핵심 기술은 차량 물리 엔진과 경영 시뮬레이션 로직입니다. 콘텐츠 제작 부담은 버스 운전 경로 설계와 파크 시설 에셋 제작에서 발생합니다. 테스트 단계에서는 운전 조작감과 경영 시스템의 경제 밸런스를 맞추는 것이 중요합니다.",
+        "idea_ko": "승객의 만족도에 따라 버스 노선을 최적화하고 수익을 극대화하는 '노선 최적화 경영 시스템'을 제안합니다.",
+        "highlights_ko": [
+          "드라이빙과 경영이 결합된 독특한 게임 루프.",
+          "파크를 성장시키는 시각적 성취감 제공."
+        ],
+        "systems_ko": [
+          "차량 물리 엔진",
+          "경영 시뮬레이션 로직(재화 관리)",
+          "맵 및 경로 시스템",
+          "시설 배치 및 업그레이드 시스템",
+          "UI/UX 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "드라이빙과 경영이라는 두 가지 시스템을 조화롭게 연결하는 것이 관건이며, 물리 엔진과 경제 밸런스 조정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 차량 조작",
+            "승객 수송 루프",
+            "간단한 파크 확장 기능"
+          ],
+          "defer": [
+            "복잡한 레이싱 챌린지",
+            "다양한 버스 및 시설 에셋"
+          ],
+          "risks": [
+            "드라이빙과 경영의 연결성 부족",
+            "경제 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "노선 최적화 경영",
+            "concept": "승객의 수요를 분석하여 최적의 버스 노선을 설계합니다. 효율적인 노선은 더 많은 수익을 창출하지만, 교통 체증이나 사고 위험이 증가합니다.",
+            "first_step": "승객 수요 데이터를 생성하고 노선 효율에 따라 수익을 계산하는 로직을 구현합니다."
+          },
+          {
+            "title": "버스 커스텀 튜닝",
+            "concept": "운행 보상으로 버스의 엔진, 타이어, 외관을 튜닝합니다. 튜닝된 버스는 더 빠른 수송이 가능하거나 더 많은 승객을 태울 수 있습니다.",
+            "first_step": "차량의 속도와 수용량을 변수로 설정하고 업그레이드 시 반영하는 시스템을 설계합니다."
+          }
+        ],
+        "recommendation_ko": "두 가지 장르를 결합하여 게임의 깊이를 더하는 방법을 배우기에 좋습니다. 드라이빙 물리와 경영 로직을 분리하여 개발한 뒤 통합하는 방식을 추천합니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 상세 구현, 경영 시스템의 경제 공식, 레이싱 챌린지의 규칙 등이 명시되어 있지 않아 검증이 필요합니다.",
+        "name": "Route Venture Idle",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.zentrix.bus.idle&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 74,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-07"
     }
   }
 }

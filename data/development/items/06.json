@@ -34496,6 +34496,361 @@
         "thoughtsTokenCount": 2317,
         "serviceTier": "standard"
       }
+    },
+    "google:com.aap055.pdfviewer.pdfreader.pdfeditor": {
+      "app_key": "google:com.aap055.pdfviewer.pdfreader.pdfeditor",
+      "name": "PDF 리더: 편집 및 스캔",
+      "developer": "SAHRON",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.aap055.pdfviewer.pdfreader.pdfeditor&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.aap055.pdfviewer.pdfreader.pdfeditor",
+        "product_kind": "app",
+        "original_experience_ko": "안드로이드 환경에서 PDF, HWP, Word, Excel, PPT 등 다양한 오피스 문서를 통합 열람하고, 기본 텍스트 수정 및 주석 작성 기능을 통해 이동 중에도 문서를 관리할 수 있는 오프라인 중심의 생산성 도구 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 PDF, HWP, Word(DOC, DOCX), Excel(XLS, XLSX), PPT(PPTX) 파일의 통합 열람 및 편집 기능 확인.",
+          "PDF 주석(하이라이트, 밑줄, 브러시)과 각 오피스 포맷별 기본 텍스트 및 셀 수정 기능 명시.",
+          "오프라인 사용 가능 및 빠른 파일 열기, 세로/가로 모드 지원 강조.",
+          "구체적인 문서 파싱 엔진, 클라우드 동기화 여부, 보안 및 수익화 모델은 스토어 텍스트만으로 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "별도의 외부 변환 앱 없이 여러 오피스 형식을 단일 앱 안에서 통합적으로 다루는 높은 접근성.",
+          "이동 중인 모바일 환경에서 직관적인 터치로 문서를 확인하고 간단한 주석이나 수정을 남길 수 있는 실용성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "보이스노트 오피스 퀵 에디터",
+            "core_idea_ko": "음성 녹음과 실시간 전사(STT) 기능을 결합하여, 회의나 수업 중 음성을 즉시 텍스트화하고 Word, PDF, PPT 문서 형태로 자동 요약·정리해주는 모바일 생산성 앱.",
+            "what_to_keep_ko": "다양한 문서 포맷(Word, PDF 등)의 열람 및 편집 구조를 계승하여, 생성된 텍스트를 익숙한 오피스 레이아웃으로 빠르게 가공할 수 있게 함.",
+            "what_to_change_ko": "단순 수동 타이핑 및 파일 열람 중심에서 벗어나, 음성 입력 기반 자동 문서 생성 및 AI 구조화 요약 기능을 중심에 두어 모바일 타이핑의 물리적 한계를 극복.",
+            "mobile_use_or_play_ko": "사용자가 회의 중 음성 녹음 버튼을 누르고 종료하면, 앱이 내용을 전사하여 개요·본문·액션 아이템으로 분류한 뒤 Word/PDF 템플릿 문서로 자동 변환하고, 사용자가 세부 텍스트를 모바일 화면에서 직접 터치·수정하여 공유.",
+            "key_features_ko": [
+              "오프라인 온디바이스 STT 기반 음성 텍스트 변환",
+              "문서 템플릿별 자동 구조화 요약 엔진",
+              "모바일 최적화 오피스 문서(Word/PDF) 즉시 편집기"
+            ],
+            "solo_mvp_and_effort_ko": "오프라인 경량 STT 라이브러리(또는 시스템 음성 인식)와 기본 텍스트 렌더러를 결합하여, 음성 녹음 후 간단한 텍스트 파일 및 PDF로 내보내는 기능 구현 (중간 난이도).",
+            "strengths_limits_ko": "장점은 모바일 환경에서 타이핑 부담을 극복하는 혁신적 입력 방식이며, 약점은 온디바이스 음성 인식의 정확도 한계와 복잡한 포맷 변환 오류 가능성임."
+          },
+          {
+            "title_ko": "문서 스니펫 캔버스 & 노트",
+            "core_idea_ko": "여러 개의 PDF나 문서에서 필요한 텍스트와 이미지 조각을 드래그로 추출해, 무한 캔버스 보드 위에 자유롭게 배치하고 마인드맵 형태로 연결하여 연구·학습 노트를 만드는 앱.",
+            "what_to_keep_ko": "PDF 및 다양한 문서 포맷의 안정적인 파싱과 텍스트 영역 선택(하이라이트/밑줄) 기능을 발전적으로 계승.",
+            "what_to_change_ko": "선형적인(페이지 순서대로 읽는) 기존 문서 리더의 한계를 깨고, 여러 문서의 핵심 조각을 한 화면에 시각적으로 모으고 재구성하는 비선형 캔버스 구조로 전환.",
+            "mobile_use_or_play_ko": "사용자가 논문이나 전공 PDF를 읽다가 중요한 문단과 도표를 선택해 '스니펫 추출'을 누르면, 캔버스 화면에 카드 형태로 저장되고, 사용자가 카드들을 선으로 이어 학습 흐름을 시각적으로 정리한 뒤 최종 요약 노트를 PDF로 내보냄.",
+            "key_features_ko": [
+              "멀티 문서 텍스트/이미지 스니펫 추출기",
+              "무한 2D 캔버스 및 카드 연결 인터페이스",
+              "추출된 카드 기반 맞춤형 요약 문서 생성 모듈"
+            ],
+            "solo_mvp_and_effort_ko": "단일 PDF 뷰어에 터치 기반 영역 선택 및 로컬 메모리 내 좌표 기반 카드 배치 기능을 구현하는 수준으로 1인 개발 가능 (난이도 중상).",
+            "strengths_limits_ko": "학생 및 연구자에게 강력한 학습 도구가 되나, 모바일 작은 화면에서 캔버스 조작의 정밀도가 떨어질 수 있는 UI적 한계 극복이 과제."
+          },
+          {
+            "title_ko": "모바일 시큐어 계약 & 스캔 어시스턴트",
+            "core_idea_ko": "계약서 및 서류 중심의 PDF 작업에 특화하여, 오프라인 암호화 저장, 간편 서명 템플릿, 필수 입력 필드 자동 채우기 기능을 제공하는 모바일 비즈니스 문서 툴.",
+            "what_to_keep_ko": "PDF 문서 렌더링, 주석(브러시/밑줄) 추가, 오프라인 환경에서의 안전한 파일 보관 특성 계승.",
+            "what_to_change_ko": "모든 오피스 포맷의 범용 편집이라는 광범위한 목표 대신, '계약 및 서명'이라는 좁고 확실한 사용 목적에 집중하여 서명 위치 지정, 필드 자동 입력, 로컬 암호화 보안을 강화.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰으로 종이 계약서를 스캔하거나 PDF 파일을 열어, 미리 저장된 서명 이미지와 날짜 필드를 터치 한 번으로 배치하고, 로컬 패스코드 암호화로 안전하게 저장한 뒤 PDF로 공유.",
+            "key_features_ko": [
+              "카메라 문서 스캔 및 PDF 변환 최적화",
+              "드래그 앤 드롭 전자 서명 및 날짜 필드 템플릿",
+              "앱 내부 로컬 파일 암호화 및 생체 인증 잠금"
+            ],
+            "solo_mvp_and_effort_ko": "기존 오픈소스 PDF 뷰어/편집 라이브러리에 서명 오버레이 기능과 로컬 암호화 스토리지 연동만 구현하면 되므로 1인 개발에 가장 현실적 (난이도 중하).",
+            "strengths_limits_ko": "타겟 유저(소상공인, 영업직)가 명확하여 실용성이 높으나, 법적 효력이나 복잡한 법적 인증 기능과의 차별성 및 한계를 명확히 해야 함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(보이스노트 오피스)는 음성 기반 입력 혁신을 제공하나 STT 정확도에 의존하며, 두 번째 아이디어(스니펫 캔버스)는 연구·학습용 비선형 정리에 탁월하나 모바일 화면 조작성이 까다로움. 세 번째 아이디어(시큐어 계약 어시스턴트)는 계약/서명이라는 단일 목적에 집중해 1인 개발 완성도가 높고 실용성이 확실함.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "범용 오피스 편집기는 대기업 솔루션과의 경쟁이 치열하고 1인 개발자가 전 포맷 호환성을 유지하기 버거움. 세 번째 아이디어인 '모바일 시큐어 계약 & 스캔 어시스턴트'는 PDF와 스캔/서명이라는 명확한 좁은 영역에 집중하여 1인 개발자가 구현하기에 기술적 부담이 적고, 소상공인과 직장인에게 즉각적인 실용 가치를 제공할 수 있기 때문.",
+        "next_questions_ko": [
+          "안드로이드 환경에서 로컬 PDF 파싱 및 서명 이미지 합성 시 성능 저하나 화질 손실이 없는가?",
+          "오프라인 암호화 저장소 구현 시 안드로이드 Keystore를 활용한 보안 수준이 사용자 신뢰를 얻기에 충분한가?",
+          "카메라 스캔 문서의 왜곡 보정 및 자동 크롭 기능을 외부 라이브러리 없이 자체 구현할 때의 개발 공수는 얼마나 되는가?"
+        ]
+      },
+      "brief_at": "2026-12-07T07:43:42+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 1957,
+        "candidatesTokenCount": 2154,
+        "totalTokenCount": 6996,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1957
+          }
+        ],
+        "thoughtsTokenCount": 2885,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.aap055.pdfviewer.pdfreader.pdfeditor",
+        "product_kind": "app",
+        "selected_concept_title_ko": "모바일 시큐어 계약 & 스캔 어시스턴트",
+        "project_goal_and_audience_ko": "스마트폰을 이용해 종이 계약서나 PDF 서류를 손쉽게 스캔하고, 전자 서명 및 필수 입력 필드를 빠르게 배치하여 안전하게 보관·공유할 수 있는 모바일 비즈니스 문서 툴입니다. 주 사용자는 이동 중에 계약을 처리해야 하는 영업직, 프리랜서, 소상공인으로, PC 없이도 모바일에서 신속하고 안전하게 계약 업무를 처리하는 실용적 가치를 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 PDF 렌더링, 주석 추가(브러시, 밑줄), 오프라인 파일 보관의 핵심 경험을 유지합니다. 반면, 범용 오피스 포맷(Word, Excel 등)의 복잡한 편집 기능 대신 '계약 및 서명'에 특화하여 서명 템플릿 배치, 입력 필드 자동 채우기, 로컬 암호화 및 생체 인증 보안을 대폭 강화하여 타겟 사용자의 효용을 높였습니다.",
+        "core_user_experience_ko": "사용자는 카메라로 종이 계약서를 촬영하거나 기존 PDF 파일을 앱으로 불러옵니다. 앱은 문서를 고화질 PDF로 정렬 및 변환하며, 사용자는 터치 인터페이스로 미리 저장된 서명 이미지나 날짜/텍스트 필드를 원하는 위치에 드래그 앤 드롭으로 배치합니다. 저장을 누르면 로컬 암호화 스토리지에 안전하게 기록되고, 필요할 때 즉시 PDF로 공유할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "카메라 문서 스캔 및 PDF 변환",
+            "user_action_and_behavior_ko": "사용자가 카메라로 문서를 촬영하면, 모서리 자동 인식(Edge Detection)을 통해 원근을 보정하고 흑백/컬러 최적화 후 PDF로 변환합니다. 종이 문서를 디지털 자산으로 빠르게 전환하는 가치를 줍니다.",
+            "practical_implementation_ko": "OpenCV 또는 오픈소스 문서 스캔 라이브러리(예: Android Document Scanner API)를 활용하여 모서리 감지 및 이미지 자르기/필터링 구현."
+          },
+          {
+            "feature_ko": "드래그 앤 드롭 전자 서명 및 템플릿",
+            "user_action_and_behavior_ko": "미리 등록한 서명 이미지나 텍스트(날짜, 이름)를 터치로 선택하여 PDF 문서의 특정 위치에 드래그하여 배치합니다. 수기 서명이나 반복 입력의 번거로움을 없애줍니다.",
+            "practical_implementation_ko": "PDF 뷰어 캔버스 위에 투명한 오버레이 뷰(Overlay View)를 얹어 사용자의 터치 좌표를 PDF 좌표계로 변환하여 렌더링하고, 최종 저장 시 PDF 페이지에 병합(Flatten)."
+          },
+          {
+            "feature_ko": "로컬 암호화 스토리지 및 생체 인증 보안",
+            "user_action_and_behavior_ko": "앱 내 저장되는 모든 계약서 파일은 암호화되며, 앱 실행 시 지문이나 얼굴 인식(BiometricPrompt)을 통과해야만 문서를 열람할 수 있습니다. 민감한 계약 정보 유출을 방지합니다.",
+            "practical_implementation_ko": "Android Keystore System과 AES 암호화를 결합하여 로컬 파일 시스템의 PDF 파일을 암호화 저장하고, Jetpack Biometric 라이브러리로 인증 연동."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "문서 목록 홈 화면",
+            "contents_and_actions_ko": "저장된 계약서 및 스캔 문서 목록 표시, 하단 스캔 버튼(카메라) 및 파일 불러오기 버튼 제공, 검색 및 폴더 관리 기능."
+          },
+          {
+            "screen_ko": "문서 스캔 및 편집 화면",
+            "contents_and_actions_ko": "카메라 촬영 후 모서리 조절 및 필터 선택, 또는 PDF 뷰어 내에서 서명/텍스트 필드 배치, 주석(브러시/밑줄) 도구 모음 제공."
+          },
+          {
+            "screen_ko": "보안 잠금 화면",
+            "contents_and_actions_ko": "앱 진입 시 생체 인증(지문/얼굴) 또는 패스코드 입력 프롬프트 표시."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin 및 Jetpack Compose를 기반으로 한 네이티브 Android 앱으로 개발합니다. Jetpack Compose는 직관적이고 반응형인 UI를 구현하는 데 유리하며, PDF 렌더링에는 안정적인 오픈소스 라이브러리(예: PdfRenderer API 또는 AndroidPdfViewer)를 활용합니다. 네이티브 카메라 및 생체 인증 제어의 안정성을 위해 네이티브 Kotlin 접근 방식을 고수합니다.",
+        "data_and_storage_ko": [
+          "Document Entity: 파일 메타데이터(id, title, file_path, created_at, updated_at)를 관리하기 위한 Room Database 활용.",
+          "Secure File Storage: 내부 앱 전용 스토리지에 암호화된 PDF 파일 저장 및 Android Keystore를 통한 대칭키 관리.",
+          "Signature Asset: 사용자의 서명 이미지 바이트 배열 또는 로컬 경로 저장 및 SharedPreferences를 통한 설정값 관리."
+        ],
+        "mvp_scope_ko": "1단계 MVP는 1) 카메라 문서 스캔 및 PDF 변환, 2) 터치 기반 서명/텍스트 오버레이 배치, 3) 로컬 저장 및 PDF 공유 기능에 집중합니다. 복잡한 클라우드 동기화나 다중 사용자 협업, 고급 오피스 포맷(Word/Excel) 편집은 초기 범위에서 제외하여 1인 개발의 기술적 부담을 최소화하고 핵심 가치를 신속히 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 문서 스캔 모듈",
+            "deliverable_and_check_ko": "Kotlin/Compose 기반 프로젝트 셋업, 카메라 권한 요청 및 문서 촬영 후 기본 PDF 변환 파이프라인 구현. 프로토타입에서 카메라 촬영본이 왜곡 없이 PDF로 변환되는지 실기기 테스트로 확인."
+          },
+          {
+            "stage_ko": "2단계: PDF 뷰어 및 서명/주석 오버레이 구현",
+            "deliverable_and_check_ko": "PDF 렌더링 컴포넌트 탑재 및 터치 좌표를 이용한 서명 이미지/텍스트 오버레이 기능 개발. 문서 위에서 서명 위치가 정확히 매핑되고 PDF로 병합 저장되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 로컬 암호화 및 생체 인증 연동",
+            "deliverable_and_check_ko": "Android Keystore 및 파일 암호화 로직 적용, BiometricPrompt를 통한 앱 잠금 기능 구현. 앱 재실행 시 생체 인증이 정상 작동하고 파일이 안전하게 보호되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: UI 다듬기 및 PDF 공유 기능 통합",
+            "deliverable_and_check_ko": "문서 목록 홈 화면 구성, Intent를 통한 외부 앱 공유 기능 연동, 전반적인 사용 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "MVP 안정화 이후, 클라우드 스토리지(Google Drive, Dropbox) 백업 연동, 자주 쓰는 계약 조항 텍스트 스니펫 관리, 상대방에게 서명을 요청하는 링크 생성 기능 등을 단계적으로 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "카메라 모서리 자동 인식 알고리즘의 정확도와 다양한 조명 환경에서의 촬영 품질 한계.",
+          "로컬 파일 암호화 및 Keystore 키 관리 실패 시 데이터 복구 불가 위험에 대한 예외 처리 정책 결정 필요.",
+          "모바일 전자 서명이 가지는 법적 증거력 한계에 대한 면책 고지 및 UI 내 안내 문구 추가 방안."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 개발 설계 초안이며, 향후 개발 진행 과정에서 기술적 제약이나 요구사항에 따라 세부 구현 방식이 변경될 수 있습니다."
+      },
+      "plan_at": "2026-12-07T07:43:59+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 2651,
+        "candidatesTokenCount": 2012,
+        "totalTokenCount": 7308,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2651
+          }
+        ],
+        "thoughtsTokenCount": 2645,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6475008632": {
+      "app_key": "apple:6475008632",
+      "name": "Streamlined - Widgets",
+      "developer": "Franco Miguel Guevarra",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/streamlined-widgets/id6475008632",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6475008632",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 소개에 따르면 홈 화면, 잠금 화면, 대기 모드, 스마트워치 등 다양한 표면에서 작동하며 사용자가 직접 커스터마이징할 수 있는 위젯을 모아 제공하는 개인화 정보 관리 앱입니다. 다만 구체적인 데이터 소스 연동 구조나 백그라운드 갱신 제약 등의 기술적 세부 사항은 스토어 텍스트만으로는 명확히 알 수 없습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 홈/잠금 화면 지원, 배경·스타일·색상 커스터마이징, 탭 상호작용(캘린더 등), 대기 모드 및 애플 워치 동기화 기능 제공.",
+          "한계점: 외부 API 연동 방식, 백그라운드 데이터 갱신 주기, 배터리 최적화 대응 방식 등은 스토어 소개문에서 구체적으로 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "앱을 직접 실행하지 않고도 정보를 한눈에 파악하는 글랜서블(Glanceable) UX.",
+          "사용자의 기기 테마와 일체감을 주는 세밀한 시각적 커스터마이징 기능.",
+          "홈, 잠금 화면, 스마트워치 등 멀티 디바이스 환경 간의 매끄러운 경험 연동."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "콘텍스트 다이내믹 위젯",
+            "core_idea_ko": "사용자의 시간, 위치, 기기 연결 상태 등을 백그라운드에서 인지하여, 사용자가 홈 화면을 열 때 필요한 정보(출근 시간대에는 대중교통 정보, 업무 시간에는 일정과 메모)를 위젯 레이아웃이 알아서 변환해 보여주는 스마트 위젯 앱입니다.",
+            "what_to_keep_ko": "앱을 거치지 않고 홈 화면에서 정보를 빠르게 확인하는 핵심 위젯 구조를 계승합니다.",
+            "what_to_change_ko": "사용자가 수동으로 위젯 종류나 설정을 바꾸는 번거로움을 없애고, 상황 맥락(Context)에 따라 위젯의 내용과 기능이 실시간으로 자동 전환되는 적응형 시스템으로 확장합니다.",
+            "mobile_use_or_play_ko": "사용자가 아침에 출근할 때 스마트폰 홈 화면을 켜면, 별도 앱 조작 없이 위젯이 자동으로 대중교통 도착 정보와 날씨 요약으로 전환되어 즉시 정보를 파악할 수 있습니다.",
+            "key_features_ko": [
+              "상황 인식(Context Awareness) 엔진",
+              "동적 위젯 레이아웃 자동 변환 모듈",
+              "사용자 맞춤형 프로필 및 규칙 설정 UI"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 AppWidgetProvider와 WorkManager를 활용해 정해진 주기로 로컬 데이터를 갱신하고, 위치/시간 기반의 단순 규칙을 적용하는 MVP 구현. 복잡한 외부 API 연동은 제외하고 로컬 데이터 우선 처리로 개발 난이도 조절.",
+            "strengths_limits_ko": "장점은 사용자의 수고를 덜어주는 높은 편의성이며, 약점은 백그라운드 위치/센서 권한 획득의 허들과 배터리 소모 이슈를 해결해야 하는 점입니다."
+          },
+          {
+            "title_ko": "핀포인트 셰어 위젯",
+            "core_idea_ko": "연인, 가족, 절친 등 밀접한 관계의 소그룹 사용자들이 서로의 홈 화면 위젯을 통해 오늘의 감정 상태, 간단한 메모, 단 한 장의 사진을 실시간으로 주고받는 소형 소셜 위젯 앱입니다.",
+            "what_to_keep_ko": "홈 화면에 고정되어 언제든 눈에 띄며, 터치 한 번으로 즉시 반응하는 인터랙티브 위젯 UX를 유지합니다.",
+            "what_to_change_ko": "개인의 생산성 관리를 위한 단독형 위젯에서 벗어나, 푸시 서버와 로컬 데이터베이스를 연동하여 타인과의 실시간 인터랙션과 감성적 교류를 지원하는 소셜 기능으로 전환합니다.",
+            "mobile_use_or_play_ko": "상대방이 홈 화면 위젯에 사진을 올리면 푸시 알림과 함께 내 홈 화면의 위젯 이미지가 즉시 업데이트되며, 나는 위젯을 탭해 간단한 하트 이모지를 남길 수 있습니다.",
+            "key_features_ko": [
+              "실시간 위젯 데이터 푸시 동기화 서버",
+              "초소형 소셜 그룹 관리 시스템",
+              "원터치 감성 피드백(이모지/하트) 인터랙션"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase Realtime Database와 안드로이드 RemoteViews를 결합해, 2인~4인 소그룹 간의 이미지/텍스트 동기화 및 홈 화면 갱신 기능을 구현하는 1인 개발 MVP.",
+            "strengths_limits_ko": "장점은 명확한 타겟층과 높은 리텐션 유도 가능성이며, 약점은 서버 유지 비용과 친구 초대/관계 연결 UX의 마찰을 줄여야 하는 과제가 있습니다."
+          },
+          {
+            "title_ko": "원터치 마이크로 해빗 위젯",
+            "core_idea_ko": "물 마시기, 스트레칭, 영단어 암기 등 일상 속 초단기 습관을 앱 진입 없이 홈 화면과 잠금 화면 위젯에서 바로 체크하고 시각적 성취감을 얻는 습관 관리 앱입니다.",
+            "what_to_keep_ko": "사용자가 설정한 스타일과 색상을 반영하여 직관적인 시각적 피드백을 주는 위젯 디자인 및 터치 상호작용 방식을 유지합니다.",
+            "what_to_change_ko": "단순 정보 표시나 캘린더 연동을 넘어, 위젯 자체를 '습관 수행 체크 버튼'으로 정의하고 터치 시 즉각적인 애니메이션과 상태 갱신이 일어나도록 구조를 바꿉니다.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰을 켤 때 잠금 화면 위젯에 있는 '물 마시기(+1)' 버튼을 탭하면, 즉시 위젯 내 원형 게이지가 차오르고 진동 피드백과 함께 오늘 목표 달성률이 갱신됩니다.",
+            "key_features_ko": [
+              "인터랙티브 상태 카운터 위젯",
+              "로컬 SQLite 기반 초고속 데이터 기록 모듈",
+              "시각적 달성률 및 연속 기록(Streak) 트래커"
+            ],
+            "solo_mvp_and_effort_ko": "Room DB와 RemoteViews를 활용해 오프라인 환경에서도 완벽히 작동하는 단일 사용자용 습관 체크 위젯 MVP 구현. 복잡한 소셜이나 클라우드 동기화는 후순위로 미룸.",
+            "strengths_limits_ko": "장점은 개발 구현 난이도가 낮고 사용 목적이 명확하다는 점이며, 약점은 기존의 수많은 습관 앱 위젯 기능과의 차별화를 위해 독창적인 시각적 몰입감을 주어야 한다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '콘텍스트 다이내믹 위젯'은 상황 인식을 통한 자동화 편의성을 제공하지만 백그라운드 제어 구현 난이도가 높습니다. 두 번째 '핀포인트 셰어 위젯'은 소셜 성격이 강해 리텐션이 높으나 서버 인프라 및 친구 초대 허들이 존재합니다. 세 번째 '원터치 마이크로 해빗 위젯'은 로컬 중심의 구현으로 1인 개발이 가장 용이하며 명확한 유용성을 제공하나 기존 유사 앱과의 차별점 확보가 과제입니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "세 번째 '원터치 마이크로 해빗 위젯'은 외부 서버나 복잡한 센서 권한 없이 로컬 데이터베이스와 표준 위젯 프레임워크만으로도 1인 개발자가 완성도 높은 MVP를 빠르게 구현할 수 있습니다. 위젯의 핵심 장점인 '즉각적인 상호작용(Interactive by Design)'과 '글랜서블 정보 확인'을 습관 관리라는 명확한 유용성과 결합하여 실용성이 높기 때문에 추천합니다.",
+        "next_questions_ko": [
+          "안드로이드 플랫폼에서 위젯의 백그라운드 갱신 주기 제약(WorkManager 최소 간격 등)을 우회하거나 최소화할 수 있는 효율적인 데이터 동기화 아키텍처는 무엇인가?",
+          "사용자가 앱을 열지 않고 위젯을 터치했을 때 레이아웃이 딜레이 없이 즉각 반응하도록 만들기 위한 RemoteViews 최적화 방안은 무엇인가?",
+          "단순한 체크리스트를 넘어 사용자가 계속 위젯을 사용하게 만드는 시각적 피드백(게이미피케이션 요소)의 구체적인 구현 범위는 어디까지가 적절한가?"
+        ]
+      },
+      "brief_at": "2026-12-07T07:44:55+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 1470,
+        "candidatesTokenCount": 2168,
+        "totalTokenCount": 7155,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1470
+          }
+        ],
+        "thoughtsTokenCount": 3517,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6475008632",
+        "product_kind": "app",
+        "selected_concept_title_ko": "원터치 마이크로 해빗 위젯",
+        "project_goal_and_audience_ko": "물 마시기, 스트레칭, 영단어 암기 등 일상 속 초단기 습관을 앱 진입 없이 홈 화면과 잠금 화면 위젯에서 바로 체크하고 시각적 성취감을 얻고자 하는 바쁜 현대인을 위한 모바일 습관 관리 앱입니다.",
+        "source_relation_and_difference_ko": "원작 Streamlined - Widgets의 핵심 경험인 '인터랙티브 위젯 디자인'과 '글랜서블(Glanceable) 정보 확인' 구조를 유지하되, 단순 정보 표시나 캘린더 연동에서 벗어나 위젯 자체를 '습관 수행 체크 버튼'으로 정의하여 터치 즉시 상태가 갱신되는 실용적 상호작용으로 차별화했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰을 켤 때 잠금 화면 위젯에 있는 '물 마시기(+1)' 버튼을 탭하면, 즉시 위젯 내 원형 게이지가 차오르고 진동 피드백과 함께 오늘 목표 달성률이 갱신됩니다. 앱을 직접 실행하는 번거로움 없이 홈 화면에서 바로 마이크로 해빗을 달성하는 쾌감을 느낄 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "인터랙티브 상태 카운터 위젯",
+            "user_action_and_behavior_ko": "사용자가 홈 또는 잠금 화면 위젯의 + 버튼을 탭하면 앱을 열지 않고도 백그라운드에서 카운트가 1 증가하고 위젯 뷰가 즉시 갱신됩니다. 사용자에게 즉각적인 터치 피드백과 성취감을 제공합니다.",
+            "practical_implementation_ko": "Android Jetpack Glance API와 ActionCallback을 활용하여 위젯 내 클릭 이벤트를 처리하고, WorkManager나 PendingIntent를 통해 시스템 리소스 제한 내에서 안전하게 상태를 반영합니다."
+          },
+          {
+            "feature_ko": "로컬 SQLite 기반 초고속 데이터 기록 모듈",
+            "user_action_and_behavior_ko": "위젯에서 발생한 입력과 메인 앱에서의 설정 변경 사항이 지연 없이 로컬 데이터베이스에 저장되어 데이터 유실을 방지합니다.",
+            "practical_implementation_ko": "Room DB를 구축하여 습관 항목, 목표 횟수, 현재 달성치, 연속 기록(Streak) 데이터를 경량화하여 관리합니다."
+          },
+          {
+            "feature_ko": "시각적 커스터마이징 및 자정 초기화 스케줄러",
+            "user_action_and_behavior_ko": "사용자가 메인 앱에서 위젯의 테마 색상과 스타일을 변경할 수 있으며, 매일 자정이 되면 오늘의 달성치가 자동으로 0으로 초기화되고 전날 기록이 연속 기록에 반영됩니다.",
+            "practical_implementation_ko": "SharedPreferences와 Room DB의 날짜 비교 로직을 결합하고, AlarmManager 또는 WorkManager를 통해 자정 시점의 백그라운드 데이터 리셋 작업을 예약합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 습관 대시보드 화면",
+            "contents_and_actions_ko": "등록된 마이크로 해빗 목록, 오늘의 전체 달성률, 각 습관의 연속 기록(Streak) 표시. 새 습관 추가 버튼 제공."
+          },
+          {
+            "screen_ko": "위젯 설정 및 커스터마이징 화면",
+            "contents_and_actions_ko": "위젯에 표시할 습관 선택, 배경 색상, 폰트 스타일, 버튼 레이아웃 커스터마이징 후 저장 버튼 탭 시 위젯에 즉시 반영."
+          },
+          {
+            "screen_ko": "홈 및 잠금 화면 위젯",
+            "contents_and_actions_ko": "스마트폰 바탕화면에 배치되어 글랜서블한 정보와 + 버튼을 제공하며, 탭 시 즉각적인 카운트 증가 애니메이션 수행."
+          }
+        ],
+        "implementation_approach_ko": "Android 플랫폼을 기준으로 Jetpack Compose와 Glance 프레임워크를 선택합니다. Glance는 최신 Android 위젯 개발에 최적화되어 있으며 Compose 문법을 그대로 사용할 수 있어 1인 개발자의 생산성을 극대화합니다. 데이터 저장소로는 Room DB를 사용하여 로컬 반응 속도를 높이고, 위젯과 메인 앱 간의 데이터 동기화는 룸 데이터베이스 관찰(Flow) 구조를 통해 간결하게 연결합니다.",
+        "data_and_storage_ko": [
+          "Habit Entity: id(PK), title, targetCount, currentCount, streakDays, lastUpdatedDate 필드를 포함하여 습관의 상태와 연속 기록을 관리합니다.",
+          "WidgetConfig Entity: widgetId(PK), habitId, backgroundColor, textColor 필드로 위젯별 커스터마이징 정보를 저장합니다.",
+          "모든 데이터는 기기 내 Room DB에 저장되며, 위젯 업데이트 요청 시 AppWidgetManager를 통해 반영됩니다. 외부 서버 비용이나 네트워크 연동이 불필요하여 1인 개발에 매우 유리합니다."
+        ],
+        "mvp_scope_ko": "단 하나의 핵심 습관을 추적하는 카운터 위젯과 기본 색상 커스터마이징 기능, 그리고 로컬 Room DB 저장 기능만을 포함합니다. 복잡한 소셜 공유, 클라우드 백업, 다중 위젯 동시 관리 등은 MVP 이후 단계로 미루어 개발 복잡도를 낮춥니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 DB 및 메인 앱 기본 셸 구축",
+            "deliverable_and_check_ko": "Room DB 스키마 작성 및 Jetpack Compose를 이용한 습관 추가/조회/삭제 화면 구현. 앱 실행 후 로컬에 데이터가 정상 저장되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: Android Glance 위젯 연동 및 인터랙션 구현",
+            "deliverable_and_check_ko": "Glance를 활용한 위젯 UI 컴포넌트 작성 및 탭 액션 시 카운터가 증가하는 로직 구현. 홈 화면에 위젯 추가 후 터치 시 수치가 변하는지 검증."
+          },
+          {
+            "stage_ko": "3단계: 자정 초기화 및 커스터마이징 폴리싱",
+            "deliverable_and_check_ko": "날짜 변경 감지 및 자동 초기화 로직 점검, 위젯 색상 커스터마이징 옵션 적용 후 전체 사용성 테스트 진행."
+          }
+        ],
+        "possible_extensions_ko": "추후 스마트워치 컴플리케이션 연동, 주간/월간 달성 통계 그래프, 습관 완료 시 사운드 및 애니메이션 효과 추가, 알림 푸시 기능을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "OS의 백그라운드 제한 정책으로 인해 위젯 업데이트 주기나 자정 초기화 시점에 미세한 지연이 발생할 수 있으므로 WorkManager 최적화 테스트가 필요합니다.",
+          "위젯 터치 시 뷰 갱신 속도를 최적화하기 위해 무거운 데이터 연산을 위젯 레이아웃 로직에서 배제해야 합니다.",
+          "본 문서는 실제 구현 및 기기 테스트가 완료되지 않은 개발 설계 초안입니다."
+        ],
+        "draft_status_ko": "본 문서는 원터치 마이크로 해빗 위젯 앱의 1인 개발을 위해 작성된 설계 초안이며, 실제 코드 구현, 기기별 위젯 렌더링 테스트, 성능 측정은 아직 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-07T07:45:11+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 2169,
+        "candidatesTokenCount": 1835,
+        "totalTokenCount": 5616,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2169
+          }
+        ],
+        "thoughtsTokenCount": 1612,
+        "serviceTier": "standard"
+      }
     }
   }
 }

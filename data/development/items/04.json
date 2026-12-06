@@ -34581,6 +34581,179 @@
         "thoughtsTokenCount": 4655,
         "serviceTier": "standard"
       }
+    },
+    "google:com.FF.stickers.forwstickers": {
+      "app_key": "google:com.FF.stickers.forwstickers",
+      "name": "Campus Chaos Sim",
+      "developer": "Dev_studio",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.FF.stickers.forwstickers&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.FF.stickers.forwstickers",
+        "product_kind": "game",
+        "original_experience_ko": "고등학교 캠퍼스를 배경으로 한 오픈월드 시뮬레이션 게임으로, 강제된 퀘스트 없이 플레이어가 자유롭게 이동하며 학교 시설을 이용하고 친구들과 상호작용하는 캐주얼한 학원 생활 경험을 제공하는 것으로 파악됨.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 오픈월드 환경, 농구, 피크닉, 시험, 매점, 수영장, 클럽 활동, 캐릭터 커스터마이징 기능이 언급됨.",
+          "멀티플레이어 지원 여부, 구체적인 게임 엔진, 데이터 저장 및 네트워크 구조 등 기술적 구현 방식은 스토어 정보만으로는 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "정형화된 퀘스트라인에서 벗어나 플레이어가 스스로 목적을 만드는 자유도 높은 탐험 구조",
+          "매점, 수영장, 옥상 등 공감대를 형성할 수 있는 친숙한 학교 공간과 다양한 커스터마이징 요소"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "클럽 아크릴: 방과 후 동아리 생존기",
+            "core_idea_ko": "광대한 오픈월드 전체를 구현하는 대신 학교 건물 내 특정 동아리실과 부속 구역을 무대로 제한된 공간 속에서 인간관계와 동아리 운영을 시뮬레이션하는 경영 어드벤처 게임.",
+            "what_to_keep_ko": "학원 생활의 친숙한 공간, 친구들과의 관계 형성, 개성 있는 외형 커스터마이징 요소.",
+            "what_to_change_ko": "방목형 오픈월드 대신 미니 오픈월드로 범위를 좁히고, 동아리 폐쇄 위기 극복이라는 명확한 목표와 타임리미트 규칙을 도입함.",
+            "mobile_use_or_play_ko": "앱 실행 후 오늘의 동아리 활동 목표를 설정하고, 학교 복도 및 특별실을 이동하며 미니게임을 수행한 뒤 호감도와 자산 변동 결과를 확인하는 흐름.",
+            "key_features_ko": [
+              "제한된 공간 내 스케줄링 관리 시스템",
+              "동아리원 간의 실시간 호감도 및 이벤트 트리거",
+              "학교 공간별 시간대별 이벤트 변화"
+            ],
+            "solo_mvp_and_effort_ko": "타일맵 기반 2D 탑뷰 또는 로우폴리곤 3D 제한 카메라 뷰를 채택하여 1인 개발 시 에셋 제작 부담을 낮추고 핵심 상호작용에 집중.",
+            "strengths_limits_ko": "개발 리스크를 줄이면서 학원 생활의 재미를 살릴 수 있으나, 완전한 자유도보다는 목표 지향적이라 원작의 방목형 느낌이 다소 줄어들 수 있음."
+          },
+          {
+            "title_ko": "캠퍼스 라이프 로그: 오늘 나의 선택은?",
+            "core_idea_ko": "텍스트 기반 내러티브와 가벼운 아바타 연출을 결합한 비주얼 노벨 및 일상 타이쿤 하이브리드 게임으로, 하루의 일정을 선택하고 에피소드를 감상하는 방식.",
+            "what_to_keep_ko": "자유로운 선택지, 친구들과의 관계, 개성 있는 외형 꾸미기.",
+            "what_to_change_ko": "실시간 3D 오픈월드 조작의 복잡성을 완전히 배제하고 턴제 및 선택지 기반으로 일상 에피소드 소비와 커스터마이징 수집에 집중.",
+            "mobile_use_or_play_ko": "하루 시작 시 아침 등굣길 의상을 선택하고, 오전/오후 활동 장소를 골라 이벤트와 선택지를 마주한 뒤 하루를 정산하는 흐름.",
+            "key_features_ko": [
+              "의상 및 헤어스타일 수집 및 조합 시스템",
+              "선택지에 따른 일상 에피소드 분기 엔진",
+              "캐릭터 간 관계도 및 상태 관리"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 간이 2D/3D 스프라이트 중심으로 구현하여 1인 개발자가 시나리오와 그래픽 에셋에만 집중하면 완성 가능성이 매우 높음.",
+            "strengths_limits_ko": "모바일에서 한 손 조작과 가벼운 플레이가 가능하지만, 직접 조작하는 탐험이나 액션의 재미를 기대하기는 어려움."
+          },
+          {
+            "title_ko": "미니 루프 캠퍼스: 방과 후 레이스",
+            "core_idea_ko": "학교 공간을 배경으로 친구들과 제한 시간 내에 특정 미션을 완수하는 캐주얼 아케이드 미니게임 모음집.",
+            "what_to_keep_ko": "학교 내 친숙한 장소와 활기찬 분위기.",
+            "what_to_change_ko": "오픈월드 탐험 형태를 탈피해 각 장소별로 특화된 원터치 및 조이스틱 기반의 빠른 아케이드 미니게임 스테이지로 재구성.",
+            "mobile_use_or_play_ko": "스테이지를 선택하고 간편한 조작으로 미션을 수행한 뒤, 획득한 보상으로 캐릭터 코스튬을 해금하는 루프.",
+            "key_features_ko": [
+              "장소별 특화 아케이드 미니게임 규칙",
+              "코스튬 수집 및 커스터마이징 보상 루프",
+              "간편한 세로 화면 인터페이스"
+            ],
+            "solo_mvp_and_effort_ko": "맵을 유기적으로 연결하지 않고 독립된 미니게임 단위로 개발하므로 1인 개발 시 스프린트 단위로 완성도를 높이기 유리함.",
+            "strengths_limits_ko": "짧은 시간 동안 확실한 재미를 주지만 장기적인 몰입 요소가 부족할 수 있어 반복 플레이 유도 장치가 필요함."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원작의 학원 생활 및 공간 활용이라는 공통분모를 가지되, 1번은 경영 시뮬레이션, 2번은 텍스트 노벨, 3번은 아케이드 미니게임으로 구현 방식이 다름. 1번은 밸런스와 몰입감, 2번은 시나리오와 수집, 3번은 가벼운 조작감이 장점임.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 기획은 완전한 오픈월드 구현의 기술적 한계와 1인 개발의 리스크를 대폭 낮추면서도, 원작이 주는 학교 공간 속 이벤트와 관계라는 핵심 경험을 가장 현실적으로 구현할 수 있는 타협점이기 때문임.",
+        "next_questions_ko": [
+          "제한된 공간 안에서 NPC와 오브젝트의 상호작용을 어떤 방식으로 효율적으로 스크립팅할 것인가?",
+          "모바일 세로 화면과 가로 화면 중 어떤 레이아웃이 조작감과 UI 배치에 더 유리할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-07T07:40:07+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 1404,
+        "candidatesTokenCount": 1728,
+        "totalTokenCount": 7887,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1404
+          }
+        ],
+        "thoughtsTokenCount": 4755,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.FF.stickers.forwstickers",
+        "product_kind": "game",
+        "selected_concept_title_ko": "클럽 아크릴: 방과 후 동아리 생존기",
+        "project_goal_and_audience_ko": "모바일 환경에서 가볍게 즐기면서도 학원 청춘물의 감성과 인물 관계 육성, 경영 시뮬레이션의 재미를 느끼고 싶은 유저를 타겟으로 합니다. 거대한 오픈월드의 복잡도를 줄이고 제한된 공간에서 밀도 높은 상호작용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 친숙한 학교 공간과 친구들과의 관계 형성, 커스터마이징 요소를 계승하되, 방목형 오픈월드 대신 미니 오픈월드와 동아리 폐쇄 위기 극복이라는 명확한 타임리미트 목표를 도입하여 게임성을 명료하게 개선했습니다.",
+        "core_user_experience_ko": "플레이어는 방과 후 매일 주어지는 행동력을 소모해 동아리실, 매점, 옥상 등 학교 공간을 이동합니다. 각 장소에서 친구들을 만나 대화하거나 미니게임을 수행하며 호감도와 동아리 자산을 쌓고, 매주 금요일 심사에서 폐쇄 위기를 넘기는 순환 구조를 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "공간 이동 및 타임 테이블 관리",
+            "user_action_and_behavior_ko": "유저가 지도를 터치해 이동할 장소를 선택하면 시간대가 소모되고 해당 장소의 이벤트나 인물이 갱신됩니다. 시간 자원 관리의 전략적 재미를 줍니다.",
+            "practical_implementation_ko": "2D 톱뷰 타일맵 또는 간소화된 2D 노드 기반 맵으로 구현하여 경로 탐색과 위치 관리 로직을 단순화합니다."
+          },
+          {
+            "feature_ko": "관계 및 이벤트 트리거 시스템",
+            "user_action_and_behavior_ko": "특정 인물과의 대화 선택지나 호감도 수치에 따라 이벤트가 발생하며, 스토리 진행과 동아리 능력치에 영향을 줍니다.",
+            "practical_implementation_ko": "JSON 기반의 대사 및 이벤트 스크립트 파서를 구현하여 조건문(호감도, 시간, 자산)에 따른 분기 처리를 가볍게 처리합니다."
+          },
+          {
+            "feature_ko": "캐릭터 커스터마이징 및 외형 반영",
+            "user_action_and_behavior_ko": "획득한 재화로 헤어, 의상, 액세서리를 변경하여 주인공의 개성을 표현하고 일부 이벤트에서 보너스를 받습니다.",
+            "practical_implementation_ko": "파츠별 2D 스프라이트 레이어링 또는 로우폴리곤 메쉬 스킨 스왑 구조를 적용해 효율적으로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 동아리실 허브",
+            "contents_and_actions_ko": "현재 시간, 동아리 자산, 남은 일수가 표시되며 외출 버튼을 통해 학교 다른 장소로 이동하거나 동아리방 내부 가구를 관리합니다."
+          },
+          {
+            "screen_ko": "학교 지도 및 장소 선택 화면",
+            "contents_and_actions_ko": "매점, 수영장, 옥상, 복도 등의 아이콘이 배치된 2D 맵으로 현재 갈 수 있는 장소를 터치하여 이동합니다."
+          },
+          {
+            "screen_ko": "이벤트 및 대화 화면",
+            "contents_and_actions_ko": "캐릭터 일러스트와 대화 텍스트, 선택지가 표시되며 유저의 선택에 따라 호감도와 능력치가 증감합니다."
+          }
+        ],
+        "implementation_approach_ko": "유니티 엔진을 활용하여 2D 모바일 환경에 최적화된 가볍고 직관적인 UI와 씬 전환 구조를 구현합니다. 상태 관리는 싱글톤 패턴의 GameManager를 두어 시간, 자산, 호감도를 일원화 관리하며, 대안으로 갓도 엔진을 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "플레이어 데이터: 이름, 소지금, 보유 커스터마이징 아이템 리스트. SharedPreferences 또는 JSON 파일로 로컬 저장.",
+          "동아리 데이터: 현재 주차, 잔여 행동력, 동아리 명성 및 자산 수치.",
+          "캐릭터 데이터: 각 NPC별 호감도, 해금된 인연 이벤트 플래그.",
+          "저장 시점: 매일 밤 정산 완료 시 및 주요 이벤트 종료 직후 자동 저장."
+        ],
+        "mvp_scope_ko": "동아리실과 학교 지도 내 3개 장소(매점, 옥상, 복도), 3명의 공략 가능 NPC, 1주일(7일) 단위의 순환 루프와 단일 엔딩만을 구현하여 핵심 메커니즘을 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 시스템 및 씬 구조 구축",
+            "deliverable_and_check_ko": "시간 흐름에 따른 행동력 소모, 동아리실과 지도 간의 씬 이동 프로토타입 구현 및 정상 작동 확인."
+          },
+          {
+            "stage_ko": "2단계: 이벤트 및 대화 시스템 연동",
+            "deliverable_and_check_ko": "JSON 기반 대사 파서와 선택지 반응 로직 제작, NPC 호감도 변동 테스트."
+          },
+          {
+            "stage_ko": "3단계: 커스터마이징 및 데이터 저장 구현",
+            "deliverable_and_check_ko": "외형 변경 파츠 적용 및 앱 재실행 시 데이터 로드/세이브 정합성 검증."
+          }
+        ],
+        "possible_extensions_ko": "축제 시즌 특별 이벤트, 추가 동아리 부원 영입, 미니게임 종류 확장 및 멀티엔딩 분기 다양화.",
+        "risks_and_open_decisions_ko": [
+          "1인 개발 시 대사 및 이벤트 분기 작성량이 급증할 수 있으므로 템플릿 기반으로 관리해야 함.",
+          "모바일 화면 비율별 UI 대응 및 터치 반응 속도의 최적화 필요 여부 확인."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-07T07:40:24+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 1992,
+        "candidatesTokenCount": 1577,
+        "totalTokenCount": 6339,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1992
+          }
+        ],
+        "thoughtsTokenCount": 2770,
+        "serviceTier": "standard"
+      }
     }
   }
 }

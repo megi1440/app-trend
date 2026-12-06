@@ -15677,6 +15677,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:5eada6c404f51efee67d": {
+      "app_key": "itch:5eada6c404f51efee67d",
+      "name": "Lemon Tree Mahjong [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://prismbear.itch.io/lemon-tree-mahjong",
+      "data_date": "2026-12-07",
+      "analysed_at": "2026-12-07T07:31:51+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A calm mahjong-style pairs game. No timer, no download.",
+      "analysis": {
+        "app_key": "itch:5eada6c404f51efee67d",
+        "summary_ko": "Lemon Tree Mahjong은 차분한 분위기의 마작 스타일 짝 맞추기 게임입니다. 시간 제한이 없으며 별도의 다운로드 없이 웹에서 바로 즐길 수 있습니다.",
+        "features_ko": [
+          "마작 타일을 활용한 짝 맞추기 규칙을 제공합니다.",
+          "시간 제한이 없어 여유롭게 게임을 진행할 수 있습니다.",
+          "웹 기반으로 별도의 설치 과정 없이 즉시 실행 가능합니다."
+        ],
+        "noteworthy_ko": "단순한 규칙의 퍼즐 게임은 UI/UX의 완성도가 사용자 경험을 결정합니다. 웹 환경에서 가볍게 구동되는 최적화 방식이 개발 관점에서 참고할 만합니다.",
+        "development_ko": "타일 배치 알고리즘과 짝 맞추기 판정 로직은 비교적 구현이 쉽습니다. 다만, 다양한 타일 조합을 생성하여 난이도를 조절하는 밸런스 작업이 필요합니다.",
+        "idea_ko": "타일의 문양을 테마별로 바꾸어 수집 요소를 추가하는 방식을 제안합니다.",
+        "highlights_ko": [
+          "시간 제한 없는 평온한 게임 환경.",
+          "웹 접근성을 강조한 간편한 실행 방식."
+        ],
+        "systems_ko": [
+          "타일 배치 알고리즘",
+          "짝 맞추기 판정 시스템",
+          "게임 상태 관리(진행 상황)",
+          "UI 레이아웃 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 규칙이 명확하고 구현해야 할 시스템의 복잡도가 낮습니다. 1인 개발자가 단기간에 완성하기에 적합한 프로젝트입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "타일 생성 및 배치 로직",
+            "클릭 이벤트 및 짝 판정 시스템"
+          ],
+          "defer": [
+            "다양한 테마 및 스킨",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "단조로운 게임 플레이로 인한 낮은 리텐션",
+            "타일 배치 시 풀 수 없는 조합이 생성될 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "계절 마작",
+            "concept": "계절에 따라 타일의 디자인과 배경 음악이 변하는 마작 게임입니다. 특정 계절 타일을 모두 맞추면 보너스 점수를 얻습니다.",
+            "first_step": "타일 이미지 리소스 교체 시스템 구현."
+          },
+          {
+            "title": "마작 퀘스트",
+            "concept": "단순 짝 맞추기를 넘어 특정 타일을 제거하여 길을 만드는 퍼즐 모험입니다. 타일 배치를 맵 구조로 활용합니다.",
+            "first_step": "그리드 기반의 타일 맵 데이터 구조 설계."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기초적인 로직과 웹 최적화를 배우고 싶은 초보 개발자에게 추천합니다. 간단한 게임을 완성해보는 성취감을 얻기에 좋습니다.",
+        "source_limitations_ko": "게임의 구체적인 타일 배치 규칙이나 승리 조건에 대한 상세 정보가 부족합니다. 웹 기술 스택에 대한 정보가 없습니다.",
+        "name": "Lemon Tree Mahjong [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://prismbear.itch.io/lemon-tree-mahjong",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 275,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 36,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-07"
     }
   }
 }

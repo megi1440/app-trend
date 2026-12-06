@@ -17680,6 +17680,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:5c3eddd23f68ea01cc83": {
+      "app_key": "itch:5c3eddd23f68ea01cc83",
+      "name": "Zombie Trottoir [$3.54] [Shooter] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://macdonagal.itch.io/zombie-trottoir",
+      "data_date": "2026-12-07",
+      "analysed_at": "2026-12-07T07:31:15+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Jour 54. Trouve 6 engrenages dans la ville infestée, prends l'ascenseur et tiens bon sur le toit.",
+      "analysis": {
+        "app_key": "itch:5c3eddd23f68ea01cc83",
+        "summary_ko": "Zombie Trottoir는 좀비로 가득 찬 도시에서 생존하는 슈팅 게임입니다. 플레이어는 6개의 톱니바퀴를 찾아 엘리베이터를 타고 옥상에서 버텨야 합니다. 54일째라는 설정이 게임의 배경으로 제시됩니다.",
+        "features_ko": [
+          "도시 환경에서 6개의 톱니바퀴를 수집하는 탐색 목표가 있습니다.",
+          "특정 장소인 엘리베이터를 찾아 이동해야 합니다.",
+          "최종적으로 옥상에서 몰려오는 좀비를 막아내는 방어전이 포함됩니다."
+        ],
+        "noteworthy_ko": "수집과 방어라는 두 가지 장르적 요소를 결합한 점이 흥미롭습니다. 좁은 공간에서의 방어전이 게임의 긴장감을 어떻게 조성하는지 분석할 가치가 있습니다.",
+        "development_ko": "핵심 기술은 3D 또는 2D 환경에서의 좀비 AI 경로 탐색과 슈팅 메커니즘입니다. 콘텐츠 제작 부담은 맵 구성과 좀비 애니메이션에 집중될 것으로 보입니다. 밸런스 측면에서는 톱니바퀴 수집 난이도와 최종 방어전의 적 물량 조절이 중요합니다.",
+        "idea_ko": "수집한 톱니바퀴를 사용하여 옥상에 자동 포탑을 설치하는 전략 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "수집과 방어라는 명확한 게임 루프.",
+          "좀비 아포칼립스 테마의 긴박한 설정."
+        ],
+        "systems_ko": [
+          "플레이어 이동 및 슈팅 시스템",
+          "좀비 AI 및 스폰 관리",
+          "아이템 수집 및 인벤토리 시스템",
+          "웨이브 기반 방어전 로직",
+          "UI(체력, 목표 표시)"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "슈팅과 AI 로직이 필요하여 기초적인 게임보다 구현할 요소가 많습니다. 하지만 맵 규모를 작게 제한하면 1인 개발로 충분히 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 슈팅 및 이동",
+            "좀비 기본 AI",
+            "아이템 수집 로직"
+          ],
+          "defer": [
+            "복잡한 옥상 방어전 연출",
+            "다양한 좀비 종류"
+          ],
+          "risks": [
+            "AI 경로 탐색 최적화 문제",
+            "슈팅 타격감 구현의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "톱니바퀴 강화 시스템",
+            "concept": "수집한 톱니바퀴를 무기 업그레이드에 사용할 수 있게 합니다. 수집과 전투의 연계성을 강화합니다.",
+            "first_step": "톱니바퀴 획득 시 무기 공격력을 증가시키는 변수를 추가합니다."
+          },
+          {
+            "title": "시간 제한 탈출",
+            "concept": "옥상 방어전 대신, 톱니바퀴를 모두 모은 후 제한 시간 내에 탈출 지점으로 이동하는 모드입니다.",
+            "first_step": "타이머 UI를 추가하고 시간이 0이 될 때 게임 오버를 처리합니다."
+          }
+        ],
+        "recommendation_ko": "슈팅 게임의 기본 구조와 AI 행동 패턴을 학습하기 좋습니다. 방어전의 밸런스를 조정하는 경험을 쌓을 수 있습니다.",
+        "source_limitations_ko": "게임의 시점(1인칭/3인칭/탑다운), 그래픽 스타일, 좀비의 종류 등은 명시되지 않았습니다. 외부 서비스 연동 여부는 확인되지 않습니다.",
+        "name": "Zombie Trottoir [$3.54] [Shooter] [Windows]",
+        "source": "itch",
+        "detail_url": "https://macdonagal.itch.io/zombie-trottoir",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-07"
+    },
+    "apple:6739498078": {
+      "app_key": "apple:6739498078",
+      "name": "AR Ruler Measuring Tape：Metrix",
+      "developer": "MobileTech OU",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/ar-ruler-measuring-tape-metrix/id6739498078?uo=2",
+      "data_date": "2026-12-07",
+      "analysed_at": "2026-12-07T07:32:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Try Metrix: Digital Measuring Tape, a convenient and precise measurement tool that transforms your smartphone into a virtual ruler. Designed for accuracy and ease of use, it’s perfect for quick measurements on the go or detailed tasks at home, work, or school. -Real-Time Measurements- • Measure any objects by aligning them with your screen • Find your perfect ring size with an accurate on-screen Ring Sizer tool • Size up furniture for your space before buying • Use augmented reality (AR) technology to scan your room in 3D and get perimeter, square footage, ceiling height calculated automatically • Estimate dimensions during travel or shopping -Multiple Units- Switch seamlessly between imperial (inches, feet) and metric (millimeters, centimeters, meters) systems. -Save & Share- Save measurements in USDZ, STL or PDF formats and share them. Metrix: Digital Measuring Tape offers a sleek, portable alternative to physical rulers, enabling precise measurements at your fingertips anytime, anywhere! SUPPORT We aim to build the finest apps for our users. Help us improve by reporting a bug and requesting a feature via Email: support@mobiletechou.com Premium: To receive full access to Metrix: Digital Measuring Tape features, you will need to subscribe to Premium. Subscription Details Payment will be charged to your iTunes Account at confirmation of purchase. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. Manage auto-renewal in your App Store settings. Privacy policy: https://docs.google.com/document/d/1D9UOVSUg2pUsqzMMWctzFtUQFiFINTt7HeOg_zIoALM/edit?usp=sharing Terms of use: https://docs.google.com/document/d/1SEs22KBmqUFvh7RLZ-GBBM6Wo7-bRwlP8msFpoESll8/edit?usp=sharing",
+      "analysis": {
+        "app_key": "apple:6739498078",
+        "summary_ko": "증강 현실(AR) 기술을 활용한 디지털 측정 도구입니다. 스마트폰 카메라를 통해 사물의 크기, 방의 면적, 천장 높이 등을 자동으로 계산합니다. 측정값을 저장하고 공유할 수 있는 기능을 제공합니다.",
+        "features_ko": [
+          "AR 기술을 사용하여 3D 공간의 거리, 면적, 높이를 측정합니다.",
+          "화면에 사물을 정렬하여 실시간으로 크기를 측정합니다.",
+          "반지 사이즈 측정 도구 등 특화된 측정 기능을 제공합니다.",
+          "측정 데이터를 USDZ, STL, PDF 형식으로 저장하고 공유합니다."
+        ],
+        "noteworthy_ko": "ARKit 등 플랫폼에서 제공하는 AR 기능을 실용적인 도구로 변환한 사례입니다. 공간 인식의 정확도를 어떻게 보정하는지가 개발적으로 가장 흥미로운 부분입니다.",
+        "development_ko": "AR 프레임워크 활용 능력이 핵심이며, 카메라 영상과 실제 공간 좌표를 매칭하는 기술이 필요합니다. 다양한 측정 단위 변환 로직과 데이터 내보내기 기능 구현이 요구됩니다.",
+        "idea_ko": "AR 기반 공간 측정 및 데이터 관리 도구.",
+        "highlights_ko": [
+          "AR 기술을 활용한 실시간 3D 공간 측정.",
+          "다양한 파일 형식으로의 데이터 저장 및 공유."
+        ],
+        "systems_ko": [
+          "AR 공간 인식 시스템",
+          "거리 및 면적 계산 알고리즘",
+          "단위 변환 엔진",
+          "파일 생성 및 공유 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AR 기술은 기기 성능과 환경에 따라 오차가 발생하기 쉬우며, 이를 보정하는 기술적 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "AR 카메라 프리뷰",
+            "두 지점 간 거리 측정 기능",
+            "단위 변환 기능"
+          ],
+          "defer": [
+            "3D 공간 스캔 및 면적 계산",
+            "파일 내보내기(USDZ, STL)"
+          ],
+          "risks": [
+            "AR 측정의 낮은 정확도",
+            "다양한 환경에서의 인식 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가구 배치 시뮬레이터",
+            "concept": "측정한 공간에 가구 모델을 배치해 보는 앱입니다. 실제 크기를 기반으로 가구가 공간에 맞는지 미리 확인합니다.",
+            "first_step": "AR 공간 인식 및 3D 모델 배치 구현."
+          },
+          {
+            "title": "AR 줄자 기록장",
+            "concept": "측정한 값을 사진 위에 기록하여 저장하는 앱입니다. 나중에 다시 확인할 수 있도록 측정 지점을 사진에 마킹합니다.",
+            "first_step": "사진 촬영 및 좌표 마킹 기능 구현."
+          }
+        ],
+        "recommendation_ko": "AR 기술을 실무에 적용해보고 싶은 개발자에게 추천합니다. 다만, 측정 정확도 확보를 위한 많은 테스트가 필요합니다.",
+        "source_limitations_ko": "소개문에는 AR 측정의 오차 범위나 보정 알고리즘에 대한 정보가 없습니다. 외부 서비스 연동이나 결제 기능에 대한 상세한 보안 정책도 확인되지 않습니다.",
+        "name": "AR Ruler Measuring Tape：Metrix",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/ar-ruler-measuring-tape-metrix/id6739498078?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 201,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 13,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-07"
     }
   }
 }

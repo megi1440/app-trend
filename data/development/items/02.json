@@ -30090,6 +30090,529 @@
         "thoughtsTokenCount": 2852,
         "serviceTier": "standard"
       }
+    },
+    "itch:36184e67d38f96ef6bd1": {
+      "app_key": "itch:36184e67d38f96ef6bd1",
+      "name": "Doggo's World [Free] [Adventure] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://cyborgcicada.itch.io/doggos-world",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:36184e67d38f96ef6bd1",
+        "product_kind": "game",
+        "original_experience_ko": "이 원본 게임은 게임 디자인 수업 과제로 제작된 소규모 인디 어드벤처 게임으로, 강아지 캐릭터를 조작하여 가상의 세계를 탐험하는 기본적인 플레이 경험을 제공합니다. 스토어 설명이 매우 간결하여 구체적인 퍼즐이나 전투 메커니즘은 확인되지 않으나, 캐릭터 이동을 통한 공간 탐색과 환경과의 상호작용이 핵심일 것으로 해석됩니다.",
+        "source_facts_and_limitations_ko": [
+          "사실(Fact): 스토어 설명에 따르면 게임 디자인 2 수업을 위해 제작된 소규모 게임이며 PC(Windows) 환경을 대상으로 배포되었습니다.",
+          "한계(Limitation): 스토어 설명과 메타데이터만으로는 세부적인 장르 규칙, 퍼즐의 유무, 레벨 구조, 스토리 분기 등을 확인할 수 없습니다.",
+          "해석(Interpretation): 강아지 주인공의 이동과 카메라 팔로우, 트리거 기반 상호작용 등 어드벤처 게임의 가장 기초적인 구조를 갖춘 것으로 추정됩니다."
+        ],
+        "valuable_elements_ko": [
+          "강아지라는 친숙하고 감성적인 동물 아바타를 통해 플레이어가 부담 없이 세계에 몰입할 수 있게 하는 접근성.",
+          "복잡한 전투나 경쟁 요소 없이 공간을 돌아보는 탐험 중심의 미니멀한 레벨 디자인 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "우리 집의 모험왕 댕댕이",
+            "core_idea_ko": "반려견의 시점에서 인간이 외출한 집 안과 동네 골목을 탐험하며 숨겨진 비밀을 밝히고 주인의 잃어버린 물건을 찾아주는 모바일 어드벤처 게임입니다.",
+            "what_to_keep_ko": "강아지 아바타를 조종해 미지의 공간을 돌아보고 사물과 상호작용하는 원작의 탐험 경험을 계승합니다.",
+            "what_to_change_ko": "판타지적 세계관 대신 친숙한 일상 공간(집, 골목길)을 배경으로 삼고, 강아지의 신체적 특성(후각, 점프, 냄새 맡기)을 활용한 퍼즐 요소를 추가합니다.",
+            "mobile_use_or_play_ko": "가상 패드로 강아지를 움직여 거실 소파 밑을 조사하고, '후각 모드'로 전환해 냄새 발자국을 따라 주인의 열쇠를 찾아내는 방식으로 플레이가 진행됩니다.",
+            "key_features_ko": [
+              "후각 및 청각을 시각화한 탐색 UI",
+              "일상 사물과 강아지의 물리적 상호작용",
+              "단계별 구역 개방형 스테이지 구조"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 집 내부 단일 스테이지와 기본 이동/냄새 맡기 상호작용만 구현한 MVP로 시작하며, 타일 기반 가상 패드와 2D 탑뷰 또는 간단한 3D 쿼터뷰를 채택해 그래픽 공수를 줄입니다.",
+            "strengths_limits_ko": "친숙한 소재로 공감대를 형성하기 좋으나, 반복적인 공간 탐색이 지루해질 수 있어 퍼즐 디자인의 다양성 확보가 과제입니다."
+          },
+          {
+            "title_ko": "댕댕이의 두 번째 산책",
+            "core_idea_ko": "다양한 사연을 가진 유기견을 조작하여 보호소 주변과 공원을 탐험하며 새로운 가족을 찾아주는 스토리텔링형 어드벤처 게임입니다.",
+            "what_to_keep_ko": "강아지 캐릭터가 주인공이 되어 세계와 상호작용하며 이야기를 전개하는 방식을 유지합니다.",
+            "what_to_change_ko": "순수한 공간 탐험을 넘어, NPC(사람 및 다른 동물)와의 교감, 입양 조건 만족을 위한 미션 수행 등 소셜/시뮬레이션 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "공원을 자유롭게 산책하며 떨어진 간식을 줍고, 산책길에 만난 사람들의 호감도를 높인 뒤 보호소로 돌아와 입양 성사 여부를 확인합니다.",
+            "key_features_ko": [
+              "유기견 캐릭터별 고유 특성 및 시나리오",
+              "산책을 통한 NPC 호감도 및 신뢰도 시스템",
+              "보호소 환경 업그레이드 및 커스터마이징"
+            ],
+            "solo_mvp_and_effort_ko": "단 한 마리의 강아지와 하나의 공원 맵, 간단한 호감도 트리거만 구현하여 프로토타입을 완성하고, 스토리 텍스트와 이벤트 연출은 스크립트 기반으로 처리합니다.",
+            "strengths_limits_ko": "감동적인 스토리텔링과 사회적 메시지를 전달할 수 있으나, 매력적인 시나리오와 대사 작성에 많은 리소스가 소모됩니다."
+          },
+          {
+            "title_ko": "스트리트 도그: 야간 도심 탈출",
+            "core_idea_ko": "우연히 집 밖으로 나온 강아지가 밤의 도심 속 위험을 피해 무사히 집으로 돌아가는 아케이드형 로그라이트 어드벤처 게임입니다.",
+            "what_to_keep_ko": "낯선 환경 속에서 길을 찾아 나아가는 강아지의 탐험 본능과 이동 중심의 플레이 규칙을 계승합니다.",
+            "what_to_change_ko": "정적인 탐험에서 벗어나 장애물 피하기, 적(동물 관리국 등) 따돌리기, 무작위로 생성되는 골목길 지형 등 생존과 속도감 있는 아케이드 요소를 강화합니다.",
+            "mobile_use_or_play_ko": "화면 좌우 터치 또는 스와이프로 골목길을 질주하며 다가오는 장애물을 피하고, 골목 끝의 안전지대에 도달하면 다음 스테이지로 넘어갑니다.",
+            "key_features_ko": [
+              "랜덤 생성되는 도심 골목길 맵",
+              "스태미나 및 은신 상태 관리 시스템",
+              "능력치를 강화하는 간식 아이템 수집"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑뷰 또는 사이드뷰 런너/어드벤처 형태로 개발하여 물리 엔진 연산을 최소화하고, 단일 타일셋을 재사용하여 1인이 빠르게 MVP를 구축할 수 있습니다.",
+            "strengths_limits_ko": "모바일 환경에 적합한 짧고 강렬한 플레이 사이클을 제공하지만, 어드벤처 고유의 느긋한 탐험 재미보다는 긴장감 위주로 변질될 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 일상 공간을 배경으로 퍼즐과 탐색에 집중하여 원작의 아기자기한 감성을 가장 잘 살렸으며, 두 번째 아이디어는 스토리와 감동을 결합해 깊이 있는 몰입을 유도합니다. 세 번째 아이디어는 로그라이트와 생존 요소를 더해 모바일 친화적인 속도감을 강조했습니다. 제작 부담 측면에서는 세 번째가 가장 가볍고, 첫 번째와 두 번째는 콘텐츠 볼륨 확보가 주요 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작이 가진 '강아지 주인공을 통한 부담 없는 탐험'이라는 핵심 경험을 가장 충실히 발전시켰으면서도, 모바일 환경에 맞는 일상적 소재와 후각 퍼즐 등의 차별적 요소를 더했기 때문입니다. 1인 개발자가 과도한 리소스 소모 없이 스테이지별 구성을 확장해 나가기 가장 현실적인 구조를 갖추고 있습니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 가상 패드 조작이 강아지 이동의 답답함을 유발하지 않고 직관적으로 느껴지도록 하려면 어떤 입력 방식을 채택해야 할까?",
+          "집 안과 골목길이라는 한정된 공간 안에서 플레이어가 지루함을 느끼지 않도록 제공할 수 있는 최소한의 상호작용 종류는 무엇인가?",
+          "2D 탑뷰와 3D 로우폴리곤 중 1인 개발 효율과 시각적 매력을 동시에 잡을 수 있는 최적의 아트 스타일은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-07T07:42:29+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 1152,
+        "candidatesTokenCount": 2026,
+        "totalTokenCount": 6085,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1152
+          }
+        ],
+        "thoughtsTokenCount": 2907,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:36184e67d38f96ef6bd1",
+        "product_kind": "game",
+        "selected_concept_title_ko": "우리 집의 모험왕 댕댕이",
+        "project_goal_and_audience_ko": "반려견의 시점에서 인간이 외출한 집 안과 동네 골목을 탐험하며 힐링과 소소한 수수께끼 해결의 재미를 느끼고 싶은 모바일 게임 유저를 타겟으로 합니다. 복잡한 전투나 경쟁 없이 편안하게 조작하며 아기자기한 상호작용을 즐기는 것이 주된 목적입니다.",
+        "source_relation_and_difference_ko": "원본의 강아지 아바타를 조종해 미지의 공간을 돌아보는 탐험 경험을 그대로 계승하면서, 판타지 배경 대신 친숙한 일상 공간인 집 안과 동네 골목으로 무대를 바꾸었습니다. 또한 강아지의 감각인 후각 모드를 활용한 퍼즐 요소를 더해 모바일 플레이의 몰입감을 높인 점이 차별점입니다.",
+        "core_user_experience_ko": "유저는 화면 하단의 가상 조이스틱으로 강아지를 움직여 소파 밑이나 신발장 주변을 탐색합니다. 화면 상단의 후각 모드 버튼을 누르면 화면 색감이 전환되면서 숨겨진 냄새 발자국이 시각적으로 나타나고, 유저는 이를 따라가 주인의 잃어버린 열쇠나 장난감을 찾아 상호작용 버튼을 눌러 획득합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "가상 패드 기반 이동 및 카메라 시스템",
+            "user_action_and_behavior_ko": "유저가 터치 스크린의 가상 조이스틱을 드래그하면 강아지가 해당 방향으로 이동하며, 카메라가 캐릭터를 부드럽게 추적합니다.",
+            "practical_implementation_ko": "Unity의 Input System 또는 Godot의 기본 Touch/Joystick 노드를 활용하여 2D 탑뷰 또는 캐주얼 3D 쿼터뷰 환경에서 캐릭터컨트롤러 컴포넌트로 구현합니다."
+          },
+          {
+            "feature_ko": "후각 모드 전환 및 냄새 흔적 추적",
+            "user_action_and_behavior_ko": "특정 버튼을 누르면 화면 필터와 UI가 변경되어 보이지 않던 냄새 입자와 발자국 루트가 시각적으로 표시됩니다.",
+            "practical_implementation_ko": "포스트 프로세싱 효과를 토글 형태로 적용하고, 씬 내에 미리 배치된 파티클 이펙트나 선 컴포넌트의 활성화 상태를 조작합니다."
+          },
+          {
+            "feature_ko": "사물 상호작용 및 아이템 수집",
+            "user_action_and_behavior_ko": "강아지가 특정 가구 근처로 접근하면 상호작용 아이콘이 활성화되고, 터치 시 숨겨진 물건을 발견하는 애니메이션과 획득 처리가 이루어집니다.",
+            "practical_implementation_ko": "Trigger Collider를 이용해 강아지와 사물의 근접 여부를 감지하고, 상호작용 데이터 테이블과 연동하여 수집 여부를 상태값으로 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스테이지 선택 화면",
+            "contents_and_actions_ko": "거실, 부엌, 동네 골목 등 해금된 스테이지 목록을 카드 형태로 표시하고, 터치 시 해당 스테이지로 진입합니다."
+          },
+          {
+            "screen_ko": "인게임 탐험 화면",
+            "contents_and_actions_ko": "가상 조이스틱, 후각 모드 토글 버튼, 목표 표시 UI가 배치되며, 오브젝트 터치를 통한 상호작용이 이루어집니다."
+          },
+          {
+            "screen_ko": "스테이지 클리어 화면",
+            "contents_and_actions_ko": "목표 물건을 찾았을 때 팝업으로 등장하며, 획득한 보상과 함께 다음 스테이지로 이동하거나 메인으로 돌아가는 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "경량 모바일 게임 개발에 최적화된 Unity 엔진을 선택합니다. 2D 탑뷰 방식이나 캐주얼한 저폴리곤 3D 그래픽을 채택하여 그래픽 리소스 제작 부담을 줄이고 모바일 최적화를 확보합니다. 코어 로직은 컴포넌트 기반으로 설계하며, 스테이지 데이터와 상호작용 규칙은 JSON 파일로 외재화하여 관리합니다.",
+        "data_and_storage_ko": [
+          "PlayerProgress: 유저의 해금된 스테이지 번호, 총 획득한 수집품 목록을 관리하며 로컬 SharedPreferences 또는 JSON 파일로 영구 저장합니다.",
+          "StageData: 각 스테이지별 스폰 위치, 배치된 상호작용 오브젝트의 ID, 목표 물건의 위치 좌표 정보를 담은 JSON 데이터 구조를 정의합니다.",
+          "인게임 상태값: 체력이나 시간 제한 대신 퍼즐 진행도와 수집 여부 플래그를 메모리 상에서 관리합니다."
+        ],
+        "mvp_scope_ko": "1인 개발의 현실성을 고려해 거실 단일 스테이지와 기본 이동, 후각 모드 토글, 열쇠 찾기 목표 1개만 포함한 버전을 MVP로 설정합니다. 그래픽은 에셋 스토어의 무료 저폴리곤 강아지 및 가구 모델을 활용해 리소스 제작 시간을 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로토타입 및 이동 모듈 구현",
+            "deliverable_and_check_ko": "가상 조이스틱을 이용한 강아지의 이동과 카메라 팔로우가 정상 작동하는지 프로토타입에서 확인합니다."
+          },
+          {
+            "stage_ko": "상호작용 및 후각 모드 구현",
+            "deliverable_and_check_ko": "트리거 영역 진입 시 상호작용 버튼 활성화 및 후각 모드 전환 시 파티클/필터가 올바르게 켜지는지 확인합니다."
+          },
+          {
+            "stage_ko": "스테이지 UI 및 MVP 완성",
+            "deliverable_and_check_ko": "거실 스테이지 내에서 열쇠를 찾아 클리어 팝업이 뜨는 전체 흐름을 테스트합니다."
+          }
+        ],
+        "possible_extensions_ko": "추후 부엌, 마당, 동네 골목 등 새로운 스테이지 확장, 강아지 코스튬 커스터마이제이션, 지나치는 길고양이와의 미니 대화 이벤트 등을 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서의 조작감이 다소 답답할 수 있으므로 가상 패드의 감도와 반응 영역 조정 방안을 지속적으로 검토해야 합니다.",
+          "단순 공간 탐색만으로는 반복 플레이 동기가 약할 수 있어, 향후 시간 제한이나 숨겨진 보물 찾기 같은 추가 규칙 도입 여부를 결정 과제로 남겨 둡니다.",
+          "원작이 학습용 프로토타입으로 구체적 퍼즐 스펙이 없었으므로, 본 기획의 난이도와 퍼즐 분량은 자체 테스트를 통해 조정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 우리 집의 모험왕 댕댕이의 콘셉트를 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 최적화가 완료되지 않은 기획 단계의 산출물입니다."
+      },
+      "plan_at": "2026-12-07T07:42:48+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 1802,
+        "candidatesTokenCount": 1811,
+        "totalTokenCount": 8287,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1802
+          }
+        ],
+        "thoughtsTokenCount": 4674,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6782400986": {
+      "app_key": "apple:6782400986",
+      "name": "Play Any",
+      "developer": "CROSSAPP LP",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/us/app/play-any/id6782400986?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6782400986",
+        "product_kind": "game",
+        "original_experience_ko": "Play Any는 클라우드 스트리밍 기술을 통해 다양한 기기 간에 게임 라이브러리를 공유하고 고사양 게임을 모바일 환경에서 즐길 수 있도록 지원하는 플랫폼 서비스입니다. 원본 스토어 정보에서는 플랫폼 연결, 모바일 최적화 스트리밍, 컨트롤러 지원, 세션 시간 인앱 구매 기능이 확인되며, 물리적 하드웨어 제약을 극복하는 원격 플레이 경험이 핵심입니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 플랫폼 연결, 모바일 최적화 클라우드 스트리밍, 기기 간 연속 플레이, 컨트롤러 지원, 인앱 결제를 통한 세션 시간 구매 방식이 명시됨.",
+          "확인되지 않은 한계: 실제 스트리밍 인프라의 아키텍처, 네트워크 지연 저감 기술의 구체적 구현 방식, 게임 라이선스 연동 API의 상세 규격은 스토어 설명에서 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "기기 경계를 넘어 어디서나 게임 세션에 접근할 수 있는 클라우드 접근성.",
+          "모바일 환경에 맞춘 컨트롤러 지원 및 UI 최적화 방식.",
+          "세션 시간 단위 과금 및 세션 관리 구조의 비즈니스 모델 참고 가능."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "타임라인 세이브 스테이션",
+            "core_idea_ko": "이용자가 클라우드에 백업된 과거의 세이브 데이터를 현재와 동기화하여 퍼즐을 푸는 시간 조작형 모바일 퍼즐 게임.",
+            "what_to_keep_ko": "여러 기기 간 데이터 동기화 및 클라우드 세션 개념을 게임 내 핵심 메커니즘으로 계승.",
+            "what_to_change_ko": "실제 고부하 게임 스트리밍 대신, 데이터를 실시간으로 전환하고 복원하는 '세이브 상태 관리' 자체를 퍼즐의 규칙으로 변환.",
+            "mobile_use_or_play_ko": "모바일 화면에서 특정 스테이지의 과거 시점 세이브 포인트를 불러와 현재 캐릭터의 행동 경로를 수정하고 동기화 완료 버튼을 눌러 스테이지를 클리어.",
+            "key_features_ko": [
+              "클라우드 세이브 상태 시각화 및 동기화 UI",
+              "과거와 현재를 오가는 타임라인 분기점 시스템",
+              "모바일 터치 및 가상 컨트롤러 최적화 조작"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 저장소와 간단한 JSON 기반 세이브 상태 관리 로직을 활용하여 1인이 2D 퍼즐 형태로 구현 가능하며, 서버 비용 부담을 최소화함.",
+            "strengths_limits_ko": "장점은 대형 스트리밍 서버 없이도 클라우드 동기화의 재미를 느낄 수 있다는 점, 약점은 실제 게임 플레이와의 연동성 체감이 다소 추상적일 수 있음."
+          },
+          {
+            "title_ko": "리모트 싱크 택틱스",
+            "core_idea_ko": "모바일 기기에서 가상의 원격 서버를 접속해 방치형/턴제 원정대를 실시간으로 모니터링하고 지휘하는 원격 제어 시뮬레이션 게임.",
+            "what_to_keep_ko": "원격 접속, 외부 플랫폼 연동 느낌의 UI, 모바일 최적화된 세션 관리 방식 계승.",
+            "what_to_change_ko": "대규모 스트리밍 부하를 없애고, 텍스트와 가벼운 비동기 데이터 통신을 활용하여 네트워크 부담을 대폭 줄임.",
+            "mobile_use_or_play_ko": "모바일 앱을 켜서 원격 서버에 접속 중인 캐릭터들의 전투 상황을 확인하고, 인앱 재화로 세션 시간을 충전하여 탐험을 연장함.",
+            "key_features_ko": [
+              "가상 원격 플랫폼 연결 대시보드",
+              "세션 시간 충전 및 효율 관리 시스템",
+              "비동기 원정대 자동 전투 및 피드백 알림"
+            ],
+            "solo_mvp_and_effort_ko": "단순 백엔드 API와 클라이언트 구조로 1인 개발이 용이하며, 실시간 영상 스트리밍 대신 상태 기반 동기화로 서버 비용 절감.",
+            "strengths_limits_ko": "장점은 배터리 소모와 네트워크 부하가 적어 모바일에 최적화됨, 약점은 시각적 액션성이 낮아 몰입감이 떨어질 수 있음."
+          },
+          {
+            "title_ko": "네트워크 스트림 패스",
+            "core_idea_ko": "네트워크 지연과 프레임 드랍을 회피 기믹으로 삼아 가상의 스트리밍 환경 속을 탈출하는 하이퍼캐주얼 액션 게임.",
+            "what_to_keep_ko": "저지연 스트리밍과 컨트롤러 조작의 긴장감을 모바일 액션 게임으로 재해석.",
+            "what_to_change_ko": "고사양 게임 스트리밍 대신 네트워크 오류 현상(렉, 화면 깨짐)을 레벨 디자인의 핵심 장애물과 아이템으로 전환.",
+            "mobile_use_or_play_ko": "화면에 갑자기 발생하는 네트워크 지연 연출(랙 발생 구간)을 예측하여 가상 패드로 점프 타이밍을 맞춰 장애물을 통과.",
+            "key_features_ko": [
+              "네트워크 지연 시뮬레이션 연출",
+              "모바일 가상 컨트롤러 및 제스처 조작",
+              "스테이지별 스트리밍 품질 최적화 단계"
+            ],
+            "solo_mvp_and_effort_ko": "유니티 엔진의 기본 2D 컴포넌트와 쉐이더 효과(글리치 등)만으로 구현 가능하여 1인 개발 난이도가 낮음.",
+            "strengths_limits_ko": "장점은 독창적인 컨셉과 가벼운 구현, 약점은 반복 플레이 시 기믹이 피로감을 줄 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 클라우드 및 원격 접속이라는 원본의 핵심 키워드를 각각 퍼즐(시간 동기화), 방치형 시뮬레이션(원격 서버 관리), 액션(네트워크 지연 기믹)으로 다르게 확장했습니다. 퍼즐 아이디어는 두뇌 플레이와 동기화 메커니즘에 집중하고, 시뮬레이션 아이디어는 서버 관리와 세션 충전 비즈니스 모델을 직접 반영하며, 액션 아이디어는 스트리밍의 기술적 특징을 게임 플레이로 전환합니다. 제작 부담 측면에서는 액션과 퍼즐이 1인 개발에 유리하며, 시뮬레이션은 서버 관리가 필요하지만 비교적 가벼운 구현이 가능합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "'리모트 싱크 택틱스'는 원본이 가진 원격 플랫폼 연결과 세션 시간 구매 개념을 게임의 핵심 플레이 루프와 비즈니스 모델에 가장 자연스럽게 치환했습니다. 실시간 고화질 스트리밍 서버를 구축할 필요 없이 상태 기반 비동기 데이터 통신만으로 구현할 수 있어 1인 모바일 개발 현실성이 높고, 세션 관리와 원격 제어라는 원본의 정체성을 재미있는 게임 규칙으로 잘 승화시켰습니다.",
+        "next_questions_ko": [
+          "세션 시간 충전 및 사용 모델이 모바일 게이머에게 충분한 동기 부여를 제공하는가?",
+          "비동기 원정대 관리 UI가 모바일 화면에서 직관적으로 다가오는지 프로토타입 테스트 필요."
+        ]
+      },
+      "brief_at": "2026-12-07T07:56:02+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 1455,
+        "candidatesTokenCount": 1861,
+        "totalTokenCount": 6379,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1455
+          }
+        ],
+        "thoughtsTokenCount": 3063,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6782400986",
+        "product_kind": "game",
+        "selected_concept_title_ko": "리모트 싱크 택틱스",
+        "project_goal_and_audience_ko": "모바일 환경에서 가상의 원격 서버에 접속해 원정대의 탐험과 전투 상태를 실시간으로 모니터링하고 지휘하는 방치형/시뮬레이션 게임입니다. 복잡한 조작 없이 짧은 시간 동안 접속해 상태를 확인하고 세션을 관리하는 재미를 선호하는 바쁜 현대인 및 모바일 게이머를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본 클라우드 게임 플랫폼의 '원격 기기 접속' 및 '세션 시간 기반 과금/이용'이라는 핵심 경험을 계승하되, 무거운 실시간 비디오 스트리밍 인프라 대신 가벼운 비동기 상태 동기화 및 텍스트 기반 택틱스 시뮬레이션으로 전환하여 1인 개발이 가능하고 네트워크 부하가 없는 구조로 대폭 개선했습니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하여 가상의 클라우드 원격 서버 목록에 접속합니다. 서버에 접속하면 원정대 캐릭터들이 자동으로 탐험과 전투를 진행하는 로그와 상태가 실시간으로 갱신됩니다. 사용자는 원정대의 작전 지시를 변경하거나, 세션 시간이 소진되기 전에 인앱 재화로 세션 시간을 충전하여 탐험을 연장하는 조작을 수행합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "가상 원격 플랫폼 연결 대시보드",
+            "user_action_and_behavior_ko": "사용자가 보유한 원격 서버 슬롯과 연결 상태를 확인하고 접속 버튼을 눌러 원정 세션을 시작합니다. 연결 완료 시 실시간 서버 상태 및 원정대 요약 정보가 표시되어 원격 제어의 몰입감을 줍니다.",
+            "practical_implementation_ko": "클라이언트에서 REST API 및 WebSocket을 통해 서버의 최신 상태를 주기적으로 동기화하고, UI 컴포넌트로 대시보드 레이아웃을 구성합니다."
+          },
+          {
+            "feature_ko": "세션 시간 충전 및 효율 관리 시스템",
+            "user_action_and_behavior_ko": "원격 접속 유지에 필요한 세션 게이지가 시간에 따라 감소하며, 0이 되면 원정이 대기 상태가 됩니다. 사용자는 인앱 재화나 보상을 통해 세션 시간을 충전하고 탐험 효율 버프를 관리합니다.",
+            "practical_implementation_ko": "클라이언트 로컬 타이머와 서버 타임스탬프를 비교하여 세션 잔여 시간을 계산하고, 인앱 결제 라이브러리 연동으로 충전 트랜잭션을 처리합니다."
+          },
+          {
+            "feature_ko": "비동기 원정대 자동 전투 및 피드백 알림",
+            "user_action_and_behavior_ko": "앱을 끄거나 다른 화면을 봐도 원정대는 백그라운드에서 전투와 파밍을 진행하며, 중요 이벤트 발생 시 푸시 알림을 통해 사용자에게 결과를 전달합니다.",
+            "practical_implementation_ko": "서버 측 이벤트 루프를 통해 오프라인 상태의 전투 결과를 계산하고, Firebase Cloud Messaging을 활용해 푸시 알림을 발송합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "원격 서버 대시보드 화면",
+            "contents_and_actions_ko": "연결 가능한 가상 서버 목록, 현재 접속 중인 서버 상태, 세션 잔여 시간 타이머 표시. 서버 선택 시 접속 및 상세 관리 화면으로 이동."
+          },
+          {
+            "screen_ko": "원정대 원격 제어 및 전투 뷰 화면",
+            "contents_and_actions_ko": "원정대 캐릭터들의 실시간 전투 텍스트 로그, 체력 및 자원 현황, 작전 전술 변경 버튼, 세션 시간 충전 버튼 제공."
+          },
+          {
+            "screen_ko": "세션 관리 및 상점 화면",
+            "contents_and_actions_ko": "세션 시간 패키지 구매, 재화 확인, 보상 수령 내역 확인."
+          }
+        ],
+        "implementation_approach_ko": "프론트엔드는 크로스플랫폼 개발이 용이한 Flutter 또는 React Native를 채택하여 UI 일관성을 확보하고, 백엔드는 Node.js와 가벼운 데이터베이스를 사용하여 실시간 상태 동기화 및 비동기 전투 연산을 처리합니다. 무거운 그래픽 엔진 대신 효율적인 텍스트 및 UI 애니메이션 중심의 아키텍처를 구성하여 1인 개발 리스크를 최소화합니다.",
+        "data_and_storage_ko": [
+          "사용자 계정 정보 (user_id, token, last_login_time)",
+          "원격 서버 세션 데이터 (session_id, remaining_seconds, is_active, expiration_timestamp)",
+          "원정대 상태 데이터 (party_id, members, current_hp, stage_level, inventory)",
+          "로그 및 보상 데이터 (log_id, message, timestamp)"
+        ],
+        "mvp_scope_ko": "실시간 비디오 스트리밍 기능을 완전히 배제하고, 단일 서버 접속 대시보드, 텍스트 기반 자동 전투 로그, 그리고 기본 세션 시간 충전 기능만 구현한 프로토타입을 MVP로 설정합니다. 이를 통해 핵심 플레이 루프인 '원격 접속 - 방치 관찰 - 시간 충전'의 재미를 빠르게 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 아키텍처 설계 및 기본 UI 프로토타입",
+            "deliverable_and_check_ko": "대시보드 화면 및 원정대 제어 화면의 와이어프레임 구현, 로컬 상태 관리 테스트."
+          },
+          {
+            "stage_ko": "2단계: 백엔드 API 및 비동기 세션 로직 구축",
+            "deliverable_and_check_ko": "서버 시간 연동 세션 감소 타이머와 기본 비동기 전투 계산 로직 구현 및 통신 확인."
+          },
+          {
+            "stage_ko": "3단계: 인앱 충전 및 푸시 알림 연동",
+            "deliverable_and_check_ko": "세션 시간 충전 모듈 테스트 및 푸시 알림 연동 테스트."
+          }
+        ],
+        "possible_extensions_ko": "다중 서버 클러스터링 관리, 원정대 장비 커스터마이징 및 스킬 트리 시스템, 길드 단위 협동 원격 레이드 콘텐츠.",
+        "risks_and_open_decisions_ko": [
+          "서버와 클라이언트 간 시간 동기화 오차로 인한 세션 계산 불일치 위험",
+          "방치형 게임 특유의 낮은 조작감으로 인한 장기 체류 유도 방안 검토 필요",
+          "1인 서버 운영 시 트래픽 부하 및 데이터베이스 정합성 유지 방안 결정 과제"
+        ],
+        "draft_status_ko": "본 문서는 '리모트 싱크 택틱스' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-07T07:56:18+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 2056,
+        "candidatesTokenCount": 1730,
+        "totalTokenCount": 6721,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2056
+          }
+        ],
+        "thoughtsTokenCount": 2935,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.symantec.securewifi": {
+      "app_key": "google:com.symantec.securewifi",
+      "name": "ノートン VPN – 高速で安全 Wi-Fi プロキシ",
+      "developer": "NortonMobile",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.symantec.securewifi&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.symantec.securewifi",
+        "product_kind": "app",
+        "original_experience_ko": "공공 Wi-Fi 환경에서 사용자의 데이터 보안과 프라이버시를 보호하는 고성능 VPN 및 사이버 보안 서비스 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 상에서 고성능 VPN, 킬 스위치, 스플릿 터널링, 트래커 차단, 악성코드 방지 등의 기능을 제공한다고 명시되어 있음.",
+          "실제 글로벌 서버 인프라의 성능이나 로그 기록 없음 정책의 기술적 보장 방식은 스토어 설명만으로 검증할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "공공 Wi-Fi 감지 시 자동 보안 활성화 기능은 사용자가 보안 설정을 잊었을 때 유용함.",
+          "트래커 차단 및 광고 감소 기능은 실질적인 사용자 체감 편의를 높여줌."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로컬 와이파이 세이프티 가드",
+            "core_idea_ko": "고비용의 글로벌 원격 서버 없이 안드로이드 로컬 VpnService API를 활용해 공공 Wi-Fi의 위험성을 진단하고 앱별 트래커를 로컬에서 차단하는 경량형 프라이버시 도구입니다.",
+            "what_to_keep_ko": "공공 네트워크 자동 감지, 트래커 및 광고 차단, 직관적인 보안 상태 대시보드 기능을 계승합니다.",
+            "what_to_change_ko": "원격 VPN 서버 인프라 구축 대신 기기 내부에서 트래픽을 필터링하는 로컬 프록시 방식을 채택하여 개발 부담을 대폭 낮췄습니다.",
+            "mobile_use_or_play_ko": "사용자가 카페의 공개 Wi-Fi에 접속하면 앱이 백그라운드에서 네트워크 안전성을 분석하고, 광고 추적 요청을 로컬에서 차단한 뒤 알림창과 대시보드로 차단 횟수를 요약해 보여줍니다.",
+            "key_features_ko": [
+              "안드로이드 로컬 VpnService 기반 트래픽 필터링",
+              "공공 Wi-Fi 네트워크 위험도 자동 진단",
+              "실시간 트래커 차단 및 데이터 절약 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발자가 오픈소스 로컬 프록시 예제와 안드로이드 VpnService를 활용해 구현 가능하며, 서버 비용이 들지 않아 난이도가 중간 수준입니다.",
+            "strengths_limits_ko": "서버 유지비가 없고 구현이 현실적이지만, 전통적인 VPN의 해외 IP 우회 및 지역 제한 우회 기능은 제공하지 못합니다."
+          },
+          {
+            "title_ko": "앱 권한 및 데이터 흐름 오토파일럿",
+            "core_idea_ko": "백그라운드에서 앱들이 어떤 개인정보와 네트워크 통신을 시도하는지 감시하고, 위험한 권한 사용을 자동으로 제어해 주는 프라이버시 관리 유틸리티입니다.",
+            "what_to_keep_ko": "개인정보 보호 모니터링, 악성 행위 실시간 감지, 사용자 투명성 제공 경험을 계승합니다.",
+            "what_to_change_ko": "네트워크 패킷 암호화 중심에서 벗어나 앱의 권한 남용 및 백그라운드 데이터 전송 행위를 시각화하고 즉시 차단하는 방향으로 전환했습니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 실행하면 최근 백그라운드에서 위치나 연락처를 조회한 앱 목록과 외부 서버로 보낸 데이터 양이 리포트되며, 원터치로 해당 앱의 백그라운드 권한을 제한할 수 있습니다.",
+            "key_features_ko": [
+              "앱 권한 사용 이력 타임라인 추적",
+              "백그라운드 무단 데이터 전송 실시간 경고",
+              "원터치 임시 권한 격리 및 잠금"
+            ],
+            "solo_mvp_and_effort_ko": "UsageStatsManager와 접근성 서비스 API를 조합하여 구현할 수 있으며, 서버 구축 없이 클라이언트 앱 형태로 완결되어 1인 개발에 적합합니다.",
+            "strengths_limits_ko": "일상적인 프라이버시 관리에 매우 유용하나, 안드로이드 OS의 백그라운드 실행 제한 정책에 영향을 받을 수 있습니다."
+          },
+          {
+            "title_ko": "패밀리 네트워크 스마트 필터",
+            "core_idea_ko": "가족 구성원 특히 자녀의 모바일 기기에서 유해 사이트와 불필요한 트래픽을 차단하고 스크린타임을 관리하는 로컬 네트워크 제어 앱입니다.",
+            "what_to_keep_ko": "보호자 기능, 유해 콘텐츠 차단, 안전한 인터넷 환경 조성 경험을 계승합니다.",
+            "what_to_change_ko": "성인 대상 VPN 보안에서 가족 단위의 네트워크 이용 관리와 스크린타임 제어로 타겟과 규칙을 구체화했습니다.",
+            "mobile_use_or_play_ko": "학부모 기기에서 자녀 기기의 인터넷 사용 규칙을 설정하면, 자녀 기기에서 로컬 DNS 필터링이 작동하여 학습 시간 동안 유해 사이트와 게임 접속이 자동 차단됩니다.",
+            "key_features_ko": [
+              "로컬 DNS 기반 유해 콘텐츠 필터링",
+              "시간대별 인터넷 사용 제한 및 스크린타임",
+              "일일 네트워크 이용 리포트 생성"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 DNS 쿼리 가로채기 방식을 적용하여 서버 인프라 없이 구현 가능하며, 룰셋 관리가 핵심인 중급 난이도 프로젝트입니다.",
+            "strengths_limits_ko": "명확한 타겟층이 존재하지만 멀티 기기 간 실시간 동기화가 필요한 경우 클라우드 백엔드가 추가로 필요할 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 서버 비용 없이 로컬 VPN API로 트래커를 차단하는 기술적 실현성에 집중했고, 두 번째는 앱 권한 중심의 가시성을 높였으며, 세 번째는 가족 보호와 스크린타임 관리에 초점을 맞췄습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "로컬 와이파이 세이프티 가드는 상업용 글로벌 VPN 서버 인프라 구축의 높은 장벽을 우회하면서도 안드로이드 VpnService의 핵심 가치를 온전히 살려 1인 개발자가 현실적으로 구현하고 검증할 수 있는 최적의 대안입니다.",
+        "next_questions_ko": [
+          "안드로이드 로컬 VpnService를 사용할 때 배터리 소모량과 OS의 프로세스 킬 현상을 어떻게 최소화할 것인가?",
+          "트래커 도메인 블랙리스트 데이터베이스를 어떤 방식으로 최신 상태로 유지하고 경량화할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-07T08:02:19+09:00",
+      "brief_quota_day": "2026-12-07",
+      "brief_usage": {
+        "promptTokenCount": 2315,
+        "candidatesTokenCount": 1536,
+        "totalTokenCount": 7701,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2315
+          }
+        ],
+        "thoughtsTokenCount": 3850,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.symantec.securewifi",
+        "product_kind": "app",
+        "selected_concept_title_ko": "로컬 와이파이 세이프티 가드",
+        "project_goal_and_audience_ko": "공공 Wi-Fi를 자주 이용하면서 스마트폰 프라이버시 유출과 과도한 데이터 추적을 걱정하는 일반 스마트폰 사용자를 대상으로 한 로컬 프라이버시 보호 앱입니다. 고비용의 원격 VPN 서버 인프라 없이 기기 내부에서 트래픽을 안전하게 관리하는 효율적인 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원작(Norton VPN)의 공공 네트워크 자동 감지, 트래커 및 광고 차단, 직관적인 보안 대시보드 경험을 계승하되, 거대한 글로벌 서버 인프라 구축 대신 안드로이드 로컬 VpnService를 활용한 기기 내부 프록시 방식으로 전환하여 1인 개발이 가능하도록 현실화했습니다.",
+        "core_user_experience_ko": "사용자가 카페나 지하철 등의 공공 Wi-Fi에 접속하면 앱이 이를 감지해 자동으로 보안 가드를 활성화합니다. 백그라운드에서 실행되는 로컬 VPN 모듈이 앱들의 외부 추적 서버 요청을 감지하고 차단하며, 메인 화면 대시보드에서 오늘 차단된 트래커 수와 네트워크 안전 등급을 직관적인 그래프와 숫자로 실시간 확인합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "안드로이드 로컬 VpnService 기반 프록시 필터링",
+            "user_action_and_behavior_ko": "사용자가 메인 화면에서 보안 가드 시작을 켜거나 공공 Wi-Fi 진입 시 자동 활성화됩니다. 시스템이 모든 네트워크 패킷을 가로채어 로컬 루프백 프록시로 전달하고, 알려진 광고 및 트래커 도메인 요청인 경우 차단하여 프라이버시를 보호합니다.",
+            "practical_implementation_ko": "Android SDK의 VpnService API를 상속받아 가상 인터페이스를 구축하고, 내장 DNS 및 HTTP 패킷 파서를 활용해 도메인 블랙리스트를 대조합니다."
+          },
+          {
+            "feature_ko": "공공 Wi-Fi 네트워크 위험도 자동 진단",
+            "user_action_and_behavior_ko": "Wi-Fi 연결 상태 변화를 감지하여 현재 접속한 SSID의 암호화 여부를 분석합니다. 위험한 개방형 Wi-Fi인 경우 즉시 경고 알림을 띄우고 자동으로 로컬 프록시를 켜줍니다.",
+            "practical_implementation_ko": "ConnectivityManager와 WifiManager를 사용하여 현재 네트워크의 보안 프로토콜 정보를 읽고, 암호화되지 않은 네트워크일 경우 사용자에게 로컬 알림을 송출합니다."
+          },
+          {
+            "feature_ko": "실시간 트래커 차단 대시보드",
+            "user_action_and_behavior_ko": "사용자가 앱을 실행하면 오늘 차단된 트래커 총 횟수, 가장 많이 차단된 추적 도메인 순위, 현재 네트워크의 안전 상태를 한눈에 볼 수 있습니다.",
+            "practical_implementation_ko": "로컬 프록시 모듈이 차단할 때마다 카운터 값을 증가시키고, Jetpack Compose와 Room DB를 이용해 날짜별 및 시간별 차단 통계를 가볍게 집계하여 UI에 반영합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 화면",
+            "contents_and_actions_ko": "현재 네트워크 연결 상태 및 안전 등급 표시, 로컬 가드 온오프 토글 버튼, 오늘 차단된 트래커 수 요약 카드, 상세 통계 화면으로 이동하는 네비게이션."
+          },
+          {
+            "screen_ko": "차단 로그 및 상세 통계 화면",
+            "contents_and_actions_ko": "시간대별 트래커 차단 내역 리스트, 차단된 앱 및 도메인 명칭 표시."
+          },
+          {
+            "screen_ko": "설정 및 차단 관리 화면",
+            "contents_and_actions_ko": "공공 Wi-Fi 자동 감지 켜기 및 끄기, 앱별 예외 처리 설정."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin과 Jetpack Compose를 사용하여 모던하고 반응 빠른 Android UI를 구축합니다. 핵심 백그라운드 로직은 Android VpnService와 Foreground Service를 결합하여 시스템에 의해 프로세스가 쉽게 강제 종료되지 않도록 처리합니다. 원격 서버 인프라가 전혀 필요 없으므로 서버 비용과 인프라 관리 부담이 없습니다.",
+        "data_and_storage_ko": [
+          "BlockedLogEntity: 차단 일시, 도메인 이름, 대상 앱 패키지명 등을 저장하는 Room DB 테이블. 최근 7일간의 기록만 유지 후 자동 삭제.",
+          "AppPreferences: 사용자의 공공 Wi-Fi 자동 감지 설정, 로컬 가드 활성 상태 등을 저장하는 Jetpack DataStore 객체.",
+          "DomainBlacklist: 앱 내장 자산으로 포함된 기본 광고 및 트래커 차단 도메인 텍스트 파일."
+        ],
+        "mvp_scope_ko": "MVP 범위는 안드로이드 VpnService를 통한 로컬 DNS 및 트래커 차단 핵심 기능, 공공 Wi-Fi 연결 시 자동 감지 알림, 그리고 오늘 차단된 트래커 횟수를 보여주는 심플한 단일 메인 대시보드 화면으로 한정합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 구조 및 UI 프로토타입 작성",
+            "deliverable_and_check_ko": "Jetpack Compose로 대시보드 및 설정 화면 레이아웃 구성. 가상 데이터를 이용해 토글 작동 시 UI 반응 확인."
+          },
+          {
+            "stage_ko": "로컬 VpnService 및 패킷 필터링 모듈 구현",
+            "deliverable_and_check_ko": "VpnService 상속 클래스 구현, TCP/IP 및 DNS 패킷 파싱 기본 로직 작성, 테스트 도메인 대상 차단 여부 로그 확인."
+          },
+          {
+            "stage_ko": "Wi-Fi 상태 감지 및 대시보드 연동",
+            "deliverable_and_check_ko": "ConnectivityManager를 이용한 공공 와이파이 감지 브로드캐스트 리시버 구현 및 Room DB 기반 차단 횟수 실시간 카운팅 동기화 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 확장 기능으로는 사용자가 특정 도메인을 직접 차단 또는 해제할 수 있는 커스텀 룰셋 편집기, 특정 게임이나 스트리밍 앱을 필터링에서 제외하는 스플릿 터널링 세부 설정, 주간 및 월간 프라이버시 보호 리포트 생성 기능이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 VpnService는 백그라운드에서 시스템에 의해 종료될 수 있으므로 Foreground Service와의 안정적인 결합 방식 검토 필요.",
+          "로컬에서 모든 패킷을 처리할 때 배터리 소모량과 CPU 점유율이 과도하게 높아지지 않는지 성능 프로파일링 필요.",
+          "모든 광고 및 트래커 도메인을 내장 블랙리스트로 커버할 수 없으므로 오탐지 및 미탐지 대응 방안 결정 과제."
+        ],
+        "draft_status_ko": "본 문서는 1인 개발 관점에서 현실적인 구현 가능성을 검토하기 위해 작성된 개발 설계 초안이며, 실제 기기에서의 장시간 네트워크 안정성 테스트나 배터리 최적화 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-07T08:02:36+09:00",
+      "plan_quota_day": "2026-12-07",
+      "plan_usage": {
+        "promptTokenCount": 2903,
+        "candidatesTokenCount": 1835,
+        "totalTokenCount": 7769,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2903
+          }
+        ],
+        "thoughtsTokenCount": 3031,
+        "serviceTier": "standard"
+      }
     }
   }
 }
