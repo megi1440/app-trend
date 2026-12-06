@@ -15777,6 +15777,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:84f106a2cfa6ea1d967c": {
+      "app_key": "itch:84f106a2cfa6ea1d967c",
+      "name": "Tide of Clay — Cozinhe no Ritmo do Congo [Free] [Other] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://kayola027.itch.io/tide-of-clay-cozinhe-no-ritmo-do-congo",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T09:37:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Comande uma cozinha de moqueca capixaba, feita em pixel art.",
+      "analysis": {
+        "app_key": "itch:84f106a2cfa6ea1d967c",
+        "summary_ko": "픽셀 아트 스타일로 구현된 주방에서 모케카 카피샤바를 요리하는 리듬 게임입니다. 플레이어는 음악의 리듬에 맞춰 요리 과정을 수행하며 주방을 운영합니다. 콩고의 리듬을 활용한 독특한 분위기를 제공합니다.",
+        "features_ko": [
+          "음악의 박자에 맞춰 요리 재료를 손질하고 조리합니다.",
+          "픽셀 아트로 표현된 주방 환경에서 요리 과정을 시각화합니다.",
+          "리듬에 따른 정확한 입력으로 요리 완성도를 높입니다."
+        ],
+        "noteworthy_ko": "요리라는 일상적인 소재와 리듬 게임의 메커니즘을 결합한 점이 흥미롭습니다. 픽셀 아트 스타일을 통해 시각적인 일관성을 유지하며 리듬감 있는 조작을 강조합니다.",
+        "development_ko": "음악의 BPM에 맞춘 입력 판정 시스템이 가장 중요합니다. 요리 단계별로 리듬 시퀀스를 관리하는 데이터 구조와 픽셀 아트 애니메이션의 동기화가 필요합니다.",
+        "idea_ko": "요리 재료마다 다른 리듬 패턴을 부여하여 요리 과정 자체가 하나의 음악을 완성하는 구조를 제안합니다.",
+        "highlights_ko": [
+          "픽셀 아트를 활용한 감각적인 주방 비주얼.",
+          "요리와 리듬 게임 메커니즘의 조화로운 결합."
+        ],
+        "systems_ko": [
+          "리듬 입력 판정 시스템",
+          "음악 및 시퀀스 관리",
+          "요리 단계별 상태 머신",
+          "픽셀 아트 애니메이션 시스템",
+          "점수 및 결과 UI"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "리듬 게임의 핵심인 입력 판정 로직과 음악 동기화는 정밀한 구현이 필요합니다. 1인 개발 시 음악과 게임 로직의 결합이 가장 큰 도전 과제입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 리듬 입력 판정",
+            "요리 단계별 애니메이션",
+            "음악 재생 시스템"
+          ],
+          "defer": [
+            "다양한 요리 레시피",
+            "복잡한 콤보 시스템"
+          ],
+          "risks": [
+            "입력 지연(Latency) 문제",
+            "음악과 애니메이션의 싱크 불일치"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "재료별 악기화",
+            "concept": "재료를 썰거나 볶을 때마다 드럼, 베이스 등 다른 악기 소리가 나게 하여 요리할수록 음악이 풍성해지게 합니다.",
+            "first_step": "입력 시점에 맞춰 효과음이 아닌 악기 샘플을 재생하도록 구현합니다."
+          },
+          {
+            "title": "주방 업그레이드",
+            "concept": "요리 성공 시 얻은 점수로 주방 도구를 업그레이드하여 리듬 판정 범위를 넓히는 요소를 추가합니다.",
+            "first_step": "판정 범위를 변수로 설정하고 아이템 획득 시 값을 변경하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "리듬 게임과 시뮬레이션의 결합에 관심 있는 개발자에게 추천합니다. 음악과 게임 플레이의 동기화 기술을 익히기에 좋은 프로젝트입니다.",
+        "source_limitations_ko": "소개문에는 구체적인 리듬 게임의 조작 방식이나 요리 레시피의 종류, 음악의 구성 등에 대한 정보가 없어 상세한 개발 계획을 세우기 어렵습니다.",
+        "name": "Tide of Clay — Cozinhe no Ritmo do Congo [Free] [Other] [Windows]",
+        "source": "itch",
+        "detail_url": "https://kayola027.itch.io/tide-of-clay-cozinhe-no-ritmo-do-congo",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 365,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 5,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

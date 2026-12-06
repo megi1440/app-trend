@@ -17075,6 +17075,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:7c474290807978e5a765": {
+      "app_key": "itch:7c474290807978e5a765",
+      "name": "Keno — Number Draw Casino Game [$7.99]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://theprintnest.itch.io/keno",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T09:37:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Pick up to 10 numbers on the 80-number board and catch them in the 20-ball draw.",
+      "analysis": {
+        "app_key": "itch:7c474290807978e5a765",
+        "summary_ko": "80개의 숫자 보드에서 최대 10개의 숫자를 선택하고, 20개의 공이 추첨되는 방식의 카지노 게임입니다. 플레이어는 자신이 선택한 숫자와 추첨된 숫자를 비교하여 결과를 확인합니다. 전형적인 키노 게임의 규칙을 따릅니다.",
+        "features_ko": [
+          "80개의 숫자 중 최대 10개를 선택합니다.",
+          "20개의 공이 무작위로 추첨되는 과정을 지켜봅니다.",
+          "선택한 숫자와 추첨된 숫자의 일치 개수에 따라 결과를 판정합니다."
+        ],
+        "noteworthy_ko": "확률 기반의 카지노 게임으로, 난수 생성(RNG)의 공정성과 결과 판정 로직이 핵심입니다. UI를 통해 숫자 선택과 추첨 과정을 직관적으로 보여주는 것이 중요합니다.",
+        "development_ko": "무작위 숫자 생성 알고리즘과 결과 비교 로직이 핵심입니다. 숫자 선택 UI와 추첨 애니메이션을 구현하는 것이 주된 작업이며, 데이터 관리와 결과 출력의 정확성이 요구됩니다.",
+        "idea_ko": "과거 추첨 결과를 통계로 보여주어 플레이어가 다음 숫자를 선택할 때 참고할 수 있는 분석 도구를 추가하는 것을 제안합니다.",
+        "highlights_ko": [
+          "전형적인 키노 게임 규칙의 충실한 구현.",
+          "숫자 선택과 추첨이라는 단순하고 명확한 게임 루프."
+        ],
+        "systems_ko": [
+          "난수 생성(RNG) 시스템",
+          "숫자 선택 및 관리 UI",
+          "결과 판정 및 비교 로직",
+          "추첨 애니메이션 시스템",
+          "데이터 저장(기록 관리)"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "복잡한 물리 엔진이나 AI가 필요 없으며, 로직 위주의 구현이 가능합니다. 1인 개발자가 완성하기에 가장 적합한 장르 중 하나입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "숫자 선택 UI",
+            "무작위 추첨 로직",
+            "결과 판정 로직"
+          ],
+          "defer": [
+            "화려한 애니메이션",
+            "통계 분석 도구"
+          ],
+          "risks": [
+            "난수 생성의 공정성 의심",
+            "단순한 게임성으로 인한 재미 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "통계 분석기",
+            "concept": "이전 추첨 결과에서 자주 나온 숫자와 적게 나온 숫자를 통계로 보여주어 플레이어의 선택을 돕습니다.",
+            "first_step": "추첨 결과를 배열에 저장하고 빈도수를 계산하는 로직을 구현합니다."
+          },
+          {
+            "title": "테마 스킨",
+            "concept": "전통적인 카지노 스타일 외에 우주, 바다 등 다양한 테마의 숫자 보드 스킨을 제공합니다.",
+            "first_step": "UI 리소스를 교체할 수 있는 테마 관리 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "데이터 처리와 UI 구현 능력을 키우고 싶은 개발자에게 추천합니다. 확률 기반 게임의 기본 구조를 이해하기에 좋은 프로젝트입니다.",
+        "source_limitations_ko": "소개문에는 구체적인 배당률, 게임 내 재화 시스템, 보안 관련 정보 등이 명시되어 있지 않아 실제 카지노 게임으로서의 완전한 구현은 어렵습니다.",
+        "name": "Keno — Number Draw Casino Game [$7.99]",
+        "source": "itch",
+        "detail_url": "https://theprintnest.itch.io/keno",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 356,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 8,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

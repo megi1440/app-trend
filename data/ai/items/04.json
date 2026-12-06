@@ -17206,6 +17206,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-06"
+    },
+    "itch:978ecfe1387e8956eb29": {
+      "app_key": "itch:978ecfe1387e8956eb29",
+      "name": "Dodge the Rain, Shih Tzu [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://tchurrosgames.itch.io/dodge-the-rain-shih-tzu",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T09:37:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Help a cute Shih Tzu dodge the rain, collect bones, and unlock new dogs and outfits! Free, no ads.",
+      "analysis": {
+        "app_key": "itch:978ecfe1387e8956eb29",
+        "summary_ko": "귀여운 시추를 조종하여 쏟아지는 비를 피하고 뼈다귀를 수집하는 캐주얼 액션 게임입니다. 플레이어는 장애물을 피하며 점수를 얻고, 수집한 보상으로 새로운 강아지 캐릭터나 의상을 잠금 해제할 수 있습니다. 광고가 없는 무료 게임으로 가볍게 즐길 수 있는 경험을 제공합니다.",
+        "features_ko": [
+          "시추 캐릭터를 좌우로 이동시켜 떨어지는 비를 피합니다.",
+          "맵 곳곳에 배치된 뼈다귀 아이템을 획득하여 점수를 쌓습니다.",
+          "수집한 재화로 새로운 강아지 캐릭터와 의상을 구매할 수 있습니다."
+        ],
+        "noteworthy_ko": "단순한 회피 메커니즘에 수집 요소를 결합하여 반복적인 플레이 동기를 부여합니다. 광고 없는 무료 배포 모델을 채택하여 사용자 접근성을 극대화한 점이 특징입니다.",
+        "development_ko": "2D 캐릭터 이동 제어와 충돌 판정 시스템이 핵심입니다. 캐릭터와 의상 데이터를 관리하는 간단한 인벤토리 시스템이 필요하며, 밸런스 조절을 위해 비의 낙하 속도와 빈도를 단계적으로 높이는 설계가 중요합니다.",
+        "idea_ko": "비의 패턴을 날씨 변화에 따라 다르게 설정하여 난이도를 조절하는 시스템을 제안합니다.",
+        "highlights_ko": [
+          "광고 없는 무료 플레이 환경을 제공하여 사용자 경험을 저해하지 않습니다.",
+          "캐릭터와 의상 수집 요소를 통해 게임의 리플레이 가치를 높였습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 입력 처리",
+          "충돌 판정 시스템",
+          "아이템 생성 및 관리",
+          "캐릭터/의상 데이터 저장",
+          "UI 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "단순한 2D 회피 메커니즘으로 구현 범위가 좁고 물리 엔진의 복잡한 연산이 필요하지 않습니다. 1인 개발자가 프로토타입을 완성하기에 매우 적합한 구조입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 제어",
+            "비 낙하 및 충돌 로직",
+            "점수 시스템"
+          ],
+          "defer": [
+            "다양한 의상 시스템",
+            "캐릭터 잠금 해제 상점"
+          ],
+          "risks": [
+            "단조로운 게임 플레이로 인한 빠른 흥미 상실"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "날씨 변화 모드",
+            "concept": "비뿐만 아니라 눈, 바람 등 날씨가 변하며 캐릭터의 이동 속도나 시야에 영향을 주는 규칙을 추가합니다.",
+            "first_step": "비가 내리는 속도를 변수로 설정하고 시간에 따라 값이 변하도록 구현합니다."
+          },
+          {
+            "title": "우산 아이템",
+            "concept": "일정 시간 동안 비를 막아주는 우산 아이템을 추가하여 전략적인 회피를 유도합니다.",
+            "first_step": "아이템 획득 시 캐릭터의 충돌 판정을 비활성화하는 상태를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "간단한 2D 액션 게임의 기초를 다지고 싶은 개발자에게 추천합니다. 캐릭터 수집과 같은 보상 체계가 게임의 재미에 어떤 영향을 미치는지 실험하기 좋습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 조작 방식, 맵의 구성, 캐릭터 수집의 상세 조건 등이 명시되어 있지 않아 실제 게임의 깊이를 파악하기 어렵습니다.",
+        "name": "Dodge the Rain, Shih Tzu [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://tchurrosgames.itch.io/dodge-the-rain-shih-tzu",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

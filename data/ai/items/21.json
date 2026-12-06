@@ -16465,6 +16465,182 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-05"
+    },
+    "itch:0969962ab2359ca32b6e": {
+      "app_key": "itch:0969962ab2359ca32b6e",
+      "name": "Vanara Sena [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://nhemanth.itch.io/vanara-sena",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T09:37:18+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Raise a monkey army and grab the most gems in three minutes.",
+      "analysis": {
+        "app_key": "itch:0969962ab2359ca32b6e",
+        "summary_ko": "Vanara Sena는 3분 동안 원숭이 군대를 이끌고 최대한 많은 보석을 모으는 액션 게임입니다. 제한된 시간 내에 효율적으로 군대를 운용하는 것이 핵심입니다.",
+        "features_ko": [
+          "원숭이 군대를 지휘하여 보석을 수집합니다.",
+          "3분이라는 제한 시간 내에 목표를 달성해야 합니다.",
+          "군대 규모를 확장하거나 관리하는 액션 요소가 포함됩니다."
+        ],
+        "noteworthy_ko": "짧은 플레이 타임 내에 군대 지휘라는 재미를 압축한 점이 흥미롭습니다. 군중 시뮬레이션(Crowd Simulation)의 기초적인 구현을 학습하기 좋은 사례로 추정됩니다.",
+        "development_ko": "핵심 기술은 다수의 개체를 제어하는 AI와 경로 탐색입니다. 콘텐츠 제작은 맵 구성과 보석 배치에 집중되며, 시간 제한에 따른 긴박감을 주는 밸런스 조정이 필요합니다.",
+        "idea_ko": "원숭이 군대의 개별 특성을 부여하여 보석 수집 외에 방해 요소 제거 등 역할을 분담하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "3분이라는 짧고 강렬한 플레이 타임.",
+          "군대 지휘를 통한 보석 수집 액션."
+        ],
+        "systems_ko": [
+          "군중 이동 및 AI 제어",
+          "시간 제한 및 게임 루프",
+          "보석 수집 및 점수 시스템",
+          "맵 내 오브젝트 상호작용"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "다수의 개체를 동시에 제어하는 로직은 최적화가 필요하며, 1인 개발자에게는 다소 도전적인 과제일 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "원숭이 이동 및 추종 로직",
+            "보석 수집 판정",
+            "3분 타이머 및 결과 화면"
+          ],
+          "defer": [
+            "다양한 원숭이 종족",
+            "복잡한 장애물 AI"
+          ],
+          "risks": [
+            "다수 개체 이동 시 성능 저하",
+            "단순한 수집 반복의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "원숭이 역할 분담",
+            "concept": "수집형 원숭이와 방해물을 제거하는 전투형 원숭이를 구분하여 전략적 지휘를 유도합니다.",
+            "first_step": "개체별 상태 머신(FSM) 구현."
+          },
+          {
+            "title": "지형 변화 이벤트",
+            "concept": "3분 동안 맵의 지형이 변하여 보석 위치가 바뀌는 동적인 환경을 제공합니다.",
+            "first_step": "시간에 따른 오브젝트 활성화/비활성화 로직."
+          }
+        ],
+        "recommendation_ko": "군중 제어와 짧은 호흡의 게임 디자인을 배우고 싶은 개발자에게 추천합니다. 최적화와 재미의 균형을 고민하기 좋습니다.",
+        "source_limitations_ko": "원숭이 군대의 구체적인 조작 방식(개별 명령 여부), 보석 수집 외의 방해 요소, 군대 확장 방식 등에 대한 정보가 부족합니다.",
+        "name": "Vanara Sena [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://nhemanth.itch.io/vanara-sena",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
+    },
+    "itch:7039aacc9682930bfd5f": {
+      "app_key": "itch:7039aacc9682930bfd5f",
+      "name": "Alchymia [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://coding-mind.itch.io/alchymia",
+      "data_date": "2026-12-06",
+      "analysed_at": "2026-12-06T09:37:52+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A first-person chemistry adventure: bond atoms into compounds and use them on whatever comes alive in an old church.",
+      "analysis": {
+        "app_key": "itch:7039aacc9682930bfd5f",
+        "summary_ko": "Alchymia는 1인칭 시점의 화학 어드벤처 게임입니다. 플레이어는 오래된 교회라는 공간에서 원자를 결합해 화합물을 만들고, 이를 살아있는 대상에게 사용하는 경험을 합니다. 화학적 상호작용을 게임 플레이의 핵심 요소로 활용합니다.",
+        "features_ko": [
+          "1인칭 시점으로 환경을 탐색하며 화학적 요소를 관찰합니다.",
+          "원자를 결합하여 다양한 화합물을 생성하는 시스템을 제공합니다.",
+          "생성된 화합물을 교회 내의 살아있는 대상에게 사용하여 반응을 확인합니다."
+        ],
+        "noteworthy_ko": "화학이라는 과학적 개념을 어드벤처 게임의 퍼즐 메커니즘으로 치환한 점이 흥미롭습니다. 원자 결합 규칙이 게임 내 상호작용과 어떻게 유기적으로 연결되는지가 핵심적인 개발 포인트로 추정됩니다.",
+        "development_ko": "핵심 기술은 화학 결합 로직과 1인칭 상호작용 시스템 구현입니다. 콘텐츠 제작은 원자 조합의 가짓수와 그에 따른 반응 애니메이션을 만드는 데 많은 노력이 필요할 것으로 보입니다. 밸런스 측면에서는 화합물의 효과가 게임 진행에 미치는 영향을 조정하는 것이 중요합니다.",
+        "idea_ko": "화학 결합을 이용한 퍼즐 해결 방식을 유지하되, 특정 환경에서만 반응하는 화합물을 만드는 미션 중심의 게임으로 발전시키는 것이 적합합니다.",
+        "highlights_ko": [
+          "화학적 결합을 게임의 주요 상호작용 수단으로 설정했습니다.",
+          "오래된 교회라는 폐쇄적이고 고전적인 배경을 활용합니다."
+        ],
+        "systems_ko": [
+          "1인칭 캐릭터 컨트롤러",
+          "원자 결합 데이터베이스 및 로직",
+          "상호작용 가능한 오브젝트 시스템",
+          "화학 반응 시각 효과 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "화학 결합 로직을 게임 규칙으로 정립하는 과정이 복잡할 수 있습니다. 1인칭 환경에서의 상호작용 구현은 비교적 표준화되어 있으나 반응 시스템의 다양성이 난이도를 결정합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "원자 결합 인터페이스",
+            "기본적인 1인칭 이동 및 상호작용",
+            "화합물 반응 결과 출력"
+          ],
+          "defer": [
+            "복잡한 물리 기반 상호작용",
+            "다양한 환경 변화 효과"
+          ],
+          "risks": [
+            "화학 규칙의 직관성 부족",
+            "반응 결과의 시각적 피드백 구현 난이도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "연금술사의 실험실",
+            "concept": "제한된 원자로 특정 물질을 변환하는 퍼즐 게임입니다. 환경에 따라 화합물의 반응이 달라지는 조건을 추가합니다.",
+            "first_step": "두 가지 원자를 결합해 새로운 물질을 생성하는 기본 로직 구현."
+          },
+          {
+            "title": "화학 탐정",
+            "concept": "현장에 남은 화학적 흔적을 분석하여 사건을 해결합니다. 화합물을 사용하여 증거를 드러내는 방식을 사용합니다.",
+            "first_step": "특정 오브젝트에 화합물을 사용했을 때 상태가 변하는 시스템 구축."
+          }
+        ],
+        "recommendation_ko": "과학적 원리를 게임 메커니즘으로 변환하는 과정을 배우기에 좋습니다. 시스템 설계 능력을 기르고 싶다면 추천하지만, 화학 지식의 게임화 과정에서 발생할 수 있는 복잡성을 고려해야 합니다.",
+        "source_limitations_ko": "화학 결합의 구체적인 규칙, 게임의 전체 분량, 화합물의 종류, 스토리의 유무 등은 소개문에서 확인할 수 없습니다.",
+        "name": "Alchymia [Free] [Adventure]",
+        "source": "itch",
+        "detail_url": "https://coding-mind.itch.io/alchymia",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 296,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-06"
     }
   }
 }

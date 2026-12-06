@@ -31458,6 +31458,176 @@
         "thoughtsTokenCount": 3008,
         "serviceTier": "standard"
       }
+    },
+    "itch:558ab1a32a5aa4c17949": {
+      "app_key": "itch:558ab1a32a5aa4c17949",
+      "name": "Mika's Takeover [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://goddessmika.itch.io/mikas-takeover",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:558ab1a32a5aa4c17949",
+        "product_kind": "game",
+        "original_experience_ko": "원작은 윈도우 바탕화면을 일시적으로 점유하고 고양이 소녀 캐릭터가 사용자의 작업 공간에 개입해 상호작용하는 시뮬레이션 게임 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에 따르면 윈도우 바탕화면을 점유하는 18+ femdom 테마의 고양이 소녀 시뮬레이션 게임입니다.",
+          "게임 종료 시 원래 데스크톱 상태로 복구되는 기능이 명시되어 있습니다.",
+          "구체적인 인터랙션 수위, 시스템 리소스 점유율, 윈도우 외 플랫폼 지원 여부는 스토어 설명에서 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "사용자의 주된 디지털 작업 공간에 캐릭터가 직접 개입하여 일상과 게임의 경계를 허무는 몰입감.",
+          "예고 없이 화면을 점유하고 유저의 통제를 벗어나는 듯한 유니크한 지배·피드백 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "잔소리 마이펫: 화면 위의 불청객",
+            "core_idea_ko": "스마트폰 화면 최상단에 항상 상주하며 사용자의 모바일 앱 사용 패턴을 감시하고 참견하는 플로팅 아바타 컴패니언 게임.",
+            "what_to_keep_ko": "사용자의 주된 기기 화면을 점유하여 일상적인 작업에 캐릭터가 직접 개입하는 테이크오버 콘셉트를 계승합니다.",
+            "what_to_change_ko": "PC 바탕화면 전체를 가리는 방식 대신 모바일 환경에 적합한 드래그 가능한 플로팅 아바타 형태로 바꾸고 사용자의 앱 사용 습관과 연동된 인터랙션 규칙을 추가합니다.",
+            "mobile_use_or_play_ko": "사용자가 SNS 앱을 장시간 사용할 때 화면 위에 캐릭터가 나타나 잔소리 대사를 띄우고, 사용자가 이를 터치하거나 드래그해 치워야 호감도가 변하는 흐름.",
+            "key_features_ko": [
+              "앱 사용 감지 및 오버레이 렌더링",
+              "실시간 대사 및 돌발 인터랙션 시스템",
+              "터치 및 드래그 반응형 호감도 규칙"
+            ],
+            "solo_mvp_and_effort_ko": "Android Foreground Service와 SYSTEM_ALERT_WINDOW 권한을 활용한 플로팅 캐릭터 렌더링 및 말풍선 출력 기능 구현.",
+            "strengths_limits_ko": "차별화된 몰입감과 독특한 컨셉을 제공하지만, 최신 안드로이드 버전의 오버레이 권한 허들 및 배터리 소모 관리 과제가 존재함."
+          },
+          {
+            "title_ko": "점령당한 나의 폰: 마왕님의 홈 탈취 작전",
+            "core_idea_ko": "스마트폰 잠금 해제나 홈 화면 진입 시 특정 마왕 캐릭터가 UI를 일시적으로 점유하고 미니게임을 강제하는 방치형 시뮬레이션 게임.",
+            "what_to_keep_ko": "사용자의 기본 OS 환경에 강제로 개입하여 예측 불가능한 재미와 긴장감을 주는 점유 시스템을 유지합니다.",
+            "what_to_change_ko": "단순 데스크톱 파일 배치 수준을 넘어, 모바일 잠금화면 및 홈 화면 인터셉트 리시버를 활용한 본격적인 인터랙티브 방치형 게임 규칙으로 발전시킵니다.",
+            "mobile_use_or_play_ko": "스마트폰 화면을 켤 때마다 캐릭터가 화면을 가로막고 특정 요구를 하며, 유저가 이를 클리어해야 본래 홈 화면으로 진입할 수 있는 흐름.",
+            "key_features_ko": [
+              "잠금화면/홈 화면 인터셉트 메커니즘",
+              "랜덤 인터랙션 이벤트 발생기",
+              "보상 및 캐릭터 육성 방치 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "커스텀 잠금화면 앱 구조를 활용하여 화면 켜짐 이벤트를 감지하고 오버레이 UI를 띄우는 최소 기능 구현.",
+            "strengths_limits_ko": "강렬한 첫인상과 높은 중독성을 가질 수 있으나, 과도한 방해 요소로 인해 유저 경험이 저하될 수 있어 적정 빈도 조절이 필수적임."
+          },
+          {
+            "title_ko": "알림 폭탄: 비서의 역습",
+            "core_idea_ko": "스마트폰 상단 알림창과 퀵 세팅 영역을 점령하여 끊임없이 잔소리형 알림과 인터랙티브 위젯을 발송하는 경량 컴패니언 게임.",
+            "what_to_keep_ko": "사용자의 일상적인 모바일 기기 사용 흐름 속에 캐릭터가 불쑥 개입하는 특유의 침입형 및 점유형 경험을 유지합니다.",
+            "what_to_change_ko": "전체 화면이나 무거운 오버레이 대신 안드로이드의 알림 및 헤드업 알림 시스템을 적극 활용하여 가볍고 지속적인 상호작용을 유도합니다.",
+            "mobile_use_or_play_ko": "평소에는 조용하다가 특정 조건에 캐릭터가 대량의 가상 알림을 보내고, 유저가 알림창을 내려서 대화형 선택지를 고르며 스토리를 진행하는 흐름.",
+            "key_features_ko": [
+              "커스텀 알림 채널 및 헤드업 관리",
+              "알림창 내 텍스트 선택지 인터랙션",
+              "시간대별 자동 반응 및 스케줄러"
+            ],
+            "solo_mvp_and_effort_ko": "Android NotificationManager와 NotificationListenerService를 활용한 동적 알림 생성 및 상호작용 처리 구현.",
+            "strengths_limits_ko": "시스템 자원 부담이 적고 가볍게 즐길 수 있는 장점이 있으나, 시각적 아바타의 매력이 텍스트 알림 위주로 축소될 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 화면 전체에 띄우는 플로팅 아바타로 실시간 시각적 상호작용을 강조하고, 두 번째 아이디어는 잠금/홈 화면을 가로막아 강렬한 게임성을 부여하며, 세 번째 아이디어는 알림창 중심의 가벼운 텍스트 인터랙션으로 접근성을 높입니다. 세 기획 모두 원작의 점유 경험을 모바일 OS 특성에 맞춰 재해석했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 아이디어는 원작의 '화면 점유와 시각적 캐릭터 상호작용'이라는 핵심 경험을 모바일 환경에서 가장 직관적이고 몰입감 있게 구현할 수 있습니다. 플로팅 오버레이 기술은 안드로이드에서 검증된 구현 방식이며, 유저와의 실시간 밀당 구조를 가장 잘 살립니다.",
+        "next_questions_ko": [
+          "안드로이드 최신 버전의 시스템 오버레이 권한 획득 과정에서 사용자 이탈을 최소화할 UX 가이드라인은 무엇인가?",
+          "플로팅 아바타가 유저의 메인 앱 사용을 방해하지 않으면서 적절한 몰입감을 주는 간섭 빈도의 임계점은 어디인가?"
+        ]
+      },
+      "brief_at": "2026-12-06T09:43:40+09:00",
+      "brief_quota_day": "2026-12-06",
+      "brief_usage": {
+        "promptTokenCount": 1183,
+        "candidatesTokenCount": 1811,
+        "totalTokenCount": 7608,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1183
+          }
+        ],
+        "thoughtsTokenCount": 4614,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:558ab1a32a5aa4c17949",
+        "product_kind": "game",
+        "selected_concept_title_ko": "잔소리 마이펫: 화면 위의 불청객",
+        "project_goal_and_audience_ko": "스마트폰 화면 최상단에 항상 상주하며 사용자의 모바일 앱 사용 패턴을 감시하고 참견하는 플로팅 아바타 컴패니언 게임입니다. 타겟은 스마트폰을 자주 사용하며 독특한 캐릭터 인터랙션과 소소한 몰입감을 즐기는 모바일 유저입니다.",
+        "source_relation_and_difference_ko": "원작의 '디지털 화면을 점유하여 캐릭터가 사용자의 작업에 직접 개입하는 테이크오버' 핵심 경험을 계승하되, PC 바탕화면 전체를 가리는 방식 대신 모바일 환경에 적합한 드래그 가능한 플로팅 아바타와 사용자의 앱 사용 습관 연동 규칙으로 개선했습니다.",
+        "core_user_experience_ko": "사용자가 특정 앱(예: SNS 등)을 장시간 사용할 때 화면 구석에 플로팅 아바타가 불쑥 나타나 잔소리 대사를 띄웁니다. 사용자는 아바타를 터치하거나 구석으로 드래그해 치워야 하며, 이 과정에서 호감도 수치가 변하고 캐릭터의 반응이 달라집니다.",
+        "features_ko": [
+          {
+            "feature_ko": "앱 사용 감지 및 오버레이 렌더링",
+            "user_action_and_behavior_ko": "백그라운드에서 사용자의 앱 실행 상태를 모니터링하다 조건 충족 시 화면 최상단에 투명 오버레이로 캐릭터를 표시합니다.",
+            "practical_implementation_ko": "Android Foreground Service와 UsageStatsManager를 활용해 앱 사용을 감지하고, SYSTEM_ALERT_WINDOW 권한을 취득하여 플로팅 뷰를 렌더링합니다."
+          },
+          {
+            "feature_ko": "실시간 대사 및 돌발 인터랙션 시스템",
+            "user_action_and_behavior_ko": "캐릭터가 불쑥 등장하여 말풍선으로 참견하고, 유저의 터치나 방치 여부에 따라 반응 대사를 다르게 출력합니다.",
+            "practical_implementation_ko": "상태 머신(FSM)을 통해 대기, 잔소리, 화남 등의 상태를 관리하고 타이머 기반의 대사 교체 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "터치 및 드래그 반응형 호감도 규칙",
+            "user_action_and_behavior_ko": "유저가 아바타를 터치하거나 귀찮아서 밀어내면(드래그) 호감도와 표정이 변화합니다.",
+            "practical_implementation_ko": "터치 리스너와 제스처 감지기를 결합하여 드래그 거리 및 탭 횟수를 측정하고 로컬 DB에 호감도를 실시간 반영합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "권한 설정 및 메인 관리 화면",
+            "contents_and_actions_ko": "앱 최초 실행 시 오버레이 권한 및 사용량 접근 권한을 요청하고, 현재 캐릭터 상태 확인 및 대사 스타일을 설정합니다."
+          },
+          {
+            "screen_ko": "플로팅 오버레이 화면 (인게임)",
+            "contents_and_actions_ko": "모든 앱 위에서 항상 표시되는 캐릭터 애니메이션 및 말풍선 UI. 사용자의 터치와 드래그 조작에 즉각 반응합니다."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin) 기반으로 개발합니다. UI는 가벼운 View 시스템을 활용해 플로팅 윈도우를 구현하고 설정 화면은 Jetpack Compose로 구성합니다. 백그라운드 서비스의 안정성을 위해 포그라운드 서비스를 적용합니다.",
+        "data_and_storage_ko": [
+          "사용자 호감도 및 누적 상호작용 횟수 데이터 (Room DB를 이용한 로컬 저장)",
+          "캐릭터 대사 리스트 및 조건 규칙 매핑 데이터 (JSON 형태의 로컬 에셋)",
+          "앱 사용 시간 통계 및 모니터링 설정 값 (SharedPreferences 활용)"
+        ],
+        "mvp_scope_ko": "포그라운드 서비스 기반 플로팅 캐릭터 렌더링, 정해진 시간에 말풍선 띄우기, 터치 시 반응하는 기본 상호작용까지만 구현합니다. 복잡한 커스텀 코스튬이나 네트워크 기능은 제외하여 핵심 테이크오버 경험을 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 및 플로팅 뷰 기본 구현",
+            "deliverable_and_check_ko": "오버레이 권한 획득 후 화면 위에 간단한 아이콘이 떠 있고 터치로 이동 가능한지 프로토타입으로 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 앱 사용 감지 및 이벤트 연동",
+            "deliverable_and_check_ko": "특정 앱 실행 시 포그라운드 서비스가 감지하여 플로팅 캐릭터가 말풍선을 띄우는지 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 상호작용 및 호감도 시스템 결합",
+            "deliverable_and_check_ko": "터치 및 드래그에 따라 캐릭터 표정이 바뀌고 호감도 데이터가 로컬에 정상 저장되는지 확인합니다."
+          }
+        ],
+        "possible_extensions_ko": "시간대별 대사 변화, 다양한 캐릭터 외형(코스튬) 추가, 유저의 일일 스마트폰 사용 패턴 리포트 제공 기능.",
+        "risks_and_open_decisions_ko": [
+          "최신 안드로이드 버전의 백그라운드 제한 및 오버레이 권한 획득 과정의 UX적 허들 문제.",
+          "플로팅 뷰가 타 앱 사용 시 시각적 방해가 될 수 있어 적절한 투명도 및 크기 조절 규칙 필요.",
+          "배터리 소모 최적화를 위한 폴링 주기 설정 방안은 추가 테스트 필요."
+        ],
+        "draft_status_ko": "본 문서는 원작의 모바일 각색을 위한 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 가상의 기획 문서입니다."
+      },
+      "plan_at": "2026-12-06T09:43:55+09:00",
+      "plan_quota_day": "2026-12-06",
+      "plan_usage": {
+        "promptTokenCount": 1771,
+        "candidatesTokenCount": 1542,
+        "totalTokenCount": 5707,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1771
+          }
+        ],
+        "thoughtsTokenCount": 2394,
+        "serviceTier": "standard"
+      }
     }
   }
 }
