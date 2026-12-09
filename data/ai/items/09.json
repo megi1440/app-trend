@@ -15764,6 +15764,453 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-07"
+    },
+    "itch:5b9b57e6f98b66657963": {
+      "app_key": "itch:5b9b57e6f98b66657963",
+      "name": "Fjord & Kupfer – 3D Minigolf · Demo [Free] [Sports]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://kinzl-games.itch.io/fjord-kupfer-demo",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:28:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Four free browser holes. Play solo, share a PC or invite a friend online.",
+      "analysis": {
+        "app_key": "itch:5b9b57e6f98b66657963",
+        "summary_ko": "Fjord & Kupfer는 3D 미니골프 게임의 데모 버전입니다. 총 4개의 홀을 제공하며 브라우저에서 바로 플레이할 수 있습니다. 혼자 플레이하거나 같은 PC에서 공유 플레이, 또는 온라인으로 친구를 초대하여 즐길 수 있습니다.",
+        "features_ko": [
+          "3D 환경에서 미니골프를 즐길 수 있는 물리 기반 게임플레이를 제공합니다.",
+          "웹 브라우저 환경에서 별도의 설치 없이 4개의 홀을 플레이할 수 있습니다.",
+          "로컬 멀티플레이를 통해 한 대의 PC에서 친구와 함께 플레이할 수 있습니다.",
+          "온라인 멀티플레이 기능을 통해 원격으로 친구를 초대하여 대결할 수 있습니다."
+        ],
+        "noteworthy_ko": "웹 브라우저 기반의 3D 물리 게임이라는 점에서 최적화와 네트워크 동기화 기술이 핵심일 것으로 추정됩니다. 소규모 홀 단위의 콘텐츠 구성은 반복적인 레벨 디자인 학습에 적합해 보입니다.",
+        "development_ko": "3D 물리 엔진(예: Unity, Three.js)을 활용한 공의 궤적 및 충돌 처리가 핵심입니다. 온라인 멀티플레이를 위한 네트워크 동기화 구현이 가장 큰 기술적 부담이 될 것입니다. 레벨 디자인은 단순하지만 물리적 정확도를 맞추는 테스트 과정이 필요합니다.",
+        "idea_ko": "특정 지형지물에 따라 공의 물리 속성이 변하는 '속성 미니골프' 아이디어가 개인 개발에 가장 적합합니다.",
+        "highlights_ko": [
+          "웹 브라우저 환경에서 구동되는 3D 스포츠 게임입니다.",
+          "로컬 및 온라인 멀티플레이를 지원하여 다양한 플레이 환경을 제공합니다."
+        ],
+        "systems_ko": [
+          "3D 물리 엔진 기반의 공 이동 및 충돌 처리",
+          "네트워크 동기화 시스템(멀티플레이용)",
+          "홀별 레벨 데이터 관리 시스템",
+          "사용자 입력 및 카메라 제어 시스템",
+          "게임 상태 관리(스코어, 턴)"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "3D 물리 구현 자체는 엔진의 도움을 받을 수 있으나, 온라인 멀티플레이를 위한 네트워크 동기화와 웹 최적화 과정에서 난이도가 상승합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 3D 물리 환경",
+            "공 타격 및 이동 로직",
+            "홀 통과 판정 시스템"
+          ],
+          "defer": [
+            "온라인 멀티플레이",
+            "복잡한 커스터마이징"
+          ],
+          "risks": [
+            "웹 환경에서의 3D 렌더링 성능 저하",
+            "물리 엔진의 비결정론적 결과로 인한 멀티플레이 동기화 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "속성 미니골프",
+            "concept": "지형마다 공의 마찰력이나 탄성이 변하는 미니골프입니다. 얼음 지형에서는 미끄러지고 모래 지형에서는 속도가 급격히 줄어듭니다.",
+            "first_step": "단일 평면에서 지형별 물리 속성값을 다르게 적용하는 프로토타입 제작."
+          },
+          {
+            "title": "시간 제한 골프",
+            "concept": "각 홀을 제한 시간 내에 통과해야 하는 긴박한 미니골프입니다. 시간이 부족하면 장애물이 움직이는 등의 변수가 추가됩니다.",
+            "first_step": "타이머 UI와 시간 경과에 따른 장애물 상태 변경 로직 구현."
+          }
+        ],
+        "recommendation_ko": "웹 기반 3D 게임의 기초적인 물리 엔진 활용법과 멀티플레이 구조를 배우기에 좋습니다. 다만 네트워크 프로그래밍 경험이 없다면 로컬 멀티플레이부터 시작하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 물리 엔진 종류, 네트워크 통신 방식(P2P/서버), 3D 그래픽 최적화 기법 등은 확인되지 않습니다.",
+        "name": "Fjord & Kupfer – 3D Minigolf · Demo [Free] [Sports]",
+        "source": "itch",
+        "detail_url": "https://kinzl-games.itch.io/fjord-kupfer-demo",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 375,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 1,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:4e4a0f7a417a5aefc6a0": {
+      "app_key": "itch:4e4a0f7a417a5aefc6a0",
+      "name": "Orb Defender [Free] [Shooter]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://odeebee.itch.io/orb-defender",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:28:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Made in one day, planning to release a game bi-daily for a month",
+      "analysis": {
+        "app_key": "itch:4e4a0f7a417a5aefc6a0",
+        "summary_ko": "Orb Defender는 하루 만에 제작된 슈팅 게임입니다. 한 달 동안 이틀에 한 번씩 게임을 출시하려는 프로젝트의 일환으로 개발되었습니다.",
+        "features_ko": [
+          "빠른 개발 주기를 바탕으로 한 단순하고 직관적인 슈팅 게임플레이를 제공합니다.",
+          "오브(Orb)를 방어하는 슈팅 메커니즘을 중심으로 구성되어 있습니다."
+        ],
+        "noteworthy_ko": "하루 만에 게임을 완성하는 '게임 잼' 방식의 개발은 핵심 메커니즘에 집중하는 훈련에 매우 효과적입니다. 불필요한 기능을 과감히 제거하는 의사결정 과정을 배울 수 있습니다.",
+        "development_ko": "핵심 슈팅 메커니즘과 적 생성 로직만 구현하는 빠른 프로토타이핑 기술이 필요합니다. 그래픽과 사운드는 최소화하며 게임의 재미 요소에 집중합니다. 테스트는 최소화하고 빠른 배포를 목표로 합니다.",
+        "idea_ko": "매일 다른 무기를 사용하는 '일일 무기 슈팅' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "하루 만에 완성한 빠른 개발 속도.",
+          "슈팅 장르의 핵심 재미에 집중한 단순함."
+        ],
+        "systems_ko": [
+          "슈팅 및 투사체 발사 시스템",
+          "적 생성 및 이동 로직",
+          "충돌 판정 시스템",
+          "점수 및 게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "매우 단순한 메커니즘을 지향하므로 1인 개발자가 단기간에 완성하기에 가장 적합한 형태입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 슈팅 로직",
+            "적 생성 및 이동",
+            "충돌 판정"
+          ],
+          "defer": [
+            "복잡한 그래픽 효과",
+            "다양한 스테이지"
+          ],
+          "risks": [
+            "너무 단순하여 금방 질릴 수 있음",
+            "완성도 부족으로 인한 버그 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "일일 무기 슈팅",
+            "concept": "매일 게임을 실행할 때마다 다른 무기가 주어지는 슈팅 게임입니다. 무기마다 다른 전략을 사용해야 합니다.",
+            "first_step": "무기별 발사 로직을 교체하는 시스템 구현."
+          },
+          {
+            "title": "원형 방어 슈팅",
+            "concept": "중앙의 오브를 중심으로 360도에서 몰려오는 적을 막아내는 슈팅 게임입니다. 회전 조작이 핵심입니다.",
+            "first_step": "플레이어 캐릭터의 회전 및 발사 로직 구현."
+          }
+        ],
+        "recommendation_ko": "게임 개발의 핵심 재미를 빠르게 구현하고 배포하는 경험을 쌓고 싶은 개발자에게 강력 추천합니다. 완벽함보다는 완성하는 습관을 기르는 데 최적입니다.",
+        "source_limitations_ko": "슈팅의 구체적인 조작 방식, 적의 종류, 게임의 승리/패배 조건 등은 확인되지 않습니다.",
+        "name": "Orb Defender [Free] [Shooter]",
+        "source": "itch",
+        "detail_url": "https://odeebee.itch.io/orb-defender",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 365,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 5,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:0b365c92e3a1c721a1ad": {
+      "app_key": "itch:0b365c92e3a1c721a1ad",
+      "name": "The Last Good Brick [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://ziyacakmak.itch.io/thelastgoodbrick",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:29:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Survive a mushroom-infested apocalypse, fight off zombie hordes, and help rebuild what remains.",
+      "analysis": {
+        "app_key": "itch:0b365c92e3a1c721a1ad",
+        "summary_ko": "The Last Good Brick은 버섯으로 뒤덮인 종말 이후의 세계에서 살아남는 액션 게임입니다. 좀비 무리와 싸우며 남은 것을 재건하는 것이 목표입니다. 액션과 생존, 재건이라는 요소가 결합된 게임입니다.",
+        "features_ko": [
+          "좀비 무리와 싸우는 액션 전투 시스템을 제공합니다.",
+          "종말 이후의 세계관에서 생존하는 메커니즘이 포함됩니다.",
+          "파괴된 환경을 재건하는 시스템을 지원합니다."
+        ],
+        "noteworthy_ko": "액션과 재건이라는 두 가지 상반된 장르를 결합한 점이 흥미롭습니다. 전투를 통해 자원을 얻고 재건에 사용하는 순환 구조가 게임의 핵심 재미를 결정할 것으로 추정됩니다.",
+        "development_ko": "액션 전투를 위한 캐릭터 컨트롤러와 좀비 AI 구현이 핵심입니다. 재건 시스템을 위한 오브젝트 배치 및 상태 관리 로직이 필요합니다. 1인 개발 시 전투와 재건의 밸런스를 맞추는 것이 가장 큰 과제입니다.",
+        "idea_ko": "재건한 기지를 좀비로부터 방어하는 '액션 디펜스 재건 게임' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "액션과 재건의 독특한 장르 결합.",
+          "종말 이후의 긴박한 생존 분위기."
+        ],
+        "systems_ko": [
+          "캐릭터 컨트롤러",
+          "좀비 AI 및 웨이브 시스템",
+          "건설 및 재건 시스템",
+          "자원 수집 및 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "액션 게임의 타격감과 AI 구현은 난이도가 높습니다. 여기에 재건 시스템까지 추가되면 개발 범위가 매우 넓어지므로 핵심 기능 위주로 구현해야 합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 공격",
+            "좀비 스폰 및 추적 AI",
+            "간단한 재건 오브젝트 배치"
+          ],
+          "defer": [
+            "복잡한 스토리 라인",
+            "다양한 좀비 종류"
+          ],
+          "risks": [
+            "전투의 타격감 부족",
+            "재건 시스템의 재미 요소 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "마지막 요새",
+            "concept": "좀비로부터 기지를 방어하며 벽돌을 쌓아 요새를 재건하는 게임입니다. 전투와 건설을 동시에 수행해야 합니다.",
+            "first_step": "벽돌을 배치하여 좀비의 이동을 막는 시스템을 만듭니다."
+          },
+          {
+            "title": "버섯 좀비 사냥꾼",
+            "concept": "버섯 좀비를 사냥하여 재료를 얻고, 이를 통해 기지를 업그레이드하는 액션 RPG입니다.",
+            "first_step": "좀비를 처치하고 아이템을 획득하는 기본 루프를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 기본기와 건설 시스템을 결합하고 싶은 개발자에게 추천합니다. 장르를 섞어 새로운 재미를 찾는 연습을 하기에 좋습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 전투의 방식(근접/원거리), 재건의 구체적인 범위, 게임의 전체적인 진행 방식 등은 확인되지 않습니다.",
+        "name": "The Last Good Brick [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://ziyacakmak.itch.io/thelastgoodbrick",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 281,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 33,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "google:com.hungrystudio.mahjong": {
+      "app_key": "google:com.hungrystudio.mahjong",
+      "name": "Double Tile! - Mahjong Puzzle",
+      "developer": "HungryStudio",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=en&gl=US",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:30:34+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "🆕 Welcome to Double Tile - Mahjong Puzzle, a classic mahjong solitaire and tile match puzzle made to help you relax, unwind and train your brain! If you enjoy classic mahjong, relaxing tile matching games and satisfying puzzle challenges, Double Tile is a great daily pick. Dive into smooth mahjong style tile matching fun with this popular mahjong free offline game. 🀄 The Classic Mahjong Tile Match Puzzle Double Tile brings together the traditional rules of classic mahjong and smooth, modern tile match mechanics. Featuring extra large, clear and eye friendly mahjong tiles, our game offers a calm and accessible tile matching space for casual players. Unwind at your own pace with hundreds of well designed levels. 🎮 How to Play & Match · Tap & Match: Find and pair 2 identical mahjong tiles to clear the board in this calm mahjong puzzle. · Plan Ahead: Think through your moves to clear tricky boards in this mahjong solitaire challenge. · Helpful Boosters: Use hints and shuffles whenever a puzzle board gets tricky. ✨ Key Features of Double Tile · 🎨 Large and Easy to See Tiles: Beautifully designed large tiles made for stress free mahjong solitaire play. · 🧩 Endless Tile Match Fun: Hundreds of well designed levels that mix mahjong match gameplay with casual puzzle fun. · 🧠 Relaxing Brain Training: Keep your mind sharp with gentle puzzles made for every tile matching fan. · 📶 100% Offline Mahjong Game: Play without WiFi! Enjoy casual play wherever you go. · 🎵 Zen Audio & Atmosphere: Calming soundscapes and soft visual themes complement every tile match. 🍃 Relax with Every Tile Match Whether you need a quick 5 minute break or a long relaxing evening, Double Tile strikes a nice balance of mahjong solitaire gameplay and casual tile match fun. Download Double Tile - Mahjong Puzzle today and try one of the best tile matching games on mobile — your favorite mahjong free casual game for calm, relaxed fun. 📧 Support Email: support@hungrystudio.com",
+      "analysis": {
+        "app_key": "google:com.hungrystudio.mahjong",
+        "summary_ko": "Double Tile!은 고전 마작 솔리테어 규칙을 현대적인 타일 매칭 방식으로 재해석한 퍼즐 게임입니다. 사용자는 동일한 타일 두 개를 찾아 제거하며 보드를 클리어합니다. 오프라인 환경에서도 즐길 수 있어 휴식 시간에 적합합니다.",
+        "features_ko": [
+          "동일한 타일 2개를 찾아 매칭하여 보드를 클리어합니다.",
+          "힌트와 셔플 기능을 사용하여 어려운 상황을 해결합니다.",
+          "수백 개의 레벨이 설계되어 있어 지속적인 플레이가 가능합니다.",
+          "오프라인 환경에서 인터넷 연결 없이 플레이할 수 있습니다.",
+          "시각적으로 편안한 디자인의 대형 타일을 제공합니다."
+        ],
+        "noteworthy_ko": "전통적인 마작 규칙을 현대적인 캐주얼 퍼즐로 변환한 점이 흥미롭습니다. 특히 오프라인 플레이를 강조하여 접근성을 높인 점은 캐주얼 게임 개발 시 고려할 만한 전략입니다.",
+        "development_ko": "핵심 기술은 보드 생성 알고리즘과 타일 매칭 로직입니다. 콘텐츠 제작 부담은 레벨 디자인에 있으며, 밸런스 조정은 사용자가 막히지 않도록 난이도를 점진적으로 높이는 것이 중요합니다. 테스트 시에는 모든 레벨이 클리어 가능한지 검증하는 자동화 도구가 필요합니다.",
+        "idea_ko": "타일 매칭 메커니즘을 활용하여 특정 주제(예: 식재료, 국가)를 학습하는 '테마 타일 매칭' 게임을 만드는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "고전 마작과 현대적 타일 매칭의 결합.",
+          "오프라인 플레이 지원으로 높은 접근성."
+        ],
+        "systems_ko": [
+          "보드 생성 및 타일 배치 알고리즘",
+          "타일 매칭 판정 시스템",
+          "레벨 데이터 관리 시스템",
+          "힌트 및 셔플 로직",
+          "오디오 및 시각 효과 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "게임 로직은 명확하지만, 수백 개의 레벨을 생성하고 난이도를 조절하는 과정에서 많은 시간이 소요됩니다. 또한, 클리어 가능한 보드인지 확인하는 알고리즘 구현이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "타일 매칭 로직",
+            "보드 생성 알고리즘",
+            "기본 레벨 10개"
+          ],
+          "defer": [
+            "수백 개의 레벨",
+            "다양한 테마 및 스킨",
+            "클라우드 저장 기능"
+          ],
+          "risks": [
+            "레벨 디자인의 단조로움",
+            "클리어 불가능한 보드 생성 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "언어 학습 타일 매칭",
+            "concept": "타일에 단어와 그림을 배치하여 매칭할 때마다 단어를 읽어주는 학습용 퍼즐입니다.",
+            "first_step": "타일 2개를 매칭하면 단어 발음이 재생되는 간단한 프로토타입 구현."
+          },
+          {
+            "title": "역사 타일 매칭",
+            "concept": "시대별 유물 타일을 매칭하여 역사적 사실을 배우는 퍼즐 게임입니다.",
+            "first_step": "유물 이미지 타일을 배치하고 매칭 시 설명 팝업이 뜨는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본 로직과 레벨 디자인을 배우기에 매우 좋은 사례입니다. 개인 개발자가 처음 게임을 만들 때 시도하기 좋은 장르입니다.",
+        "source_limitations_ko": "소개문에는 보드 생성 알고리즘의 구체적인 방식, 레벨 데이터 저장 구조, 오프라인 데이터 동기화 방식 등이 명시되어 있지 않습니다.",
+        "name": "Double Tile! - Mahjong Puzzle",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.hungrystudio.mahjong&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 87,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "google:jp.co.smbc.direct": {
+      "app_key": "google:jp.co.smbc.direct",
+      "name": "三井住友銀行アプリ",
+      "developer": "株式会社三井住友銀行",
+      "source": "google",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.co.smbc.direct&hl=ja&gl=JP",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:32:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "三井住友銀行が提供する公式アプリです。 「口座開設（Oliveアカウント申込）」も三井住友銀行アプリがあれば来店・印鑑不要。 本人確認書類のご用意のみで、かんたんに口座開設のお申込が可能です。 残高や入出金明細の確認、振込・送金、SMBCダイレクト（インターネットバンキング）のサービスを簡単かつ安全にご利用いただけます。 SMBCセーフティパス（指紋や顔認証等）を利用してスムーズにログイン可能。24時間いつでもご利用することができます。 ■Oliveアカウントとは？ 以下5つのサービスを全てお申込いただいたお客さまへ、お得な口座特典に加え、各種特典を提供するパッケージサービスです。 ●残高別金利型普通預金または普通預金 ●SMBCダイレクト ●Web通帳（通帳不発行方式） ●SMBC ID ●Oliveフレキシブルペイ ※Oliveアカウントにご契約の場合、キャッシュカード機能とデビット・クレジット・ポイント払いのお支払機能が一体となった「マルチナンバーレスカード（Oliveフレキシブルペイ）」を発行いたします。 ============================ 【三井住友銀行アプリの主な機能】 ■口座開設 ■残高・入出金明細照会 ■振込・振替 ■ことら送金 ■税金・各種料金の払込 ■SMBCセーフティパス（生体認証ログイン） ■ワンタイムパスワード ■Oliveフレキシブルペイ ■デビットカード・クレジットカードの明細照会 ■各種（フレキシブルペイ・デビットカード・クレジットカード）利用通知・利用制限 ■SMBC日興証券口座の残高・明細照会 ■SMBC信託銀行口座の残高照会 ■SBI証券口座の残高・明細照会 ■Olive資産運用サービス ■マネーフォワード MEとの連携サービス ■PayPayとの連携サービス ■電話による運用ご相談(対象制限あり) ■Vポイントの残高確認・照会 ■Google Play連携等 ■通知 ■My通帳・カレンダー機能 等 もっとくわしいアプリの機能についてはこちら https://www.smbc.co.jp/kojin/spaplli/directapp/ 【ご注意】 ■対象端末 Android OS 8.0以降を搭載したdocomo、au、ソフトバンクモバイルの端末 ※ご使用端末を１度でもroot化いたしますと、本アプリが正常に起動・動作しない場合がございます。 ※ご使用端末のUSBデバッグがオンに設定されている場合、アプリが起動しないため、USBデバッグをオフにしてご利用ください。 ※タブレット端末で本サービスをご利用の場合、正常に動作しない可能性があります。 ※対応OSについては今後順次拡大予定です。 ■機種変更をする場合 アプリ内に保存されているデータを引き継ぐには、事前にSDカードへバックアップを保存する必要があります。 ■セキュリティについて インターネットバンキングをより安全にご利用いただくために、振込等の重要なお取引には、事前のSMBCセーフティパス登録またはワンタイムパスワードの入力が必要です。 https://www.smbc.co.jp/kojin/direct/securi/safetypass/ また、My通帳機能を利用している場合、入出金明細がアプリに保存されます。 スマートフォン本体の紛失等には十分ご注意いただき、紛失時にはSMBCダイレクトおよび登録サービスの利用停止手続を行ってください。 ■（ご参考）三井住友銀行アプリはこんな方におすすめです！ ・銀行に行かなくても、銀行口座の残高確認ができる銀行アプリを利用したい ・クレジットカードやデビットカードの利用履歴を元に支出管理したい ・通帳記帳を行わずに入出金管理をしたい ・SMBCダイレクトの機能も利用できる三井住友銀行アプリを使いたい ・メールアドレスや携帯電話番号あてに送金できることら送金に興味がある ・生体認証で安全かつ便利に使える銀行のアプリを探している ・インターネットバンキングをワンタイムパスワードで安心して使える銀行のアプリを探している ・銀行口座管理をアプリ1つで行いたい ・クレジットカードやデビットカードの明細をまとめて見られる残高照会アプリが欲しい ・銀行残高だけでなく、入出金明細も見ることができる銀行アプリで、収支管理を行いたい ・定期的にVポイントの残高確認を行い、計画的にVポイントを使用したい ・クレジットカードの利用明細を元に、出費管理ができる銀行のアプリを利用したい ・銀行口座の残高をスマホで確認したい ・定期預金や投資信託用の口座開設もアプリで行いたい ・三井住友銀行の口座に加えて、クレジットカードやデビットカードを連携し、入出金管理をしたい ・振込や引き落としなどの支払い管理もできる銀行アプリを利用したい ・インターネットバンキングでの振込先を登録しておきたい ・残高確認アプリで、口座残高照会はもちろん、収入管理や支出管理も行いたい ・不正ログイン対策として生体認証を使いたい ・1つのアプリ内でインターネットバンキングのワンタイムパスワードを発行できる銀行アプリを使いたい ・銀行口座番号なしで送金できる、ことら送金サービスを利用したい ・シンプルな通帳アプリよりも、銀行残高確認以外の機能が充実している通帳アプリを利用したい ・メインである三井住友銀行の口座に加え、ネット銀行の口座も複数あるので、入出金管理を1つのアプリで行いたい ・クレジットカード管理もデビットカード管理もできる便利な銀行口座管理アプリを探している ・銀行アプリで、より手軽にインターネットバンキングを利用できるものが欲しい ・預金管理がしやすい口座残高照会アプリを使いたい ・通帳記帳を行う時間がないので、通帳管理として入金管理も出金管理もできる通帳アプリを利用したい ・ことら送金を利用できる無料の銀行アプリを探している ・ネット銀行の口座も連携できる、収支管理に便利な銀行のアプリを探している ・残高照会、振込等、インターネットバンキングに関する操作をスムーズに行えるアプリが欲しい ・銀行のアプリでデビットカードやクレジットカードの申込も済ませたい ・クレジットカードの支払い日には、外出先でも銀行残高を確認しておきたい ・お礼メッセージを付けて送金ができる、ことら送金を利用してみたい ・入出金管理はもちろん、振込や銀行残高確認もできる銀行管理アプリを利用したい ・都市銀行アプリでネット銀行の口座も連携可能なものを探している ・現在WebでSMBCダイレクトを利用しているので、三井住友銀行アプリに切り替えたい ・銀行残高だけでなく、毎月の収支も同時に確認したい ・クレジットカードの利用履歴や、Web通帳で残高確認ができる銀行アプリを使いたい ・インターネットバンキング(SMBCダイレクト)の機能をアプリで利用したい ・銀行口座開設が簡単手続きで済む銀行アプリが欲しい ・デビットカード、クレジットカードの明細照会ができる三井住友銀行のサービスが知りたい ・安全かつ手間なく振込等を行いたい ・すぐ使えるワンタイムパスワードを利用したい ・入金や口座振替などの出金明細が見られる、銀行残高確認アプリが欲しい ・よく銀行振込をする機会があるので、銀行アプリで振込先を登録しておきたい ・残高照会をしたいが銀行に行く時間がない ・ほかの金融機関の口座情報も一覧で確認できる銀行アプリが欲しい ・Web通帳対応の通帳アプリで、いつでも残高確認できるようにしておきたい ・銀行やATMに行かなくても振込できるようにしたい ・いつでも入金、出金明細が確認できて、料金の払込も可能なアプリを使いたい ・かんたんに銀行口座開設ができるインターネットバンキングを探している ・送金アプリを利用し手数料を抑えたい ・簡単手続きで口座開設ができる便利なアプリを使いたい ・口座残高を見て預貯金を確認したい ・ネット銀行も連携できるアプリで銀行口座管理をしたい ・ことら送金サービスを利用し、相手にメッセージも一緒に届けたい ・時間をかけずにアプリで銀行口座開設を申し込みたい ・デビットカードがすぐ必要なのでアプリで手続きしたい ・近所に銀行がないためインターネットバンキングを利用したい ・Oliveアカウントでもっとお得にVポイントを貯めたい ・お給料日に、すぐ残高照会をして口座残高を確認したい ・銀行に行かずとも口座開設やクレジットカード発行ができる銀行アプリが欲しい ・手元にキャッシュカードがなくても銀行残高確認をできるようにしておきたい ・生体認証でログインできるアプリを使いたい ・ワンタイムパスワードを発行できるインターネットバンキングのアプリを使いたい ・口座開設をするために銀行に行く時間がないのでアプリを利用したい ・インターネットバンキングのアプリで銀行口座開設を済ませたい",
+      "analysis": {
+        "app_key": "google:jp.co.smbc.direct",
+        "summary_ko": "삼미츠이스미토모 은행의 공식 앱으로 계좌 개설, 잔액 조회, 송금 등 다양한 금융 서비스를 제공합니다. 생체 인증을 통한 안전한 로그인과 원타임 패스워드 기능을 지원하여 보안성을 강화했습니다. Olive 계좌를 통해 카드 기능과 포인트 관리 등 통합 금융 서비스를 이용할 수 있습니다.",
+        "features_ko": [
+          "앱을 통해 지점 방문 없이 비대면으로 계좌 개설이 가능합니다.",
+          "생체 인증(지문, 얼굴)을 통해 안전하고 빠르게 로그인할 수 있습니다.",
+          "계좌 잔액 확인 및 입출금 내역을 실시간으로 조회할 수 있습니다.",
+          "계좌 이체 및 송금 서비스를 간편하게 이용할 수 있습니다.",
+          "신용카드 및 데빗카드 이용 내역을 관리하고 제한 설정을 할 수 있습니다."
+        ],
+        "noteworthy_ko": "금융 앱으로서 보안과 사용자 편의성(생체 인증, 원타임 패스워드)을 동시에 잡으려는 노력이 돋보입니다. 다양한 금융 상품과 외부 서비스(증권, 포인트)를 하나의 앱으로 통합한 점이 개발 관점에서 복잡한 데이터 연동 구조를 시사합니다.",
+        "development_ko": "금융 앱은 높은 수준의 보안 기술(암호화, 위변조 방지)과 안정적인 서버 통신이 핵심입니다. 다양한 금융 API와의 연동 및 데이터 정합성 유지가 매우 중요하며, 사용자 인증 시스템의 신뢰성이 최우선입니다. 테스트 단계에서는 보안 취약점 점검과 다양한 기기에서의 호환성 테스트가 필수적입니다.",
+        "idea_ko": "사용자의 소비 패턴을 분석하여 예산 초과 시 알림을 주거나, 저축 목표 달성을 위한 시각적 그래프를 제공하는 자산 관리 기능을 강화할 수 있습니다.",
+        "highlights_ko": [
+          "생체 인증을 활용한 강력한 보안 및 간편 로그인.",
+          "계좌, 카드, 증권, 포인트를 통합 관리하는 올인원 금융 서비스."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 생체 인식 시스템",
+          "금융 데이터 암호화 및 보안 통신",
+          "실시간 계좌 입출금 데이터 동기화",
+          "송금 및 결제 처리 시스템",
+          "알림 및 푸시 서비스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 앱은 보안 사고 발생 시 치명적이므로 1인 개발로 구현하기에는 위험 요소가 너무 많습니다. 법적 규제 준수와 고도의 보안 인프라 구축이 필요하여 개인 개발자가 복제하기에는 부적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "로그인 기능",
+            "잔액 조회",
+            "입출금 내역 표시"
+          ],
+          "defer": [
+            "계좌 개설 기능",
+            "외부 증권 연동",
+            "생체 인증 시스템"
+          ],
+          "risks": [
+            "보안 취약점 및 해킹 위험",
+            "금융 데이터 무결성 유지 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가계부 시뮬레이터",
+            "concept": "실제 은행 연동 없이 수동으로 입출금을 기록하고 예산을 관리하는 연습용 앱입니다.",
+            "first_step": "로컬 데이터베이스에 입출금 내역을 저장하고 합계를 계산하는 기능을 만듭니다."
+          },
+          {
+            "title": "금융 용어 사전",
+            "concept": "어려운 금융 용어를 쉽게 풀이해 주는 교육용 앱입니다.",
+            "first_step": "용어 데이터베이스를 구축하고 검색 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "금융 앱의 UI/UX 설계와 데이터 관리 구조를 공부하기에 좋습니다. 하지만 실제 금융 서비스 개발은 보안과 법적 책임이 따르므로 학습용으로만 접근하는 것을 강력히 권장합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 보안 암호화 알고리즘이나 서버 아키텍처, 외부 금융 기관과의 API 연동 방식에 대한 기술적 정보가 없습니다. 또한, 실제 금융 거래를 위한 법적 준수 사항은 명시되어 있지 않습니다.",
+        "name": "三井住友銀行アプリ",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=jp.co.smbc.direct&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 84,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
     }
   }
 }

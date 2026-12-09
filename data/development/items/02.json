@@ -30613,6 +30613,535 @@
         "thoughtsTokenCount": 3031,
         "serviceTier": "standard"
       }
+    },
+    "itch:1e32b2c07805ae5a25b6": {
+      "app_key": "itch:1e32b2c07805ae5a25b6",
+      "name": "CC0 Seamless PBR Materials Pack (glTF ORM + OpenGL & DirectX Normals) [Free]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://almighty3d.itch.io/cc0-seamless-pbr-materials-pack",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:1e32b2c07805ae5a25b6",
+        "product_kind": "game",
+        "original_experience_ko": "원본은 게임 엔진(Godot, Unity, Unreal 등)에서 활용할 수 있는 20개의 무손실 심리스 PBR 텍스처 팩(돌, 벽돌, 강철, 오크 등)을 제공하는 에셋 제품이며, 개발자가 3D 환경을 구축할 때 필요한 기초 재질 에셋을 공급하는 목적을 가집니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 돌, 벽돌, 강철, 오크 등의 재질을 포함한 20개의 무손실 심리스 PBR 맵이며, Godot 4, Unity, Unreal, Three.js 환경과 glTF ORM, OpenGL/DirectX 노멀 맵 형식을 지원합니다.",
+          "한계점: 텍스처의 실제 해상도, 비트 심도, 최적화 상태 등 세부 스펙은 스토어 설명만으로 정확히 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "다양한 표준 게임 엔진 및 포맷(glTF, OpenGL, DirectX)을 고려한 범용적 에셋 구성 방식",
+          "반복 타일링이 가능한 심리스 텍스처를 통해 3D 공간의 시각적 완성도를 효율적으로 높이는 실용성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "텍스처 매니저: PBR 퍼즐 랩",
+            "core_idea_ko": "플레이어가 텍스처 채널(Albedo, Normal, Roughness, Metallic)을 조합하고 조정하여 요구되는 물리적 질감(돌, 벽돌, 금속 등)을 완성하는 3D 모바일 퍼즐 게임입니다.",
+            "what_to_keep_ko": "원본의 PBR 재질 테마(돌, 벽돌, 철, 목재)와 노멀/ORM 맵의 물리적 특성 개념을 게임 규칙으로 계승합니다.",
+            "what_to_change_ko": "정적 에셋 다운로드 형태에서 벗어나, 채널 배합과 타일링 조정을 통해 질감을 맞추는 인터랙티브 퍼즐 플레이로 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 주어진 3D 오브젝트에 슬라이더로 러프니스와 노멀 강도를 조절하고 텍스처를 매핑해 목표 질감과 일치하는지 피드백을 받는 흐름입니다.",
+            "key_features_ko": [
+              "채널별 텍스처 레이어 조합 시스템",
+              "물리 기반 반사 및 노멀 맵 실시간 적용 뷰어",
+              "재질 정확도 판정 및 스테이지 클리어 방식"
+            ],
+            "solo_mvp_and_effort_ko": "Godot 또는 Unity 모바일 환경에서 기본 3D 셰이더와 2D 슬라이더 UI를 구현합니다. 1인 개발로 핵심 퍼즐 로직 중심의 MVP 제작이 가능합니다.",
+            "strengths_limits_ko": "장점은 직관적인 PBR 원리 학습과 퍼즐의 결합이며, 약점은 셰이더 연산 성능 최적화와 대중성 확보의 한계입니다."
+          },
+          {
+            "title_ko": "인디 텍스처 타이쿤: 심리스 워크샵",
+            "core_idea_ko": "다양한 게임 엔진의 요구 조건에 맞춰 심리스 텍스처와 PBR 맵을 제작·납품하고 스튜디오를 성장시키는 경영 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "Godot, Unity, Unreal 등 다중 엔진 타겟과 다양한 재질(오크, 강철, 벽돌 등)의 에셋 분류 체계를 계승합니다.",
+            "what_to_change_ko": "단순 에셋 패키지 제공을 넘어, 클라이언트 주문에 맞춰 최적의 PBR 패키지를 조합하고 배포하는 경영 시뮬레이션 규칙을 결합합니다.",
+            "mobile_use_or_play_ko": "의뢰를 받아 필요한 재질과 포맷(glTF 등)을 선택한 뒤, 타일링과 노멀 맵을 최적화하여 납품하고 수익을 얻는 터치 기반 흐름입니다.",
+            "key_features_ko": [
+              "엔진별 호환성 맞춤형 에셋 가공 시스템",
+              "랜덤 의뢰 및 스튜디오 자원 관리",
+              "텍스처 품질 업그레이드 트리"
+            ],
+            "solo_mvp_and_effort_ko": "2D UI 중심의 경영 타이쿤 구조로, 텍스처 생성 시각화는 간단한 2D 쉐이더 프리뷰로 대체하여 1인 개발 부담을 경감합니다.",
+            "strengths_limits_ko": "장점은 중독성 있는 타이쿤 루프와 에셋 테마의 신선함이며, 약점은 실제 PBR 기술과 게임플레이의 연계성이 다소 추상적일 수 있다는 점입니다."
+          },
+          {
+            "title_ko": "패브릭 & 스톤: 3D 인테리어 매치",
+            "core_idea_ko": "빈 공간의 3D 구조물(벽, 바닥, 기둥)에 알맞은 심리스 PBR 텍스처를 적용하여 인테리어 미션을 완수하는 공간 디자인 퍼즐 게임입니다.",
+            "what_to_keep_ko": "돌, 벽돌, 강철, 오크 등 원본 패키지의 핵심 재질 테마와 심리스 타일링의 연속성 개념을 계승합니다.",
+            "what_to_change_ko": "개발자용 에셋 팩을 일반 대중이 즐길 수 있는 방 꾸미기 및 리노베이션 퍼즐 규칙으로 변형합니다.",
+            "mobile_use_or_play_ko": "미완성 3D 룸에서 빈 벽면을 터치하고, 인벤토리에서 적절한 PBR 텍스처를 선택해 드래그 앤 드롭으로 적용하여 조명에 따른 질감 변화를 확인하는 흐름입니다.",
+            "key_features_ko": [
+              "드래그 앤 드롭 텍스처 매핑",
+              "조명 환경에 따른 PBR 실시간 시각 효과",
+              "인테리어 완성도 채점 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "유니티/고도 엔진의 기본 프리미티브 3D 모델과 심리스 텍스처 셰이더를 활용해 5개 이내의 스테이지로 구성된 MVP를 구축합니다.",
+            "strengths_limits_ko": "장점은 직관적인 시각적 만족감과 대중성 확보이며, 약점은 고도화된 3D 그래픽 렌더링 성능에 따른 모바일 최적화 과제입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 PBR 채널 원리를 활용한 테크니컬 퍼즐로 교육성과 깊이가 있으나 대중성이 낮고, 두 번째 아이디어는 타이쿤 장르로 확장성이 좋으나 원본 에셋과의 직관적 연결이 약합니다. 세 번째 아이디어는 심리스 재질과 3D 공간을 결합해 시각적 만족도와 대중성을 모두 잡는 균형 잡힌 모델이며, 제작 난이도는 세 번째가 중간 수준입니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "'패브릭 & 스톤: 3D 인테리어 매치'는 원본의 핵심인 '심리스 PBR 재질(돌, 벽돌, 강철, 오크)'의 특성을 가장 직관적으로 일반 유저의 플레이 경험(공간 꾸미기)으로 확장했기 때문입니다. 3D 타일링과 빛에 따른 반사 효과를 모바일 터치 환경에서 구현하기 적합하며, 1인 개발자가 MVP를 검증하기에 시각적 피드백이 명확합니다. 다만 모바일 기기에서의 실시간 셰이더 부하를 조절해야 하는 불확실성이 남습니다.",
+        "next_questions_ko": [
+          "모바일 환경에서 PBR 셰이더(러프니스, 노멀맵)를 성능 저하 없이 여러 오브젝트에 실시간 적용할 수 있는가?",
+          "심리스 텍스처의 타일링 반복 패턴을 유저가 어색하지 않게 인지하도록 UI/UX를 어떻게 구성할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-09T10:39:43+09:00",
+      "brief_quota_day": "2026-12-09",
+      "brief_usage": {
+        "promptTokenCount": 1168,
+        "candidatesTokenCount": 2025,
+        "totalTokenCount": 6278,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1168
+          }
+        ],
+        "thoughtsTokenCount": 3085,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:1e32b2c07805ae5a25b6",
+        "product_kind": "game",
+        "selected_concept_title_ko": "패브릭 & 스톤: 3D 인테리어 매치",
+        "project_goal_and_audience_ko": "본 게임은 모바일 환경에서 3D 공간을 다양한 PBR 텍스처(돌, 벽돌, 강철, 오크 등)로 꾸미며 인테리어 미션을 해결하는 캐주얼 공간 디자인 퍼즐 게임입니다. 퍼즐과 인테리어에 관심이 있는 대중적 유저층을 대상으로 하며, 직관적인 터치 조작과 빛에 따른 실시간 질감 변화를 통해 시각적 만족감을 제공합니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 원본 패키지가 제공하는 돌, 벽돌, 강철, 오크 등 핵심 재질 테마와 반복 타일링이 가능한 심리스 텍스처 개념을 그대로 계승합니다. 새로운 개선 요소: 개발자용 리소스 팩을 일반 유저가 즐기는 3D 방 꾸미기 및 리노베이션 퍼즐 규칙으로 변형하여, 미션 조건에 맞는 텍스처 매칭과 조명 활용 재미를 더했습니다.",
+        "core_user_experience_ko": "유저는 3D로 구현된 빈 방의 벽면, 바닥, 기둥 등의 구조물을 터치해 선택합니다. 인벤토리에서 원본의 PBR 재질(오크 우드, 붉은 벽돌, 거친 돌 등) 아이콘을 드래그 앤 드롭하여 해당 면에 적용합니다. 시스템은 텍스처 타일링을 즉시 반영하고, 방 안의 조명 각도와 강도에 따른 노멀 및 러프니스 효과를 실시간으로 계산해 시각적 피드백을 제공합니다. 미션에서 요구하는 분위기 점수를 달성하면 클리어됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "드래그 앤 드롭 텍스처 매핑",
+            "user_action_and_behavior_ko": "유저가 인벤토리의 PBR 텍스처 카드를 3D 구조물 표면으로 드래그하면, 해당 면에 UV 매핑을 통해 심리스 타일링 텍스처가 즉시 입혀지고 시각적 만족감을 줍니다.",
+            "practical_implementation_ko": "Unity 또는 Godot 엔진의 기본 3D 프리미티브 및 레이캐스트를 활용한 터치 감지 로직 구현. 셰이더 그래프를 통해 베이스 컬러, 노멀 맵, ORM 맵 연동."
+          },
+          {
+            "feature_ko": "조명 환경별 실시간 PBR 시각 효과",
+            "user_action_and_behavior_ko": "방 안의 광원 위치를 조절하거나 시간에 따른 빛의 각도가 바뀔 때, 강철의 메탈릭 반사나 돌의 거친 노멀 맵 음영이 실시간으로 반응하여 몰입감을 높입니다.",
+            "practical_implementation_ko": "모바일 최적화를 고려한 라이트웨이트 렌더 파이프라인(URP) 설정 및 표준 PBR 셰이더 활용으로 연산 부하 최소화."
+          },
+          {
+            "feature_ko": "인테리어 완성도 채점 시스템",
+            "user_action_and_behavior_ko": "스테이지별 요구 조건(예: 따뜻한 오크 우드와 밝은 벽돌의 조화)에 맞춰 각 면의 재질 배치가 완료되면, 점수를 산정하고 클리어 여부를 판정합니다.",
+            "practical_implementation_ko": "각 면에 할당된 텍스처 ID와 미션 목표 데이터를 비교하는 간단한 조건 판정 함수 작성."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스테이지 선택 화면",
+            "contents_and_actions_ko": "리노베이션이 필요한 3D 방 목록 카드 표시, 스테이지 선택 시 게임 플레이 화면으로 이동."
+          },
+          {
+            "screen_ko": "3D 인테리어 퍼즐 플레이 화면",
+            "contents_and_actions_ko": "3D 방 뷰어(회전/줌 가능), 하단 텍스처 인벤토리 바, 현재 미션 조건 및 점수 UI. 구조물 터치 및 드래그 작업 수행."
+          },
+          {
+            "screen_ko": "결과 및 보상 팝업",
+            "contents_and_actions_ko": "최종 인테리어 점수, 별점, 다음 스테이지 해제 안내."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 앱 개발에 유리하고 3D 셰이더 및 PBR 렌더링 지원이 강력한 Unity(URP) 또는 Godot 4 엔진을 채택합니다. 핵심 로직은 터치 입력 처리와 레이캐스트를 통한 3D 오브젝트 선택, 그리고 PBR 머티리얼 프로퍼티 블록 제어 모듈로 구성됩니다. 대안으로는 가벼운 2.5D 타일 퍼즐 방식으로 전환하는 방법이 있으나 원본 PBR 에셋의 특성인 3D 질감 표현을 위해 3D 방식을 유지합니다.",
+        "data_and_storage_ko": [
+          "StageData (스테이지 번호, 목표 조건, 초기 구조물 정보) - 앱 실행 시 로컬 JSON 파일에서 읽기.",
+          "MaterialData (텍스처 고유 ID, 베이스맵/노멀맵/ORM맵 에셋 경로) - 인벤토리 구성용 데이터 객체.",
+          "PlayerProgress (클리어한 스테이지 목록, 획득 별점) - SharedPreferences 또는 SQLite를 통해 로컬 영구 저장."
+        ],
+        "mvp_scope_ko": "3개의 서로 다른 3D 방 구조물(원룸 형태), 원본 패키지에서 선별된 4가지 핵심 PBR 텍스처(오크 우드, 벽돌, 거친 돌, 브러시드 스틸), 그리고 기본적인 드래그 앤 드롭 매핑과 단일 광원 환경으로 구성된 MVP를 제작합니다. 복잡한 커스텀 가구 배치나 다중 광원 편집 기능은 제외하여 1인 개발 소요 시간을 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 환경 세팅 및 3D 방 모델링",
+            "deliverable_and_check_ko": "기본 3D 룸 프리미티브 제작 및 URP 조명 설정. 카메라 회전 및 터치 레이캐스트 동작 확인."
+          },
+          {
+            "stage_ko": "텍스처 임포트 및 PBR 셰이더 연동",
+            "deliverable_and_check_ko": "돌, 벽돌, 강철, 오크 텍스처를 프로젝트에 임포트하고 타일링 및 노멀 맵 적용 상태 확인."
+          },
+          {
+            "stage_ko": "인벤토리 및 드래그 앤 드롭 매핑 로직 구현",
+            "deliverable_and_check_ko": "하단 UI 인벤토리에서 터치 드래그 시 3D 표면으로 텍스처가 전환되는 인터랙션 검증."
+          },
+          {
+            "stage_ko": "미션 채점 시스템 및 UI 연동",
+            "deliverable_and_check_ko": "스테이지 클리어 조건 판정 및 결과 팝업, 로컬 데이터 저장 기능 통합."
+          }
+        ],
+        "possible_extensions_ko": "핵심 플레이를 안정화한 후, 유저가 직접 조명의 색상과 각도를 미세 조정하는 포토 모드, 커스텀 가구 배치 기능, 추가 텍스처 팩 확장 등을 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기에서 다수의 PBR 텍스처(노멀, ORM 맵 포함)를 실시간 렌더링할 때 발생하는 드로우 콜 및 성능 저하 리스크.",
+          "작은 모바일 화면에서 3D 구조물의 특정 면을 정확히 터치하고 드래그하는 UX의 직관성 개선 여부.",
+          "텍스처 타일링 스케일을 유저가 직접 조절하게 할 것인지 스테이지별 고정할 것인지에 대한 기획 미확정 사항."
+        ],
+        "draft_status_ko": "본 문서는 '패브릭 & 스톤: 3D 인테리어 매치' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 코드 구현, 물리 및 셰이더 성능 테스트는 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-09T10:40:03+09:00",
+      "plan_quota_day": "2026-12-09",
+      "plan_usage": {
+        "promptTokenCount": 1850,
+        "candidatesTokenCount": 2051,
+        "totalTokenCount": 9008,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1850
+          }
+        ],
+        "thoughtsTokenCount": 5107,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.dbk.pri.go.browser": {
+      "app_key": "google:com.dbk.pri.go.browser",
+      "name": "Go Browser - Fast & Safe",
+      "developer": "DBK Entertainment",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.dbk.pri.go.browser&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.dbk.pri.go.browser",
+        "product_kind": "app",
+        "original_experience_ko": "원본 앱은 웹 브라우징 기능에 파일 관리, 시크릿 모드, 실시간 뉴스 및 날씨 정보 등 일상생활에 유용한 부가 도구를 결합한 올인원 모바일 브라우저입니다. 사용자가 여러 앱을 전환하지 않고 하나의 인터페이스 내에서 정보를 검색하고 일상적인 확인 작업을 처리하는 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 웹 브라우징, 시크릿 모드, 파일 관리자, 뉴스 및 날씨 정보 위젯 기능이 포함되어 있음을 공식적으로 확인할 수 있습니다.",
+          "사용된 내부 웹 엔진의 종류(예: 안드로이드 기본 WebView), 보안 정책의 구체적 구현 방식, 뉴스 및 날씨 데이터 제공을 위한 외부 API 출처는 스토어 정보만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "웹 브라우저라는 기본 진입점을 활용하여 뉴스, 날씨, 파일 관리 등 자주 쓰는 도구를 하나의 앱 안에 결합해 사용자의 앱 전환 피로도를 낮추는 구조.",
+          "공용 기기나 보안이 필요한 상황에서 로컬 기록을 남기지 않는 시크릿 모드를 통해 개인정보 보호 니즈를 충족하는 방식."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "리서치 스크랩 브라우저",
+            "core_idea_ko": "웹서핑 중 필요한 정보와 파일, 관심 뉴스, 그리고 지역 날씨를 단순 다운로드가 아니라 지식 관리 구조로 자동 분류하여 저장해 주는 리서치 전용 브라우저 앱.",
+            "what_to_keep_ko": "브라우저 기반 위에 유틸리티(날씨, 파일, 뉴스)를 통합하는 구조와 시크릿 모드를 통한 개인정보 보호 기능을 계승합니다.",
+            "what_to_change_ko": "단순한 파일 관리자 대신, 웹 페이지 전체 캡처, 텍스트 하이라이트 추출, 소스 URL 자동 연동 스크랩북 시스템으로 고도화합니다.",
+            "mobile_use_or_play_ko": "사용자가 유용한 기사나 자료를 발견하면 하단 스크랩 버튼을 눌러 프로젝트별 폴더에 저장하고, 브라우저 홈 화면에서 해당 프로젝트 관련 날씨 및 최신 트렌드 키워드를 함께 모아보는 흐름입니다.",
+            "key_features_ko": [
+              "프로젝트별 웹 페이지 및 텍스트 자동 스크랩",
+              "오프라인 리딩용 웹 아카이빙",
+              "출처 URL 및 메모 동기화 관리"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 기본 WebView를 활용하고 로컬 SQLite에 스크랩 데이터와 메타데이터를 저장하는 구조로, 1인 개발자가 핵심 스크랩 및 태깅 기능을 중심으로 3~4주 내 MVP 구현 가능.",
+            "strengths_limits_ko": "연구원, 학생 등 리서치가 잦은 타겟에게 명확한 효용을 주나, 일반 대중의 범용 브라우저 대비 사용 목적이 좁아지는 한계가 있음."
+          },
+          {
+            "title_ko": "로컬 프라이버시 미디어 브라우저",
+            "core_idea_ko": "시크릿 브라우징과 파일 관리 기능을 결합하여, 웹에서 다운로드한 민감한 미디어(이미지, 문서)를 외부 앱에 노출시키지 않고 자체 암호화된 볼트 공간에서 안전하게 관리하는 브라우저 앱.",
+            "what_to_keep_ko": "브라우징 세션 종료 시 기록을 지우는 시크릿 모드와 다운로드 파일 관리 기능의 결합 방식을 유지합니다.",
+            "what_to_change_ko": "일반 파일 관리 기능을 보안 중심의 암호화 볼트와 미디어 전용 프라이빗 뷰어로 개편하여 개인정보 보호 수준을 대폭 강화합니다.",
+            "mobile_use_or_play_ko": "시크릿 브라우저로 웹을 탐색하다가 특정 미디어를 다운로드하면, 생체 인증(지문)을 거쳐야만 열람할 수 있는 암호화된 내부 폴더로 즉시 격리 및 보관되는 흐름입니다.",
+            "key_features_ko": [
+              "생체 인증 연동 프라이빗 파일 볼트",
+              "외부 갤러리/탐색기 스캔 방지 메타데이터 처리",
+              "웹 다운로드 자동 암호화 파이프라인"
+            ],
+            "solo_mvp_and_effort_ko": "Android Storage API와 AES 암호화 라이브러리를 결합하여 구현하며, 파일 암호화 성능 최적화에 주의가 필요하나 1인 개발 시 4~5주 소요.",
+            "strengths_limits_ko": "확실한 프라이버시 니즈를 공략할 수 있으나, 안드로이드 파일 시스템 권한 정책 변경에 따른 대응과 암호화 키 분실 시 데이터 복구 불가 문제 등의 리스크 존재."
+          },
+          {
+            "title_ko": "일상 루틴 브리핑 브라우저",
+            "core_idea_ko": "날씨 정보와 맞춤형 뉴스를 브라우저 메인 화면과 푸시 알림으로 결합하여, 출퇴근이나 외출 전 필요한 일상의 핵심 정보와 관심 웹 사이트 서핑을 한 번에 해결하는 라이프스타일 브라우저 앱.",
+            "what_to_keep_ko": "브라우저 안에서 날씨와 뉴스를 함께 제공하여 사용자가 여러 앱을 이탈하지 않도록 만드는 올인원 체류 시간 확보 구조를 계승합니다.",
+            "what_to_change_ko": "정적이고 단편적인 뉴스/날씨 나열을 벗어나, 사용자의 위치 기반 날씨와 관심사 키워드에 맞춘 개인화 루틴 브리핑 대시보드로 전면 개편합니다.",
+            "mobile_use_or_play_ko": "아침에 앱을 실행하면 오늘의 날씨에 따른 외출 팁, 맞춤 뉴스 브리핑이 대시보드 형태로 먼저 표시되고, 터치 한 번으로 즐겨찾기된 뉴스 소스나 검색창으로 진입하는 흐름입니다.",
+            "key_features_ko": [
+              "위치/시간대별 맞춤형 날씨 및 생활 지수 브리핑",
+              "키워드 기반 개인화 뉴스 피드 대시보드",
+              "원클릭 외출 준비 체크리스트 연동 웹 탭"
+            ],
+            "solo_mvp_and_effort_ko": "공공 날씨 API 연동과 RSS 기반 뉴스 피드 파서, Android WebView를 조합하여 3주 내 MVP 완성 가능.",
+            "strengths_limits_ko": "대중적인 유용성이 높아 진입 장벽이 낮지만, 대형 포털이나 기존 날씨/뉴스 전용 앱과의 차별화 요소를 확보하지 못하면 경쟁력이 떨어질 위험이 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 모두 원본의 웹 브라우저 및 부가 유틸리티 통합 구조를 유지하면서 타겟 사용자와 목적에 따라 차별화되었습니다. 리서치 스크랩 브라우저는 정보 수집과 생산성에 집중하고, 로컬 프라이버시 미디어 브라우저는 보안과 파일 암호화에 특화되었으며, 일상 루틴 브리핑 브라우저는 대시보드 형태의 일상 정보 소비에 초점을 맞춥니다. 제작 난이도는 전반적으로 WebView와 API 연동 수준으로 1인 개발이 가능하나, 보안 볼트 개념의 구현 난이도가 가장 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "일반적인 브라우저나 대형 포털 앱과 명확히 차별화되는 리서치 및 지식 관리 목적의 유틸리티 기능을 결합하여, 단순한 웹 서핑을 넘어 생산성 도구로 확장할 수 있습니다. 1인 개발자가 Android WebView와 로컬 DB를 활용해 핵심 기능을 안정적으로 구현하기에 현실적이며, 과도한 외부 서버 인프라 없이도 높은 효용을 제공할 수 있습니다.",
+        "next_questions_ko": [
+          "WebView 내에서 텍스트 선택 및 하이라이트 데이터를 안정적으로 추출하고 가공하는 기술적 제약 사항은 무엇인가?",
+          "로컬 스크랩 데이터의 용량이 커질 때 앱 성능 저하를 방지하기 위한 효율적인 데이터베이스 설계 방안은 무엇인가?",
+          "기본 브라우저로서의 기본적인 쿠키 및 세션 관리 정책을 어떻게 설정해야 사용자 불편을 최소화할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-09T10:58:29+09:00",
+      "brief_quota_day": "2026-12-09",
+      "brief_usage": {
+        "promptTokenCount": 1807,
+        "candidatesTokenCount": 2045,
+        "totalTokenCount": 6727,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1807
+          }
+        ],
+        "thoughtsTokenCount": 2875,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.dbk.pri.go.browser",
+        "product_kind": "app",
+        "selected_concept_title_ko": "리서치 스크랩 브라우저",
+        "project_goal_and_audience_ko": "논문, 리포트, 시장 조사 등 웹 리서치를 자주 수행하는 대학생, 연구원, 직장인을 위한 생산성 특화 모바일 웹 브라우저입니다. 웹서핑 중 필요한 정보와 파일, 관심 뉴스, 지역 날씨를 단순 다운로드가 아닌 지식 관리 구조로 자동 분류하여 저장해 주어, 정보 수집과 정리의 번거로움을 줄이고 생산성을 높여줍니다.",
+        "source_relation_and_difference_ko": "원본 Go Browser의 장점인 웹 브라우저 기반 위에 유틸리티(날씨, 뉴스)를 통합하는 구조와 시크릿 모드를 통한 개인정보 보호 기능을 그대로 유지합니다. 차별점으로는 단순 파일 관리자 대신 웹 페이지 전체 캡처, 텍스트 하이라이트 추출, 소스 URL 자동 연동 스크랩북 시스템과 프로젝트별 태깅 기능을 도입하여 리서치 생산성 도구로 고도화했습니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행해 일반적인 웹 서핑을 하다가 유용한 기사나 논문, 자료를 발견하면 하단의 '스크랩' 버튼을 누릅니다. 시스템은 해당 페이지의 HTML 텍스트, 대표 이미지, 원본 URL을 추출하여 사용자가 지정한 프로젝트 폴더에 로컬 DB로 저장합니다. 홈 화면에서는 최근 스크랩 목록과 함께 해당 프로젝트와 연관된 날씨 정보 및 키워드 뉴스를 한눈에 확인하며 리서치 흐름을 끊지 않고 이어갈 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "프로젝트별 웹 페이지 및 텍스트 자동 스크랩",
+            "user_action_and_behavior_ko": "웹서핑 중 스크랩 버튼 터치 시, 페이지 본문과 URL, 메타데이터가 파싱되어 선택한 프로젝트 폴더에 저장되며, 사용자에게 저장 완료 토스트 피드백과 함께 폴더 내 누적 건수를 표시합니다.",
+            "practical_implementation_ko": "Android WebView의 evaluateJavascript를 활용해 DOM에서 핵심 텍스트와 메타 태그를 추출하고, Jsoup 또는 자체 정제 파서를 통해 로컬 SQLite DB에 저장합니다."
+          },
+          {
+            "feature_ko": "오프라인 리딩용 웹 아카이빙 및 하이라이트",
+            "user_action_and_behavior_ko": "스크랩된 웹 페이지를 인터넷 연결 없이도 원본 레이아웃 그대로 읽을 수 있으며, 중요 텍스트를 드래그하여 형광펜 효과와 메모를 추가할 수 있습니다.",
+            "practical_implementation_ko": "WebView.saveWebArchive() 기능을 활용하여 MHTML 형식으로 로컬 스토리지에 파일을 저장하고, 하이라이트 정보는 선택 영역의 Start/End Offset 좌표를 JSON 형태로 DB에 기록합니다."
+          },
+          {
+            "feature_ko": "통합 홈 및 리서치 대시보드",
+            "user_action_and_behavior_ko": "브라우저 새 탭 또는 홈 화면에서 최근 스크랩한 프로젝트 리스트, 즐겨찾는 뉴스 카테고리, 현재 지역 날씨를 동시에 조회하여 리서치 작업의 진입점으로 활용합니다.",
+            "practical_implementation_ko": "Jetpack Compose 기반의 대시보드 UI를 구성하고, 가벼운 오픈 API(날씨/뉴스)를 연동하거나 캐싱 처리하여 오프라인 상태에서도 기본 UI가 깨지지 않도록 설계합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "브라우저 홈 및 대시보드 화면",
+            "contents_and_actions_ko": "검색창, 최근 프로젝트 폴더 바로가기, 날씨 위젯, 맞춤 뉴스 피드가 표시되며, 검색어 입력 시 웹 검색 또는 기존 스크랩 검색으로 분기됩니다."
+          },
+          {
+            "screen_ko": "웹 서핑 및 스크랩 액션 바 화면",
+            "contents_and_actions_ko": "상단 주소창, 하단 네비게이션(뒤로, 앞으로, 홈, 스크랩 버튼, 탭 관리)이 위치하며, 스크랩 버튼 터치 시 프로젝트 폴더 선택 팝업이 노출됩니다."
+          },
+          {
+            "screen_ko": "프로젝트별 스크랩함 및 지식 관리 화면",
+            "contents_and_actions_ko": "폴더별로 분류된 스크랩 카드 리스트, 저장된 원문 보기, 하이라이트/메모 목록 조회 및 외부 공유 기능이 제공됩니다."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin, Jetpack Compose)와 WebView 조합을 선택합니다. 1인 개발 시 크로스플랫폼 브릿지 이슈를 최소화하고 안드로이드 시스템 파일 시스템 및 SQLite(Room)와의 원활한 연동을 위해서입니다. 대안으로 Flutter를 고려할 수 있으나 WebView 패키지의 커스텀 제어와 MHTML 저장 안정성 측면에서 네이티브 구현이 유리합니다.",
+        "data_and_storage_ko": [
+          "Project 테이블: id(PK), title(프로젝트명), created_at(생성일), color_code(라벨 색상)",
+          "ScrapItem 테이블: id(PK), project_id(FK), url(출처), title(페이지 제목), mhtml_path(로컬 파일 경로), summary_text(요약), created_at",
+          "Highlight 테이블: id(PK), scrap_id(FK), selected_text(텍스트), note(메모), position_data(위치 정보)",
+          "모든 데이터는 앱 내부 사설 저장소(App-specific Storage)와 Room DB에 저장되며, 네트워크 연결 시 선택적으로 클라우드 백업(추후 확장)을 고려합니다."
+        ],
+        "mvp_scope_ko": "기본적인 URL 주소 입력 및 웹 서핑 기능, 단일 레벨 프로젝트 폴더 생성, 웹 페이지 MHTML 저장 및 텍스트 스크랩, 로컬 Room DB 조회 기능까지만 포함합니다. 클라우드 동기화, 복잡한 PDF 파싱, 실시간 뉴스 API 고도화 등은 MVP 단계에서 제외하여 3~4주 내 안정적인 프로토타입 완성을 목표로 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "기본 브라우저 뼈대 및 WebView 구축",
+            "deliverable_and_check_ko": "주소 입력, 탭 전환, 기본 웹페이지 렌더링이 정상 작동하는지 확인하고 에뮬레이터에서 테스트."
+          },
+          {
+            "stage_ko": "로컬 DB(Room) 및 스크랩 엔진 연동",
+            "deliverable_and_check_ko": "웹페이지 저장 시 MHTML 파일이 로컬에 생성되고 메타데이터가 DB에 정확히 기록되는지 로그 및 파일 탐색기로 확인."
+          },
+          {
+            "stage_ko": "프로젝트 관리 및 대시보드 UI 구현",
+            "deliverable_and_check_ko": "Jetpack Compose로 홈 대시보드와 스크랩함 UI를 구축하고, 폴더별 필터링 기능이 의도대로 동작하는지 검증."
+          }
+        ],
+        "possible_extensions_ko": "웹 페이지 내 이미지 다운로드 및 로컬 갤러리 연동, PDF 파일 다이렉트 뷰어 및 하이라이트 기능, 크롬 브라우저 북마크 가져오기/내보내기, Notion 또는 Obsidian 등 외부 지식 관리 툴과의 연동 API 지원.",
+        "risks_and_open_decisions_ko": [
+          "일부 보안 웹사이트나 SPA(Single Page Application) 구조의 웹페이지에서 saveWebArchive() 호출 시 레이아웃이 깨지거나 스타일이 유실될 수 있는 기술적 리스크가 존재합니다.",
+          "뉴스 및 날씨 API의 무료 티어 제한 및 유지 비용에 대한 구체적인 대안(로컬 캐싱 및 파싱 주기 조절)을 추후 확정해야 합니다.",
+          "사용자 기기의 저장소 용량 부족 시 MHTML 파일 관리 정책(오래된 파일 압축 또는 삭제 안내)에 대한 정책 결정을 남겨 둡니다."
+        ],
+        "draft_status_ko": "본 문서는 '리서치 스크랩 브라우저'의 1인 모바일 개발을 위한 개념 설계 초안이며, 실제 구현 및 사용자 플레이테스트, 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-09T10:58:46+09:00",
+      "plan_quota_day": "2026-12-09",
+      "plan_usage": {
+        "promptTokenCount": 2460,
+        "candidatesTokenCount": 2014,
+        "totalTokenCount": 7302,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2460
+          }
+        ],
+        "thoughtsTokenCount": 2828,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.pdfreader.pdfeditor.pdfviewer.document": {
+      "app_key": "google:com.pdfreader.pdfeditor.pdfviewer.document",
+      "name": "PDF 리더 및 편집기: PDF 보기",
+      "developer": "MoranJiyounge",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.pdfreader.pdfeditor.pdfviewer.document&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.pdfreader.pdfeditor.pdfviewer.document",
+        "product_kind": "app",
+        "original_experience_ko": "모바일 환경에서 PDF를 비롯한 다양한 문서(HWP, Word, Excel 등)를 열람, 편집, 스캔, 서명, 병합 및 관리하는 올인원 문서 생산성 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 PDF, HWP, Word, Excel, PPT 등 다중 포맷 지원, 뷰어, 주석 편집, 스캔, 병합, 분할, 보안 폴더 기능이 명시되어 있습니다.",
+          "실제 사용된 PDF 렌더링 엔진의 종류, 파일 암호화 및 보안 처리의 구체적 방식, 데이터 로컬 처리 여부 등 세부 기술적 근거는 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "여러 문서 포맷을 하나의 앱 환경에서 통합 관리할 수 있는 접근성.",
+          "모바일 카메라 스캔부터 하이라이트, 주석, 전자 서명까지 이어지는 실무 중심의 워크플로우."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포켓 지출증빙 PDF 메이커",
+            "core_idea_ko": "일반적인 문서 리더에서 벗어나 영수증, 청구서, 지출결의서 스캔과 데이터 추출에 특화되어 월별 정산용 PDF 리포트를 자동으로 생성하는 생산성 앱입니다.",
+            "what_to_keep_ko": "카메라를 이용한 문서 스캔, PDF 병합 및 관리 기능을 계승하여 문서화 과정을 간소화합니다.",
+            "what_to_change_ko": "단순 보기 기능 대신 OCR 텍스트 인식과 금액/날짜 자동 파싱 기능을 결합해 수동 정산의 번거로움을 실질적으로 개선합니다.",
+            "mobile_use_or_play_ko": "사용자가 영수증 촬영 -> OCR이 금액 및 날짜 추출 -> 사용자가 카테고리 지정 -> 앱이 월간 지출 내역 PDF 리포트로 자동 병합 및 저장.",
+            "key_features_ko": [
+              "영수증 자동 OCR 텍스트 추출 및 태깅",
+              "월별 지출 내역 자동 PDF 리포트 컴파일",
+              "세무 증빙용 간편 전자 서명 삽입"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 기본 CameraX와 ML Kit Text Recognition을 활용해 로컬에서 OCR을 구현하며, iText 라이브러리로 PDF를 생성하는 중간 난이도의 1인 개발 프로젝트입니다.",
+            "strengths_limits_ko": "프리랜서와 직장인에게 명확한 효용을 주나, 다양한 양식의 영수증에서 OCR 인식률을 높이는 작업과 예외 처리가 과제로 남습니다."
+          },
+          {
+            "title_ko": "스터디 노트 & 오답 PDF 커넥터",
+            "core_idea_ko": "학습용 교재나 논문 PDF에서 특정 영역을 잘라내어 오답 노트와 음성 메모를 결합한 개인 맞춤형 학습 요약 PDF를 만드는 교육용 앱입니다.",
+            "what_to_keep_ko": "PDF 분할, 페이지 추출, 하이라이트 및 드로잉 주석 기능을 계승하여 학습 몰입도를 높입니다.",
+            "what_to_change_ko": "범용 파일 관리 대신 영역 크롭 후 오답 노트로 재조합하는 기능과 음성 메모 좌표 매핑 기능을 추가해 학습 워크플로우를 최적화합니다.",
+            "mobile_use_or_play_ko": "교재 PDF 열람 -> 문제 영역 드래그 크롭 -> 오답 노트로 지정 -> 음성 설명 녹음 -> 요약 노트 PDF로 내보내기.",
+            "key_features_ko": [
+              "PDF 특정 영역 영역 지정 크롭(Area-crop)",
+              "PDF 좌표 연동 음성 메모 삽입",
+              "오답 노트 및 플래시카드 전용 PDF 재조합"
+            ],
+            "solo_mvp_and_effort_ko": "Android PdfRenderer를 이용한 뷰어 구현과 캔버스 터치 영역 크롭 로직이 핵심이며, 비교적 가볍게 구현 가능한 1인 개발 범위입니다.",
+            "strengths_limits_ko": "학생과 연구원이라는 타겟층이 명확하지만, 대용량 학술 PDF 렌더링 시 메모리 관리와 성능 최적화가 필수적입니다."
+          },
+          {
+            "title_ko": "퀵 컨트랙트 서명 허브",
+            "core_idea_ko": "소상공인과 프리랜서가 자주 사용하는 계약서, 동의서 템플릿에 빈칸을 채워 즉시 PDF로 변환하고 현장 서명을 받을 수 있는 계약 관리 앱입니다.",
+            "what_to_keep_ko": "PDF 뷰어, 전자 서명 삽입, 비공개 보안 폴더 기능을 계승하여 계약서의 기밀성을 유지합니다.",
+            "what_to_change_ko": "일반 문서 읽기 기능 대신 스마트 템플릿 폼 필러와 메타데이터 타임스탬프가 포함된 서명 검증 기록 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "표준 계약서 템플릿 선택 -> 필수 항목 입력 -> 미리보기 확인 -> 스마트폰 화면 직접 서명 -> 암호화된 PDF로 저장 및 공유.",
+            "key_features_ko": [
+              "템플릿 기반 스마트 계약서 폼 필러",
+              "화면 터치 기반 전자 서명 및 타임스탬프 기록",
+              "비밀번호 및 생체 인증이 적용된 보안 보관함"
+            ],
+            "solo_mvp_and_effort_ko": "JSON 기반 템플릿 파서와 Android Keystore를 활용한 로컬 데이터 보안 구현으로, 보안에 신경 써야 하는 중간 난이도 개발입니다.",
+            "strengths_limits_ko": "실무 계약 편의성이 높으나 법적 구속력과 책임 소재에 대한 명확한 면책 고지와 UX 설계가 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 기획은 지출 정산이라는 명확한 업무 자동화에 초점을 맞추었고, 두 번째 기획은 학습 및 오답 노트 정리에 특화되었으며, 세 번째 기획은 소상공인 계약 서명에 집중했습니다. 첫 번째와 세 번째는 업무 효율성이 높고, 두 번째는 교육적 몰입도가 높으나 전반적인 개발 공수는 유사합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "포켓 지출증빙 PDF 메이커는 원본의 문서 관리 및 스캔/병합 강점을 가장 실용적인 업무 영역으로 확장하였으며, ML Kit 등 표준 모바일 SDK를 활용해 1인이 구현하기에 현실적이고 명확한 효용을 제공합니다.",
+        "next_questions_ko": [
+          "모바일 환경에서 비정형 영수증 OCR의 인식 실패율을 보완할 사용자 인터페이스는 어떻게 설계할 것인가?",
+          "로컬 파일 시스템 내에서 생성된 대용량 PDF 리포트의 백업 및 공유 흐름을 얼마나 간소화할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-09T11:20:48+09:00",
+      "brief_quota_day": "2026-12-09",
+      "brief_usage": {
+        "promptTokenCount": 1878,
+        "candidatesTokenCount": 1724,
+        "totalTokenCount": 5597,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1878
+          }
+        ],
+        "thoughtsTokenCount": 1995,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.pdfreader.pdfeditor.pdfviewer.document",
+        "product_kind": "app",
+        "selected_concept_title_ko": "포켓 지출증빙 PDF 메이커",
+        "project_goal_and_audience_ko": "프리랜서, 소상공인, 직장인을 위한 모바일 지출증빙 및 월별 정산 PDF 자동화 앱. 영수증 수기 정산의 번거로움을 줄이고 실무 생산성을 높이기 위해 이용합니다.",
+        "source_relation_and_difference_ko": "원본의 카메라 스캔, PDF 병합 및 관리 기능을 계승하면서, 단순 보기 기능 대신 OCR 텍스트 인식과 금액/날짜 자동 파싱, 지출 리포트 자동 생성 기능을 결합하여 실무 효율성을 실질적으로 개선함.",
+        "core_user_experience_ko": "사용자가 스마트폰 카메라로 영수증을 촬영하면, 시스템이 온디바이스 OCR을 통해 금액, 날짜, 상호명을 자동으로 추출합니다. 사용자는 추출된 데이터를 확인 및 수정하고 카테고리를 지정한 뒤 저장합니다. 앱은 이를 누적하여 월간 지출 리포트 PDF로 자동 컴파일하며, 전자 서명을 추가해 바로 제출 가능한 상태로 만듭니다.",
+        "features_ko": [
+          {
+            "feature_ko": "영수증 자동 OCR 텍스트 인식 및 태깅",
+            "user_action_and_behavior_ko": "사용자가 카메라로 영수증을 촬영하면 CameraX가 캡처하고 ML Kit이 텍스트를 분석하여 금액, 날짜, 상호명을 추출. 사용자는 인식된 결과를 확인 및 수정하고 카테고리 태그를 부여하여 데이터 정확도 확보.",
+            "practical_implementation_ko": "Google ML Kit Text Recognition API를 로컬에 연동하고 정규표현식(Regex)을 활용해 날짜와 금액 패턴을 파싱. Jetpack Compose 기반의 수정 UI 제공."
+          },
+          {
+            "feature_ko": "월별 지출 내역 PDF 리포트 자동 컴파일",
+            "user_action_and_behavior_ko": "선택한 월의 영수증 데이터와 썸네일 이미지를 표 형식의 깔끔한 문서로 자동 정렬하여 월간 지출 리포트 PDF 파일 생성. 사용자는 PDF를 미리보고 외부 앱으로 공유 가능.",
+            "practical_implementation_ko": "Android 기본 PdfDocument API 또는 가벼운 PDF 생성 라이브러리를 활용하여 템플릿 기반으로 PDF 레이아웃을 렌더링하고 내부 스토리지에 저장."
+          },
+          {
+            "feature_ko": "세무 증빙용 전자 서명 삽입",
+            "user_action_and_behavior_ko": "지출결의서 및 정산 리포트 최종 하단에 사용자가 직접 터치로 서명할 수 있는 패드를 제공하여 증빙 효력을 높임.",
+            "practical_implementation_ko": "Custom View를 이용한 터치 드로잉 캔버스를 구현하고, 서명 영역을 Bitmap으로 변환하여 PDF 생성 시 이미지로 삽입."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 지출 대시보드",
+            "contents_and_actions_ko": "이번 달 누적 지출 합계 요약, 최근 스캔된 영수증 리스트, '새 영수증 스캔' 및 '월간 리포트 생성' 버튼 제공."
+          },
+          {
+            "screen_ko": "카메라 스캔 및 OCR 편집 화면",
+            "contents_and_actions_ko": "CameraX 프리뷰 뷰와 촬영 버튼. 촬영 직후 OCR 파싱 결과를 보여주는 폼 화면으로 이동하여 사용자가 금액/날짜 수정 및 카테고리 선택 후 저장."
+          },
+          {
+            "screen_ko": "월간 리포트 미리보기 및 공유 화면",
+            "contents_and_actions_ko": "대상 월 선택, 포함된 영수증 항목 검토, 전자 서명 입력 패드, PDF 생성 및 파일 공유/저장 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin) 기반 개발. UI는 Jetpack Compose로 구현하여 빠른 화면 개발과 상태 관리를 도모함. OCR은 개인정보 보호와 네트워크 독립성을 위해 온디바이스 Google ML Kit을 사용하며, PDF 생성은 안정적인 Android PdfDocument API를 활용함. 크로스플랫폼 대비 네이티브 카메라 및 하드웨어 가속 접근이 용이함.",
+        "data_and_storage_ko": [
+          "Receipt Entity: id(PK), image_path, date, amount, store_name, category, signature_path, created_at. Room Database를 활용하여 로컬 SQLite에 안전하게 저장.",
+          "Report Entity: id(PK), month_year, total_amount, pdf_file_path, generated_at. 월별 생성된 리포트 이력 관리.",
+          "파일 저장소: 앱 전용 내부 저장소(App-specific storage)에 스캔된 영수증 이미지와 출력된 PDF 파일을 보관하여 보안 유지."
+        ],
+        "mvp_scope_ko": "영수증 촬영, 온디바이스 OCR을 통한 금액/날짜 자동 입력, 단건 지출 내역 리스트 관리, 기본 텍스트 및 이미지 표 형태의 월별 PDF 리포트 생성 기능까지만 구현. 클라우드 자동 백업, 자동 이메일 전송, 통계 차트 등은 제외하여 1인 개발자가 핵심 업무 자동화 가치를 빠르게 검증할 수 있도록 함.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 기본 구조 및 로컬 DB 구축",
+            "deliverable_and_check_ko": "Room DB 스키마 설계, Hilt/Compose 기본 세팅, 홈 화면 UI 뼈대 작성. 확인: 앱 실행 시 DB가 정상 생성되고 더미 데이터가 리스트에 표시되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 카메라 스캔 및 온디바이스 OCR 연동",
+            "deliverable_and_check_ko": "CameraX 캡처 기능과 ML Kit 텍스트 인식기 연동, 정규식 파싱 로직 구현. 확인: 영수증 촬영 시 날짜와 금액이 입력 폼에 자동으로 채워지는지 테스트."
+          },
+          {
+            "stage_ko": "3단계: 데이터 편집 및 전자 서명 기능 구현",
+            "deliverable_and_check_ko": "지출 정보 수정 폼 및 캔버스 기반 전자 서명 패드 구현. 확인: 사용자가 수정 및 서명한 데이터가 Room DB에 정상 저장되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: PDF 리포트 생성 및 공유 기능 구현",
+            "deliverable_and_check_ko": "PdfDocument를 이용한 월간 지출 리포트 PDF 렌더링 및 외부 공유 인텐트 연결. 확인: 생성된 PDF 파일의 레이아웃이 올바른지 확인하고 공유 기능 동작 테스트."
+          }
+        ],
+        "possible_extensions_ko": "구글 드라이브 및 원드라이브 등 클라우드 연동 자동 백업, 법인카드 정산용 엑셀(XLSX) 포맷 내보내기, 해외 출장을 위한 다국어 영수증 환율 자동 계산 기능.",
+        "risks_and_open_decisions_ko": [
+          "다양한 영수증 양식, 구겨진 용지, 저조도 환경에서 OCR 인식률이 떨어질 수 있으므로 수동 수정 UI의 편의성을 높여 보완해야 함.",
+          "Android 버전별 파일 저장소(Scoped Storage) 권한 정책 변화에 따른 PDF 파일 공유 방식의 지속적인 검증 필요.",
+          "향후 외부 라이브러리 도입 시 라이선스 정책(예: iText의 AGPL 조건 등)을 검토하여 오픈소스 준수 여부 확인 필요."
+        ],
+        "draft_status_ko": "본 문서는 포켓 지출증빙 PDF 메이커 앱의 1인 모바일 개발을 위한 설계 초안이며, 실제 구현 및 플레이테스트, OCR 정확도 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-09T11:21:04+09:00",
+      "plan_quota_day": "2026-12-09",
+      "plan_usage": {
+        "promptTokenCount": 2439,
+        "candidatesTokenCount": 1915,
+        "totalTokenCount": 6299,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2439
+          }
+        ],
+        "thoughtsTokenCount": 1945,
+        "serviceTier": "standard"
+      }
     }
   }
 }

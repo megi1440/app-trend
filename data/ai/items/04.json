@@ -17384,6 +17384,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-07"
+    },
+    "google:com.Orihalcon.BridgeContructorAdventure": {
+      "app_key": "google:com.Orihalcon.BridgeContructorAdventure",
+      "name": "Urban Life: Campus Story",
+      "developer": "Orihalcon",
+      "source": "google",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.Orihalcon.BridgeContructorAdventure&hl=en&gl=US",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:33:38+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Step into a living, breathing world where every choice is yours to make. Urban Life: Campus Story offers an unparalleled sandbox experience. It is a canvas for your imagination, a place where your unique journey takes flight in a beautifully crafted open-world environment. Explore the Vibrant Campus From bustling city streets to the serene corners of a detailed academic campus, discover a world filled with secrets. Whether you’re soaring through the sky or exploring on foot, every corner offers a new story waiting to be told. Express Your Stylized Identity Your avatar is a reflection of you. With an extensive customization system, you can refine your look with thousands of combinations—from trendy outfits to unique accessories. Experience a world crafted with a distinctive, anime-inspired aesthetic. Build Deep Connections The world is populated with dynamic characters. Engage in meaningful interactions, build lasting friendships, or navigate complex rivalries. Your social choices influence your standing in this ever-evolving virtual community. The Power of Choice Experience the ultimate freedom. Seek out thrilling challenges, take on diverse roles, or simply enjoy the rhythm of a peaceful life. There are no fixed rules—only the ones you create through your actions. Join the Story Whether you seek adventure, social connection, or creative expression, your new life starts here. Download now and begin crafting your own unique legacy in Urban Life: Campus Story.",
+      "analysis": {
+        "app_key": "google:com.Orihalcon.BridgeContructorAdventure",
+        "summary_ko": "Urban Life: Campus Story는 자유도가 높은 오픈 월드 샌드박스 게임입니다. 플레이어는 자신만의 아바타를 꾸미고 캠퍼스를 탐험하며 다양한 캐릭터와 관계를 맺습니다. 정해진 규칙 없이 자신의 선택에 따라 이야기를 만들어가는 자유로운 경험을 제공합니다.",
+        "features_ko": [
+          "수천 가지 조합의 아바타 커스터마이징 시스템을 제공합니다.",
+          "도시 거리와 캠퍼스를 포함한 오픈 월드 환경을 자유롭게 탐험할 수 있습니다.",
+          "다양한 NPC와 상호작용하며 친구를 사귀거나 경쟁 관계를 형성할 수 있습니다.",
+          "애니메이션 스타일의 그래픽으로 독특한 분위기를 연출합니다.",
+          "정해진 목표 없이 플레이어의 선택에 따라 자유로운 삶을 살아가는 샌드박스 방식을 채택했습니다."
+        ],
+        "noteworthy_ko": "샌드박스 장르는 플레이어에게 무한한 자유를 주지만, 그만큼 콘텐츠의 밀도를 유지하는 것이 어렵습니다. 플레이어의 선택이 세계에 어떤 영향을 미치는지 보여주는 시스템 설계가 이 게임의 핵심 흥미 요소입니다.",
+        "development_ko": "오픈 월드 환경을 구현하기 위한 최적화 기술과 캐릭터 커스터마이징을 위한 데이터 구조 설계가 필수적입니다. NPC의 상호작용을 위한 대화 시스템과 상태 머신 구현이 중요하며, 플레이어의 선택을 저장하고 반영하는 데이터 관리 시스템이 필요합니다. 샌드박스 게임 특성상 버그 테스트와 물리 엔진의 안정성 확보가 매우 중요합니다.",
+        "idea_ko": "캠퍼스라는 공간적 제약을 활용하여, '동아리 활동을 중심으로 한 소셜 시뮬레이션' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "자신만의 스타일로 아바타를 꾸미고 개성을 표현할 수 있습니다.",
+          "정해진 규칙 없이 플레이어의 선택에 따라 이야기가 전개되는 자유도를 제공합니다."
+        ],
+        "systems_ko": [
+          "캐릭터 커스터마이징 시스템",
+          "오픈 월드 맵 관리 시스템",
+          "NPC 상호작용 및 대화 시스템",
+          "플레이어 선택 반영 시스템",
+          "UI 및 인벤토리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "오픈 월드 구현, 다양한 커스터마이징 데이터 관리, NPC 상호작용 등 개발 범위가 매우 넓어 1인 개발 시 완성도를 높이기 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 조작",
+            "기본 커스터마이징",
+            "간단한 NPC 대화 시스템"
+          ],
+          "defer": [
+            "복잡한 오픈 월드 맵",
+            "다양한 상호작용 이벤트"
+          ],
+          "risks": [
+            "개발 범위 확대로 인한 프로젝트 중단",
+            "최적화 문제로 인한 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "동아리 운영 시뮬레이터",
+            "concept": "캠퍼스 내 동아리를 운영하며 부원을 모집하고 활동을 계획하는 게임입니다. 부원들과의 관계가 동아리 성과에 영향을 줍니다.",
+            "first_step": "부원 모집 및 활동 관리 로직 구현."
+          },
+          {
+            "title": "캠퍼스 패션왕",
+            "concept": "아바타 커스터마이징에 집중하여, 캠퍼스 내 패션 대결을 펼치는 게임입니다. 특정 상황에 맞는 옷을 코디하여 평가받습니다.",
+            "first_step": "의상 조합 및 평가 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "샌드박스 게임의 기초가 되는 시스템 설계와 캐릭터 커스터마이징 구현을 배우기에 좋습니다. 규모를 작게 시작하여 핵심 재미를 검증하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "오픈 월드의 구체적인 규모나 NPC의 AI 수준은 확인되지 않았습니다. 멀티플레이어 지원 여부나 결제 시스템에 대한 정보는 없습니다.",
+        "name": "Urban Life: Campus Story",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.Orihalcon.BridgeContructorAdventure&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
     }
   }
 }

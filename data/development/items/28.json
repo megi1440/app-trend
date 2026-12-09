@@ -33163,6 +33163,189 @@
         "thoughtsTokenCount": 4434,
         "serviceTier": "standard"
       }
+    },
+    "google:io.unlo": {
+      "app_key": "google:io.unlo",
+      "name": "Unlocked: Get Paid",
+      "developer": "The Spotlight - Online Make Money Earning Apps",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=io.unlo&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:io.unlo",
+        "product_kind": "app",
+        "original_experience_ko": "원본 앱 'Unlocked: Get Paid'는 모바일 게임 플레이, 설문조사 참여, 제휴 제품 탐색 등의 다양한 작업을 수행하고 리워드를 획득하는 전형적인 리워드 앱입니다. 스토어 소개문에 따르면 사용자는 여가 시간을 활용해 미션을 완수하고 포인트를 쌓아 PayPal이나 기프트 카드로 교환할 수 있으며, AI 해석에 따르면 이는 외부 광고 네트워크 연동과 활동 추적 시스템을 기반으로 동작합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 게임 플레이, 설문조사, 프로모션 참여 등을 통해 보상을 적립하고 PayPal이나 기프트 카드로 인출할 수 있음.",
+          "스토어 사실: 일일 보너스 및 기간 한정 프로모션을 제공함.",
+          "한계점: 구체적인 보상 지급 기준, 수수료, 환전 최소 조건 및 부정 방지(어뷰징) 보안 정책에 대한 정보는 공개되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "여가 시간을 활용해 가벼운 디지털 미션을 수행하고 보상으로 치환하는 매력적인 동기부여 루프",
+          "다양한 카테고리(게임, 설문 등)를 제공하여 사용자의 지루함을 방지하고 재방문을 유도하는 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "습관 달성 기반 마이크로 리워드 플랫폼",
+            "core_idea_ko": "사용자가 매일 독서, 운동, 공부 등의 생활 습관 미션을 수행하고 인증 사진을 업로드하면 보상을 받는 자기계발형 리워드 앱입니다.",
+            "what_to_keep_ko": "여가 시간을 활용해 일상적 미션을 수행하고 포인트를 모아 보상으로 교환하는 전반적인 리워드 적립 및 인출 흐름을 계승합니다.",
+            "what_to_change_ko": "광고 네트워크의 단순 제품 설치 및 설문조사 대신, 사용자의 자기계발 행동과 생활 습관 형성을 미션으로 삼고 커뮤니티 검증 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 오늘의 습관 미션(예: 30분 운동) 선택 -> 인증 사진 촬영 및 업로드 -> 커뮤니티 품앗이 또는 시스템 검증 후 포인트 지급 -> 제휴 상품권 교환.",
+            "key_features_ko": [
+              "생활 습관 미션 등록 및 타임라인 인증",
+              "사용자 간 상호 검증(품앗이) 또는 이미지 검증 시스템",
+              "포인트 적립 및 기프트카드로의 교환 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 외부 광고 SDK 연동 없이 Firebase 기반의 간단한 미션 인증 및 포인트 DB 구조로 구현하여 1인 개발자가 빠르게 MVP를 제작할 수 있음.",
+            "strengths_limits_ko": "자기계발과 리워드가 결합되어 체류 시간이 높으나, 인증 사진 조작(어뷰징)을 방지하고 상호 검증을 유지하는 운영적 관리가 과제임."
+          },
+          {
+            "title_ko": "인디 게임 테스터 & 피드백 리워드 허브",
+            "core_idea_ko": "인디 게임 개발자가 초기 빌드를 등록하고, 유저들이 게임을 플레이한 뒤 특정 마일스톤 달성이나 버그 리포트를 제출하면 보상을 받는 타겟형 게임 테스트 플랫폼입니다.",
+            "what_to_keep_ko": "모바일 게임 플레이를 통해 미션을 달성하고 보상을 획득하는 원작의 핵심 게임 관련 리워드 구조를 그대로 유지합니다.",
+            "what_to_change_ko": "범용적인 외부 광고 오퍼월에 의존하지 않고, 인디 개발자와 테스터를 직접 연결하여 게임 품질 향상과 QA에 특화된 크라우드소싱 플랫폼으로 전환합니다.",
+            "mobile_use_or_play_ko": "앱 내 인디 게임 목록 탐색 -> 게임 다운로드 및 플레이 -> 지정된 인게임 마일스톤(예: 스테이지 3 클리어) 캡처 제출 -> 개발자 확인 후 리워드 획득.",
+            "key_features_ko": [
+              "인디 게임 전용 오퍼월 및 빌드 배포 링크 관리",
+              "인게임 마일스톤 인증 캡처 및 버그 리포트 제출 폼",
+              "개발자와 테스터 간의 피드백 교환 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 제휴 계약 대신 소수의 인디 개발자를 직접 모집하여 수동 등록 방식으로 MVP를 구축할 수 있어 초기 개발 부담이 낮음.",
+            "strengths_limits_ko": "게임 타겟 유저층이 명확하고 가치가 뚜렷하지만, 초기 인디 게임 개발자 풀을 지속적으로 확보해야 하는 마케팅 허들이 존재함."
+          },
+          {
+            "title_ko": "로컬 소상공인 상생 미션 플랫폼",
+            "core_idea_ko": "동네 소상공인의 가게 방문, SNS 리뷰 작성 등 오프라인 마케팅 미션을 수행하고 보상을 받는 지역 밀착형 리워드 앱입니다.",
+            "what_to_keep_ko": "다양한 제휴 오퍼를 탐색하고 조건 완료 시 보상을 지급하는 전체적인 적립 및 환전 구조를 계승합니다.",
+            "what_to_change_ko": "온라인 디지털 광고 중심에서 벗어나 오프라인 소상공인과 직접 연계하여 지역 경제 기여 및 실물 매장 방문을 유도하는 미션으로 차별화합니다.",
+            "mobile_use_or_play_ko": "위치 기반 주변 미션 맵 확인 -> 제휴 카페 방문 및 영수증 인증 미션 선택 -> 영수증 사진 업로드 -> 승인 후 포인트 적립 및 현금/상품권 교환.",
+            "key_features_ko": [
+              "위치 기반 로컬 미션 맵 인터페이스",
+              "영수증 OCR 및 이미지 검증 모듈",
+              "지역 상점 제휴 및 포인트 관리 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "위치 API와 영수증 이미지 검증 로직을 구현해야 하므로 1인 개발 시 API 연동 공수와 서버 유지 비용이 다소 높음.",
+            "strengths_limits_ko": "지역 상점들과의 직거래로 차별화된 오퍼를 만들 수 있으나, 초기 가맹점 영업(B2B) 및 운영 리소스가 매우 큼."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '습관 달성 기반 마이크로 리워드 플랫폼'은 자기계발과 보상을 결합하여 대중성이 높으나 어뷰징 방지가 까다롭고, 두 번째 '인디 게임 테스터 & 피드백 리워드 허브'는 원작의 게임 플레이 경험을 발전시켜 인디 생태계에 기여하며 1인 개발 접근성이 좋습니다. 세 번째 '로컬 소상공인 상생 미션 플랫폼'은 오프라인 연계성이 좋으나 B2B 영업이라는 거대한 장벽이 있습니다. 따라서 게임 요소를 계승하면서 실현 가능성이 높은 두 번째 아이디어가 가장 균형 잡혀 있습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "인디 게임 테스터 & 피드백 리워드 허브는 원작의 '게임 플레이를 통한 보상 획득'이라는 핵심 경험을 가장 직관적으로 계승하면서도, 범용 광고 오퍼월의 복잡한 계약 문제를 피하고 소규모 인디 개발자와 유저를 직접 연결하는 명확한 차별성을 가집니다. 1인 개발 시 소수의 인디 게임 빌드를 수동 등록하는 방식으로 MVP를 가볍게 시작할 수 있어 현실성이 높습니다. 단, 초기 인디 개발자 유치 마케팅 과제가 남아 있습니다.",
+        "next_questions_ko": [
+          "초기 인디 게임 개발자들을 플랫폼으로 유입시키기 위한 효과적인 홍보 채널과 베네핏은 무엇인가?",
+          "플레이어의 인게임 마일스톤 달성(예: 스테이지 클리어)을 조작 없이 신뢰성 있게 검증할 수 있는 최소한의 수동/반자동 프로세스는 무엇인가?",
+          "환전 및 결제 시스템 구축 시 국내외 관련 법규 및 수수료 이슈를 어떻게 최소화할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-09T11:36:21+09:00",
+      "brief_quota_day": "2026-12-09",
+      "brief_usage": {
+        "promptTokenCount": 2026,
+        "candidatesTokenCount": 2018,
+        "totalTokenCount": 8958,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2026
+          }
+        ],
+        "thoughtsTokenCount": 4914,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:io.unlo",
+        "product_kind": "app",
+        "selected_concept_title_ko": "인디 게임 테스터 & 피드백 리워드 허브",
+        "project_goal_and_audience_ko": "소규모 인디 게임 개발자와 모바일 게이머를 직접 연결하는 크라우드소싱형 테스팅 및 리워드 플랫폼입니다. 인디 개발자는 초기 빌드에 대한 유저 피드백과 테스트 데이터를 확보하고, 게이머는 새로운 인디 게임을 먼저 플레이하고 미션을 수행하여 리워드를 얻음으로써 양측 모두에게 실질적인 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱에서 계승한 핵심 경험은 '모바일 게임을 플레이하고 미션을 달성하여 보상을 획득하는 참여형 보상 루프'입니다. 차별점으로는 범용 광고 네트워크(오퍼월) 기반의 무작위 수익 구조를 탈피하고, 인디 개발자와 테스터를 직접 매칭하여 마일스톤 인증 및 버그 리포팅이라는 고부가가치 QA 활동에 보상을 집중한다는 점입니다.",
+        "core_user_experience_ko": "사용자는 홈 화면에서 다양한 장르의 인디 게임 목록을 탐색하고 원하는 게임을 선택합니다. 외부에 링크된 빌드를 다운로드하여 실행한 뒤, 지정된 인게임 마일스톤(예: 스테이지 3 클리어 인증 스크린샷)을 앱 내에 업로드하거나 버그 리포트를 작성합니다. 시스템은 관리자 또는 개발자의 승인 과정을 거쳐 사용자 계정에 포인트를 지급하며, 사용자는 누적된 포인트를 기프트카드로 교환할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "인디 게임 탐색 및 빌드 링크 관리",
+            "user_action_and_behavior_ko": "사용자가 장르별 인디 게임 리스트를 확인하고 상세 페이지로 진입하여 게임 소개 및 미션 조건을 확인한 뒤 외부 다운로드 링크로 이동합니다.",
+            "practical_implementation_ko": "Firebase Firestore에 등록된 게임 메타데이터(제목, 설명, 배포 URL, 미션 조건, 리워드 금액)를 쿼리하여 리스트 형태로 렌더링하고 상태를 관리합니다."
+          },
+          {
+            "feature_ko": "마일스톤 인증 및 버그 리포트 제출",
+            "user_action_and_behavior_ko": "게임 내 미션 완료 화면을 캡처하여 업로드하고, 플레이 중 발견한 버그 내용을 텍스트와 함께 제출합니다. 개발자의 승인 여부에 따라 보상 지급 상태가 변경됩니다.",
+            "practical_implementation_ko": "Firebase Storage를 활용한 이미지 업로드 처리 및 Firestore에 인증 요청 문서 생성. 관리자 대시보드 검수 로직을 통해 승인/거절 상태 필드를 업데이트합니다."
+          },
+          {
+            "feature_ko": "포인트 적립 및 환전 관리",
+            "user_action_and_behavior_ko": "미션 승인에 따라 포인트가 누적되며, 마이페이지에서 보유 포인트를 확인하고 기프트카드 교환 신청을 수행합니다.",
+            "practical_implementation_ko": "사용자별 포인트 잔액 트랜잭션 기록을 관리하고, 환전 신청 시 요청 정보를 데이터베이스에 저장하여 수동 처리 또는 향후 외부 API 연동의 기반을 마련합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "인디 게임 탐색 홈",
+            "contents_and_actions_ko": "등록된 인디 게임 카드 리스트(장르별 필터 포함), 각 게임별 보상 금액 및 미션 요약 표시, 터치 시 상세 페이지로 이동."
+          },
+          {
+            "screen_ko": "게임 상세 및 미션 안내",
+            "contents_and_actions_ko": "게임 상세 설명, 필수 미션 조건 및 리워드 안내, 빌드 다운로드 버튼 및 인증 제출하기 버튼 제공."
+          },
+          {
+            "screen_ko": "마일스톤 인증 제출 폼",
+            "contents_and_actions_ko": "인증용 스크린샷 첨부 파일 선택, 버그 리포트 텍스트 입력창, 제출 버튼 클릭 시 제출 완료 상태로 전환."
+          },
+          {
+            "screen_ko": "마이페이지 및 포인트 환전",
+            "contents_and_actions_ko": "현재 보유 포인트, 미션 참여 이력 및 승인 상태 확인, 기프트카드 교환 신청 메뉴."
+          }
+        ],
+        "implementation_approach_ko": "React Native 또는 Flutter를 활용하여 크로스플랫폼 모바일 앱으로 개발합니다. 단일 코드베이스로 안드로이드 환경에 빠르게 배포할 수 있으며, 백엔드는 Firebase(Auth, Firestore, Storage)를 사용하여 서버 구축 부담을 최소화하고 실시간 데이터 동기화를 구현합니다.",
+        "data_and_storage_ko": [
+          "User 객체: uid, email, points, created_at - 사용자의 기본 정보와 잔여 포인트를 관리하며 앱 실행 및 인증 시 읽고 갱신됨.",
+          "GameProject 객체: game_id, title, developer_id, description, download_url, reward_amount, mission_rule - 인디 게임 프로젝트 정보를 담으며 홈 및 상세 화면에서 조회됨.",
+          "Submission 객체: submission_id, user_id, game_id, screenshot_url, bug_report, status, created_at - 유저의 미션 인증 상태를 기록하며 관리자 검수 시 상태가 변경됨."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 광고 네트워크 연동을 완전히 배제하고, 소수의 인디 개발자가 직접 등록한 소수의 게임에 한정하여 빌드 다운로드, 수동 스크린샷 인증, 포인트 적립 및 기프트카드 수동 환전 신청 기능만 구현합니다. 자동화된 정산 시스템은 제외하여 1인 개발 리소스를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 데이터 모델 구조화",
+            "deliverable_and_check_ko": "Flutter/React Native 프로젝트 세팅, Firebase 연동 설정, 사용자 인증 및 Firestore 데이터 컬렉션 구조 설계 확인."
+          },
+          {
+            "stage_ko": "2단계: 홈 화면 및 게임 상세/다운로드 기능 구현",
+            "deliverable_and_check_ko": "Firestore에 샘플 게임 데이터를 등록하고, 앱 내에서 게임 리스트와 상세 정보가 정상적으로 렌더링되며 외부 다운로드 링크가 작동하는지 UI 테스트."
+          },
+          {
+            "stage_ko": "3단계: 인증 제출 폼 및 Storage 연동 구현",
+            "deliverable_and_check_ko": "스크린샷 이미지 업로드 기능과 Firestore에 Submission 문서가 올바르게 생성되는지 확인하는 기능 테스트."
+          },
+          {
+            "stage_ko": "4단계: 마이페이지, 포인트 적립 및 환전 신청 기능 구축",
+            "deliverable_and_check_ko": "승인 상태 변경에 따른 포인트 가산 로직 및 환전 신청 내역 저장 흐름이 정상 작동하는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "개발자와 테스터 간의 1:1 실시간 피드백 채팅 기능, 인디 게임 커뮤니티 게시판, 자동화된 테스트 빌드 배포 연동.",
+        "risks_and_open_decisions_ko": [
+          "인디 개발자 풀 확보의 어려움: 초기 유저 유입을 위해 무료 또는 저비용 등록 프로모션 전략 필요.",
+          "어뷰징 및 허위 스크린샷 제출 리스크: 관리자 수동 검수 프로세스 도입 및 동일 이미지 중복 제출 방지 규칙 검토.",
+          "환전 및 결제 관련 법적 규제: 실제 현금 환전 대신 기프트카드 교환 위주로 초기 운영하며 법적 요건 확인 필요."
+        ],
+        "draft_status_ko": "본 문서는 인디 게임 테스터 & 피드백 리워드 허브 모바일 앱의 1인 개발을 위한 설계 초안이며, 실제 구현 및 플레이테스트, 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-09T11:36:38+09:00",
+      "plan_quota_day": "2026-12-09",
+      "plan_usage": {
+        "promptTokenCount": 2681,
+        "candidatesTokenCount": 1924,
+        "totalTokenCount": 7971,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2681
+          }
+        ],
+        "thoughtsTokenCount": 3366,
+        "serviceTier": "standard"
+      }
     }
   }
 }

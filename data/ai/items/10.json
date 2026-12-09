@@ -18221,6 +18221,530 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-07"
+    },
+    "itch:7bc009805cbfa8d9c6f8": {
+      "app_key": "itch:7bc009805cbfa8d9c6f8",
+      "name": "T-Minus Sixty [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://cocolitocollective.itch.io/t-minus-sixty",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:28:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Sixty seconds on the pad before KT-12 lifts, with or without your squad.",
+      "analysis": {
+        "app_key": "itch:7bc009805cbfa8d9c6f8",
+        "summary_ko": "T-Minus Sixty는 발사대에서 로켓이 이륙하기 전 60초 동안 생존하거나 준비하는 전략 게임입니다. 혼자서 플레이하거나 팀원들과 함께 상황을 관리할 수 있습니다.",
+        "features_ko": [
+          "60초라는 제한된 시간 내에 목표를 달성해야 하는 긴박한 게임플레이를 제공합니다.",
+          "싱글 플레이 및 멀티플레이 모드를 지원하여 다양한 협동/경쟁 상황을 연출합니다."
+        ],
+        "noteworthy_ko": "60초라는 짧은 루프는 반복 플레이를 유도하기에 매우 효과적인 구조입니다. 전략적 의사결정이 시간 압박 속에서 어떻게 변하는지 실험하기 좋은 모델입니다.",
+        "development_ko": "시간 관리 시스템과 상태 머신 구현이 핵심입니다. 짧은 시간 내에 유의미한 전략적 선택지를 제공하기 위한 밸런스 조정이 중요합니다. 콘텐츠 제작 부담은 적으나 긴박감을 주는 연출 구현이 필요합니다.",
+        "idea_ko": "60초 동안 자원을 관리하여 로켓을 업그레이드하는 '60초 생존 전략' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "60초라는 명확한 시간 제한을 통한 긴장감 조성.",
+          "팀 단위 플레이를 고려한 전략적 협동 요소."
+        ],
+        "systems_ko": [
+          "시간 카운트다운 및 이벤트 트리거 시스템",
+          "자원 관리 및 상태 업데이트 시스템",
+          "사용자 입력 처리 및 전략적 선택 UI",
+          "게임 종료 조건 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "복잡한 3D 그래픽이나 물리 연산보다는 시간 관리와 UI 기반의 로직 위주이므로 1인 개발로 구현하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "60초 타이머 로직",
+            "핵심 전략 선택지 UI",
+            "게임 결과 판정 시스템"
+          ],
+          "defer": [
+            "멀티플레이 기능",
+            "복잡한 애니메이션"
+          ],
+          "risks": [
+            "전략적 깊이 부족으로 인한 짧은 플레이 타임",
+            "UI/UX가 직관적이지 않을 경우의 몰입도 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "60초 생존 전략",
+            "concept": "로켓 발사 전 60초 동안 부품을 수리하고 연료를 채우는 전략 게임입니다. 어떤 부품을 먼저 고칠지 선택하는 우선순위가 중요합니다.",
+            "first_step": "60초 타이머와 클릭 시 자원 수치가 변하는 간단한 UI 구현."
+          },
+          {
+            "title": "60초 방어전",
+            "concept": "60초 동안 몰려오는 적을 막아내며 로켓을 지키는 디펜스 게임입니다. 제한 시간 종료 시 로켓이 발사되어 승리합니다.",
+            "first_step": "적 생성 로직과 60초 타이머 연동."
+          }
+        ],
+        "recommendation_ko": "짧은 시간 내에 게임의 핵심 재미를 전달하는 루프 설계 능력을 기르기에 좋습니다. 전략 게임의 밸런스 조절을 연습하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 장르(턴제/실시간), 조작 방식, 승리 조건 등 상세 규칙이 명시되지 않아 추측에 의존합니다.",
+        "name": "T-Minus Sixty [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://cocolitocollective.itch.io/t-minus-sixty",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:68a5ee29b29014345644": {
+      "app_key": "itch:68a5ee29b29014345644",
+      "name": "Pipe Bloom [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sortedstudio.itch.io/pipe-bloom",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:28:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Turn the pipes, water the garden, watch it bloom. 100 levels.",
+      "analysis": {
+        "app_key": "itch:68a5ee29b29014345644",
+        "summary_ko": "Pipe Bloom은 파이프를 회전시켜 물길을 연결하고 정원에 물을 주어 꽃을 피우는 퍼즐 게임입니다. 총 100개의 레벨로 구성되어 있으며, 간단한 조작을 통해 정원을 가꾸는 경험을 제공합니다.",
+        "features_ko": [
+          "파이프 조각을 회전시켜 물이 흐르는 경로를 완성합니다.",
+          "연결된 파이프를 통해 정원에 물을 공급합니다.",
+          "물 공급 성공 시 정원의 꽃이 피어나는 시각적 효과를 제공합니다.",
+          "총 100개의 단계별 퍼즐 레벨을 제공합니다."
+        ],
+        "noteworthy_ko": "파이프 연결 퍼즐은 구현이 직관적이며, 레벨 디자인을 통해 난이도를 조절하기 용이합니다. 정원이라는 테마를 통해 퍼즐 해결에 대한 시각적 보상을 명확히 제공하는 점이 흥미롭습니다.",
+        "development_ko": "핵심 기술은 그리드 기반의 파이프 회전 및 연결 상태 판정 알고리즘입니다. 콘텐츠 제작은 100개의 레벨 디자인이 핵심이며, 난이도 곡선을 설계하는 것이 중요합니다. 테스트는 각 레벨의 논리적 해결 가능성을 검증하는 데 집중해야 합니다.",
+        "idea_ko": "파이프 연결에 따라 식물의 종류가 달라지는 '식물 도감 수집' 요소를 추가하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "100개의 레벨로 구성된 퍼즐 콘텐츠.",
+          "꽃이 피어나는 시각적 보상 시스템."
+        ],
+        "systems_ko": [
+          "그리드 기반 맵 데이터 구조",
+          "파이프 회전 및 연결 판정 로직",
+          "레벨 데이터 관리 시스템",
+          "UI 및 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "퍼즐의 핵심 메커니즘이 단순하고 물리 엔진이 필요 없는 2D 그리드 기반 게임이므로 1인 개발에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파이프 회전 로직",
+            "연결 상태 판정 시스템",
+            "기본 레벨 10개"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "다양한 테마의 정원"
+          ],
+          "risks": [
+            "퍼즐 레벨 디자인의 단조로움",
+            "연결 판정 로직의 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "식물 도감 수집",
+            "concept": "파이프 연결 방식에 따라 다른 식물이 자라나도록 하여 도감을 채우는 수집형 퍼즐로 확장합니다.",
+            "first_step": "두 가지 파이프 패턴에 따라 다른 식물 스프라이트가 출력되도록 구현합니다."
+          },
+          {
+            "title": "시간 제한 모드",
+            "concept": "제한 시간 내에 물을 공급해야 하는 긴박한 모드를 추가하여 퍼즐의 난이도를 높입니다.",
+            "first_step": "타이머 UI를 추가하고 시간이 0이 되면 게임 오버 상태로 전환되게 합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본기인 그리드 시스템과 상태 판정을 배우기에 매우 좋습니다. 단순한 메커니즘을 확장하여 콘텐츠를 늘리는 과정을 연습하기에 적합합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 파이프의 종류, 특수 블록 존재 여부, 레벨 디자인의 구체적인 규칙은 확인되지 않습니다.",
+        "name": "Pipe Bloom [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://sortedstudio.itch.io/pipe-bloom",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 338,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 14,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "google:com.krlqs.google": {
+      "app_key": "google:com.krlqs.google",
+      "name": "드래곤W: 금기의 마법",
+      "developer": "Efun Company",
+      "source": "google",
+      "country": "KR",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.krlqs.google&hl=ko&gl=KR",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:29:35+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "◈ 정식 오픈 혜택 ◈ ㄴ 플레이만 해도, SSR 펫과 함께 성장 지원 패키지 지급 중! ◈ 게임특징 ◈ ▶금기의 마법, 드래곤 정복 절대적 금단의 힘을 각성시켜, 드래곤을 타고 광활한 하늘의 주인이 되어라! ▶다양한 클래스, 나만의 전투 무한한 클래스 성장의 즐거움을 느끼고, 누구도 넘볼 수 없는 최강자로 거듭나라! ▶거대한 드래곤의 습격 세상의 종말을 부르는 재앙에 맞서, 최강의 파티로 거대 드래곤을 격파하라! ▶길드의 명예, 월드 제패 길드원들과의 단단한 결속으로, 거침없이 진격하여 모든 전장에 영광의 깃발을 세워라! ◈ 공식커뮤니티 ◈ ▶ 공식카페 : https://cafe.naver.com/dragonw ▶ 네이버 라운지 주소 : https://game.naver.com/lounge/DragonW ▶ 이메일 : dragonw@efun.com ▶ 연락처：070-4814-4629 * 확률형 아이템 포함 ----------------------------------------- 접근권한 안내 ▶ 선택적 접근권한 A. 카메라 1. 라운지를 통해 사진 업로드 시 권한 승인이 필요합니다. B. 알림(Android 13이상) 1.푸시 알림 수신 시 해당 권한이 필요합니다. - 접근권한 철회방법 - 운영체제 6.0 이상 : 설정 > 애플리케이션 관리자 > 앱 선택 > 권한 > 접근권한 철회 가능 - 운영체제 6.0 미만 : 접근권한 철회가 불가능하여, 앱 삭제로 철회 가능",
+      "analysis": {
+        "app_key": "google:com.krlqs.google",
+        "summary_ko": "드래곤을 타고 하늘을 정복하며 성장하는 모바일 MMORPG입니다. 다양한 클래스 육성과 길드 단위의 월드 제패 콘텐츠를 제공합니다. 거대 드래곤 습격에 맞서는 파티 플레이가 핵심입니다.",
+        "features_ko": [
+          "드래곤을 탑승하여 공중 전투를 수행하는 시스템을 제공합니다.",
+          "다양한 클래스를 선택하여 캐릭터를 육성할 수 있습니다.",
+          "거대 드래곤을 격파하는 파티 레이드 콘텐츠가 포함됩니다.",
+          "길드원과 협력하여 전장을 점령하는 길드 시스템을 지원합니다."
+        ],
+        "noteworthy_ko": "드래곤 탑승과 MMORPG의 결합이 특징입니다. 모바일 환경에서 다수의 유저가 참여하는 대규모 전투를 어떻게 최적화했는지 개발 관점에서 주목할 만합니다.",
+        "development_ko": "대규모 MMORPG는 서버 아키텍처와 데이터베이스 관리가 핵심입니다. 방대한 콘텐츠 제작을 위해 효율적인 에셋 관리와 자동화된 밸런스 도구가 필요합니다. 테스트 단계에서는 다중 접속 환경에서의 부하 테스트가 필수적입니다.",
+        "idea_ko": "드래곤 탑승 전투의 재미를 극대화한 '드래곤 라이딩 슈팅 게임'이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "드래곤을 활용한 공중 전투 및 이동 시스템.",
+          "길드 단위의 대규모 경쟁 및 협동 콘텐츠."
+        ],
+        "systems_ko": [
+          "실시간 서버 동기화",
+          "캐릭터 성장 및 데이터 관리",
+          "파티 및 길드 매칭 시스템",
+          "아이템 강화 및 확률 시스템",
+          "UI 및 알림 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "MMORPG는 서버, 클라이언트, 데이터베이스 등 방대한 시스템이 유기적으로 연결되어야 합니다. 1인 개발로 전체 규모를 구현하는 것은 사실상 불가능하며 핵심 기능 축소가 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 기본 이동 및 공격",
+            "드래곤 탑승 상태 전환",
+            "기본 몬스터 전투 로직"
+          ],
+          "defer": [
+            "실시간 멀티플레이어 서버",
+            "길드 시스템",
+            "복잡한 아이템 거래소"
+          ],
+          "risks": [
+            "서버 인프라 구축의 복잡성",
+            "콘텐츠 양산에 따른 개발 기간 지연"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "드래곤 라이더: 싱글",
+            "concept": "드래곤을 타고 몰려오는 적을 격파하는 싱글 플레이 슈팅 게임입니다. 성장을 통해 드래곤의 능력치를 강화하는 요소에 집중합니다.",
+            "first_step": "드래곤 이동 및 투사체 발사 시스템 구현."
+          },
+          {
+            "title": "클래스 키우기",
+            "concept": "다양한 클래스를 선택하여 던전을 공략하는 방치형 RPG입니다. 복잡한 조작 없이 성장과 아이템 파밍의 재미를 강조합니다.",
+            "first_step": "캐릭터 능력치 계산 및 아이템 장착 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "MMORPG의 전체 구조를 이해하고 싶은 개발자에게 추천합니다. 다만 1인 개발 시에는 규모를 대폭 축소하여 핵심 재미 요소만 구현하는 것이 좋습니다.",
+        "source_limitations_ko": "소개문에는 확률형 아이템과 접근 권한에 대한 안내만 있을 뿐, 구체적인 게임 엔진이나 서버 기술 스택은 명시되지 않았습니다.",
+        "name": "드래곤W: 금기의 마법",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.krlqs.google&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 231,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "apple:6837647336": {
+      "app_key": "apple:6837647336",
+      "name": "夫シリーズ：疲れた夫を全力で甘やかす",
+      "developer": "YOSHITAKE HIROTA",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%96%B2%E3%82%8C%E3%81%9F%E5%A4%AB%E3%82%92%E5%85%A8%E5%8A%9B%E3%81%A7%E7%94%98%E3%82%84%E3%81%8B%E3%81%99/id6837647336?uo=2",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:32:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "くたくたで帰ってきた夫を、妻になって、ひと晩じゅう甘やかすゲームです。 やることは、やさしくするだけ。 指で夫の頭をなでます。おでこ、ほっぺ、肩。なでるほど、夫の疲れはほぐれて、弱音も、甘い言葉も、こぼれてきます。気持ちよすぎると、夫は眠ってしまいます（それも休みです）。 ■ 夫は、浮気していません 責める手も、嘘も、判決もありません。夫はただ、がんばって帰ってきただけです。 ■ 66 の甘やかし方 声をかける・ふれる・ほぐす・してあげる。肩をもむ、耳かき、お茶、おにぎり、子守唄。 そして、溺愛する・あがめる・愛が重い・うちの子。ちゅーの雨、王冠、後光、表彰状、うちわとペンライト、「好き」を100回、来世の予約、お手、ねこ耳。 愛が重くなるほど、夫はひどく照れます。 ■ 夫には、好きななでられ方がある 好きな所、くすぐったい所、好きな速さ。顔とひと言から読みます。夜ごとに変わります。 ■ 全部のセリフに声 夫、妻、語り。400 を超える声が入っています。夫に名前を付けることもできます。 ■ 朝が来る 一晩は 5〜10 分ほど。朝、玄関で夫を見送ります。どれだけほぐれたかで、朝の夫と結果（ランクと称号）が変わります。 ただし、まったく癒やせなかった朝は……。 ■ 夫への接し方診断 選んだ順と手から、あなたの甘やかし方の型を出します。型は 12。 ■ そのほか ・広告もアプリ内課金もありません ・通信しません。電波のない所でも遊べます ・アカウントは要りません。データは集めません ・日本語のみ（声も日本語） ・音が出ない時は、本体の消音モードを切ってください この物語はフィクションです。",
+      "analysis": {
+        "app_key": "apple:6837647336",
+        "summary_ko": "지친 남편을 위로하고 달래주는 힐링 게임으로, 사용자는 아내가 되어 남편을 쓰다듬고 보살핍니다. 머리, 뺨, 어깨 등을 터치하여 남편의 피로를 풀어주고 다양한 반응을 이끌어낼 수 있습니다. 66가지의 다양한 위로 방식과 풀 보이스 대사가 포함되어 있으며, 아침이 되면 위로 결과에 따라 랭크가 결정됩니다.",
+        "features_ko": [
+          "손가락으로 남편의 머리, 뺨, 어깨 등을 터치하여 쓰다듬을 수 있습니다.",
+          "어깨 주무르기, 귀 파주기, 차 대접 등 66가지의 다양한 위로 행동을 제공합니다.",
+          "남편의 상태에 따라 반응이 달라지며, 400개 이상의 풀 보이스 대사가 포함되어 있습니다.",
+          "남편의 피로 해소 정도에 따라 아침에 결과와 랭크가 결정됩니다.",
+          "선택한 행동과 순서에 따라 사용자의 '위로 유형'을 진단해 줍니다."
+        ],
+        "noteworthy_ko": "단순한 터치 상호작용에 서사와 보이스를 결합하여 감정적 몰입을 유도한 점이 훌륭합니다. 광고나 인앱 결제 없이 순수하게 경험에 집중하도록 설계된 점이 개인 개발자에게 좋은 벤치마킹 사례가 됩니다.",
+        "development_ko": "핵심 기술은 터치 이벤트 처리와 상태 기반의 애니메이션 전환입니다. 400개 이상의 보이스 데이터를 효율적으로 관리하고 재생하는 오디오 엔진이 필요하며, 남편의 상태를 결정하는 로직과 랭크 시스템의 밸런스 조절이 중요합니다. 콘텐츠 제작 부담이 크지만, 시스템 자체는 비교적 단순하여 1인 개발로 구현 가능합니다.",
+        "idea_ko": "남편뿐만 아니라 다양한 캐릭터(반려동물, 친구 등)를 추가하여 위로의 대상을 확장하는 업데이트를 고려해 볼 수 있습니다.",
+        "highlights_ko": [
+          "66가지의 다채로운 상호작용과 풀 보이스를 통한 높은 몰입감.",
+          "결과에 따른 랭크 시스템으로 반복 플레이 유도."
+        ],
+        "systems_ko": [
+          "터치 및 제스처 입력 판정 시스템",
+          "캐릭터 상태 관리 및 피로도 로직",
+          "오디오 관리 및 재생 시스템",
+          "결과 계산 및 랭크 시스템",
+          "진단 로직 및 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 메커니즘이 터치와 상태 변화로 단순하여 1인 개발로 충분히 구현 가능합니다. 다만, 방대한 양의 보이스와 애니메이션 에셋을 준비하는 것이 가장 큰 제작 부담입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "터치 상호작용 시스템",
+            "피로도 수치 로직",
+            "기본 대사 출력"
+          ],
+          "defer": [
+            "66가지 전체 행동 구현",
+            "풀 보이스 녹음",
+            "진단 시스템"
+          ],
+          "risks": [
+            "에셋 제작(보이스, 이미지)의 시간 소요",
+            "반복적인 플레이의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "반려식물 돌보기",
+            "concept": "지친 식물에게 물을 주고 말을 걸어 생기를 되찾아주는 힐링 게임입니다.",
+            "first_step": "식물의 상태(시듦, 싱싱함)에 따른 이미지 변화 로직을 구현합니다."
+          },
+          {
+            "title": "오늘의 칭찬봇",
+            "concept": "사용자가 입력한 고민에 대해 따뜻한 위로의 말을 건네주는 챗봇입니다.",
+            "first_step": "상황별 위로 문구 데이터베이스를 만들고 랜덤 출력 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘으로도 깊은 감정적 경험을 전달할 수 있음을 보여주는 좋은 사례입니다. 개인 개발자가 에셋의 양을 조절하며 완성도 높은 소규모 게임을 만드는 법을 배우기에 매우 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 애니메이션 구현 방식이나 보이스 데이터의 압축 및 관리 방식에 대한 정보가 없습니다. 또한, 랭크 시스템의 구체적인 계산 공식은 확인할 수 없습니다.",
+        "name": "夫シリーズ：疲れた夫を全力で甘やかす",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E5%A4%AB%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-%E7%96%B2%E3%82%8C%E3%81%9F%E5%A4%AB%E3%82%92%E5%85%A8%E5%8A%9B%E3%81%A7%E7%94%98%E3%82%84%E3%81%8B%E3%81%99/id6837647336?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 5,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:13d6a634eb7c08ef79a7": {
+      "app_key": "itch:13d6a634eb7c08ef79a7",
+      "name": "24Hour Daily Life [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://mjmjn.itch.io/24hour-daily-life",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:34:14+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Watching the daily life of an extra for 24 hours",
+      "analysis": {
+        "app_key": "itch:13d6a634eb7c08ef79a7",
+        "summary_ko": "이 게임은 엑스트라 캐릭터의 24시간 일상을 관찰하는 시뮬레이션 게임입니다. 특별한 상호작용보다는 일상의 흐름을 지켜보는 경험에 집중합니다.",
+        "features_ko": [
+          "24시간 동안 진행되는 캐릭터의 일상을 관찰합니다."
+        ],
+        "noteworthy_ko": "게임적 요소가 극도로 절제된 관찰형 시뮬레이션이라는 점이 독특합니다. 개발 관점에서는 캐릭터의 행동 패턴을 시간대별로 스크립트화하는 것이 핵심일 것으로 추정됩니다.",
+        "development_ko": "캐릭터의 행동 스크립트와 시간 흐름에 따른 이벤트 트리거 구현이 필요합니다. 콘텐츠 제작 부담은 낮으나, 관찰의 재미를 유지하기 위한 연출과 디테일이 중요합니다.",
+        "idea_ko": "관찰 중인 캐릭터의 일기에 플레이어가 특정 선택지를 주어 다음 날의 행동을 변화시키는 인터랙티브 요소를 추가하는 아이디어를 제안합니다.",
+        "highlights_ko": [
+          "일상적인 흐름을 강조한 미니멀한 구성.",
+          "24시간이라는 시간적 제약을 활용한 관찰 경험."
+        ],
+        "systems_ko": [
+          "시간 관리 시스템",
+          "행동 스크립트 엔진",
+          "이벤트 트리거 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "복잡한 게임 규칙이 없으며, 캐릭터의 행동을 순차적으로 보여주는 구조이므로 구현 난이도가 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "시간 흐름에 따른 이벤트 재생",
+            "캐릭터 애니메이션 루프"
+          ],
+          "defer": [
+            "플레이어 상호작용",
+            "다양한 엔딩"
+          ],
+          "risks": [
+            "단조로운 플레이로 인한 낮은 몰입도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "일기장 상호작용",
+            "concept": "캐릭터가 하루를 마치고 쓴 일기를 읽고, 다음 날의 행동에 영향을 주는 선택지를 고릅니다.",
+            "first_step": "간단한 텍스트 기반의 일기 출력 시스템 구현."
+          },
+          {
+            "title": "환경 변화 관찰",
+            "concept": "캐릭터의 행동뿐만 아니라 주변 환경(날씨, 시간대)의 변화를 시각적으로 강조합니다.",
+            "first_step": "시간대별 배경 색상 및 조명 변화 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "단순한 구조에서 분위기를 만드는 법을 배우기에 좋습니다. 비주얼 노벨이나 시뮬레이션의 기초적인 이벤트 흐름을 익히는 용도로 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 상호작용 방식, 플랫폼, 기술 스택에 대한 정보가 부족합니다. 24시간이 실제 시간과 동일한지, 혹은 가속되는지에 대한 정보가 없습니다.",
+        "name": "24Hour Daily Life [Free] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://mjmjn.itch.io/24hour-daily-life",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:d5f498237f44fb0fd11b": {
+      "app_key": "itch:d5f498237f44fb0fd11b",
+      "name": "Amarantine Realms [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://aetherfeast.itch.io/amarantine-realms",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:35:19+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Gather heroes. Descend the keep. Survive the night.",
+      "analysis": {
+        "app_key": "itch:d5f498237f44fb0fd11b",
+        "summary_ko": "Amarantine Realms는 영웅을 수집하고 성채를 탐험하며 생존하는 전략 게임입니다. 구체적인 게임 방식은 명시되지 않았으나, 수집과 생존이라는 키워드를 중심으로 진행됩니다.",
+        "features_ko": [
+          "다양한 영웅 캐릭터를 수집하는 시스템이 포함되어 있습니다.",
+          "성채를 내려가며 적이나 장애물을 극복하는 탐험 요소가 있습니다."
+        ],
+        "noteworthy_ko": "소개문이 매우 짧아 구체적인 게임 메커니즘을 파악하기 어렵습니다. 전략 장르라는 점을 고려할 때, 턴제 전투나 자원 관리 시스템이 핵심일 것으로 추정됩니다.",
+        "development_ko": "영웅 데이터 관리와 성채 생성 알고리즘(로그라이크 요소) 구현이 핵심입니다. 전략 게임 특성상 밸런스 조정이 가장 큰 제작 부담이 될 것으로 보입니다.",
+        "idea_ko": "성채의 구조가 매번 바뀌는 로그라이크 전략 요소를 강화하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "영웅 수집과 성채 탐험이라는 명확한 테마.",
+          "생존을 목표로 하는 긴장감 있는 게임 루프."
+        ],
+        "systems_ko": [
+          "영웅 데이터베이스 및 스탯 관리",
+          "절차적 맵 생성 시스템",
+          "턴제 또는 실시간 전투 엔진",
+          "인벤토리 및 자원 관리 UI"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "전략 게임은 데이터 구조가 복잡하고, 영웅 간의 밸런스를 맞추는 작업이 1인 개발자에게 매우 큰 부담이 됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 영웅 이동 및 전투",
+            "성채 층별 이동 로직"
+          ],
+          "defer": [
+            "복잡한 영웅 스킬 트리",
+            "다양한 아이템 시스템"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 짧은 플레이 타임",
+            "전략적 깊이 구현 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영웅 카드 덱 빌딩",
+            "concept": "영웅을 수집하는 대신 카드를 수집하여 성채를 공략하는 덱 빌딩 전략 게임입니다.",
+            "first_step": "카드 사용 시 영웅의 행동이 결정되는 기본 턴제 로직 구현."
+          },
+          {
+            "title": "성채 방어 전략",
+            "concept": "성채를 내려가는 대신 몰려오는 적을 막아내는 타워 디펜스 요소가 결합된 전략 게임입니다.",
+            "first_step": "영웅 배치 및 적의 이동 경로 생성 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "전략 게임의 데이터 구조와 밸런싱을 공부하고 싶은 개발자에게 추천합니다. 다만 정보가 부족하여 기획 단계에서 많은 설계가 필요합니다.",
+        "source_limitations_ko": "게임의 장르적 세부 사항(턴제 여부, 전투 방식, 수집 요소의 구체적 형태)이 전혀 설명되어 있지 않습니다. 실제 구현된 시스템에 대한 정보가 부족합니다.",
+        "name": "Amarantine Realms [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://aetherfeast.itch.io/amarantine-realms",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
     }
   }
 }

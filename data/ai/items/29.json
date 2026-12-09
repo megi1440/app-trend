@@ -15533,6 +15533,443 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-07"
+    },
+    "itch:a4c2fc517a21f3e1605a": {
+      "app_key": "itch:a4c2fc517a21f3e1605a",
+      "name": "Lamplight Swing [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sortedstudio.itch.io/lamplight-swing",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:28:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Hold to hook a lantern, let go to fly. How far can you swing?",
+      "analysis": {
+        "app_key": "itch:a4c2fc517a21f3e1605a",
+        "summary_ko": "Lamplight Swing은 랜턴을 걸어 공중을 이동하는 액션 게임입니다. 버튼을 누르고 떼는 타이밍을 조절하여 얼마나 멀리 이동할 수 있는지 도전하는 게임입니다.",
+        "features_ko": [
+          "버튼을 길게 눌러 랜턴을 고정하고 스윙합니다.",
+          "버튼을 떼어 공중으로 날아오르는 물리 기반 이동을 제공합니다.",
+          "스윙 타이밍을 조절하여 이동 거리를 극대화합니다."
+        ],
+        "noteworthy_ko": "물리 기반의 스윙 메커니즘은 조작의 손맛이 중요하며, 1인 개발 시 물리 엔진의 설정을 세밀하게 조정하는 과정이 핵심입니다. 단순한 조작으로 높은 숙련도를 요구하는 구조가 흥미롭습니다.",
+        "development_ko": "핵심 기술은 힌지 조인트(Hinge Joint)를 활용한 물리 스윙 구현입니다. 캐릭터의 관성과 속도 보존이 자연스러워야 하며, 랜턴 배치에 따른 레벨 디자인이 중요합니다. 테스트는 물리 엔진의 불안정성을 제어하는 데 집중해야 합니다.",
+        "idea_ko": "스윙 도중 랜턴을 던져 새로운 지점을 확보하는 '그래플링 훅' 스타일의 확장 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "물리 기반의 스윙 및 투사체 메커니즘.",
+          "타이밍에 따른 이동 거리 변화."
+        ],
+        "systems_ko": [
+          "물리 조인트 시스템",
+          "입력 타이밍 판정",
+          "카메라 추적 시스템",
+          "거리 측정 및 기록 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진의 조인트 설정을 다루는 것이 처음에는 까다로울 수 있으나, 메커니즘 자체가 단순하여 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "랜턴 고정 및 스윙 로직",
+            "캐릭터 물리 제어",
+            "거리 측정 UI"
+          ],
+          "defer": [
+            "다양한 환경 요소",
+            "캐릭터 커스터마이징"
+          ],
+          "risks": [
+            "물리 엔진의 예측 불가능한 움직임",
+            "조작감의 불쾌함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "랜턴 던지기",
+            "concept": "고정된 랜턴을 이용하는 것에서 나아가, 직접 랜턴을 던져 지점을 생성하고 이동하는 방식을 도입합니다.",
+            "first_step": "마우스 클릭 지점에 랜턴 오브젝트를 생성하고 캐릭터와 조인트로 연결합니다."
+          },
+          {
+            "title": "바람 시스템",
+            "concept": "스윙 중 바람의 방향에 따라 캐릭터의 궤적이 변하는 환경 요소를 추가합니다.",
+            "first_step": "캐릭터에 일정한 방향으로 힘(Force)을 가하는 바람 영역을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 캐릭터 제어와 조작의 재미를 연구하기에 좋습니다. 물리 기반 게임의 기초를 다지기에 추천합니다.",
+        "source_limitations_ko": "랜턴의 배치 방식, 장애물 존재 여부, 게임의 목표 지점 설정 등 구체적인 레벨 규칙은 확인되지 않습니다.",
+        "name": "Lamplight Swing [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://sortedstudio.itch.io/lamplight-swing",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 332,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:cf1aa92ff976b96b1113": {
+      "app_key": "itch:cf1aa92ff976b96b1113",
+      "name": "Sorting Order [Free] [Simulation] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://vin-vlad.itch.io/sorting-order",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:29:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Idle/Incremental game about sorting arrays.",
+      "analysis": {
+        "app_key": "itch:cf1aa92ff976b96b1113",
+        "summary_ko": "Sorting Order는 배열을 정렬하는 과정을 다루는 방치형/점진적 게임입니다. 플레이어는 정렬 알고리즘을 시각화하거나 관리하며 게임을 진행합니다. 데이터 정렬이라는 추상적인 개념을 게임화한 것이 특징입니다.",
+        "features_ko": [
+          "배열 데이터를 정렬하는 방치형 게임 메커니즘을 제공합니다.",
+          "점진적으로 정렬 속도나 효율을 개선할 수 있습니다.",
+          "데이터 정렬 과정을 시각적으로 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "프로그래밍의 기초인 정렬 알고리즘을 게임의 핵심 재미 요소로 치환한 점이 독특합니다. 방치형 게임 특유의 수치 성장과 알고리즘의 효율성을 어떻게 연결했는지 분석할 가치가 있습니다.",
+        "development_ko": "데이터 구조와 정렬 알고리즘의 구현이 핵심입니다. 방치형 게임의 수치 계산 로직과 UI 업데이트 최적화가 중요합니다. 콘텐츠 제작 부담은 적으나 밸런스 조정이 까다로울 수 있습니다.",
+        "idea_ko": "다양한 정렬 알고리즘을 수집하고 업그레이드하는 '알고리즘 수집형 방치 게임' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "데이터 정렬이라는 프로그래밍 개념의 게임화.",
+          "방치형 게임 특유의 점진적 성장 구조."
+        ],
+        "systems_ko": [
+          "데이터 정렬 엔진",
+          "방치형 수치 계산 시스템",
+          "업그레이드 및 상점 시스템",
+          "데이터 시각화 UI"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 알고리즘 구현에 집중되어 있어 그래픽 리소스 부담이 적습니다. 방치형 게임의 기본 틀은 1인 개발로 구현하기에 매우 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "배열 정렬 시각화",
+            "자동 정렬 로직",
+            "업그레이드 버튼"
+          ],
+          "defer": [
+            "복잡한 알고리즘 시각화 효과",
+            "멀티플레이어 요소"
+          ],
+          "risks": [
+            "게임 플레이의 단조로움",
+            "수치 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "알고리즘 수집가",
+            "concept": "다양한 정렬 알고리즘을 해금하여 더 빠르게 데이터를 정렬하는 게임입니다. 각 알고리즘마다 고유한 시각적 효과를 가집니다.",
+            "first_step": "버블 정렬을 시각화하고 버튼을 눌러 정렬하는 기본 루프를 만듭니다."
+          },
+          {
+            "title": "데이터 센터 관리자",
+            "concept": "서버의 데이터를 정렬하여 효율을 높이는 경영 시뮬레이션입니다. 정렬 속도가 곧 수익으로 연결됩니다.",
+            "first_step": "데이터가 쌓이고 정렬되어 사라지는 기본 흐름을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "데이터 구조와 알고리즘을 게임에 적용하는 방법을 배우기에 최적입니다. 방치형 게임의 기본 구조를 익히고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 간략하여 구체적인 정렬 알고리즘의 종류, 게임 내 재화 시스템, 엔드 콘텐츠의 존재 여부는 알 수 없습니다.",
+        "name": "Sorting Order [Free] [Simulation] [Windows] [macOS] [Linux]",
+        "source": "itch",
+        "detail_url": "https://vin-vlad.itch.io/sorting-order",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 296,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:5878dff97f6e7a6787d0": {
+      "app_key": "itch:5878dff97f6e7a6787d0",
+      "name": "Hole in the Yard (Demo) [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://draeven-games.itch.io/hole-in-the-yard",
+      "data_date": "2026-12-09",
+      "analysed_at": "2026-12-09T10:29:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Grandma's metal detector beeped. Dig 120 m down through 7 layers and find out what's buried in the backyard.",
+      "analysis": {
+        "app_key": "itch:5878dff97f6e7a6787d0",
+        "summary_ko": "Hole in the Yard는 뒷마당을 파고 내려가 숨겨진 비밀을 찾는 시뮬레이션 게임입니다. 7개의 지층을 뚫고 120미터 아래까지 내려가는 과정을 다룹니다. 금속 탐지기를 활용하여 땅속의 무언가를 찾는 탐험 경험을 제공합니다.",
+        "features_ko": [
+          "뒷마당을 파고 내려가는 굴착 시뮬레이션 메커니즘을 제공합니다.",
+          "총 7개의 서로 다른 지층을 통과해야 합니다.",
+          "금속 탐지기를 사용하여 땅속의 물체를 탐색합니다.",
+          "최대 120미터 깊이까지 도달하는 목표를 가집니다."
+        ],
+        "noteworthy_ko": "단순한 굴착 행위에 '금속 탐지기'라는 도구를 결합하여 탐색의 재미를 더한 점이 흥미롭습니다. 지층마다 다른 환경을 구현하는 방식이 개발적으로 중요할 것으로 추정됩니다.",
+        "development_ko": "지형 생성 및 파괴 시스템과 금속 탐지기의 신호 처리 로직이 핵심입니다. 지층별로 다른 리소스와 난이도를 배치하는 작업이 필요합니다. 1인 개발 시 지형의 깊이감을 표현하는 연출력이 중요합니다.",
+        "idea_ko": "지층마다 다른 고대 유물을 수집하고 박물관을 운영하는 '유물 발굴 시뮬레이션' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "금속 탐지기를 활용한 탐색의 긴장감.",
+          "지층별로 변화하는 환경과 깊이감."
+        ],
+        "systems_ko": [
+          "지형 생성 및 파괴 시스템",
+          "금속 탐지기 신호 로직",
+          "인벤토리 및 수집 시스템",
+          "지층 관리자"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "지형 시스템 구현은 난이도가 있으나, 2D 기반으로 구현한다면 1인 개발로 충분히 가능합니다. 탐색과 수집이라는 명확한 목표가 있어 개발 방향을 잡기 좋습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "땅을 파는 기본 메커니즘",
+            "금속 탐지기 신호 출력",
+            "지층 구분 시스템"
+          ],
+          "defer": [
+            "복잡한 물리 엔진",
+            "다양한 도구 업그레이드"
+          ],
+          "risks": [
+            "반복적인 굴착 작업의 지루함",
+            "지형 데이터 관리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "유물 발굴가",
+            "concept": "지층을 파내려가며 유물을 발굴하고 이를 복원하여 전시하는 게임입니다. 발굴한 유물에 따라 뒷마당의 역사가 밝혀집니다.",
+            "first_step": "땅을 파서 아이템을 획득하는 기본 시스템을 구현합니다."
+          },
+          {
+            "title": "지하 탐사대",
+            "concept": "지하 깊은 곳에 숨겨진 미지의 생태계를 탐사하는 게임입니다. 금속 탐지기 대신 소나를 사용하여 지형을 파악합니다.",
+            "first_step": "소나를 사용하여 주변 지형을 감지하는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "지형 시스템과 탐색 메커니즘을 배우고 싶은 개발자에게 추천합니다. 단순한 반복 작업에 재미를 부여하는 방법을 고민하기 좋습니다.",
+        "source_limitations_ko": "데모 버전으로, 정식 버전의 구체적인 콘텐츠 양이나 스토리의 깊이, 최종 목표의 상세 내용은 확인되지 않습니다.",
+        "name": "Hole in the Yard (Demo) [Free] [Simulation] [Windows]",
+        "source": "itch",
+        "detail_url": "https://draeven-games.itch.io/hole-in-the-yard",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 293,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:2ba9e498924e6fdf4c82": {
+      "app_key": "itch:2ba9e498924e6fdf4c82",
+      "name": "Mystic Support [Free] [Interactive Fiction] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://strange-little-games.itch.io/mystic-support",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:34:14+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Atiende reclamaciones de vampiros, fantasmas y dragonas. El cliente siempre tiene razón... ¿o no?",
+      "analysis": {
+        "app_key": "itch:2ba9e498924e6fdf4c82",
+        "summary_ko": "뱀파이어, 유령, 드래곤 등 초자연적 존재들의 민원을 처리하는 인터랙티브 픽션 게임입니다. 고객의 요구를 들어줄지 거절할지 결정하며 이야기를 진행합니다.",
+        "features_ko": [
+          "다양한 초자연적 존재들의 민원을 처리합니다.",
+          "선택지를 통해 이야기의 흐름을 결정합니다."
+        ],
+        "noteworthy_ko": "민원 처리라는 일상적인 업무를 판타지 세계관에 접목한 설정이 흥미롭습니다. 선택에 따른 결과가 어떻게 분기되는지 관리하는 서사 구조가 개발의 핵심입니다.",
+        "development_ko": "대화 시스템과 분기 처리 로직이 핵심입니다. 텍스트 중심의 게임이므로 시나리오의 완성도가 중요하며, 캐릭터별 개성을 살린 대사 작성이 큰 비중을 차지합니다.",
+        "idea_ko": "민원 처리 결과에 따라 주인공의 평판이 변하고, 그에 따라 다음 고객의 태도가 달라지는 평판 시스템을 추가하는 아이디어를 제안합니다.",
+        "highlights_ko": [
+          "초자연적 존재를 고객으로 설정한 독특한 세계관.",
+          "선택에 따른 서사 분기 구조."
+        ],
+        "systems_ko": [
+          "대화 및 선택지 시스템",
+          "분기 관리 엔진",
+          "캐릭터 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "텍스트와 선택지 위주의 게임으로 기술적 구현 난이도는 낮으나, 시나리오 작성에 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "대화 출력 시스템",
+            "선택지 분기 로직"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "다양한 엔딩 분기"
+          ],
+          "risks": [
+            "시나리오의 분량과 재미 확보",
+            "반복적인 대화 패턴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "평판 시스템",
+            "concept": "고객의 요구를 들어줄 때마다 평판이 변하며, 평판에 따라 특정 고객이 다시 찾아오거나 새로운 고객이 등장합니다.",
+            "first_step": "평판 수치를 저장하고 대화에 반영하는 변수 시스템 구현."
+          },
+          {
+            "title": "민원 서류 관리",
+            "concept": "고객의 민원 내용을 서류 형태로 보여주고, 승인/거절 도장을 찍는 인터랙티브 요소를 추가합니다.",
+            "first_step": "도장 찍기 애니메이션과 승인/거절 결과 처리 로직 구현."
+          }
+        ],
+        "recommendation_ko": "인터랙티브 픽션의 기초를 다지기에 좋습니다. 텍스트 기반 게임에서 플레이어의 선택이 어떻게 게임 경험을 변화시키는지 연구하기 적합합니다.",
+        "source_limitations_ko": "게임의 분량, 분기점의 개수, 안드로이드 최적화 방식에 대한 정보가 없습니다.",
+        "name": "Mystic Support [Free] [Interactive Fiction] [Android]",
+        "source": "itch",
+        "detail_url": "https://strange-little-games.itch.io/mystic-support",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
+    },
+    "itch:5f7e046f9a0e87c74b21": {
+      "app_key": "itch:5f7e046f9a0e87c74b21",
+      "name": "TM CAR COMBAT [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://dewsmoke.itch.io/tm-car-combat",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:34:29+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The biggest Twisted Metal fan game. Free PS1-style car combat, story mode and online deathmatch.",
+      "analysis": {
+        "app_key": "itch:5f7e046f9a0e87c74b21",
+        "summary_ko": "TM CAR COMBAT은 Twisted Metal 시리즈의 팬 게임으로, PS1 스타일의 차량 전투를 제공합니다. 스토리 모드와 온라인 데스매치 모드를 포함하고 있습니다. 고전적인 차량 전투 게임의 경험을 재현하는 데 초점을 맞춥니다.",
+        "features_ko": [
+          "PS1 스타일의 차량 전투 메커니즘 구현.",
+          "스토리 모드를 통한 싱글 플레이 경험 제공.",
+          "온라인 데스매치를 통한 멀티플레이어 대전 지원."
+        ],
+        "noteworthy_ko": "차량 물리와 무기 발사 시스템의 조화가 중요합니다. 팬 게임으로서 원작의 조작감을 얼마나 유사하게 재현하는지가 평가의 핵심이 될 것으로 추정됩니다.",
+        "development_ko": "차량 물리 엔진 구현과 무기 발사 시스템의 네트워크 동기화가 가장 큰 기술적 과제입니다. 다양한 차량과 무기 콘텐츠 제작 부담이 크며, 멀티플레이어 밸런스 테스트가 필수적입니다.",
+        "idea_ko": "차량 커스터마이징 요소를 강화하여 자신만의 전투 차량을 만드는 시스템을 도입하는 것이 좋습니다.",
+        "highlights_ko": [
+          "PS1 스타일의 향수를 자극하는 차량 전투.",
+          "스토리 모드와 온라인 데스매치의 결합."
+        ],
+        "systems_ko": [
+          "차량 물리 제어",
+          "무기 발사 및 충돌 시스템",
+          "네트워크 멀티플레이어",
+          "차량 데이터 관리",
+          "게임 상태 및 점수 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "차량 물리 구현과 온라인 멀티플레이어 환경에서의 동기화는 1인 개발자에게 매우 높은 난이도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 차량 조작",
+            "무기 발사 시스템",
+            "데스매치 로직"
+          ],
+          "defer": [
+            "스토리 모드 전체",
+            "다양한 차량 커스터마이징"
+          ],
+          "risks": [
+            "네트워크 지연으로 인한 전투 불균형",
+            "물리 엔진 최적화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "차량 개조 시스템",
+            "concept": "전투에서 얻은 부품으로 차량의 장갑, 속도, 무기를 개조하는 시스템을 추가합니다.",
+            "first_step": "부품 데이터 구조 설계 및 차량 능력치 반영 로직 구현."
+          },
+          {
+            "title": "환경 파괴 전투",
+            "concept": "전투 중 맵의 지형지물이 파괴되어 전장이 변화하는 요소를 도입합니다.",
+            "first_step": "파괴 가능한 객체와 충돌 시 파괴 로직 구현."
+          }
+        ],
+        "recommendation_ko": "차량 물리와 멀티플레이어 네트워크 프로그래밍을 공부하고 싶은 개발자에게 도전적인 과제가 될 것입니다. 다만 범위가 넓으므로 핵심 전투 루프에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "온라인 멀티플레이어의 구현 방식이나 차량 물리 엔진의 상세 설정에 대한 정보가 없어 검증이 필요합니다.",
+        "name": "TM CAR COMBAT [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://dewsmoke.itch.io/tm-car-combat",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
     }
   }
 }

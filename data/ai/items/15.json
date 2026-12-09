@@ -16955,6 +16955,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-07"
+    },
+    "apple:6833706795": {
+      "app_key": "apple:6833706795",
+      "name": "On Point: Upland Bird Hunting",
+      "developer": "Antler Labs LLC",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/on-point-upland-bird-hunting/id6833706795?uo=2",
+      "data_date": "2026-12-08",
+      "analysed_at": "2026-12-09T10:33:38+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Hunt upland birds the way it's really done: behind a good dog. Pick your bird dog from six breeds, name it, and take it to the field. Your dog quarters ahead of you, works the scent and locks up on point. Walk in, the birds flush, and you have a split second to pick one out and make the shot. Then your dog brings it back. PLACES TO HUNT (MORE ON THE WAY) • South Dakota Cornfields: late-season roosters in cut corn, CRP grass and cattail sloughs. Leave the hens alone. • Utah Chukar Canyons: chukar run uphill out of sight, then burst out and scatter down the slope. • Arizona Sonoran: big coveys of Gambel's and scaled quail that bust out in every direction. • Minnesota Northwoods: ruffed grouse twisting through aspen and spruce, and woodcock going straight up out of the alders. • Alaska Alpine: white ptarmigan on a high snow ridge, holding tight by the willows, then sailing for the edge. • Kansas: bobwhite coveys holding tight in milo and Osage orange hedgerows, then rising all at once. RAISE A FINISHED DOG Your dog learns as it hunts, from an eager pup that bumps birds to a finished dog that points, holds, retrieves and hunts 'em up. Reach level 10 and bring a second dog into the field that backs the first one's point. SHOOT LIKE YOU MEAN IT Tap where you want the shot to go. Clean kills, long shots, doubles and triples all score. Missed shells, lost birds and shooting a bird that isn't game will cost you. Birds keep coming all hunt, so the only question is how many you can take before the light runs out. FILL THE TROPHY WALL Every species you take earns a mount in the lodge, with its story. Earn stars in each place to unlock the next. Hunts are two and a half minutes of shooting light: easy to play in a spare moment, hard to master. No ads. No in-app purchases. No account. Your progress stays on your phone.",
+      "analysis": {
+        "app_key": "apple:6833706795",
+        "summary_ko": "On Point는 사냥개와 함께하는 조류 사냥을 시뮬레이션하는 게임입니다. 플레이어는 사냥개를 선택하고 훈련시켜 다양한 지형에서 새를 추적하고 사격합니다. 사냥의 전 과정을 사실적으로 묘사하며, 짧은 시간 동안 집중해서 즐길 수 있는 사냥 경험을 제공합니다.",
+        "features_ko": [
+          "6종의 사냥개 중 하나를 선택하고 이름을 지어 함께 사냥을 떠납니다.",
+          "사냥개가 냄새를 맡고 새를 찾아내면 플레이어가 사격하는 사실적인 사냥 과정을 구현했습니다.",
+          "미국 전역의 다양한 지형(옥수수밭, 협곡, 숲 등)에서 사냥을 즐길 수 있습니다.",
+          "사냥개는 훈련을 통해 냄새 추적, 포인트, 회수 등 완성된 사냥개로 성장합니다.",
+          "사격 실력에 따라 점수가 결정되며, 사냥한 새를 트로피 벽에 전시할 수 있습니다."
+        ],
+        "noteworthy_ko": "사냥개와의 협동이라는 독특한 메커니즘을 게임의 핵심으로 삼은 점이 흥미롭습니다. 사냥개의 성장과 사격 실력이라는 두 가지 요소를 결합하여 짧은 플레이 타임 내에 성취감을 극대화했습니다.",
+        "development_ko": "사냥개의 AI(추적, 포인트, 회수) 구현이 가장 핵심적인 기술입니다. 다양한 지형에 따른 새의 비행 패턴과 사격 판정 시스템을 정교하게 설계해야 합니다. 사냥개의 성장 데이터와 트로피 시스템 등 지속적인 동기 부여를 위한 데이터 관리 구조가 필요합니다.",
+        "idea_ko": "사냥개 대신 '탐지견과 함께하는 보물 찾기'로 테마를 변경하여, 사냥의 거부감을 줄이고 탐험의 재미를 강조한 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "사냥개와의 교감과 훈련 과정을 통해 성장하는 재미를 느낄 수 있습니다.",
+          "2분 30초의 짧은 사냥 시간으로 언제 어디서나 간편하게 즐길 수 있습니다."
+        ],
+        "systems_ko": [
+          "사냥개 AI 시스템",
+          "사격 및 탄도 판정 시스템",
+          "지형별 환경 데이터 관리",
+          "트로피 및 업적 시스템",
+          "사냥개 성장 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "사냥개 AI 구현이 다소 복잡할 수 있으나, 게임의 범위가 명확하고 핵심 메커니즘이 단순하여 1인 개발로 충분히 실현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사냥개 이동 및 추적 AI",
+            "사격 판정 시스템",
+            "기본 사냥 환경 구현"
+          ],
+          "defer": [
+            "다양한 사냥개 품종",
+            "트로피 벽 커스터마이징"
+          ],
+          "risks": [
+            "사냥개 AI의 부자연스러운 움직임",
+            "사격 판정의 정밀도 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "유물 탐지견",
+            "concept": "사냥 대신 유물을 찾는 탐지견과 함께하는 탐험 게임입니다. 냄새를 따라 유물을 찾고 발굴하는 과정을 시뮬레이션합니다.",
+            "first_step": "냄새 추적 AI 로직 구현."
+          },
+          {
+            "title": "구조견 시뮬레이터",
+            "concept": "재난 현장에서 사람을 찾는 구조견과 함께하는 게임입니다. 제한 시간 내에 사람을 찾아 구조하는 긴박함을 강조합니다.",
+            "first_step": "제한 시간 내 목표물 찾기 로직 구현."
+          }
+        ],
+        "recommendation_ko": "특정 테마를 깊이 있게 파고드는 시뮬레이션 게임의 기획 방식을 배우기에 좋습니다. AI와 플레이어의 협동 메커니즘을 설계하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "사격 판정의 물리 엔진 사용 여부나 사냥개의 AI 알고리즘 상세는 확인되지 않았습니다. 인앱결제나 광고가 없다는 점은 소개문에 근거합니다.",
+        "name": "On Point: Upland Bird Hunting",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/on-point-upland-bird-hunting/id6833706795?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-09"
     }
   }
 }
