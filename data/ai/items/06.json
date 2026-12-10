@@ -17702,6 +17702,356 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-09"
+    },
+    "itch:7f787f5c09b3eb53c3ed": {
+      "app_key": "itch:7f787f5c09b3eb53c3ed",
+      "name": "Sheep Goes Boom! - Demo v0.5 [Free] [Strategy] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://ninetiesgames.itch.io/sheep-goes-boom-demo",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T14:56:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A satirical incremental : Sheep Goes Boom! demo v0.5 is about blasting conformity though sheep's explosions",
+      "analysis": {
+        "app_key": "itch:7f787f5c09b3eb53c3ed",
+        "summary_ko": "Sheep Goes Boom!은 양들의 폭발을 통해 순응을 파괴하는 풍자적인 인크리멘탈 게임입니다. 데모 버전 v0.5를 통해 게임의 핵심 메커니즘을 체험할 수 있습니다. 점진적으로 성장하는 수치와 폭발적인 연출이 결합된 게임입니다.",
+        "features_ko": [
+          "양을 폭발시켜 점수를 획득하는 인크리멘탈 메커니즘을 제공합니다.",
+          "순응을 파괴한다는 풍자적인 테마를 게임 요소로 활용합니다.",
+          "데모 v0.5를 통해 초기 게임 루프를 경험할 수 있습니다."
+        ],
+        "noteworthy_ko": "인크리멘탈 게임은 수치의 폭발적인 증가를 통해 사용자에게 쾌감을 줍니다. '양의 폭발'이라는 독특한 테마를 어떻게 수치적 성장과 연결했는지가 이 게임의 핵심적인 흥미 요소입니다.",
+        "development_ko": "핵심 기술은 대규모 수치 연산과 이를 시각화하는 UI 시스템입니다. 콘텐츠 제작은 폭발 연출의 다양성과 수치 밸런스 조정에 집중해야 합니다. 테스트 단계에서는 수치가 무한히 커질 때 발생할 수 있는 오버플로우 문제와 UI 가독성을 검증해야 합니다.",
+        "idea_ko": "양의 폭발 방식에 따라 다른 자원을 획득하는 시스템을 추가하여 인크리멘탈의 깊이를 더하는 것이 좋습니다.",
+        "highlights_ko": [
+          "풍자적인 테마와 폭발적인 연출의 결합이 독특합니다.",
+          "인크리멘탈 장르 특유의 중독성 있는 성장 구조를 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "수치 계산 및 저장 시스템",
+          "클릭/자동 폭발 메커니즘",
+          "업그레이드 및 상점 시스템",
+          "UI 가독성 및 수치 표시 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "인크리멘탈 게임은 복잡한 물리 엔진이나 AI가 필요하지 않아 1인 개발자가 구현하기에 가장 적합한 장르 중 하나입니다. 수치 밸런스만 잘 잡는다면 구현 난이도는 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 클릭 폭발 기능",
+            "수치 증가 및 표시 UI",
+            "자동 폭발 업그레이드"
+          ],
+          "defer": [
+            "복잡한 풍자 스토리라인",
+            "다양한 폭발 연출 효과"
+          ],
+          "risks": [
+            "수치 밸런스 실패로 인한 재미 저하",
+            "단순 반복으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "폭발 속성 시스템",
+            "concept": "양마다 다른 폭발 속성을 부여하여 특정 자원을 더 많이 획득하게 합니다. 전략적인 업그레이드 선택이 필요합니다.",
+            "first_step": "두 가지 속성의 양을 만들고 각각 다른 자원 획득량을 설정합니다."
+          },
+          {
+            "title": "순응도 게이지",
+            "concept": "화면 전체의 순응도 게이지를 폭발로 깎아내어 새로운 스테이지를 해금합니다. 전체적인 진행 상황을 시각적으로 보여줍니다.",
+            "first_step": "전체 순응도 게이지 UI를 만들고 폭발 시 감소하도록 구현합니다."
+          }
+        ],
+        "recommendation_ko": "인크리멘탈 게임의 기본 구조와 수치 밸런싱을 배우고 싶은 개발자에게 추천합니다. 구현이 비교적 간단하여 첫 프로젝트로 적합합니다.",
+        "source_limitations_ko": "데모 버전이므로 전체 게임의 볼륨이나 최종 목표, 수치 밸런스의 끝이 어디인지 알 수 없습니다. 전체적인 게임 루프의 완성도는 직접 설계해야 합니다.",
+        "name": "Sheep Goes Boom! - Demo v0.5 [Free] [Strategy] [Windows]",
+        "source": "itch",
+        "detail_url": "https://ninetiesgames.itch.io/sheep-goes-boom-demo",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 359,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 7,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
+    },
+    "itch:2296c24032016bf5067b": {
+      "app_key": "itch:2296c24032016bf5067b",
+      "name": "LAST ROUND [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://swiss-gaming-yt.itch.io/last-round",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T14:57:22+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Six chambers. One live round. A short military psychological horror game of nerve, blood, and bad odds.",
+      "analysis": {
+        "app_key": "itch:2296c24032016bf5067b",
+        "summary_ko": "LAST ROUND는 6개의 약실과 1발의 실탄을 사용하는 군사 심리 공포 게임입니다. 긴장감 넘치는 상황 속에서 벌어지는 짧은 심리적 경험을 다룹니다.",
+        "features_ko": [
+          "6개의 약실 중 1발의 실탄을 사용하는 러시안 룰렛 방식을 차용합니다.",
+          "군사적 배경의 심리 공포 분위기를 조성합니다."
+        ],
+        "noteworthy_ko": "매우 제한된 환경에서 극도의 긴장감을 유도하는 방식이 흥미롭습니다. 심리적 공포를 연출하기 위한 사운드와 카메라 연출이 핵심일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 확률 기반의 이벤트 처리와 심리적 압박을 주는 오디오 연출입니다. 콘텐츠 제작 부담은 적지만, 짧은 시간 내에 몰입감을 주는 연출력이 매우 중요합니다.",
+        "idea_ko": "러시안 룰렛의 확률을 조작할 수 있는 아이템을 추가하는 전략적 공포 게임 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "러시안 룰렛을 소재로 한 심리 공포 게임입니다.",
+          "짧고 강렬한 경험을 제공하는 군사적 배경의 게임입니다."
+        ],
+        "systems_ko": [
+          "확률 기반 이벤트 시스템",
+          "오디오 및 연출 관리 시스템",
+          "게임 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "메커니즘이 단순하여 구현 자체는 쉽지만, 공포 분위기를 조성하는 연출력이 난이도를 결정합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "러시안 룰렛 로직",
+            "기본적인 인터랙션"
+          ],
+          "defer": [
+            "복잡한 그래픽 에셋",
+            "멀티플레이어 기능"
+          ],
+          "risks": [
+            "플레이 타임이 너무 짧음",
+            "연출 실패 시 공포감 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "확률 조작 아이템",
+            "concept": "약실을 미리 확인하거나 실탄의 위치를 바꾸는 아이템을 사용하여 생존 확률을 높이는 전략을 추가합니다.",
+            "first_step": "약실 배열을 섞고 특정 인덱스를 확인하는 로직을 구현합니다."
+          },
+          {
+            "title": "심리적 환각 시스템",
+            "concept": "실탄이 발사되지 않을 때마다 플레이어의 환각 수치가 올라가며 화면에 이상 현상이 나타납니다.",
+            "first_step": "환각 수치에 따라 화면에 노이즈 효과를 주는 셰이더를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "짧은 시간 내에 강렬한 연출을 구현하는 연습을 하기에 좋습니다. 심리적 공포를 다루는 기획을 배우기에 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 조작 방식, 엔딩의 개수, 시각적 연출의 상세 수준 등은 확인할 수 없습니다.",
+        "name": "LAST ROUND [Free]",
+        "source": "itch",
+        "detail_url": "https://swiss-gaming-yt.itch.io/last-round",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 323,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 19,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
+    },
+    "google:com.kt.amobile": {
+      "app_key": "google:com.kt.amobile",
+      "name": "냅냅(nap nap)",
+      "developer": "KT Corporation",
+      "source": "google",
+      "country": "KR",
+      "category": "app_lifestyle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.kt.amobile&hl=ko&gl=KR",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T14:58:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "신경 꺼도 모든걸 누리는 새로운 통신 nap nap. 복잡한 건 덜어내고, 쓸수록 쌓이는 혜택만 남겼어요. ■ 돌려받는 통신비, 냅냅 플랜 비교할 필요 없는 단 하나의 요금, 비교하고 고민할 필요 없이 무제한으로 마음껏 쓰고 덜 쓴 만큼 포인트로 돌려받아요. ■ 내 마음대로 쓰는 포인트 기프티쇼부터 구독료까지 앱에서 포인트로 결제해요. ■ 언제 어디서나 편리한 가입 앱 다운로드부터 개통까지 100% 셀프로 진행할 수 있어요. ■ 가입하면 누구나 누리는 냅냅 멤버스 냅냅 플랜 고객님들께는 매 월 최대 5,000 포인트와 구독 서비스 1개를 12개월간 제공해 드려요. *매 월 최대 5,000포인트에 인기 OTT, AI 서비스 구독 혜택까지 받아요. ■ 한눈에 보는 홈 보유 포인트와 적립 예정 포인트, 다음달 납부 예정 금액까지 한 눈에 확인하세요. ■ 모으기 – 즐겁게 쌓는 포인트 걷기 챌린지부터 데이터 줄이기까지 nap nap 에서 미션 참여하고 친구 초대까지 다양한 활동으로 포인트를 모아보세요. ■ 쓰기 – 포인트로 누리는 혜택 모은 포인트로 각 종 페이 · 기프티쇼 구매 및 선물하기는 물론 통화편의 · 안전안심 · OTT 등 다양한 '토핑'을 결제할 수 있어요. ■ 냅냅 AI 상담 궁금한 내용은 냅냅 AI 상담 24시간 답변으로 빠르게 해결해요. 도움이 필요하다면 채팅 상담으로도 문의하실 수 있어요. (평일 09시~18시) ※ nap nap 플랜은 만 19세 이상 개인 고객만 가입할 수 있습니다. [nap nap의 접근 권한 항목 및 필요 사유] nap nap 이용에 필요한 접근 권한을 알려드릴게요 선택 권한은 허용하지 않아도 앱을 이용할 수 있어요. '설정 > 앱 > 권한'에서 변경할 수 있어요. 카메라 신분증, 신용카드 스캔, 사진 촬영 알림 서비스 알림 제공 신체 활동 모으기 미션 걸음 수 측정 ---- 개발자 연락처 : 주식회사 케이티 90 Buljeong-ro, Bundang-gu Seongnam, Gyeonggi 13606 South Korea 성남시, 경기도 13606 South Korea 102-81-42945 2002-경기성남-0048 경기도 성남시",
+      "analysis": {
+        "app_key": "google:com.kt.amobile",
+        "summary_ko": "냅냅은 무제한 요금제를 사용하고 남은 데이터를 포인트로 돌려받는 통신 서비스 앱입니다. 앱을 통해 셀프 개통이 가능하며, 적립된 포인트로 구독 서비스나 기프티쇼를 결제할 수 있습니다. 걷기 챌린지 등 다양한 미션을 통해 포인트를 추가로 모을 수 있습니다.",
+        "features_ko": [
+          "무제한 요금제 사용 후 미사용 데이터를 포인트로 환급받는 플랜을 제공합니다.",
+          "앱 내에서 신분증 스캔 등을 통해 100% 셀프 개통이 가능합니다.",
+          "적립된 포인트로 OTT 구독료나 기프티쇼를 결제할 수 있습니다.",
+          "걷기 챌린지, 데이터 줄이기 등 미션을 통해 포인트를 적립할 수 있습니다.",
+          "AI 상담 기능을 통해 24시간 문의 사항을 해결할 수 있습니다.",
+          "멤버스 혜택으로 매월 포인트와 구독 서비스를 제공합니다."
+        ],
+        "noteworthy_ko": "통신사와 연계된 서비스로, 데이터 환급이라는 독특한 보상 체계를 구축한 점이 흥미롭습니다. 통신 서비스와 리워드 앱을 결합하여 사용자 유지율을 높이려는 전략이 돋보입니다.",
+        "development_ko": "통신사 망 연동 및 가입자 관리 시스템과의 연동이 핵심입니다. 개인 정보 보호와 안전한 결제 시스템 구축이 필수적이며, 대규모 트래픽을 처리할 수 있는 서버 인프라가 필요합니다. 테스트 시 개통 프로세스의 오류를 최소화하는 것이 중요합니다.",
+        "idea_ko": "통신비뿐만 아니라 전기, 수도 등 공공요금과 연계한 통합 포인트 관리 서비스로 확장할 수 있습니다.",
+        "highlights_ko": [
+          "데이터 사용량에 따른 포인트 환급 모델을 통해 통신비 절감 혜택을 제공합니다.",
+          "셀프 개통 프로세스를 앱 내에 구현하여 사용자 편의성을 높였습니다."
+        ],
+        "systems_ko": [
+          "통신사 가입자 관리 시스템 연동",
+          "포인트 적립 및 결제 시스템",
+          "미션 수행 및 데이터 측정 시스템",
+          "AI 챗봇 상담 시스템",
+          "사용자 인증 및 보안 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "통신사 인프라와의 연동이 필수적이며, 금융 및 개인 정보 보안 수준이 매우 높아야 합니다. 개인 개발자가 단독으로 구현하기에는 기술적, 법적 장벽이 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "포인트 적립 및 사용 로직",
+            "사용자 미션 관리 시스템"
+          ],
+          "defer": [
+            "통신사 셀프 개통 시스템",
+            "AI 상담 챗봇"
+          ],
+          "risks": [
+            "통신사 API 연동의 어려움",
+            "개인 정보 유출 및 보안 사고 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "생활비 절약 챌린지",
+            "concept": "통신비 외에도 식비, 교통비 등 생활비 절약 목표를 세우고 달성 시 포인트를 얻는 앱입니다.",
+            "first_step": "사용자 목표 설정 및 달성 확인 로직을 구현합니다."
+          },
+          {
+            "title": "포인트 통합 관리자",
+            "concept": "여러 앱에서 흩어진 포인트를 한곳에서 관리하고 기프티콘으로 교환하는 서비스입니다.",
+            "first_step": "다양한 포인트 API 연동을 위한 인터페이스를 설계합니다."
+          }
+        ],
+        "recommendation_ko": "대규모 서비스의 사용자 경험 설계와 리워드 시스템 구축을 배우기에 좋습니다. 다만, 실제 통신 서비스 구현은 불가능하므로 리워드 시스템 위주의 앱 개발을 추천합니다.",
+        "source_limitations_ko": "통신사 망 연동 방식이나 AI 상담의 기술적 구현 상세는 알 수 없습니다. 실제 서비스 가입 시 요구되는 법적 절차와 보안 인증 방식은 검증이 필요합니다.",
+        "name": "냅냅(nap nap)",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.kt.amobile&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 219,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 7,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
+    },
+    "apple:6841487394": {
+      "app_key": "apple:6841487394",
+      "name": "KYAS Ukulele Chord Stamp",
+      "developer": "RYO NISHIGUCHI",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/kyas-ukulele-chord-stamp/id6841487394",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T14:59:39+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ウクレレの楽譜づくりを、もっと手軽に、もっと楽しく。 KYAS Ukulele Chord Stampは、プロウクレレ奏者・講師のKYASが開発した、ウクレレ愛好家のためのPDF楽譜編集アプリです。 お手持ちのPDF楽譜を読み込み、ウクレレのコードダイアグラムをスタンプする感覚で配置できます。 日々の練習やライブの準備、ウクレレ教室での教材づくりなど、さまざまな音楽シーンで活用できます。 初心者から経験者、ウクレレ講師まで、幅広い方におすすめです。 iPhone・iPad・Macに対応。 あなたのウクレレライフを、もっと快適に。",
+      "analysis": {
+        "app_key": "apple:6841487394",
+        "summary_ko": "KYAS Ukulele Chord Stamp는 우쿨렐레 연주자와 강사를 위한 PDF 악보 편집 앱입니다. 사용자는 PDF 악보를 불러와 우쿨렐레 코드 다이어그램을 도장 찍듯 간편하게 배치할 수 있습니다. 연습, 공연 준비, 교재 제작 등 다양한 음악 활동에 활용 가능합니다.",
+        "features_ko": [
+          "PDF 형식의 악보 파일을 앱으로 불러와 편집할 수 있습니다.",
+          "우쿨렐레 코드 다이어그램을 스탬프처럼 원하는 위치에 배치합니다.",
+          "iPhone, iPad, Mac 등 다양한 기기에서 사용할 수 있습니다."
+        ],
+        "noteworthy_ko": "PDF 위에 오버레이 형태로 그래픽 요소를 배치하는 방식은 문서 편집의 복잡함을 단순화하여 사용자 경험을 개선합니다. 특정 악기 전용 스탬프 도구를 제공함으로써 범용 PDF 편집기보다 음악가에게 최적화된 워크플로우를 제공하는 점이 흥미롭습니다.",
+        "development_ko": "PDF 렌더링 및 주석 처리 기술이 핵심이며, iOS/macOS의 PDFKit 프레임워크 활용이 필수적입니다. 코드 다이어그램 이미지의 투명도와 배치 좌표를 관리하는 데이터 구조 설계가 필요합니다. 콘텐츠 제작 부담은 코드 다이어그램 라이브러리 구축에 집중될 것으로 보입니다.",
+        "idea_ko": "사용자가 직접 커스텀 코드 다이어그램을 생성하고 저장하여 나만의 스탬프 라이브러리를 만드는 기능을 추가하면 활용도가 높아질 것입니다.",
+        "highlights_ko": [
+          "프로 우쿨렐레 연주자가 직접 개발하여 실무적인 필요를 반영했습니다.",
+          "PDF 악보를 그대로 활용하면서 코드 기입만 간편하게 수행할 수 있습니다."
+        ],
+        "systems_ko": [
+          "PDF 렌더링 및 뷰어 시스템",
+          "이미지 오버레이 및 좌표 관리 시스템",
+          "사용자 설정 및 데이터 저장 시스템",
+          "기기 간 동기화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "PDFKit을 활용한 문서 조작은 구현 가능하지만, 다양한 PDF 레이아웃에 대응하는 UI/UX 안정성을 확보하는 데 노력이 필요합니다. 코드 다이어그램의 정밀한 배치와 저장 로직이 핵심입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "PDF 파일 불러오기",
+            "코드 다이어그램 스탬프 배치 기능",
+            "편집된 PDF 저장 및 공유"
+          ],
+          "defer": [
+            "클라우드 동기화",
+            "커스텀 다이어그램 생성기"
+          ],
+          "risks": [
+            "다양한 PDF 규격에 따른 레이아웃 깨짐 현상",
+            "이미지 배치 시 해상도 저하 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자동 코드 인식 스탬프",
+            "concept": "악보의 텍스트를 분석하여 자동으로 코드 다이어그램을 제안하는 기능입니다. 연주자가 일일이 찾지 않아도 되어 작업 속도가 비약적으로 향상됩니다.",
+            "first_step": "특정 텍스트 패턴을 인식하여 미리 정의된 이미지로 치환하는 프로토타입 구현."
+          },
+          {
+            "title": "연주 녹음 연동",
+            "concept": "악보의 특정 마디를 누르면 해당 부분의 연주를 녹음하거나 재생할 수 있는 기능입니다. 연습 기록을 악보와 함께 관리할 수 있습니다.",
+            "first_step": "PDF 특정 좌표에 오디오 파일을 매핑하고 재생하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "특정 도메인(우쿨렐레)의 불편함을 해결하는 니치 마켓 앱 개발 사례로 좋습니다. 범용 도구보다 특정 사용자층의 워크플로우를 깊게 파고드는 전략을 배울 수 있습니다.",
+        "source_limitations_ko": "PDF 편집의 구체적인 기술적 구현 방식(PDFKit 사용 여부 등)과 코드 다이어그램의 데이터 구조는 소개문만으로 확인이 불가능합니다.",
+        "name": "KYAS Ukulele Chord Stamp",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/kyas-ukulele-chord-stamp/id6841487394",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 189,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
     }
   }
 }

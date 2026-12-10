@@ -16062,6 +16062,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-09"
+    },
+    "itch:372fb631015297865396": {
+      "app_key": "itch:372fb631015297865396",
+      "name": "Eaves of Dreams (寻梦·檐间) [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://arcadity.itch.io/eaves-of-dreams",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T14:57:39+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A serene 3D architectural puzzle journey across eight Chinese realms. Rotate bridges, align views, and light every lamp.",
+      "analysis": {
+        "app_key": "itch:372fb631015297865396",
+        "summary_ko": "Eaves of Dreams는 8개의 중국풍 세계를 배경으로 하는 3D 건축 퍼즐 게임입니다. 플레이어는 다리를 회전시키고 시점을 정렬하여 등불을 밝히는 방식으로 퍼즐을 해결합니다. 고요하고 평화로운 분위기 속에서 건축적 아름다움을 탐험하는 경험을 제공합니다.",
+        "features_ko": [
+          "8개의 서로 다른 중국풍 테마 세계를 탐험할 수 있습니다.",
+          "다리를 회전시켜 경로를 연결하는 퍼즐 메커니즘을 제공합니다.",
+          "특정 시점에서 사물을 정렬하여 숨겨진 길을 찾는 기능을 포함합니다.",
+          "모든 등불을 밝히는 것을 목표로 하는 퍼즐 해결 과정을 거칩니다."
+        ],
+        "noteworthy_ko": "시점 정렬을 통한 착시 퍼즐 요소가 건축물과 결합된 점이 흥미롭습니다. 3D 공간에서의 회전과 정렬 로직이 게임의 핵심 재미를 결정할 것으로 추정됩니다.",
+        "development_ko": "3D 공간에서의 카메라 제어와 오브젝트 회전 로직이 핵심입니다. 건축물 모델링과 퍼즐 레벨 디자인에 많은 시간이 소요될 것으로 보이며, 시점 정렬 판정 시스템의 정밀한 테스트가 필요합니다.",
+        "idea_ko": "시점 정렬을 활용하여 2D 그림자로 퍼즐을 푸는 변형 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "중국 전통 건축 양식을 활용한 시각적 테마가 돋보입니다.",
+          "시점 정렬과 다리 회전이라는 두 가지 핵심 퍼즐 메커니즘을 결합했습니다."
+        ],
+        "systems_ko": [
+          "3D 카메라 제어 시스템",
+          "오브젝트 회전 및 스냅 로직",
+          "시점 정렬 판정 시스템",
+          "레벨 데이터 관리 시스템",
+          "조명 및 이펙트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "3D 공간에서의 퍼즐 로직 구현과 시점 정렬 판정은 수학적 계산이 필요하여 초보자에게는 다소 까다로울 수 있습니다. 하지만 메커니즘 자체가 명확하여 1인 개발로 충분히 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카메라 회전 및 줌 기능",
+            "오브젝트 회전 로직",
+            "시점 정렬 성공 판정 시스템"
+          ],
+          "defer": [
+            "8개 이상의 방대한 레벨",
+            "복잡한 3D 셰이더 효과"
+          ],
+          "risks": [
+            "시점 정렬 판정의 모호함",
+            "3D 모델링 리소스 제작 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "그림자 건축가",
+            "concept": "건축물을 회전시켜 벽에 비치는 그림자가 특정 모양이 되도록 만드는 퍼즐입니다. 3D 오브젝트와 2D 그림자의 상호작용을 강조합니다.",
+            "first_step": "단순한 큐브를 회전시켜 벽에 투영된 그림자를 실시간으로 계산하는 프로토타입 제작."
+          },
+          {
+            "title": "등불의 길",
+            "concept": "등불을 밝히면 주변의 지형이 변하는 퍼즐입니다. 빛의 범위와 지형 변화를 연동하여 경로를 개척합니다.",
+            "first_step": "등불 오브젝트와 주변 지형의 상호작용 트리거 구현."
+          }
+        ],
+        "recommendation_ko": "3D 공간 퍼즐의 기초적인 카메라 제어와 상호작용 로직을 배우기에 좋습니다. 퍼즐 게임의 레벨 디자인과 메커니즘의 조화를 공부하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "8개의 세계가 구체적으로 어떤 퍼즐 메커니즘을 공유하는지, 혹은 각기 다른 특수 기믹이 있는지 설명에서 확인할 수 없습니다. 또한 퍼즐의 난이도 곡선이나 힌트 시스템 유무도 알 수 없습니다.",
+        "name": "Eaves of Dreams (寻梦·檐间) [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://arcadity.itch.io/eaves-of-dreams",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
+    },
+    "google:com.power.cleanx": {
+      "app_key": "google:com.power.cleanx",
+      "name": "PowerCleanX",
+      "developer": "tuyenThucPa",
+      "source": "google",
+      "country": "JP",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.power.cleanx&hl=ja&gl=JP",
+      "data_date": "2026-12-10",
+      "analysed_at": "2026-12-10T15:01:55+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "PowerCleanXを使えば、毎日の整理整頓が簡単になります。 使用済みストレージと空きストレージを確認できます。 重複した写真や不要なファイルを見つけましょう。 不要なファイルを選択し、推定される容量削減量を確認してから、削除したいものを削除できます。 ジャンクファイルのスキャンや大容量ファイルの検出など、アプリケーションの主要機能を使用するには、「すべてのファイルへのアクセス」権限が必要です。",
+      "analysis": {
+        "app_key": "google:com.power.cleanx",
+        "summary_ko": "기기 내 불필요한 파일과 중복 사진을 정리하여 저장 공간을 확보하는 도구 앱입니다. 사용자는 저장 공간 상태를 확인하고 대용량 파일이나 정크 파일을 선택적으로 삭제할 수 있습니다. 파일 관리 기능을 위해 모든 파일 접근 권한을 사용합니다.",
+        "features_ko": [
+          "기기 내 저장 공간의 사용 현황을 시각화하여 보여줍니다.",
+          "중복된 사진이나 불필요한 정크 파일을 스캔하여 찾아냅니다.",
+          "대용량 파일을 감지하여 삭제 후보로 제시합니다.",
+          "삭제 전 예상되는 용량 확보량을 미리 확인합니다.",
+          "사용자가 직접 삭제할 파일을 선택하여 정리할 수 있습니다."
+        ],
+        "noteworthy_ko": "시스템 파일 접근 권한을 활용한 유틸리티 앱으로, 사용자의 실질적인 불편함(용량 부족)을 해결하는 명확한 목적성을 가집니다. 파일 시스템을 다루는 로직의 안정성이 앱의 품질을 결정합니다.",
+        "development_ko": "핵심 기술은 파일 시스템 스캔 및 필터링 알고리즘입니다. 운영체제의 파일 접근 권한 정책을 준수하는 것이 가장 중요하며, 실수로 시스템 파일을 삭제하지 않도록 안전장치를 마련해야 합니다. 테스트 시 다양한 기기 환경에서의 파일 스캔 속도와 정확성을 검증해야 합니다.",
+        "idea_ko": "파일 삭제뿐만 아니라, 자주 사용하지 않는 앱을 분석하여 삭제를 권장하는 '앱 다이어트' 기능을 추가하는 것이 실용적입니다.",
+        "highlights_ko": [
+          "직관적인 저장 공간 관리 및 용량 확보.",
+          "중복 파일 및 대용량 파일의 효율적인 탐색."
+        ],
+        "systems_ko": [
+          "파일 시스템 스캔 엔진",
+          "파일 필터링 및 분류 알고리즘",
+          "저장 공간 분석 모듈",
+          "파일 삭제 및 안전 관리 시스템",
+          "UI/UX 파일 관리 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "파일 시스템에 직접 접근하므로 보안 및 권한 문제가 매우 민감합니다. 잘못된 구현은 시스템 오류를 유발할 수 있어 높은 수준의 기술적 이해가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파일 스캔 및 목록 표시 기능",
+            "파일 삭제 기능"
+          ],
+          "defer": [
+            "중복 사진 자동 탐지",
+            "대용량 파일 자동 분류"
+          ],
+          "risks": [
+            "시스템 파일 삭제로 인한 기기 오작동",
+            "운영체제 정책 변경에 따른 권한 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "파일 정리 리포트",
+            "concept": "매주 얼마나 많은 용량을 확보했는지 요약하여 보여주는 리포트 기능입니다. 성취감을 제공합니다.",
+            "first_step": "삭제된 파일의 용량을 기록하고 주간 단위로 합산하는 로직 구현."
+          },
+          {
+            "title": "파일 자동 백업 연동",
+            "concept": "삭제 전 중요한 파일을 클라우드에 자동으로 백업하는 기능입니다. 데이터 손실을 방지합니다.",
+            "first_step": "클라우드 API를 활용한 파일 업로드 기능 연동."
+          }
+        ],
+        "recommendation_ko": "파일 시스템과 권한 관리에 대해 깊이 있게 배우고 싶은 분께 추천합니다. 다만, 사용자 데이터와 직결되므로 보안에 매우 신중해야 합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 파일 스캔 알고리즘의 안전성, 개인정보 보호 정책, 외부 클라우드 연동 여부에 대한 정보가 없습니다.",
+        "name": "PowerCleanX",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.power.cleanx&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-10"
     }
   }
 }

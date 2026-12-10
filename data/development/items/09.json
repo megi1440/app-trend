@@ -32700,6 +32700,710 @@
         "thoughtsTokenCount": 3453,
         "serviceTier": "standard"
       }
+    },
+    "google:com.goldflowgames.wuxiaggl": {
+      "app_key": "google:com.goldflowgames.wuxiaggl",
+      "name": "무협의세계",
+      "developer": "GoldFlowGames",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.goldflowgames.wuxiaggl&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.goldflowgames.wuxiaggl",
+        "product_kind": "game",
+        "original_experience_ko": "무협 테마를 배경으로 다양한 개성의 동료를 수집하고 육성하며, 진영 배치와 방치형 보상 수령을 통해 스테이지와 던전을 돌파하는 방치형 RPG 경험입니다. (스토어 소개문 기반의 해석이며, 세부적인 전투 연출 및 실시간/턴제 여부는 미확인 상태입니다.)",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 방치형 보상 수적, 동료 수집 및 육성, 스킬 및 진영 배치 전략, 스테이지/던전 공략, 문파 커뮤니티 기능이 확인됨.",
+          "실제 전투의 구체적인 플레이 메커니즘(예: 턴제, 실시간 자동 전투 등)이나 외부 결제 및 서버 아키텍처는 소개문만으로는 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "바쁜 현대 유저를 위한 부담 없는 방치형 자원 누적 및 자동 성장 루프",
+          "개성 있는 무협 동료들을 수집하고 이들의 역할과 진영을 조합하는 전략적 재미"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "무협: 비급 도감과 방치 원정",
+            "core_idea_ko": "방치형으로 재화를 모아 무협 비급(패시브/특성 카드)을 무작위로 드래프트하고, 동료 조합에 비급 시너지를 결합하는 로그라이크형 방치 RPG입니다.",
+            "what_to_keep_ko": "동료 수집과 기본 방치형 보상 루프를 계승하여 바쁜 사용자가 가볍게 캐릭터를 성장시키는 핵심 재미를 유지합니다.",
+            "what_to_change_ko": "고정된 스테이지 반복에서 벗어나, 방치 시간 동안 쌓인 재화로 매번 다른 무협 비급을 조합해 파티 성능을 다채롭게 바꾸는 로그라이크 드래프트 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "방치 보상 수령 -> 비급 카드 드래프트 선택 -> 스테이지 자동 전투 진입 -> 시너지 발동 확인 및 다음 탐험 준비",
+            "key_features_ko": [
+              "무협 비급 드래프트 시스템",
+              "동료 특성과 비급의 무작위 시너지 결합",
+              "방치형 자원 채집과 탐험 원정 루프"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트와 간단한 텍스트/카드 UI 중심 구현. 로컬 저장 기반 방치 계산 로직으로 1인 개발 가능하며 카드 데이터 밸런싱에 집중.",
+            "strengths_limits_ko": "장점은 매번 다른 조합의 재미를 주는 높은 리플레이성이지만, 단점은 비급 간 밸런스 조정이 까다로우며 무협 고유의 화려한 시각적 연출이 다소 간소화될 수 있음."
+          },
+          {
+            "title_ko": "천하제일 문파 경영기",
+            "core_idea_ko": "단순한 동료 배치를 넘어 문파 건물을 짓고 제자를 강호 각지에 파견해 거점을 발전시키는 방치형 경영 시뮬레이션 RPG입니다.",
+            "what_to_keep_ko": "무협 테마의 동료 육성과 문파 커뮤니티의 협동/성장 방향성을 계승합니다.",
+            "what_to_change_ko": "전투 스테이지 위주의 단순 진행에서 벗어나 거점 내 건물 건설, 생산, 제자 파견 임무 등 경영 시뮬레이션 요소를 핵심으로 확장합니다.",
+            "mobile_use_or_play_ko": "접속 후 문파 건물에서 생산된 자원 수령 -> 제자들을 강호 각지에 파견 -> 귀환 시 보상으로 건물 업그레이드 및 신규 동료 영입",
+            "key_features_ko": [
+              "문파 거점 건설 및 건물 업그레이드",
+              "강호 각지 제자 파견 및 임무 수행",
+              "문파원 간 자원 교류 및 협동 레이드"
+            ],
+            "solo_mvp_and_effort_ko": "타일 기반 2D 배치와 UI 중심의 화면 구성. 복잡한 실시간 전투 대신 수치 계산과 타이머 중심이라 1인 개발 난이도가 비교적 낮음.",
+            "strengths_limits_ko": "장점은 뚜렷한 성장 체감과 경영의 재미이나, 단점은 전통적인 무협 RPG의 직접적인 전투 쾌감이 약할 수 있음."
+          },
+          {
+            "title_ko": "강호일지: 선택의 방치",
+            "core_idea_ko": "방치형으로 축적되는 시간과 기력을 소모해 강호에서 벌어지는 다양한 사건과 선택지를 해결하는 서사 중심 방치 RPG입니다.",
+            "what_to_keep_ko": "방치형 자동 보상 루프와 강호 세계관 설정을 유지합니다.",
+            "what_to_change_ko": "단순한 몬스터 스테이지 격파를 넘어, 방치 후 접속 시 마주하는 텍스트 기반의 강호 이벤트와 선택에 따라 동료의 운명과 문파 성향이 달라지는 서사 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "방치로 기력 충전 -> 접속 후 강호 이벤트 발생 -> 선택지 선택에 따른 결과 및 보상 획득 -> 동료 인연 스토리 해금",
+            "key_features_ko": [
+              "기력 기반 강호 텍스트 이벤트 시스템",
+              "선택에 따른 멀티 엔딩 및 인연 변화",
+              "최소화된 전투와 서사 중심의 진행"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 엔진과 기본 UI, 일러스트 몇 장으로 구현 가능. 개발 공수가 적으나 시나리오 텍스트 작성량이 많아 1인 개발 시 스토리 빌딩 부담이 큼.",
+            "strengths_limits_ko": "장점은 깊이 있는 몰입감과 서사의 재미이나, 단점은 반복 플레이 시 텍스트 피로감이 생길 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 기획은 모두 방치형 성장과 무협 테마를 계승하되, 각각 로그라이크 비급 드래프트(전략/재플레이성), 문파 경영(시뮬레이션/성장), 서사 선택지(스토리/몰입감)로 차별화됩니다. 첫 번째는 전략적 조합의 재미를 극대화하고, 두 번째는 거점 발전의 성취감을 주며, 세 번째는 내러티브 깊이를 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "비급 드래프트와 방치를 결합한 첫 번째 기획은 원작의 '동료 조합과 배치'라는 강점을 가장 발전적으로 계승하면서도, 매 플레이마다 새로운 비급 조합을 찾는 로그라이크 요소를 통해 방치형 장르의 고질적인 단조로움을 효과적으로 해소합니다. 1인 개발 시 시스템 복잡도를 조절하기 용이하며 모바일 환경에 적합합니다.",
+        "next_questions_ko": [
+          "비급 드래프트 카드의 종류와 시너지 조합 공식이 플레이어에게 직관적으로 다가가는가?",
+          "방치 보상과 드래프트 주기 간의 템포가 모바일 세션 스타일에 적합한가?"
+        ]
+      },
+      "brief_at": "2026-12-10T15:19:43+09:00",
+      "brief_quota_day": "2026-12-10",
+      "brief_usage": {
+        "promptTokenCount": 1775,
+        "candidatesTokenCount": 1822,
+        "totalTokenCount": 6405,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1775
+          }
+        ],
+        "thoughtsTokenCount": 2808,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.goldflowgames.wuxiaggl",
+        "product_kind": "game",
+        "selected_concept_title_ko": "무협: 비급 도감과 방치 원정",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 방치형 보상으로 캐릭터를 성장시키는 재미를 유지하면서, 매 판 무작위로 등장하는 무협 비급 카드를 드래프트해 다채로운 시너지를 조합하는 로그라이크형 방치 RPG를 선호하는 모바일 게이머를 위한 기획입니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 동료 수집과 부담 없는 방치형 자원 누적 루프를 그대로 계승합니다. 차별점으로는 고정된 스테이지 반복에서 벗어나 방치 보상 재화로 무협 비급을 무작위 드래프트하고 동료 특성과 결합하는 로그라이크 요소를 도입하여 리플레이성과 전략적 깊이를 크게 확장했습니다.",
+        "core_user_experience_ko": "사용자는 앱을 끄거나 켜둔 상태로 방치 자원(수련 진기)을 모읍니다. 접속 후 누적된 재화로 '비급 도감'에서 3지선다 무협 비급 카드를 드래프트해 장착합니다. 이후 보유한 동료 파티와 비급 시너지를 바탕으로 원정 스테이지 자동 전투에 진입하며, 전투 결과와 시너지 발동 여부를 직관적으로 확인하고 다음 성장을 준비합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "무협 비급 드래프트 시스템",
+            "user_action_and_behavior_ko": "방치 보상으로 획득한 진기를 소모해 무작위로 제시되는 3개의 비급 카드 중 하나를 선택합니다. 선택된 비급은 파티 전체에 영구 패시브 버프를 부여해 매번 다른 전투 양상을 만듭니다.",
+            "practical_implementation_ko": "JSON 배열로 정의된 비급 데이터 풀에서 가중치 기반 랜덤 추출 알고리즘을 구현하고 UI 카드 슬롯 형태로 렌더링합니다."
+          },
+          {
+            "feature_ko": "동료 수집 및 비급 시너지 결합",
+            "user_action_and_behavior_ko": "개성 있는 무협 동료들을 배치하고, 드래프트한 비급과 동료의 고유 진영/역할 스킬 간의 상호작용을 통해 추가 능력치를 활성화합니다.",
+            "practical_implementation_ko": "동료 스탯 객체와 활성화된 비급 ID 리스트를 결합하여 매 틱마다 최종 전투력 및 스킬 발동 확률을 계산하는 모듈을 구현합니다."
+          },
+          {
+            "feature_ko": "방치형 원정 자원 채집 루프",
+            "user_action_and_behavior_ko": "게임 종료 시간과 현재 시간을 비교하여 오프라인 동안 누적된 자원(경험치, 진기, 재화)을 산출하고 사용자에게 수령 보상을 제공합니다.",
+            "practical_implementation_ko": "기기 로컬 타임스탬프를 활용해 접속 시점과 마지막 접속 시점의 차이를 계산하고 안전하게 재화를 지급합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 방치 원정 화면",
+            "contents_and_actions_ko": "자동 전투 애니메이션, 누적된 방치 자원 수령 버튼, 스테이지 진행도 표시, 메뉴 이동 탭."
+          },
+          {
+            "screen_ko": "비급 드래프트 선택 화면",
+            "contents_and_actions_ko": "재화 소모 시 팝업 형태로 등장하는 3장의 무협 비급 카드 확인 및 터치 선택."
+          },
+          {
+            "screen_ko": "동료 관리 및 파티 편성 화면",
+            "contents_and_actions_ko": "수집한 동료 목록 확인, 진영 배치 변경, 현재 활성화된 시너지 효과 요약 확인."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 개발이 용이하고 2D 카드 및 UI 애니메이션 처리에 적합한 Unity 엔진과 C# 스크립트를 채택합니다. 로컬 데이터 저장은 가벼운 JSON 기반 파일 저장소를 사용하며, 서버 연동 없이 1인 개발이 완결될 수 있도록 오프라인 타이머 계산 로직을 클라이언트 내부에 구현합니다.",
+        "data_and_storage_ko": [
+          "UserAccount: 사용자 레벨, 재화(진기, 금화), 마지막 접속 시간(Timestamp) 필드를 포함하며, 앱 종료 또는 화면 전환 시점에 로컬 JSON 파일로 직렬화하여 저장합니다.",
+          "CompanionData: 보유 동료 ID, 레벨, 장착 상태, 진영 정보를 관리하며, 배열 형태로 로컬 저장소에 보관합니다.",
+          "ManualCardData: 비급 도감 데이터 풀(ID, 이름, 등급, 효과 수치, 시너지 조건)을 정의하는 정적 설정 데이터(JSON)입니다."
+        ],
+        "mvp_scope_ko": "3명의 기본 동료 수집 및 배치, 오프라인 방치 자원 수집 타이머, 5종의 무협 비급 카드 드래프트 루프, 단일 원정 스테이지 자동 전투로 제한합니다. 화려한 연출이나 커뮤니티는 제외하여 1인 개발자가 핵심 재미 루프를 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "기본 UI 프레임 및 로컬 저장 모듈 구축",
+            "deliverable_and_check_ko": "메인 화면 씬 구성, JSON을 이용한 사용자 재화 및 시간 저장/로드 테스트."
+          },
+          {
+            "stage_ko": "방치 자원 계산 및 원정 전투 루프 구현",
+            "deliverable_and_check_ko": "오프라인 시간 경과에 따른 진기 획득량 계산 로직 구현 및 자동 전투 시뮬레이션 확인."
+          },
+          {
+            "stage_ko": "비급 드래프트 및 동료 시너지 시스템 통합",
+            "deliverable_and_check_ko": "3지선다 카드 선택 UI 구현, 비급 버프가 동료 스탯에 반영되는지 로그 및 수치 변화로 확인."
+          }
+        ],
+        "possible_extensions_ko": "문파원들과 협동하여 거대 보스를 토벌하는 비동기 레이드 콘텐츠, 새로운 무협 테마의 비급 도감 확장, 코스튬 및 외형 변경 시스템.",
+        "risks_and_open_decisions_ko": [
+          "무작위 비급 드래프트와 동료 조합 간의 밸런스가 무너져 특정 조합만 선호되는 리스크가 있으며, 향후 테스트를 통해 가중치와 수치를 조정해야 합니다.",
+          "로컬 기기 시간 조작을 통한 방치 보상 악용 가능성이 존재하며, 추후 서버 타임스탬프 도입 여부를 결정 과제로 남겨둡니다.",
+          "본 문서는 실제 구현 및 플레이테스트가 완료되지 않은 개발 설계 초안입니다."
+        ],
+        "draft_status_ko": "본 문서는 무협 테마의 방치형 로그라이크 RPG 기획을 구체화한 개발 설계 초안이며, 실제 코드 구현 및 사용자 테스트는 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-10T15:20:00+09:00",
+      "plan_quota_day": "2026-12-10",
+      "plan_usage": {
+        "promptTokenCount": 2395,
+        "candidatesTokenCount": 1749,
+        "totalTokenCount": 6841,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2395
+          }
+        ],
+        "thoughtsTokenCount": 2697,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6755376752": {
+      "app_key": "apple:6755376752",
+      "name": "PDF 뷰어 - 파일 관리",
+      "developer": "The Pepper Family L L C",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/pdf-%EB%B7%B0%EC%96%B4-%ED%8C%8C%EC%9D%BC-%EA%B4%80%EB%A6%AC/id6755376752?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6755376752",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 정보에 따르면 본 앱은 PDF 문서의 열람, 카메라 스캔, 이미지 변환, 병합, 분할, 암호 설정 및 파일 정리를 하나의 앱에서 수행하는 올인원 문서 관리 도구입니다. AI 해석 영역에서는 로컬 파일 시스템 접근, PDF 렌더링 엔진, 보안 처리 모듈이 핵심 기술 구조일 것으로 추정하고 있습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사항: PDF 파일 열기 및 페이지 넘김 뷰어, 카메라 종이 문서 스캔, 이미지-PDF 변환, 다중 파일 병합, 페이지 분할, 암호 설정 및 해제, 파일 크기/수정일 기준 관리 기능 제공",
+          "미확인 사항: 실제 사용된 오픈소스 또는 상용 PDF 처리 라이브러리의 종류, 클라우드 스토리지(iCloud, Google Drive 등) 자동 동기화 여부, 구체적인 암호화 알고리즘의 세부 명세"
+        ],
+        "valuable_elements_ko": [
+          "분산된 문서 관련 작업(스캔, 변환, 병합, 분할)을 단일 앱 진입점으로 통합하여 앱 전환 번거로움을 줄인 점",
+          "파일 크기와 수정 날짜 등 직관적인 메타데이터를 활용해 문서를 한눈에 관리할 수 있게 한 정렬 방식"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스마트 PDF 스터디 노트",
+            "core_idea_ko": "학습자와 연구원을 위해 PDF 열람 기능에 마진 음성 메모, 하이라이트 기반 자동 플래시카드 생성, 참고문헌 하이퍼링크 추출 기능을 결합한 능동형 학습 문서 관리 앱입니다.",
+            "what_to_keep_ko": "빠른 PDF 렌더링 엔진과 파일 시스템 기반의 문서 관리 및 정리 구조를 계승합니다.",
+            "what_to_change_ko": "단순 문서 열람 및 보관에서 벗어나, 텍스트 하이라이트 시 즉시 암기용 플래시카드를 만들거나 특정 좌표에 음성 메모를 부착하는 학습 워크플로우로 전면 개편합니다.",
+            "mobile_use_or_play_ko": "공부할 논문 PDF를 열어 중요 문장을 드래그하여 하이라이트 -> 팝업 메뉴에서 '플래시카드 생성' 선택 -> 특정 단락 옆에 음성 마진 노트 녹음 -> 나중에 플래시카드 탭에서 복습.",
+            "key_features_ko": [
+              "텍스트 하이라이트 기반 원터치 플래시카드 자동 생성기",
+              "PDF 특정 좌표 및 단락에 부착하는 음성 마진 노트 시스템",
+              "문서 내 논문 인용 및 참고문헌 링크 자동 추출 패널"
+            ],
+            "solo_mvp_and_effort_ko": "모바일 로컬 PDF 렌더링 라이브러리와 주석(Annotation) 좌표를 저장할 가벼운 로컬 SQLite DB를 연동합니다. 오디오 녹음 파일 관리 기능이 추가되나, 클라우드 연동을 제외하면 1인 개발로 구현 가능합니다.",
+            "strengths_limits_ko": "장점은 모바일에서 학습 효율을 극적으로 높여준다는 점이며, 약점은 스마트폰 화면에서 복잡한 주석 UI와 터치 조작을 쾌적하게 구현하는 것이 까다롭다는 점입니다."
+          },
+          {
+            "title_ko": "모바일 서류 간편 작성 및 제출 어시스턴트",
+            "core_idea_ko": "각종 행정 및 지원서 양식 PDF에 개인정보를 자동으로 채우고, 디지털 서명과 신분증 스캔본을 정해진 순서대로 병합하여 제출용 완성본을 만드는 서류 패키징 도구입니다.",
+            "what_to_keep_ko": "PDF 병합, 분할, 카메라 스캔 및 암호 설정/보안 기능을 그대로 계승합니다.",
+            "what_to_change_ko": "자유로운 파일 편집 대신 '신청서 + 증빙서류' 형태의 정형화된 제출 템플릿과 개인정보 자동 입력 기능을 제공하여 서류 준비 시간을 단축합니다.",
+            "mobile_use_or_play_ko": "지원서 양식 PDF 불러오기 -> 저장된 프로필 정보로 빈칸 자동 완성 -> 스마트폰에 저장된 디지털 도장/서명 배치 -> 신분증 스캔본 추가 -> 최종 제출용 단일 암호화 PDF로 병합 후 공유.",
+            "key_features_ko": [
+              "자주 쓰는 개인정보 및 자필 서명/도장 로컬 템플릿 저장소",
+              "제출 기관별 필수 서류 누락 방지 체크리스트 및 순서 자동 병합기",
+              "완성된 제출 서류의 무단 열람 방지용 간편 비밀번호 설정"
+            ],
+            "solo_mvp_and_effort_ko": "PDF 폼 필드 채우기 및 이미지 오버레이 기술을 활용하며, 템플릿 데이터는 로컬 암호화 저장소에 보관합니다. 중간 난이도이며 라이브러리 검증에 집중해야 합니다.",
+            "strengths_limits_ko": "장점은 일상적 행정 서류 준비의 번거로움을 강력하게 해소한다는 점이며, 약점은 천차만별인 공공/사내 양식의 필드 구조를 완벽히 대응하기 어렵다는 점입니다."
+          },
+          {
+            "title_ko": "영수증 및 지출 증빙 자동 분류 문서 지갑",
+            "core_idea_ko": "종이 영수증과 인보이스를 카메라로 찍어 OCR로 금액과 날짜를 자동 추출하고, 이를 카테고리별로 분류하여 월간 지출 보고서 PDF로 일괄 내보내기하는 비용 관리 도구입니다.",
+            "what_to_keep_ko": "카메라 문서 스캔 기능과 이미지의 PDF 변환, 전체 파일 목록 및 크기 관리 기능을 계승합니다.",
+            "what_to_change_ko": "일반적인 파일 보관함에서 탈피하여 온디바이스 OCR을 통한 자동 텍스트 인식, 지출 카테고리 태깅, 요약 표가 포함된 월간 결산 PDF 자동 생성 기능으로 확장합니다.",
+            "mobile_use_or_play_ko": "종이 영수증 촬영 -> 온디바이스 OCR이 날짜와 금액 자동 인식 -> 지출 카테고리(식비, 교통비 등) 선택 -> 월말에 '지출 보고서 생성' 버튼을 눌러 요약 표와 영수증 모음이 합쳐진 PDF 파일 출력.",
+            "key_features_ko": [
+              "카메라 영수증 자동 인식 및 날짜/금액 OCR 추출 엔진",
+              "지출 항목별 태그 및 월별 문서 자동 그룹화 폴더 시스템",
+              "요약 표와 개별 증빙 이미지가 결합된 월간 지출 보고서 PDF 빌더"
+            ],
+            "solo_mvp_and_effort_ko": "모바일 기본 온디바이스 OCR 라이브러리와 PDF 테이블 생성 라이브러리를 결합합니다. OCR 인식률 예외 처리에 다소 시간이 걸리나 1인 개발 범위 내에 있습니다.",
+            "strengths_limits_ko": "장점은 프리랜서나 소상공인의 세무 증빙 준비 부담을 크게 줄여준다는 점이며, 약점은 다양한 영수증 폰트와 구겨진 종이로 인한 OCR 인식 오류를 수동 보정하는 UI가 필수적이라는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(학습 노트)은 독서와 암기를 결합한 자기계발 목적이며, 2안(서류 어시스턴트)은 행정 업무와 제출용 서류 패키징에 초점을 맞추고, 3안(영수증 지갑)은 금융 증빙과 지출 관리를 자동화합니다. 세 가지 기획 모두 원본의 PDF 뷰어 및 편집 인프라를 활용하되, 특정 타겟층의 구체적인 워크플로우(학습, 제출, 정산)에 맞춰 실질적인 가치를 더했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안 '스마트 PDF 스터디 노트'는 모바일 디바이스에서 문서를 읽고 끝내는 것이 아니라, 하이라이트와 음성 메모를 통해 능동적인 지식 생산으로 이어지게 만드는 차별성이 뚜렷합니다. 원본 앱의 PDF 렌더링 및 파일 관리 장점을 가장 매력적으로 승화시켰으며, 학습 및 연구라는 명확한 사용자층을 타겟으로 하여 지속적인 재방문율을 기대할 수 있습니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 PDF 텍스트 선택 및 하이라이트 좌표를 안정적으로 추적하고 저장하는 오픈소스 라이브러리의 성능은 어떠한가?",
+          "오디오 녹음 파일과 PDF 주석 데이터를 로컬 DB에서 매칭할 때 메모리 부하와 저장 용량 관리는 어떻게 최적화할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-10T15:22:55+09:00",
+      "brief_quota_day": "2026-12-10",
+      "brief_usage": {
+        "promptTokenCount": 1861,
+        "candidatesTokenCount": 2168,
+        "totalTokenCount": 6512,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1861
+          }
+        ],
+        "thoughtsTokenCount": 2483,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6755376752",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스마트 PDF 스터디 노트",
+        "project_goal_and_audience_ko": "학습자, 대학원생, 연구원을 대상으로 하며, PDF 문서를 수동적으로 읽는 것을 넘어 하이라이트 기반 플래시카드와 음성 마진 노트를 통해 지식을 능동적으로 체화하고 복습 효율을 높이기 위한 모바일 앱입니다.",
+        "source_relation_and_difference_ko": "원본 앱의 강력한 PDF 렌더링 엔진과 파일 시스템 기반의 문서 관리 구조를 그대로 유지하면서, 단순 파일 보관 및 열람 기능에 머물지 않고 텍스트 드래그에 따른 학습 도구(플래시카드, 음성 메모)를 결합하여 능동적 학습 워크플로우로 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 기기 내 PDF 문서를 열어 중요한 문장을 드래그하여 하이라이트하고, 팝업 메뉴에서 플래시카드 생성을 선택하거나 특정 단락 옆에 음성 마진 노트를 녹음할 수 있습니다. 시스템은 하이라이트된 텍스트의 좌표와 내용을 SQLite에 기록하고, 나중에 플래시카드 탭에서 해당 문장들을 카드 형태로 복습할 수 있게 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "텍스트 하이라이트 기반 원터치 플래시카드 자동 생성기",
+            "user_action_and_behavior_ko": "사용자가 PDF 뷰어에서 텍스트를 드래그하고 플래시카드 생성을 누르면, 선택한 텍스트가 카드 앞면으로 등록되고 뒷면을 입력하거나 자동 요약할 수 있습니다. 저장된 카드는 복습 메뉴에서 누적 학습됩니다.",
+            "practical_implementation_ko": "모바일 PDF 렌더링 뷰어의 텍스트 선택 이벤트를 가로채어 선택된 문자열과 페이지 좌표 값을 획득하고, 이를 로컬 SQLite DB에 저장하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "PDF 특정 좌표 및 단락에 부착하는 음성 마진 노트 시스템",
+            "user_action_and_behavior_ko": "문서의 특정 여백이나 단락을 길게 터치하여 마이크 아이콘을 통해 음성을 녹음하면, 해당 위치에 작은 음성 아이콘 주석이 생성되며 터치 시 즉시 재생됩니다.",
+            "practical_implementation_ko": "기기의 마이크 권한을 요청하고 오디오 녹음 라이브러리를 활용해 로컬 파일로 저장한 뒤, 파일 경로와 PDF 내 상대 좌표를 DB에 매핑합니다."
+          },
+          {
+            "feature_ko": "문서 내 인용 및 참고문헌 링크 자동 추출 패널",
+            "user_action_and_behavior_ko": "학술 논문 PDF의 참고문헌 섹션이나 본문 내 인용 번호를 감지하여 하이퍼링크 패널에 목록화하고, 터치 시 해당 페이지로 바로 이동합니다.",
+            "practical_implementation_ko": "정규식 패턴 매칭을 통해 텍스트 레이어에서 인용구 패턴을 스캔하고, 문서 내 내부 링크 주소와 매칭하여 사이드 패널 UI에 리스트 형태로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "문서 관리 및 파일 탐색 화면",
+            "contents_and_actions_ko": "기기 내 PDF 파일 목록, 파일 크기, 마지막 수정일 정렬 기능 제공. 파일을 선택하면 PDF 뷰어 화면으로 진입합니다."
+          },
+          {
+            "screen_ko": "PDF 뷰어 및 학습 주석 화면",
+            "contents_and_actions_ko": "PDF 페이지 렌더링, 텍스트 드래그 시 하이라이트 및 플래시카드/음성 노트 팝업 호출, 마진 주석 아이콘 표시 기능을 제공합니다."
+          },
+          {
+            "screen_ko": "플래시카드 복습 화면",
+            "contents_and_actions_ko": "저장된 플래시카드 목록 확인 및 카드 뒤집기 애니메이션을 통한 암기 학습을 진행합니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 프레임워크와 네이티브 PDF 렌더링 패키지를 활용하여 개발 기간을 단축합니다. 로컬 파일 관리 및 SQLite를 통한 주석 저장 구조를 채택하며, 클라우드 연동은 MVP 이후 단계로 미뤄 초기 개발 복잡도를 낮춥니다.",
+        "data_and_storage_ko": [
+          "Document Table: file_id, file_name, file_path, file_size, updated_at (앱 실행 시 로컬 파일 시스템 스캔 및 갱신)",
+          "HighlightAnnotation Table: annotation_id, file_id, page_index, coordinates, selected_text, created_at (텍스트 드래그 및 하이라이트 저장 시 즉시 DB 기록)",
+          "Flashcard Table: card_id, annotation_id, front_text, back_text, review_status (하이라이트 팝업에서 플래시카드 생성 시 쓰기, 복습 화면에서 상태 업데이트)",
+          "VoiceNote Table: note_id, file_id, page_index, coordinates, audio_file_path, created_at (오디오 녹음 종료 시 로컬 저장 후 DB 기록)"
+        ],
+        "mvp_scope_ko": "로컬 PDF 파일 열기 및 읽기 기능, 텍스트 하이라이트 기반 플래시카드 생성, 기본 로컬 SQLite 기반 데이터 저장을 우선 구현합니다. 음성 마진 노트와 참고문헌 추출은 복잡도를 고려해 기본 MVP 이후 단계로 분리하여 핵심 학습 루프를 먼저 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 파일 관리 및 PDF 렌더링 기반 구축",
+            "deliverable_and_check_ko": "로컬 파일 시스템에서 PDF를 불러와 화면에 부드럽게 렌더링하는 기본 뷰어 프로토타입 구현 및 확인"
+          },
+          {
+            "stage_ko": "2단계: 텍스트 선택 및 하이라이트 주석 구현",
+            "deliverable_and_check_ko": "PDF 텍스트 드래그 시 하이라이트가 시각적으로 표시되고 SQLite DB에 좌표가 저장되는지 확인"
+          },
+          {
+            "stage_ko": "3단계: 플래시카드 연동 및 복습 화면 구현",
+            "deliverable_and_check_ko": "하위 메뉴를 통해 하이라이트에서 플래시카드가 생성되고 별도 화면에서 카드를 넘겨볼 수 있는지 확인"
+          }
+        ],
+        "possible_extensions_ko": "클라우드 스토리지 연동을 통한 PDF 및 주석 동기화, 음성 파일의 자동 텍스트 변환 요약 기능, 학습 통계 및 일일 목표 달성 리포트 제공.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 복잡한 텍스트 선택 및 드래그 조작이 UI/UX 관점에서 얼마나 직관적일지 실제 기기 테스트가 필요합니다.",
+          "대용량 PDF 파일 렌더링 시 메모리 사용량과 스크롤 성능 저하 문제에 대한 최적화 방안을 검토해야 합니다.",
+          "오디오 녹음 권한 및 로컬 파일 경로 관리 시 OS별 보안 정책 변화에 따른 예외 처리가 요구됩니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-10T15:23:12+09:00",
+      "plan_quota_day": "2026-12-10",
+      "plan_usage": {
+        "promptTokenCount": 2558,
+        "candidatesTokenCount": 1833,
+        "totalTokenCount": 7412,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2558
+          }
+        ],
+        "thoughtsTokenCount": 3021,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.wireless.defenseland": {
+      "app_key": "google:com.wireless.defenseland",
+      "name": "レイドラッシュ：タワーディフェンス",
+      "developer": "Panteon",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wireless.defenseland&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.wireless.defenseland",
+        "product_kind": "game",
+        "original_experience_ko": "전략적 타워 디펜스에 로그라이크 형식의 무작위 카드 드래프트와 적의 이동 경로를 직접 제어하는 진로 확장 메커니즘을 결합한 실시간 방어 게임 경험입니다. (근거: 스토어 설명에 명시된 무작위 카드 선택과 진로 카드 활용 기반 전략 구조 / 해석: 무작위성과 경로 제어가 결합된 고유의 몰입감)",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 전투 중 무작위 3장 중 1장을 선택하여 타워를 강화하고, 진로 카드로 적의 이동 경로를 제어하며, 타워 업그레이드와 마지 시스템이 존재함.",
+          "한계와 미확인 사항: 구체적인 타워 종류, 마지의 세부 규칙, 멀티플레이어 구현 방식 등은 스토어 텍스트만으로 파악할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "전투 중 무작위 카드 드래프트: 매 웨이브마다 변수를 창출하여 고착화된 빌드를 방지하고 전략적 선택의 재미를 줌.",
+          "진로 및 경로 카드 활용: 고정된 맵이 아니라 적의 이동 동선을 플레이어가 직접 제어하거나 확장하여 방어 효율을 극대화함."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "컨베이어 택틱스: 공장 방어전",
+            "core_idea_ko": "플레이어가 공장 내부의 컨베이어 벨트(진로)와 조립 유닛(타워)을 실시간으로 설계하며 불량 로봇 웨이브를 막아내는 물류·방어 하이브리드 게임입니다.",
+            "what_to_keep_ko": "전투 중 무작위로 주어지는 카드 드래프트 시스템과 적의 이동 경로를 플레이어가 직접 조작하는 진로 확장 메커니즘을 계승합니다.",
+            "what_to_change_ko": "단순한 지형 위 타워 배치를 넘어, 컨베이어 벨트의 방향을 회전시키고 적을 특정 처리 구역으로 유도하는 물리적 물류 퍼즐 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "웨이브 사이에 무작위 제시된 벨트/타워 카드 중 하나를 선택하고, 드래그 앤 드롭으로 격자판 위에 벨트 경로를 수정하여 적을 우회시킨 뒤 자동 사격으로 처치합니다.",
+            "key_features_ko": [
+              "동적 컨베이어 벨트 회전 및 경로 연장",
+              "웨이브 클리어 후 무작위 유물 및 카드 드래프트",
+              "특수 가공 구역을 통한 연쇄 폭발 데미지"
+            ],
+            "solo_mvp_and_effort_ko": "2D 타일맵 기반 그리드 시스템과 간단한 경로 탐색 알고리즘을 적용하여 1인이 3개월 내 구현 가능한 단일 플레이어 모드 중심의 MVP를 목표로 합니다.",
+            "strengths_limits_ko": "장점은 퍼즐과 디펜스의 결합으로 신선한 조작감을 준다는 점이며, 약점은 복잡한 경로 계산으로 인한 모바일 성능 저하 우려가 있어 최적화 검증이 필요합니다."
+          },
+          {
+            "title_ko": "프로토콜 브레이커: 네트워크 디펜스",
+            "core_idea_ko": "사이버 공간을 배경으로 침투하는 악성 데이터 패킷을 막기 위해 네트워크 케이블 경로를 연결하고 방화벽 타워를 무작위 드래프트로 구축하는 전략 게임입니다.",
+            "what_to_keep_ko": "랜덤 카드 드래프트를 통한 실시간 성장 구조와 적의 진입 경로를 제어하는 전략적 틀을 유지합니다.",
+            "what_to_change_ko": "판타지 테마 대신 사이버펑크 네트워크 테마를 채택하고, 노드 과부하 및 패킷 루프 같은 시스템적 제어를 도입합니다.",
+            "mobile_use_or_play_ko": "패킷 웨이브 도중 돌발 상황에서 방화벽 카드 3장 중 1장을 선택해 배치하고, 데이터 라인을 재배선하여 바이러스의 침투 속도를 늦추고 소멸시킵니다.",
+            "key_features_ko": [
+              "데이터 패킷 루프 생성 시스템",
+              "랜덤 프로토콜 카드 드래프트",
+              "노드 과부하 게이지 관리"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 및 벡터 그래픽 위주의 미니멀 UI로 개발하여 그래픽 리소스 제작 부담을 줄이고 핵심 규칙 검증에 집중합니다.",
+            "strengths_limits_ko": "개발 리소스가 적고 직관적이지만, 시각적 타격감이 부족할 수 있어 이펙트 보완 과제가 남습니다."
+          },
+          {
+            "title_ko": "던전 아키텍트: 몬스터 웨이브",
+            "core_idea_ko": "용사의 침입에 맞서 지하 금고를 지키는 악의 던전 마스터가 되어, 실시간으로 방과 함정 카드를 드래프트하고 미로를 확장해 용사들을 유인하는 게임입니다.",
+            "what_to_keep_ko": "전술적 무작위 선택과 경로 연장을 통한 적 방어 전략의 핵심 재미를 가져옵니다.",
+            "what_to_change_ko": "플레이어가 수비수에서 미로 설계자 입장이 되어, 적의 침입 경로를 더 깊고 복잡한 던전 구조로 유도하는 방식을 극대화합니다.",
+            "mobile_use_or_play_ko": "용사가 진격하는 도중 획득한 마나로 무작위 타일 3개 중 하나를 골라 길목에 배치해 미로를 늘리고 함정 발동을 유도합니다.",
+            "key_features_ko": [
+              "방과 복도 타일 실시간 드래프트",
+              "용사 클래스별 상성 대응 함정 배치",
+              "던전 깊이에 따른 보상 배율 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "타일 기반 투박한 2D 탑뷰로 구현하여 물리 엔진 연산 부담을 최소화하고 1인 개발이 가능하도록 스코프를 조절합니다.",
+            "strengths_limits_ko": "대중적인 판타지 테마라 친숙하지만, 기존 디펜스 장르와 차별화되는 고유의 콤보 시스템을 명확히 정의해야 합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 물류 공장 테마로 퍼즐성을 강화했고, 두 번째는 사이버펑크 네트워크로 속도감과 제어에 집중했으며, 세 번째는 던전 마스터 테마로 미로 확장의 재미를 극대화했습니다. 세 안 모두 원본의 카드 드래프트와 경로 제어 장점을 유지하면서 서로 다른 테마와 규칙 변화를 줍니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "컨베이어 벨트와 물류라는 직관적인 퍼즐 요소를 디펜스와 결합한 첫 번째 아이디어가 조작의 재미와 차별성을 가장 명확하게 보여주며, 2D 그리드 환경에서 1인 개발 MVP로 구현하기에 가장 현실적입니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 그리드 타일과 컨베이어 벨트 회전 조작이 터치 인터페이스로 직관적으로 느껴지는가?",
+          "무작위 카드 드래프트의 확률 곡선이 플레이어에게 불합리한 패배가 아닌 전략적 선택으로 체감되는가?",
+          "다수의 적 객체가 이동할 때 경로 탐색 알고리즘이 모바일 환경에서 성능 저하 없이 작동하는가?"
+        ]
+      },
+      "brief_at": "2026-12-10T15:49:07+09:00",
+      "brief_quota_day": "2026-12-10",
+      "brief_usage": {
+        "promptTokenCount": 1961,
+        "candidatesTokenCount": 1893,
+        "totalTokenCount": 6592,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1961
+          }
+        ],
+        "thoughtsTokenCount": 2738,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.wireless.defenseland",
+        "product_kind": "game",
+        "selected_concept_title_ko": "컨베이어 택틱스: 공장 방어전",
+        "project_goal_and_audience_ko": "퍼즐 및 물류 시뮬레이션 요소를 선호하는 모바일 게이머를 대상으로, 공장 내부의 컨베이어 벨트 경로와 방어 타워를 배치 및 조작하여 밀려오는 불량 로봇 웨이브를 막아내는 전략 방어 게임입니다.",
+        "source_relation_and_difference_ko": "원본의 핵심 경험인 전투 중 무작위 카드 드래프트와 플레이어가 직접 적의 이동 경로를 조작하는 진로 확장 메커니즘을 계승하며, 차별점으로 컨베이어 벨트의 회전 및 물류 흐름을 연계한 퍼즐형 동선 제어를 결합했습니다.",
+        "core_user_experience_ko": "플레이어는 격자형 공장 맵 위에서 웨이브 사이에 무작위로 제시되는 컨베이어 벨트 혹은 조립 포탑 카드 중 하나를 선택하고, 드래그 앤 드롭으로 벨트의 방향을 수정하여 적을 우회시킨 뒤 자동 사격으로 처치합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "동적 컨베이어 벨트 회전 및 경로 연장",
+            "user_action_and_behavior_ko": "사용자가 벨트 타일을 터치하여 회전시키거나 카드를 배치하면 적의 이동 경로가 실시간으로 재계산되어 벨트 방향대로 이송됩니다.",
+            "practical_implementation_ko": "2D 타일맵 기반 그리드 좌표계를 사용하며 벨트 연결 방향 배열을 활용해 적의 이동 경로를 프레임 단위로 갱신합니다."
+          },
+          {
+            "feature_ko": "무작위 카드 드래프트 시스템",
+            "user_action_and_behavior_ko": "웨이브 클리어 후 3장의 무작위 카드가 제시되며 사용자는 이 중 하나를 선택해 배치하거나 저장합니다.",
+            "practical_implementation_ko": "카드 풀 데이터를 JSON으로 정의하고 난수 생성기를 통해 가중치 기반 무작위 3개를 추출하여 UI 카드 슬롯에 렌더링합니다."
+          },
+          {
+            "feature_ko": "특수 가공 구역 연쇄 데미지",
+            "user_action_and_behavior_ko": "적을 특정 가공 기계 타일로 유도하면 강력한 범위 피해가 발동하여 다수의 적을 한꺼번에 처치할 수 있습니다.",
+            "practical_implementation_ko": "타일 속성 데이터에 가공 구역 플래그를 두고 적의 위치가 해당 타일에 도달할 때 충돌 판정을 체크하여 주변 적에게 데미지를 부여합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 모드 선택 화면",
+            "contents_and_actions_ko": "게임 로고와 게임 시작 버튼 및 스테이지 선택 진입 기능 제공."
+          },
+          {
+            "screen_ko": "전투 및 공장 설계 메인 화면",
+            "contents_and_actions_ko": "상단 웨이브 정보, 중앙 격자형 공장 맵과 컨베이어 벨트 시각화, 하단 무작위 드래프트 카드 슬롯 제공."
+          },
+          {
+            "screen_ko": "카드 선택 팝업 화면",
+            "contents_and_actions_ko": "웨이브 종료 시 3장의 카드가 등장하며 플레이어가 터치하여 선택하면 메인 화면으로 복귀."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진을 활용하여 2D 그리드 기반의 타일맵 조작과 빠른 물리 연산을 구현하며 모바일 터치 반응성과 컴포넌트 기반 구조의 유지보수 용이성을 고려합니다.",
+        "data_and_storage_ko": [
+          "플레이어 프로필 데이터: 앱 로컬 저장소에 JSON 형태로 영구 저장하며 앱 실행 시 로드합니다.",
+          "스테이지 및 맵 레이아웃 데이터: 고정된 맵 크기와 초기 벨트 배치를 담은 스태틱 JSON 에셋을 활용합니다.",
+          "런타임 전투 상태 데이터: 메모리 내 관리 객체로 처리하며 웨이브 전환 시 갱신합니다."
+        ],
+        "mvp_scope_ko": "3개 스테이지로 구성된 싱글 플레이어 모드, 2종의 적 유닛, 3종의 컨베이어 벨트 및 1종의 포탑 카드로 제한하여 핵심 동선 제어와 드래프트 루프를 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 그리드 맵 및 타일 조작 구현",
+            "deliverable_and_check_ko": "2D 타일맵 생성 및 터치 시 벨트 회전 및 배치 기능 동작 확인."
+          },
+          {
+            "stage_ko": "2단계: 적 스폰 및 컨베이어 이동 로직",
+            "deliverable_and_check_ko": "지정된 경로를 따라 적이 벨트 위를 이동하고 기지에 도달하는 시뮬레이션 확인."
+          },
+          {
+            "stage_ko": "3단계: 카드 드래프트 및 방어 전투 통합",
+            "deliverable_and_check_ko": "웨이브 종료 후 카드 선택, 타워 공격 및 적 처치 루프 완성 확인."
+          }
+        ],
+        "possible_extensions_ko": "추가 특수 타워 및 지뢰 벨트, 무한 팩토리 모드, 일일 퀘스트 및 보상 시스템 확장.",
+        "risks_and_open_decisions_ko": [
+          "다수의 적과 동적 컨베이어 벨트 경로 연산 시 모바일 프레임 드랍 발생 가능성 검토 필요.",
+          "카드 드래프트 확률 밸런스가 난이도에 미치는 영향은 내부 테스트를 통해 조정 예정.",
+          "원작의 3D 그래픽 대신 2D 탑뷰로 전환한 것이 유저에게 직관성을 주는지 검증 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현 및 플레이테스트가 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-10T15:49:36+09:00",
+      "plan_quota_day": "2026-12-10",
+      "plan_usage": {
+        "promptTokenCount": 2605,
+        "candidatesTokenCount": 1490,
+        "totalTokenCount": 8525,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2605
+          }
+        ],
+        "thoughtsTokenCount": 4430,
+        "serviceTier": "standard"
+      }
+    },
+    "google:dev.narikdesign.everythinglauncher": {
+      "app_key": "google:dev.narikdesign.everythinglauncher",
+      "name": "Everything Launcher",
+      "developer": "NARIK DESIGN",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=dev.narikdesign.everythinglauncher&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:dev.narikdesign.everythinglauncher",
+        "product_kind": "app",
+        "original_experience_ko": "안드로이드 사용자가 홈 화면, 위젯, 앱 서랍, 독(Dock) 영역을 시각적 스타일(리퀴드 글래스, 블러 등)과 풍부한 개인화 요소로 자유롭게 꾸미고 관리하는 런처 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 리퀴드 글래스, 블러, 표준 등 3가지 디자인 스타일과 위젯, 독, 앱 서랍 개인화 기능을 제공함을 확인.",
+          "안드로이드 AccessibilityService API를 제스처 시스템 제어 용도로 활용한다는 사실을 확인.",
+          "실제 렌더링 성능, 메모리 최적화 기법, 다양한 제조사별(삼성, 샤오미 등) UI 런처 호환성에 대한 구체적인 데이터는 명시되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 목적에 맞게 위젯과 페이지를 조합할 수 있는 모듈형 레이아웃 구조.",
+          "독(Dock) 영역을 단순 앱 보관함이 아닌 검색, 음악 제어, 확장 패널로 확장한 통합 UX.",
+          "앱 서랍의 카테고리화 및 제스처 기반 시스템 제어 연동 방식."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "루틴 인텔리전스 런처 (Routine Intelligence Launcher)",
+            "core_idea_ko": "사용자의 시간, 위치, 사용 패턴을 분석해 홈 화면의 위젯과 앱 배치를 자동으로 최적화해 주는 상황 인지형 런처.",
+            "what_to_keep_ko": "원작의 모듈형 위젯 배치 시스템 및 커스텀 독(Dock) 구조를 계승하여 정보 접근성과 시각적 완성도를 유지함.",
+            "what_to_change_ko": "사용자가 수동으로 매번 홈 화면을 직접 꾸미고 배치하던 방식을 탈피해, 머신러닝 또는 조건 룰 기반으로 시간/장소에 따라 홈 화면 레이아웃이 자동 전환되도록 변경.",
+            "mobile_use_or_play_ko": "아침 출근 시간에 자동 활성화되는 대중교통 및 날씨 위젯 중심의 화면에서, 회사 도착 시 업무용 툴 위젯 레이아웃으로 홈 화면이 매끄럽게 전환되는 경험.",
+            "key_features_ko": [
+              "상황별 위젯 레이아웃 자동 프리셋 전환",
+              "시간/위치 기반 앱 바로가기 및 독(Dock) 우선순위 실시간 재정렬",
+              "사용자 정의형 컨텍스트 트리거 규칙 설정 위젯"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 복잡한 AI 대신 지오펜싱(Geofencing)과 타임스탬프 기반의 간단한 룰 체인저를 구현하여 개발 부담을 낮춤.",
+            "strengths_limits_ko": "사용자가 매번 직접 설정해야 하는 번거로움을 덜어주는 큰 장점이 있으나, 상황 오판 시 사용자 혼란을 초래할 수 있으며 백그라운드 배터리 최적화가 필수 과제임."
+          },
+          {
+            "title_ko": "디지털 포커스 미니멀 런처 (Digital Focus Minimal Launcher)",
+            "core_idea_ko": "화려한 그래픽과 과도한 위젯 대신 텍스트 중심의 미니멀리즘과 디지털 웰빙 도구를 결합하여 스마트폰 중독과 산만함을 줄여주는 런처.",
+            "what_to_keep_ko": "원작의 빠른 앱 서랍 검색 기능과 필수 앱 접근성을 계승하되 시각적 노이즈를 제거.",
+            "what_to_change_ko": "리퀴드 글래스나 화려한 테마 대신 극도로 단순한 타이포그래피 리스트 형태로 홈 화면을 재구성하고 집중 타이머 기능을 홈에 통합.",
+            "mobile_use_or_play_ko": "스마트폰 잠금을 해제하면 화려한 아이콘 대신 오늘 꼭 처리해야 할 할 일 3가지와 빠른 텍스트 검색창만 노출되어 불필요한 앱 실행을 원천 차단.",
+            "key_features_ko": [
+              "텍스트 중심의 미니멀 홈 화면 렌더링 엔진",
+              "앱 사용 시간 제한 및 포커스 모드 자동 연동",
+              "키워드 기반 초고속 앱 검색 및 실행 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 그래픽 커스텀 엔진 없이 안드로이드 기본 텍스트 뷰와 리사이클러 뷰를 활용해 가볍게 MVP 구현 가능.",
+            "strengths_limits_ko": "디지털 웰빙에 관심이 많은 니치 시장에서 뚜렷한 소모자층을 확보할 수 있으나, 화려하고 개성 있는 꾸미기를 선호하는 대중적 사용자층에게는 매력이 떨어짐."
+          },
+          {
+            "title_ko": "패밀리 싱크 홈 런처 (Family Sync Home Launcher)",
+            "core_idea_ko": "가족이나 긴밀한 소그룹 간에 홈 화면의 특정 위젯(메모, 일정, 사진)을 실시간 공유하여 단절감을 줄이고 연결감을 높이는 소셜 홈 런처.",
+            "what_to_keep_ko": "개인화된 홈 화면 위젯 배치와 독(Dock) 중심의 빠른 접근 경험 계승.",
+            "what_to_change_ko": "단말기 로컬 저장에만 머물던 위젯 데이터를 실시간 클라우드 동기화를 통해 타인과 공유하는 소셜 인터페이스 공간으로 확장.",
+            "mobile_use_or_play_ko": "사용자가 홈 화면의 공유 메모 위젯에 글을 남기면, 가족의 스마트폰 홈 화면 위젯에 실시간으로 반영되어 별도 메신저 앱을 켜지 않고도 소통.",
+            "key_features_ko": [
+              "실시간 클라우드 연동 공유 위젯 (메모, 사진, 일정)",
+              "그룹 멤버 전용 빠른 연락처 및 메시징 독(Dock) 구성",
+              "비동기식 홈 화면 상태 및 배터리 잔량 공유 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase Realtime Database 등을 연동하여 가벼운 위젯 데이터 동기화를 구현하되, 백그라운드 데이터 싱크 안정성 확보가 관건.",
+            "strengths_limits_ko": "기존 개인용 런처와 차별화된 확실한 관계 지향적 가치를 제공하지만, 프라이버시 이슈 및 멀티유저 데이터 동기화 서버 비용/안정성 검증이 필요함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '루틴 인텔리전스 런처'는 수동 설정의 번거로움을 자동화하여 편의성을 극대화하고, 두 번째 '디지털 포커스 런처'는 시각적 자극을 줄여 디지털 웰빙에 집중하며, 세 번째 '패밀리 싱크 런처'는 개인 공간을 소셜 공간으로 확장합니다. 제작 난이도는 미니멀 런처가 가장 낮고, 루틴 런처는 위치/시간 로직이, 패밀리 런처는 클라우드 동기화와 서버 비용 부담이 추가됩니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'루틴 인텔리전스 런처'는 원본이 지닌 강력한 위젯 및 레이아웃 커스텀 장점을 그대로 계승하면서도, 사용자가 매번 홈 화면을 직접 꾸미고 관리해야 하는 피로도를 실질적으로 해소해 주기 때문입니다. 모바일 환경에서 문맥(Context)을 파악해 가치를 주는 접근은 차별성과 실효성이 모두 높습니다. 다만 배터리 효율과 백그라운드 센서 권한 관리는 개발 과정에서 세밀하게 다뤄야 합니다.",
+        "next_questions_ko": [
+          "안드로이드 기본 홈 앱으로 등록(Launcher API)되는 과정에서 발생하는 제조사별(삼성 One UI 등) 예외 처리를 어떻게 최소화할 것인가?",
+          "시간 및 위치 기반 프리셋 전환 시 불필요한 백그라운드 배터리 소모를 방지할 수 있는 최적의 주기 설정 방안은 무엇인가?",
+          "위젯 호스팅 시스템 구현 시 타사 앱 위젯의 크래시 예외 처리를 안정적으로 다룰 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-10T15:51:09+09:00",
+      "brief_quota_day": "2026-12-10",
+      "brief_usage": {
+        "promptTokenCount": 1894,
+        "candidatesTokenCount": 2023,
+        "totalTokenCount": 6499,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1894
+          }
+        ],
+        "thoughtsTokenCount": 2582,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:dev.narikdesign.everythinglauncher",
+        "product_kind": "app",
+        "selected_concept_title_ko": "루틴 인텔리전스 런처 (Routine Intelligence Launcher)",
+        "project_goal_and_audience_ko": "매번 홈 화면을 직접 꾸미고 위젯을 재배치하는 번거로움에 지친 안드로이드 스마트폰 사용자를 대상으로 합니다. 시간, 위치, 앱 사용 패턴 등 일상적 문맥(Context)을 감지하여 홈 화면의 레이아웃과 위젯 프리셋을 자동으로 최적화해 주는 인텔리전트 런처 앱입니다. 사용자가 상황에 맞는 정보를 수동으로 찾지 않고도 필요한 순간에 최적의 인터페이스를 마주하는 편리함을 제공합니다.",
+        "source_relation_and_difference_ko": "원작(Everything Launcher)의 핵심 장점인 모듈형 위젯 배치 시스템, 확장형 독(Dock) 구조, 카테고리화된 앱 서랍 디자인은 그대로 계승합니다. 차별점은 사용자가 직접 홈 화면을 수동으로 편집하고 유지해야 하는 기존 방식에서 벗어나, 조건 룰 및 지오펜싱 기반으로 시공간적 문맥에 맞춰 홈 화면 프리셋과 앱 바로가기 순서가 자동으로 전환되도록 진화시킨 점입니다.",
+        "core_user_experience_ko": "사용자가 스마트폰의 잠금을 해제하거나 홈 화면으로 진입할 때, 런처 시스템이 현재 시간대와 위치 혹은 연결된 기기 상태를 백그라운드에서 실시간으로 평가합니다. 조건이 충족되면 미리 설정된 '출근길 모드' 레이아웃으로 전환되어 대중교통 도착 정보와 날씨 위젯이 전면에 배치되고, 독 영역의 앱들이 자주 쓰는 음악 앱과 지도 앱으로 바뀝니다. 사용자는 별도의 조작 없이도 가장 필요한 화면을 즉시 마주하며, 필요시 수동으로 프리셋을 고정하거나 수정할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "상황별 위젯 레이아웃 자동 프리셋 전환",
+            "user_action_and_behavior_ko": "사용자가 설정한 시간/위치 조건에 도달하면 홈 화면의 위젯 구성과 페이지 배치가 백그라운드에서 매끄럽게 페이드 전환되어 사용자에게 문맥에 맞는 정보를 제공합니다.",
+            "practical_implementation_ko": "Android AppWidgetHost API를 활용하여 각 위젯 ID를 관리하고, 프리셋별 뷰 데이터 구조를 로컬 DB에 저장하여 동적으로 레이아웃 컨테이너를 재구성합니다."
+          },
+          {
+            "feature_ko": "시간/위치 기반 앱 바로가기 및 독(Dock) 재정렬",
+            "user_action_and_behavior_ko": "독 영역 및 빠른 실행 서랍의 앱 아이콘 배치 순서가 사용자의 최근 사용 빈도 및 현재 시간대 컨텍스트에 맞춰 실시간으로 정렬되어 접근성을 높입니다.",
+            "practical_implementation_ko": "UsageStatsManager API를 통해 일상적인 앱 실행 패턴을 로컬에서 집계하고, 가중치 알고리즘을 적용해 상위 앱 목록을 추출하여 독 뷰 어댑터에 반영합니다."
+          },
+          {
+            "feature_ko": "컨텍스트 트리거 및 프리셋 커스텀 규칙 설정 UI",
+            "user_action_and_behavior_ko": "사용자가 직접 특정 위치나 시간대별로 어떤 위젯 레이아웃과 앱 배열을 매칭할지 직관적으로 설정하고 테스트할 수 있는 관리 화면을 제공합니다.",
+            "practical_implementation_ko": "RecyclerView와 Room DB를 연동하여 트리거 조건과 매칭된 프리셋 ID를 매핑하는 CRUD 인터페이스를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "런처 홈 화면 (메인 뷰)",
+            "contents_and_actions_ko": "현재 문맥 프리셋이 적용된 위젯 그리드와 확장형 독 표시. 스와이프 시 앱 서랍 또는 다른 페이지로 이동하며, 상단 바 제스처로 시스템 패널 확장."
+          },
+          {
+            "screen_ko": "루틴 규칙 설정 화면",
+            "contents_and_actions_ko": "시간, 위치, Wi-Fi 연결 여부 등의 트리거 조건을 설정하고, 각 조건에 대응할 홈 화면 프리셋 조합을 선택 및 저장."
+          },
+          {
+            "screen_ko": "앱 서랍 및 위젯 마켓 플레이스",
+            "contents_and_actions_ko": "설치된 전체 앱 카테고리 정렬, 숨김 처리, 그리고 홈 화면에 추가할 수 있는 커스텀 위젯 목록 탐색."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin과 Jetpack Compose를 활용하여 현대적이고 반응성 높은 안드로이드 홈 화면 뷰를 구현합니다. 안드로이드 기본 런처 인터페이스 규격을 준수하며, 백그라운드 문맥 감지를 위해 WorkManager 및 Fused Location Provider API를 경량화하여 사용합니다. 무거운 클라우드 AI 대신 로컬 룰 엔진을 채택하여 배터리 소모를 최소화하고 프라이버시를 보호합니다. 대안으로는 완전한 머신러닝 모델 온디바이스 탑재를 고려할 수 있으나, MVP 단계에서는 1인 개발의 실현 가능성을 위해 단순 조건 매칭 룰 엔진을 우선 선택합니다.",
+        "data_and_storage_ko": [
+          "RoutineRule 테이블 (rule_id, trigger_type, condition_value, preset_id): 시간, 위치, Wi-Fi 등 트리거 조건을 저장하며 Room DB로 로컬 관리.",
+          "WidgetPreset 테이블 (preset_id, preset_name, layout_json, widget_ids): 각 프리셋에 포함된 위젯 종류와 배치 좌표 정보를 JSON 형태로 직렬화하여 저장.",
+          "AppUsageStats 캐시 객체: 로컬 UsageStatsManager 데이터를 주기적으로 읽어와 앱별 사용 빈도 가중치를 계산하고 휘발성 메모리에 캐싱."
+        ],
+        "mvp_scope_ko": "복잡한 실시간 AI 학습 기능과 방대한 제스처 연동은 제외하고, '시간대별 홈 화면 프리셋 자동 전환'과 '기본 위젯/독 레이아웃 커스텀' 기능만 포함합니다. GPS 위치 기반 트리거는 위도/경도 반경 대신 특정 Wi-Fi SSID 연결 여부 또는 단순 시간대 규칙으로 간소화하여 배터리 최적화와 개발 공수를 대폭 줄입니다. 이 범위만으로도 사용자가 매번 홈 화면을 바꾸는 피로도를 해소하는 핵심 가치를 충분히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 런처 프레임워크 및 홈 그리드 구축",
+            "deliverable_and_check_ko": "안드로이드 기본 홈 앱으로 동작하는 인텐트 필터 설정 및 AppWidgetHost 기반의 위젯 배치 그리드 뷰 구현. 에뮬레이터에서 홈 화면 진입 확인."
+          },
+          {
+            "stage_ko": "2단계: 프리셋 관리 및 레이아웃 동적 전환 로직 구현",
+            "deliverable_and_check_ko": "Room DB를 이용한 위젯 레이아웃 저장 및 시간대 조건에 따른 UI 강제 스위칭 테스트. 로그 및 UI 변화 확인."
+          },
+          {
+            "stage_ko": "3단계: 규칙 설정 화면 및 독 영역 통합",
+            "deliverable_and_check_ko": "사용자가 직접 시간대/조건별 프리셋을 매핑할 수 있는 설정 화면 구현 및 확장형 독 패널 인터랙션 연동."
+          }
+        ],
+        "possible_extensions_ko": "향후 위치 지오펜싱 기반 정밀 자동 전환, 사용자 음성 명령 또는 블루투스 기기 연결 연동, 커스텀 아이콘 팩 및 고급 글래스모피즘 시각 효과 추가를 검토할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "백그라운드에서 주기적으로 시간과 조건을 체크할 때 발생하는 배터리 소모 및 OS의 백그라운드 프로세스 킬 이슈에 대한 WorkManager 최적화 검증 필요.",
+          "안드로이드 시스템 런처 권한 획득 및 기본 홈 앱 설정 과정에서 사용자가 겪을 수 있는 진입 장벽 완화 방안 검토.",
+          "원작의 상세한 시각적 글래스모피즘 구현 방식이 미확정 상태이므로 Jetpack Compose의 blur 및 커스텀 그라데이션 셰이더 성능 테스트 필요."
+        ],
+        "draft_status_ko": "본 문서는 '루틴 인텔리전스 런처' 기획을 바탕으로 작성된 모바일 앱 개발 설계 초안이며, 실제 안드로이드 기기에서의 성능 최적화, 배터리 효율 테스트, 사용자 플레이테스트는 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-10T15:51:27+09:00",
+      "plan_quota_day": "2026-12-10",
+      "plan_usage": {
+        "promptTokenCount": 2571,
+        "candidatesTokenCount": 2077,
+        "totalTokenCount": 7726,
+        "cachedContentTokenCount": 1253,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2571
+          }
+        ],
+        "cacheTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1253
+          }
+        ],
+        "thoughtsTokenCount": 3078,
+        "serviceTier": "standard"
+      }
     }
   }
 }
