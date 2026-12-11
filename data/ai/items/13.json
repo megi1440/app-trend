@@ -15050,6 +15050,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-09"
+    },
+    "apple:6824649067": {
+      "app_key": "apple:6824649067",
+      "name": "Rula: Patient App",
+      "developer": "Path CCM, Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=2",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:51:27+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Spend less time on logistics and more time on your care. The Rula app brings together everything you need to manage your care in one place, so you can focus on what matters most to you – making progress. Use the Rula app to: • Join sessions in just a few taps • Get reminders about upcoming sessions • Book, view, and reschedule appointments • Message their provider securely • Manage billing and payments We’re also making new tools available in coming months, including: • Session summaries from your therapist • Clinician-reviewed exercises and articles to practice new skills • Ways to share discussion topics with your therapist before each session • Thread, a conversational AI tool to navigate difficult moments and prepare for upcoming sessions* Note: These new tools are rolling out gradually and may not be available to all patients yet. If you are in emotional distress or a suicidal crisis, please call or text 988. The 988 Suicide and Crisis Lifeline provides 24/7, confidential support with trained crisis counselors. We’re here to support you on your journey. Interested in getting started with Rula? Your journey to wellbeing gets easier from here. Take the next step at https://www.rula.com. *Thread is AI, not a clinician. Access varies based on location, insurance, age and other factors.",
+      "analysis": {
+        "app_key": "apple:6824649067",
+        "summary_ko": "Rula는 환자가 자신의 치료 과정을 효율적으로 관리할 수 있도록 돕는 건강 관리 앱입니다. 예약 관리, 상담사와의 보안 메시지, 결제 및 청구 기능을 한곳에서 제공합니다. 환자는 앱을 통해 세션에 참여하고 다가오는 일정에 대한 알림을 받을 수 있습니다.",
+        "features_ko": [
+          "간편한 터치로 상담 세션에 실시간으로 참여할 수 있습니다.",
+          "다가오는 상담 일정에 대한 알림을 제공하여 놓치지 않게 돕습니다.",
+          "상담 예약을 직접 조회하고 변경하거나 취소할 수 있습니다.",
+          "상담사와 안전하게 메시지를 주고받을 수 있는 기능을 제공합니다.",
+          "앱 내에서 치료와 관련된 결제 및 청구 내역을 관리합니다."
+        ],
+        "noteworthy_ko": "환자의 치료 여정을 중앙 집중식으로 관리한다는 점에서 의료 서비스의 디지털 전환 사례로 흥미롭습니다. 향후 도입될 AI 기반의 대화형 도구는 환자의 심리적 준비를 돕는 보조적 수단으로서 기술적 확장성을 보여줍니다.",
+        "development_ko": "보안이 중요한 의료 데이터 처리를 위해 강력한 암호화 기술과 개인정보 보호 규정 준수가 필수적입니다. 상담사와의 실시간 통신을 위한 안정적인 서버 인프라 구축이 핵심이며, 결제 시스템 연동 시 금융 보안 표준을 따라야 합니다. 사용자 경험 측면에서는 환자의 심리적 상태를 고려한 직관적인 UI 설계가 중요합니다.",
+        "idea_ko": "환자가 상담 전 자신의 감정 상태를 기록하고 상담사가 이를 미리 확인하여 세션의 효율을 높이는 '상담 준비 일지' 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "환자의 치료 관리 과정을 통합하여 편의성을 극대화했습니다.",
+          "향후 AI를 활용한 보조 도구 도입을 통해 환자의 심리적 지원을 강화할 예정입니다."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 보안 데이터 관리 시스템",
+          "실시간 예약 및 일정 관리 엔진",
+          "보안 메시징 및 알림 서비스",
+          "결제 게이트웨이 연동 모듈",
+          "환자-상담사 매칭 데이터베이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "의료 정보와 관련된 보안 및 개인정보 보호 규정 준수가 매우 까다롭습니다. 또한 실시간 통신과 결제 시스템의 안정성을 1인이 완벽하게 구현하고 유지보수하기에는 기술적 부담이 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 계정 관리",
+            "예약 조회 및 알림 기능",
+            "상담사와의 메시지 기능"
+          ],
+          "defer": [
+            "AI 대화형 도구",
+            "상담사 리뷰 연습 자료",
+            "세션 요약 자동 생성"
+          ],
+          "risks": [
+            "개인정보 유출 및 보안 사고",
+            "의료 데이터 관리 관련 법적 책임"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "감정 기록 트래커",
+            "concept": "환자가 매일 자신의 감정을 기록하고 상담 시 공유할 수 있는 요약 리포트를 생성합니다. 상담사는 환자의 감정 변화 추이를 시각적으로 파악할 수 있습니다.",
+            "first_step": "감정 상태를 선택하고 간단한 메모를 저장하는 로컬 데이터베이스 앱을 구현합니다."
+          },
+          {
+            "title": "상담 준비 체크리스트",
+            "concept": "상담 세션 전 환자가 다루고 싶은 주제를 미리 정리하고 우선순위를 정하는 도구입니다. 상담의 목적을 명확히 하여 세션 시간을 효율적으로 사용하게 합니다.",
+            "first_step": "사용자가 상담 주제를 입력하고 리스트로 관리하는 간단한 할 일 목록 앱을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "의료 분야 앱의 데이터 보안과 사용자 신뢰 구축 과정을 배우기에 적합합니다. 다만, 실제 의료 서비스로 배포하려면 법적 검토와 보안 인증이 필수적이므로 학습용 프로젝트로 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 보안 기술의 구체적인 구현 방식이나 결제 시스템의 상세 사양은 명시되어 있지 않습니다. 또한 AI 도구의 구체적인 작동 원리나 의료 데이터의 저장 방식에 대한 정보가 부족하여 검증이 필요합니다.",
+        "name": "Rula: Patient App",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 216,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 8,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
     }
   }
 }

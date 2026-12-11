@@ -30132,6 +30132,182 @@
         "thoughtsTokenCount": 3308,
         "serviceTier": "standard"
       }
+    },
+    "apple:6824649067": {
+      "app_key": "apple:6824649067",
+      "name": "Rula: Patient App",
+      "developer": "Path CCM, Inc.",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/rula-patient-app/id6824649067?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6824649067",
+        "product_kind": "app",
+        "original_experience_ko": "Rula는 원격 상담 및 의료 치료 과정을 효율적으로 관리하기 위한 통합 환자용 앱으로, 예약 관리, 보안 메시징, 결제, 세션 참여 기능을 제공하여 환자가 치료에 집중할 수 있도록 돕습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 환자용 치료 관리 앱이며 예약, 세션 참여, 결제, 보안 메시징 기능이 있음을 확인함.",
+          "향후 세션 요약, 임상가 검토 운동, 대화형 AI 도구(Thread) 등이 도입될 예정임을 확인함.",
+          "보안 규정의 구체적 준수 방식이나 결제 게이트웨이의 상세 사양은 스토어 텍스트만으로는 확인 불가함."
+        ],
+        "valuable_elements_ko": [
+          "치료 및 상담 관련 행정 업무(예약, 결제, 일정 알림)를 한곳에 모아 사용자 경험의 마찰을 줄인 중앙 집중식 대시보드 구조",
+          "상담사와 환자 간의 신뢰를 높이는 보안 메시징 및 세션 참여 연동 흐름",
+          "상담 전 준비를 돕는 AI 대화 도구 등 환자의 적극적 참여를 유도하는 부가 기능 확장성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마인드웨이브: 일일 심리 루틴 및 세션 준비 도우미",
+            "core_idea_ko": "임상 의료 기관과의 연동 대신 개인이 독립적으로 일상적인 심리 루틴을 관리하고, AI 대화를 통해 스스로 마음을 돌보며 전문 상담을 효과적으로 준비할 수 있는 독립형 셀프케어 앱입니다.",
+            "what_to_keep_ko": "상담 전 자신의 생각을 정리하도록 돕는 AI 대화 도구 기능과 일상적인 심리 관리 루틴의 연속성을 계승합니다.",
+            "what_to_change_ko": "B2C 환자-병원 포털 구조를 완전히 벗어나, 임상가 연동 없이도 개인이 단독으로 활용할 수 있는 맞춤형 심리 훈련 및 기록 도구로 전환합니다.",
+            "mobile_use_or_play_ko": "앱을 실행하여 오늘의 감정 상태를 기록하고, AI 가이드와의 짧은 대화를 통해 마음을 정돈한 뒤, 맞춤형 명상 또는 인지 행동 연습 모듈을 수행하고 기록을 저장합니다.",
+            "key_features_ko": [
+              "개인화된 감정 상태 및 일일 루틴 체크인 기능",
+              "심리적 정리와 사전 준비를 돕는 대화형 AI 가이드",
+              "개인의 성장에 맞춘 맞춤형 셀프케어 운동 및 명상 라이브러리"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 기반 데이터 저장소와 경량 LLM API를 연동하여 일일 대화 및 기록 기능을 구현하며, 프론트엔드는 크로스플랫폼 프레임워크를 활용해 1인 개발로 비교적 빠르게 구축 가능합니다.",
+            "strengths_limits_ko": "엄격한 의료 보안 규정 준수 부담을 덜어내어 개발 난이도가 낮고 확장성이 좋으나, 전문 의료 서비스가 아니므로 사용자 지속 참여 동기를 유도하는 콘텐츠 설계가 과제입니다."
+          },
+          {
+            "title_ko": "그로스링크: 웰니스 목표 공유 및 동기부여 커뮤니티",
+            "core_idea_ko": "개인의 건강 및 심리적 목표 달성 과정을 소규모 피어 그룹과 함께 공유하고, 정기적인 체크인과 상호 피드백을 통해 꾸준한 실천을 돕는 소셜 웰니스 플랫폼입니다.",
+            "what_to_keep_ko": "체계적인 일정 관리, 알림 시스템, 그리고 개인의 발전 과정을 추적하는 대시보드 경험을 계승합니다.",
+            "what_to_change_ko": "1대1 환자-상담사 관리 모델에서 벗어나, 유사한 목표를 가진 사용자끼리 서로를 독려하는 소규모 커뮤니티 및 상호 책임(Accountability) 시스템으로 변경합니다.",
+            "mobile_use_or_play_ko": "주간 웰니스 목표를 설정하고 알림에 맞춰 실천 인증을 올린 뒤, 그룹원들과 응원 메시지를 교환하고 주간 리포트를 확인합니다.",
+            "key_features_ko": [
+              "소규모 동기부여 피어 그룹 매칭 및 관리",
+              "목표 달성 인증 및 자동 알림 시스템",
+              "서로를 격려하는 안전한 비동기 피드백 채널"
+            ],
+            "solo_mvp_and_effort_ko": "실시간 알림 서버와 기본적인 그룹 채팅 기능을 포함하여 백엔드 구현 부담이 다소 있으나, 기성 서비스와 서버리스 아키텍처를 활용해 MVP를 구현할 수 있습니다.",
+            "strengths_limits_ko": "사회적 연대를 통해 사용자 잔존율을 높일 수 있으나, 민감한 웰니스 주제를 다룰 때 발생할 수 있는 프라이버시 문제와 커뮤니티 관리 부담이 존재합니다."
+          },
+          {
+            "title_ko": "코치노트: 소규모 상담/코칭 전문가를 위한 가벼운 고객 관리",
+            "core_idea_ko": "독립적으로 활동하는 소규모 코치나 상담사들이 별도의 복잡한 엔터프라이즈 시스템 없이 예약, 결제, 고객 노트를 한 번에 관리할 수 있는 가벼운 전문가용 모바일 관리 앱입니다.",
+            "what_to_keep_ko": "예약 조회 및 변경, 간편한 결제 및 청구 관리, 보안 메시징 등 핵심 행정 관리 흐름을 계승합니다.",
+            "what_to_change_ko": "환자(클라이언트) 관점이 아니라 서비스를 제공하는 공급자(코치/상담사) 관점으로 시각을 전환하여 B2B SaaS 형태의 초경량 비즈니스 도구로 재구성합니다.",
+            "mobile_use_or_play_ko": "전문가가 가용한 시간을 설정하고 클라이언트가 예약을 완료하면, 앱이 결제 처리와 일정 알림을 자동 수행하고 세션 후 간단한 노트를 기록합니다.",
+            "key_features_ko": [
+              "모바일 중심의 간편한 일정 캘린더 및 예약 동기화",
+              "모바일 결제 게이트웨이 연동 및 청구 관리",
+              "암호화된 클라이언트 노트 및 보안 메시징"
+            ],
+            "solo_mvp_and_effort_ko": "결제 시스템 연동과 데이터 보안 요구사항 때문에 1인 개발 시 구현 난이도가 높으나, 철저히 소규모 전문가 타겟으로 범위를 좁히면 현실적인 MVP 개발이 가능합니다.",
+            "strengths_limits_ko": "명확한 수익 모델(B2B 구독)을 지니고 있으나, 기존의 강력한 일정 및 진료 관리 SaaS들과의 경쟁에서 차별점을 증명해야 하는 과제가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 '마인드웨이브'는 의료 규제의 부담을 피하면서 AI와 셀프케어에 집중하여 1인 개발에 가장 적합하고 진입 장벽이 낮습니다. 두 번째 '그로스링크'는 소셜 요소를 통해 참여를 높이지만 커뮤니티 관리 비용이 큽니다. 세 번째 '코치노트'는 명확한 B2B 가치를 제공하지만 결제와 보안 구현의 난이도가 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'마인드웨이브'는 원본이 가진 '상담 전 준비 및 AI 도구 활용'의 핵심 가치를 가장 잘 보존하면서도, 엄격한 의료 법규와 복잡한 이해관계자 연동의 부담을 제거하여 1인 모바일 개발자가 현실적으로 완수할 수 있는 가장 균형 잡힌 기획입니다.",
+        "next_questions_ko": [
+          "독립형 셀프케어 앱에서 사용자가 지속적으로 앱을 찾게 만들 핵심 리텐션 요소는 무엇으로 설정할 것인가?",
+          "LLM 기반의 AI 대화 가이드가 제공할 수 있는 심리적 안정감과 안전 장치(위기 상황 안내 등)의 범위를 어디까지 정할 것인가?",
+          "개인 기기에 저장되는 데이터의 암호화와 프라이버시 보호를 최소한의 개발 범위에서 어떻게 신뢰성 있게 구현할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-11T17:30:35+09:00",
+      "brief_quota_day": "2026-12-11",
+      "brief_usage": {
+        "promptTokenCount": 1560,
+        "candidatesTokenCount": 1820,
+        "totalTokenCount": 5719,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1560
+          }
+        ],
+        "thoughtsTokenCount": 2339,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6824649067",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마인드웨이브: 일일 심리 루틴 및 세션 준비 도우미",
+        "project_goal_and_audience_ko": "일상적인 스트레스와 불안을 관리하고자 하는 일반 대중 및 직장인을 위한 독립형 셀프케어 모바일 앱으로, 복잡한 의료 기관 연동 없이 스스로 심리 상태를 기록하고 AI 가이드와의 대화를 통해 마음을 돌볼 수 있도록 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 Rula 앱의 상담 전 생각을 정리하는 AI 대화 도구 및 치료 여정 관리라는 핵심 경험을 계승하되, B2C 환자-병원 포털 구조와 엄격한 의료 법규 준수 부담을 제거하고 완전한 독립형 셀프케어 앱으로 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 매일 앱을 실행해 감정 상태를 체크인하고, AI 대화 가이드를 통해 자신의 고민이나 감정을 대화 형식으로 풀어내며 마음을 정돈합니다. 이후 시스템이 제안하는 맞춤형 명상이나 인지 행동 연습 모듈을 수행하고 결과를 기록하며 성취감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "감정 상태 및 일일 루틴 체크인",
+            "user_action_and_behavior_ko": "사용자가 오늘 느낀 감정과 스트레스 지수를 이모지와 슬라이더로 입력하고, 시스템은 이를 시각적 달력과 통계 그래프로 즉각 반영하여 자기 객관화 가치를 제공합니다.",
+            "practical_implementation_ko": "로컬 SQLite에 날짜별 감정 데이터 배열을 저장하고, Flutter 또는 React Native의 차트 라이브러리를 활용해 가볍게 구현합니다."
+          },
+          {
+            "feature_ko": "AI 가이드 대화 세션",
+            "user_action_and_behavior_ko": "사용자가 텍스트 창에 자신의 고민을 입력하면, AI 대화 모듈이 공감형 피드백과 다음 단계 가이드를 응답 형태로 제공하여 심리적 안정을 돕습니다.",
+            "practical_implementation_ko": "경량화된 외부 LLM API를 연동하되, 프롬프트 엔지니어링을 통해 전문 진단이 아닌 심리적 정리 보조 역할로 제한합니다."
+          },
+          {
+            "feature_ko": "맞춤형 셀프케어 라이브러리",
+            "user_action_and_behavior_ko": "사용자가 감정 상태나 고민 유형에 맞는 명상, 호흡법, 인지 행동 운동 카드를 선택해 재생하고 완료 여부를 체크합니다.",
+            "practical_implementation_ko": "로컬 JSON 형태로 오디오 가이드 및 텍스트 운동 콘텐츠를 내장하고, 오디오 재생은 기본 미디어 플레이어 플러그인을 사용하여 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 대시보드",
+            "contents_and_actions_ko": "오늘의 감정 체크인 상태, AI 대화 바로가기, 추천 셀프케어 카드를 표시하며 터치 시 해당 기능으로 즉시 이동합니다."
+          },
+          {
+            "screen_ko": "AI 가이드 대화 화면",
+            "contents_and_actions_ko": "채팅 UI를 통해 사용자와 AI가 대화를 주고받고, 대화 종료 시 요약 노트를 생성하여 저장 버튼으로 기록을 남깁니다."
+          },
+          {
+            "screen_ko": "루틴 및 기록 관리 화면",
+            "contents_and_actions_ko": "과거 감정 기록과 수행한 셀프케어 내역을 캘린더 뷰로 조회하고 간단한 통계를 확인합니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 안드로이드 단말 최적화와 빠른 UI 개발을 도모하며, 로컬 데이터 처리는 SQLite, AI 기능은 REST API 연동 방식을 채택합니다.",
+        "data_and_storage_ko": [
+          "UserCheckIn 객체: id, date, emotion_score, notes 필드를 가지며 매일 체크인 시 SQLite에 저장됩니다.",
+          "AIChatLog 객체: session_id, timestamp, sender, message 필드를 가지며 대화 세션별로 로컬 저장됩니다.",
+          "SelfCareContent 객체: content_id, title, category, duration 필드를 가지며 앱 내 정적 데이터로 관리됩니다."
+        ],
+        "mvp_scope_ko": "감정 체크인 기능, 기본 AI 대화 세션, 그리고 3가지 핵심 셀프케어 명상 콘텐츠를 포함한 로컬 구동 버전을 MVP 범위로 설정하여 1인이 단기간에 핵심 가치를 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 데이터베이스 설계",
+            "deliverable_and_check_ko": "Flutter 기반 기본 프로젝트 생성 및 SQLite 스키마 구성, 앱 실행 시 로컬 DB에 정상 접속되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 홈 화면 및 감정 체크인 구현",
+            "deliverable_and_check_ko": "감정 선택 UI와 로컬 저장소 연동, 날짜별 감정 기록이 DB에 올바르게 저장되고 조회되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: AI 대화 모듈 및 셀프케어 라이브러리 연동",
+            "deliverable_and_check_ko": "LLM API 연동 채팅 UI 구축 및 로컬 콘텐츠 재생 기능 구현, 대화 및 셀프케어 완료 기록이 저장되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "주간 감정 트렌드 심층 분석 리포트, 사용자 맞춤형 알림 설정, 커뮤니티 익명 공유 기능 등은 MVP 안정화 이후 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "외부 LLM API 호출 비용 및 네트워크 연결 끊김 상황에 대한 예외 처리 방안 검토 필요",
+          "의료 서비스가 아닌 셀프케어 도구로서 사용자에게 정확한 면책 조항을 고지하는 기획적 장치 마련",
+          "1인 개발 환경에서 로컬 데이터 백업 및 복원 기능의 구현 범위 결정 필요"
+        ],
+        "draft_status_ko": "본 문서는 마인드웨이브 앱의 1인 모바일 개발을 위한 설계 초안이며, 실제 구현, 사용자 테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-11T17:30:49+09:00",
+      "plan_quota_day": "2026-12-11",
+      "plan_usage": {
+        "promptTokenCount": 2251,
+        "candidatesTokenCount": 1366,
+        "totalTokenCount": 5990,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2251
+          }
+        ],
+        "thoughtsTokenCount": 2373,
+        "serviceTier": "standard"
+      }
     }
   }
 }

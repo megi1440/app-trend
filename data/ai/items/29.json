@@ -16241,6 +16241,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-10"
+    },
+    "itch:8d7f95c14f5ecd3c7d79": {
+      "app_key": "itch:8d7f95c14f5ecd3c7d79",
+      "name": "Stardust Runner 星尘大冒险 [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://kanamomono.itch.io/stardust-runner",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:51:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A 3D endless runner among the stars — dodge asteroids, collect stardust, chase the leaderboard.",
+      "analysis": {
+        "app_key": "itch:8d7f95c14f5ecd3c7d79",
+        "summary_ko": "우주를 배경으로 한 3D 무한 러닝 게임입니다. 플레이어는 장애물인 소행성을 피하고 별가루를 수집하며 최고 기록에 도전합니다.",
+        "features_ko": [
+          "3D 공간에서 끊임없이 전진하는 무한 러닝 방식을 채택했습니다.",
+          "소행성 장애물을 피하며 생존해야 합니다.",
+          "별가루를 수집하여 점수를 획득합니다.",
+          "리더보드를 통해 다른 플레이어와 기록을 경쟁합니다."
+        ],
+        "noteworthy_ko": "우주라는 광활한 배경을 활용하여 속도감과 공간감을 극대화할 수 있습니다. 무한 러닝 장르는 구현이 직관적이지만, 반복적인 플레이를 지루하지 않게 만드는 레벨 디자인이 중요합니다.",
+        "development_ko": "절차적 생성(Procedural Generation)을 통해 장애물을 무작위로 배치하는 시스템이 필요합니다. 3D 캐릭터의 이동 물리와 충돌 판정, 그리고 리더보드 연동을 위한 백엔드 구축이 핵심입니다.",
+        "idea_ko": "단순 회피를 넘어, 수집한 별가루로 우주선을 업그레이드하거나 일시적인 무적 상태를 만드는 아이템 시스템을 추가하여 전략적 요소를 강화하는 것이 좋습니다.",
+        "highlights_ko": [
+          "우주 배경의 3D 무한 러닝으로 시각적 몰입감을 제공합니다.",
+          "리더보드 시스템을 통해 경쟁 요소를 명확히 했습니다."
+        ],
+        "systems_ko": [
+          "절차적 장애물 생성 시스템",
+          "3D 캐릭터 이동 및 충돌 판정",
+          "점수 및 리더보드 관리",
+          "UI 및 게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "3D 무한 러닝의 기본 구조는 구현 가능하나, 절차적 생성의 밸런스와 충돌 판정의 정교함이 게임의 재미를 결정합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 회피",
+            "장애물 생성 로직",
+            "점수 기록 시스템"
+          ],
+          "defer": [
+            "다양한 우주선 스킨",
+            "복잡한 아이템 시스템",
+            "온라인 멀티플레이"
+          ],
+          "risks": [
+            "장애물 배치 패턴의 단조로움",
+            "충돌 판정의 정확도 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스타더스트 리듬 러너",
+            "concept": "배경 음악의 비트에 맞춰 장애물이 생성되고 별가루를 획득하는 리듬 결합형 러닝 게임입니다.",
+            "first_step": "음악 비트와 장애물 생성 타이밍 동기화 구현."
+          },
+          {
+            "title": "중력 반전 러너",
+            "concept": "우주 공간의 중력을 조절하여 천장과 바닥을 오가며 장애물을 피하는 러닝 게임입니다.",
+            "first_step": "캐릭터 중력 반전 물리 구현."
+          }
+        ],
+        "recommendation_ko": "무한 러닝 장르의 기본기를 다지기에 적합하며, 절차적 생성 알고리즘을 학습하기 좋습니다. 1인 개발자가 완성도 높은 결과물을 내기에 적절한 규모입니다.",
+        "source_limitations_ko": "장애물 생성 방식, 조작 방식(터치/틸트 등), 리더보드 구현 방식(로컬/서버)에 대한 구체적인 정보가 없습니다.",
+        "name": "Stardust Runner 星尘大冒险 [Free]",
+        "source": "itch",
+        "detail_url": "https://kanamomono.itch.io/stardust-runner",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 275,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 36,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
+    },
+    "apple:6446891485": {
+      "app_key": "apple:6446891485",
+      "name": "Mix Blox",
+      "developer": "Gimica GmbH",
+      "source": "apple",
+      "country": "US",
+      "category": "game_board",
+      "detail_url": "https://apps.apple.com/us/app/mix-blox/id6446891485?uo=2",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:51:54+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Find and merge blocks with matching numbers and use boosters to break your highscore! Use the hammer booster to destroy one annoying block or use the rainbow booster to destroy a group of blocks of the same number. Mix Blox is both challenging and fun! Start mixing now!",
+      "analysis": {
+        "app_key": "apple:6446891485",
+        "summary_ko": "Mix Blox는 같은 숫자의 블록을 찾아 병합하며 높은 점수를 기록하는 퍼즐 게임입니다. 망치와 무지개 부스터를 사용하여 블록을 제거하고 게임을 진행합니다. 간단한 규칙을 통해 누구나 쉽게 즐길 수 있는 도전적인 퍼즐 경험을 제공합니다.",
+        "features_ko": [
+          "같은 숫자의 블록을 병합하여 더 큰 숫자를 만드는 규칙을 가집니다.",
+          "망치 부스터를 사용하여 특정 블록 하나를 제거합니다.",
+          "무지개 부스터를 사용하여 같은 숫자의 블록 그룹을 한꺼번에 제거합니다.",
+          "최고 점수를 갱신하기 위해 블록을 전략적으로 배치하고 병합합니다."
+        ],
+        "noteworthy_ko": "숫자 병합이라는 익숙한 퍼즐 메커니즘에 부스터 요소를 더해 전략성을 높였습니다. 1인 개발자가 구현하기에 적합한 규모의 퍼즐 게임 구조를 가지고 있습니다.",
+        "development_ko": "블록 병합 로직과 부스터 효과 처리가 핵심입니다. 퍼즐의 난이도 곡선을 설계하는 밸런스 작업이 중요하며, UI 반응성을 높이는 것이 사용자 경험의 핵심입니다. 테스트를 통해 부스터 사용이 게임의 재미를 해치지 않는지 검증해야 합니다.",
+        "idea_ko": "병합된 블록이 특정 패턴을 만들면 특수 효과가 발생하는 연쇄 반응 시스템이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "직관적인 병합 규칙으로 누구나 쉽게 접근할 수 있습니다.",
+          "부스터 아이템을 통해 전략적인 플레이와 고득점 달성이 가능합니다."
+        ],
+        "systems_ko": [
+          "블록 생성 및 배치 시스템",
+          "병합 판정 및 점수 계산 시스템",
+          "부스터 아이템 로직",
+          "게임 상태 관리 및 UI 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "퍼즐 게임의 핵심 메커니즘은 구현이 명확하며, 1인 개발자가 리소스를 관리하기에 가장 적합한 장르입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 병합 로직",
+            "기본 점수 시스템",
+            "망치 부스터"
+          ],
+          "defer": [
+            "무지개 부스터",
+            "다양한 테마 및 스킨",
+            "온라인 랭킹"
+          ],
+          "risks": [
+            "퍼즐 난이도 설계 실패로 인한 지루함",
+            "반복적인 플레이에 대한 동기 부여 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "연쇄 반응 퍼즐",
+            "concept": "블록을 병합할 때 주변 블록에 영향을 주는 특수 효과를 추가합니다. 연쇄 반응을 통해 한 번에 많은 블록을 제거하는 쾌감을 극대화합니다.",
+            "first_step": "블록 병합 시 주변 블록을 제거하는 간단한 연쇄 로직 구현."
+          },
+          {
+            "title": "시간 제한 모드",
+            "concept": "제한 시간 내에 목표 점수를 달성해야 하는 모드를 추가합니다. 부스터를 사용하여 시간을 연장하거나 점수를 배가시킬 수 있습니다.",
+            "first_step": "타이머 UI와 게임 종료 로직 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본 로직과 밸런싱을 학습하기에 매우 좋은 앱입니다. 개인 개발자가 완성도 높은 결과물을 만들기에 가장 적합한 장르입니다.",
+        "source_limitations_ko": "소개문에 언급되지 않은 게임의 스테이지 구성 방식이나 레벨 디자인의 구체적인 내용은 알 수 없습니다.",
+        "name": "Mix Blox",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/mix-blox/id6446891485?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
     }
   }
 }

@@ -16548,6 +16548,365 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-10"
+    },
+    "apple:6838004118": {
+      "app_key": "apple:6838004118",
+      "name": "롤경보",
+      "developer": "Jerry Hwang",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%A1%A4%EA%B2%BD%EB%B3%B4/id6838004118?uo=2",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:52:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "등록한 롤 계정이 지금 플레이 중인지 확인하세요. 진행 중인 경기의 경과 시간과 오늘 플레이한 경기 수, 플레이 시간, 최근 전적을 볼 수 있어요. iPhone에서는 경기별 성적도 확인할 수 있어요. 페어링된 Apple Watch에서도 같은 계정의 경기 상태, 오늘 기록, 최근 전적을 볼 수 있어요. 계정 등록과 변경은 iPhone에서 할 수 있어요. 현재 한국 서버 계정을 지원해요.",
+      "analysis": {
+        "app_key": "apple:6838004118",
+        "summary_ko": "이 앱은 등록된 리그 오브 레전드 계정의 실시간 플레이 상태와 전적을 확인할 수 있는 도구입니다. 경기 경과 시간, 오늘 플레이 횟수, 최근 전적 등 상세한 게임 기록을 제공합니다. iPhone과 Apple Watch를 통해 간편하게 자신의 게임 활동을 모니터링할 수 있습니다.",
+        "features_ko": [
+          "등록된 계정의 현재 게임 진행 여부 및 경기 경과 시간을 실시간으로 확인합니다.",
+          "오늘 플레이한 경기 수와 총 플레이 시간을 요약하여 보여줍니다.",
+          "최근 전적 리스트를 제공하여 승패와 성적을 확인할 수 있습니다.",
+          "Apple Watch와 연동하여 손목에서 즉시 경기 상태와 기록을 조회할 수 있습니다."
+        ],
+        "noteworthy_ko": "게임 API를 활용하여 실시간 상태를 추적하고 이를 모바일과 웨어러블 기기에 최적화하여 제공하는 점이 흥미롭습니다. 특히 Apple Watch 연동을 통해 게임을 직접 하지 않는 상황에서도 정보를 빠르게 확인하려는 사용자 니즈를 잘 파악했습니다.",
+        "development_ko": "핵심 기술은 Riot Games API를 활용한 데이터 수집 및 파싱입니다. 실시간 상태 업데이트를 위한 주기적인 API 호출 최적화와 Apple Watch와의 데이터 동기화가 중요합니다. 사용자 계정 관리와 보안을 위한 인증 처리도 필수적입니다.",
+        "idea_ko": "특정 챔피언이나 전적 변화가 있을 때 실시간 푸시 알림을 보내주는 기능을 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "Apple Watch 지원을 통해 게임 외부에서의 접근성을 극대화했습니다.",
+          "복잡한 전적 정보를 요약하여 모바일 환경에서 보기 쉽게 구성했습니다."
+        ],
+        "systems_ko": [
+          "외부 API 연동 및 데이터 파싱",
+          "사용자 계정 관리 및 인증",
+          "데이터 캐싱 및 로컬 저장",
+          "Apple Watch 연동 및 UI",
+          "실시간 알림 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "API 연동 자체는 표준적이나, 실시간 데이터의 정확한 처리와 Apple Watch의 제한적인 UI 환경에서 정보를 효과적으로 보여주는 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "Riot API 연동 및 계정 검색",
+            "최근 전적 조회 기능",
+            "현재 게임 상태 표시"
+          ],
+          "defer": [
+            "Apple Watch 전용 앱",
+            "상세 경기 성적 분석 그래프"
+          ],
+          "risks": [
+            "외부 API 정책 변경 시 서비스 중단 위험",
+            "API 호출 제한(Rate Limit) 관리 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "전적 알림 봇",
+            "concept": "사용자가 설정한 조건(예: 3연패 시, 특정 챔피언 승리 시)에 따라 푸시 알림을 보내주는 기능입니다.",
+            "first_step": "API를 통해 전적 데이터를 주기적으로 체크하는 백그라운드 태스크 구현."
+          },
+          {
+            "title": "챔피언 숙련도 트래커",
+            "concept": "자주 사용하는 챔피언의 승률과 숙련도 변화를 시각화하여 성장 과정을 기록합니다.",
+            "first_step": "챔피언별 전적 데이터를 필터링하여 통계로 변환하는 로직 작성."
+          }
+        ],
+        "recommendation_ko": "외부 API를 활용한 데이터 시각화 앱을 만들고자 하는 개발자에게 추천합니다. 데이터 처리와 모바일 UI 구성 능력을 키우기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 API 사용 권한 획득 과정이나 데이터 보안 처리, 결제 기능 여부가 명시되어 있지 않습니다. 실제 구현 시 Riot Games의 개발자 정책을 반드시 확인해야 합니다.",
+        "name": "롤경보",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EB%A1%A4%EA%B2%BD%EB%B3%B4/id6838004118?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
+    },
+    "apple:611436052": {
+      "app_key": "apple:611436052",
+      "name": "Star Wars™: KOTOR",
+      "developer": "Aspyr Media, Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/star-wars-kotor/id611436052?uo=2",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:54:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "4000 years before the Galactic Empire, you must lead a party of heroes and villains in an epic struggle to save the galaxy. ———————————————————————————— C H O O S E · Y O U R · D E S T I N Y ———————————————————————————— Will you master the powers of the light side of the Force? Or will you fall victim to the temptations of the dark side? Every decision you make will change the future for you and all of your party members. Design your character and play your way. Whether you prefer stealth and hacking mechanics, lightsaber combat, or using Force powers, there’s always more than one way to tackle a situation. —————————————————————— T R A V E L · T H E · G A L A X Y —————————————————————— Your epic journey will take you to iconic locations including: the Jedi Enclave on Dantooine, the Cantina on Tatooine, the Sith Academy on Korriban, the Wookiee home planet of Kashyyyk, and many more diverse planets from the Star Wars canon. —————————— System Requirements —————————— iPhone: iPhone 4S, iPhone 5, iPhone 5S, iPhone 5C, iPhone 6, iPhone 6 Plus, iPhone 6S, iPhone 6S Plus, iPhone SE, iPhone 7, iPhone 7 Plus, iPhone 8, iPhone 8 Plus, iPhone X, iPhone XS, iPhone XR, iPhone XS Max iPad Mini: iPad Mini, iPad Mini (2nd Generation), iPad Mini (3rd Generation), iPad Mini (4th Generation) iPad: iPad 2, iPad (3rd Generation), iPad (4th Generation), iPad Air, iPad Air 2, iPad Pro 9.7\", iPad Pro 10.5\", iPad Pro 11”, iPad Pro 12.9\", iPad (5th Generation) iPad Touch: iPod Touch (5th Generation), iPod Touch (6th Generation) —————————— Supported Gamepads —————————— Gamevice Controller for iPad Mini Horipad: Ultimate Wireless Controller, Wireless iOS Controller Logitech PowerShell Controller + Battery Mad Catz Micro CTRL iOS controller MOGA ACE™ POWER Controller Tt eSPORTS Contour iOS Controller SteelSeries: iOS Controller, Nimbus, Stratus —————————— Supported Languages —————————— Audio: English Text: English, French, German, Spanish, Italian ——————————— Technical Support Notes ——————————— You can contact Aspyr’s Support Team via support.aspyr.com. LucasArts, the LucasArts logo, STAR WARS and related properties are trademarks in the United States and/or in other countries of Lucasfilm Ltd. and/or its affiliates. © 2003-2019 Lucasfilm Entertainment Company Ltd. or Lucasfilm Ltd. All rights reserved. BioWare and the BioWare logo are trademarks or registered trademarks of EA International (Studio and Publishing) Ltd. Aspyr is a registered trademark of Aspyr Media, Inc., and the Aspyr star logo is a trademark of Aspyr Media. Apple, iPad, iPhone, and iPod are trademarks of Apple Inc., registered in the U.S. and other countries. All other trademarks and trade names are the properties of their respective owners.",
+      "analysis": {
+        "app_key": "apple:611436052",
+        "summary_ko": "Star Wars™: KOTOR는 은하계를 구하기 위한 여정을 다루는 서사 중심의 RPG입니다. 플레이어는 자신의 캐릭터를 설계하고 라이트 사이드와 다크 사이드 중 하나를 선택하여 운명을 결정합니다. 다양한 행성을 탐험하며 전투와 해킹 등 여러 방식으로 상황을 해결할 수 있습니다.",
+        "features_ko": [
+          "플레이어의 선택에 따라 스토리와 캐릭터의 운명이 변화합니다.",
+          "라이트 사이드와 다크 사이드 중 하나를 선택하여 포스 능력을 활용합니다.",
+          "광선검 전투, 해킹, 잠입 등 다양한 방식으로 미션을 수행합니다.",
+          "다양한 행성을 방문하며 동료들과 함께 은하계의 위기에 맞섭니다."
+        ],
+        "noteworthy_ko": "플레이어의 선택이 서사에 직접적인 영향을 미치는 분기 구조가 핵심입니다. 1인 개발 시 이러한 방대한 서사와 분기를 관리하는 것은 매우 큰 도전이 될 것으로 추정됩니다.",
+        "development_ko": "방대한 대화 스크립트와 퀘스트 데이터 관리가 핵심 기술입니다. 콘텐츠 제작 부담이 매우 크며, 전투 밸런스와 포스 능력 간의 균형을 맞추는 테스트가 필수적입니다.",
+        "idea_ko": "전체 게임을 복제하는 대신, 특정 행성에서의 짧은 대화와 선택지에 따른 결과 변화만을 다루는 '텍스트 기반 어드벤처'를 만드는 것이 적합합니다.",
+        "highlights_ko": [
+          "플레이어의 도덕적 선택이 반영되는 서사 구조.",
+          "다양한 해결 방식을 지원하는 자유도 높은 게임 플레이."
+        ],
+        "systems_ko": [
+          "대화 및 선택지 관리 시스템",
+          "캐릭터 능력치 및 성장 시스템",
+          "퀘스트 데이터 관리 시스템",
+          "전투 판정 시스템",
+          "인벤토리 및 아이템 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "방대한 세계관, 복잡한 서사 분기, 다양한 게임 메커니즘이 결합되어 있어 1인이 전체를 구현하는 것은 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 대화 시스템",
+            "선택지에 따른 변수 저장 시스템",
+            "간단한 턴제 전투 시스템"
+          ],
+          "defer": [
+            "방대한 오픈 월드 탐험",
+            "복잡한 캐릭터 커스터마이징",
+            "다양한 동료 시스템"
+          ],
+          "risks": [
+            "서사 분기 관리의 복잡성으로 인한 버그 발생",
+            "콘텐츠 제작량 과다로 인한 개발 중단"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우주선 탈출기",
+            "concept": "고장 난 우주선 안에서 제한된 시간 내에 동료들과 협력하여 탈출합니다. 대화 선택지에 따라 동료의 생존 여부가 결정됩니다.",
+            "first_step": "3개의 방과 2명의 동료가 있는 짧은 텍스트 기반 시나리오 구현."
+          },
+          {
+            "title": "포스 훈련소",
+            "concept": "전투보다는 포스를 사용하여 물체를 옮기거나 적을 제압하는 퍼즐 중심의 짧은 게임입니다.",
+            "first_step": "물리 엔진을 활용하여 포스로 물체를 들어 올리는 조작 구현."
+          }
+        ],
+        "recommendation_ko": "서사 중심의 RPG에서 선택지가 어떻게 게임 시스템과 연결되는지 학습하기 좋습니다. 다만, 1인 개발자에게는 규모가 너무 크므로 핵심 메커니즘만 추출하여 시도하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문은 게임의 전반적인 특징만 나열하고 있으며, 구체적인 데이터 구조나 엔진 내부 구현 방식은 알 수 없습니다. 외부 서비스 연동이나 결제 기능은 명시되어 있지 않습니다.",
+        "name": "Star Wars™: KOTOR",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/star-wars-kotor/id611436052?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
+    },
+    "apple:6760438047": {
+      "app_key": "apple:6760438047",
+      "name": "다비치마켓 - 눈이 먼저 찾는 마켓",
+      "developer": "다비치안경체인",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%8B%A4%EB%B9%84%EC%B9%98%EB%A7%88%EC%BC%93-%EB%88%88%EC%9D%B4-%EB%A8%BC%EC%A0%80-%EC%B0%BE%EB%8A%94-%EB%A7%88%EC%BC%93/id6760438047",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:56:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "■ 아이웨어의 모든 것을 한 곳에서 다비치마켓은 안경, 콘택트렌즈, 안경렌즈까지 눈에 필요한 모든 제품을 한 공간에서 만나볼 수 있는 아이웨어 토탈 플랫폼입니다. 원하는 상품을 앱에서 미리 예약하고, 가까운 매장에서 편리하게 구매하세요. ■ 이런 분들께 추천해요 콘택트렌즈를 자주 구매하는 분 매장에서 기다리지 않고 빠르게 수령하고 싶은 분 다양한 브랜드와 제품을 한눈에 비교하고 싶은 분 합리적인 가격과 혜택을 놓치고 싶지 않은 분 ■ 주요 기능 1. 간편한 상품 예약 원하는 콘택트렌즈, 안경테, 렌즈를 앱에서 선택하고 방문 날짜를 지정해 미리 예약하세요. 2. 전국 어디서나 다비치 매장 전국 300개 이상의 매장에서 예약 상품을 바로 수령할 수 있습니다. 3. 다양한 브랜드를 한 곳에 안경테, 콘택트렌즈, 안경렌즈의 다양한 브랜드를 한 곳에서 비교하고 선택할 수 있습니다. 4. APP 전용 혜택 앱 설치 고객을 위한 전용 쿠폰과 다양한 프로모션 제공합니다. 5. 시력 정보 & 구매 이력 한 번에 관리 내 시력 검사 정보와 오프라인 구매 내역까지 앱에서 한 번에 확인하고 관리하세요. 지금 바로 다비치마켓을 설치하고 아이웨어 쇼핑을 더 쉽고 편리하게 시작해보세요.",
+      "analysis": {
+        "app_key": "apple:6760438047",
+        "summary_ko": "다비치마켓은 안경, 콘택트렌즈 등 아이웨어 제품을 예약하고 매장에서 수령할 수 있는 토탈 플랫폼입니다. 앱을 통해 다양한 브랜드의 제품을 비교하고, 자신의 시력 정보와 구매 이력을 관리할 수 있습니다. 앱 전용 혜택을 통해 합리적인 쇼핑 경험을 제공합니다.",
+        "features_ko": [
+          "앱에서 원하는 아이웨어 상품을 선택하고 방문 날짜를 지정하여 예약할 수 있습니다.",
+          "전국 300개 이상의 매장 중 원하는 곳을 선택하여 상품을 수령할 수 있습니다.",
+          "다양한 브랜드의 안경테, 콘택트렌즈, 안경렌즈를 한눈에 비교할 수 있습니다.",
+          "앱 설치 고객을 위한 전용 쿠폰 및 프로모션을 제공합니다.",
+          "시력 검사 정보와 오프라인 구매 이력을 앱에서 통합 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "온라인 예약과 오프라인 수령을 연결하는 O2O(Online to Offline) 서비스의 전형적인 모델입니다. 매장 재고 관리 시스템과 앱의 실시간 연동이 개발의 핵심입니다.",
+        "development_ko": "매장 재고 데이터베이스와 앱의 실시간 동기화가 가장 중요한 기술적 과제입니다. 사용자 시력 정보와 같은 민감한 개인정보를 다루므로 보안 설계가 필수적입니다. 테스트 시에는 예약 프로세스의 오류 방지와 매장별 재고 상태의 정확성을 검증해야 합니다.",
+        "idea_ko": "사용자의 얼굴형을 분석하여 어울리는 안경테를 추천해주는 AR 가상 피팅 기능을 추가하면 사용자 경험을 크게 개선할 수 있습니다.",
+        "highlights_ko": [
+          "온라인 예약 및 오프라인 매장 수령 시스템.",
+          "시력 정보 및 구매 이력의 통합 관리."
+        ],
+        "systems_ko": [
+          "매장 재고 및 예약 관리 데이터베이스",
+          "사용자 인증 및 개인정보 관리 시스템",
+          "상품 검색 및 필터링 시스템",
+          "쿠폰 및 프로모션 관리 시스템",
+          "매장 위치 기반 검색 및 지도 연동"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "전국 단위의 매장 재고 연동 시스템 구축과 개인정보 보호를 위한 보안 인프라가 필요하며, 이는 개인 개발자가 단독으로 구현하기에 매우 복잡한 규모입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "상품 목록 및 상세 페이지",
+            "매장 선택 및 예약 기능",
+            "사용자 구매 이력 조회"
+          ],
+          "defer": [
+            "AR 가상 피팅",
+            "실시간 재고 연동",
+            "복잡한 쿠폰 프로모션 엔진"
+          ],
+          "risks": [
+            "재고 데이터 불일치",
+            "개인정보 유출 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "AR 안경 피팅",
+            "concept": "카메라를 통해 사용자의 얼굴에 안경을 가상으로 씌워보는 기능입니다. 구매 전 어울리는 스타일을 미리 확인할 수 있습니다.",
+            "first_step": "얼굴 인식 라이브러리를 사용하여 안경 이미지를 얼굴 위치에 띄우는 테스트를 진행합니다."
+          },
+          {
+            "title": "시력 변화 알림",
+            "concept": "이전 시력 검사 기록을 바탕으로 정기적인 검안 시기를 알려주는 서비스입니다.",
+            "first_step": "사용자의 마지막 검안 날짜를 저장하고 일정 기간 후 알림을 보내는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "O2O 서비스의 비즈니스 로직과 데이터베이스 설계 방식을 배우기에 좋습니다. 다만, 실제 서비스 운영을 위해서는 강력한 보안과 안정적인 서버 인프라가 필수적입니다.",
+        "source_limitations_ko": "매장 재고 연동 방식, 결제 시스템의 상세 구조, 개인정보 보호를 위한 구체적인 보안 기술은 소개문에서 확인할 수 없습니다.",
+        "name": "다비치마켓 - 눈이 먼저 찾는 마켓",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EB%8B%A4%EB%B9%84%EC%B9%98%EB%A7%88%EC%BC%93-%EB%88%88%EC%9D%B4-%EB%A8%BC%EC%A0%80-%EC%B0%BE%EB%8A%94-%EB%A7%88%EC%BC%93/id6760438047",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 47,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
+    },
+    "google:nook.readpdf.com": {
+      "app_key": "google:nook.readpdf.com",
+      "name": "PDF Nook – Read PDF",
+      "developer": "WISe",
+      "source": "google",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=nook.readpdf.com&hl=ja&gl=JP",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:56:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "PDF Nook – シンプルなモバイルPDFリーダー PDF Nookは、スマートフォンで文書を読んだり管理したりするためのシンプルなアプリです。PDF、DOC、PPT、XLSなどの一般的なファイル形式に対応しているため、複数のアプリを使い分ける必要はありません。 できること - 追加のソフトを使わず、さまざまな文書形式を管理 - 長いファイルもスムーズにスクロールやページ送り - アプリ内でファイルの共有、削除、整理が可能 - 余計な機能を省いたわかりやすい画面 - 端末に保存したファイルをオフラインで閲覧 権限について PDF Nook内で文書を共有、削除、移動できるよう、ファイルへのアクセスを求めます。この権限は、それ以外の目的には使用しません。 手軽に使える文書リーダーをお探しなら、PDF Nookをダウンロードしてお試しください。",
+      "analysis": {
+        "app_key": "google:nook.readpdf.com",
+        "summary_ko": "PDF Nook은 스마트폰에서 다양한 문서 파일을 읽고 관리할 수 있는 모바일 문서 리더 앱입니다. PDF, DOC, PPT, XLS 등 여러 파일 형식을 지원하여 문서 관리의 효율성을 높입니다. 오프라인 환경에서도 저장된 파일을 열람할 수 있는 단순하고 직관적인 사용자 경험을 제공합니다.",
+        "features_ko": [
+          "PDF, DOC, PPT, XLS 등 다양한 문서 형식을 하나의 앱에서 통합 관리합니다.",
+          "긴 문서도 끊김 없이 읽을 수 있도록 부드러운 스크롤 및 페이지 넘김 기능을 제공합니다.",
+          "앱 내에서 파일을 직접 공유하거나 삭제 및 정리하는 파일 관리 기능을 지원합니다.",
+          "불필요한 요소를 배제한 단순한 인터페이스로 문서 열람에 집중할 수 있습니다.",
+          "기기에 저장된 파일을 오프라인 상태에서도 자유롭게 열람할 수 있습니다."
+        ],
+        "noteworthy_ko": "범용적인 문서 뷰어로서의 핵심 기능에 집중하여 사용자 편의성을 극대화한 점이 돋보입니다. 복잡한 편집 기능 대신 읽기와 관리라는 본질적인 기능에 충실한 설계가 인상적입니다.",
+        "development_ko": "핵심 기술은 다양한 파일 포맷을 렌더링하는 라이브러리 활용과 파일 시스템 접근 권한 관리입니다. 콘텐츠 제작 부담은 낮으나, 다양한 기기에서의 문서 레이아웃 호환성 테스트가 중요합니다. 성능 최적화를 위해 대용량 파일 로딩 시 메모리 관리 전략이 필요합니다.",
+        "idea_ko": "문서 읽기 경험에 주석 달기나 하이라이트 기능을 추가하여 학습용 문서 관리 도구로 발전시키는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "다양한 파일 형식을 지원하여 여러 앱을 설치할 필요가 없는 통합 환경을 제공합니다.",
+          "오프라인 열람 기능을 통해 네트워크 제약 없이 언제 어디서나 문서를 확인할 수 있습니다."
+        ],
+        "systems_ko": [
+          "파일 시스템 접근 및 관리 시스템",
+          "문서 렌더링 엔진",
+          "사용자 인터페이스(UI) 레이아웃",
+          "파일 공유 및 데이터 전송 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "파일 뷰어 자체는 오픈소스 라이브러리를 활용하면 구현이 가능하지만, 다양한 포맷의 레이아웃을 깨짐 없이 렌더링하고 대용량 파일을 효율적으로 처리하는 것은 기술적 난도가 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파일 탐색기 연동",
+            "PDF 렌더링 뷰어",
+            "파일 삭제 및 이름 변경"
+          ],
+          "defer": [
+            "클라우드 스토리지 연동",
+            "문서 편집 및 주석 기능"
+          ],
+          "risks": [
+            "특정 파일 포맷의 렌더링 오류",
+            "OS별 파일 접근 권한 정책 변화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "문서 요약 및 키워드 추출기",
+            "concept": "읽고 있는 문서에서 핵심 키워드를 자동으로 추출하여 별도의 메모장으로 저장해주는 기능입니다. 학습이나 업무 효율을 높이는 데 도움을 줍니다.",
+            "first_step": "PDF 텍스트를 추출하여 특정 단어의 빈도수를 계산하는 간단한 스크립트를 작성합니다."
+          },
+          {
+            "title": "문서 읽기 타이머 및 통계",
+            "concept": "사용자가 문서를 읽은 시간을 기록하고, 하루 동안 얼마나 많은 문서를 읽었는지 시각화해주는 통계 기능입니다. 독서 습관 형성을 유도합니다.",
+            "first_step": "앱 실행 시간과 파일 열람 시간을 측정하여 로컬 데이터베이스에 저장하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "파일 시스템 접근과 데이터 렌더링의 기초를 다지기에 좋은 프로젝트입니다. 다만, 문서 뷰어 시장은 경쟁이 치열하므로 특정 타겟(예: 학생, 연구원)을 위한 부가 기능을 결합하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 특정 파일 포맷의 렌더링 엔진 정보, 클라우드 연동 여부, 보안 관련 암호화 기능 유무에 대한 정보가 없습니다.",
+        "name": "PDF Nook – Read PDF",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=nook.readpdf.com&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 73,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
     }
   }
 }

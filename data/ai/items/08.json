@@ -18871,6 +18871,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-10"
+    },
+    "itch:abc2f746d74a29a6dcc7": {
+      "app_key": "itch:abc2f746d74a29a6dcc7",
+      "name": "Hex Flow [Free] [Puzzle] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://momblurr.itch.io/hex-flow",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:51:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "2048 but uses Hexagon shapes instead of square",
+      "analysis": {
+        "app_key": "itch:abc2f746d74a29a6dcc7",
+        "summary_ko": "기존 2048 퍼즐 게임의 규칙을 육각형 그리드 환경으로 옮긴 변형 퍼즐 게임입니다. 사각형 대신 육각형 타일을 사용하여 기존과는 다른 공간적 사고를 요구합니다.",
+        "features_ko": [
+          "육각형 모양의 그리드에서 타일을 이동시킵니다.",
+          "같은 숫자의 타일을 합쳐 더 큰 숫자를 만듭니다.",
+          "2048 게임의 기본 규칙을 육각형 구조에 맞게 적용했습니다."
+        ],
+        "noteworthy_ko": "기존 2048의 사각형 그리드와 달리 육각형은 인접한 타일의 방향이 6개로 늘어납니다. 이는 이동 경로와 합치기 전략에 큰 변화를 주어 퍼즐의 난이도와 재미를 높입니다.",
+        "development_ko": "육각형 그리드 좌표계(큐브 좌표 등)를 구현하는 것이 핵심입니다. 타일 이동 및 병합 로직을 육각형 구조에 맞게 설계해야 하며, UI 배치가 사각형보다 복잡할 수 있습니다.",
+        "idea_ko": "육각형 그리드의 특성을 살려 타일이 회전하거나, 특정 방향으로만 이동 가능한 특수 타일을 추가하여 퍼즐의 깊이를 더하는 것이 좋습니다.",
+        "highlights_ko": [
+          "기존 2048의 익숙한 규칙을 육각형이라는 새로운 기하학적 구조로 재해석했습니다.",
+          "6방향 이동을 통해 기존보다 복잡한 전략적 선택이 가능합니다."
+        ],
+        "systems_ko": [
+          "육각형 그리드 좌표 시스템",
+          "타일 이동 및 병합 로직",
+          "게임 상태 관리(Undo/Restart)",
+          "UI 및 점수 계산 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "기존 2048의 로직을 기반으로 하므로 구현 난이도가 낮습니다. 육각형 좌표 계산만 정확히 처리하면 핵심 기능 구현은 매우 빠릅니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "육각형 그리드 생성",
+            "타일 생성 및 이동 로직",
+            "숫자 병합 알고리즘"
+          ],
+          "defer": [
+            "화려한 애니메이션 효과",
+            "다양한 테마 및 스킨",
+            "글로벌 리더보드"
+          ],
+          "risks": [
+            "육각형 좌표계 구현 오류",
+            "사용자 경험(UX)의 직관성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "헥사 컬러 매치",
+            "concept": "숫자 대신 색상을 합쳐 특정 색을 만드는 퍼즐입니다. 육각형의 인접한 색상들을 조합하여 목표 색상을 완성합니다.",
+            "first_step": "육각형 그리드에 색상 타일 배치 및 병합 로직 구현."
+          },
+          {
+            "title": "헥사 타일 디펜스",
+            "concept": "타일을 합쳐 숫자를 키우는 대신, 타일이 방어 타워 역할을 하여 몰려오는 적을 막는 퍼즐 디펜스 게임입니다.",
+            "first_step": "타일 병합 시 타워 레벨업 로직 구현."
+          }
+        ],
+        "recommendation_ko": "그리드 기반 퍼즐 게임의 로직을 익히고, 좌표계 변환을 연습하기에 매우 좋은 프로젝트입니다. 단순하지만 중독성 있는 게임을 만들고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "육각형 그리드에서의 구체적인 이동 규칙(슬라이드 방식인지, 개별 이동인지)과 게임 종료 조건 등에 대한 상세 정보가 부족합니다.",
+        "name": "Hex Flow [Free] [Puzzle] [Windows]",
+        "source": "itch",
+        "detail_url": "https://momblurr.itch.io/hex-flow",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 275,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 35,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
+    },
+    "apple:6744257048": {
+      "app_key": "apple:6744257048",
+      "name": "Tesla Robotaxi",
+      "developer": "Tesla, Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-11T16:51:54+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Our Robotaxi vehicle lineup now includes Cybercab, our first purpose-built autonomous vehicle. Designed for safety, accessibility and comfort, Cybercab is bringing autonomy to everyone and every ride. Schedule your next ride today to experience the future of autonomy for yourself—only available in the Robotaxi app. Robotaxi combines our automated driving technology and vehicle hardware to create a safe and convenient driverless experience. Getting Started To get started, download the Robotaxi app and use your Tesla Account credentials to sign in. If you do not yet have a Tesla Account, you'll need to create a Tesla Account before you can sign into the Robotaxi app. Before Your Ride Ensure you are within the service area shown in the Robotaxi app and enter your destination. When confirming your ride, enter the number of riders joining you on your trip to ensure you are assigned the right vehicle. The app then shows the estimated ride fare and the estimated arrival time for your vehicle at your pickup location. Our Robotaxi fleet now includes both Model Y and Cybercab vehicles. Once your Robotaxi vehicle has arrived, confirm the license plate number with the one provided in the Robotaxi app. After confirming your vehicle, open the door, fasten your seatbelt and tap 'Start Ride' in the Robotaxi app or on the vehicle's touchscreen to begin your trip. During Your Ride Customize your ride by selecting your climate settings, seat positioning, music preferences and more. Critical ride information will be available on the Robotaxi app and the vehicle's touchscreen, including monitoring your ride progress, changing your drop off location, and requesting support. You can always request the ride to pull over or stop, if needed. After Your Ride Once you arrive at your destination, gather your belongings, exit your vehicle, close all the doors, and provide feedback on your experience in the Robotaxi app. Service Areas Download the Robotaxi app to see a map of where service is available based on your location. Don't see your location? Sign up at www.tesla.com/updates to be notified when the Robotaxi service is available in your area. Pricing We charge an affordable rate plus applicable taxes and fees for each ride within the available service area. Pricing is subject to change. Accessibility We are building an autonomous future that is accessible to all people. Our Robotaxi vehicles are designed to support various accessibility needs including space for service animals, screen reader capability and room to store some wheelchairs and other assistive devices. The Robotaxi app is currently available in over 25 languages, with more being added. In addition, your settings and preferences can be controlled entirely through the Robotaxi app and many vehicle controls can be controlled using voice commands, such as changing the cabin temperature or changing your destination. Cybercab features a 21\" touchscreen, plenty of leg room and additional trunk space to store foldable wheelchairs and other assistive devices, braille on the door handles and Pull Over button plus easy entry and exit with expansive butterfly doors. The seat height matches that of most wheelchairs and the bench-style seats make it easy to slide in and out. While we do not offer wheelchair accessible vehicles (WAVs) at this time, riders needing a WAV will be referred to local third-party WAV providers in our app. Our team is constantly working with accessibility organizations and individuals who provide instrumental feedback in improving our products and service.",
+      "analysis": {
+        "app_key": "apple:6744257048",
+        "summary_ko": "Tesla Robotaxi는 자율주행 차량인 Cybercab을 호출하고 이용할 수 있는 전용 앱입니다. 사용자는 목적지를 설정하고 차량을 호출하여 탑승하며, 앱을 통해 차량 제어와 탑승 정보를 관리합니다. 접근성을 고려하여 다양한 편의 기능을 제공하며, 탑승 후 피드백을 남길 수 있습니다.",
+        "features_ko": [
+          "자율주행 차량인 Cybercab 및 Model Y를 호출할 수 있습니다.",
+          "목적지 설정 및 예상 요금과 도착 시간을 확인할 수 있습니다.",
+          "앱을 통해 차량의 온도, 음악 등 탑승 환경을 제어합니다.",
+          "탑승 중 진행 상황을 모니터링하고 하차 위치를 변경할 수 있습니다.",
+          "휠체어 사용자 등 다양한 접근성 요구를 지원하는 기능을 포함합니다."
+        ],
+        "noteworthy_ko": "자율주행 차량과 사용자 앱을 연결하는 서비스 플랫폼으로서의 구조가 흥미롭습니다. 차량 하드웨어와 앱 간의 실시간 통신 및 제어 인터페이스가 핵심입니다.",
+        "development_ko": "실시간 위치 추적 및 차량 호출 시스템 구현이 핵심입니다. 차량 제어 API와의 안정적인 연동과 접근성 가이드라인 준수가 필수적입니다. 보안 및 개인정보 보호를 위한 강력한 인증 시스템 구축이 제작 부담의 큰 부분을 차지합니다.",
+        "idea_ko": "사용자의 탑승 패턴을 분석하여 자주 가는 목적지를 자동으로 추천하거나, 탑승 중인 차량의 상태를 실시간으로 공유하는 기능이 적합합니다.",
+        "highlights_ko": [
+          "자율주행 차량 호출부터 탑승 환경 제어까지 통합된 경험을 제공합니다.",
+          "다양한 접근성 기능을 고려하여 포용적인 서비스 설계를 지향합니다."
+        ],
+        "systems_ko": [
+          "차량 호출 및 매칭 시스템",
+          "실시간 위치 추적 및 경로 관리",
+          "차량 원격 제어 인터페이스",
+          "사용자 인증 및 결제 관리",
+          "접근성 지원 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "판단 어려움",
+          "reason": "이 앱은 실제 자율주행 차량 인프라와 연동되어야 하므로, 1인 개발자가 복제하는 것은 불가능합니다. 서비스 구조를 이해하는 것 이상의 구현은 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 로그인",
+            "목적지 설정",
+            "차량 호출 요청"
+          ],
+          "defer": [
+            "실시간 차량 제어",
+            "접근성 지원 기능",
+            "복잡한 결제 시스템"
+          ],
+          "risks": [
+            "실제 차량 인프라 부재로 인한 기능 구현 불가",
+            "보안 및 안전 관련 법적 규제 대응"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "차량 공유 커뮤니티",
+            "concept": "개인 차량을 공유하는 플랫폼을 가정하여, 차량 상태를 공유하고 예약하는 시스템을 구축합니다. 차량의 위치와 상태를 실시간으로 확인합니다.",
+            "first_step": "차량 위치를 지도에 표시하고 예약 상태를 관리하는 간단한 앱 구현."
+          },
+          {
+            "title": "탑승 환경 개인화",
+            "concept": "사용자가 탑승할 때마다 선호하는 온도와 음악을 자동으로 설정하는 프로필 관리 시스템입니다. 여러 사용자의 설정을 저장하고 관리합니다.",
+            "first_step": "사용자 프로필 설정과 환경 데이터 저장 로직 구현."
+          }
+        ],
+        "recommendation_ko": "대규모 서비스의 아키텍처와 사용자 경험 설계를 공부하기에 좋습니다. 실제 구현보다는 서비스 기획과 시스템 구조 설계 관점에서 분석하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 언급된 '자율주행 기술'은 Tesla의 독자적인 기술이며, 앱 내에서 어떻게 구현되는지 상세 정보는 없습니다. 결제 및 보안 시스템의 구체적인 구현 방식은 알 수 없습니다.",
+        "name": "Tesla Robotaxi",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/tesla-robotaxi/id6744257048",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-11"
     }
   }
 }
