@@ -34058,6 +34058,178 @@
         ],
         "serviceTier": "standard"
       }
+    },
+    "google:com.kiwigames.packthemess.find.sort": {
+      "app_key": "google:com.kiwigames.packthemess.find.sort",
+      "name": "Pack the Mess - すっきりお片づけパズル",
+      "developer": "LifeSim",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.kiwigames.packthemess.find.sort&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.kiwigames.packthemess.find.sort",
+        "product_kind": "game",
+        "original_experience_ko": "원본 게임은 흩어진 일상 용품들을 찾아 올바른 상자에 탭으로 정리하는 힐링 퍼즐 게임으로, 지저분한 방을 깨끗하게 정돈하는 과정에서 오는 시각적 쾌감과 심리적 안정감이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에 따르면 거실, 주방, 차고 등 다양한 방을 배경으로 2,000개 이상의 아이템을 라벨에 맞춰 수납하는 방식과 단계별 난이도 상승 구조를 지닙니다.",
+          "2,000개에 달하는 아이템의 구체적인 데이터 관리 구조나 수익화(광고/IAP) 구현 방식은 스토어 설명만으로는 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "일상 속 정리 정돈이라는 친숙하고 대중적인 소재와 따뜻한 힐링 감성의 일러스트 스타일",
+          "정리 전후의 명확한 시각적 대비(비포-애프터)를 통해 즉각적인 성취감을 주는 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "공간의 정석: 테트리스 룸 메이커",
+            "core_idea_ko": "단순히 탭으로 집어넣는 방식을 넘어, 제한된 크기의 상자나 가방 안에 다양한 모양의 물건을 회전시키고 맞물려 채워 넣는 공간 최적화 퍼즐 게임.",
+            "what_to_keep_ko": "다양한 일상 용품을 수납한다는 컨셉과 방을 깨끗하게 정리하며 얻는 시각적 힐링 감성을 그대로 계승합니다.",
+            "what_to_change_ko": "단순 탭 매칭 규칙에서 벗어나 드래그 앤 드롭 및 회전을 통한 공간 패킹(테트리스형) 퍼즐 규칙으로 실질적으로 개선합니다.",
+            "mobile_use_or_play_ko": "화면 하단에 흩어진 짐을 터치하여 드래그하고, 회전 버튼을 이용해 여행 가방의 빈틈없이 맞추어 100% 채우면 클리어되는 흐름입니다.",
+            "key_features_ko": [
+              "2D 격자 기반의 오브젝트 패킹 및 회전 판정 알고리즘",
+              "가방과 수납장 형태에 따른 맞춤형 공간 레벨 디자인",
+              "정리 완료 시 가구가 배치되는 방 인테리어 연출"
+            ],
+            "solo_mvp_and_effort_ko": "기본 격자 패킹 판정 로직과 30여 종의 아이템, 20개의 스테이지로 구성된 미니멀 MVP를 구축하며, 리소스 제작보다 판정 로직 안정화에 집중합니다.",
+            "strengths_limits_ko": "퍼즐의 깊이와 몰입도가 크게 높아지지만, 난이도가 지나치면 원작의 '가볍고 편안한 힐링' 성격이 약해질 수 있는 단점이 있습니다."
+          },
+          {
+            "title_ko": "빛의 속도 이사 센터",
+            "core_idea_ko": "힐링을 탈피하여, 쉴 새 없이 밀려오는 이삿짐을 제한 시간 내에 올바른 상자로 신속하게 분류해 배달하는 아케이드형 물류 퍼즐 게임.",
+            "what_to_keep_ko": "물건을 종류별로 올바른 상자에 분류한다는 핵심 액션과 다채로운 사물 리소스 아이디어를 유지합니다.",
+            "what_to_change_ko": "여유로운 템포의 퍼즐에서 타임어택, 콤보, 빠른 스와이프 조작을 결합한 긴장감 넘치는 아케이드 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "컨베이어 벨트나 화면 위에서 떨어지는 물건을 빠르게 스와이프하여 하단의 알맞은 박스로 분류하고 콤보 점수를 쌓아 스테이지를 클리어하는 흐름입니다.",
+            "key_features_ko": [
+              "고속 스와이프 및 플릭 제스처 입력 처리 시스템",
+              "연속 분류 성공 시 발동하는 콤보 및 피버 타임",
+              "일일 도전 과제 및 스코어 경쟁 리더보드"
+            ],
+            "solo_mvp_and_effort_ko": "단일 화면의 물리/충돌 또는 영역 판정 루프와 점수 체계를 중심으로 빠르게 구현할 수 있어 개발 부담이 비교적 낮습니다.",
+            "strengths_limits_ko": "짧은 시간 동안 강한 몰입감을 주지만, 원작이 주는 느긋하고 편안한 감성과는 거리가 멀어져 타깃 유저층이 달라집니다."
+          },
+          {
+            "title_ko": "나의 작은 수납 일기",
+            "core_idea_ko": "방을 정리해 얻는 보상으로 가구를 사고 인테리어를 완성하는 룸 데코레이션 요소가 결합된 수집형 시뮬레이션 퍼즐 게임.",
+            "what_to_keep_ko": "방을 깨끗하게 만드는 과정에서 오는 시각적 쾌감과 아기자기한 아이템 수집의 재미를 계승합니다.",
+            "what_to_change_ko": "단발성 스테이지 클리어 구조에서 벗어나, 정리 활동과 방 꾸미기/꾸민 방 공개라는 장기적인 메타 게임 루프를 결합합니다.",
+            "mobile_use_or_play_ko": "더럽혀진 방의 물건을 탭으로 정리해 재화를 얻고, 이를 이용해 벽지와 가구를 교체하며 나만의 아늑한 방을 완성하는 흐름입니다.",
+            "key_features_ko": [
+              "정리 미니게임과 연동되는 방 가구 배치 및 커스텀 에디터",
+              "수집한 물건들을 모아두는 실내 도감 시스템",
+              "주기적인 방문자 이벤트 및 소소한 스토리 진행"
+            ],
+            "solo_mvp_and_effort_ko": "기본 정리 스테이지와 타일 기반 가구 배치 UI를 구현하며, UI 및 리소스 제작량이 많아 1인 개발 시 스프라이트 관리가 핵심입니다.",
+            "strengths_limits_ko": "장기적인 체류와 몰입을 유도하기 좋으나, 메인 퍼즐과 인테리어 루프 사이의 밸런스 조정이 까다롭습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 공간 최적화 퍼즐로 깊이 있는 조작 재미를 제공하고, 두 번째 아이디어는 아케이드 속도감으로 순발력을 자극하며, 세 번째 아이디어는 인테리어와 수집을 통해 장기적 체류를 유도합니다. 첫 번째는 두뇌 몰입, 두 번째는 긴장감, 세 번째는 성취감에 초점을 맞춥니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "공간 최적화형 퍼즐은 원작의 '정리 정돈'이라는 핵심 소재를 가장 자연스럽게 발전시키면서도, 단순 탭 방식에서 탈피해 드래그와 회전이라는 퍼즐적 깊이를 더해 모바일 환경에서의 플레이 가치를 확실하게 높일 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "격자 기반 패킹 퍼즐에서 난이도가 너무 급격히 높아지지 않도록 초반 스테이지의 가이드를 어떻게 구성할 것인가?",
+          "다양한 형태의 아이템과 회전 판정 로직을 1인 개발자가 효율적으로 다룰 수 있는 데이터 관리 구조는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-12T17:25:31+09:00",
+      "brief_quota_day": "2026-12-12",
+      "brief_usage": {
+        "promptTokenCount": 1565,
+        "candidatesTokenCount": 1857,
+        "totalTokenCount": 6096,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1565
+          }
+        ],
+        "thoughtsTokenCount": 2674,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.kiwigames.packthemess.find.sort",
+        "product_kind": "game",
+        "selected_concept_title_ko": "공간의 정석: 테트리스 룸 메이커",
+        "project_goal_and_audience_ko": "일상 속 정리 정돈을 테마로 한 힐링 감성에 2D 그리드 패킹(테트리스형) 퍼즐 규칙을 결합하여, 공간 최적화의 쾌감과 몰입도 높은 퍼즐 재미를 동시에 추구하는 캐주얼 게이머와 퍼즐 애호가를 위한 모바일 게임입니다.",
+        "source_relation_and_difference_ko": "원작의 따뜻한 일러스트 스타일과 방을 정리한다는 핵심 테마 및 힐링 감성은 그대로 계승하면서, 단순한 탭 매칭 방식에서 벗어나 드래그 앤 드롭과 회전을 통한 공간 최적화 퍼즐 규칙을 도입하여 게임의 전략성과 조작의 재미를 실질적으로 개선했습니다.",
+        "core_user_experience_ko": "사용자는 화면 하단 대기소에 흩어진 다양한 모양의 일상 용품들을 터치하여 드래그하고, 회전 버튼을 통해 각도를 조절하여 제한된 크기의 가방이나 상자 그리드 안에 빈틈없이 맞물려 채워 넣습니다. 모든 아이템이 유효하게 배치되면 상자가 닫히며 방이 깨끗하게 정돈되는 시각적·청각적 피드백과 함께 성취감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "2D 그리드 기반 오브젝트 패킹 및 회전 판정 시스템",
+            "user_action_and_behavior_ko": "사용자가 아이템을 드래그해 상자에 놓거나 회전시킬 때, 그리드 좌표와 겹침 여부를 실시간 판정하여 배치 가능 여부를 초록색과 빨간색 등의 색상 피드백으로 즉시 제공합니다.",
+            "practical_implementation_ko": "2D 배열 또는 비트마스크 그리드 구조를 활용하여 아이템 형태와 회전 상태를 정의하고, 충돌 검사 알고리즘을 구현하여 1인 개발 환경에서 가볍고 안정적으로 작동하도록 합니다."
+          },
+          {
+            "feature_ko": "수납 공간 형태별 맞춤형 스테이지 레벨 디자인",
+            "user_action_and_behavior_ko": "직사각형 가방뿐만 아니라 L자형, 분할형 등 다양한 형태의 수납 공간에 맞춰 물건을 배치해야 하는 다채로운 도전 과제를 경험합니다.",
+            "practical_implementation_ko": "JSON 파일로 스테이지별 그리드 크기, 제약 조건, 등장 아이템 리스트를 정의하고 파싱하여 동적으로 레벨을 생성합니다."
+          },
+          {
+            "feature_ko": "방 인테리어 완성 및 비포-애프터 연출",
+            "user_action_and_behavior_ko": "스테이지 클리어 시 흩어진 방이 깨끗하게 정돈된 인테리어 일러스트로 전환되며 시각적인 힐링과 성취감을 극대화합니다.",
+            "practical_implementation_ko": "스프라이트 교체 및 페이드 인/아웃 트랜지션을 적용하여 가볍고 매끄러운 연출을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스테이지 셀렉트 화면",
+            "contents_and_actions_ko": "챕터 및 방(거실, 주방 등) 형태로 구성된 레벨 맵. 스테이지별 클리어 별점을 확인하고 터치 시 해당 스테이지로 진입합니다."
+          },
+          {
+            "screen_ko": "인게임 퍼즐 플레이 화면",
+            "contents_and_actions_ko": "상단 수납 공간(그리드), 하단 아이템 대기소, 회전 버튼 및 리셋 버튼 배치. 아이템 드래그 앤 드롭 조작을 수행합니다."
+          },
+          {
+            "screen_ko": "스테이지 클리어 및 결과 화면",
+            "contents_and_actions_ko": "정리 완료 팝업과 함께 방이 깨끗해진 모습 표시, 다음 스테이지로 이동 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진의 2D 유니티 UI 시스템과 드래그 이벤트 인터페이스를 활용합니다. 2D 그리드 좌표 계산과 터치 인터랙션 처리가 직관적이고 모바일 최적화가 용이하기 때문입니다. 대안으로는 가벼운 웹 기반 HTML5 게임 프레임워크(Phaser.js)를 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "스테이지 데이터: stage_id, grid_width, grid_height, allowed_items 정보를 담은 JSON 파일로 관리하며 앱 로컬 에셋에 포함합니다.",
+          "플레이어 진행 상태: 클리어한 스테이지 번호, 별점, 획득 재화를 SharedPreferences 또는 LocalStorage에 JSON 형태로 로컬 저장합니다.",
+          "아이템 리소스 데이터: item_id, sprite_path, grid_shape(2D 매트릭스) 정보를 정의하여 런타임에 동적으로 로드합니다."
+        ],
+        "mvp_scope_ko": "2D 그리드 패킹 충돌 판정 코어 로직, 30종의 기본 아이템, 20개의 단계별 스테이지, 기본 드래그 및 회전 조작, 클리어 연출로 구성된 미니멀 MVP를 구축합니다. 사운드 이펙트나 복잡한 상점 시스템은 제외하여 1인 개발의 실현 가능성을 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 그리드 패킹 코어 로직 구현",
+            "deliverable_and_check_ko": "2D 배열 기반의 아이템 배치, 회전, 충돌 판정 알고리즘 작성. 유닛 테스트를 통해 겹침 판정이 정확히 작동하는지 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 인게임 UI 및 드래그 인터랙션 구축",
+            "deliverable_and_check_ko": "터치 드래그 앤 드롭, 회전 버튼 연동, 그리드 스냅 기능을 결합한 플레이 프로토타입 제작 후 수동 테스트를 진행합니다."
+          },
+          {
+            "stage_ko": "3단계: 스테이지 데이터 파싱 및 레벨 적용",
+            "deliverable_and_check_ko": "JSON 기반 스테이지 로더 구현 및 20개 스테이지 데이터 적용, 클리어 조건 판정 검증을 수행합니다."
+          }
+        ],
+        "possible_extensions_ko": "핵심 경험이 안정화된 이후 일일 도전 퍼즐 모드, 가구를 직접 커스텀하는 방 꾸미기 요소, 희귀 아이템 수집 도감 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 작은 아이템을 정밀하게 조작할 때의 터치 오작동 가능성 (확인 방법: 실제 모바일 기기 테스트를 통한 터치 영역 패딩 조정).",
+          "퍼즐 난이도가 지나치게 높아질 경우 원작의 힐링 감성이 훼손될 위험 (확인 방법: CBT 플레이어 피드백 수집 및 힌트 시스템 도입 검토)."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 아이디어 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-12T17:25:58+09:00",
+      "plan_quota_day": "2026-12-12",
+      "plan_usage": {
+        "promptTokenCount": 2192,
+        "candidatesTokenCount": 1567,
+        "totalTokenCount": 8771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2192
+          }
+        ],
+        "thoughtsTokenCount": 5012,
+        "serviceTier": "standard"
+      }
     }
   }
 }

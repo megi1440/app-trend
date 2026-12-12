@@ -17724,6 +17724,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-11"
+    },
+    "apple:6812126412": {
+      "app_key": "apple:6812126412",
+      "name": "superbot.gg",
+      "developer": "EZO Labs Inc.",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/jp/app/superbot-gg/id6812126412?uo=2",
+      "data_date": "2026-12-12",
+      "analysed_at": "2026-12-12T16:54:13+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Superbot is your own AI agent: with the Superbot desktop app on your computer, anything you can do there, it can do, fast, and it runs your recurring tasks on a schedule across all your devices. Try it in your browser, no account: superbot.gg/chat Ask it to turn your receipts into an expense sheet, sort your downloads folder every Friday, track flight prices, or watch a page and tell you what changes. Ask once and it sets the job up as an automation that runs on a schedule without you. It works across all your devices: run your computer from your phone and pick up the same chats on desktop, phone and the web. Use it for business admin, personal admin and the busywork of your job. It asks before it uses your computer. On your phone - Automations and recurring tasks: ask in chat, or open Settings, then Automations, to create, edit, pause, run or delete one. - Chat with your Superbot agents in threads you can come back to. - Talk instead of typing. Voice chat and dictation use your microphone, and replies can play back as voice. - Attach photos and files to a message. - Allow calendar access to read the titles and times of today's events. Allow location to use your city, region and country. Both stay off until you allow them. - Confirm linking a computer with Face ID or your device passcode. - Receive notifications from Superbot. Superbot also makes pictures, video, songs, 3D and apps, browses the web, and gives other agents one MCP tool for errands like calls, texts, faxes and Gmail drafts. Your control - Smart Routing is on by default, so some messages, files, photos, your location and profile may go to third-party AI providers. Turn Smart Routing off in SUPER and Superbot uses its own agents plus any model you pick. - Press any AI reply, tap More actions and choose Report response to send it to the Superbot team for review. - Delete your account in the app, under Settings, or on the web at https://superbot.gg/legal/delete-account. - Read the privacy policy at https://superbot.gg/legal/privacy. Superbot works on its own. Features that act on your computer, including running it from your phone, need the Superbot desktop app on that computer, and your permission there first.",
+      "analysis": {
+        "app_key": "apple:6812126412",
+        "summary_ko": "사용자의 반복적인 작업을 자동화하는 AI 에이전트 서비스입니다. 데스크톱 앱과 연동하여 영수증 정리, 파일 분류, 가격 추적 등 컴퓨터상의 다양한 업무를 수행합니다. 모바일과 데스크톱 간의 연동을 통해 어디서든 AI 에이전트를 제어할 수 있습니다.",
+        "features_ko": [
+          "사용자의 반복 업무를 스케줄에 따라 자동으로 실행하는 자동화 기능을 제공합니다.",
+          "데스크톱 앱과 모바일 앱을 연동하여 기기 간 채팅 및 제어가 가능합니다.",
+          "음성 대화 및 딕테이션 기능을 통해 텍스트 입력 없이 명령을 내릴 수 있습니다.",
+          "캘린더 및 위치 정보 접근 권한을 통해 상황에 맞는 업무를 수행합니다."
+        ],
+        "noteworthy_ko": "단순한 챗봇을 넘어 사용자의 컴퓨터를 직접 제어하는 에이전트 형태라는 점이 매우 흥미롭습니다. 보안과 사용자 권한 제어를 어떻게 처리하는지가 개발 관점에서 핵심적인 도전 과제일 것으로 추정됩니다.",
+        "development_ko": "데스크톱 앱과 모바일 앱 간의 실시간 통신 및 제어 기술이 핵심입니다. AI 모델 연동을 위한 API 관리와 사용자 권한 보안 처리가 매우 중요하며, 다양한 자동화 시나리오를 안정적으로 실행하는 테스트가 필요합니다.",
+        "idea_ko": "특정 반복 업무를 자동화하는 소규모 AI 에이전트 개발이 적합합니다.",
+        "highlights_ko": [
+          "컴퓨터 제어 권한을 활용한 실질적인 업무 자동화 기능을 제공합니다.",
+          "멀티 디바이스 연동을 통해 끊김 없는 사용자 경험을 지원합니다."
+        ],
+        "systems_ko": [
+          "데스크톱-모바일 간 통신 및 제어 시스템",
+          "AI 모델 API 연동 및 프롬프트 관리",
+          "작업 스케줄링 및 자동화 엔진",
+          "사용자 권한 및 보안 인증 시스템",
+          "음성 인식 및 텍스트 변환 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "운영체제 수준의 제어 권한과 보안, 멀티 디바이스 동기화는 1인 개발자가 구현하기에 매우 높은 기술적 난이도를 가집니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 AI 채팅 인터페이스",
+            "특정 파일 정리 자동화 스크립트",
+            "사용자 권한 승인 로직"
+          ],
+          "defer": [
+            "멀티 디바이스 실시간 동기화",
+            "음성 대화 및 복잡한 외부 툴 연동"
+          ],
+          "risks": [
+            "보안 취약점 노출",
+            "운영체제 업데이트에 따른 자동화 로직 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 파일 정리 비서",
+            "concept": "특정 폴더의 파일을 날짜나 확장자별로 자동 분류하여 정리해주는 로컬 자동화 툴입니다.",
+            "first_step": "파일 시스템 접근 및 파일 이동 스크립트 작성."
+          },
+          {
+            "title": "업무 스케줄 알리미",
+            "concept": "사용자의 캘린더를 분석하여 중요한 업무를 미리 알려주고 필요한 파일을 준비해주는 AI 비서입니다.",
+            "first_step": "캘린더 API 연동 및 알림 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "AI를 활용한 생산성 도구의 가능성을 확인하기에 좋습니다. 다만, 보안과 권한 관리가 필수적이므로 관련 지식을 충분히 학습한 후 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 AI 모델의 종류나 컴퓨터 제어 방식의 기술적 상세가 명시되어 있지 않습니다. 보안 및 개인정보 처리 방침에 대한 검증이 필요합니다.",
+        "name": "superbot.gg",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/superbot-gg/id6812126412?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
     }
   }
 }

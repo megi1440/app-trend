@@ -19195,6 +19195,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-10"
+    },
+    "itch:c36a1fe2e649551c329e": {
+      "app_key": "itch:c36a1fe2e649551c329e",
+      "name": "Ninja Runner: Shadow Echo [Free] [Platformer]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://poula231.itch.io/ninja-runner-shadow-echo",
+      "data_date": "2026-12-12",
+      "analysed_at": "2026-12-12T16:52:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Your shadow remembers every move. Run, fight six bosses, and learn to trust the echo.",
+      "analysis": {
+        "app_key": "itch:c36a1fe2e649551c329e",
+        "summary_ko": "자신의 그림자가 이전 움직임을 재현하는 독특한 메커니즘을 가진 플랫폼 게임입니다. 6명의 보스를 물리치며 그림자의 움직임을 신뢰하는 법을 배워야 합니다.",
+        "features_ko": [
+          "플레이어의 이전 움직임을 그림자가 그대로 따라 합니다.",
+          "6개의 보스전이 포함되어 있습니다.",
+          "플랫폼 점프와 전투를 결합한 액션을 제공합니다."
+        ],
+        "noteworthy_ko": "그림자(에코) 시스템은 퍼즐과 액션 모두에 활용 가능한 흥미로운 메커니즘입니다. 개발 관점에서는 플레이어의 입력 기록을 저장하고 재생하는 데이터 구조 설계가 핵심입니다.",
+        "development_ko": "핵심 기술은 입력 기록 저장 및 재생 시스템과 보스 AI 구현입니다. 콘텐츠 제작 부담은 보스 6종의 패턴 설계로 인해 다소 높습니다. 밸런스 테스트 시 그림자 시스템이 의도대로 작동하는지 확인이 필수입니다.",
+        "idea_ko": "그림자와 협동하여 동시에 두 개의 레버를 당겨야 하는 퍼즐 요소를 추가하는 것을 추천합니다.",
+        "highlights_ko": [
+          "시간차를 둔 그림자 협동 메커니즘을 사용합니다.",
+          "보스전 중심의 도전적인 구성을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "입력 기록 및 재생 시스템",
+          "플랫폼 물리 엔진",
+          "보스 AI 상태 머신",
+          "데이터 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "입력 기록 시스템의 구현 난이도가 높고, 보스 패턴 설계 및 밸런스 조정에 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동 및 점프",
+            "입력 기록/재생 시스템",
+            "기본 보스 패턴 1종"
+          ],
+          "defer": [
+            "6종의 보스 전체 구현",
+            "복잡한 레벨 디자인"
+          ],
+          "risks": [
+            "입력 기록 데이터의 동기화 오류",
+            "보스전 난이도 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "그림자 듀오",
+            "concept": "그림자와 함께 퍼즐을 푸는 협동 플랫폼 게임입니다. 그림자가 밟고 있는 발판을 내가 지나가는 식으로 상호작용합니다.",
+            "first_step": "그림자가 플레이어의 위치를 2초 뒤에 따라가는 시스템 구현."
+          },
+          {
+            "title": "그림자 추격전",
+            "concept": "자신의 그림자가 적이 되어 나를 쫓아옵니다. 내가 지나온 길을 그림자가 그대로 따라오므로 길을 잘 선택해야 합니다.",
+            "first_step": "플레이어의 경로를 기록하고 해당 경로를 따라오는 적 오브젝트 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 구조와 상태 관리 능력을 키우기에 매우 훌륭한 프로젝트입니다. 복잡한 메커니즘을 구현하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "그림자 시스템의 구체적인 작동 방식(지속 시간, 상호작용 범위 등)은 확인되지 않았습니다.",
+        "name": "Ninja Runner: Shadow Echo [Free] [Platformer]",
+        "source": "itch",
+        "detail_url": "https://poula231.itch.io/ninja-runner-shadow-echo",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 332,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
     }
   }
 }

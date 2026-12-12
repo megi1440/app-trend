@@ -32767,6 +32767,366 @@
         "thoughtsTokenCount": 2972,
         "serviceTier": "standard"
       }
+    },
+    "itch:85ad0fdcb131c8747a9c": {
+      "app_key": "itch:85ad0fdcb131c8747a9c",
+      "name": "Desk Hedgie [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ok088073-eng.itch.io/desk-hedgie",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:85ad0fdcb131c8747a9c",
+        "product_kind": "game",
+        "original_experience_ko": "원작 'Desk Hedgie'는 윈도우 데스크톱 화면에 상주하며 사용자와 교감하는 데스크톱 펫 시뮬레이션 게임입니다. 스토어 설명에 따르면 작은 고슴도치가 바탕화면에서 자유롭게 움직이며 보물을 발굴하고 친구들에게 편지를 전달하는 기능을 제공합니다. 이는 사용자의 PC 작업 공간에 소소한 활력과 정서적 애착을 주는 경험을 핵심으로 합니다. 단, 이는 스토어 요약에 기반한 관측 사실이며, 실제 AI 분석에서는 윈도우 오버레이 구현 난이도와 네트워크 통신 방식 등 기술적 세부사항이 미확정 상태라는 한계가 있습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 윈도우 환경에서 작동하는 데스크톱 펫 게임이며, 작은 고슴도치가 바탕화면에서 살고, 보물을 발굴하며, 친구에게 편지를 전달함.",
+          "한계점: 윈도우 오버레이 및 시스템 제어의 구체적 구현 방식, 편지 전달의 네트워크 통신 구조, 보물 발굴의 확률 및 보상 시스템은 스토어 문구만으로는 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "주 사용자 화면(배경화면)에 상주하며 방해되지 않는 선에서 시각적 위안을 주는 비수동적 펫 경험.",
+          "단순 방치형을 넘어 보물 발굴이나 친구 간 편지 교환 같은 소소한 비동기 상호작용 요소."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "홈화면 위젯 도토리 고슴도치",
+            "core_idea_ko": "안드로이드 홈 화면 위젯 공간에 상주하는 고슴도치 펫으로, 스마트폰 사용 시간 관리(디지털 웰빙)나 일상 메모를 '보물' 형태로 발굴하고 친구에게 안부 편지를 보낼 수 있는 모바일 위젯 시뮬레이션 게임.",
+            "what_to_keep_ko": "데스크톱 배경화면에서 늘 사용자와 함께 시각적으로 교감하는 펫의 존재감과 보물 발굴, 친구 편지 전달이라는 핵심 정서 계승.",
+            "what_to_change_ko": "PC 윈도우 오버레이 기술 대신 안드로이드 네이티브 App Widget 및 가벼운 백그라운드 서비스 구조를 활용해 배터리 소모를 줄이고 모바일 홈 화면 환경에 최적화.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰 홈 화면을 켤 때마다 고슴도치가 위젯 안에서 움직이고 있으며, 터치하면 오늘 쌓인 스크린타임 보상을 '보물'로 캐내고, 친구에게 짧은 이모지 편지를 보내는 흐름.",
+            "key_features_ko": [
+              "안드로이드 홈 화면 위젯 렌더링",
+              "사용자 활동 기반 보물 발굴 시스템",
+              "친구 코드 기반 비동기 편지 교환",
+              "고슴도치 꾸미기 및 호감도 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Jetpack Compose와 Android App Widget API를 활용해 정적/애니메이션 위젯을 구현하고, 로컬 DB와 간단한 서버(Firebase 등)로 편지 전송을 처리하는 1인 개발 가능한 MVP 구성.",
+            "strengths_limits_ko": "장점은 모바일 사용자가 매일 마주하는 홈 화면에서 높은 접근성을 가진다는 점이며, 약점은 안드로이드 OS의 백그라운드 제한 정책으로 인해 실시간 애니메이션 구현에 제약이 있을 수 있다는 점임."
+          },
+          {
+            "title_ko": "알림바 파견단: 편지 가져오는 고슴도치",
+            "core_idea_ko": "안드로이드 알림 창과 잠금화면에 상주하며, 일정 시간마다 유용한 일상 정보나 친구의 메시지를 '보물'과 편지로 가져다주는 알림 기반 소셜 펫 시뮬레이션.",
+            "what_to_keep_ko": "사용자의 주 작업 영역을 침해하지 않으면서 백그라운드에서 편지를 전달하고 보물을 가져오는 비동기 펫 생태계.",
+            "what_to_change_ko": "바탕화면 오버레이 대신 모바일의 알림(Notification) 및 퀵 세팅 바를 주무대로 삼아, 앱을 직접 켜지 않아도 알림 팝업으로 고슴도치와 소통하도록 변경.",
+            "mobile_use_or_play_ko": "스마트폰 상단 알림바에 고슴도치 아이콘이 표시되며, 일정 시간이 지나면 '편지가 도착했습니다'라는 푸시 알림과 함께 오늘의 보물 상자 아이템을 수령하고 친구에게 답장을 보내는 흐름.",
+            "key_features_ko": [
+              "안드로이드 맞춤형 커스텀 알림바 UI",
+              "시간 경과 기반 보물 탐색 푸시 알림",
+              "간편 답장 기능을 통한 친구 소셜 메시징",
+              "고슴도치 상태별 알림 메시지 변화"
+            ],
+            "solo_mvp_and_effort_ko": "Foreground Service와 Notification Builder를 활용하여 최소한의 리소스로 알림바 상주 기능을 구현하며, 복잡한 그래픽 없이 텍스트와 이모지로 MVP를 가볍게 구축.",
+            "strengths_limits_ko": "장점은 그래픽 리소스 제작 부담이 적고 배터리 효율이 높다는 것이며, 약점은 알림바 피로도가 높아질 경우 사용자가 앱을 차단할 위험이 있음."
+          },
+          {
+            "title_ko": "포켓 데스크: 미니 고슴도치의 책상",
+            "core_idea_ko": "스마트폰 내부에 가상의 작은 책상 공간을 구현하고, 그곳에서 살아가는 고슴도치가 실생활의 일정, 메모, 사진을 보물로 수집하며 친구들과 편지를 주고받는 모바일 세로형 가상 테라리움 게임.",
+            "what_to_keep_ko": "데스크톱 책상이라는 원작의 공간적 감성과 펫과의 아기자기한 상호작용, 보물 발굴 및 우편함 시스템.",
+            "what_to_change_ko": "PC 전체 화면 오버레이에서 벗어나 스마트폰 화면 안에서 완결되는 세로형 아기자기한 방 꾸미기 및 방치형 탐색 게임으로 개편.",
+            "mobile_use_or_play_ko": "앱을 실행하면 스마트폰 화면 안에 아담한 고슴도치 책상이 보이고, 고슴도치가 책상 위를 돌아다니다가 알람이나 메모를 보물로 파내어 보여주며, 친구의 편지함을 확인하는 흐름.",
+            "key_features_ko": [
+              "세로형 2D 아기자기한 책상 테라리움 뷰",
+              "일정/메모 연동형 보물 발굴 시스템",
+              "친구 우편함 및 방 문답 시스템",
+              "직관적인 터치 기반 고슴도치 스킨 및 가구 수집"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 2D UI 엔진을 활용해 단일 화면 테라리움 씬을 구축하고, 로컬 저장소 중심의 수집 요소와 심플한 친구 코드 공유 시스템으로 1인 개발 완성.",
+            "strengths_limits_ko": "장점은 모바일 환경에서 가장 안정적이고 직관적인 UX를 제공하며 시각적 만족도가 높다는 점이고, 약점은 홈 화면에 상주하는 원작 특유의 '항시 백그라운드 펫' 느낌은 상대적으로 약해진다는 점임."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어 모두 원작의 '고슴도치 펫', '보물 발굴', '친구 편지'라는 핵심 경험을 안드로이드 모바일에 맞게 재해석했습니다. 1안(홈화면 위젯)은 홈 화면 밀착형으로 원작의 데스크톱 상주 느낌을 가장 잘 살리나 OS 백그라운드 제한의 기술적 제약이 있습니다. 2안(알림바 펫)은 구현 난이도가 낮고 가볍지만 알림 피로도 관리가 필요합니다. 3안(포켓 테라리움)은 가장 안정적인 모바일 앱 UX를 제공하며 게임적 재미를 강화했으나 홈 화면 상주성이 떨어집니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안인 '홈화면 위젯 도토리 고슴도치'는 원작 'Desk Hedgie'가 가진 '내 화면 위에서 늘 함께하는 펫'이라는 가장 본질적인 정서적 가치를 안드로이드 홈 화면 위젯이라는 모바일 최적의 형태로 계승하기 때문입니다. 보물 발굴과 친구 편지 교환이라는 시스템을 모바일 위젯과 스크린타임/일정 기능과 결합하여 실용성과 재미를 동시에 챙길 수 있으며, 1인 개발 시 Jetpack Compose 위젯으로 도전해 볼 만한 가치가 있습니다. 단, 안드로이드 백그라운드 업데이트 제한에 대한 기술적 타협점은 사전에 고려해야 합니다.",
+        "next_questions_ko": [
+          "안드로이드 홈 화면 위젯에서 고슴도치의 애니메이션을 배터리 소모 없이 얼마나 부드럽게 구현할 수 있는가?",
+          "친구 간 편지 전달을 위해 별도의 백엔드 서버를 구축해야 하는가, 아니면 간단한 P2P/파이어베이스로 충분한가?",
+          "보물 발굴의 보상 피드백이 사용자에게 단순 알림을 넘어 지속적인 플레이 동기를 부여할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-12T17:31:58+09:00",
+      "brief_quota_day": "2026-12-12",
+      "brief_usage": {
+        "promptTokenCount": 1211,
+        "candidatesTokenCount": 2334,
+        "totalTokenCount": 6968,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1211
+          }
+        ],
+        "thoughtsTokenCount": 3423,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:85ad0fdcb131c8747a9c",
+        "product_kind": "game",
+        "selected_concept_title_ko": "홈화면 위젯 도토리 고슴도치",
+        "project_goal_and_audience_ko": "스마트폰 홈 화면 위젯 공간에 상주하는 고슴도치 펫과 교감하며, 스마트폰 사용 습관(디지털 웰빙)을 관리하고 친구들과 소소한 안부를 나누고자 하는 모바일 사용자층을 위한 위젯 시뮬레이션 게임.",
+        "source_relation_and_difference_ko": "원작 Desk Hedgie의 윈도우 배경화면 위에서 상주하는 펫의 정서적 교감, 보물 발굴, 친구 편지 전달 경험을 유지함. 차별점으로는 PC 오버레이 대신 안드로이드 네이티브 App Widget과 디지털 웰빙(스크린타임) 개념을 결합하여 모바일 환경에 최적화함.",
+        "core_user_experience_ko": "사용자가 스마트폰 홈 화면을 켤 때마다 위젯 안에서 움직이는 고슴도치를 확인하고, 위젯을 터치해 오늘 스마트폰 사용 시간이나 완료한 일정을 기반으로 고슴도치가 캐낸 도토리 및 보물을 수집하며, 친구 코드 기반으로 간단한 이모지 편지를 주고받는 경험.",
+        "features_ko": [
+          {
+            "feature_ko": "안드로이드 홈 화면 위젯 렌더링 및 상태 애니메이션",
+            "user_action_and_behavior_ko": "홈 화면에 위젯을 배치하면 고슴도치가 주기적으로 움직이거나 잠자는 상태를 표시하고, 터치 시 반응하여 사용자에게 시각적 즐거움과 애착을 줌.",
+            "practical_implementation_ko": "Jetpack Compose와 Glance App Widget API를 활용해 가볍고 효율적으로 위젯 UI를 구성하고 WorkManager로 주기적 상태 갱신 수행."
+          },
+          {
+            "feature_ko": "사용자 활동 기반 도토리(보물) 발굴 시스템",
+            "user_action_and_behavior_ko": "사용자가 스마트폰 사용을 줄이거나 일정 시간을 달성하면 고슴도치가 보물을 발굴하고, 위젯에 알림이 떠 사용자가 이를 수집할 수 있음.",
+            "practical_implementation_ko": "Android UsageStatsManager 혹은 로컬 타이머 기반으로 사용자의 활동 시간을 측정하고, 보상 아이템 데이터를 로컬 DB에 적재."
+          },
+          {
+            "feature_ko": "친구 코드 기반 비동기 이모지 편지 교환 시스템",
+            "user_action_and_behavior_ko": "친구의 코드를 등록하고 서로 짧은 이모지나 안부 편지를 보내면 고슴도치가 이를 배달해 주는 따뜻한 소셜 상호작용 제공.",
+            "practical_implementation_ko": "Firebase Firestore를 연동하여 가벼운 비동기 메시지 송수신 구조를 구축하고 친구 코드 매칭 로직 구현."
+          },
+          {
+            "feature_ko": "고슴도치 호감도 및 둥지 꾸미기 시스템",
+            "user_action_and_behavior_ko": "발굴한 도토리를 재화로 사용하여 고슴도치의 둥지를 꾸미거나 모자를 씌워주는 등 성취감과 커스텀 재미 부여.",
+            "practical_implementation_ko": "로컬 Room DB에 아이템 소유 여부와 장착 상태를 저장하고 Compose UI에서 동적으로 렌더링."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 화면 위젯 (메인 상주 뷰)",
+            "contents_and_actions_ko": "고슴도치의 현재 상태(Idle, Digging, Sleeping) 애니메이션 표시, 발굴 완료된 도토리 아이콘 표시, 터치 시 수집 또는 상세 앱 진입."
+          },
+          {
+            "screen_ko": "고슴도치 둥지 화면 (앱 내부 메인)",
+            "contents_and_actions_ko": "고슴도치와 직접 교감하는 뷰, 수집한 보물 도감 확인, 도토리 상점에서 커스텀 아이템 구매 및 장착."
+          },
+          {
+            "screen_ko": "우체통 및 편지함 화면",
+            "contents_and_actions_ko": "친구 목록 관리, 친구 코드 입력, 고슴도치가 배달해 온 편지 확인 및 답장 작성 기능."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin과 Jetpack Compose 기반의 안드로이드 네이티브 앱으로 개발. 최신 Glance API를 사용하여 배터리 소모를 최소화하면서 홈 화면 위젯을 구현하고, 로컬 데이터는 Room, 서버 연동(편지 기능)은 Firebase Firestore를 사용하여 1인 개발의 운영 부담을 줄임.",
+        "data_and_storage_ko": [
+          "HedgieProfileEntity: 고슴도치 이름, 호감도 점수, 현재 피로도/상태, 마지막 업데이트 시각 (Room DB 저장)",
+          "TreasureItemEntity: 발굴된 보물 고유 ID, 종류, 획득 시간, 가치 (Room DB 저장)",
+          "LetterEntity: 발신자/수신자 ID, 편지 내용(이모지 및 텍스트), 전송 상태 (Firebase Firestore 저장)"
+        ],
+        "mvp_scope_ko": "Jetpack Compose Glance를 이용한 홈 화면 위젯 기본 렌더링, 일정 시간 경과 시 도토리 발굴 및 로컬 수집 기능, 앱 내부의 간단한 둥지 화면까지만 포함. 친구 편지 기능과 상점 커스텀 아이템은 MVP 이후 단계로 분리.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "단계 1: 프로젝트 환경 설정 및 위젯 프로토타입 구현",
+            "deliverable_and_check_ko": "Jetpack Compose와 Glance를 이용해 홈 화면에 고슴도치 이미지가 표시되는 정적 위젯 빌드 및 화면 배치 확인."
+          },
+          {
+            "stage_ko": "단계 2: 보물 발굴 로직 및 로컬 DB 연동",
+            "deliverable_and_check_ko": "타이머 또는 간단한 조건에 따라 위젯 상태가 변경되고 도토리가 생성되어 Room DB에 저장되는지 확인."
+          },
+          {
+            "stage_ko": "단계 3: 앱 내부 둥지 화면 UI 구현",
+            "deliverable_and_check_ko": "위젯 터치 시 앱으로 진입하여 수집한 보물 목록을 도감 형태로 확인하는 UI 동작 검증."
+          },
+          {
+            "stage_ko": "단계 4: Firebase 연동 편지 기능 및 최종 폴리싱",
+            "deliverable_and_check_ko": "친구 코드 등록 및 비동기 편지 송수신 기능을 테스트하고 전체 앱 안정성 및 배터리 소모 최적화 확인."
+          }
+        ],
+        "possible_extensions_ko": "계절별 배경 테마 추가, 위젯 사이즈 다양화(2x2, 4x2), 미니 위젯 게임(도토리 빨리 받기 등) 추가.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 백그라운드 제한 정책으로 인해 위젯의 실시간 애니메이션 갱신 주기에 기술적 제약이 있을 수 있으며 WorkManager 주기 최적화가 필요함.",
+          "스크린타임 또는 사용자 활동 측정 권한 요청 시 사용자의 거부감을 줄이기 위한 안내 UX 설계가 필요함.",
+          "1인 개발 시 Firebase 무료 티어 관리 및 사용자 편지 데이터 보관 주기에 대한 기준을 정립해야 함."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 모바일 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-12T17:32:15+09:00",
+      "plan_quota_day": "2026-12-12",
+      "plan_usage": {
+        "promptTokenCount": 1969,
+        "candidatesTokenCount": 1853,
+        "totalTokenCount": 5686,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1969
+          }
+        ],
+        "thoughtsTokenCount": 1864,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.mystorybooks.arcaine": {
+      "app_key": "google:com.mystorybooks.arcaine",
+      "name": "아르케인: 작은 영웅들의 신화 2D MMORPG",
+      "developer": "마이스토리북스",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.mystorybooks.arcaine&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.mystorybooks.arcaine",
+        "product_kind": "game",
+        "original_experience_ko": "귀여운 SD 캐릭터를 조작하여 몬스터를 사냥하고, 다양한 직업으로 전직하며, 파티 플레이와 필드 PvP, 던전 레이드, 그리고 오프라인 사냥 및 거래소 경제를 즐기는 2D 횡스크롤 판타지 MMORPG 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 4가지 기본 직업과 8가지 전직 스타일, 파티 사냥, 필드 PvP, 3대3 보물운반전, 오프라인 사냥, 거래소 시스템의 존재를 확인할 수 있음.",
+          "서버 인프라, 실시간 네트워크 동기화 방식, 구체적인 경제 밸런스 및 보안 아키텍처에 대한 정보는 공개되지 않아 확인이 제한됨."
+        ],
+        "valuable_elements_ko": [
+          "아기자기한 SD 캐릭터와 의상·외형 커스터마이징 요소를 통한 시각적 몰입감.",
+          "탱커, 딜러, 힐러 등의 명확한 역할 분담과 파티·길드 협동 사냥 구조.",
+          "오프라인 사냥과 거래소를 결합하여 모바일 환경에서 지속적인 성취감을 주는 순환 루프."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "섀도우 던전: 파티 연대기",
+            "core_idea_ko": "대규모 오픈월드 서버의 부담을 줄이고 세션 기반의 협동 탐험과 비동기식 파티 조합을 강조한 로그라이크 협동 RPG.",
+            "what_to_keep_ko": "직업별 명확한 역할 분담과 스킬 연계, 파티 사냥의 협동 재미를 유지.",
+            "what_to_change_ko": "복잡하고 불안정한 오픈월드 실시간 필드 사냥 대신, 세션 단위의 던전 탐험과 AI 동료 기반 비동기 파티 시스템으로 전환하여 서버 부담과 조작 피로도 대폭 완화.",
+            "mobile_use_or_play_ko": "오프라인 탐험으로 재화를 모은 뒤, 접속하여 친구나 AI 동료와 4인 파티를 결성해 실시간 보스 레이드 세션을 클리어.",
+            "key_features_ko": [
+              "자율형 오프라인 스쿼드 AI",
+              "실시간 시너지 레이드 세션",
+              "모듈형 던전 변수 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "클라이언트 중심의 싱글 플레이 전술 던전 구조를 먼저 구현하고, 방 번호 기반의 가벼운 P2P 또는 룸 세션 통신을 도입하여 1인 개발 난이도 최적화.",
+            "strengths_limits_ko": "실시간 MMORPG의 서버 인프라 비용과 동기화 문제를 회피하면서도 파티 협동의 재미를 살릴 수 있으나, AI 동료의 행동 패턴 튜닝에 공수가 필요함."
+          },
+          {
+            "title_ko": "길드 마켓: 상인들과 작은 영웅들",
+            "core_idea_ko": "직접 캐릭터를 조작하는 액션 대신, 영웅 원정대를 파견하고 길드 도시의 생산·거래 네트워크를 운영하는 방치형 경제 관리 MMORPG.",
+            "what_to_keep_ko": "거래소 경제 시스템, 아이템 컬렉션 및 제작을 통한 성장 루프 유지.",
+            "what_to_change_ko": "실시간 액션 조작을 배제하고, 자원 물류 관리, 비동기 길드 상점 운영, 원정대 파견 중심의 매크로 전략 게임으로 재해석.",
+            "mobile_use_or_play_ko": "영웅 원정대를 던전으로 파견해 재화를 획득하고, 귀환 후 길드 거래소에 잉여 아이템을 등록해 재화를 불려 도시를 확장.",
+            "key_features_ko": [
+              "비동기 길드 바자 시스템",
+              "보급로 방어 미니게임",
+              "원정대 자동 파견 루프"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 실시간 전투 로직을 제거하고 UI와 데이터베이스 중심의 방치형 관리 로직으로 구성하여 1인 개발 완성도를 높임.",
+            "strengths_limits_ko": "서버 부하가 적고 개발 안정성이 높지만, 직접 조작하는 액션 재미나 타격감을 기대하는 사용자에게는 몰입감이 낮을 수 있음."
+          },
+          {
+            "title_ko": "택틱스 아르케: 턴제 전술 영웅단",
+            "core_idea_ko": "횡스크롤 전장을 턴제 그리드 전장으로 재구성하여, 캐릭터의 배치와 스킬 타이밍을 겨루는 전략 전술 RPG.",
+            "what_to_keep_ko": "직업별 전투 스타일의 다양성, 전직 시스템, 전략적 진형 배치와 PvP 경쟁 요소.",
+            "what_to_change_ko": "실시간 조작 중심의 액션을 턴제 그리드 전략으로 바꾸어, 모바일 환경에서 조작 스트레스를 줄이고 깊이 있는 수싸움에 집중.",
+            "mobile_use_or_play_ko": "전장에 SD 영웅 4명을 그리드 위에 배치하고, 턴마다 이동 및 스킬을 선택해 적의 진형을 무너뜨리며 스테이지를 돌파.",
+            "key_features_ko": [
+              "횡스크롤 그리드 전술 전장",
+              "비동기 방어 진형 배치",
+              "속성 및 스킬 연계 콤보"
+            ],
+            "solo_mvp_and_effort_ko": "완전 클라이언트 기반 턴제 로직으로 개발을 시작하고, 비동기 PvP 스냅샷 시스템만 가볍게 구현하여 서버 유지 비용 최소화.",
+            "strengths_limits_ko": "높은 전술적 재미와 1인 개발 친화적인 아키텍처를 가졌으나, 액션 MMORPG 원작의 실시간 타격감이나 즉각적인 피드백과는 결이 다름."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 세션형 협동 레이드를 통해 원작의 파티 플레이 재미를 살리면서 서버 부담을 줄였고, 두 번째 아이디어는 경제와 방치형 관리에 집중하여 개발 안정성을 높였으며, 세 번째 아이디어는 턴제 그리드 전략으로 전직과 진형 배치의 묘미를 극대화했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 파티 협동과 직업별 역할 분담이라는 매력은 유지하면서, 1인 개발의 최대 걸림돌인 실시간 대규모 오픈월드 서버 구축 문제를 세션 기반 탐험과 AI 동료 시스템으로 현명하게 우회했기 때문입니다.",
+        "next_questions_ko": [
+          "세션형 파티 레이드에서 AI 동료와 실제 유저 간의 협동 체감이 얼마나 자연스럽게 어우러질 수 있는가?",
+          "모바일 화면에서 횡스크롤 액션과 전술적 스킬 사용이 피로감 없이 직관적으로 전달되는가?"
+        ]
+      },
+      "brief_at": "2026-12-12T17:32:35+09:00",
+      "brief_quota_day": "2026-12-12",
+      "brief_usage": {
+        "promptTokenCount": 2647,
+        "candidatesTokenCount": 1760,
+        "totalTokenCount": 8306,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2647
+          }
+        ],
+        "thoughtsTokenCount": 3899,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.mystorybooks.arcaine",
+        "product_kind": "game",
+        "selected_concept_title_ko": "섀도우 던전: 파티 연대기",
+        "project_goal_and_audience_ko": "이 모바일 게임은 대규모 오픈월드 MMORPG의 복잡한 서버 인프라 부담을 덜어내고, 모바일 환경에서 직관적인 파티 협동과 전술적 전투의 재미를 가볍게 즐기기를 원하는 RPG 팬들을 위한 세션 기반 협동 로그라이크 RPG입니다. 유저는 출퇴근 시간이나 짧은 휴식 시간에 부담 없이 던전에 입장해 직업별 역할을 수행하고 파티 시너지를 느끼며 성장의 성취를 얻습니다.",
+        "source_relation_and_difference_ko": "원작의 검사, 방패병, 궁수, 마법사 등 4대 직업군의 명확한 역할 분담과 스킬 연계, 아기자기한 SD 캐릭터 기반의 전투 감성을 그대로 유지했습니다. 반면, 불안정한 실시간 오픈월드 필드 사냥과 대규모 서버 인프라 의존도를 제거하고, 세션 기반 던전 탐험과 오프라인 스쿼드 비동기 육성 시스템을 도입하여 1인 개발자가 안정적으로 서비스할 수 있도록 구조를 개선했습니다.",
+        "core_user_experience_ko": "유저는 메인 화면에서 자신의 캐릭터와 비동기로 수집한 파티원 3명을 조합해 4인 스쿼드를 구성합니다. 던전 선택 후 입장하면 횡스크롤 실시간 전투 화면에서 가상 패드와 스킬 버튼을 조작해 적을 공격하거나 회피합니다. AI 파티원은 유저의 행동 양식에 맞춰 자동으로 반응하며, 방패병이 적을 도발하고 마법사가 광역기를 쓸 때 유저가 집중 포화를 가하는 식으로 협동 전투의 몰입감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "자율형 오프라인 스쿼드 AI 및 원정 시스템",
+            "user_action_and_behavior_ko": "유저가 접속하지 않은 동안에도 AI 동료들이 세션 던전을 탐험하며 재화와 장비 전리품을 누적합니다. 접속 시 보상 팝업을 통해 결과를 확인하고 캐릭터 능력치를 성장시킵니다.",
+            "practical_implementation_ko": "로컬 SQLite에 타임스탬프 기반의 마지막 접속 시간을 저장하고, 경과 시간에 따른 확률적 드롭률 계산 로직을 돌려 오프라인 보상을 시뮬레이션합니다."
+          },
+          {
+            "feature_ko": "실시간 시너지 레이드 세션",
+            "user_action_and_behavior_ko": "4인 파티(유저 1 + AI 동료 3)로 보스 던전에 진입해 실시간으로 스킬을 조합하여 거대 보스를 공략합니다. 보스의 패턴에 맞춰 방패병의 가드와 힐러의 치유 타이밍을 조율합니다.",
+            "practical_implementation_ko": "Unity/Godot 엔진의 경량 물리 및 상태 패턴을 적용한 AI 컴포넌트를 구현하고, 룸 기반 가벼운 매칭 시스템을 연결합니다."
+          },
+          {
+            "feature_ko": "모듈형 장비 제작 및 커스텀 외형",
+            "user_action_and_behavior_ko": "던전 보상으로 얻은 재료로 장비를 제작·강화하고, 외형 슬롯을 변경해 캐릭터의 시각적 개성을 강화합니다.",
+            "practical_implementation_ko": "장비 능력치 스펙과 스프라이트 매핑 정보를 JSON 데이터 파일로 관리하고 인벤토리 시스템과 연동합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "로비 및 스쿼드 편성 화면",
+            "contents_and_actions_ko": "내 캐릭터의 장비 및 외형을 확인하고, 함께 출전할 3명의 직업별 AI 동료를 배치한 뒤 던전 진입 버튼을 누릅니다."
+          },
+          {
+            "screen_ko": "횡스크롤 실시간 전투 던전 화면",
+            "contents_and_actions_ko": "좌우 이동, 일반 공격, 스킬 버튼, 회피 버튼이 배치되어 있으며, 실시간으로 몰려오는 몬스터와 보스를 처치합니다."
+          },
+          {
+            "screen_ko": "결산 및 보상 획득 화면",
+            "contents_and_actions_ko": "클리어 성공 여부와 획득한 골드, 장비, 제작 재료를 확인하고 로비로 복귀합니다."
+          }
+        ],
+        "implementation_approach_ko": "클라이언트 중심의 모바일 앱 개발을 위해 Unity 또는 Godot 엔진을 채택합니다. 실시간 MMORPG의 복잡한 서버 구조 대신 클라이언트 단독 구동 및 로컬 저장(SQLite)을 기본으로 하고, 선택적 파티 연동을 위해 Firebase나 가벼운 Node.js 기반 룸 서버를 대안으로 검토합니다. 이를 통해 1인 개발자가 서버 유지 비용과 동기화 버그 부담을 최소화할 수 있습니다.",
+        "data_and_storage_ko": [
+          "Character 객체: id, name, job_class, level, hp, atk, def, skills(array). 로컬 저장소에 상시 보관 및 수치 변경 시 즉시 동기화.",
+          "Inventory 객체: item_id, count, durability, enhancement_level. 아이템 획득 및 소비 시 로컬 DB에 트랜잭션 기록.",
+          "DungeonSession 객체: dungeon_id, seed, cleared_status, reward_list. 세션 시작 시 생성되고 클리어 후 결과 반영."
+        ],
+        "mvp_scope_ko": "1단계 MVP는 1개 직업과 3종의 AI 동료, 단일 횡스크롤 전투 던전 3개 스테이지, 그리고 기본 장비 강화 및 오프라인 보상 루프로 한정합니다. 멀티플레이어 매칭이나 복잡한 3차 전직 시스템은 제외하며, 싱글 플레이 기반의 세션 탐험 루프가 완벽히 작동하는지 검증하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 틀 및 횡스크롤 조작 구현",
+            "deliverable_and_check_ko": "캐릭터 이동, 점프, 기본 공격 애니메이션과 가상 패드 입력 반응 확인."
+          },
+          {
+            "stage_ko": "AI 파티원 행동 패턴 및 전투 시스템 결합",
+            "deliverable_and_check_ko": "유저를 따라오며 적을 공격하고 방어하는 3종의 AI 동료의 동작 정합성 확인."
+          },
+          {
+            "stage_ko": "던전 세션 루프, 인벤토리, 오프라인 보상 로직 연동",
+            "deliverable_and_check_ko": "던전 클리어 후 재화 획득, 장비 강화, 앱 재시작 시 오프라인 보상 누적 여부 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 개발 안정화 이후, 다른 플레이어와의 비동기 3대3 미니게임, 추가 직업군 및 전직 시스템, 길드 단위 협동 레이드 콘텐츠를 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "AI 동료의 전투 지능이 너무 단순하거나 답답할 수 있어, 행동 트리 튜닝에 추가 공수가 필요함.",
+          "실시간 오픈월드 MMORPG가 아닌 세션형 RPG로 전환했을 때 원작 팬층에게 줄 수 있는 몰입감 유지 여부는 프로토타입 플레이테스트를 통해 검증해야 함.",
+          "오프라인 사냥 보상 공식의 밸런스가 왜곡될 수 있으므로 수치 조정용 파라미터 분리가 필수적임."
+        ],
+        "draft_status_ko": "본 문서는 원작의 지식재산권을 침해하지 않고 모바일 환경에서 1인 개발로 구현하기 위해 재해석한 개발 설계 초안이며, 실제 성능 측정, 플레이테스트, 서버 상용화 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-12T17:32:52+09:00",
+      "plan_quota_day": "2026-12-12",
+      "plan_usage": {
+        "promptTokenCount": 3249,
+        "candidatesTokenCount": 1930,
+        "totalTokenCount": 8098,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3249
+          }
+        ],
+        "thoughtsTokenCount": 2919,
+        "serviceTier": "standard"
+      }
     }
   }
 }

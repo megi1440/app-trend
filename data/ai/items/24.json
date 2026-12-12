@@ -16889,6 +16889,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-11"
+    },
+    "apple:6737748858": {
+      "app_key": "apple:6737748858",
+      "name": "Dog Translator - Dog Training",
+      "developer": "DIGICORP JOINT STOCK COMPANY",
+      "source": "apple",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/us/app/dog-translator-dog-training/id6737748858?uo=2",
+      "data_date": "2026-12-12",
+      "analysed_at": "2026-12-12T16:55:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Ever wonder what your dog is trying to tell you? Unlock the secret language of your furry friend and create unforgettable memories with Dog Translator - Dog Training! The ultimate app for dog lovers to play, train, and bond. KEY FEATURES: 1. AI Dog Scanner (NEW): Snap a photo to instantly identify any dog's breed and discover their true mood! Our smart scanner accurately reads their feelings (happy, relaxed, playful, etc.) in seconds. 2. \"Talk\" to Your Dog (Voice-to-Bark): Playfully interact with your pet by recording your voice and turning it into fun dog sound effects. It's a hilarious way to grab their attention and bond. Plus, explore a rich library of realistic dog sounds to build your own custom soundboard! 3. Fun Interactive Games: Share playful moments together! Let your furry friend interact with on-screen games like \"Chase the Bees\" and \"Chase the Cats\". When they're resting, relax and solve our cute, custom Dog Jigsaw Puzzles. 4. Smart Dog Training & Whistle: Master the basics! Use our easy-to-follow lessons to teach commands like sit and stay, paired with an adjustable built-in Dog Whistle to safely reinforce good behavior. 5. Prank Calls, Buttons & Memories: Surprise friends with dog prank calls, use instant sound buttons for daily routines, and save precious photos in your personal Dog Memory journal. Ready for more wagging tails? Download Dog Translator - Dog Training today and start connecting with your dog like never before! SUBSCRIPTION PRICING & TERMS: Payment is charged to your iTunes account upon confirmation. Manage subscriptions and turn off auto-renewal in Account Settings. Auto-renewal is charged 24 hours before the end of the current period unless canceled. Canceled subscriptions remain active until the period ends; no refunds are issued. Unused portions of free trials are forfeited upon subscription purchase. Terms of service: https://digicorp-joint-stock.web.app/terms.html Privacy policy: https://digicorp-joint-stock.web.app/policy.html",
+      "analysis": {
+        "app_key": "apple:6737748858",
+        "summary_ko": "반려견의 행동을 이해하고 훈련을 돕기 위해 설계된 라이프스타일 앱입니다. AI를 활용한 견종 식별 및 기분 분석 기능을 제공하며, 반려견과 상호작용할 수 있는 게임과 훈련 도구를 포함합니다. 사용자는 반려견과의 추억을 기록하고 다양한 소리 효과를 통해 즐거운 시간을 보낼 수 있습니다.",
+        "features_ko": [
+          "사진 촬영을 통해 반려견의 견종을 식별하고 현재 기분을 분석합니다.",
+          "사용자의 음성을 반려견 소리 효과로 변환하여 상호작용할 수 있습니다.",
+          "화면을 터치하여 즐기는 벌레 잡기 및 고양이 잡기 게임을 제공합니다.",
+          "기초 훈련 명령을 학습할 수 있는 가이드와 반려견용 호루라기 기능을 지원합니다.",
+          "반려견과의 소중한 순간을 사진으로 남길 수 있는 개인 일기 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "반려견의 기분을 AI로 분석한다는 점이 흥미로우나, 실제 과학적 근거보다는 엔터테인먼트 요소로 추정됩니다. 음성 변환 및 게임 등 다양한 기능을 하나의 앱에 통합하여 반려견 보호자의 참여를 유도하는 전략이 돋보입니다.",
+        "development_ko": "AI 견종 식별을 위한 이미지 분류 모델과 음성 변환을 위한 오디오 처리 기술이 핵심입니다. 게임 엔진을 활용한 간단한 인터랙티브 요소 구현이 필요하며, 사용자 데이터 저장을 위한 로컬 및 클라우드 DB 설계가 중요합니다. 훈련 가이드 콘텐츠 제작과 사용자 경험을 고려한 UI 설계에 많은 노력이 필요할 것으로 보입니다.",
+        "idea_ko": "반려견의 일상적인 행동 패턴을 기록하고 특정 행동 시 알림을 주는 '행동 로그 및 분석 도구'가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "AI 기반의 견종 및 기분 분석 기능을 통해 사용자에게 호기심을 유발합니다.",
+          "훈련, 게임, 기록 등 반려견 보호자에게 필요한 기능을 종합적으로 구성했습니다."
+        ],
+        "systems_ko": [
+          "이미지 분석 및 견종 식별 시스템",
+          "오디오 녹음 및 변환 엔진",
+          "터치 기반 인터랙티브 게임 로직",
+          "사용자 데이터 및 사진 저장 관리 시스템",
+          "훈련 가이드 콘텐츠 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "AI 모델 연동과 오디오 처리 등 다양한 기술이 복합적으로 사용됩니다. 각 기능의 완성도를 높이는 것보다 여러 기능을 안정적으로 통합하는 과정에서 난이도가 발생합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "견종 식별 AI 연동",
+            "반려견 소리 라이브러리 재생",
+            "사진 기록 일기장"
+          ],
+          "defer": [
+            "실시간 음성 변환",
+            "복잡한 인터랙티브 게임"
+          ],
+          "risks": [
+            "AI 분석 결과의 정확도에 대한 사용자 불만",
+            "반려견의 반응을 유도하는 소리의 실제 효과 검증 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "반려견 산책 경로 기록기",
+            "concept": "GPS를 활용해 반려견과의 산책 경로와 시간을 기록하고, 산책 중 발견한 좋은 장소를 공유합니다.",
+            "first_step": "지도 API를 연동하여 현재 위치를 경로로 그리는 기능을 구현합니다."
+          },
+          {
+            "title": "반려견 건강 체크리스트",
+            "concept": "매일 반려견의 식사량, 배변 상태, 컨디션을 체크하여 건강 변화를 시각화합니다.",
+            "first_step": "데이터 입력 폼과 입력된 데이터를 날짜별로 보여주는 리스트를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "다양한 기능을 하나의 앱으로 묶는 기획력을 배우기에 좋습니다. 다만, AI 기능의 실제 성능에 대한 검증이 부족할 수 있으므로 엔터테인먼트 앱 개발 시 참고하세요.",
+        "source_limitations_ko": "AI 분석의 구체적인 기술적 근거가 없으며, 실제 반려견에게 미치는 영향이나 안전성에 대한 정보가 부족합니다. 결제 및 구독 시스템의 상세 구현 방식은 확인되지 않습니다.",
+        "name": "Dog Translator - Dog Training",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/dog-translator-dog-training/id6737748858?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
     }
   }
 }

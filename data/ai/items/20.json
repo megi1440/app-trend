@@ -16711,6 +16711,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-09"
+    },
+    "google:com.Magellan.TTARProd": {
+      "app_key": "google:com.Magellan.TTARProd",
+      "name": "VROVPilot for Mobile",
+      "developer": "Magellan Limited",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.Magellan.TTARProd&hl=en&gl=US",
+      "data_date": "2026-12-12",
+      "analysed_at": "2026-12-12T16:54:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Step into history with vROVpilot for Mobile, an immersive augmented reality experience that brings the legendary RMS Titanic wreck directly to your doorstep. Powered by cutting-edge data collected by Magellan Limited, the app delivers an exact Digital Twin of the Titanic resting on the ocean floor, now available to explore from the palm of your hand! Using AR technology, you can place the Titanic wreck wherever you choose—on your coffee table, across your living room, or even outdoors in a park or on the beach. Once deployed, move freely around the wreck site simply by walking and positioning your device, uncovering intricate details and perspectives that were once only accessible to deep-sea explorers. Scale the model to suit your environment, from a compact tabletop view to a breathtaking full 1:1 experience. Witness the immense size and haunting beauty of the Titanic like never before with remarkable precision and intricate detail. Whether you're a history enthusiast, a technology lover, or simply curious, vROVpilot for Mobile offers a unique and unforgettable way to engage with one of the most iconic shipwrecks in human history. Magellan Limited invites you to bring the seabed to the surface—and discover her secrets for yourself.",
+      "analysis": {
+        "app_key": "google:com.Magellan.TTARProd",
+        "summary_ko": "RMS 타이타닉호의 난파선을 증강 현실(AR)로 탐험할 수 있는 경험을 제공하는 앱입니다. Magellan Limited가 수집한 데이터를 바탕으로 제작된 타이타닉호의 디지털 트윈을 현실 공간에 배치하여 자유롭게 관찰할 수 있습니다. 역사 애호가나 기술 애호가들이 타이타닉호의 세부 사항을 새로운 시각에서 탐험할 수 있도록 돕습니다.",
+        "features_ko": [
+          "AR 기술을 사용하여 타이타닉호 난파선 모델을 현실 공간에 배치합니다.",
+          "기기를 움직여 난파선 주변을 자유롭게 이동하며 관찰합니다.",
+          "모델의 크기를 탁상용부터 1:1 실물 크기까지 조절할 수 있습니다.",
+          "심해 탐험가들이 접근할 수 있는 세부적인 디테일을 시각화합니다."
+        ],
+        "noteworthy_ko": "실제 데이터를 기반으로 한 디지털 트윈을 AR로 구현하여 역사적 현장을 재현한 점이 인상적입니다. 고정밀 3D 모델을 모바일 환경에서 부드럽게 렌더링하는 기술적 최적화가 핵심입니다.",
+        "development_ko": "고품질 3D 모델링 데이터와 AR 프레임워크(ARCore/ARKit) 연동이 핵심입니다. 실시간 렌더링 성능 최적화가 필수적이며, 사용자의 공간 인식 정확도를 높이는 것이 중요합니다.",
+        "idea_ko": "난파선 주변에 역사적 사실이나 발견 당시의 사진을 팝업으로 띄워주는 교육적 요소를 추가하면 더욱 가치 있는 앱이 될 것입니다.",
+        "highlights_ko": [
+          "Magellan Limited의 데이터를 활용한 정밀한 타이타닉호 디지털 트윈.",
+          "현실 공간에 배치하여 자유롭게 탐험하는 몰입형 AR 경험."
+        ],
+        "systems_ko": [
+          "AR 공간 인식 및 추적 시스템",
+          "3D 모델 렌더링 및 최적화 엔진",
+          "사용자 인터페이스 및 제어 시스템",
+          "데이터 로딩 및 스트리밍 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "고품질 3D 모델을 모바일에서 AR로 구현하는 것은 높은 수준의 그래픽 최적화 기술을 요구합니다. 또한, 실제 데이터를 기반으로 한 정밀한 모델링은 개인 개발자가 수행하기에 매우 큰 부담입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "AR 환경 배치 기능",
+            "3D 모델 로딩 및 표시",
+            "기본적인 카메라 제어"
+          ],
+          "defer": [
+            "실물 크기 1:1 스케일링",
+            "복잡한 텍스처 및 조명 효과",
+            "상세 정보 팝업 시스템"
+          ],
+          "risks": [
+            "모바일 기기 성능에 따른 렌더링 저하",
+            "AR 공간 인식의 불안정성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "역사적 현장 재구성",
+            "concept": "난파선뿐만 아니라 타이타닉호가 침몰하기 전의 모습을 AR로 겹쳐 보여주어 과거와 현재를 비교하게 합니다.",
+            "first_step": "두 개의 3D 모델을 동일한 좌표에 배치하고 투명도를 조절하는 기능을 구현합니다."
+          },
+          {
+            "title": "심해 탐사 시뮬레이터",
+            "concept": "사용자가 잠수정을 조종하여 난파선을 탐사하는 게임 요소를 추가합니다. 조종의 재미와 탐험의 즐거움을 동시에 제공합니다.",
+            "first_step": "가상 조이스틱으로 3D 모델 주변을 이동하는 카메라 제어 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "AR 기술을 활용한 데이터 시각화에 관심 있는 개발자에게 추천합니다. 실제 데이터를 활용한 디지털 트윈의 가능성을 탐구하기에 좋은 사례입니다.",
+        "source_limitations_ko": "데이터의 정밀도, 사용된 3D 엔진의 종류, 오프라인 사용 가능 여부 등은 소개문만으로 확인이 불가능합니다.",
+        "name": "VROVPilot for Mobile",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.Magellan.TTARProd&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
+    },
+    "itch:1b7b79d95ca3930e9d9d": {
+      "app_key": "itch:1b7b79d95ca3930e9d9d",
+      "name": "コードの階段 [Free] [Educational]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "",
+      "detail_url": "https://youtotuka.itch.io/code-stairs",
+      "data_date": "2026-12-11",
+      "analysed_at": "2026-12-12T16:56:26+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "JavaScript・Python・C# を、ブラウザの中で1段ずつ書いて動かす練習帳",
+      "analysis": {
+        "app_key": "itch:1b7b79d95ca3930e9d9d",
+        "summary_ko": "브라우저 환경에서 JavaScript, Python, C# 코드를 한 줄씩 작성하며 실행해 볼 수 있는 교육용 연습장입니다. 프로그래밍 언어를 단계별로 학습하고 실습할 수 있도록 설계되었습니다. 코딩 입문자가 언어의 기초를 익히기에 적합한 도구입니다.",
+        "features_ko": [
+          "브라우저 내에서 직접 코드를 작성하고 즉시 실행 결과를 확인할 수 있습니다.",
+          "JavaScript, Python, C# 등 다양한 프로그래밍 언어를 지원합니다.",
+          "단계별 학습을 통해 프로그래밍의 기초 개념을 익힐 수 있습니다."
+        ],
+        "noteworthy_ko": "별도의 설치 없이 브라우저에서 바로 코딩을 연습할 수 있는 접근성이 뛰어납니다. 여러 언어를 지원하여 사용자가 자신의 학습 목적에 맞는 언어를 선택할 수 있는 점이 개발 관점에서 유용합니다.",
+        "development_ko": "브라우저 내 코드 실행을 위한 샌드박스 환경 구축이 핵심입니다. 각 언어별 인터프리터나 컴파일러를 웹에서 구동하는 기술이 필요하며, 코드 입력 UI와 결과 출력창의 연동이 중요합니다.",
+        "idea_ko": "작성한 코드를 공유하거나, 특정 문제를 해결하는 챌린지 모드를 추가하면 학습 동기를 높일 수 있습니다.",
+        "highlights_ko": [
+          "설치 없이 브라우저에서 즉시 실행 가능한 프로그래밍 실습 환경.",
+          "다양한 언어 지원을 통한 폭넓은 학습 기회 제공."
+        ],
+        "systems_ko": [
+          "코드 에디터 UI",
+          "언어별 코드 실행 샌드박스",
+          "결과 출력 처리 시스템",
+          "학습 단계 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "웹 브라우저에서 다양한 언어를 안전하게 실행하는 환경을 구축하는 것은 보안과 성능 측면에서 매우 높은 수준의 기술적 이해를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "코드 입력창",
+            "단일 언어 실행 엔진",
+            "결과 출력창"
+          ],
+          "defer": [
+            "다중 언어 지원",
+            "코드 저장 및 공유",
+            "학습 진도 관리"
+          ],
+          "risks": [
+            "브라우저 보안 취약점",
+            "코드 실행 성능 제한"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "코드 퀴즈 봇",
+            "concept": "작성한 코드의 결과를 맞히거나, 빈칸을 채우는 방식의 프로그래밍 퀴즈를 제공합니다.",
+            "first_step": "간단한 코드 문제를 제시하고 정답을 판별하는 로직 구현."
+          },
+          {
+            "title": "코드 시각화 도구",
+            "concept": "코드의 실행 과정을 단계별로 시각화하여 변수 값의 변화를 실시간으로 보여줍니다.",
+            "first_step": "변수 값을 추적하여 UI에 표시하는 디버깅 도구 제작."
+          }
+        ],
+        "recommendation_ko": "웹 개발과 컴파일러/인터프리터의 기초를 배우고 싶은 개발자에게 추천합니다. 브라우저 환경에서 코드를 다루는 기술적 도전을 경험할 수 있습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 실행 엔진의 구현 방식이나 보안 정책에 대한 정보가 없습니다. 외부 라이브러리 지원 여부나 오프라인 사용 가능 여부도 확인되지 않습니다.",
+        "name": "コードの階段 [Free] [Educational]",
+        "source": "itch",
+        "detail_url": "https://youtotuka.itch.io/code-stairs",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 10000,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
     }
   }
 }
