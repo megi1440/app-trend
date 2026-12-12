@@ -18592,6 +18592,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-12"
+    },
+    "apple:6840914221": {
+      "app_key": "apple:6840914221",
+      "name": "Every Last Grain!",
+      "developer": "Zaner Geste",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/every-last-grain/id6840914221",
+      "data_date": "2026-12-12",
+      "analysed_at": "2026-12-12T20:33:49+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Empty an entire desert by hand, sell the sand by the kilo, and dig up 14 buried finds. A new owner wants the desert gone, every last grain of it. He pays by the kilo, in cash, and nobody asks about the last guy. You show up with a spoon. From there it becomes a relaxing incremental game. You scoop sand, carry it to the Sand Deposit, sell it, and spend the money at the Supply Terminal on better tools and bigger bags. Each upgrade makes the next pile disappear faster.",
+      "analysis": {
+        "app_key": "apple:6840914221",
+        "summary_ko": "Every Last Grain!은 사막의 모래를 퍼서 판매하고 도구를 업그레이드하는 방치형 클리커 게임입니다. 사용자는 숟가락으로 모래를 퍼서 보관소에 옮기고, 얻은 수익으로 더 나은 도구와 가방을 구매하여 효율을 높입니다. 14개의 숨겨진 아이템을 찾는 수집 요소가 포함되어 있습니다.",
+        "features_ko": [
+          "모래를 퍼서 보관소로 옮기고 판매하여 수익을 얻는 기본 루프를 제공합니다.",
+          "수익을 사용하여 도구와 가방을 업그레이드하고 작업 효율을 높일 수 있습니다.",
+          "게임 진행 중 14개의 숨겨진 아이템을 발견하고 수집할 수 있습니다.",
+          "업그레이드를 통해 모래를 더 빠르게 제거하는 점진적 성장 시스템을 갖추고 있습니다."
+        ],
+        "noteworthy_ko": "단순한 클리커 게임에 '사막을 모두 치운다'는 명확한 목표를 부여하여 동기를 강화한 점이 흥미롭습니다. 방치형 게임의 핵심인 성장 곡선과 수집 요소의 조화가 잘 이루어져 있을 것으로 추정됩니다.",
+        "development_ko": "핵심 구현은 클릭 횟수와 수익을 계산하는 데이터 관리 시스템입니다. 콘텐츠 제작은 업그레이드 단계별 밸런스 조정과 수집 아이템의 배치에 집중되며, 테스트는 게임의 진행 속도가 지루해지지 않도록 밸런스를 맞추는 것이 중요합니다.",
+        "idea_ko": "모래를 치우는 과정에서 발견된 아이템들을 조합하여 새로운 도구를 제작하는 크래프팅 시스템을 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "사막을 완전히 비운다는 명확한 엔드 콘텐츠 목표를 제시합니다.",
+          "단순 반복 작업에 수집 요소를 결합하여 몰입감을 높였습니다."
+        ],
+        "systems_ko": [
+          "클릭 및 수집 판정 시스템",
+          "재화 및 업그레이드 데이터 관리",
+          "아이템 수집 및 도감 시스템",
+          "게임 상태 저장 및 불러오기",
+          "UI/UX 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "클리커 게임은 복잡한 물리 엔진이나 그래픽 기술이 필요하지 않아 1인 개발자가 구현하기에 매우 적합합니다. 데이터 관리와 UI 구성이 핵심이므로 기술적 진입 장벽이 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "모래 채굴 및 판매 로직",
+            "상점 및 업그레이드 시스템",
+            "기본 UI"
+          ],
+          "defer": [
+            "14개 아이템 수집 시스템",
+            "복잡한 애니메이션 효과"
+          ],
+          "risks": [
+            "반복적인 게임 플레이로 인한 빠른 지루함 유발",
+            "업그레이드 밸런스 설계 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "모래 성 건설 모드",
+            "concept": "채굴한 모래를 단순히 판매하는 것이 아니라, 모래 성을 쌓아 더 높은 가치로 환산하는 전략적 요소를 추가합니다.",
+            "first_step": "모래 보유량에 따라 성의 형태가 변하는 간단한 UI 상태 변화를 구현합니다."
+          },
+          {
+            "title": "사막의 비밀 탐험",
+            "concept": "모래를 파낼수록 사막 아래 숨겨진 고대 유적의 지도가 드러나는 탐험 요소를 강화합니다.",
+            "first_step": "특정 구역을 파낼 때마다 지도의 일부가 공개되는 타일 기반 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "게임 개발 입문자에게 데이터 기반의 게임 루프를 설계하는 법을 배우기에 최적의 앱입니다. 단순한 구조에서 시작하여 점진적으로 기능을 확장하는 개발 과정을 경험하기 좋습니다.",
+        "source_limitations_ko": "소개문에는 게임의 구체적인 밸런스 수치나 업그레이드 비용 계산식에 대한 정보가 없습니다. 또한, 14개의 아이템이 어떤 방식으로 발견되는지(확률적 드랍인지 특정 위치인지)에 대한 상세 로직은 확인되지 않습니다.",
+        "name": "Every Last Grain!",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/every-last-grain/id6840914221",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-12"
     }
   }
 }
