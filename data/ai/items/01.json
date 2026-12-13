@@ -17084,6 +17084,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-12"
+    },
+    "google:com.studioadept.holdthewall": {
+      "app_key": "google:com.studioadept.holdthewall",
+      "name": "Hold The Wall: Zombie Siege",
+      "developer": "Mamboo Entertainment",
+      "source": "google",
+      "country": "US",
+      "category": "game_casual",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.studioadept.holdthewall&hl=en&gl=US",
+      "data_date": "2026-12-13",
+      "analysed_at": "2026-12-13T15:08:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "One wall. 20,000 zombies. Hold it! Hold The Wall: Zombie Siege is a side view idle defense game. Your soldiers stand on top of a stone wall you raise course by course, up to 30 m, and fire on their own. The horde streams in across the field, crashes into the wall and climbs over its own kind into a living mountain. If 20 zombies get over the top, the city behind the wall falls. THE LIVING MOUNTAIN Every zombie that reaches the wall climbs on the ones below. Watch the pile rise up the wall meter by meter and cut it down before it reaches the top. It is a race: kill them faster than they climb. BUILD YOUR ARMY Spend the coins from every kill on your soldiers, and choose one of two each time a new unit joins the wall. Riflemen keep up a steady fire, Gunners shred the front line, Shotgunners blast climbers off the pile, Snipers hit the whole field, Grenadiers lob grenades into the crowd, Mortars shell the groups far out, Rocketeers fire rockets with a big blast and Flamers burn everything at the wall. As your soldiers level up they earn stars, and their helmets change color. CALL IN THE BIG GUNS Fifteen skills in five rarities, from Airstrike and Wall Mines to Tesla Rounds, Cryo Shells and Missile Barrage. Summon them with the gems you win, level up the Summoner for rarer ones, equip up to three and fire them when the pile gets close, or let Auto skills fire them for you. CITY AFTER CITY Hold Old Town, then move the army on: Harbor, Refinery, Frozen Dam, Metro, the Lab and beyond. Every new city brings its own skyline and weather, a new kind of zombie and a city boss with two Titans. The stars your soldiers earned march with you as Veterans, extra damage for good in every city. STAGES AND BOSSES Five levels a stage, and a boss wave with a towering Titan at the end. Fall, and you go back two levels with your army and your wall still yours. The horde grows level after level, up to 20,000 zombies. Win a level for rewards. EVERY DAY Five daily tasks pay gems and a free summon, orders give you goals for every session, and a supply drop floats over the field every few minutes. IDLE FRIENDLY Your army fires on its own and keeps earning while you are away. Tap a skill when it counts. Quick levels in portrait, made for one hand. Hold The Wall: Zombie Siege is free to play. It contains ads and optional in-app purchases.",
+      "analysis": {
+        "app_key": "google:com.studioadept.holdthewall",
+        "summary_ko": "Hold The Wall은 몰려오는 좀비 무리로부터 성벽을 방어하는 사이드 뷰 방식의 방치형 게임입니다. 플레이어는 성벽을 쌓고 병사를 배치하여 좀비가 성벽을 넘어오지 못하게 막아야 합니다. 다양한 병과와 스킬을 활용하여 전략적으로 방어하며, 도시를 이동하며 더 강력한 좀비와 보스를 상대하게 됩니다.",
+        "features_ko": [
+          "성벽을 쌓고 병사를 배치하여 몰려오는 좀비를 방어합니다.",
+          "소총수, 포수, 저격수 등 다양한 병과를 선택하여 전략적으로 배치합니다.",
+          "에어스트라이크, 테슬라 탄 등 강력한 스킬을 사용하여 위기를 극복합니다.",
+          "병사를 레벨업하여 더 강력한 공격력과 외형 변화를 확인합니다.",
+          "다양한 도시와 환경에서 새로운 좀비와 보스 타이탄을 상대합니다.",
+          "방치형 요소가 포함되어 게임을 끄고 있어도 병사들이 자동으로 전투를 수행합니다."
+        ],
+        "noteworthy_ko": "좀비가 성벽을 타고 올라와 '살아있는 산'을 형성한다는 독특한 물리적 연출이 게임의 핵심 재미 요소입니다. 방치형 게임임에도 불구하고 스킬 사용 타이밍과 병사 배치를 통해 전략적 개입을 유도한 점이 흥미롭습니다.",
+        "development_ko": "핵심은 좀비의 이동 및 쌓임 물리 연산과 병사의 공격 로직입니다. 다양한 병과와 스킬의 밸런스 설계가 중요하며, 방치형 보상 시스템 구현이 필요합니다. 도시별 환경 변화와 보스전 연출을 위한 리소스 관리 체계가 제작 부담의 큰 부분을 차지합니다.",
+        "idea_ko": "좀비가 성벽을 넘어왔을 때 성벽 내부에서 시민들이 직접 방어에 참여하는 '시민 방어전' 시스템입니다.",
+        "highlights_ko": [
+          "좀비가 쌓이는 독특한 물리 연출과 전략적 방어.",
+          "다양한 병과와 스킬을 활용한 방치형 전투 시스템."
+        ],
+        "systems_ko": [
+          "좀비 물리 및 이동 AI",
+          "병사 공격 및 배치 시스템",
+          "스킬 관리 및 쿨타임 로직",
+          "방치형 보상 계산기",
+          "레벨 및 보스전 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다수의 좀비 객체를 동시에 처리하는 물리 연산과 병사들의 공격 로직을 최적화하는 것이 어렵습니다. 또한 다양한 병과와 스킬 간의 밸런스를 맞추는 작업이 매우 복잡합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "좀비 이동 및 성벽 충돌 로직",
+            "기본 병사 배치 및 공격",
+            "방치형 보상 시스템"
+          ],
+          "defer": [
+            "다양한 스킬 및 보스전",
+            "도시별 환경 변화"
+          ],
+          "risks": [
+            "다수 객체 처리 시 성능 저하",
+            "전투 밸런스 조절 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "시민 방어전",
+            "concept": "좀비가 성벽을 넘었을 때 성벽 내부의 시민들이 무기를 들고 직접 방어에 참여합니다. 성벽이 뚫려도 게임이 바로 끝나지 않고 마지막 저항을 할 수 있습니다.",
+            "first_step": "성벽 내부 영역을 정의하고 좀비가 침입했을 때 시민 객체를 생성하는 로직을 구현합니다."
+          },
+          {
+            "title": "병사 조합 시너지",
+            "concept": "특정 병과 조합을 배치하면 공격 속도나 사거리가 증가하는 시너지 시스템입니다. 전략적인 병사 배치를 유도합니다.",
+            "first_step": "병사 배치 정보를 저장하고 조합에 따른 보너스 수치를 계산하는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 핵심 루프와 객체 지향 프로그래밍을 배우기에 좋습니다. 물리 연산을 활용한 게임 플레이를 구현해보고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "좀비가 쌓이는 물리 연산의 구체적인 구현 방식이나 병사들의 공격 우선순위 로직은 알 수 없습니다. 실제 게임 플레이를 통해 전투의 흐름을 분석해야 합니다.",
+        "name": "Hold The Wall: Zombie Siege",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.studioadept.holdthewall&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-13"
     }
   }
 }

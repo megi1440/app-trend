@@ -38099,6 +38099,176 @@
         "thoughtsTokenCount": 3544,
         "serviceTier": "standard"
       }
+    },
+    "google:com.camera.filter.finger.handtracking": {
+      "app_key": "google:com.camera.filter.finger.handtracking",
+      "name": "Hand Tracking: Magic Effects",
+      "developer": "Doly Studio",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.camera.filter.finger.handtracking&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.camera.filter.finger.handtracking",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 소개문에 따르면 본 앱은 전면/후면 카메라를 통해 실시간으로 사용자의 손 추적 및 손가락 제스처를 인식하여 시각적 필터 영역을 제어하거나 마법 효과 및 캐릭터를 합성하는 창의적인 카메라 앱입니다. AI 해석에 따르면 이는 컴퓨터 비전 기술을 모바일 카메라 인터페이스에 결합해 제스처 기반의 몰입형 시각 효과를 제공하는 툴입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 엄지와 검지로 4점 프레임을 구성해 안팎 반전 필터를 적용하고, 매트릭스·글리치·네온 등의 실시간 필터와 손가락 캐릭터 추적, 숏폼 녹화 및 공유 기능을 제공합니다.",
+          "한계점: 사용된 비전 처리 엔진(예: MediaPipe, OpenCV 등)이나 저조도 환경에서의 추적 안정성, 수익화 구조 등 기술적/사업적 세부 사항은 스토어 설명만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "마우스나 터치스크린 조작 대신 손가락 제스처를 실시간 공간 제어 도구로 활용한 비접촉식 인터랙티브 UX.",
+          "카메라 프레임의 안팎을 분리하여 다른 시각 효과를 적용하는 공간적 대비 연출 아이디어."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "에어 프레젠터: 손끝 스포트라이트",
+            "core_idea_ko": "스마트폰으로 문서나 칠판을 촬영하며 강의 또는 발표를 녹화할 때, 손가락 제스처만으로 가상 레이저 포인터, 돋보기, 하이라이트 박스를 실시간 제어하는 모바일 강의 녹화 및 유틸리티 앱입니다.",
+            "what_to_keep_ko": "손가락의 위치와 4점 프레임을 실시간으로 추적하여 화면의 특정 영역을 지정하고 제어하는 핵심 비전 인터랙션 기술을 계승합니다.",
+            "what_to_change_ko": "단순한 시각 효과 필터 제공에서 벗어나, 학습 및 발표 환경에서 실시간 주석과 화면 확장을 돕는 생산성 도구로 목적과 규칙을 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰을 거치대에 놓고 칠판을 비춘 뒤, 발표 중 손가락으로 프레임을 만들면 해당 구간만 확대되거나 형광펜 효과가 적용되며 제스처로 녹화가 제어되는 흐름입니다.",
+            "key_features_ko": [
+              "손가락 4점 프레임 기반 실시간 화면 부분 확대 및 돋보기",
+              "엄지-검지 제스처로 작동하는 가상 레이저 포인터 및 하이라이트 주석",
+              "손동작 인식 기반 비접촉식 녹화 시작 및 정지 제어"
+            ],
+            "solo_mvp_and_effort_ko": "Android CameraX와 경량 손 추적 라이브러리를 결합하여 카메라 프리뷰 위에 오버레이 캔버스를 렌더링하는 프로토타입 구현. UI는 최소화하고 추적 레이턴시 최적화에 집중.",
+            "strengths_limits_ko": "교사와 크리에이터에게 실용적인 가치를 제공하나, 흔들리는 환경이나 복잡한 배경에서 손가락 인식 안정성을 확보하는 것이 과제입니다."
+          },
+          {
+            "title_ko": "핑거 피트니스: 스마트 손가락 재활·체조",
+            "core_idea_ko": "스마트폰 카메라를 통해 손가락 관절 움직임과 대칭성을 실시간으로 분석하여, 미니게임 형태의 손가락 스트레칭과 운동 가이드를 제공하는 모바일 헬스케어 유틸리티 앱입니다.",
+            "what_to_keep_ko": "실시간 카메라 기반 손가락 관절 추적 및 제스처 인식 알고리즘의 응용 가능성을 계승합니다.",
+            "what_to_change_ko": "엔터테인먼트 촬영 목적을 배제하고, 손가락 유연성과 반응 속도를 측정하고 개선하는 시니어 및 직장인 맞춤형 손 스트레칭 도구로 재구성합니다.",
+            "mobile_use_or_play_ko": "사용자가 폰을 거치하고 손바닥을 펼치면, 화면 가이드에 맞춰 손가락을 벌리거나 오므리는 동작을 수행하고 실시간 판정과 성공 피드백을 받는 흐름입니다.",
+            "key_features_ko": [
+              "손가락 랜드마크 기반 실시간 가동 범위 및 대칭성 측정",
+              "단계별 손가락 스트레칭 및 미니게임형 피드백 루프",
+              "일일 운동 기록 및 손 건강 리포트 제공"
+            ],
+            "solo_mvp_and_effort_ko": "단일 카메라 프리뷰 위에 손가락 랜드마크를 그리고 정해진 제스처를 판정하는 기본 로직 구현. UI 디자인 부담이 적어 1인 개발 용이.",
+            "strengths_limits_ko": "손목 터널 증후군 예방 등 명확한 실용 가치가 있으나, 의료 기기로 오인되지 않도록 범위를 피트니스/웰니스에 국한해야 하는 마케팅적 한계 존재."
+          },
+          {
+            "title_ko": "에어 캔버스: 증강현실 3D 스케치",
+            "core_idea_ko": "공중에서 손가락을 움직이는 대로 빛나는 네온 라인이나 디지털 스티커가 카메라 공간에 고정되어 남는 AR 드로잉 및 크리에이티브 콘텐츠 제작 앱입니다.",
+            "what_to_keep_ko": "손가락 움직임을 추적하여 실시간으로 화면 위에 시각 효과를 렌더링하는 핵심 비전 파이프라인과 창의적 표현 방식을 계승합니다.",
+            "what_to_change_ko": "사전 제작된 필터를 수동으로 켜는 방식을 넘어, 사용자의 손가락 궤적 자체가 드로잉 브러시가 되어 공간에 직접 그림을 그리거나 메모를 남기는 AR 스케치 도구로 확장합니다.",
+            "mobile_use_or_play_ko": "사용자가 스마트폰 카메라를 특정 공간에 비추고 검지 손가락으로 공중에 선을 그리면, 카메라 뷰 내에 반짝이는 네온 라인이 유지되고 이를 영상으로 저장해 공유하는 흐름입니다.",
+            "key_features_ko": [
+              "검지 손가락 궤적 추적 기반 실시간 에어 드로잉 렌더링",
+              "공간에 고정되는 AR 디지털 메모 및 스티커 배치",
+              "드로잉 과정 타임랩스 녹화 및 숏폼 공유 최적화"
+            ],
+            "solo_mvp_and_effort_ko": "카메라 뷰포트 좌표계에서 손가락 끝점의 연속 좌표를 받아 Canvas에 드로잉 궤적을 남기는 오버레이 구현. 물리 엔진 없이 2D 스크린 좌표계 기반으로 구현하여 난이도 조절.",
+            "strengths_limits_ko": "시각적 재미와 SNS 공유 유발 효과가 크지만, 모바일 단일 시점 특성상 3D 공간 깊이감을 완벽히 구현하기 어려워 시각적 왜곡이 발생할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어 모두 원본의 실시간 손 추적 기술을 계승하되, 1안은 교육/발표용 생산성 유틸리티로, 2안은 손가락 재활/헬스케어로, 3안은 AR 에어 드로잉 크리에이티브 툴로 각각 목적을 다변화했습니다. 1안은 타겟이 명확하고 실용적이지만 영상 처리와 UI 동기화 부담이 있고, 2안은 헬스케어로서 가치가 높으나 의료 규제 및 정확성 검증이 과제입니다. 3안은 원본의 '창의적 시각 효과 제작'이라는 장르적 뿌리와 가장 맞닿아 있으면서도 인터랙션을 수동 필터 선택에서 직접 그리기로 진화시켜 사용자 몰입감을 극대화합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작이 가진 시각적 효과와 창의적 콘텐츠 제작이라는 핵심 매력을 가장 발전적으로 계승하면서도, 단순한 필터 적용을 넘어 '공간에 그림을 그리는' 능동적 인터랙션으로 확장했기 때문입니다. 안드로이드 환경에서 CameraX와 가벼운 비전 라이브러리를 결합해 1인 개발자가 MVP를 구현하기에 현실적이며, 숏폼 공유 플랫폼에서의 바이럴 잠재력이 가장 높습니다. 다만 단일 카메라 시점에서의 깊이감 한계를 극복하는 UI적 타협안 마련이 불확실성으로 남습니다.",
+        "next_questions_ko": [
+          "단일 카메라 프레임에서 손가락의 빠른 움직임 발생 시 비전 추적 라이브러리의 레이턴시와 발열 수준은 어느 정도인가?",
+          "2D 스크린 좌표계 위에 드로잉 궤적을 남길 때 카메라 흔들림을 보정할 수 있는 간단한 필터링 알고리즘 적용 방안은 무엇인가?",
+          "생성된 에어 드로잉 영상을 소셜 플랫폼에 공유할 때 별도의 인코딩 모듈이 필요한가, 아니면 표준 MediaRecorder로 충분한가?"
+        ]
+      },
+      "brief_at": "2026-12-13T15:24:20+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 2387,
+        "candidatesTokenCount": 2275,
+        "totalTokenCount": 8190,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2387
+          }
+        ],
+        "thoughtsTokenCount": 3528,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.camera.filter.finger.handtracking",
+        "product_kind": "app",
+        "selected_concept_title_ko": "에어 캔버스: 증강현실 3D 스케치",
+        "project_goal_and_audience_ko": "스마트폰 카메라 공간 속에서 손가락 제스처만으로 빛나는 선과 AR 메모를 자유롭게 그려 숏폼 콘텐츠로 제작하고 싶은 크리에이터와 일반 사용자를 위한 모바일 AR 드로잉 앱입니다. 물리적 터치 없이 공중에 그림을 그리는 시각적 몰입감과 독창적인 SNS 공유 가치를 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 실시간 손가락 추적 및 비전 제어 파이프라인이라는 핵심 경험을 충실히 계승합니다. 반면, 단순 필터 선택 방식을 탈피하여 손가락 궤적을 2D/3D 오버레이 캔버스의 드로잉 브러시로 직접 활용하는 능동적 AR 스케치 기능으로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자는 카메라 뷰를 켠 후 검지 손가락을 세워 공중에 자유롭게 곡선을 그립니다. 앱은 실시간으로 손가락 끝점의 스크린 좌표를 추적하여 화면 위에 빛나는 네온 라인을 실시간 오버레이로 렌더링합니다. 그리기를 멈추면 선이 해당 공간에 고정되며, 녹화 버튼을 눌러 타임랩스 영상을 저장하고 공유할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 손가락 궤적 추적 및 브러시 렌더링",
+            "user_action_and_behavior_ko": "검지 손가락의 움직임을 추적하여 이동 경로에 따라 부드러운 네온 브러시 선을 화면에 그려나감. 시각적 몰입감 제공.",
+            "practical_implementation_ko": "Android ML Kit Hand Landmark 라이브러리를 활용해 검지 끝 좌표를 추출하고, 커스텀 Canvas 뷰 또는 투명 오버레이에 선을 누적 드로잉."
+          },
+          {
+            "feature_ko": "AR 공간 고정 및 캔버스 초기화",
+            "user_action_and_behavior_ko": "그려진 선들이 카메라 프리뷰 위에 고정되도록 유지하며, 특정 제스처로 전체 캔버스를 클리어.",
+            "practical_implementation_ko": "좌표 리스트를 메모리 상에 유지하다가 초기화 명령이나 제스처 인식 결과에 따라 리스트를 리셋하는 상태 관리 로직 구현."
+          },
+          {
+            "feature_ko": "타임랩스 동영상 녹화 및 내보내기",
+            "user_action_and_behavior_ko": "드로잉 과정 전체를 영상으로 캡처하여 로컬 저장소에 저장하고 외부 공유 연동.",
+            "practical_implementation_ko": "프리뷰와 오버레이 레이어를 합쳐 인코딩하는 캡처 파이프라인을 활용하여 MP4 파일 생성 및 갤러리 등록."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 카메라 뷰 및 AR 드로잉 화면",
+            "contents_and_actions_ko": "실시간 카메라 프리뷰, 브러시 색상/두께 선택 UI, 녹화 및 초기화 버튼. 손가락 제스처로 드로잉 수행."
+          },
+          {
+            "screen_ko": "결과물 프리뷰 및 공유 화면",
+            "contents_and_actions_ko": "녹화된 숏폼 영상 재생, 로컬 저장 완료 안내, 소셜 미디어 공유 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android Native(Kotlin) 기반으로 개발합니다. 카메라 제어에는 CameraX, 실시간 손 추적에는 Google ML Kit Hand Landmark API를 채택하여 안정성과 개발 속도를 높입니다. 렌더링은 가벼운 커스텀 SurfaceView 혹은 Canvas 오버레이를 사용하여 1인 개발자가 복잡한 3D 엔진 없이 구현할 수 있도록 합니다.",
+        "data_and_storage_ko": [
+          "드로잉 스트로크 데이터 객체(StrokeModel): 브러시 색상, 두께, 좌표 배열(List<PointF>)을 메모리에 저장하며 세션 종료 시 소멸.",
+          "사용자 설정 데이터(UserPreferences): 선호하는 브러시 색상 및 기본 효과 모드를 Jetpack DataStore에 영구 저장.",
+          "생성된 미디어 파일: 녹화된 MP4 영상 파일 및 스냅샷 이미지를 앱 전용 외부 캐시 디렉토리에 저장하고 MediaStore를 통해 갤러리에 등록."
+        ],
+        "mvp_scope_ko": "카메라 프리뷰 상에서 검지 손가락 단일 추적을 이용한 네온 라인 드로잉, 간단한 화면 녹화 기능까지만 포함합니다. 멀티 컬러 브러시, 3D AR 오브젝트 배치, 고급 필터 등은 MVP 이후 단계로 제외하여 개발 복잡도를 낮춥니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 카메라 프리뷰 및 ML Kit 손 추적 연동",
+            "deliverable_and_check_ko": "CameraX로 실시간 카메라 화면을 띄우고, ML Kit로 검지 손가락 끝 좌표를 인식하여 로그 및 디버그 포인트로 확인."
+          },
+          {
+            "stage_ko": "2단계: 2D Canvas 오버레이 드로잉 구현",
+            "deliverable_and_check_ko": "추적된 좌표를 연결하여 화면 위에 선을 그리는 궤적 렌더링 로직 구현 및 드로잉 반응 속도 확인."
+          },
+          {
+            "stage_ko": "3단계: 비디오 녹화 및 갤러리 저장 기능 구현",
+            "deliverable_and_check_ko": "프리뷰와 오버레이가 합쳐진 화면을 동영상 파일로 인코딩하고 기기 갤러리에 정상 저장되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "다양한 브러시 효과(불꽃, 별가루, 물방울), AI가 손끝 그림을 인식하여 정교한 도형이나 3D 모델로 변환하는 기능, 멀티유저 협동 AR 드로잉.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기 사양에 따른 손 추적 지연(Latency) 문제: 저사양 기기에서 프레임 드랍 발생 시 드로잉 끊김 현상 완화 방안 검토 필요.",
+          "단일 카메라 시점의 3D 공간 깊이감 한계: 2D 스크린 좌표 기반 드로잉의 시각적 위화감을 줄이기 위한 UI적 가이드라인 결정 필요.",
+          "실제 구현 및 성능 테스트가 완료되지 않은 개발 설계 초안임."
+        ],
+        "draft_status_ko": "본 문서는 에어 캔버스 앱의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며, 실제 구현 및 성능 최적화, 플레이테스트가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-13T15:24:45+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 3112,
+        "candidatesTokenCount": 1701,
+        "totalTokenCount": 7896,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3112
+          }
+        ],
+        "thoughtsTokenCount": 3083,
+        "serviceTier": "standard"
+      }
     }
   }
 }

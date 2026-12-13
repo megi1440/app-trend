@@ -31180,6 +31180,179 @@
         "thoughtsTokenCount": 3579,
         "serviceTier": "standard"
       }
+    },
+    "apple:1244625890": {
+      "app_key": "apple:1244625890",
+      "name": "ApowerMirror- Screen Mirroring",
+      "developer": "Apowersoft Limited",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/apowermirror-screen-mirroring/id1244625890?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1244625890",
+        "product_kind": "app",
+        "original_experience_ko": "원본 앱 'ApowerMirror'는 스마트폰 화면을 PC나 Smart TV로 실시간 미러링하고, PC의 마우스나 키보드 또는 다른 스마트폰을 통해 모바일 기기를 원격 제어할 수 있는 크로스플랫폼 도구 앱입니다. 스토어 소개에 기반한 사실은 다기기 미러링, 네트워크가 다른 환경에서의 AirCast 기능, 파일 전송 및 스트리밍 지원입니다. 단, 내부 인코딩 프로토콜이나 저지연 구현 방식 같은 세부 기술은 공개되지 않았습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 스마트폰 화면을 PC/TV로 미러링하며, PC에서 모바일 기기를 마우스와 키보드로 제어할 수 있음.",
+          "스토어 사실: 서로 다른 네트워크 간 화면 공유를 지원하는 AirCast 기능과 다기기 동시 스트리밍 기능 제공.",
+          "해석의 한계: 저지연 영상 스트리밍을 달성하기 위한 구체적인 인코딩/디코딩 아키텍처나 P2P 릴레이 서버 구조는 외부에서 관측 불가능함."
+        ],
+        "valuable_elements_ko": [
+          "이종 기기(모바일-PC-TV) 간의 매끄러운 실시간 화면 스트리밍 브리지 역할.",
+          "원격지에서 마우스 클릭 및 터치 이벤트를 모바일 기기에 정확히 매핑하여 제어하는 입력 동기화 메커니즘.",
+          "복잡한 네트워크 환경을 우회하여 세션을 연결하는 확장성 있는 연결 관리."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "모바일 팀원 주도 페어 프로그래밍 및 UI 리뷰 보드",
+            "core_idea_ko": "스마트폰 및 태블릿 화면 미러링 기술을 응용하여, 모바일 UI/UX 디자이너나 개발자가 자신의 모바일 기기 화면을 팀원들과 실시간으로 공유하고, 원격에서 터치 포인터와 음성으로 직접 피드백을 주고받는 모바일 중심 원격 협업 도구 앱입니다.",
+            "what_to_keep_ko": "서로 다른 기기 간 실시간 화면 송출 및 원격지에서의 터치/포인터 입력 동기화 기술을 계승합니다.",
+            "what_to_change_ko": "단순 미러링을 넘어 모바일 프로토타입 검토에 특화된 실시간 제스처 하이라이트, UI 주석(Annotation) 드로잉 레이어, 음성 메모 연동 기능을 결합합니다.",
+            "mobile_use_or_play_ko": "사용자가 모바일 앱 디자인 시안을 띄우고 협업 세션을 생성하면, 원격의 팀원이 링크로 접속하여 화면을 보며 특정 UI 요소를 터치 펜으로 지칭하거나 코멘트를 남겨 실시간으로 피드백을 확인합니다.",
+            "key_features_ko": [
+              "WebRTC 기반 저지연 모바일 화면 스트리밍",
+              "원격 터치 좌표 동기화 및 멀티 포인터 표시",
+              "화면 위에 직접 그릴 수 있는 실시간 주석(Annotation) 레이어"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 WebRTC SDK를 활용하여 1:1 모바일 화면 공유 및 터치 좌표 전송 기능 중심의 MVP를 구현합니다. 인코딩 최적화는 외부 SDK로 대체하여 개발 부담을 낮춥니다.",
+            "strengths_limits_ko": "장점은 모바일 프로토타입 피드백에 최적화되어 있다는 점이며, 약점은 기존 범용 화상회의 솔루션(Zoom 등)과의 차별성을 뚜렷하게 입증해야 하는 과제가 있습니다."
+          },
+          {
+            "title_ko": "시니어 디지털 격차 해소를 위한 원격 가이드 '도와줄게요'",
+            "core_idea_ko": "원격 제어와 화면 공유 기능을 활용하여, 스마트폰 조작에 어려움을 겪는 시니어 세대의 스마트폰 화면을 보호자나 전문 서포터가 원격으로 보며 직접 터치 가이드와 시각적 화살표로 조작법을 교육하고 지원하는 상생형 원격 지원 앱입니다.",
+            "what_to_keep_ko": "스마트폰 화면의 실시간 원격 송출 및 외부 기기에서의 터치/입력 제어 구조를 계승합니다.",
+            "what_to_change_ko": "일반적인 PC-스마트폰 원격 제어에서 벗어나, 시니어 맞춤형 간편 연결 프로세스와 원격지에서 스마트폰 화면 위에 가이드 손가락/화살표 애니메이션을 띄워주는 시각적 교육 레이어를 추가합니다.",
+            "mobile_use_or_play_ko": "부모님이 스마트폰 사용 중 어려움을 겪을 때 '도움 요청' 버튼을 누르면 자녀에게 알림이 가고, 자녀가 접속하여 부모님 폰 화면을 보며 터치해야 할 위치를 화면 위의 시각 가이드로 안내합니다.",
+            "key_features_ko": [
+              "간편 세션 연결 코드 및 원터치 연결 시스템",
+              "시각적 터치 가이드 및 제스처 애니메이션 오버레이",
+              "원격 제어 권한 온/오프 스위치 및 보안 프라이버시 모드"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaProjection API와 Accessibility Service를 활용해 화면 캡처 및 터치 주입 기초 구조를 구현합니다. 복잡한 권한 설정 UX를 간소화하는 데 집중합니다.",
+            "strengths_limits_ko": "장점은 명확한 타겟 유저층과 실생활에서의 높은 사회적 유용성입니다. 약점은 안드로이드 보안 정책상 원격 입력 제어(Accessibility API) 규제에 따른 구현 제약과 권한 승인 UX의 복잡성입니다."
+          },
+          {
+            "title_ko": "모바일 게임 크리에이터용 온디바이스 스트리밍 스튜디오",
+            "core_idea_ko": "모바일 게임 화면을 외부로 송출하는 것을 넘어, 모바일 기기 자체에서 게임 플레이와 실시간 채팅 오버레이, 스트리밍 제어 패널을 한 화면에서 통합 관리할 수 있는 모바일 전용 스트리밍 오버레이 컨트롤러 앱입니다.",
+            "what_to_keep_ko": "모바일 게임 환경에서의 매끄러운 화면 캡처 및 다중 스트리밍 송출 기반을 계승합니다.",
+            "what_to_change_ko": "단순히 화면을 PC로 보내는 방식에서 벗어나, 모바일 단독으로 게임 화면 위에 투명 채팅 위젯과 방송 제어 패널을 띄워 게임 전환 없이 방송을 관리하도록 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 모바일 게임을 실행하고 앱을 켜면, 게임 화면 위에 투명한 채팅 위젯과 스트리밍 제어 패널이 오버레이되어 게임을 끄지 않고도 실시간 시청자 반응을 모니터링하고 제어합니다.",
+            "key_features_ko": [
+              "인앱 화면 캡처 및 RTMP 스트리밍 송출 파이프라인",
+              "시스템 오버레이 권한 기반 투명 채팅 위젯",
+              "게임 조작과 오버레이 조작의 터치 입력 영역 분리"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaProjection과 SYSTEM_ALERT_WINDOW 권한을 결합하여 로컬 화면 녹화 및 투명 오버레이 뷰어 중심의 MVP를 구현합니다.",
+            "strengths_limits_ko": "장점은 모바일 게임 크리에이터들의 실질적인 니즈를 저격한다는 점이며, 약점은 고사양 게임 실행 시 발열 및 인코딩 성능 부하 관리 문제입니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(페어 프로그래밍 협업)은 생산성 및 UI 검토에 초점을 맞추어 WebRTC 활용도가 높으나 기존 화상회의 툴과 경쟁해야 합니다. 2안(시니어 디지털 교육 지원)은 사회적 효용이 크고 타겟이 명확하지만 안드로이드 접근성 권한 제약이라는 기술적/정책적 허들이 있습니다. 3안(모바일 게임 스트리밍 오버레이)은 크리에이터 시장을 타겟으로 하며 오버레이와 스트리밍 제어에 특화되어 있으나 하드웨어 부하가 큽니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "ApowerMirror가 가진 '원격 제어 및 화면 미러링'의 본질적 가치를 가장 감동적이고 실생활에 유용한 문제 해결(디지털 격차 해소)로 확장했습니다. 모바일 원격 지원이라는 명확한 목적성이 있어 1인 개발 MVP 단계에서 핵심 기능에 집중하기 좋으며, 향후 확장성도 뛰어납니다. 다만 Android Accessibility API 제약이라는 과제가 남습니다.",
+        "next_questions_ko": [
+          "안드로이드 OS에서 서드파티 앱이 원격으로 터치 이벤트를 주입하기 위해 필요한 Accessibility Service 권한 획득 및 보안 정책 대응 방안은 무엇인가?",
+          "원격 미러링 시 발생하는 지연 시간(Latency)을 1초 이내로 줄이기 위해 어떤 경량 인코딩 프로토콜을 선택할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-13T15:18:33+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 2042,
+        "candidatesTokenCount": 2239,
+        "totalTokenCount": 7149,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2042
+          }
+        ],
+        "thoughtsTokenCount": 2868,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1244625890",
+        "product_kind": "app",
+        "selected_concept_title_ko": "시니어 디지털 격차 해소를 위한 원격 가이드 '도와줄게요'",
+        "project_goal_and_audience_ko": "스마트폰 조작에 어려움을 겪는 시니어(부모님)와 이들을 원격에서 지원해야 하는 보호자(자녀)를 위한 모바일 앱입니다. 복잡한 IT 기기 사용법을 물어볼 때 화면을 보며 직관적으로 가이드받을 수 있어 디지털 격차를 해소하고 세대 간 소통을 돕습니다.",
+        "source_relation_and_difference_ko": "원본의 실시간 화면 미러링 및 원격 입력 제어 핵심 기술을 계승하되, 일반 업무/게임용이 아닌 '시니어 세대 맞춤형 시각적 교육 가이드 레이어와 간편 원터치 연결 프로세스'라는 새로운 목적과 사용성을 결합했습니다.",
+        "core_user_experience_ko": "부모님이 앱을 켜고 큰 버튼의 '도움 요청'을 누르면 자녀에게 알림이 전송됩니다. 자녀가 접속하면 부모님의 스마트폰 화면이 자녀의 화면에 실시간으로 표시되며, 자녀가 스마트폰 화면 위로 화살표나 손가락 애니메이션을 띄워 터치할 위치를 시각적으로 가르쳐 주어 부모님이 스스로 조작법을 익히도록 유도합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "간편 세션 연결 및 알림 시스템",
+            "user_action_and_behavior_ko": "시니어가 복잡한 설정 없이 원터치로 연결 코드를 생성하고 자녀에게 카카오톡 등으로 공유하면, 자녀는 알림을 통해 즉시 세션에 진입합니다.",
+            "practical_implementation_ko": "Firebase Cloud Messaging(FCM)을 활용하여 푸시 알림을 구현하고, 짧은 6자리 숫자 기반의 임시 세션 토큰으로 WebRTC 시그널링 서버를 연동합니다."
+          },
+          {
+            "feature_ko": "시각적 가이드 및 제스처 오버레이",
+            "user_action_and_behavior_ko": "자녀가 원격 화면 위를 터치하거나 드래그하면 부모님 화면에 실시간으로 애니메이션 화살표와 터치 포인트가 표시되어 직관적인 가이드를 제공합니다.",
+            "practical_implementation_ko": "Android MediaProjection API로 화면을 캡처하여 WebRTC를 통해 스트리밍하고, 상단에 투명한 오버레이 뷰(WindowManager)를 띄워 원격 입력 좌표를 시각화합니다."
+          },
+          {
+            "feature_ko": "프라이버시 보호 및 권한 제어 스위치",
+            "user_action_and_behavior_ko": "금융 앱 등 민감한 화면 진입 시 부모님이 언제든 원격 제어 화면 공유를 일시 중지하거나 차단할 수 있습니다.",
+            "practical_implementation_ko": "로컬 상태 관리를 통해 미러링 스트림 트랙(Video Track)을 일시적으로 비활성화(mute)하는 기능을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 화면",
+            "contents_and_actions_ko": "'도와주세요(부모님 모드)'와 '도와줄게요(자녀 모드)'를 선택하는 큼직한 버튼 제공 및 현재 연결 상태 표시."
+          },
+          {
+            "screen_ko": "원격 세션 연결 대기 화면",
+            "contents_and_actions_ko": "연결 코드 생성, QR코드 표시, 원터치 공유 버튼 및 연결 요청 수락/거절 팝업."
+          },
+          {
+            "screen_ko": "실시간 원격 지원 화면",
+            "contents_and_actions_ko": "상대방의 화면 스트림 출력, 화면 위 시각적 제스처 렌더링, 오디오 통화 토글 및 종료 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Android 네이티브(Kotlin) 환경을 기반으로 WebRTC 오픈소스 라이브러리를 활용하여 저지연 P2P 스트리밍을 구현합니다. 화면 캡처는 MediaProjection API를 사용하고, 시각적 제스처 전달은 DataChannel을 통해 실시간 좌표 데이터를 교환하는 구조를 채택합니다. 대안으로는 상용 원격 지원 SDK(예: Agora, Twilio)를 고려할 수 있으나 MVP 단계에서는 WebRTC 오픈소스로 직접 구현하여 비용을 절감합니다.",
+        "data_and_storage_ko": [
+          "User Session Profile: 사용자 역할(시니어/보호자), 닉네임, 매칭 토큰 정보를 로컬 SharedPreferences 및 임시 메모리에 저장.",
+          "Signal Data: WebRTC 연결을 위한 SDP Offer/Answer 및 ICE Candidate는 시그널링 서버(Node.js 최소 구현)를 통해 임시 중계되며 영구 저장하지 않음."
+        ],
+        "mvp_scope_ko": "복잡한 전체 제어 기능 및 원격 터치 주입(Accessibility Service 제약 대응)은 MVP에서 제외하고, '화면 실시간 공유 + 자녀의 화면 위 시각적 제스처 드로잉(화살표 오버레이) + 음성 통화 연결' 기능에만 집중합니다. 이 범위만으로도 시니어 교육용 프로토타입의 핵심 가치를 충분히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 화면 캡처 및 전송 프로토타입",
+            "deliverable_and_check_ko": "Android MediaProjection API를 이용해 내 스마트폰 화면을 로컬에서 캡처하여 WebRTC 피어로 전송 가능한지 확인."
+          },
+          {
+            "stage_ko": "2단계: 세션 연결 및 시그널링 구현",
+            "deliverable_and_check_ko": "간단한 6자리 코드 입력을 통해 두 기기 간 P2P 채널이 수립되고 영상 스트림이 정상적으로 수신되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 오버레이 가이드 및 UI 연동",
+            "deliverable_and_check_ko": "원격지에서 화면을 터치했을 때 상대방 화면에 화살표 애니메이션이 올바른 좌표에 그려지는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 원격 터치 제어(Accessibility 기반 자동 입력), 자주 묻는 질문(FAQ) 가이드 북 연동, 원격 지원 중 실시간 음성/화상 채팅 통합.",
+        "risks_and_open_decisions_ko": [
+          "Android OS 버전별 MediaProjection 권한 팝업 반복 노출 문제에 대한 UX적 완화 방안 필요.",
+          "시니어 사용자가 앱을 조작하는 과정 자체의 허수를 줄이기 위한 온보딩 프로세스 설계 검증 필요.",
+          "P2P 연결이 원활하지 않은 NAT 환경에서의 STUN/TURN 서버 구축 비용 및 안정성 확인 과제."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-13T15:18:43+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 2773,
+        "candidatesTokenCount": 1737,
+        "totalTokenCount": 4510,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2773
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   }
 }

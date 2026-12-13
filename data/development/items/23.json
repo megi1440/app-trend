@@ -34892,6 +34892,537 @@
         "thoughtsTokenCount": 2276,
         "serviceTier": "standard"
       }
+    },
+    "google:co.instinct.mobile": {
+      "app_key": "google:co.instinct.mobile",
+      "name": "Instinct",
+      "developer": "Instinct App",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=co.instinct.mobile&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:co.instinct.mobile",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 소개에 따르면, Instinct는 사용자의 작업과 우선순위를 이해하고 메신저 인터페이스를 통해 일상적인 업무를 대신 처리해 주는 개인 비서 앱입니다. AI 해석에 따르면 고도의 자연어 처리와 외부 API 연동, 보안 저장소를 기반으로 사용자의 맥락을 학습하고 실행하는 구조로 추정됩니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 텍스트, 사진, 음성 메시지 입력 지원, 캘린더 및 외부 서비스 연동, 보안 저장소(Vault)를 통한 정보 보관, 신뢰하는 인맥 간 비서 연동 기능이 명시되어 있습니다.",
+          "한계점: 구체적인 AI 모델의 아키텍처, 외부 서비스 API 연동 방식, 결제 및 민감한 작업 승인 로직의 기술적 실체는 스토어 정보만으로 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "메신저 기반 단일 인터페이스: 복잡한 메뉴 구조를 없애고 채팅으로 모든 업무를 지시할 수 있는 직관적인 UX.",
+          "사용자 승인 기반 자동화: 민감한 결제나 작업 전 반드시 사용자의 확인을 거치는 안전장치 메커니즘.",
+          "맥락 통합 관리: 캘린더, 연락처, 이메일 등의 파편화된 정보를 하나의 비서 문맥으로 묶어주는 연결성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "프로젝트 메이트: 1인 크리에이터용 일정·작업 조율 챗봇",
+            "core_idea_ko": "일반적인 범용 비서 대신 1인 크리에이터의 콘텐츠 제작 스케줄, 자료 수집, 외부 협업자 조율에 특화된 메시지 기반 메이트 앱.",
+            "what_to_keep_ko": "복잡한 UI 없이 채팅으로 지시하고 문맥을 파악하는 메시지 인터페이스와, 중요 작업 승인 프로세스를 계승합니다.",
+            "what_to_change_ko": "범용적인 쇼핑·예매 기능 대신 영상 업로드 일정, 원고 마감, 참고 자료 링크 정리, 협업자와의 일정 싱크에 집중하도록 도메인을 좁힙니다.",
+            "mobile_use_or_play_ko": "사용자가 오늘 촬영할 아이디어 스크린샷과 메모를 챗봇에 전송하면, 챗봇이 기존 캘린더 마감일과 대조해 편집 일정을 자동 제안하고 승인을 요청한 뒤 승인 시 협업자에게 공유합니다.",
+            "key_features_ko": [
+              "콘텐츠 마감일 및 소재 링킹 자동화",
+              "협업자 간 메이트 릴레이 조율",
+              "자료 보관용 크리에이터 볼트"
+            ],
+            "solo_mvp_and_effort_ko": "범용 API 대신 구글 캘린더 API와 로컬 DB만 연동하고, LLM API를 활용해 텍스트 파싱을 구현하여 1인 개발이 가능하도록 범위를 최소화합니다.",
+            "strengths_limits_ko": "특화된 타겟층에게 실질적 유용성을 줄 수 있으나, 크리에이터들의 워크플로우에 완벽히 맞물리지 않으면 이탈률이 높을 수 있습니다."
+          },
+          {
+            "title_ko": "가족 총무: 다세대 가계부 및 일정 조율 비서",
+            "core_idea_ko": "가족 구성원들이 영수증 사진이나 지출 내역을 메시지로 던지면, AI 비서가 자동으로 분류하고 가족 간의 공금 및 일정 행사를 조율해 주는 협업형 가계부 비서 앱.",
+            "what_to_keep_ko": "신뢰하는 네트워크끼리 비서들을 연결하여 일정을 조율하는 기능과, 사진·텍스트를 자유롭게 던지는 메시지 인터페이스를 계승합니다.",
+            "what_to_change_ko": "개인 비서의 범위를 확장하여 가족 구성원 여러 명이 각각의 비서를 통해 공동 가계부와 가족 행사를 동기화하는 멀티 에이전트 협업 구조로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 마트 영수증 사진을 채팅창에 전송하면, 비서가 항목을 인식해 승인을 묻고, 승인 시 가족 공유 가계부에 반영되며 다른 가족의 비서에게 동기화됩니다.",
+            "key_features_ko": [
+              "영수증/문자 자동 파싱 및 지출 분류",
+              "가족 비서 간 상호 동기화 네트워크",
+              "공동 자금 승인 및 알림 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 금융 API 연동 대신 OCR 라이브러리와 로컬 SQLite 기반으로 영수증 텍스트 추출 및 수동 확인 프로세스를 구축해 구현 난이도를 낮춥니다.",
+            "strengths_limits_ko": "가족 단위의 실생활 밀착형 기능으로 확산성이 높지만, 개인정보 및 금융 데이터 보안에 대한 철저한 설계가 요구됩니다."
+          },
+          {
+            "title_ko": "스터디 페이스: 모임 및 스터디 목표 관리 챗봇 에이전트",
+            "core_idea_ko": "스터디 그룹이나 어학 공부 모임에서 학습 인증 자료를 채팅으로 올리면, AI 비서가 진도를 체크하고 다음 일정을 조율하며 그룹원들에게 공유해 주는 학습 매니저 앱.",
+            "what_to_keep_ko": "메시지를 통한 멀티모달 입력 처리와 사용자의 우선순위 및 일정을 추적하는 핵심 비서 경험을 계승합니다.",
+            "what_to_change_ko": "상업적 주문·예매 대신 학습 진도 관리, 과제 제출 인증, 스터디원 간 일정 투표 및 조율이라는 교육·생산성 도메인으로 최적화합니다.",
+            "mobile_use_or_play_ko": "사용자가 공부한 책 페이지 사진을 채팅으로 보내면, 비서가 진도를 기록하고 발표 자료 등록 여부를 제안하며 승인 시 스터디 그룹 캘린더에 반영됩니다.",
+            "key_features_ko": [
+              "학습 인증 사진 멀티모달 분석",
+              "스터디 그룹 비서 간 일정 투표 조율",
+              "주간 리포트 자동 생성"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 비전 모델이나 간단한 이미지 업로드 기능, 기본 채팅 UI를 결합하여 단기간에 MVP 구현이 가능합니다.",
+            "strengths_limits_ko": "명확한 타겟에게 어필할 수 있으나 스터디가 끝난 후 장기 체류 유도가 어려울 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 프로젝트 메이트는 1인 크리에이터의 업무 보조에 집중하여 개인 생산성을 극대화하며, 두 번째 가족 총무는 멀티 유저 간 비서 연동이라는 확장성에 중점을 둡니다. 세 번째 스터디 페이스는 학습 관리라는 뚜렷한 목적성에 특화되어 있습니다. 세 가지 모두 메시지 인터페이스와 승인 기반 자동화라는 원본의 장점을 공유하지만, 타겟 도메인과 확장 범위에서 차별화를 가집니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "프로젝트 메이트는 1인 개발자가 외부 복잡한 금융 및 예매 API 연동이라는 고위험 요소를 피하면서도, 캘린더와 LLM API만으로 현실적인 MVP를 구축할 수 있습니다. 크리에이터 생태계의 명확한 페인포인트를 건드려 1인 개발의 현실성과 서비스 차별성을 동시에 확보할 수 있습니다.",
+        "next_questions_ko": [
+          "LLM API를 활용할 때 사용자의 캘린더 및 로컬 데이터를 파싱하는 과정에서 발생하는 지연 시간과 비용을 어떻게 최적화할 것인가?",
+          "외부 협업자와의 비서 연동 시 보안 인증 및 데이터 동기화 프로토콜을 얼마나 간소화할 수 있는가?",
+          "메시지 기반 UI에서 사용자가 복잡한 수정을 원할 때 챗봇 인터페이스만으로 충분한 UX를 제공할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-13T15:20:33+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 1595,
+        "candidatesTokenCount": 1987,
+        "totalTokenCount": 6862,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1595
+          }
+        ],
+        "thoughtsTokenCount": 3280,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:co.instinct.mobile",
+        "product_kind": "app",
+        "selected_concept_title_ko": "프로젝트 메이트: 1인 크리에이터용 일정·작업 조율 챗봇",
+        "project_goal_and_audience_ko": "1인 유튜버, 블로거, 인플루언서 등 콘텐츠 제작과 일정을 혼자 관리하는 크리에이터들을 위한 모바일 챗봇 비서 앱. 아이디어 수집부터 마감일 조율, 협업자 연계까지 채팅 한 줄로 처리하여 생산성과 효율성을 높입니다.",
+        "source_relation_and_difference_ko": "원본 앱 'Instinct'의 핵심 경험인 '복잡한 UI 없는 단일 메시지 인터페이스'와 '중요 작업 전 사용자 승인 프로세스'를 그대로 계승합니다. 차별점으로는 범용적인 생활 편의 기능 대신 1인 크리에이터의 워크플로우에 특화하여 도메인을 좁혔습니다.",
+        "core_user_experience_ko": "사용자는 앱 실행 후 채팅 화면에서 오늘 떠오른 아이디어 스크린샷, 메모, 링크 등을 전송합니다. 챗봇은 내용을 분석하고 캘린더 마감일과 대조해 최적의 일정을 제안하며, 사용자가 승인하면 일정을 등록하고 협업자에게 공유합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "콘텐츠 마감일 및 소재 링킹 자동화",
+            "user_action_and_behavior_ko": "사용자가 텍스트, 이미지, 링크 등을 채팅으로 보내면 AI가 이를 파싱해 제목과 마감일로 구조화하고 캘린더 일정과 대조함.",
+            "practical_implementation_ko": "Flutter 기반 프론트엔드와 LLM API를 연동하여 구조화된 JSON 응답을 받고 로컬 SQLite에 저장."
+          },
+          {
+            "feature_ko": "협업자 간 메이트 릴레이 조율 (승인 기반 공유)",
+            "user_action_and_behavior_ko": "챗봇이 제안한 일정을 사용자가 최종 검토 후 승인하면 지정된 협업자의 캘린더나 채팅방으로 동기화됨.",
+            "practical_implementation_ko": "Google Calendar API 및 푸시 알림 연동. 외부 발송 전 반드시 수동 승인 모달 표시."
+          },
+          {
+            "feature_ko": "자료 보관용 크리에이터 볼트",
+            "user_action_and_behavior_ko": "채팅 중 주고받은 레퍼런스 이미지, 참고 링크, 대본 초안 등을 프로젝트별로 안전하게 태깅하여 보관하고 검색함.",
+            "practical_implementation_ko": "앱 내 로컬 암호화 저장소를 활용하여 민감한 크리에이터 노트를 안전하게 관리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 채팅 화면",
+            "contents_and_actions_ko": "텍스트 입력창, 파일 첨부 버튼, 대화 내역 표시. 상단에 오늘 마감인 프로젝트 요약 카드 제공."
+          },
+          {
+            "screen_ko": "일정 및 승인 카드 뷰",
+            "contents_and_actions_ko": "챗봇이 제안한 프로젝트 일정 및 공유 내용을 카드 형태로 시각화. 승인 및 수정 버튼 제공."
+          },
+          {
+            "screen_ko": "크리에이터 볼트 화면",
+            "contents_and_actions_ko": "프로젝트별로 분류된 레퍼런스 링크, 이미지, 대본 리스트 확인 및 검색 기능."
+          },
+          {
+            "screen_ko": "설정 및 연동 관리 화면",
+            "contents_and_actions_ko": "캘린더 계정 연동 상태 확인, 협업자 초대 및 권한 설정, 데이터 관리 메뉴."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 iOS와 Android 동시 개발을 목표로 합니다. UI가 채팅 중심으로 단순하여 부하가 적고, 서버less 구조를 활용해 LLM API 라우팅과 캘린더 연동을 처리하여 1인 개발에 최적화되어 있습니다.",
+        "data_and_storage_ko": [
+          "Project 오브젝트: id, title, platform, deadline, status, created_at. 로컬 SQLite에 저장.",
+          "Message 오브젝트: id, project_id, sender_type, content_type, content, timestamp. 채팅 내역 복원용 저장.",
+          "Collaborator 오브젝트: id, name, email, role, calendar_sync_token. 협업자 권한 관리.",
+          "VaultItem 오브젝트: id, project_id, item_type, encrypted_data, updated_at. 보안 저장소에 암호화 보관."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 범용 API 및 복잡한 팀원 관리 시스템을 제외하고, 1인 크리에이터의 로컬 채팅 입력, LLM을 통한 마감일 추출, 캘린더 단방향 연동, 수동 승인 카드 기능까지만 구현합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 UI 및 채팅 인터페이스 구현",
+            "deliverable_and_check_ko": "Flutter 기반 메시지 입력 및 말풍선 UI 구축. 로컬 상태 관리로 가상 대화 출력 확인."
+          },
+          {
+            "stage_ko": "2단계: LLM API 연동 및 파싱 로직 구현",
+            "deliverable_and_check_ko": "입력된 텍스트를 LLM에 전달하여 프로젝트 일정과 마감일이 JSON으로 파싱되는지 유닛 테스트 수행."
+          },
+          {
+            "stage_ko": "3단계: 캘린더 API 및 승인 모달 연동",
+            "deliverable_and_check_ko": "파싱된 일정이 사용자 승인 후 캘린더에 정상 등록되는지 실기기 테스트 검증."
+          },
+          {
+            "stage_ko": "4단계: 볼트 및 MVP 마감 패키징",
+            "deliverable_and_check_ko": "프로젝트별 레퍼런스 저장 기능 구현 및 앱 빌드 안정성 점검."
+          }
+        ],
+        "possible_extensions_ko": "다수의 외주 편집자와 권한을 나누어 관리할 수 있는 팀 워크스페이스 기능, 플랫폼 API 연동을 통한 성과 자동 리포트 기능, 음성 녹음 자동 요약 기능으로 확장 가능합니다.",
+        "risks_and_open_decisions_ko": [
+          "LLM 파싱 정확도 문제: 비정형 일정을 AI가 이해하지 못할 위험이 있어 수동 입력 폼 폴백 로직 검토 필요.",
+          "API 비용 및 레이트 리밋: LLM 호출 빈도 증가에 따른 비용 문제로 로컬 캐싱 또는 경량 모델 병행 검토.",
+          "외부 캘린더 권한 보안: 인증 과정의 사용자 보안 우려를 해소하기 위한 명확한 권한 고지 UI 설계 필요."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 크리에이터 업무 보조 시나리오를 바탕으로 작성된 기획 구상이며, 실제 LLM 응답 속도, 캘린더 연동 안정성, UI 사용성에 대한 프로토타입 구현 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-13T15:20:49+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 2268,
+        "candidatesTokenCount": 1563,
+        "totalTokenCount": 7129,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2268
+          }
+        ],
+        "thoughtsTokenCount": 3298,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.casual.diy.boba.tea": {
+      "app_key": "google:com.casual.diy.boba.tea",
+      "name": "DIY Drink",
+      "developer": "WeGit Technologies",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.casual.diy.boba.tea&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.casual.diy.boba.tea",
+        "product_kind": "game",
+        "original_experience_ko": "Boba DIY: Tasty Bubble Tea는 버블티를 직접 조합하고 제조하는 시뮬레이션 게임입니다. 토핑 선택, 얼음 추가, 흔들기 및 기기 기울이기 같은 물리적 상호작용과 ASMR 사운드를 통한 감각적 만족감이 핵심 경험입니다. (공개된 스토어 설명과 AI 분석에 근거함)",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에서 확인된 사실: 버블티 베이스, 토핑, 얼음 조합, 기기 기울이기 및 흔들기 상호작용, ASMR 사운드, 장난 모드, 컵 스킨 존재.",
+          "확인되지 않은 한계: 실제 물리 엔진의 구체적인 구현 방식, 사운드 에셋의 출처, 장난 모드의 세부 작동 메커니즘은 스토어 텍스트만으로 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "시각적/청각적 만족감을 주는 감각적 피드백(ASMR, 액체 흔들림 표현): 단순 조작을 넘어 몰입감을 높여주므로 신작에서도 핵심 감성으로 계승할 필요가 있음.",
+          "직관적인 DIY 조합 프로세스(재료 선택-혼합-완성): 사용자가 주체적으로 결과물을 만들어내는 성취감을 제공하므로 확장성이 높음."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "수제 공방 알바 타이쿤",
+            "core_idea_ko": "단순히 음료를 만드는 샌드박스를 넘어, 까다로운 손님들의 주문에 맞춰 다양한 수제 음료를 제한 시간 내에 정확하게 제조하고 공방을 확장하는 타임 매니지먼트 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "다양한 재료를 선택하고 섞고 흔드는 DIY 제조 프로세스와 기기 제스처(흔들기, 기울이기) 기반의 촉각적 상호작용을 계승합니다.",
+            "what_to_change_ko": "정형화된 레시피 없는 자유 제작에서 벗어나, 손님의 실시간 주문 대기 시간과 정확도 채점 시스템, 골드 획득 및 장비 업그레이드 경제 루프를 도입합니다.",
+            "mobile_use_or_play_ko": "손님이 주문서를 제시하면, 플레이어는 베이스와 토핑을 순서대로 드래그하여 담고, 화면을 문질러 흔들어 섞은 뒤, 기기를 기울여 컵에 따라 손님에게 서브합니다.",
+            "key_features_ko": [
+              "손님별 맞춤형 주문 및 타이머 기반 만족도 평가 시스템",
+              "재료 제조 속도와 퀄리티를 높여주는 공방 장비 업그레이드 루프",
+              "원작의 감성을 살린 재료 혼합 시의 ASMR 및 파티클 피드백"
+            ],
+            "solo_mvp_and_effort_ko": "2D UI 중심의 스프라이트 애니메이션과 간단한 터치/드래그, 제스처 입력 처리로 구성하여 1인 개발자가 유니티 등으로 2~3개월 내에 MVP 구현이 가능합니다.",
+            "strengths_limits_ko": "명확한 게임 루프로 플레이 동기와 몰입감이 높지만, 타이쿤 특유의 반복 작업 피로감을 줄이기 위한 레벨 디자인 균형 조절이 과제로 남습니다."
+          },
+          {
+            "title_ko": "연금술사의 신비로운 포션 조제소",
+            "core_idea_ko": "판타지 세계관을 배경으로 마법 재료, 원소 액체, 기괴한 생물 성분을 조합하여 다양한 효과의 포션을 만들어 모험가들에게 판매하거나 수수께끼를 해결하는 퍼즐 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "유리 용기에 여러 층으로 재료를 쌓고 액체 상태를 시각화하여 혼합하는 레이어드 DIY 메커니즘과 감각적인 사운드 피드백을 계승합니다.",
+            "what_to_change_ko": "단순 음료 소재에서 판타지 연금술 테마로 변경하고, 올바른 비율과 화학적 반응 규칙(폭발 위험, 색상 변화)을 맞추는 퍼즐 요소를 강화합니다.",
+            "mobile_use_or_play_ko": "의뢰서의 힌트를 읽고 마법 허브와 정제된 마나 플루이드를 플라스크에 투입한 뒤, 기기를 흔들어 반응을 유도하고 성공 시 빛나는 포션 병을 완성합니다.",
+            "key_features_ko": [
+              "원소 간 상호작용 규칙에 따른 포션 성취도 및 실패(폭발) 연출",
+              "새로운 마법 재료와 플라스크 스킨을 해제하는 도감 시스템",
+              "신비롭고 몽환적인 ASMR 사운드와 시각 효과 엔진"
+            ],
+            "solo_mvp_and_effort_ko": "2D 셰이더와 파티클 효과를 활용해 액체의 혼합 과정을 시각화하는 데 집중하며, 난이도는 중간 수준으로 1인 개발이 현실적입니다.",
+            "strengths_limits_ko": "창의적인 테마 확장과 수집 욕구를 자극하지만, 복잡한 화학 반응 규칙이 너무 어려워지면 캐주얼 유저 진입 장벽이 높아질 수 있습니다."
+          },
+          {
+            "title_ko": "꼬마 동물 친구들의 힐링 간식 공방",
+            "core_idea_ko": "귀여운 동물 손님들이 찾아오는 아기자기한 공방에서 건강하고 예쁜 맞춤형 영양 스무디와 디저트를 만들어 제공하며 교감하는 힐링 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "알록달록한 비주얼, 얼음과 토핑을 자유롭게 데코레이션하는 시각적 만족감, 그리고 제작 과정의 편안한 인터랙션을 계승합니다.",
+            "what_to_change_ko": "인간 캐릭터나 단순 소비 대상 대신, 동물 캐릭터의 개성과 취향(알레르기, 선호하는 식감)에 맞추어 간식을 조제하고 반응을 관찰하는 정서적 교감 요소를 추가합니다.",
+            "mobile_use_or_play_ko": "동물이 원하는 과일과 시럽 힌트를 확인하고 컵에 담은 뒤, 믹서기를 작동시키고 예쁜 가니시를 올려 서브하면 동물이 기뻐하며 애니메이션 반응을 보입니다.",
+            "key_features_ko": [
+              "동물 손님별 취향 판별 및 호감도 상승 시스템",
+              "다양하고 아기자기한 가니시와 컵, 매장 인테리어 꾸미기 요소",
+              "편안하고 따뜻한 분위기의 시각/청각적 힐링 연출"
+            ],
+            "solo_mvp_and_effort_ko": "핵심 제작 UI와 몇 가지 동물 캐릭터의 애니메이션 패턴만 구현하여 가볍게 출발할 수 있으며, 1인 개발 부담이 적습니다.",
+            "strengths_limits_ko": "대중적인 힐링 감성과 높은 비주얼 매력을 가지나, 플레이 루프가 단순해지기 쉬워 장기 체류를 유도할 콘텐츠 확장 방안이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '수제 공방 알바 타이쿤'은 명확한 시간 제한과 경제 루프로 게임성을 강화했고, 두 번째 '연금술사의 신비로운 포션 조제소'는 퍼즐과 판타지 테마로 탐구 재미를 높였으며, 세 번째 '꼬마 동물 친구들의 힐링 간식 공방'은 감성적 교감과 힐링에 집중합니다. 세 기획 모두 원본의 DIY 제조와 감각적 조작 경험을 유지하되, 각각 타이쿤, 퍼즐, 힐링 시뮬레이션으로 차별화된 매력을 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "수제 공방 알바 타이쿤은 원본의 단순 샌드박스 제작 방식에 명확한 목표(주문 처리 및 상점 성장)를 부여하여 플레이어가 지속적으로 몰입할 수 있는 동기를 제공합니다. 2D 중심의 인터페이스로 1인 개발 시 구현 범위와 난이도를 효과적으로 통제할 수 있습니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 제스처 조작(흔들기, 기울이기)이 플레이어에게 피로감을 주지 않고 직관적으로 작동하는가?",
+          "단순 제조 반복 외에 플레이어가 장기적으로 공방을 찾게 만드는 핵심 동기 부여 장치는 무엇으로 설정할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-13T15:26:10+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 1470,
+        "candidatesTokenCount": 2112,
+        "totalTokenCount": 6236,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1470
+          }
+        ],
+        "thoughtsTokenCount": 2654,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.casual.diy.boba.tea",
+        "product_kind": "game",
+        "selected_concept_title_ko": "수제 공방 알바 타이쿤",
+        "project_goal_and_audience_ko": "캐주얼 시뮬레이션 및 타이쿤 게임을 즐기는 유저를 대상으로 하며, 수제 음료 제작의 감각적 재미에 제한 시간 내 주문 처리라는 긴장감과 상점 성장의 성취감을 결합하여 몰입감을 높인 모바일 게임입니다.",
+        "source_relation_and_difference_ko": "원본(Boba DIY)의 핵심 경험인 재료 선택, 혼합, 흔들기/기울이기 제스처 및 ASMR 사운드 피드백을 그대로 유지합니다. 차별점으로는 단순 샌드박스 제작에서 벗어나 실시간 손님 주문 시스템, 정확도 채점, 골드 획득 및 장비 업그레이드 경제 루프를 도입했습니다.",
+        "core_user_experience_ko": "플레이어는 공방 주인으로서 화면에 등장하는 손님의 주문서를 확인하고, 터치 및 드래그로 올바른 음료 베이스와 토핑을 컵에 담습니다. 이어 화면을 문질러 흔들어 섞은 뒤, 기기를 기울여 컵에 완성된 음료를 따라 손님에게 서브합니다. 정확도와 시간에 따라 골드와 평판을 획득합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "손님 주문 및 타이머 평가 시스템",
+            "user_action_and_behavior_ko": "손님이 방문하여 주문서(베이스+토핑 조합)와 제한 시간 게이지를 제시합니다. 플레이어가 정확한 재료를 시간 내에 서브하면 성공 및 보상, 실패 시 평판 하락 결과를 제공하여 긴장감을 유발합니다.",
+            "practical_implementation_ko": "Coroutine 기반의 제한 시간 타이머 관리 스크립트와 손님 대기열 큐(Queue) 구조를 구현하여 순차적으로 손님이 등장하도록 설계합니다."
+          },
+          {
+            "feature_ko": "공방 장비 업그레이드 및 경제 루프",
+            "user_action_and_behavior_ko": "게임 플레이로 벌어들인 골드를 사용해 제조 속도 증가, 토핑 슬롯 확장, 팁 상자 업그레이드 등을 구매하여 효율을 높이고 더 어려운 주문을 소화합니다.",
+            "practical_implementation_ko": "ScriptableObject 기반의 업그레이드 데이터 테이블을 구축하고, 세이브 파일과 연동하여 스탯이 실시간 반영되도록 구현합니다."
+          },
+          {
+            "feature_ko": "감각적 조작 및 ASMR 피드백 모듈",
+            "user_action_and_behavior_ko": "재료가 담길 때와 섞일 때 사운드와 파티클이 재생되며, 기기 기울기 센서(Accelerometer)를 활용해 음료가 쏠리는 시각적 연출과 액체 붓기 사운드를 제공합니다.",
+            "practical_implementation_ko": "Unity AudioSource 믹서 풀링과 Device Accelerometer API를 연동하고, 2D 스프라이트 마스크나 셰이더로 액체 기울기 효과를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대기실/상점 화면",
+            "contents_and_actions_ko": "공방 전경 표시, 일일 영업 시작 버튼, 상점 업그레이드 및 도감 메뉴 진입."
+          },
+          {
+            "screen_ko": "제조 및 서브 플레이 화면",
+            "contents_and_actions_ko": "손님 주문서 표시 영역, 재료 선택/드래그 존, 믹싱/셰이크 제스처 영역, 기울기 서브 동작."
+          },
+          {
+            "screen_ko": "영업 결과 및 정산 화면",
+            "contents_and_actions_ko": "오늘 영업으로 획득한 총 골드, 평판 변화, 해제된 업적이나 신규 레시피 요약 표시."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진(C#)을 활용하여 2D 캐주얼 게임으로 개발합니다. UI 레이아웃 구성이 직관적이고 터치/제스처/센서 입력 처리가 우수하며, 멀티플랫폼 배포와 사운드 풀링 관리가 용이하기 때문입니다. 대안으로는 Godot 엔진도 고려할 수 있으나 UI 툴셋과 에셋 생태계 측면에서 Unity가 신속한 프로토타이핑에 유리합니다.",
+        "data_and_storage_ko": [
+          "UserData: 플레이어 보유 골드, 평판 점수, 해제된 장비 레벨 데이터 (로컬 JSON 파일로 앱 종료 시 및 영업 종료 시 자동 저장)",
+          "RecipeData: 베이스 종류, 토핑 종류, 완성 조합식 정보 (ScriptableObject로 정적 관리)",
+          "CustomerData: 손님 성향, 주문 확률 가중치, 대기 시간 계수 설정 데이터 (JSON 설정 파일)"
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 3가지 음료 베이스, 5가지 토핑, 기본 손님 패턴 3종, 3가지 장비 업그레이드 항목으로 구성된 1개 일일 영업 루프를 완성하는 것입니다. 복잡한 VIP 손님이나 인테리어 커스텀은 제외하여 핵심 조작 및 타이쿤 루프가 정상 작동하는지 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 제조 및 제스처 입력 프로토타입",
+            "deliverable_and_check_ko": "터치 드래그로 컵에 재료를 담고, 기기 기울기 센서로 음료가 이동하는 기본 인터랙션 구현. (플레이테스트를 통해 조작감 확인)"
+          },
+          {
+            "stage_ko": "2단계: 손님 주문 및 타이머 루프 구축",
+            "deliverable_and_check_ko": "주문서 생성, 타이머 감소, 정답 판정 및 골드 획득 시스템 연결. (정상적인 점수 정산 여부 검증)"
+          },
+          {
+            "stage_ko": "3단계: 업그레이드 경제 및 ASMR 사운드 폴리싱",
+            "deliverable_and_check_ko": "상점 업그레이드 UI 연동, 재료 투입 시 ASMR 사운드 및 파티클 피드백 적용. (전체적인 게임 루프 체감 검증)"
+          }
+        ],
+        "possible_extensions_ko": "추후 시즌별 한정 토핑 추가, 특정 시간대에 등장하는 VIP 손님 시스템, 공방 인테리어 꾸미기 커스터마이징 기능 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "위험: 기기 센서(기울기) 감도가 기기마다 달라 조작 난이도에 편차가 생길 수 있음. 확인 방법: 가상 조이스틱이나 터치 드래그 서브 방식을 보조 옵션으로 제공하여 테스트.",
+          "미확정: 타이쿤 장르의 플레이 피로도를 줄이기 위한 최적의 영업 시간(초 단위) 설정은 프로토타입 테스트를 통해 확정 필요."
+        ],
+        "draft_status_ko": "본 문서는 '수제 공방 알바 타이쿤'의 1인 모바일 개발을 위한 기획 및 설계 초안이며, 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-13T15:26:26+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 2166,
+        "candidatesTokenCount": 1795,
+        "totalTokenCount": 6662,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2166
+          }
+        ],
+        "thoughtsTokenCount": 2701,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:9fcc0b947f5afb5f3c1e": {
+      "app_key": "itch:9fcc0b947f5afb5f3c1e",
+      "name": "The Door [Free] [Visual Novel]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://quirestudio.itch.io/the-door",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:9fcc0b947f5afb5f3c1e",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개와 AI 해석을 바탕으로 할 때, 'The Door'는 비 오는 날 집 앞에 찾아온 낯선 이방인과 함께 이틀 밤 동안 집의 소유권을 두고 대립하며 선택지를 통해 이야기를 전개하는 심리 서사 비주얼 노벨입니다. 제한된 시간과 공간 안에서 이뤄지는 인물 간의 긴장감 조성이 핵심 경험으로 추정되나, 실제 시나리오의 내용이나 연출 방식은 직접 플레이해보지 않아 명확히 알 수 없습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 빗속의 낯선 이방인, 집의 소유권을 결정하는 이틀 밤, 여섯 가지 결말, 설치가 필요 없는 웹 기반 플레이 형태.",
+          "미확인 사항: 구체적인 시나리오 내용, 캐릭터 설정, 선택지가 서사에 미치는 실질적 영향력, 내부 분기 시스템의 기술적 구현 방식."
+        ],
+        "valuable_elements_ko": [
+          "한정된 공간(집)과 짧은 시간(이틀 밤)이라는 배경 설정을 통한 극적인 긴장감 구조.",
+          "두 인물 간의 대립과 소유권 다툼이라는 명확하고 단단한 갈등 축.",
+          "플레이어의 선택에 따라 변화하는 다중 결말 시스템으로 반복 플레이 요인 제공."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "경비원 로테이션: 자정의 점검",
+            "core_idea_ko": "철야 경비원이 되어 CCTV 화면과 방문자 기록을 대조하며 건물 내 미등록 체류자의 정체를 파악하고, 대화 선택을 통해 이틀 간의 근무를 완수하는 서사 중심의 모바일 스릴러 게임.",
+            "what_to_keep_ko": "'이틀 밤'이라는 시간적 압박과 낯선 방문자와의 대화를 통한 심리전, 다중 결말 구조를 계승합니다.",
+            "what_to_change_ko": "정적인 텍스트 노벨 형식에서 벗어나, CCTV 화면 모니터링과 출입 로그 대조라는 가벼운 인터랙션을 추가하여 퍼즐적 긴장감을 부여합니다.",
+            "mobile_use_or_play_ko": "모바일 화면에서 CCTV 멀티 뷰를 확인하고 방문자 창을 열어 질문을 던진 뒤, 수집한 단서로 출입증을 승인하거나 거부하는 흐름으로 진행됩니다.",
+            "key_features_ko": [
+              "CCTV 화면 전환 및 단서 포착 시스템",
+              "방문자 진술과 로그 데이터 대조 검증",
+              "시간대별 행동 선택에 따른 6가지 근무 평가 및 생존 엔딩"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 Godot을 활용해 2D UI 레이아웃과 텍스트 상호작용 위주로 구현합니다. 에셋 비용을 줄이기 위해 단순한 로우 폴리곤 일러스트와 시스템 로그 텍스트 중심으로 제작합니다.",
+            "strengths_limits_ko": "직관적인 긴장감과 상호작용성이 장점이지만, 퍼즐 난이도 조절에 실패하면 서사 몰입도가 떨어질 수 있는 약점이 있습니다."
+          },
+          {
+            "title_ko": "메모리 셰어: 기억의 방",
+            "core_idea_ko": "기억을 잃은 채 낯선 집에서 눈을 뜬 주인공이, 찾아오는 기억 조율사(이방인)와 대화하며 방 안의 물건을 배치해 자신의 진짜 정체와 집의 소유권을 증명해 나가는 감성 심리 추리 게임.",
+            "what_to_keep_ko": "한 공간에서 벌어지는 이틀 밤의 밀도 높은 대화와, 선택에 따라 집의 주인이 누구인지 판가름 나는 대결 구도를 계승합니다.",
+            "what_to_change_ko": "단순한 텍스트 분기를 넘어, 방 안의 오브젝트를 조사하고 배치하는 행위가 대화의 선택지와 결말에 직접 개입하도록 시스템을 확장합니다.",
+            "mobile_use_or_play_ko": "터치로 방 안의 물건을 살펴보고 기억의 파편을 수집한 뒤, 밤마다 찾아오는 이방인에게 이를 제시하며 진실을 추궁하거나 은폐하는 흐름으로 진행됩니다.",
+            "key_features_ko": [
+              "방 안 오브젝트 상호작용 및 기억 파편 수집",
+              "물건 배치에 따른 대화 선택지 해금",
+              "기억의 진실 여부에 따른 6가지 상반된 결말"
+            ],
+            "solo_mvp_and_effort_ko": "2D 드래그 앤 드롭 UI와 스크립트 기반 대화창으로 구성합니다. 단일 방 배경 하나로 모든 시나리오 연출을 소화하여 아트 리소스 제작 부담을 최소화합니다.",
+            "strengths_limits_ko": "감성적이고 철학적인 분위기로 차별화를 줄 수 있으나, 오브젝트 조작과 서사 간의 연계성이 매끄럽지 않으면 지루해질 위험이 있습니다."
+          },
+          {
+            "title_ko": "타임라인 룸메이트: 48시간의 증명",
+            "core_idea_ko": "시간 왜곡 현상으로 인해 과거의 자신과 현재의 낯선 침입자가 동시에 거주하게 된 집에서, 48시간 동안 타임라인을 조작해 집의 주도권을 지키는 SF 미스터리 비주얼 노벨.",
+            "what_to_keep_ko": "이틀 밤이라는 제한된 시간 구조와 '이 집의 진짜 주인이 누구인가'라는 근원적인 갈등 테마를 계승합니다.",
+            "what_to_change_ko": "단순 양자택일 선택지에서 벗어나, 특정 시간에 벌어진 사건의 타임라인 노드를 수정해 미래의 결말을 바꾸는 타임루프/타임라인 편집 메커니즘을 결합합니다.",
+            "mobile_use_or_play_ko": "타임라인 타일 UI를 통해 이전 선택 지점으로 돌아가 행동을 바꾸고, 그 결과가 현재의 침입자와의 대화에 어떻게 반영되는지 확인하는 흐름으로 진행됩니다.",
+            "key_features_ko": [
+              "타임라인 노드 수정 및 행동 재정의",
+              "과거 개입에 따른 인물의 태도 변화 시스템",
+              "시간 왜곡 해소 여부에 따른 6가지 시공간 결말"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 트리 구조를 타임라인 시각화 툴(JSON 기반 노드 시스템)로 확장 구현합니다. UI 프로그래밍 비중이 높으나 그래픽 리소스는 최소화할 수 있습니다.",
+            "strengths_limits_ko": "독특한 시간 제어 재미가 있지만, 타임라인 분기가 복잡해질수록 1인 개발자가 서사의 일관성을 유지하고 디버깅하는 부담이 크게 증가합니다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 모두 원본의 '이틀 밤', '집의 소유권', '낯선 이방인'이라는 핵심 요소를 공유하면서도 플레이 방식에서 차별화를 둡니다. 1안(경비원 로테이션)은 CCTV 로그 확인이라는 퍼즐 요소를 더해 긴장감을 높이고 구현이 비교적 명확합니다. 2안(메모리 셰어)은 오브젝트 상호작용으로 감성적 몰입을 노리나 서사와 조작의 유기적 결합이 과제입니다. 3안(타임라인 룸메이트)은 SF 타임라인 편집으로 확장성이 높으나 분기 관리 복잡도가 1인 개발자에게 큰 부담이 될 수 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안 '경비원 로테이션: 자정의 점검'은 원본의 제한된 시간과 심리적 대립 구조를 모바일 환경에 가장 직관적으로 이식할 수 있는 형태입니다. 비주얼 노벨의 단조로움을 CCTV 로그 대조라는 가벼운 인터랙션으로 보완하여 모바일 플레이 피로도를 낮추고 몰입감을 유지할 수 있습니다. 1인 개발 관점에서 UI 레이아웃과 텍스트 시스템 위주로 MVP를 구성하기에 가장 현실적입니다.",
+        "next_questions_ko": [
+          "텍스트 읽기 위주의 비주얼 노벨 형식에 로그 대조 퍼즐이 들어갔을 때, 서사의 속도감이 저해되지 않는지 테스트할 필요가 있는가?",
+          "모바일 세로 모드 화면에서 CCTV 뷰와 대화창을 동시에 배치할 때 가독성을 확보할 수 있는 UI 구조는 무엇인가?",
+          "이틀 밤이라는 짧은 분량 속에서 플레이어가 지루하지 않도록 제공할 수 있는 의미 있는 선택지의 최소 개수는 몇 개인가?"
+        ]
+      },
+      "brief_at": "2026-12-13T15:37:23+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 1197,
+        "candidatesTokenCount": 2150,
+        "totalTokenCount": 6309,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1197
+          }
+        ],
+        "thoughtsTokenCount": 2962,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:9fcc0b947f5afb5f3c1e",
+        "product_kind": "game",
+        "selected_concept_title_ko": "경비원 로테이션: 자정의 점검",
+        "project_goal_and_audience_ko": "철야 경비원이 되어 제한된 시간 동안 CCTV와 출입 로그를 분석하고 방문자와 심리전을 벌이는 모바일 스릴러 서사 게임으로, 추리와 긴장감 있는 선택을 즐기는 유저를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 이틀 밤이라는 시간적 압박과 다중 결말 구조를 계승하되, 정적인 텍스트 노벨 형식을 탈피해 CCTV 모니터링과 로그 대조라는 인터랙션을 결합하여 퍼즐적 몰입감을 더했습니다.",
+        "core_user_experience_ko": "유저는 모바일 화면에서 건물 내 여러 구역의 CCTV 영상을 전환하며 이상 징후를 찾고, 방문자의 출입 로그와 실제 진술을 대조하여 출입 승인 또는 거부 결정을 내리며, 시간대별 선택에 따라 변화하는 서사의 흐름을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "CCTV 화면 전환 및 단서 포착 시스템",
+            "user_action_and_behavior_ko": "유저는 다중 뷰로 구성된 CCTV 화면을 터치하여 전환하고 특정 구역의 이상 징후를 발견하여 수사 단서를 획득합니다.",
+            "practical_implementation_ko": "2D 이미지 스프라이트와 카메라 전환 로직을 활용해 가벼운 UI 인터랙션으로 구현합니다."
+          },
+          {
+            "feature_ko": "방문자 진술과 로그 데이터 대조 검증",
+            "user_action_and_behavior_ko": "방문자와의 대화 중 제시되는 진술 내용과 시스템에 기록된 출입 로그를 비교하여 모순을 찾아내고 질문을 선택합니다.",
+            "practical_implementation_ko": "텍스트 박스 UI와 데이터 배열 객체를 매칭하여 일치 여부를 판별하는 조건문 로직을 구축합니다."
+          },
+          {
+            "feature_ko": "시간대별 행동 선택 및 결말 판정 시스템",
+            "user_action_and_behavior_ko": "이틀 밤 동안의 근무 시간 흐름에 따라 긴급 상황이 발생할 때 적절한 대처 방식을 선택하여 6가지 엔딩 중 하나로 도달합니다.",
+            "practical_implementation_ko": "시간 경과에 따른 상태 변수(신뢰도, 경고 수 등)를 관리하는 상태 관리 매니저 모듈을 설계합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 경비실 대시보드",
+            "contents_and_actions_ko": "현재 시각, CCTV 멀티 뷰 화면, 출입 로그 패널, 방문자 인터폰 버튼이 배치되어 상황을 모니터링하고 다른 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "방문자 대화 및 심문 화면",
+            "contents_and_actions_ko": "화면에 방문자 일러스트와 대화창이 나타나며, 로그 데이터와 대조하여 질문을 선택하거나 출입 승인/거부 결정을 내립니다."
+          },
+          {
+            "screen_ko": "근무 평가 및 엔딩 결과 화면",
+            "contents_and_actions_ko": "이틀간의 근무 결과에 따라 도출된 6가지 엔딩 중 하나가 출력되며, 달성한 업적과 서사 요약이 표시됩니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 개발에 유리한 Unity 또는 Godot 엔진을 사용하며, 2D UI 중심의 가벼운 레이아웃과 씬 관리 시스템을 적용합니다. 상태 관리 및 텍스트 데이터 파싱은 JSON 기반의 내부 저장 방식을 활용하여 1인 개발 시 유지보수 효율을 높입니다.",
+        "data_and_storage_ko": [
+          "GameState: 현재 시간(Night 1/2, Hour), 플레이어 스트레스 수치, 경고 횟수를 저장하는 상태 객체.",
+          "VisitorLog: 방문자 ID, 출입 예정 시간, 실제 출입 시간, 상태(정상, 미등록, 의심) 필드를 포함하는 로그 데이터 구조.",
+          "EndingFlags: 각 선택지별 분기 점수와 해금된 엔딩 번호를 로컬 저장소(PlayerPrefs 또는 JSON)에 저장 및 불러오기."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 2개의 CCTV 구역, 1명의 주요 방문자 인터랙션 루프, 기본 출입 로그 대조 기능, 그리고 2개의 임시 엔딩까지만 구현하여 핵심 플레이 루프의 재미를 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: UI 레이아웃 및 씬 구조 구축",
+            "deliverable_and_check_ko": "메인 대시보드와 CCTV 화면, 로그 패널 간의 전환이 원활하게 작동하는지 터치 입력으로 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 로그 대조 및 대화 선택지 로직 구현",
+            "deliverable_and_check_ko": "방문자 진술 데이터와 출입 로그를 비교하여 정답/오답 분기가 정상적으로 갈라지는지 시뮬레이션합니다."
+          },
+          {
+            "stage_ko": "3단계: 시간 흐름 및 엔딩 판정 시스템 연결",
+            "deliverable_and_check_ko": "이틀 밤의 시간 경과에 따른 상태 변화와 조건별 엔딩 도달 여부가 올바르게 출력되는지 검토합니다."
+          }
+        ],
+        "possible_extensions_ko": "추가 CCTV 카메라 앵글 확장, 무작위 돌발 이벤트 발생 아이템, 방문자 백스토리 시나리오 확장 등을 추후 업데이트로 고려합니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 작은 화면에서 CCTV와 출입 로그 패널이 겹쳐 가독성이 떨어질 수 있으므로 토글형 UI 구조 설계가 필요합니다.",
+          "퍼즐 난이도가 너무 높으면 서사 몰입도가 저하될 수 있어 테스트를 통한 힌트 제공 빈도 조절이 미확정 과제입니다.",
+          "세션 끊김 방지를 위한 로컬 데이터 자동 저장 시점에 대한 세부 규칙은 개발 과정에서 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 모바일 앱·게임 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-13T15:37:41+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 1874,
+        "candidatesTokenCount": 1604,
+        "totalTokenCount": 6725,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1874
+          }
+        ],
+        "thoughtsTokenCount": 3247,
+        "serviceTier": "standard"
+      }
     }
   }
 }
