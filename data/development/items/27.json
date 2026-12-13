@@ -37348,6 +37348,185 @@
         "thoughtsTokenCount": 3229,
         "serviceTier": "standard"
       }
+    },
+    "apple:6817645719": {
+      "app_key": "apple:6817645719",
+      "name": "샤브올데이",
+      "developer": "Waldlust Co., Ltd.",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%83%A4%EB%B8%8C%EC%98%AC%EB%8D%B0%EC%9D%B4/id6817645719",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6817645719",
+        "product_kind": "app",
+        "original_experience_ko": "샤브올데이 공식 앱은 특정 외식 브랜드의 고객 충성도 유지를 위한 O2O 멤버십 서비스로, 등급별 혜택 확인, 쿠폰 발급 및 관리, 위치 기반 매장 찾기, 이벤트 푸시 알림을 핵심 경험으로 제공합니다. 스토어에 명시된 사실은 멤버십, 쿠폰, 매장 찾기, 알림 기능이며, 백엔드 서버 구조나 실제 데이터 연동 방식은 외부에서 관측할 수 없는 해석의 영역입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에서 확인된 사실: 멤버십 등급별 혜택 확인, 웰컴 쿠폰팩 및 보유 쿠폰함 관리, 이벤트 및 신규 매장 오픈 소식 푸시 알림, 위치 기반 매장 찾기 기능이 제공됨.",
+          "확인되지 않은 한계: 인앱 결제 연동 여부, 서버 데이터베이스 구조, 회원 가입 및 인증 보안 처리 방식, 실제 매장 POS와의 실시간 연동 여부는 스토어 설명만으로 파악할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "위치 기반 매장 탐색: 사용자의 현재 위치를 파악하여 가장 가까운 오프라인 매장 정보를 제공하는 기능.",
+          "등급 및 쿠폰 연계 멤버십: 오프라인 방문 경험을 디지털 등급과 쿠폰으로 연결하여 재방문을 유도하는 체계."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "모임잇다: 단체 외식 및 통합 멤버십 매니저",
+            "core_idea_ko": "단순 브랜드 전용 앱을 넘어, 가족 및 단체 외식 시 인원별 예산 관리, 매장 위치 조율, 쿠폰 공유 및 정산을 한 번에 해결하는 소셜 외식 큐레이션 및 멤버십 앱입니다.",
+            "what_to_keep_ko": "위치 기반 매장 탐색과 쿠폰/멤버십 혜택 관리 기능을 계승하여 오프라인 외식 편의성을 높입니다.",
+            "what_to_change_ko": "단일 브랜드 종속에서 벗어나 여러 외식 브랜드의 혜택을 통합하고, 단체 모임용 N분의 1 정산 및 쿠폰 공유 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "사용자가 모임 장소를 생성하고 참여자들에게 인근 매장을 추천한 뒤, 방문 후 통합 쿠폰을 적용하고 간편 정산을 완료하는 흐름입니다.",
+            "key_features_ko": [
+              "모임원 위치 기반 중간 지점 매장 추천",
+              "통합 쿠폰함 및 모임원 간 쿠폰 공유",
+              "스마트 N분의 1 정산 및 영수증 인증"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 외부 지도 API와 간편 결제/정산 SDK 연동이 핵심이며, 서버는 Firebase 등을 활용해 MVP를 빠르게 구축할 수 있습니다.",
+            "strengths_limits_ko": "모임 기획의 실용성을 높여 차별화되나, 초기 제휴 매장 확보와 사용자 유입을 위한 마케팅 전략이 한계로 작용할 수 있습니다."
+          },
+          {
+            "title_ko": "포트로그: 핫팟 도장깨기 & 레시피 커뮤니티",
+            "core_idea_ko": "전국 샤브샤브 및 전골 전문점을 기록하고, 나만의 육수 조합과 재료 레시피를 공유하며 도장깨기 미션을 수행하는 미식 게이미피케이션 앱입니다.",
+            "what_to_keep_ko": "매장 찾기 기능과 방문 기록/멤버십 등급 상승의 성취감을 계승합니다.",
+            "what_to_change_ko": "수동적인 쿠폰 수령을 넘어 사용자 참여형 레시피 공유와 방문 인증 도장깨기 게이미피케이션 요소로 개편합니다.",
+            "mobile_use_or_play_ko": "매장 방문 후 나만의 샤브 조합 레시피를 사진과 함께 기록하고, 도장 인증을 통해 레벨업 배지를 획득하는 흐름입니다.",
+            "key_features_ko": [
+              "커스텀 육수/재료 레시피 아카이브",
+              "매장 방문 도장깨기 맵",
+              "미션 달성형 마일리지 보상"
+            ],
+            "solo_mvp_and_effort_ko": "이미지 업로드와 위치 인증 기능 위주로 가볍게 구현 가능하며, 콘텐츠 관리 중심의 로컬 DB 또는 BaaS로 개발 부담을 낮출 수 있습니다.",
+            "strengths_limits_ko": "사용자 참여도가 높아 확장성이 좋으나, 초기 활성 유저(UGC)가 부족할 경우 콘텐츠 공백이 발생할 수 있습니다."
+          },
+          {
+            "title_ko": "패스오더 다이닝: 오토 체크인 쿠폰 월렛",
+            "core_idea_ko": "지오펜싱 기술을 활용해 매장 방문 시 자동으로 쿠폰이 활성화되고 멤버십이 적립되는 스마트 오프라인 외식 자동화 지갑 앱입니다.",
+            "what_to_keep_ko": "쿠폰함 관리와 이벤트 알림, 매장 찾기 기능을 계승합니다.",
+            "what_to_change_ko": "사용자가 직접 쿠폰을 찾고 바코드를 제시하는 방식을 탈피하여, 위치 기반 자동 체크인과 스마트 쿠폰 매칭으로 사용 마찰을 최소화합니다.",
+            "mobile_use_or_play_ko": "사용자가 매장 반경에 진입하면 푸시 알림과 함께 보유 쿠폰이 자동 활성화되고, 카운터에서 별도 제시 없이 적용되는 흐름입니다.",
+            "key_features_ko": [
+              "지오펜싱 기반 자동 매장 체크인",
+              "상황별 최적 쿠폰 자동 매칭",
+              "방문 이력 기반 맞춤 혜택 알림"
+            ],
+            "solo_mvp_and_effort_ko": "백그라운드 위치 권한 처리와 로컬 알림 트리거 구현이 까다로우며, OS 정책에 따른 배터리 소모 테스트가 필수적입니다.",
+            "strengths_limits_ko": "사용자 경험이 매우 혁신적이나, 백그라운드 위치 권한 획득의 허들과 배터리 효율 최적화라는 기술적 과제가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "모임잇다 아이디어는 단체 외식과 정산이라는 강한 실용적 유틸리티를 제공하여 범용성이 높고, 포트로그는 미식 커뮤니티와 게이미피케이션으로 재미 요소를 강화하며, 패스오더 다이닝은 자동화된 사용자 경험에 집중합니다. 세 기획 모두 원본의 매장 찾기와 쿠폰/멤버십 구조를 바탕으로 하되, 소셜, 게이미피케이션, 자동화 기술 측면으로 각각 차별화된 가치를 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "모임잇다 아이디어는 단순 브랜드 앱의 한계를 넘어 실생활의 단체 모임 및 정산이라는 명확한 페인포인트를 해결하므로, 1인 개발자가 차별화된 유틸리티 앱으로 시장성을 검증하기에 가장 현실적이고 매력적입니다. 외부 API 연동과 서버 구축의 부담이 있으나 핵심 기능을 간소화하여 MVP로 구현할 수 있습니다.",
+        "next_questions_ko": [
+          "단체 정산 및 간편 결제 SDK 연동 시 요구되는 법적 규제나 PG사 계약 요건은 무엇인가?",
+          "초기 제휴 매장 데이터를 확보하기 위한 오픈 데이터 크롤링 또는 수동 등록 방안의 타당성은?",
+          "개인 개발 환경에서 위치 기반 서비스와 푸시 알림 서버의 안정성을 어떻게 효율적으로 유지할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-13T16:48:30+09:00",
+      "brief_quota_day": "2026-12-13",
+      "brief_usage": {
+        "promptTokenCount": 1680,
+        "candidatesTokenCount": 1895,
+        "totalTokenCount": 7498,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1680
+          }
+        ],
+        "thoughtsTokenCount": 3923,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6817645719",
+        "product_kind": "app",
+        "selected_concept_title_ko": "모임잇다: 단체 외식 및 통합 멤버십 매니저",
+        "project_goal_and_audience_ko": "가족 외식, 친구 모임, 회식 등 단체 외식을 계획할 때 장소 선정, 쿠폰 활용, 정산 과정에서 겪는 번거로움을 해결하려는 20~40대 직장인 및 모임 주최자를 위한 모바일 앱입니다. 외식 매장 탐색과 멤버십 혜택이라는 원본의 강점을 이어받으면서 소셜 기능을 결합해 외식 준비부터 정산까지의 과정을 통합 제공합니다.",
+        "source_relation_and_difference_ko": "원본 '샤브올데이' 앱의 핵심인 위치 기반 매장 찾기 및 쿠폰/멤버십 혜택 관리 기능을 그대로 계승하여 오프라인 매장 접근성을 높였습니다. 차이점은 단일 브랜드 전용 앱에서 벗어나 여러 외식 브랜드 및 매장을 아우르는 통합 관리 플랫폼으로 확장하고, 모임원 간 위치 조율, 쿠폰 공유, N분의 1 정산 기능을 추가해 소셜 협업 외식 경험을 제공합니다.",
+        "core_user_experience_ko": "사용자가 앱에서 '모임 생성'을 누르고 참여자들을 초대하면, 시스템은 참여자들의 위치를 기반으로 최적의 중간 지점이나 인근 제휴 매장을 추천합니다. 매장을 확정한 후 모임원들이 보유한 쿠폰을 공유하여 적용하고, 외식 종료 후 총 결제 금액을 입력하면 자동으로 N분의 1 정산 요청이 생성되어 모임원들에게 푸시 알림으로 전달됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "모임 위치 조율 및 매장 추천",
+            "user_action_and_behavior_ko": "주최자가 모임을 생성하고 참여자 링크를 공유하면, 참여자들이 자신의 출발 위치를 입력합니다. 시스템이 위치 평균점 주변의 제휴 매장 리스트를 표시하고 주최자가 최종 매장을 선택합니다.",
+            "practical_implementation_ko": "클라이언트 측에서 지도 API의 위치 좌표(Latitude/Longitude)를 받아 중점을 계산하고, 백엔드(Firebase Firestore)의 매장 위치 데이터와 비교하여 반경 내 매장을 필터링합니다."
+          },
+          {
+            "feature_ko": "통합 쿠폰함 및 공유 시스템",
+            "user_action_and_behavior_ko": "사용자가 여러 제휴 브랜드의 쿠폰을 다운로드하고 보관하며, 특정 모임방 안에서 자신이 보유한 쿠폰을 모임원들과 공유하여 공동 사용할 수 있습니다.",
+            "practical_implementation_ko": "쿠폰 데이터 모델을 공통 규격으로 정의하고, 모임 ID(Meeting ID)를 키로 하여 해당 모임방에 참여한 사용자들의 쿠폰 리스트를 실시간 동기화합니다."
+          },
+          {
+            "feature_ko": "스마트 N분의 1 정산",
+            "user_action_and_behavior_ko": "최종 결제 금액을 수동 입력한 뒤, 참여자별 인원수나 제외 항목을 설정하여 정산 요청을 보내고 송금 상태를 확인합니다.",
+            "practical_implementation_ko": "총액 수동 입력 및 인원수 기반 자동 나누기 기능을 구현하고, 카카오페이 등 외부 송금 링크(URI Scheme) 공유 버튼을 연동하여 간편하게 송금을 유도합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "모임 대시보드 화면",
+            "contents_and_actions_ko": "생성된 모임 정보(일시, 참여자 목록, 추천 매장, 현재 정산 상태)를 카드 형태로 요약 표시하고, 참여 초대 및 매장 변경 버튼 제공."
+          },
+          {
+            "screen_ko": "매장 탐색 및 중간 지점 추천 화면",
+            "contents_and_actions_ko": "지도 기반으로 참여자들의 중간 위치 표시 및 인근 제휴 매장 리스트(영업시간, 특징, 적용 가능 쿠폰) 확인 후 선택 기능."
+          },
+          {
+            "screen_ko": "모임 쿠폰함 및 정산 화면",
+            "contents_and_actions_ko": "모임방 공유 쿠폰 리스트 확인 및 적용, 총 결제 금액 입력 후 N분의 1 계산 결과 확인 및 간편 송금 링크 연동."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발을 위해 Flutter를 활용하여 iOS와 안드로이드 동시 대응을 도모합니다. 백엔드 및 실시간 상태 관리는 서버less 구조인 Firebase(Firestore, Auth, Cloud Messaging)를 사용하여 1인 개발 환경에서 인프라 구축 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "User 객체: uid, nickname, profile_image, fcm_token. 앱 실행 시 로컬에 세션 저장, Firestore에 동기화.",
+          "Meeting 객체: meeting_id, title, host_uid, participants_array, selected_store_id, total_amount, settlement_status. 실시간 Firestore 스냅샷으로 모임방 상태 동기화.",
+          "Store 객체: store_id, name, category, address, coordinates(lat, lng), available_coupons. 로컬 캐시 및 Firestore에서 조회.",
+          "Coupon 객체: coupon_id, brand, discount_value, expiry_date, owner_uid, is_shared. 모임방 내부 공유 상태 관리."
+        ],
+        "mvp_scope_ko": "매장 중간 지점 추천, 모임방 생성 및 참여자 초대 기능, 기본 쿠폰 공유, 수동 금액 입력 기반 N분의 1 정산 기능에 집중합니다. 복잡한 자동 OCR 영수증 인식, 자체 결제 게이트웨이 연동, 실시간 채팅 등 부가 기능은 제외하여 1인 개발자가 핵심 유틸리티 흐름을 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계 - 프로젝트 세팅 및 인증/데이터 구조 설계",
+            "deliverable_and_check_ko": "Flutter 프로젝트 생성, Firebase Auth 연동 및 기본 User/Meeting 데이터 모델 정의. 로컬 로그인 및 프로필 생성 동작 확인."
+          },
+          {
+            "stage_ko": "2단계 - 위치 기반 매장 탐색 및 모임 생성 구현",
+            "deliverable_and_check_ko": "지도 SDK 연동, 모임방 생성 및 초대 링크/코드 공유 기능, 참여자 위치 수집 및 인근 매장 리스트업 UI 구현."
+          },
+          {
+            "stage_ko": "3단계 - 쿠폰 공유 및 N분의 1 정산 로직 구현",
+            "deliverable_and_check_ko": "쿠폰함 연동 및 모임방 내 쿠폰 공유 상태 관리, 총액 입력에 따른 인원수별 분할 계산 및 정산 알림 푸시 테스트."
+          },
+          {
+            "stage_ko": "4단계 - UI 다듬기 및 통합 테스트",
+            "deliverable_and_check_ko": "전체 사용자 흐름(모임 생성 -> 매장 선택 -> 쿠폰 적용 -> 정산) 시뮬레이션 및 예외 처리 검증."
+          }
+        ],
+        "possible_extensions_ko": "제휴 브랜드 자체 포인트 적립 시스템 연동, 모임원 간 실시간 단체 채팅 기능, 단골 매장 즐겨찾기 및 리뷰/평점 공유 커뮤니티 기능.",
+        "risks_and_open_decisions_ko": [
+          "초기 제휴 매장 데이터 확보의 어려움: 공공 데이터 및 지도 API의 음식점 정보를 우선 활용하고 점진적으로 제휴 확대 검토.",
+          "위치 정보 수집에 따른 프라이버시 및 권한 거부 문제: 사용자가 직접 출발지를 수동 입력할 수 있는 대안 입력 모드 병행 제공.",
+          "간편 정산 시 직접 송금이 아닌 플랫폼 내 결제가 아닐 경우 발생하는 UX 마찰: 간편 송금 링크 URI Scheme 연동으로 보완 가능 여부 확인 필요."
+        ],
+        "draft_status_ko": "본 문서는 외식 멤버십 앱 원본의 장점을 단체 모임 유틸리티로 확장하기 위해 작성된 모바일 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-13T16:48:47+09:00",
+      "plan_quota_day": "2026-12-13",
+      "plan_usage": {
+        "promptTokenCount": 2293,
+        "candidatesTokenCount": 1972,
+        "totalTokenCount": 6983,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2293
+          }
+        ],
+        "thoughtsTokenCount": 2718,
+        "serviceTier": "standard"
+      }
     }
   }
 }
