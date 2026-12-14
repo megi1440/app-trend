@@ -33892,6 +33892,363 @@
         "thoughtsTokenCount": 3333,
         "serviceTier": "standard"
       }
+    },
+    "google:cat.game.liftapp": {
+      "app_key": "google:cat.game.liftapp",
+      "name": "My Cat - Virtual pet simulator",
+      "developer": "Appsyoulove",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=cat.game.liftapp&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:cat.game.liftapp",
+        "product_kind": "game",
+        "original_experience_ko": "스마트폰 화면과 AR(증강 현실)을 활용해 가상의 고양이를 현실 공간에 불러오고, 쓰다듬기, 먹이 주기 등의 터치 상호작용을 통해 애착을 형성하며 돌보는 버추얼 펫 시뮬레이션입니다. 고양이가 휴식하는 동안 미니 게임을 즐길 수 있는 구조를 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 AR 카메라 기반 고양이 공간 배치, 터치에 반응하는 고양이의 행동(골골송 등), 사진 촬영 및 공유 기능이 확인됨.",
+          "고양이가 쉬는 시간 동안 즐길 수 있는 머지 형태의 미니 게임 존재가 확인됨.",
+          "정확한 AR 인식 엔진, 펫의 내부 AI 상태 머신(FSM) 구현 방식, 구체적인 수익화 모델은 스토어 설명만으로는 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "AR을 활용한 현실 공간 연동성: 가상의 생명체가 사용자의 방에 실제로 존재하는 듯한 실재감과 몰입감을 제공함.",
+          "정서적 교감(터치 피드백): 쓰다듬기, 코 만지기 등 직관적인 터치 액션을 통해 유저와 펫 사이의 유대감을 형성함.",
+          "유휴 시간 활용 루프(미니 게임): 펫이 쉬는 동안 이탈을 방지하고 잔재미를 줄 수 있는 별도 콘텐츠 배치의 유연성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "식물의 정원: AR 홈 가드닝 육성기",
+            "core_idea_ko": "동물 대신 식물을 소재로 삼아, 사용자의 실제 책상이나 방 공간을 AR로 인식해 희귀 반려 식물을 키우고 교감하는 힐링 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "AR 기술을 이용해 가상 생명체를 현실 공간에 고정하고 배치하는 실재감과, 세심한 터치 및 상태 관리를 통한 정서적 교감 요소를 계승합니다.",
+            "what_to_change_ko": "동물처럼 자주 주의를 요구하거나 복잡한 애니메이션이 필요한 구조 대신, 식물의 생장 주기에 맞춘 느린 호흡의 관리 규칙을 도입하고 성장에 따른 공간 인테리어 커스텀 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "스마트폰 카메라로 책상을 비추어 화분을 배치하고, 일상 속 알림에 맞춰 물을 주거나 잎을 닦아주며, 식물이 자라는 동안 터치 미니게임으로 정원 소품을 해제합니다.",
+            "key_features_ko": [
+              "AR 표면 인식을 통한 책상/바닥 위 화분 고정 및 배치 시스템",
+              "실시간 가상 환경 변수와 연동된 식물 생장 시뮬레이션",
+              "터치와 도구를 이용한 세밀한 식물 관리 및 청결 유지 상호작용",
+              "식물 성장에 따른 정원 장식 아이템 수집 및 인테리어 갤러리"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 Godot 기반으로 기본 3D 식물 모델 2~3종과 AR Plane Detection을 구현합니다. 복잡한 펫 AI 대신 고정된 애니메이션과 파라미터 기반 생장 로직을 적용해 1인 개발 부담을 크게 낮춥니다.",
+            "strengths_limits_ko": "동물 육성보다 동적 애니메이션 부담이 적고 힐링 소구점이 명확한 것이 장점이나, 액션성이 낮아 리텐션을 유지할 지속적 동기부여 설계가 과제입니다."
+          },
+          {
+            "title_ko": "유별난 동거인: AR 괴수 룸메이트",
+            "core_idea_ko": "귀여운 고양이 대신 기괴하지만 친근한 판타지 크리처를 방 안의 바닥이나 가구 위에 소환하여 먹이를 주고 엉뚱한 돌발 행동을 받아주며 동거하는 서브컬처 육성 게임입니다.",
+            "what_to_keep_ko": "현실 방 공간에 가상의 생명체를 띄우는 AR 기능과, 독특한 행동 패턴을 관찰하고 사진으로 남겨 공유하는 시각적 재미를 계승합니다.",
+            "what_to_change_ko": "평범한 동물이 아닌 판타지 크리처라는 설정을 살려, 정형화된 돌보기 외에 '기상천외한 물건 제작', '방 안을 어지럽히는 괴수 저지' 등 예측 불가능한 돌발 이벤트와 퍼즐 미니 게임 요소를 강화합니다.",
+            "mobile_use_or_play_ko": "스마트폰 카메라로 방바닥을 비추어 크리처를 소환하고, 괴수가 요구하는 이상한 간식을 주거나 방 안에 떨어뜨린 수집품을 회수하는 미니 게임을 플레이합니다.",
+            "key_features_ko": [
+              "증강 현실 기반의 공간 적응형 판타지 크리처 배치",
+              "크리처의 기분과 성향에 따라 달라지는 실시간 돌발 이벤트 시스템",
+              "크리처가 잠들거나 딴짓할 때 즐기는 로그라이트풍 방탈출/정리 미니 게임",
+              "특이한 순간을 포착해 스티커로 꾸미고 공유하는 AR 포토 스튜디오"
+            ],
+            "solo_mvp_and_effort_ko": "단일 3D 크리처 모델과 기본적인 AR 코어를 활용하여 상호작용 루프를 구축합니다. 에셋 스토어의 리소스를 활용하되 크리처의 개성 있는 애니메이션 연출에 집중합니다.",
+            "strengths_limits_ko": "독특한 테마로 시각적 차별성과 바이럴 요소를 확보할 수 있으나, 캐릭터 디자인의 호불호가 갈릴 수 있으며 애니메이션 품질에 따라 완성도 차이가 클 수 있습니다."
+          },
+          {
+            "title_ko": "시간의 공방: AR 아티팩트 복원사",
+            "core_idea_ko": "생명체를 키우는 대신, 역사 속 부서진 유물이나 마법 유물을 방 안의 테이블 위에 AR로 소환하여 세심하게 수리하고 복원하는 공방 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "스마트폰 화면을 통해 현실 공간에 특정 오브젝트를 배치하고, 손가락 터치를 통해 정밀하게 만지고 조작하는 물리적 몰입감을 계승합니다.",
+            "what_to_change_ko": "수동적인 '돌보기 및 기다리기' 중심의 구조에서 벗어나, 유물을 닦고, 조각을 맞추고, 문양을 그리는 능동적인 '퍼즐 및 공예 조작' 중심으로 플레이 경험을 재설계합니다.",
+            "mobile_use_or_play_ko": "방 안의 책상 위를 AR로 스캔하여 복원용 작업대를 소환하고, 부서진 유물 조각을 터치와 드래그로 맞추며, 세부적인 디테일을 터치 피드백으로 완성해 도감에 등록합니다.",
+            "key_features_ko": [
+              "AR 테이블 탑 인식을 통한 정교한 유물 작업대 배치",
+              "조각 맞추기, 이물질 제거, 문양 복원 등 다양한 터치 기반 공예 미니 게임",
+              "유물이 복원되는 동안 재료를 채집하는 방치형 원정 시스템",
+              "완성된 유물을 360도로 관찰하고 역사적 배경을 수집하는 도감 갤러리"
+            ],
+            "solo_mvp_and_effort_ko": "AR Plane/Image Tracking을 이용한 테이블 고정 기능과, 2~3종의 단순화된 3D 부서진 오브젝트 파츠를 구현합니다. 복잡한 AI 대신 정교한 터치 제스처 처리 로직에 개발 역량을 집중합니다.",
+            "strengths_limits_ko": "동물 육성 게임과 차별화되는 차분하고 지적인 손맛을 제공하나, 대중적인 펫의 귀여움이라는 직관적 소구점이 부족하여 초기 유저 유입에 불리할 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "세 기획 모두 원본의 핵심인 'AR 공간 연동'과 '터치 기반 상호작용'을 유지하되, 대상과 규칙을 다변화했습니다. 1안(식물)은 느린 템포의 힐링과 인테리어, 2안(괴수)은 독특한 비주얼과 돌발 이벤트, 3안(유물 복원)은 능동적인 퍼즐 공예에 집중합니다. 1안과 3안은 1인 개발 시 AI 애니메이션 부담이 적어 구현이 안정적이며, 2안은 개성이 강하지만 애니메이션 리소스 품질에 리스크가 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'식물의 정원: AR 홈 가드닝 육성기'는 원본의 정서적 교감과 AR 배치 경험을 가장 잘 살리면서도, 동물 캐릭터가 가지는 복잡한 AI 및 고난도 애니메이션 구현 부담을 크게 낮추어 1인 개발에 최적화되어 있습니다. 실내 공간에 어울리는 차분한 테마로 현대인의 힐링 니즈를 충족하며, 장기 리텐션을 위한 인테리어 및 생장 루프 확장이 용이합니다. 다만, 단조로운 플레이 루프를 방지하기 위한 미니 이벤트 설계가 추가 과제로 남습니다.",
+        "next_questions_ko": [
+          "모바일 기기별 AR 성능 차이(특히 저가형 안드로이드 기기의 표면 인식 안정성)를 어떻게 보완할 것인가?",
+          "식물 생장의 템포를 지루하지 않으면서도 현실적인 육성 느낌을 주도록 어떻게 조율할 것인가?",
+          "핵심 세션 타임 외에 유저를 다시 앱으로 불러오는 알림(푸시) 시스템을 어떤 내용으로 구성할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:03:46+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1822,
+        "candidatesTokenCount": 2423,
+        "totalTokenCount": 7432,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1822
+          }
+        ],
+        "thoughtsTokenCount": 3187,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:cat.game.liftapp",
+        "product_kind": "game",
+        "selected_concept_title_ko": "식물의 정원: AR 홈 가드닝 육성기",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 식물을 키우고 싶지만 공간이나 여유가 부족한 현대인과 편안한 힐링 게임을 선호하는 유저들을 위한 모바일 AR 가드닝 시뮬레이션 게임입니다. 사용자의 실제 방이나 책상 공간에 희귀 반려 식물을 배치하고 교감하며 정서적 안정과 소소한 수집의 재미를 느낄 수 있도록 기획되었습니다.",
+        "source_relation_and_difference_ko": "원본의 핵심 경험인 'AR 기술을 이용한 현실 공간 사물 배치'와 '세심한 터치 및 상호작용을 통한 교감'은 그대로 계승합니다. 차별점으로는, 동물 캐릭터가 요구하는 실시간 돌봄과 복잡한 애니메이션·AI 구현 부담을 낮추고, 식물의 느린 생장 주기에 맞춘 느린 호흡의 힐링 관리 규칙과 인테리어 커스텀 요소를 결합하여 1인 개발에 최적화했습니다.",
+        "core_user_experience_ko": "사용자는 스마트폰 카메라로 책상이나 방바닥을 비추어 AR 평면 인식을 수행하고, 원하는 위치에 화분을 배치합니다. 시간이 흐름에 따라 식물이 자라면 알림을 받고, 앱을 실행해 물주기나 잎 닦아주기 등 직관적인 터치 조작을 수행합니다. 시스템은 관리 상태에 따라 식물의 생장 단계를 높여주고 새로운 정원 장식 아이템을 보상으로 제공하여 성취감을 유발합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AR 표면 인식 및 화분 배치",
+            "user_action_and_behavior_ko": "스마트폰 카메라로 평면을 스캔하여 책상이나 바닥 위에 화분 3D 모델을 자연스럽게 고정 및 배치합니다. 사용자에게 높은 공간 실재감과 몰입감을 제공합니다.",
+            "practical_implementation_ko": "Unity AR Foundation 또는 ARCore의 평면 인식(Plane Detection) 및 레이캐스트(Raycast) 기능을 활용하여 터치 지점에 오브젝트를 스폰하는 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "생장 주기 및 상태 관리 시스템",
+            "user_action_and_behavior_ko": "실시간 시간 흐름 또는 앱 접속 주기에 따라 수분 및 영양 상태가 감소하며, 사용자의 관리(물주기, 영양제 투여)에 따라 식물이 새싹에서 성장 및 개화 단계로 진화합니다.",
+            "practical_implementation_ko": "타임스탬프 기반의 오프라인 시간 계산 로직을 적용하여 백그라운드에서도 수치 변화를 반영하고, 파라미터 값에 따라 3D 모델의 스케일 및 텍스처를 단계별로 변경합니다."
+          },
+          {
+            "feature_ko": "터치 상호작용 및 힐링 미니 인터랙션",
+            "user_action_and_behavior_ko": "식물을 터치하여 잎의 먼지를 닦아주거나 해충을 쫓는 간단한 터치 인터랙션을 통해 정서적 교감을 느끼고 재화(물방울/코인)를 획득합니다.",
+            "practical_implementation_ko": "2D/3D 콜라이더 기반 터치 이벤트 감지, 파티클 이펙트 재생, 그리고 간단한 터치 횟수 카운트 스크립트를 작성합니다."
+          },
+          {
+            "feature_ko": "정원 인테리어 갤러리",
+            "user_action_and_behavior_ko": "식물 성취 보상으로 획득한 화분 받침, 미니어처 조형물 등으로 AR 공간을 꾸미고 사진으로 촬영해 저장 및 공유합니다.",
+            "practical_implementation_ko": "UI 그리드 기반 아이템 인벤토리 시스템과 Unity의 ScreenCapture API를 연동하여 스크린샷 저장 기능을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 AR 뷰 화면",
+            "contents_and_actions_ko": "카메라 뷰를 통해 현실 공간에 배치된 식물 확인, 물주기/잎 닦기 터치 조작, 상태 게이지(수분, 영양) 확인, 인테리어 모드 진입."
+          },
+          {
+            "screen_ko": "식물 도감 및 관리 메뉴",
+            "contents_and_actions_ko": "보유한 반려 식물 리스트, 생장 일지, 수집한 식물 종류 확인 및 대표 식물 교체 기능."
+          },
+          {
+            "screen_ko": "인테리어 및 상점 화면",
+            "contents_and_actions_ko": "미니 상호작용으로 얻은 재화로 화분과 소품 아이템을 구매하고 배치 레이아웃을 편집하는 화면."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진과 AR Foundation을 선택하여 안드로이드 기기 호환성을 높이고 단일 코드베이스로 구현합니다. 핵심 모듈은 AR 관리자(Raycast/Plane), 식물 생장 시뮬레이터(Time-tick 로직), 로컬 데이터 저장소(JSON/SQLite)로 구성합니다. 대안으로는 웹 기반 AR(WebAR)을 검토할 수 있으나, 고품질 3D 렌더링과 오프라인 푸시 알림 연동을 위해 네이티브 앱 빌드가 가장 유리합니다.",
+        "data_and_storage_ko": [
+          "UserPlantData: 식물 ID, 종류, 현재 생장 단계, 수분 수치, 영양 수치, 마지막 접속 타임스탬프 (Local JSON / SQLite를 통해 앱 종료 시점 및 주기적 자동 저장).",
+          "InventoryData: 보유 중인 인테리어 소품 ID 리스트, 재화 잔액 (SharedPreferences 또는 로컬 파일 저장).",
+          "SystemSettings: 푸시 알림 설정, AR 평면 감지 감도 등 사용자 환경 설정 데이터."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 AR 평면 인식으로 단일 반려 식물 1종을 책상 위에 배치하고, 수분 게이지 관리와 물주기 터치 인터랙션, 그리고 2단계 생장 변화를 구현하는 것에 집중합니다. 멀티플레이, 복잡한 소품 꾸미기, 다수의 식물 품종 확장 등은 제외하여 1인 개발 기간을 대폭 단축합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 기본 세팅 및 AR 평면 인식 구현",
+            "deliverable_and_check_ko": "Unity 프로젝트 세팅, AR Foundation 패키지 연동 후 안드로이드 기기 카메라로 책상 표면을 인식하고 기본 3D 화분이 생성되는지 에디터 및 실기기에서 빌드 확인."
+          },
+          {
+            "stage_ko": "2단계: 식물 3D 모델 및 생장/상태 로직 구현",
+            "deliverable_and_check_ko": "식물 3D 모델 에셋 배치, 터치 시 물주기 애니메이션 및 수분 게이지 증감 스크립트 작성, 시간 경과에 따른 상태 변화 로직 단위 테스트."
+          },
+          {
+            "stage_ko": "3단계: UI 및 로컬 저장소 연동, MVP 완성",
+            "deliverable_and_check_ko": "메인 HUD UI 연결, 로컬 JSON 데이터 저장/로드 구현, 앱 재시작 시 상태 유지 여부 확인 및 최종 빌드 검증."
+          }
+        ],
+        "possible_extensions_ko": "식물 품종 다양화(꽃이 피는 식물, 다육식물 등), 날씨 API 연동에 따른 실내/야외 버프 시스템, AR 사진 촬영을 통한 SNS 공유 기능 고도화, 방치형 미니 정원 확장.",
+        "risks_and_open_decisions_ko": [
+          "저사양 안드로이드 기기에서의 AR 평면 인식 안정성과 프레임 저하 리스크 (테스트를 통해 인식 실패 시 가상 공간 모드로 전환하는 대안 검토 필요).",
+          "식물의 생장 주기가 너무 길거나 짧을 때 유저 리텐션에 미치는 영향 (프로토타입 플레이 테스트를 통해 최적의 밸런스 주기 확정 필요).",
+          "1인 개발 역량 대비 3D 모델링 및 애니메이션 품질 확보의 한계 (에셋 스토어 무료 리소스 활용으로 해결)."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현 및 대규모 플레이테스트나 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-14T15:04:11+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 2643,
+        "candidatesTokenCount": 2077,
+        "totalTokenCount": 7882,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2643
+          }
+        ],
+        "thoughtsTokenCount": 3162,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.phonecleaner.smartclean.storagecleaner.app": {
+      "app_key": "google:com.phonecleaner.smartclean.storagecleaner.app",
+      "name": "스마트클린 AI: 스마트폰 정리",
+      "developer": "Amobear Application - Avntech Master Tools",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.phonecleaner.smartclean.storagecleaner.app&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.phonecleaner.smartclean.storagecleaner.app",
+        "product_kind": "app",
+        "original_experience_ko": "원본 '스마트클린 AI: 스마트폰 정리'는 기기 내부(On-Device)에서 불필요한 시스템 캐시, 임시 파일, 흐리거나 중복된 사진, 스크린샷 등을 자동으로 스캔하고 정리하며, 보안 금고와 연락처 관리 기능을 제공하는 모바일 스토리지 최적화 유틸리티 앱입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 기기 내부(On-Device) 로컬 처리로 개인정보를 보호하며, AI 기반 중복/흐림 사진 감지 및 미디어 압축, 보안 금고 기능을 제공합니다.",
+          "실제 AI 모델의 정확도, 안드로이드 파일 시스템 및 스토리지 권한 제약 사항 하에서의 안정적인 작동 여부는 스토어 정보만으로는 확인이 불가능합니다."
+        ],
+        "valuable_elements_ko": [
+          "외부 서버에 데이터를 올리지 않고 기기 내부(On-Device)에서 분석을 수행하여 프라이버시 우려를 원천 차단하는 아키텍처.",
+          "단순 전체 삭제가 아니라 흐린 사진, 중복 컷, 스크린샷 등 사용자가 처분하기 애매한 미디어를 정밀하게 분류하는 기능."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메모리 캡슐: 스와이프 디지털 아카이브",
+            "core_idea_ko": "단순한 파일 삭제 도구를 넘어, 스캔된 중복·스크린샷 사진을 스와이프 제스처로 직관적으로 분류하고, 소중한 순간은 레트로 감성의 '디지털 캡슐'로 안전하게 아카이빙하는 감성형 스토리지 관리 앱입니다.",
+            "what_to_keep_ko": "로컬 기반 온디바이스 처리로 프라이버시를 보호하며, 흐린 사진 및 스크린샷을 감지하는 기본 스캔 로직을 계승합니다.",
+            "what_to_change_ko": "건조하고 딱딱한 파일 정리 인터페이스를 폐기하고, 카드 스와이프 방식을 통한 감성적 분류 및 로컬 스크랩북 아카이빙 기능으로 재설계합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 로컬 갤러리 자동 스캔 -> AI가 유사 사진 그룹을 카드 형태로 제시 -> 사용자가 좌측 스와이프 시 삭제 후보군, 우측 스와이프 시 캡슐 저장소로 분류 -> 최종 확인 후 일괄 처리.",
+            "key_features_ko": [
+              "카드 스와이프 기반 인터랙티브 정리 UI",
+              "로컬 감성 스크랩북 아카이빙",
+              "온디바이스 유사도 기반 그룹화 알고리즘"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 MediaStore API 연동, 기본 스와이프 카드 UI, 오픈소스 경량 이미지 유사도 비교 라이브러리를 활용하여 1인 개발 가능. UI 인터랙션 구현에 공수가 소요됨.",
+            "strengths_limits_ko": "장점은 정리 과정이 재미있고 추억 보존이 가능하다는 점이며, 약점은 단순 속도 중심의 유틸리티 사용자에게는 과도한 인터랙션일 수 있음."
+          },
+          {
+            "title_ko": "세이프독스: 스마트 만료 문서 로커",
+            "core_idea_ko": "일반 사진 정리를 넘어 영수증, 계약서, 모바일 티켓, 신분증 캡처 등 일상 속 민감한 문서 파일의 메타데이터를 로컬에서 분석하고, 보존 기한이 지나면 자동으로 암호화 파기하거나 보안 금고로 이동시키는 문서 수명 주기 관리 앱입니다.",
+            "what_to_keep_ko": "비밀번호 보호 기능과 강력한 로컬 암호화 프로토콜을 통한 보안 금고 아키텍처를 그대로 유지합니다.",
+            "what_to_change_ko": "대상 범위를 일반 미디어에서 개인 문서 및 인증 파일 중심으로 좁히고, OCR 및 메타데이터 기반 자동 만료일 설정 기능을 핵심으로 도입합니다.",
+            "mobile_use_or_play_ko": "다운로드 폴더 및 문서함 로컬 스캔 -> AI OCR로 문서 종류 및 날짜 인식 -> 사용자에게 만료일 제안 -> 기한 도달 시 자동 알림 및 안전 삭제 처리.",
+            "key_features_ko": [
+              "온디바이스 가벼운 OCR 문서 인식",
+              "자동 만료일 설정 및 수명 주기 관리",
+              "로컬 암호화 문서함"
+            ],
+            "solo_mvp_and_effort_ko": "TFLite 기반 온디바이스 텍스트 인식, 파일 암호화(AES) 모듈, 로컬 스케줄러를 결합하여 구현. OCR 정확도 보정에 추가 노력이 필요함.",
+            "strengths_limits_ko": "장점은 타겟 사용자층의 명확한 니즈 충족이며, 약점은 범용성이 낮아 초기 다운로드 동기 부여가 어려울 수 있음."
+          },
+          {
+            "title_ko": "스토리지 헬스 코치: 디지털 디톡스",
+            "core_idea_ko": "파일이 쌓인 뒤에 수습하는 기존 방식에서 벗어나, 사용자의 스마트폰 용량 증가 속도와 파일 습관을 모니터링하고 매일 맞춤형 '디지털 디톡스 퀘스트'를 제공하여 자발적인 공간 관리를 돕는 예방형 유틸리티 앱입니다.",
+            "what_to_keep_ko": "시스템 로그, 캐시, 스크린샷 증가량을 감지하는 백그라운드 모니터링 및 자동 스캔 시스템을 계승합니다.",
+            "what_to_change_ko": "일회성 클리닝 도구에서 탈피하여 용량 증가 속도 추이 분석, 일일 정화 퀘스트, 습관 리포트를 결합한 게이미피케이션 건강 관리 구조로 개편합니다.",
+            "mobile_use_or_play_ko": "백그라운드에서 스토리지 변화 감지 -> '오늘의 스크린샷 10장 정리' 등의 가벼운 퀘스트 알림 발송 -> 사용자가 앱에 접속해 미션을 완료하면 스토리지 건강 지수 상승 및 리포트 제공.",
+            "key_features_ko": [
+              "스토리지 증가 속도 추이 시계열 분석",
+              "일일 디지털 디톡스 미션 시스템",
+              "디바이스 용량 건강 지수 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "Android StatFS API를 통한 용량 측정, 간단한 로컬 알림(AlarmManager), 점수 계산 로직으로 구성하여 1인 개발 난이도가 비교적 낮음.",
+            "strengths_limits_ko": "장점은 습관 형성을 통해 장기 체류 유도가 가능하다는 점이며, 약점은 알림 피로감을 유발할 경우 오히려 앱 삭제로 이어질 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '메모리 캡슐'은 감성적 인터랙션과 추억 보존에 초점을 맞춰 정리의 지루함을 해소하며, 두 번째 '세이프독스'는 문서 수명 주기와 철저한 보안 관리라는 실용적 가치에 집중합니다. 세 번째 '스토리지 헬스 코치'는 사후 정리가 아닌 사전 예방과 습관 형성에 방점을 둡니다. 세 기획 모두 온디바이스 보안이라는 원본의 장점을 유지하면서 각각 감성, 전문 문서, 습관 형성이라는 뚜렷한 차별점을 가집니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "'스토리지 헬스 코치'는 단순한 파일 삭제 유틸리티의 한계를 넘어, 용량이 쌓이는 근본 원인인 사용자의 디지털 습관을 개선하도록 돕는 차별화된 접근법을 제시합니다. 온디바이스 모니터링 기능을 활용하면서도 1인 개발자가 구현하기에 복잡한 대규모 AI 모델 대신 시계열 분석과 게이미피케이션 요소를 결합하여 개발 공수가 합리적이며, 유틸리티 시장에서 높은 리텐션을 확보할 수 있는 잠재력이 큽니다.",
+        "next_questions_ko": [
+          "안드로이드 OS 버전별 파일 접근 권한 제약 하에서 백그라운드 용량 모니터링 및 자동 스캔이 어느 정도 안정적으로 유지되는가?",
+          "사용자가 알림 피로감 없이 자발적으로 디톡스 퀘스트를 수행하도록 유도할 수 있는 최소한의 보상 체계나 UI 피드백은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:15:39+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1866,
+        "candidatesTokenCount": 2084,
+        "totalTokenCount": 7958,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1866
+          }
+        ],
+        "thoughtsTokenCount": 4008,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.phonecleaner.smartclean.storagecleaner.app",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스토리지 헬스 코치: 디지털 디톡스",
+        "project_goal_and_audience_ko": "스마트폰 용량이 금방 차올라 정리가 귀찮거나 매번 사후 처리에 지친 안드로이드 스마트폰 사용자를 대상으로 합니다. 용량 증가 추이를 모니터링하고 매일 가벼운 디톡스 퀘스트를 수행하게 하여, 스트레스 없이 자발적으로 디지털 공간을 관리하는 습관을 기를 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 온디바이스 저장공간 분석 및 시스템 로그/캐시·미디어 감지 기능을 그대로 계승하면서, 단순 사후 삭제 도구에서 탈피해 용량 증가 속도 시계열 분석, 일일 정화 퀘스트, 습관 리포트를 결합한 예방형 게이미피케이션 구조로 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 앱을 설치한 뒤 백그라운드에서 측정되는 일일 스토리지 증가량과 건강 지수를 대시보드에서 실시간으로 확인합니다. 시스템이 '오늘의 스크린샷 5장 정리' 같은 맞춤형 디톡스 퀘스트를 알림으로 제안하면, 사용자는 앱에 진입해 해당 미션을 완수하고 포인트를 얻어 스토리지 건강 등급을 높여 나갑니다.",
+        "features_ko": [
+          {
+            "feature_ko": "스토리지 건강 지수 대시보드",
+            "user_action_and_behavior_ko": "앱 실행 시 현재 사용 중인 용량, 전일 대비 증가 속도, 종합 건강 점수를 한눈에 파악하고 시각적 게이지로 직관적인 상태를 확인합니다.",
+            "practical_implementation_ko": "Android StatFS 및 StorageStatsManager API를 활용해 앱별/전체 사용량을 주기적으로 측정하고, 0~100점 스코어링 알고리즘으로 점수화합니다."
+          },
+          {
+            "feature_ko": "일일 디지털 디톡스 퀘스트 시스템",
+            "user_action_and_behavior_ko": "사용자의 파일 누적 패턴에 맞춰 매일 아침 '스크린샷 정리', '임시 캐시 비우기' 등 가벼운 1개 미션을 발송하고 완료 시 보상을 부여합니다.",
+            "practical_implementation_ko": "WorkManager를 이용해 백그라운드에서 조건 충족 여부를 확인하고, NotificationCompat으로 로컬 푸시 알림을 트리거합니다."
+          },
+          {
+            "feature_ko": "로컬 미디어 및 로그 자동 감지",
+            "user_action_and_behavior_ko": "외부 서버 업로드 없이 기기 내부에서 스크린샷 폴더와 임시 파일을 스캔하여 정리가 필요한 항목을 리스트업합니다.",
+            "practical_implementation_ko": "MediaStore API를 활용해 이미지 메타데이터(스크린샷 여부, 생성일자)를 필터링하고 온디바이스로 안전하게 분류합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드",
+            "contents_and_actions_ko": "현재 스토리지 건강 점수, 용량 증가 추이 그래프, 오늘의 디톡스 퀘스트 카드 표시. 퀘스트 터치 시 해당 정리 화면으로 이동."
+          },
+          {
+            "screen_ko": "디톡스 퀘스트 수행 화면",
+            "contents_and_actions_ko": "정리 대상 파일(예: 오래된 스크린샷 목록) 미리보기 및 일괄 선택/삭제 기능 제공. 완료 시 건강 지수 상승 피드백 애니메이션."
+          },
+          {
+            "screen_ko": "습관 리포트 및 설정",
+            "contents_and_actions_ko": "주간/월간 용량 관리 습관 요약 및 알림 시간대 설정 메뉴 제공."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin + Jetpack Compose) 환경을 선택하여 가볍고 반응성 높은 UI를 구현합니다. 로컬 파일 시스템 접근과 백그라운드 스케줄링을 안정적으로 처리하기 위해 WorkManager와 MediaStore API를 핵심 모듈로 결합하며, 별도의 서버 구축 없이 로컬 DB(Room)만 사용하여 프라이버시를 보장하고 개발 공수를 최소화합니다.",
+        "data_and_storage_ko": [
+          "StorageLogEntity (Room DB): 기록일자, 총 용량, 여유 용량, 증가량, 건강 점수 기록. 매일 자정 또는 백그라운드 스캔 시점에 쓰기 및 저장.",
+          "QuestEntity (Room DB): 퀘스트 ID, 유형, 내용, 완료 여부, 보상 점수. 일일 단위로 생성 및 상태 업데이트.",
+          "기기 로컬 설정값 (SharedPreferences / DataStore): 푸시 알림 허용 여부, 선호 알림 시간 등 사용자 환경설정 저장."
+        ],
+        "mvp_scope_ko": "Android StatFS를 통한 용량 측정 및 건강 점수 대시보드, MediaStore 기반 스크린샷 감지, 그리고 하루 1개의 고정 퀘스트 알림 기능만 포함합니다. 복잡한 AI 심층 분석이나 주간/월간 심화 리포트는 MVP 단계에서 제외하여 1인 개발 소요를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 모듈 및 용량 측정 구현",
+            "deliverable_and_check_ko": "StatFS API로 현재 기기의 총 용량 및 여유 공간을 정확히 읽어오고, 이를 기반으로 기본 대시보드 UI에 표시되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 미디어 및 로그 스캔 구현",
+            "deliverable_and_check_ko": "MediaStore API를 통해 스크린샷 및 임시 캐시 파일을 로컬에서 필터링하고 리스트업하는 기능 구현 및 권한 처리 검증."
+          },
+          {
+            "stage_ko": "3단계: 일일 퀘스트 및 알림 연동",
+            "deliverable_and_check_ko": "WorkManager를 이용해 백그라운드 주기적 체크 및 로컬 푸시 알림이 정상 발송되는지, 퀘스트 완료 시 점수가 반영되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "사용자의 정리 패턴을 분석해 미사용 앱 추천 기능을 추가하거나, 연속 퀘스트 달성에 따른 배지/테마 커스텀 요소를 도입하여 장기적인 참여를 유도할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전에 따른 스토리지 접근 권한(Scoped Storage) 정책 변경으로 인한 파일 삭제 제약 리스크.",
+          "잦은 알림 발송이 사용자에게 피로감을 주어 앱 이탈로 이어질 가능성에 대한 UX적 완충 장치 필요.",
+          "온디바이스 스캔 주기가 배터리 소모에 미치는 영향 테스트 방안 미확정."
+        ],
+        "draft_status_ko": "본 문서는 '스토리지 헬스 코치: 디지털 디톡스' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 기기 테스트 및 성능 최적화, 프로토타입 구현은 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-14T15:15:55+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 2570,
+        "candidatesTokenCount": 1780,
+        "totalTokenCount": 7161,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2570
+          }
+        ],
+        "thoughtsTokenCount": 2811,
+        "serviceTier": "standard"
+      }
     }
   }
 }

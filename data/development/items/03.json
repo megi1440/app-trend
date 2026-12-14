@@ -36681,6 +36681,355 @@
         "thoughtsTokenCount": 3246,
         "serviceTier": "standard"
       }
+    },
+    "google:com.fundaygames.boosterpack": {
+      "app_key": "google:com.fundaygames.boosterpack",
+      "name": "Booster Pack Heroes",
+      "developer": "Funday Games ApS",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.fundaygames.boosterpack&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.fundaygames.boosterpack",
+        "product_kind": "game",
+        "original_experience_ko": "원본 'Booster Pack Heroes'는 카드 팩 개봉의 무작위성과 수집 재미를 방치형 몬스터 생존 및 타워 방어 루프와 결합한 증분형 게임입니다. 플레이어는 팩을 열어 영웅과 주문을 모으고, 웨이브 전투를 통해 자원을 얻어 카드를 강화하며, 챕터 보스를 깨고 새로운 영역으로 확장하는 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 카드 팩 개봉, 영웅 및 주문 수집, 몬스터 무리 생존, 챕터 및 보스, 영역 이동 등의 핵심 메커니즘이 확인됩니다.",
+          "실제 카드 드랍 확률, 구체적인 전투 시뮬레이션 방식, 인앱 결제 구조, 타워 방어 시 영웅의 배치나 조작 방식 등은 스토어 텍스트만으로는 확정할 수 없는 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "카드 팩 개봉에서 오는 즉각적인 보상감과 수집의 재미: 반복 플레이의 강력한 동기 부여 요소.",
+          "수집한 카드와 방치형 성장 구조의 결합: 노력의 누적이 다음 단계로 이어지는 선순환 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "카드 팩 로지스틱스 타이쿤",
+            "core_idea_ko": "영웅 카드를 수집해 몬스터를 막는 대신, 수집한 물류·자원 카드 팩을 개봉해 무역 도시를 건설하고 밀려오는 교역 방해꾼을 막는 방치형 물류 경영 게임.",
+            "what_to_keep_ko": "카드 팩 무작위 개봉의 수집 재미와 방치형 자원 순환 메커니즘을 계승합니다.",
+            "what_to_change_ko": "전투 중심의 타워 방어에서 도시 물류 및 유통망 최적화 경영 규칙으로 전환합니다.",
+            "mobile_use_or_play_ko": "화면 하단에서 팩을 터치해 개봉하고, 물류 카드를 건물 슬롯에 배치하여 자원을 생산하며, 주기적인 무역 도시의 습격을 방어합니다.",
+            "key_features_ko": [
+              "랜덤 물류 카드 팩 개봉 시스템",
+              "건물 및 유통망 업그레이드 트리",
+              "방해 세력의 습격 방어 타이쿤 루프"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 UI와 간단한 자원 계산 로직으로 구현 가능하여 1인 개발 시 그래픽 리소스 부담이 적습니다.",
+            "strengths_limits_ko": "카드 개봉의 재미가 경영 장르와 잘 어울리나, 타이쿤 특유의 반복성에 지루함을 느낄 수 있어 콘텐츠 주기 조절이 필요합니다."
+          },
+          {
+            "title_ko": "덱빌딩 던전 크롤러: 팩 루프",
+            "core_idea_ko": "던전을 탐험하며 드랍되는 팩을 실시간으로 까서 즉석에서 카드를 수급하고, 제한된 턴 안에 몬스터를 섬멸하는 실시간 덱빌딩 로그라이크 게임.",
+            "what_to_keep_ko": "카드 팩 개봉을 통한 즉각적인 전력 강화와 몬스터 웨이브 돌파 경험을 계승합니다.",
+            "what_to_change_ko": "영구 방치형 성장에서 한 판 단위의 로그라이크 덱빌딩 및 실시간 카드 활용 전술로 변경합니다.",
+            "mobile_use_or_play_ko": "던전에 입장하여 몬스터 조우 시 팩을 획득하고, 팩 개봉으로 핸드를 구성한 뒤 카드 스킬을 드래그하여 적을 공격하고 보스를 처치합니다.",
+            "key_features_ko": [
+              "실시간 팩 오픈 및 핸드 드래그 전투",
+              "던전 탐험 기반의 카드 풀 확장",
+              "런 종료 후 영구 특성 언락"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 2D 카드 일러스트 중심의 UI로 구현하여 프로토타입 제작이 빠르고 완성도 통제가 용이합니다.",
+            "strengths_limits_ko": "전투의 전략적 깊이가 높아지지만, 방치형의 편안함보다는 집중적인 조작이 요구되어 타겟층이 달라질 수 있습니다."
+          },
+          {
+            "title_ko": "스펠 랩: 마법 카드 실험실",
+            "core_idea_ko": "마법 카드 팩을 개봉하여 얻은 재료 카드를 조합·연성하고, 폭주하는 마력 괴물들로부터 연금술 실험실을 방어하는 퍼즐 방치형 게임.",
+            "what_to_keep_ko": "팩 개봉의 설렘과 웨이브 방어 구조를 계승하되, 카드를 단순 장착하는 것을 넘어 조합하는 연금술 요소를 추가합니다.",
+            "what_to_change_ko": "단순한 스탯 업그레이드 수치 싸움에서 카드 조합식을 통한 시너지 창출 및 퍼즐릭 배치 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "카드 팩을 개봉한 뒤 나온 마법 카드를 실험대 위에 배치하여 연쇄 반응을 유도하고 괴물 웨이브를 격퇴합니다.",
+            "key_features_ko": [
+              "카드 연성 및 시너지 조합 시스템",
+              "실험실 방어형 웨이브 메커니즘",
+              "연구 레시피 언락 트랙"
+            ],
+            "solo_mvp_and_effort_ko": "카드 조합 로직과 간단한 파티클 이펙트 구현에 집중하면 되므로 1인 개발에 적합한 적정 규모입니다.",
+            "strengths_limits_ko": "머리를 쓰는 재미가 플러스되나, 조합식이 복잡해지면 방치형 특유의 직관성과 가벼움이 떨어질 위험이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 물류 경영 타이쿤으로 확장하여 대중성과 편안한 방치 요소를 강조했고, 두 번째는 실시간 로그라이크 덱빌딩으로 전략성과 조작의 재미를 높였으며, 세 번째는 연금술 카드 조합 퍼즐로 지적 재미와 시너지 요소를 강화했습니다. 세 아이디어 모두 팩 개봉의 도파민 메커니즘을 서로 다른 장르에 이식하여 원작의 핵심 매력을 유지하면서도 고유의 차별점을 확보했습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "두 번째 아이디어인 '덱빌딩 던전 크롤러: 팩 루프'는 원작의 '팩 개봉 → 몬스터 웨이브 처치 → 성장'이라는 코어 루프를 가장 직관적이면서도 깊이 있게 발전시켰습니다. 1인 개발 환경에서 복잡한 타이쿤 UI나 방대한 연금술 조합식보다 턴/실시간 카드 플레이 제어가 프로토타이핑 및 밸런싱 측면에서 통제하기 수월하며, 모바일 플랫폼에서 터치 조작의 맛을 극대화할 수 있습니다.",
+        "next_questions_ko": [
+          "실시간 팩 개봉 전투 시 플레이어가 느끼는 피로도를 줄이기 위해 자동 개봉 또는 오토 배치를 어느 수준까지 허용할 것인가?",
+          "로그라이크 런 안에서 획득하는 카드들의 시너지 밸런스를 1인 개발자가 효율적으로 테스트할 수 있는 자동화 테스트 툴을 마련할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:11:35+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1520,
+        "candidatesTokenCount": 1858,
+        "totalTokenCount": 5913,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1520
+          }
+        ],
+        "thoughtsTokenCount": 2535,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.fundaygames.boosterpack",
+        "product_kind": "game",
+        "selected_concept_title_ko": "덱빌딩 던전 크롤러: 팩 루프",
+        "project_goal_and_audience_ko": "모바일 환경에서 카드 팩 개봉의 즉각적인 도파민 자극과 로그라이크 덱빌딩의 전략적 재미를 결합한 싱글플레이어 게임입니다. 짧은 호흡으로 던전을 탐험하며 무작위로 팩을 까고 순간적인 핸드 조합으로 몬스터 웨이브를 돌파하는 쾌감을 선호하는 유저를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 '카드 팩 개봉을 통한 즉각적인 전력 강화 및 몬스터 무리 방어'라는 핵심 경험을 계승하면서도, 원작의 수동적 방치형 성장에서 벗어나 한 판 단위의 런(Run) 중심 로그라이크 덱빌딩 및 실시간 카드 활용 전술로 구조를 대폭 개선했습니다.",
+        "core_user_experience_ko": "플레이어는 던전의 각 층에 입장하여 다가오는 적들을 상대로 생존해야 합니다. 적을 처치하거나 층을 클리어할 때마다 '부스터 팩'이 드랍되며, 유저는 화면을 터치/스와이프하여 즉석에서 팩을 개봉합니다. 팩에서 나온 무작위 카드가 핸드에 추가되면, 이를 실시간으로 드래그하여 몬스터에게 마법이나 공격을 가해 웨이브를 막아냅니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 부스터 팩 개봉 및 핸드 드로잉",
+            "user_action_and_behavior_ko": "전투 중 획득한 팩 아이콘을 터치/스와이프하여 찢는 연출과 함께 카드를 획득합니다. 핸드 슬롯에 카드가 즉시 충전되어 전황에 대응할 수 있는 즉각적인 변수와 보상감을 제공합니다.",
+            "practical_implementation_ko": "2D UI 애니메이션 트윈(DOTween 등)을 활용해 팩 뜯기 손맛을 구현하고, 카드 데이터 배열에서 가중치 기반 랜덤 풀을 당겨와 핸드 리스트에 추가하는 매니저 스크립트로 처리합니다."
+          },
+          {
+            "feature_ko": "드래그 앤 드롭 카드 전투 시스템",
+            "user_action_and_behavior_ko": "핸드에 있는 카드(공격/주문)를 터치하여 타겟(몬스터 혹은 타워)으로 드래그하면 즉시 효과가 발동되고 코모도가 소모됩니다. 빠르고 직관적인 모바일 터치 조작으로 실시간 전투를 제어합니다.",
+            "practical_implementation_ko": "Unity의 EventSystem과 IBeginDragHandler, IDragHandler, IEndDragHandler 인터페이스를 활용해 터치 좌표 기반으로 적 오브젝트와의 레이캐스트 충돌을 감지하여 스킬을 발동합니다."
+          },
+          {
+            "feature_ko": "던전 층계 진행 및 런 보상 시스템",
+            "user_action_and_behavior_ko": "웨이브와 보스를 클리어하면 다음 층으로 이동하거나 보상(카드 선택, 골드, 특성 언락 재화)을 획득합니다. 사망 시 런은 종료되나 획득한 재화로 영구 스펙을 업그레이드할 수 있습니다.",
+            "practical_implementation_ko": "스테이지 상태 관리 FSM(Finite State Machine)을 구축하여 웨이브 스폰, 전투, 보상 선택, 다음 층 전환의 페이즈를 제어하고 로컬 세이브로 재화를 누적합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 / 메타 성장 화면",
+            "contents_and_actions_ko": "누적 재화 확인, 영구 특성 업그레이드 트리 선택, 다음 던전 런 시작 버튼 제공."
+          },
+          {
+            "screen_ko": "던전 전투 화면",
+            "contents_and_actions_ko": "상단에 적 웨이브 및 체력바, 중앙에 전투 필드(타워와 몬스터), 하단에 획득한 팩 및 핸드 카드 슬롯 표시. 카드를 드래그하여 전투 수행."
+          },
+          {
+            "screen_ko": "팩 개봉 및 카드 보상 선택 화면",
+            "contents_and_actions_ko": "웨이브 클리어 시 팝업되어 부스터 팩을 뜯거나 3장의 카드 중 하나를 선택해 덱에 추가."
+          }
+        ],
+        "implementation_approach_ko": "Unity Engine(C#)을 사용하여 2D UI 중심의 프로토타이프를 개발합니다. 2D 카드 레이아웃 관리와 이벤트를 처리하기 용이하며 모바일 크로스플랫폼 빌드가 쉽기 때문입니다. 데이터는 ScriptableObject와 JSON을 연동하여 카드 스펙과 웨이브 구성을 관리하고, 상태 관리는 간단한 매니저 싱글톤 구조로 결합도를 낮추어 1인 개발의 유지보수성을 높입니다.",
+        "data_and_storage_ko": [
+          "CardData ScriptableObject: 카드 ID, 이름, 등급, 마나 코스트, 효과 타입, 계수 값 저장.",
+          "RunState 데이터 구조: 현재 던전 층, 남은 체력, 현재 핸드 및 덱 구성 정보를 세션 동안 메모리에 유지.",
+          "PlayerProfile 데이터: 영구 특성 언락 상태와 누적 재화를 JSON 형식으로 로컬 기기(Application.persistentDataPath)에 읽고 저장."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 1개 던전 챕터, 총 3개의 웨이브와 1종의 보스 전투로 한정합니다. 카드 종류는 공격 5종, 주문 3종으로 제한하며 영구 특성 트리는 기본 공격력 및 최대 체력 증가 2종만 구현합니다. 부스터 팩 개봉의 핵심 재미와 실시간 드래그 전투 루프를 빠르게 검증하기에 충분한 범위입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 데이터 정의",
+            "deliverable_and_check_ko": "카드 데이터 구조(ScriptableObject) 작성 및 기본 UI 레이아웃 배치. 에디터상에서 카드가 데이터대로 생성되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 팩 개봉 및 핸드 시스템 구현",
+            "deliverable_and_check_ko": "부스터 팩 터치 시 카드 리스트에서 무작위 카드가 핸드로 들어오는 연출 및 로직 구현. 터치 이벤트가 정상 작동하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 실시간 웨이브 및 카드 드래그 전투 구현",
+            "deliverable_and_check_ko": "몬스터가 스폰되어 다가오고, 카드를 적에게 드래그했을 때 데미지가 적용되는 지오메트리/레이캐스트 로직 확인."
+          },
+          {
+            "stage_ko": "4단계: 런 종료 및 로컬 저장 연동",
+            "deliverable_and_check_ko": "체력 소진 시 런 종료 화면 출력 및 재화 저장/로드 기능 테스트."
+          }
+        ],
+        "possible_extensions_ko": "핵심 경험이 안정화된 이후 속성 시너지 시스템(불, 얼음 등), 다양한 특수 능력을 가진 영웅 클래스 선택, 무한 도전 모드 및 일일 던전 콘텐츠를 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "위험 요소: 실시간 전투 중에 팩을 까고 카드를 드래그하는 조작이 모바일 화면에서 너무 복잡하거나 혼란스러울 수 있음.",
+          "확인 방법: 프로토타입 단계에서 팩 개봉 시 일시정지(Slow-motion) 옵션을 넣거나 직접 조작해 보며 피로도 측정.",
+          "미확정 과제: 밸런싱을 위한 팩 드랍 확률 테이블과 몬스터 스폰 주기 수치는 프로토타입 플레이 테스트를 통해 확정할 예정임."
+        ],
+        "draft_status_ko": "본 문서는 원작의 요소를 모바일 로그라이크 덱빌딩 장르로 발전시킨 기획에 대한 개발 설계 초안이며, 실제 프로토타입 구현 및 플레이테스트, 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-14T15:11:51+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 2131,
+        "candidatesTokenCount": 2035,
+        "totalTokenCount": 5851,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2131
+          }
+        ],
+        "thoughtsTokenCount": 1685,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6839634916": {
+      "app_key": "apple:6839634916",
+      "name": "かめきちのフック道場 - クレーンゲーム練習",
+      "developer": "KAMEKICHI STUDIO",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6839634916",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 기반 원본은 3D 공간에서 크레인 후크의 흔들림과 버튼 타이밍을 연습하는 시뮬레이션 게임입니다. AI 해석에 따르면, 실제 오락실 방문 전 감각을 익히고 도감 수집 및 랭킹 챌린지를 즐기는 목적을 가집니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 3D 크레인 게임 후크 흔들림 및 타이밍 연습, 체인 길이 및 이동 속도 조절, 튜토리얼, 3분 챌린지, 경품 도감, 광고 제거 IAP 제공.",
+          "한계점: 구체적인 물리 엔진 종류나 충돌/획득 판정의 세부 알고리즘은 스토어 정보만으로 확인 불가하며 실제 기기와의 동기화 수준은 검증 필요."
+        ],
+        "valuable_elements_ko": [
+          "후크의 물리적 흔들림과 버튼 타이밍을 조작하는 직관적인 손맛과 긴장감.",
+          "획득한 경품을 기록하고 수집하는 도감 시스템을 통한 지속적인 동기 부여."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "클로 앤 퍼즐: 정밀 타이밍 물리 연구소",
+            "core_idea_ko": "단순한 경품 뽑기를 넘어, 흔들리는 크레인과 독특한 형태의 기하학적 오브젝트를 물리 법칙을 이용해 제한된 횟수 안에 목표 지점으로 이동시키는 퍼즐형 시뮬레이션 게임.",
+            "what_to_keep_ko": "3D 물리 시뮬레이션 기반의 후크 흔들림과 버튼 타이밍 조작이라는 핵심 조작감을 계승합니다.",
+            "what_to_change_ko": "단순 반복적인 뽑기 및 수집에서 벗어나, 장애물을 피해 오브젝트를 조합하거나 특정 위치에 안착시키는 스테이지 기반 퍼즐 규칙으로 전면 개편합니다.",
+            "mobile_use_or_play_ko": "스테이지 진입 후 구조물의 형태와 흔들림 주기를 파악하고, 최적의 타이밍에 터치하여 크레인을 투입한 뒤 물리 반동으로 오브젝트를 이동시켜 성공 여부를 확인합니다.",
+            "key_features_ko": [
+              "물리 반동을 활용한 정밀 퍼즐 스테이지 구조",
+              "다양한 형태의 특수 장애물 및 기믹 오브젝트",
+              "정확도와 클리어 타임을 겨루는 일일 퍼즐 챌린지"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 3D 기본 물리 엔진을 활용해 정형화된 15개 퍼즐 스테이지와 기본 조작 UI를 구현하며, 1인 개발로 약 3~4주의 공수가 소요됩니다.",
+            "strengths_limits_ko": "장점은 퍼즐 요소 결합으로 몰입감이 높다는 점이며, 약점은 물리 연산의 예측 불가능성으로 인한 플레이어 피로감으로 세밀한 밸런싱이 요구됩니다."
+          },
+          {
+            "title_ko": "타이밍 크레인 배틀: 3분 쟁탈전",
+            "core_idea_ko": "혼자 연습하는 기존 방식을 탈피하여, 비동기 네트워크를 통해 제한 시간 내에 더 많은 고가치 경품을 빠르게 낚아채는 타임어택 경쟁 게임.",
+            "what_to_keep_ko": "3분 챌린지 규칙과 제한 시간 내 경품 획득, 수집 도감 시스템을 계승합니다.",
+            "what_to_change_ko": "싱글 플레이 위주의 연습장에서 벗어나 타인의 고스트 기록과 경쟁하거나 특수 버프 아이템을 활용하는 비동기 대전 요소로 확장합니다.",
+            "mobile_use_or_play_ko": "대전 모드 진입 후 3분 동안 상대방의 기록과 동시에 크레인을 조작하고, 중간에 획득한 버프를 활용해 점수를 극대화한 뒤 최종 순위를 확인합니다.",
+            "key_features_ko": [
+              "비동기 고스트 매칭 및 랭킹 시스템",
+              "플레이에 변수를 주는 일회성 버프/디버프 아이템",
+              "시즌별 한정 경품 도감 및 보상 체계"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase 등을 활용한 간단한 점수 서버 연동 및 비동기 고스트 데이터 저장 기능을 구현하며, 1인 개발로 약 4~5주의 공수가 소요됩니다.",
+            "strengths_limits_ko": "장점은 경쟁 요소를 통한 리텐션 강화이며, 약점은 활성 유저 부족 시 비동기 대전의 매력이 반감될 수 있다는 점입니다."
+          },
+          {
+            "title_ko": "마이 리틀 아케이드: 크레인 마스터의 길",
+            "core_idea_ko": "크레인 게임 조작 연습을 오락실 경영 타이쿤 게임의 미니게임 및 성장 동력으로 결합하여, 뽑기 실력을 키워 오락실을 확장하는 시뮬레이션 게임.",
+            "what_to_keep_ko": "크레인 후크 조작 연습 기능과 경품 획득 및 도감 수집 재미를 계승합니다.",
+            "what_to_change_ko": "단순 연습장에서 벗어나 뽑은 경품을 오락실에 전시하고 손님을 모아 수익을 창출하며 기계를 업그레이드하는 타이쿤 경영 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "오락실 경영 메인 화면에서 손님 방문을 확인하고, 직접 크레인 미니게임을 플레이해 레어 경품을 획득한 뒤 매장을 확장하고 인테리어를 업그레이드합니다.",
+            "key_features_ko": [
+              "크레인 미니게임과 연동된 오락실 경영 및 자산 관리 시스템",
+              "수집한 경품의 쇼룸 전시 및 수익 창출 효과",
+              "기기 커스텀 및 오락실 인테리어 확장 요소"
+            ],
+            "solo_mvp_and_effort_ko": "2D 경영 UI와 3D 크레인 미니게임 씬을 연동하고 로컬 세이브 기반으로 구현하며, 1인 개발로 약 5~6주의 공수가 소요됩니다.",
+            "strengths_limits_ko": "장점은 명확한 장기 동기 부여가 가능하고 수집의 의미가 확장된다는 점이며, 약점은 경영과 미니게임 간 밸런스 조정이 까다롭다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "제안된 세 아이디어는 원본의 후크 타이밍 및 물리 조작이라는 핵심 경험을 각각 퍼즐(1), 경쟁(2), 타이쿤 경영(3)으로 다채롭게 발전시켰습니다. 1안은 완성도 높은 싱글 퍼즐로 제작 부담이 적고 직관적이며, 2안은 비동기 경쟁으로 리텐션을 높이나 서버 인프라가 필요합니다. 3안은 수집과 성장의 재미를 극대화하지만 두 장르의 결합으로 구현 난이도가 가장 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안(클로 앤 퍼즐: 정밀 타이밍 물리 연구소)은 원본의 핵심인 물리 조작과 타이밍 판정 요소를 가장 순수하게 계승하면서도, 단순 반복 연습을 넘어선 명확한 퍼즐 목표를 제공하여 1인 모바일 개발 환경에서 가장 완성도 높고 안정적으로 구현할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 환경에서 물리 엔진의 연산 부하가 저사양 기기에서 어느 정도인지 사전 테스트가 필요한가?",
+          "퍼즐 스테이지 클리어 실패 시 사용자가 느끼는 피로감을 완화할 수 있는 적절한 재시도 및 힌트 시스템은 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:23:32+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1683,
+        "candidatesTokenCount": 1934,
+        "totalTokenCount": 7637,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1683
+          }
+        ],
+        "thoughtsTokenCount": 4020,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6839634916",
+        "product_kind": "game",
+        "selected_concept_title_ko": "클로 앤 퍼즐: 정밀 타이밍 물리 연구소",
+        "project_goal_and_audience_ko": "흔들리는 크레인 후크의 물리적 타이밍 조작이라는 원작의 손맛을 계승하되, 단순 연습에서 벗어나 제한된 횟수와 퍼즐 기믹이 결합된 스테이지 클리어 형식으로 발전시켜 모바일 게이머들에게 두뇌 플레이와 조작의 쾌감을 동시에 제공합니다.",
+        "source_relation_and_difference_ko": "원본에서 유지한 핵심 경험은 3D 물리 기반의 후크 흔들림과 터치 타이밍 조작입니다. 새로운 개선 요소는 단순한 경품 반복 뽑기에서 벗어나, 장애물을 피하고 오브젝트를 특정 위치에 안착시키는 기하학적 퍼즐 스테이지 구조와 제한된 시도 횟수 규칙을 도입하여 전략성을 강화한 것입니다.",
+        "core_user_experience_ko": "사용자는 스테이지 진입 시 크레인 흔들림 주기와 장애물 배치를 관찰합니다. 최적의 순간에 화면을 터치하여 후크를 투입하고, 물리 반동과 중력을 이용해 오브젝트를 목표 지점으로 유도합니다. 성공 시 다음 단계로 진행하며, 실패 시 남은 시도 횟수 내에서 각도를 재조정하여 다시 시도합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "정밀 타이밍 물리 퍼즐 스테이지",
+            "user_action_and_behavior_ko": "사용자가 화면 터치로 후크를 발사하면, 물리 엔진이 흔들림 각도와 반동을 계산해 오브젝트 이동 결과를 시각적으로 보여줍니다. 목표 달성 시 클리어 화면 출력.",
+            "practical_implementation_ko": "Unity 3D의 Rigidbody와 HingeJoint 컴포넌트를 활용해 진자 운동을 구현하고, Collider를 이용한 충돌 판정 로직 작성."
+          },
+          {
+            "feature_ko": "기믹 장애물 및 특수 오브젝트",
+            "user_action_and_behavior_ko": "스테이지마다 배치된 회전 장애물, 탄성 벽, 중력 존을 통과하며 오브젝트의 궤적이 변화하는 역동적인 피드백을 경험합니다.",
+            "practical_implementation_ko": "프리팹 기반의 장애물 오브젝트 관리 스크립트 작성 및 씬(Scene)별 데이터 구조화."
+          },
+          {
+            "feature_ko": "일일 퍼즐 챌린지 및 도감",
+            "user_action_and_behavior_ko": "매일 새롭게 제공되는 특수 퍼즐을 풀고 획득한 보상을 도감에 기록하여 수집욕을 자극합니다.",
+            "practical_implementation_ko": "Local JSON 및 PlayerPrefs를 활용한 클리어 기록 및 도감 수집 상태 저장."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "챕터별 스테이지 목록 표시, 일일 챌린지 진입 버튼, 도감 및 설정 메뉴 접근."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "상단에 남은 시도 횟수와 목표 표시, 중앙에 3D 크레인과 퍼즐 오브젝트, 하단에 발사 버튼 및 재시작 버튼."
+          },
+          {
+            "screen_ko": "결과 팝업 및 도감 화면",
+            "contents_and_actions_ko": "클리어/실패 결과 표시 및 다음 스테이지 이동 또는 재시도 선택. 도감에서 수집한 오브젝트 상세 확인."
+          }
+        ],
+        "implementation_approach_ko": "크레인 흔들기와 물리 반동 표현에 최적화된 Unity 3D 엔진을 채택합니다. C# 스크립트를 통해 물리 파라미터를 관리하고, 모바일 환경의 터치 입력 지연을 최소화합니다. 대안으로는 2D 물리 엔진을 탑재한 가벼운 횡스크롤 방식도 고려할 수 있으나, 3D 입체감과 원본의 느낌을 살리기 위해 3D 물리 파이프라인을 선택합니다.",
+        "data_and_storage_ko": [
+          "StageData (stage_id, target_object_type, obstacle_config, max_attempts) - 스테이지 구조와 규칙 정의, JSON 파일로 로드.",
+          "PlayerProgress (unlocked_stage, cleared_stages, collection_list) - 플레이어의 진행 상황과 도감 수집 데이터, Local Storage에 저장.",
+          "전역 물리 설정 값 (gravity, hook_swing_speed, rope_length) - 밸런싱 조정을 위한 설정 객체."
+        ],
+        "mvp_scope_ko": "정형화된 15개의 기본 퍼즐 스테이지, 기본 진자 운동 및 터치 발사 물리 로직, 그리고 간단한 로컬 저장 기반의 스테이지 해금 시스템만 포함합니다. 화려한 이펙트나 다채로운 사운드는 MVP 이후 단계로 미루어 1인 개발 공수를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 물리 코어 및 기본 조작 프로토타입",
+            "deliverable_and_check_ko": "진자 운동하는 크레인 후크와 터치 시 발사되어 오브젝트를 밀어내는 물리 테스트 씬 구현. 에디터에서 타이밍 조작 감각 확인."
+          },
+          {
+            "stage_ko": "2단계: 퍼즐 기믹 및 스테이지 시스템 구현",
+            "deliverable_and_check_ko": "장애물 오브젝트와 성공 판정 트리거 영역 구현. 5개 샘플 스테이지의 클리어 루프 확인."
+          },
+          {
+            "stage_ko": "3단계: UI 및 데이터 저장 연결",
+            "deliverable_and_check_ko": "로비, 스테이지 선택, 결과 팝업 화면 구축 및 PlayerPrefs 기반 진행도 저장 기능 연동."
+          }
+        ],
+        "possible_extensions_ko": "유저가 직접 스테이지를 제작하고 공유하는 유저 메이커 스테이지 기능, 주간 경쟁 랭킹 시스템, 특수 물리 속성을 가진 커스텀 후크 스킨 수집 요소.",
+        "risks_and_open_decisions_ko": [
+          "물리 엔진의 비정형성으로 인해 플레이어가 의도치 않은 버그나 비정상적 클리어를 경험할 수 있는 리스크가 있으며, 콜라이더 두께 조절로 보완 예정.",
+          "원작의 조작감이 모바일 터치 환경에서 지나치게 어렵게 느껴질 수 있어, 초반 스테이지 튜토리얼의 난이도 곡선 설계는 실제 플레이 테스트를 통해 결정해야 함."
+        ],
+        "draft_status_ko": "본 문서는 원본 앱의 핵심 경험을 확장하여 기획된 모바일 게임의 개발 설계 초안이며, 실제 구현 및 플레이테스트, 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-14T15:23:47+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 2305,
+        "candidatesTokenCount": 1703,
+        "totalTokenCount": 6771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2305
+          }
+        ],
+        "thoughtsTokenCount": 2763,
+        "serviceTier": "standard"
+      }
     }
   }
 }

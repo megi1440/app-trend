@@ -35999,6 +35999,359 @@
         "thoughtsTokenCount": 2906,
         "serviceTier": "standard"
       }
+    },
+    "itch:6bcbaee70196cc087014": {
+      "app_key": "itch:6bcbaee70196cc087014",
+      "name": "Timothy's Location [Free] [Survival]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://miniworm09.itch.io/timothys-location-indev",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:6bcbaee70196cc087014",
+        "product_kind": "game",
+        "original_experience_ko": "원작 Timothy's Location은 스토어 소개에 따르면 아직 개발 중(indev)인 초기 단계의 생존 게임으로, 구체적인 스토리와 메커니즘이 미완성 상태입니다. AI 해석 및 장르 태그를 통해 플레이어 상태 관리(허기, 체력), 아이템 수집 및 인벤토리, 환경 상호작용 등의 생존 장르 기본 루프를 지향할 것으로 추정됩니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에 따르면 현재 개발 중인(indev) 버전이며 스토리와 메커니즘이 미완성 또는 누락 상태라는 점은 명확한 사실입니다.",
+          "생존 장르라는 점 외에 구체적인 게임 플레이 규칙, 조작 방식, 세부 시스템은 소개문만으로는 확인할 수 없으며 AI 해석에 의존합니다."
+        ],
+        "valuable_elements_ko": [
+          "제한된 자원 속에서 캐릭터의 상태를 유지해야 하는 생존 장르의 긴장감",
+          "아이템을 수집하고 인벤토리를 관리하는 자원 통제 루프"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "타이모시의 폐쇄 기지: 72시간 생존",
+            "core_idea_ko": "방대한 오픈월드 대신 제한된 지하 기지 안에서 72시간 동안 자원을 탐색하고 시설을 수리하며 밀려오는 위기를 버텨내는 단기 세션 생존 게임입니다.",
+            "what_to_keep_ko": "허기와 체력 같은 캐릭터 상태 관리와 아이템 수집이라는 생존 장르의 핵심 뼈대를 유지합니다.",
+            "what_to_change_ko": "복잡한 오픈월드 탐험 대신 방 탈출이나 로그라이트 요소처럼 세션이 짧고 공간 제어가 명확한 밀도 높은 생존 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "화면을 터치해 방 안의 캐비닛을 뒤져 식량을 얻고, 발전기를 돌려 전력을 유지하며, 위기 상황에 대처하는 단방향 탭 기반 생존 루프를 수행합니다.",
+            "key_features_ko": [
+              "구역별 전력 분배 및 관리 시스템",
+              "제한된 72시간 타임어택 구조",
+              "돌발 환경 이벤트에 따른 선택지 분기"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑뷰 또는 텍스트와 일러스트 조합으로 구현하여 그래픽 리소스 부담을 줄이고 타이머와 자원 수치 증감 로직 검증에 집중합니다.",
+            "strengths_limits_ko": "단기 몰입감이 높으나 반복 플레이 시 단조로워질 수 있어 랜덤 이벤트의 다양성을 확보하는 것이 과제입니다."
+          },
+          {
+            "title_ko": "야생의 기록: 미지의 위치 추적",
+            "core_idea_ko": "플레이어가 직접 이동하는 대신 무전과 신호 데이터만으로 조난자를 안내하고 생존을 돕는 내비게이션 기반 생존 전략 게임입니다.",
+            "what_to_keep_ko": "'위치'와 '생존'이라는 키워드를 유지하되, 아바타를 직접 조종하는 방식에서 정보를 분석해 지시하는 간접 유도 방식으로 확장합니다.",
+            "what_to_change_ko": "직접적인 아바타 이동을 배제하고 지도 위에서 신호 로그와 날씨 정보를 해석해 최적의 이동 경로와 행동 지침을 내리는 서사 중심 생존 퍼즐로 바꿉니다.",
+            "mobile_use_or_play_ko": "알림으로 도착한 조난자의 상태 메시지를 확인하고, 지도상에서 날씨와 위험 요소를 고려해 이동 경로를 터치로 지정하여 생존 여부를 지켜봅니다.",
+            "key_features_ko": [
+              "신호 감도 기반 위치 추정 퍼즐",
+              "시간대별 날씨 및 환경 변화 적용",
+              "조난자 성향에 따른 행동 선택지 분기"
+            ],
+            "solo_mvp_and_effort_ko": "UI 중심의 텍스트 어드벤처 형태로 개발하여 아트 제작 리스크를 최소화하고 로그 및 데이터 구조 설계에 집중합니다.",
+            "strengths_limits_ko": "독특한 시점과 몰입감을 주지만 액션성이 부족하고 텍스트 가독성에 크게 의존한다는 한계가 있습니다."
+          },
+          {
+            "title_ko": "그리드 서바이벌: 백팩 캐리",
+            "core_idea_ko": "인벤토리 칸 부족 문제를 핵심 재미로 삼아, 제한된 가방 속 공간에 아이템을 효율적으로 배치하며 던전을 탐험하는 인벤토리 생존 게임입니다.",
+            "what_to_keep_ko": "원작이 지향하는 아이템 수집 및 인벤토리 관리라는 핵심 인터랙션을 적극적으로 계승합니다.",
+            "what_to_change_ko": "복잡한 3D 월드 탐험 대신 인벤토리 배치 자체가 게임플레이의 핵심이 되는 테트리스 형태의 퍼즐형 생존 루프로 전환합니다.",
+            "mobile_use_or_play_ko": "탐험 버튼을 눌러 발견한 아이템을 모양과 무게에 맞춰 가방 칸에 드래그 앤 드롭으로 정리하고, 필요한 순간에 아이템을 소모해 체력을 회복합니다.",
+            "key_features_ko": [
+              "아이템 형태별 그리드 인벤토리 테트리스 배치",
+              "무게 및 부피 제한에 따른 패널티 시스템",
+              "아이템 조합 및 내구도 관리 메커니즘"
+            ],
+            "solo_mvp_and_effort_ko": "드래그 앤 드롭 UI와 데이터 매트릭스 알고리즘만 구현하면 되므로 1인 개발자가 핵심 재미를 가장 빠르게 검증할 수 있습니다.",
+            "strengths_limits_ko": "직관적이고 중독성이 강하지만 퍼즐 위주로 흘러갈 경우 전통적인 생존 게임의 야외 탐험 감성이 희석될 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 단기 공간 생존으로 긴장감을 높이고, 두 번째는 신호 해석의 간접 조종으로 차별화를 꾀하며, 세 번째는 인벤토리 테트리스 퍼즐 중심으로 모바일 최적화를 이룹니다. 세 기획 모두 모바일 터치 조작에 적합하며 제작 난이도가 조절되어 있습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원본의 생존 요소 중 인벤토리와 아이템 수집이라는 가장 직관적이고 재미있는 요소를 극대화하면서도, 모바일 터치 인터페이스에 최적화된 테트리스식 그리드 퍼즐 결합으로 1인 개발자가 구현하기에 리스크가 가장 낮고 중독성이 높기 때문입니다. 다만 전통적 오픈월드 생존의 감성이 약화될 수 있으므로 추후 탐험 요소를 확장할 여지를 남겨야 합니다.",
+        "next_questions_ko": [
+          "인벤토리 내 아이템 조합식이 플레이어에게 직관적으로 다가가는가?",
+          "가방 크기 제한과 무게 제한이 퍼즐의 재미를 높이는가, 아니면 불필요한 피로감을 유발하는가?",
+          "전투나 이벤트 연출 없이 인벤토리 관리만으로 지속적인 플레이 동기가 유지되는가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:04:27+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1143,
+        "candidatesTokenCount": 1807,
+        "totalTokenCount": 5287,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1143
+          }
+        ],
+        "thoughtsTokenCount": 2337,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:6bcbaee70196cc087014",
+        "product_kind": "game",
+        "selected_concept_title_ko": "그리드 서바이벌: 백팩 캐리",
+        "project_goal_and_audience_ko": "제한된 자원과 인벤토리 공간 압박 속에서 생존 전략을 즐기는 모바일 게이머를 대상으로 합니다. 복잡한 3D 조작 없이 터치 조작만으로 긴장감 넘치는 생존 자원 관리를 경험할 수 있도록 기획되었습니다.",
+        "source_relation_and_difference_ko": "원작 Timothy's Location의 생존 장르가 지향하는 아이템 수집 및 상태 관리 경험을 계승하되, 복잡한 오픈월드 탐험 대신 테트리스형 그리드 인벤토리 배치 퍼즐을 핵심 플레이로 삼아 모바일 최적화된 차별점을 제공합니다.",
+        "core_user_experience_ko": "플레이어는 탐험 버튼을 눌러 무작위 전리품을 획득하고, 다양한 모양과 무게를 가진 아이템을 터치 앤 드래그로 백팩 그리드에 효율적으로 끼워 넣습니다. 허기와 체력이 떨어질 때 백팩 안의 식량과 약품을 즉시 소모하여 생존 일수를 늘려갑니다.",
+        "features_ko": [
+          {
+            "feature_ko": "아이템 그리드 인벤토리 배치",
+            "user_action_and_behavior_ko": "획득한 아이템을 터치하여 회전시키고 가방 그리드 칸에 드래그하여 배치합니다. 공간이 겹치면 배치가 불가능하므로 퍼즐처럼 머리를 써야 합니다.",
+            "practical_implementation_ko": "2D 배열 기반의 그리드 데이터 구조를 만들고, 각 아이템이 차지하는 상대 좌표(오프셋)를 계산하여 충돌 검사 및 스냅(Snap) 처리를 구현합니다."
+          },
+          {
+            "feature_ko": "무게 및 부피 제한 패널티",
+            "user_action_and_behavior_ko": "백팩에 담긴 아이템의 총 무게가 한도를 넘으면 이동 시 체력 소모가 가중되어 플레이어에게 압박감을 줍니다.",
+            "practical_implementation_ko": "아이템별 무게 속성값을 정의하고 인벤토리에 아이템이 추가/제거될 때마다 총합을 계산하여 실시간 상태에 반영합니다."
+          },
+          {
+            "feature_ko": "상태 유지 및 소모품 루프",
+            "user_action_and_behavior_ko": "시간 경과에 따라 허기와 체력이 감소하며, 백팩 내부의 음식이나 회복 아이템을 터치해 소모하여 생존 상태를 유지합니다.",
+            "practical_implementation_ko": "주기적인 틱(Tick) 타이머를 통해 플레이어 스테이터스를 차감하고, 아이템 사용 시 데이터 객체를 갱신하여 인벤토리에서 제거합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드",
+            "contents_and_actions_ko": "플레이어의 현재 체력, 허기, 백팩 무게 게이지 표시. '탐험 시작' 버튼을 눌러 다음 생존 단계로 진입."
+          },
+          {
+            "screen_ko": "탐험 결과 및 아이템 획득 팝업",
+            "contents_and_actions_ko": "탐험 성공 시 획득한 아이템 카드들을 화면 하단 대기열에 노출하고 백팩으로 드래그 유도."
+          },
+          {
+            "screen_ko": "백팩 인벤토리 관리 화면",
+            "contents_and_actions_ko": "그리드 칸으로 구성된 백팩 UI. 아이템 회전, 배치, 버리기, 소모품 사용 등의 조작 수행."
+          }
+        ],
+        "implementation_approach_ko": "모바일 2D 그리드 UI와 터치 드래그 인터랙션 구현이 직관적인 Unity 또는 Godot 엔진을 권장합니다. 데이터 관리는 JSON 기반의 아이템 스펙 테이블을 활용하여 확장성을 확보합니다.",
+        "data_and_storage_ko": [
+          "ItemData (id, name, shape_matrix, weight, type, effect_value): 아이템의 기본 스펙 정의",
+          "PlayerState (hp, hunger, max_weight, current_day): 플레이어 생존 상태 값",
+          "InventorySlot (grid_x, grid_y, item_id): 백팩 내 그리드 좌표와 아이템 연결 정보, 상태 변경 시 로컬 JSON 파일 또는 SharedPreferences에 자동 저장"
+        ],
+        "mvp_scope_ko": "6x8 그리드 백팩, 기본 아이템 5종 드래그 및 회전 배치, 허기/체력 감소 및 아이템 소모 루프까지만 구현합니다. 복잡한 전투나 대규모 퀘스트는 제외하여 코어 퍼즐 생존 루프의 재미를 가장 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 그리드 UI 및 드래그 앤 드롭 구현",
+            "deliverable_and_check_ko": "가방 그리드 칸 그리기와 아이템 터치 드래그 및 격자 스냅 작동 여부 프로토타입 확인."
+          },
+          {
+            "stage_ko": "2단계: 아이템 데이터 및 상태 시스템 연동",
+            "deliverable_and_check_ko": "아이템 회전 기능, 무게 합산 로직, 허기/체력 감소에 따른 생존 루프 정상 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: 탐험 루프 및 MVP 완성",
+            "deliverable_and_check_ko": "탐험 버튼 터치 시 아이템 획득 후 백팩에 정리하고 생존을 이어가는 전체 사이클 플레이 테스트."
+          }
+        ],
+        "possible_extensions_ko": "아이템 조합(크래프팅) 시스템, 특수 능력을 부여하는 백팩 장비 슬롯, 다양한 환경의 탐험 지역 확장.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 작은 그리드 칸을 정밀하게 터치하고 배치할 때의 조작감 개선 필요성 검토",
+          "퍼즐 요소가 지나치게 강조되어 전통적 생존 게임의 야외 탐험 긴장감이 희석될 위험에 대한 조절",
+          "원작이 초기 개발 단계의 미완성작이므로, 생존 장르의 핵심 재미 요소를 독창적인 백팩 인벤토리 퍼즐로 재해석한 설계 초안임"
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-14T15:04:57+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 1727,
+        "candidatesTokenCount": 1619,
+        "totalTokenCount": 5511,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1727
+          }
+        ],
+        "thoughtsTokenCount": 2165,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.tidybyte.cleaner": {
+      "app_key": "google:com.tidybyte.cleaner",
+      "name": "TidyByte – Phone Cleaner",
+      "developer": "Abdalrhman Hsn Aga",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.tidybyte.cleaner&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.tidybyte.cleaner",
+        "product_kind": "app",
+        "original_experience_ko": "원본은 스마트폰 저장 공간의 부족 문제를 해결하기 위해 중복 파일, 불필요한 미디어, 연락처 등을 스캔하고 시각화하여 사용자가 직접 선택 및 삭제할 수 있게 돕는 파일 정리 도구 앱입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 중복 파일 찾기, 사진/동영상/연락처 정리, 저장 공간 사용량 시각화, 파일 유형별 필터링 기능 제공.",
+          "한계 및 미확인 사항: 파일 검색 알고리즘의 구체적 성능, 연락처 정리 세부 로직, 클라우드 연동 여부 등은 스토어 설명만으로는 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "저장 공간의 현황을 직관적인 대시보드로 시각화하여 사용자가 문제의 심각성을 빠르게 인지하게 하는 점.",
+          "일괄 삭제의 위험을 줄이기 위해 파일 유형별 필터링과 사용자 선택 삭제 방식을 채택한 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메모리즈 타임캡슐 클리너",
+            "core_idea_ko": "단순한 파일 삭제를 넘어, 오래된 사진과 미디어에 대해 추억 회상 및 보관 기간 설정을 유도하여 감성적으로 정리하게 돕는 미디어 큐레이션 정리 앱.",
+            "what_to_keep_ko": "저장 공간 파악 및 미디어 탐색, 파일 삭제 및 보관 선택 기능.",
+            "what_to_change_ko": "차갑고 기계적인 파일 삭제 방식 대신, 1년 전 오늘, 흐린 사진, 연속 촬영본 등을 휴리스틱으로 묶어 사용자에게 회고형 스토리 형태로 보여주며 정리하도록 규칙 변경.",
+            "mobile_use_or_play_ko": "앱 실행 후 저장 공간 스캔 완료시 올해의 잊힌 순간 카드가 등장하며, 사용자가 스와이프하여 보관 또는 삭제를 결정하고 공간이 확보되는 흐름.",
+            "key_features_ko": [
+              "추억 기반 미디어 그룹화 알고리즘",
+              "스와이프형 미디어 큐레이션 인터페이스",
+              "안전 보관함 및 휴지통 연계 기능"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaStore API 활용 및 로컬 이미지 메타데이터 분석 로직 구현. 1인 개발로 약 3~4주 소요.",
+            "strengths_limits_ko": "감성적 접근으로 삭제 거부감을 낮추나 복잡한 메타데이터 분석의 정확도 보장과 프라이버시 이슈 검토 필요."
+          },
+          {
+            "title_ko": "디지털 다이어트 가디언",
+            "core_idea_ko": "스마트폰 내 대용량 파일뿐만 아니라 방치된 앱 캐시, 사용하지 않는 서브 앱 등을 통합 관리하여 디지털 미니멀리즘을 실천하는 습관 형성 앱.",
+            "what_to_keep_ko": "저장 공간 분석 및 항목별 필터링, 정기적 정리 유도 흐름.",
+            "what_to_change_ko": "단발성 파일 청소를 넘어 디지털 청정 지수 개념을 도입해 주기적인 정리를 게이미피케이션 요소와 결합.",
+            "mobile_use_or_play_ko": "앱 실행 후 오늘의 디지털 비대함 지수를 확인하고 추천 정리 항목을 일괄 선택하여 정리한 뒤 청정도 배지를 획득하는 흐름.",
+            "key_features_ko": [
+              "디지털 청정 지수 스코어링 대시보드",
+              "장기 미사용 앱 탐지 및 일괄 관리",
+              "정기 청소 알림 세션"
+            ],
+            "solo_mvp_and_effort_ko": "UsageStatsManager 및 Storage Stats API 연동. 1인 개발로 약 3주 소요.",
+            "strengths_limits_ko": "종합적 관리로 유용성이 높으나 안드로이드 시스템 권한 획득 및 버전별 제약 대응이 까다로움."
+          },
+          {
+            "title_ko": "클라우드 림보 브릿지",
+            "core_idea_ko": "로컬 저장 공간이 부족할 때 숨겨진 임시 파일과 미디어를 찾아내어 개인 지정 클라우드로 자동 이관하거나 압축 백업해 주는 브릿지 앱.",
+            "what_to_keep_ko": "파일 시스템 스캔 및 파일 유형별 필터링/선택 기능.",
+            "what_to_change_ko": "단순 삭제 중심의 접근에서 로컬 삭제와 클라우드 아카이브 이동의 하이브리드 정리 방식으로 전환.",
+            "mobile_use_or_play_ko": "기기 스캔 후 대형 미디어가 검출되면 아카이브 백업 후 로컬 삭제 옵션을 선택하여 백업 완료 후 공간을 확보하는 흐름.",
+            "key_features_ko": [
+              "로컬-외부 저장소 연동형 스캐너",
+              "선택적 무손실 압축 모듈",
+              "자동 이관 스케줄러"
+            ],
+            "solo_mvp_and_effort_ko": "파일 I/O 및 기본 네트워크 라이브러리 연동. 1인 개발로 약 4~5주 소요.",
+            "strengths_limits_ko": "데이터 유실 걱정을 없애주어 삭제율을 높이나 네트워크 환경 및 외부 스토어 연동 설정의 진입 장벽이 됨."
+          }
+        ],
+        "concept_comparison_ko": "세 가지 아이디어는 모두 TidyByte의 저장 공간 정리 및 파일 스캔 기능을 계승하지만 1안은 감성적 회고와 큐레이션, 2안은 습관 형성과 디지털 미니멀리즘, 3안은 삭제 대신 아카이브 이관으로 차별화됩니다. 1안은 감성적 소구로 이탈률을 낮추고, 2안은 유용성이 높으며, 3안은 데이터 유실 불안을 해소합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안인 메모리즈 타임캡슐 클리너는 단순 유틸리티의 건조함을 탈피하고, 사용자가 가장 애착을 갖는 사진과 미디어 정리를 감성적 스토리텔링으로 풀어내어 원본의 기능을 가장 참신하게 발전시켰습니다. 안드로이드 MediaStore API와 로컬 메타데이터만으로 1인 개발 MVP 구현이 가능하며 불확실성이 낮아 현실적입니다.",
+        "next_questions_ko": [
+          "안드로이드 Scoped Storage 정책 하에서 사진 및 미디어 파일의 메타데이터를 효율적으로 스캔하고 분류하는 성능적 한계는 어디까지인가?",
+          "사용자가 삭제를 망설이는 미디어를 감성적으로 자극하여 안전하게 보관함이나 휴지통으로 유도하는 UI/UX 플로우가 실제 삭제 전환율에 얼마나 긍정적 영향을 미치는가?"
+        ]
+      },
+      "brief_at": "2026-12-14T15:22:50+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1409,
+        "candidatesTokenCount": 1487,
+        "totalTokenCount": 7218,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1409
+          }
+        ],
+        "thoughtsTokenCount": 4322,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.tidybyte.cleaner",
+        "product_kind": "app",
+        "selected_concept_title_ko": "메모리즈 타임캡슐 클리너",
+        "project_goal_and_audience_ko": "스마트폰 저장 공간 부족을 겪으면서도 추억이 담긴 사진과 미디어를 감정적으로 삭제하기 어려워하는 2030 스마트폰 유저를 위한 감성 미디어 큐레이션 정리 앱입니다. 단순한 용량 확보라는 기계적 유틸리티 목적을 넘어, 과거의 추억을 회고하며 기분 좋게 정리하는 경험을 제공하여 파일 삭제에 대한 심리적 저항감을 낮추고 자발적인 정리 습관을 유도합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 기능인 기기 저장 공간 파악, 미디어 파일 탐색, 선택적 파일 삭제 메커니즘은 그대로 계승합니다. 차이점은 차갑고 대량으로 사진을 보여주는 방식 대신, '1년 전 오늘', '비슷한 연속 촬영본', '흔들린 사진' 등의 휴리스틱 규칙으로 미디어를 묶어 이야기 형태의 카드(타임캡슐)로 제공하고, 직관적인 스와이프 인터페이스를 통해 감성적으로 보관과 삭제를 결정하도록 사용자 경험을 전면 개선한 것입니다.",
+        "core_user_experience_ko": "앱을 실행하면 로컬 미디어 스토어를 스캔하여 전체 저장 공간 현황과 함께 오늘 날짜와 관련된 과거 사진 묶음인 '타임캡슐 카드'를 메인 화면에 띄웁니다. 사용자는 카드를 터치해 진입한 후, 사진들을 하나씩 넘겨보며 왼쪽으로 스와이프하면 휴지통(삭제 대기), 오른쪽으로 스와이프하면 보관함으로 분류합니다. 세션이 끝나면 확보된 용량과 함께 요약 화면이 표시되며, 사용자가 최종 확인을 누르면 실제 파일 삭제 또는 격리가 진행됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "추억 기반 미디어 그룹화 엔진",
+            "user_action_and_behavior_ko": "앱 실행 시 기기 메타데이터를 기반으로 날짜(예: 1년 전 오늘), 연속 촬영된 중복 사진, 포커스가 나간 흐린 사진을 자동으로 감지하고 그룹화합니다. 사용자는 별도 설정 없이 가공된 추억 묶음을 받아보며, 정리가 필요한 순간을 자연스럽게 마주합니다.",
+            "practical_implementation_ko": "Android MediaStore API를 통해 로컬 이미지 URI, DATE_ADDED, WIDTH, HEIGHT 등의 메타데이터를 수집합니다. 타임스탬프 계산 및 간단한 유클리디안 거리/히스토그램 비교 등 가벼운 로컬 알고리즘을 코틀린(Kotlin) 코루틴으로 비동기 처리하여 메인 스레드 부하를 방지합니다."
+          },
+          {
+            "feature_ko": "스와이프형 미디어 큐레이션 인터페이스",
+            "user_action_and_behavior_ko": "그룹화된 미디어를 카드 형태로 한 장씩 보여줍니다. 사용자는 카드를 좌우로 스와이프하여 삭제 또는 보관을 직관적으로 선택하며, 시각적 애니메이션과 햅틱 피드백을 통해 정리가 게임처럼 흥미로운 작업으로 느껴지게 합니다.",
+            "practical_implementation_ko": "Jetpack Compose의 Modifier.pointerInput 또는 Pager 컴포넌트를 활용하여 스와이프 제스처를 구현합니다. 각 사진의 미니멀한 UI 카드 렌더링 시 Coil 라이브러리를 통해 비동기 이미지 로딩과 캐싱을 처리하여 메모리 누수를 방지합니다."
+          },
+          {
+            "feature_ko": "안전 보관함 및 임시 휴지통 연계",
+            "user_action_and_behavior_ko": "삭제로 분류된 파일은 즉시 영구 삭제되지 않고 앱 내 임시 휴지통에 30일간 보관되며, 보관함으로 간 파일은 별도의 안전 폴더로 이동 조치됩니다. 사용자는 실수로 지운 사진을 언제든 복구할 수 있어 심리적 안정감을 얻습니다.",
+            "practical_implementation_ko": "Android 10+ 의 MediaStore API를 이용한 안전한 삭제 요청(PendingIntent) 및 앱 로컬 DB(Room)에 삭제 예정 파일의 메타데이터와 원본 경로를 매핑하여 관리합니다. 실제 물리 파일 삭제는 사용자의 최종 승인 직후나 휴지통 만료 시점에 수행합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 및 저장소 현황",
+            "contents_and_actions_ko": "전체/사용 중인 용량 원형 그래프, 오늘 발견된 '타임캡슐 카드' 리스트 표시. 카드를 터치하여 큐레이션 세션으로 진입."
+          },
+          {
+            "screen_ko": "타임캡슐 큐레이션 세션",
+            "contents_and_actions_ko": "선택된 미디어 그룹의 사진을 고해상도로 순차 표시. 좌측 스와이프(삭제 대기), 우측 스와이프(보관) 제스처 수행 및 애니메이션 피드백."
+          },
+          {
+            "screen_ko": "정리 완료 및 휴지통 관리",
+            "contents_and_actions_ko": "이번 세션으로 확보된 용량 축하 메시지, 휴지통에 담긴 파일 목록 확인 및 최종 비우기/복구 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin + Jetpack Compose) 스택을 채택합니다. 시스템 파일 및 미디어 스토어에 직접 접근해야 하므로 OS API 지원이 탄탄하고 UI 반응 속도가 빠른 네이티브 개발이 필수적입니다. 데이터베이스는 가벼운 로컬 처리를 위해 Room DB를 사용하며, 이미지 캐싱에는 Coil을 활용합니다. 크로스플랫폼 프레임워크 대비 파일 권한 처리와 시스템 API 연동의 예외 상황 대응이 직관적이라는 장점이 있습니다.",
+        "data_and_storage_ko": [
+          "MediaItemEntity: id, uri, dateAdded, fileSize, category(중복/흐림/날짜별), status(normal/trash/vault). 로컬 Room DB에 저장하여 세션 상태 관리.",
+          "StorageStatsObject: totalSpace, freeSpace, usedSpace. Android StatFs 클래스를 통해 앱 실행 시점 및 세션 종료 시점에 동적으로 읽어와 캐싱.",
+          "TrashRecordEntity: originalPath, deletedAt, expireDate. 임시 휴지통 관리용 객체로 Room DB에 저장되며, 30일 경과 시 물리 삭제 트리거 구동.",
+          "설계 결정 과제: 대용량 미디어가 많은 기기에서 스캔 속도 최적화를 위해 페이징 처리나 백그라운드 워크(WorkManager) 도입 여부는 추후 성능 테스트 후 결정."
+        ],
+        "mvp_scope_ko": "MVP 버전은 1) 기기 저장 공간 통계 표시, 2) 1년 전 오늘 날짜 기준 사진 필터링 및 그룹화, 3) 스와이프 기반 삭제/보관 분류, 4) 임시 휴지통 기능을 포함합니다. 연속 촬영본이나 복잡한 머신러닝 기반 흐린 사진 감지 등 고도화된 휴리스틱은 제외하고, 날짜 및 파일 크기 기반의 단순하고 명확한 그룹화에 집중하여 3~4주 내에 1인이 안정적으로 완성할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 저장 공간 스캔 및 미디어 접근 권한 모듈",
+            "deliverable_and_check_ko": "READ_EXTERNAL_STORAGE 권한 요청 플로우 구축 및 StatFs를 이용한 기기 용량 통계 수신 테스트. 에뮬레이터 및 실기기에서 권한 거부/허용 시나리오가 예외 없이 동작하는지 로그로 확인."
+          },
+          {
+            "stage_ko": "2단계: 타임스탬프 기반 그룹화 및 Room DB 연동",
+            "deliverable_and_check_ko": "MediaStore 쿼리를 통해 특정 조건(예: 정확히 1년 전 오늘 생성된 파일)을 필터링하고 로컬 Room DB에 캐시하는 로직 구현. 쿼리 실행 속도 및 데이터 정합성 검증."
+          },
+          {
+            "stage_ko": "3단계: Jetpack Compose 스와이프 UI 및 큐레이션 세션 구현",
+            "deliverable_and_check_ko": "카드 스와이프 인터페이스 및 애니메이션 구현. Coil 라이브러리를 통한 이미지 로딩 시 썸네일 메모리 사용량 모니터링 및 부드러운 전환 확인."
+          },
+          {
+            "stage_ko": "4단계: 임시 휴지통 및 최종 삭제/복구 연동",
+            "deliverable_and_check_ko": "사용자 선택에 따른 상태 변경(Trash/Vault) 및 Android 시스템 파일 삭제 API 연동. 휴지통 비우기 시 실제 용량이 확보되는지 실기기에서 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 온디바이스 AI(TensorFlow Lite 등)를 활용한 '흔들린 사진' 및 '웃지 않는 인물 사진' 자동 검출 기능 추가, 친구와 공유하기 좋은 추억 콜라주 생성 기능, 정기적인 정리 알림(WorkManager 기반 푸시) 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전별 Scoped Storage 정책 강화로 인한 파일 접근 권한 및 삭제 예외 처리의 복잡성 리스크.",
+          "대량의 미디어가 있는 기기에서 초기 스캔 시 발생하는 메모리 스파이크 및 ANR(Application Not Responding) 가능성 검토 필요.",
+          "감성적 접근이 실제 파일 삭제율 증가로 이어지는지 여부는 프로토타입 출시 후 사용자 피드백을 통해 검증해야 함.",
+          "연락처 및 문서 등 비미디어 파일 정리는 초기 MVP 범위에서 제외하고 미디어(사진) 중심으로 한정함."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다. 향후 개발 진행 과정에서 성능 최적화 및 API 정책 변화에 따라 세부 구조가 변경될 수 있습니다."
+      },
+      "plan_at": "2026-12-14T15:23:12+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 1991,
+        "candidatesTokenCount": 2457,
+        "totalTokenCount": 8498,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1991
+          }
+        ],
+        "thoughtsTokenCount": 4050,
+        "serviceTier": "standard"
+      }
     }
   }
 }

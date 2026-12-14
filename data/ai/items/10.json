@@ -19552,6 +19552,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-13"
+    },
+    "apple:6836197507": {
+      "app_key": "apple:6836197507",
+      "name": "Engine Sound Sim: Drive Stick",
+      "developer": "Tae Hee Sohn",
+      "source": "apple",
+      "country": "JP",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/jp/app/engine-sound-sim-drive-stick/id6836197507?uo=2",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T14:55:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Red light on a 17% hill. A truck 1.7 m behind your bumper. You are driving stick: hold the clutch, find the bite, ease off the brake and pull away without stalling or rolling back. Engine Sound Simulator is a manual driving game built around the clutch. Your left thumb works the clutch, the gear lever sits in the middle, your right thumb has the brake and the throttle. Every stage is a hill start, a red light on a slope, a row of speed bumps or a truck that will not wait. • 100 stages: hill starts, red lights halfway up a hill, speed bumps, a chasing truck, downhill stops and stop-and-go traffic on a hill • Three stars for a clean start and a new car every few stages • Gauge mode: a big tachometer and a start light. Launch on green without stalling and shift up near the redline • 20 engines: inline 4 turbo, high-revving inline 4, boxer 4 turbo, inline 5 turbo, inline 6 turbo, diesel inline 6, V8 muscle, supercharged V8, flat-plane V8, V8 turbo diesel, V10, 18,000 rpm race V10, V12, 9,000 rpm flat-6, W16 quad-turbo, rotary, 4-rotor rotary, 9-cylinder radial, V-twin and 2-stroke • Every sound is generated live from the way the engine is built: cylinders, firing order and exhaust. Nothing is a looped recording, so the sound follows your foot exactly • Two engines are always free. The rest open for a short free trial, then each short video opens them all again • Engine Sim Pro: a one-time purchase opens every engine for good and turns off the ads between engines. No subscription Best with headphones or a good speaker: phone speakers cannot play the lowest notes. Privacy: anonymous usage statistics help us improve the app. Ads are shown through Google AdMob. Support: effy.sohn@gmail.com",
+      "analysis": {
+        "app_key": "apple:6836197507",
+        "summary_ko": "수동 변속기 차량의 클러치 조작을 시뮬레이션하는 게임입니다. 언덕 출발, 신호 대기 등 실제 운전 상황을 재현하며 클러치와 기어 조작의 감각을 익히는 데 중점을 둡니다. 다양한 엔진 사운드를 실시간으로 생성하여 사실적인 운전 경험을 제공합니다.",
+        "features_ko": [
+          "클러치 조작을 중심으로 한 수동 변속기 운전 시뮬레이션을 제공합니다.",
+          "언덕 출발, 신호 대기, 과속 방지턱 등 100개의 다양한 스테이지를 포함합니다.",
+          "20가지의 다양한 엔진 사운드를 실시간으로 생성하여 사실적인 소리를 구현합니다.",
+          "게이지 모드를 통해 엔진 회전수(RPM)를 확인하고 정확한 타이밍에 변속하는 연습이 가능합니다.",
+          "클러치, 기어 레버, 브레이크, 가속 페달을 화면 터치로 조작합니다."
+        ],
+        "noteworthy_ko": "녹음된 사운드를 재생하는 방식이 아니라 엔진 구조와 배기음을 실시간으로 계산하여 생성한다는 점이 매우 독특합니다. 이는 물리 엔진과 사운드 합성 기술이 결합된 고도의 구현 사례입니다.",
+        "development_ko": "클러치와 엔진 회전수의 물리적 상호작용을 구현하는 물리 엔진 설계가 핵심입니다. 실시간 사운드 합성을 위해 오디오 엔진을 최적화해야 하며, 다양한 엔진 특성을 반영한 데이터 모델링이 필요합니다. 100개의 스테이지를 구성하기 위한 레벨 디자인과 조작 편의성을 고려한 UI 배치가 중요합니다.",
+        "idea_ko": "사용자가 직접 엔진 부품을 조합하여 자신만의 엔진 사운드를 만드는 샌드박스 모드.",
+        "highlights_ko": [
+          "실시간 엔진 사운드 합성 기술을 통한 사실적인 청각 경험.",
+          "클러치 조작의 미세한 감각을 요구하는 정교한 물리 시뮬레이션."
+        ],
+        "systems_ko": [
+          "차량 물리 시뮬레이션 엔진",
+          "실시간 오디오 합성 시스템",
+          "스테이지 레벨 디자인 시스템",
+          "터치 기반 조작 입력 처리",
+          "차량 엔진 데이터 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 사운드 합성 기술은 고도의 오디오 프로그래밍 지식을 요구합니다. 또한 클러치 조작의 물리적 느낌을 모바일 터치 환경에서 구현하는 것은 높은 수준의 최적화와 밸런스 조정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 클러치 및 가속 물리 로직",
+            "엔진 사운드 생성 엔진",
+            "기본 언덕 출발 스테이지"
+          ],
+          "defer": [
+            "100개의 전체 스테이지",
+            "20가지 이상의 엔진 종류",
+            "광고 및 인앱 결제 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 조작감 불일치",
+            "오디오 레이턴시 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "엔진 튜닝 샌드박스",
+            "concept": "실린더 개수와 배기 방식을 변경하여 엔진 소리가 어떻게 변하는지 실험하는 교육용 도구입니다.",
+            "first_step": "엔진 파라미터 변경에 따른 사운드 변화 시각화 구현."
+          },
+          {
+            "title": "수동 변속기 레이싱",
+            "concept": "정해진 시간 내에 최적의 변속 타이밍을 맞춰 트랙을 완주하는 레이싱 게임입니다.",
+            "first_step": "변속 타이밍 판정 시스템과 트랙 주행 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진과 오디오 프로그래밍의 깊이 있는 결합을 배우고 싶은 개발자에게 강력히 추천합니다. 단순한 게임을 넘어 기술적 도전 정신을 자극하는 프로젝트입니다.",
+        "source_limitations_ko": "실시간 사운드 합성의 구체적인 알고리즘이나 물리 엔진의 세부 구현 방식은 소개문에 나와 있지 않습니다.",
+        "name": "Engine Sound Sim: Drive Stick",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/engine-sound-sim-drive-stick/id6836197507?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }

@@ -18613,6 +18613,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-13"
+    },
+    "google:com.gameyk.zgameglobal": {
+      "app_key": "google:com.gameyk.zgameglobal",
+      "name": "Lost Legends: Awakening",
+      "developer": "PLAYBEST GAMES LIMITED",
+      "source": "google",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gameyk.zgameglobal&hl=en&gl=US",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T14:55:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The Tower of Guardians, which once sealed away an evil god, has crumbled. Darkness rises once more, and the world stands on the brink of destruction! Now it's your turn to lead legendary heroes and fight back the darkness! Enter a world of swords and magic, unite six powerful races, and forge your own legend! 【EXPLORE A VAST FANTASY WORLD】 Soar through the skies and explore uncharted lands; Set sail and discover mysterious islands; Venture deep into dangerous dungeons, uncover hidden secrets, and claim priceless treasures! 【SUMMON POWERFUL HEROES】 Unlock all heroes for FREE as soon as you start playing! Unite six distinct races, from mysterious Undead and proud Elves to fierce Orcs and more. Build your ultimate team with five unique classes: Guardians, Archers, Mages, Priests, and Warriors. Lead them into battle against formidable foes! 【EPIC PvP BATTLES】 Challenge other players and put your team to the test! Adapt your lineup, outsmart your opponents, and dominate the Arena to rule the realm! 【CHALLENGE MIGHTY BOSSES】 The terrifying Spider Queen and fearsome dragons await! Rally your heroes, team up with allies, and take down powerful bosses to claim rare loot and valuable treasures! 【ENDLESS BATTLE STRATEGIES】 Awaken your heroes' talents and unlock their unique combat skills. Mix and match heroes, skills, and builds to create powerful combinations. Explore countless strategies and forge your own path to victory!",
+      "analysis": {
+        "app_key": "google:com.gameyk.zgameglobal",
+        "summary_ko": "판타지 세계관을 배경으로 영웅을 소환하고 팀을 구성하여 어둠의 세력과 맞서 싸우는 수집형 RPG입니다. 플레이어는 다양한 종족과 클래스의 영웅을 조합하여 전략적인 전투를 펼치며 던전 탐험과 보스 레이드를 즐길 수 있습니다. PvP 아레나를 통해 다른 플레이어와 실력을 겨루고 자신만의 최강 팀을 구축하는 것이 핵심 경험입니다.",
+        "features_ko": [
+          "6개의 서로 다른 종족과 5개의 고유 클래스를 조합하여 전략적인 팀을 구성할 수 있습니다.",
+          "PvP 아레나 모드에서 다른 플레이어의 팀과 대결하여 순위를 경쟁할 수 있습니다.",
+          "거대 보스 및 드래곤과의 전투를 통해 희귀한 전리품과 보상을 획득할 수 있습니다.",
+          "영웅의 재능을 각성하고 고유한 전투 스킬을 조합하여 다양한 전략을 구사할 수 있습니다.",
+          "하늘을 날거나 섬을 탐험하고 던전을 공략하는 등 방대한 판타지 세계를 탐험할 수 있습니다."
+        ],
+        "noteworthy_ko": "다양한 종족과 클래스 조합을 통한 전략적 깊이를 강조하고 있습니다. 수집형 RPG로서 영웅 간의 시너지를 극대화하는 시스템이 개발 관점에서 핵심적인 흥미 요소로 보입니다.",
+        "development_ko": "영웅 데이터 관리와 스킬 밸런싱이 개발의 핵심이며, 다양한 종족과 클래스 간의 상성 관계를 구현하는 데 상당한 노력이 필요합니다. 실시간 PvP와 보스 레이드 전투를 위한 서버 동기화 및 네트워크 최적화가 중요하며, 방대한 월드 탐험 콘텐츠를 위한 레벨 디자인과 데이터 구조 설계가 요구됩니다.",
+        "idea_ko": "영웅의 스킬 조합에 따라 환경 상호작용이 달라지는 로그라이크 던전 탐험 모드.",
+        "highlights_ko": [
+          "6개 종족과 5개 클래스의 조합을 통한 전략적 팀 빌딩 시스템.",
+          "PvP 아레나와 보스 레이드 등 다양한 전투 콘텐츠 구성."
+        ],
+        "systems_ko": [
+          "영웅 데이터베이스 및 인벤토리 관리 시스템",
+          "턴제 또는 실시간 전투 엔진 및 판정 시스템",
+          "PvP 매칭 및 랭킹 시스템",
+          "보상 및 확률형 아이템(가챠) 시스템",
+          "월드 맵 탐험 및 던전 생성 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "수많은 영웅과 스킬의 밸런스를 맞추는 작업이 매우 복잡합니다. 또한 실시간 PvP와 대규모 콘텐츠를 1인이 안정적으로 운영하기에는 서버 인프라와 네트워크 프로그래밍 부담이 매우 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "영웅 수집 및 팀 편성 UI",
+            "기본 전투 엔진",
+            "스테이지 진행 시스템"
+          ],
+          "defer": [
+            "실시간 PvP 아레나",
+            "길드 시스템",
+            "복잡한 월드 탐험"
+          ],
+          "risks": [
+            "캐릭터 간 밸런스 붕괴",
+            "데이터 저장 및 보안 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영웅 스킬 조합 퍼즐",
+            "concept": "영웅의 스킬을 퍼즐 조각처럼 조합하여 특정 몬스터의 약점을 공략하는 퍼즐 RPG입니다.",
+            "first_step": "두 가지 스킬을 조합하여 효과가 변하는 간단한 프로토타입 제작."
+          },
+          {
+            "title": "방치형 영웅 원정대",
+            "concept": "영웅들을 원정에 보내고 돌아올 때까지의 과정을 관리하는 시뮬레이션 게임입니다.",
+            "first_step": "영웅 파견 및 시간 경과에 따른 보상 획득 로직 구현."
+          }
+        ],
+        "recommendation_ko": "수집형 RPG의 데이터 구조와 클래스 설계 방식을 배우기에 적합합니다. 다만, 대규모 멀티플레이어 요소는 개인 개발자에게는 과도한 부담이 될 수 있으므로 싱글 플레이 위주의 기획을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 전투 방식(턴제/실시간)이나 서버 아키텍처, 수익 모델의 상세 내용이 명시되어 있지 않아 검증이 필요합니다.",
+        "name": "Lost Legends: Awakening",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.gameyk.zgameglobal&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }

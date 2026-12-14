@@ -18403,6 +18403,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-13"
+    },
+    "apple:6839634916": {
+      "app_key": "apple:6839634916",
+      "name": "かめきちのフック道場 - クレーンゲーム練習",
+      "developer": "KAMEKICHI STUDIO",
+      "source": "apple",
+      "country": "JP",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T14:54:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ゲームセンターに行く前に、フックを狙う練習をしよう！ 「フック道場」は、リングの揺れとボタンを押すタイミングを試せる3Dクレーンゲームです。 ■ 自由に練習 フックやリングの形・大きさ、チェーンの長さ、移動速度などを調整。高額キャッチャーのフックも練習できます。 ■ お手本で覚えるチュートリアル リングの揺れを見ながら、止める場所とボタンを押すタイミングを学べます。 ■ 毎日の3分チャレンジ 制限時間内に景品をいくつ取れるか挑戦！ランキングで上位を目指そう。 ■ 景品図鑑を集めよう ランキングで獲得した景品を図鑑に記録。まだ見つけていない景品を集めよう。 無料でプレイできます。買い切りの「広告削除」を購入すると、バナー・全画面・再挑戦の動画広告がなくなります。かめきちのYouTube案内は引き続き表示されます。 ※景品はゲーム内のアイテムです。現物の配送や換金はありません。実際のゲーム機での獲得を保証するものではありません。",
+      "analysis": {
+        "app_key": "apple:6839634916",
+        "summary_ko": "かめきちのフック道場는 3D 공간에서 크레인 게임의 후크 조작을 연습할 수 있는 시뮬레이션 게임입니다. 후크의 흔들림과 버튼 타이밍을 익히며 다양한 경품을 획득하는 것을 목표로 합니다. 실제 오락실에 가기 전 감각을 익히는 용도로 활용할 수 있습니다.",
+        "features_ko": [
+          "후크의 형태, 체인 길이, 이동 속도 등을 자유롭게 조정하여 연습할 수 있습니다.",
+          "튜토리얼을 통해 후크가 흔들리는 타이밍과 버튼 조작법을 배울 수 있습니다.",
+          "제한 시간 내에 얼마나 많은 경품을 획득하는지 겨루는 챌린지 모드가 있습니다.",
+          "획득한 경품을 도감에 기록하여 수집하는 재미를 제공합니다.",
+          "광고 제거 구매를 통해 쾌적한 플레이 환경을 조성할 수 있습니다."
+        ],
+        "noteworthy_ko": "특정 취미 활동(크레인 게임)의 '연습'이라는 니즈를 정확히 공략한 점이 돋보입니다. 물리 시뮬레이션을 통해 실제 기기의 감각을 재현하려는 시도가 사용자들에게 실질적인 가치를 제공할 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 3D 물리 엔진을 활용한 체인과 후크의 흔들림 구현입니다. 다양한 경품 모델링과 배치 데이터를 관리하는 시스템이 필요합니다. 밸런스 측면에서는 실제 기기와 유사한 난이도를 설정하는 것이 중요하며, 이를 위해 물리 파라미터 튜닝에 많은 시간이 소요될 것입니다.",
+        "idea_ko": "사용자가 직접 자신만의 크레인 게임 기기를 설계하고 배치하여 친구들과 공유하는 '커스텀 기기 제작' 모드가 적합합니다.",
+        "highlights_ko": [
+          "물리 엔진을 활용하여 실제 크레인 게임의 흔들림을 재현했습니다.",
+          "연습 모드와 챌린지 모드를 분리하여 학습과 재미를 동시에 잡았습니다."
+        ],
+        "systems_ko": [
+          "3D 물리 시뮬레이션",
+          "입력 타이밍 판정 시스템",
+          "경품 데이터베이스 및 도감 시스템",
+          "랭킹 시스템",
+          "광고 및 인앱 결제 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진의 기본 설정만 잘 활용한다면 구현 가능하지만, 실제 기기와 유사한 느낌을 내기 위한 미세 조정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "후크 흔들림 물리 구현",
+            "버튼 입력 및 정지 로직",
+            "경품 획득 판정"
+          ],
+          "defer": [
+            "다양한 경품 모델링",
+            "온라인 랭킹 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 연산 부하",
+            "실제 기기와의 조작감 차이"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "물리 샌드박스 모드",
+            "concept": "중력이나 마찰력을 조절하여 현실에서는 불가능한 환경에서 크레인 게임을 즐깁니다.",
+            "first_step": "물리 엔진의 중력 값을 실시간으로 변경하는 슬라이더 UI를 추가합니다."
+          },
+          {
+            "title": "기기 커스텀 도구",
+            "concept": "후크의 모양이나 체인의 개수를 변경하여 나만의 난이도 높은 기기를 만듭니다.",
+            "first_step": "후크의 프리팹을 교체할 수 있는 간단한 선택 메뉴를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 시뮬레이션 게임 개발의 기초를 다지기에 매우 좋습니다. 특정 분야의 니즈를 파악하여 앱으로 구현하는 기획 과정을 배우기 적합합니다.",
+        "source_limitations_ko": "물리 엔진의 종류나 경품 획득 판정의 구체적인 로직은 확인되지 않았습니다. 실제 기기와의 물리적 동기화 수준은 검증이 필요합니다.",
+        "name": "かめきちのフック道場 - クレーンゲーム練習",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E3%81%8B%E3%82%81%E3%81%8D%E3%81%A1%E3%81%AE%E3%83%95%E3%83%83%E3%82%AF%E9%81%93%E5%A0%B4-%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0%E7%B7%B4%E7%BF%92/id6839634916?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 213,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
+    },
+    "google:com.fundaygames.boosterpack": {
+      "app_key": "google:com.fundaygames.boosterpack",
+      "name": "Booster Pack Heroes",
+      "developer": "Funday Games ApS",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.fundaygames.boosterpack&hl=en&gl=US",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T14:56:03+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Booster Pack Heroes is an incremental game where every pack could contain your next powerhouse. Discover heroes and spells, upgrade their abilities, and survive endless monster hordes as you fight your way through the realms. OPEN PACKS Rip open booster packs, each with its own pool of heroes and spells. Hunt for rare cards and build a collection powerful enough to crush the toughest foes. UPGRADE YOUR POWER Survive to earn Mastery. Use it to upgrade your heroes and spells, unlock powerful new abilities, and turn your collection into an unstoppable force. SURVIVE THE HORDE Monsters are coming for the tower. Fight through increasingly dangerous waves, unleash devastating abilities, and push your survival as far as you can. TRAVEL BETWEEN REALMS Defeat each chapter's boss to unlock new booster packs, heroes, spells, and challenges. Every run feeds the next, giving you more power and letting you survive a bit longer. …and there's more to discover beyond the tower. Travel between mysterious planes of existence, each with its own secrets. The cycle has repeated countless times. You're here to break it.",
+      "analysis": {
+        "app_key": "google:com.fundaygames.boosterpack",
+        "summary_ko": "Booster Pack Heroes는 카드 팩을 개봉하여 영웅과 주문을 수집하고 강화하는 방치형 게임입니다. 플레이어는 몬스터 무리로부터 타워를 방어하며 점점 더 강력한 적을 상대합니다. 각 챕터의 보스를 처치하고 새로운 영역으로 이동하며 영구적인 성장을 도모하는 구조를 가집니다.",
+        "features_ko": [
+          "카드 팩을 개봉하여 다양한 영웅과 주문 카드를 획득할 수 있습니다.",
+          "획득한 카드를 강화하여 능력치를 높이고 새로운 기술을 잠금 해제합니다.",
+          "타워를 향해 몰려오는 몬스터 무리를 상대로 생존 전투를 수행합니다.",
+          "챕터 보스를 처치하여 새로운 지역과 보상 체계를 잠금 해제합니다."
+        ],
+        "noteworthy_ko": "수집형 카드 게임(CCG)의 요소와 방치형 생존 게임의 메커니즘을 결합한 점이 흥미롭습니다. 카드 팩 개봉이라는 도파민 유도 기제와 점진적 성장 시스템이 결합되어 반복 플레이의 동기를 부여하는 것으로 추정됩니다.",
+        "development_ko": "카드 데이터베이스 관리와 확률 기반의 보상 시스템 구현이 핵심입니다. 몬스터 웨이브의 난이도 곡선 설계와 영웅 간의 밸런스 조정이 콘텐츠 제작의 주요 부담이 될 것입니다. 방치형 게임 특성상 수치 계산의 정확성과 최적화가 중요합니다.",
+        "idea_ko": "특정 테마의 카드 팩을 조합하여 나만의 덱 시너지를 만드는 '카드 팩 조합형 방치 게임' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "카드 팩 개봉을 통한 무작위 보상 시스템이 게임의 핵심 재미 요소입니다.",
+          "영역 이동을 통해 새로운 콘텐츠가 순차적으로 해금되는 구조를 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "카드 데이터 관리 및 확률 생성기",
+          "웨이브 기반 몬스터 스폰 시스템",
+          "영웅 및 주문 능력치 업그레이드 로직",
+          "재화 및 보상 관리 시스템",
+          "UI/UX 기반의 카드 개봉 연출"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "카드 시스템과 방치형 로직은 구현 난이도가 높지 않으나, 다수의 영웅과 주문 간의 밸런스를 맞추는 작업이 복잡할 수 있습니다. 1인 개발 시 데이터 구조를 체계적으로 설계하면 충분히 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카드 팩 개봉 및 인벤토리 시스템",
+            "기본 몬스터 전투 및 웨이브 로직",
+            "영웅 능력치 강화 시스템"
+          ],
+          "defer": [
+            "다양한 영역 이동 및 복잡한 스토리",
+            "화려한 시각 효과 및 애니메이션"
+          ],
+          "risks": [
+            "카드 간 밸런스 붕괴로 인한 게임 재미 저하",
+            "반복적인 전투의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "카드 팩 조합 전략",
+            "concept": "서로 다른 속성의 카드 팩을 조합하여 덱의 시너지를 극대화하는 전략 방치 게임입니다. 팩 조합에 따라 영웅의 스킬이 변하는 시스템을 도입합니다.",
+            "first_step": "두 가지 카드 팩을 합쳐 새로운 효과를 내는 간단한 프로토타입을 구현합니다."
+          },
+          {
+            "title": "타워 디펜스 카드 팩",
+            "concept": "타워 디펜스 장르에 카드 팩 요소를 결합하여, 팩에서 나온 유닛으로 타워를 방어합니다. 팩을 열 때마다 무작위 유닛이 배치되는 변수를 강조합니다.",
+            "first_step": "카드 팩 개봉 시 유닛이 필드에 소환되는 기본 로직을 작성합니다."
+          }
+        ],
+        "recommendation_ko": "수집형 요소와 방치형 게임의 결합 방식을 배우기에 좋습니다. 데이터 기반의 게임 설계와 점진적 보상 체계를 공부하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 카드 밸런스 수치, 몬스터 AI의 상세 동작, 영역 간의 차이점, 결제 시스템 유무 등이 명시되어 있지 않습니다.",
+        "name": "Booster Pack Heroes",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.fundaygames.boosterpack&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }

@@ -17225,6 +17225,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-13"
+    },
+    "apple:6834451750": {
+      "app_key": "apple:6834451750",
+      "name": "Solitaire: Classic and Calm",
+      "developer": "Wind Games",
+      "source": "apple",
+      "country": "US",
+      "category": "game_card",
+      "detail_url": "https://apps.apple.com/us/app/solitaire-classic-and-calm/id6834451750?uo=2",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T14:54:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Find your calm, one card at a time. Solitaire: Classic & Calm brings the familiar charm of Klondike solitaire to your everyday breaks. Settle into a classic card game, consider your next move, and enjoy the satisfaction of bringing order to the deck. THE CLASSIC YOU KNOW Arrange cards in alternating colors, uncover hidden cards, and build each suit from Ace to King. Familiar rules make it easy to begin, while each deal gives you a new puzzle to work through. A LITTLE FOCUS. A LITTLE CALM. Take a break from a busy day with a game that invites you to slow down and think. Whether you have a few minutes to spare or time for a longer pause, make room for a little solitaire. SIMPLE RULES, THOUGHTFUL MOVES Decide which cards to uncover and when to make space for a King. Every choice is part of the pleasure, from your opening move to the final card in a completed game. YOUR EVERYDAY CARD BREAK Enjoy a quiet moment over morning coffee, between tasks, or as you wind down for the evening. Solitaire: Classic & Calm is a familiar companion for anyone who enjoys a classic card puzzle. Make your next break a calm one. Play Solitaire: Classic & Calm.",
+      "analysis": {
+        "app_key": "apple:6834451750",
+        "summary_ko": "클래식 카드 게임인 클론다이크 솔리테어를 일상 속에서 편안하게 즐길 수 있는 게임입니다. 카드를 순서대로 배열하며 덱을 정리하는 만족감을 제공합니다. 복잡한 기능 없이 게임 본연의 규칙에 집중하여 휴식 시간을 제공합니다.",
+        "features_ko": [
+          "클래식 클론다이크 규칙을 적용하여 카드를 색상별로 교차 배열합니다.",
+          "에이스부터 킹까지 각 수트를 완성하는 목표를 제공합니다.",
+          "숨겨진 카드를 뒤집으며 퍼즐을 풀어나가는 방식을 사용합니다.",
+          "간결한 인터페이스를 통해 사용자가 게임에 집중할 수 있도록 돕습니다."
+        ],
+        "noteworthy_ko": "단순한 규칙을 반복하는 게임에서 오는 심리적 안정감을 강조한 점이 특징입니다. 개발 관점에서는 카드 덱 셔플 알고리즘과 게임 상태 관리의 정확성이 가장 중요합니다.",
+        "development_ko": "핵심 구현 기술로는 카드 덱 생성 및 셔플 알고리즘, 드래그 앤 드롭 인터페이스가 필요합니다. 콘텐츠 제작 부담은 낮으나, 게임의 규칙이 엄격하므로 예외 상황 처리가 중요합니다. 테스트 시 모든 게임이 풀릴 수 있는지 검증하는 밸런스 작업이 필요합니다.",
+        "idea_ko": "카드 배열에 따라 배경 음악이나 환경음이 변하는 'ASMR 솔리테어' 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "복잡한 요소 없이 클래식 규칙에 충실한 구성입니다.",
+          "일상 속 짧은 휴식을 위한 간결한 게임 플레이를 제공합니다."
+        ],
+        "systems_ko": [
+          "카드 덱 생성 및 셔플 알고리즘",
+          "드래그 앤 드롭 입력 처리",
+          "게임 상태 관리 및 실행 취소 로직",
+          "승리 조건 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "규칙이 명확하고 구현해야 할 시스템이 제한적입니다. 1인 개발자가 완성도 높은 결과물을 만들기에 가장 적합한 장르입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카드 덱 셔플 및 배치 로직",
+            "카드 이동 및 규칙 검증",
+            "승리 판정"
+          ],
+          "defer": [
+            "다양한 카드 테마",
+            "통계 및 리더보드"
+          ],
+          "risks": [
+            "풀 수 없는 덱 생성 가능성",
+            "입력 판정의 불편함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "ASMR 솔리테어",
+            "concept": "카드를 옮길 때마다 자연의 소리가 겹쳐지며 음악이 완성됩니다. 게임 플레이가 곧 음악 연주가 되는 경험을 제공합니다.",
+            "first_step": "카드 이동 이벤트와 사운드 재생 연동 구현."
+          },
+          {
+            "title": "시간 제한 챌린지",
+            "concept": "제한 시간 내에 최대한 많은 카드를 정리하는 모드입니다. 긴장감을 더해 클래식 게임에 변화를 줍니다.",
+            "first_step": "타이머 시스템 추가 및 점수 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "기본적인 게임 로직과 UI 상호작용을 익히기에 매우 좋은 프로젝트입니다. 완성도 높은 기본기를 다지고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 카드 덱의 난이도 조절 알고리즘이나 구체적인 통계 기능은 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능은 확인되지 않습니다.",
+        "name": "Solitaire: Classic and Calm",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/solitaire-classic-and-calm/id6834451750?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }
