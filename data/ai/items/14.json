@@ -18577,6 +18577,92 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-14"
+    },
+    "itch:15a629a2b9e5e087eb8b": {
+      "app_key": "itch:15a629a2b9e5e087eb8b",
+      "name": "Two Flips to Midnight [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://bhunesh386.itch.io/two-flips-to-midnight",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T17:20:30+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Three trains. Two flips. Can you get them all home?",
+      "analysis": {
+        "app_key": "itch:15a629a2b9e5e087eb8b",
+        "summary_ko": "세 대의 기차를 목적지로 보내기 위해 두 번의 전환(flip)을 활용하는 퍼즐 게임입니다. 제한된 조작 횟수 내에서 기차의 경로를 올바르게 설정하는 논리적 사고가 요구됩니다.",
+        "features_ko": [
+          "세 대의 기차를 목적지까지 안전하게 이동시키는 퍼즐 규칙을 제공합니다.",
+          "단 두 번의 전환 기회를 사용하여 경로를 변경하는 제약 조건을 포함합니다."
+        ],
+        "noteworthy_ko": "매우 단순한 제약 조건으로 복잡한 퍼즐을 설계하는 방식이 흥미롭습니다. 최소한의 조작으로 최대의 효율을 내야 하는 퍼즐 디자인의 정석을 보여줍니다.",
+        "development_ko": "핵심 구현 기술은 기차의 경로 탐색 알고리즘과 전환 스위치 로직입니다. 콘텐츠 제작은 퍼즐 레벨 디자인에 집중되며, 테스트는 모든 경우의 수를 검증하는 데 많은 시간이 소요됩니다.",
+        "idea_ko": "전환 횟수를 늘리거나 기차의 종류를 다양화하여 난이도를 조절하는 확장형 퍼즐 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "극도로 절제된 조작 체계가 주는 퍼즐의 명확성.",
+          "기차라는 테마를 활용한 직관적인 목표 설정."
+        ],
+        "systems_ko": [
+          "그리드 기반 경로 시스템",
+          "상태 관리(기차 위치 및 전환 횟수)",
+          "레벨 데이터 로더",
+          "UI 상태 표시기"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "메커니즘이 매우 단순하여 프로토타입 구현이 용이합니다. 복잡한 그래픽보다는 논리적 퍼즐 설계가 핵심이라 1인 개발에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기차 이동 로직",
+            "전환 스위치 기능",
+            "목표 도달 판정"
+          ],
+          "defer": [
+            "다양한 배경 그래픽",
+            "사운드 효과"
+          ],
+          "risks": [
+            "퍼즐의 재미를 보장하는 레벨 디자인의 난이도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기차 시간차 퍼즐",
+            "concept": "기차마다 출발 시간을 다르게 설정하여 충돌을 피하는 퍼즐입니다. 시간 개념을 도입하여 전략성을 높입니다.",
+            "first_step": "두 대의 기차가 서로 다른 시간에 출발하도록 타이머 로직 구현."
+          },
+          {
+            "title": "선로 연결 퍼즐",
+            "concept": "전환 대신 선로 조각을 배치하여 경로를 완성합니다. 공간 활용 능력을 시험하는 퍼즐로 확장합니다.",
+            "first_step": "선로 타일을 배치하고 기차가 경로를 따라 이동하는 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 핵심 메커니즘을 최소한의 요소로 구현하는 법을 배우기에 좋습니다. 복잡한 시스템보다 논리적 설계가 중요하다는 점을 깨닫게 해줍니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식, 레벨 수, 승리 조건의 세부 사항을 확인할 수 없습니다.",
+        "name": "Two Flips to Midnight [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://bhunesh386.itch.io/two-flips-to-midnight",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 338,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 14,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }

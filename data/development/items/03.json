@@ -37030,6 +37030,183 @@
         "thoughtsTokenCount": 2763,
         "serviceTier": "standard"
       }
+    },
+    "apple:6839811631": {
+      "app_key": "apple:6839811631",
+      "name": "Miles: Running Pet",
+      "developer": "Cadran Projects Limited",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/miles-running-pet/id6839811631",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6839811631",
+        "product_kind": "app",
+        "original_experience_ko": "Apple Watch와 연동되어 걷기와 달리기를 유도하는 캐주얼 피트니스 트래커로, 사냥개 캐릭터인 'Miles'와의 감정적 유대감 및 수집 요소를 통해 운동 동기를 부여합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 Apple Watch GPS 기반 페이스 및 거리 측정, 펫 상태 변화, 장소별 보물 수집, 메달 및 지팡이 수집, Apple Health 연동, 일회성 결제 모델이 확인된다.",
+          "확인되지 않은 한계로는 구체적인 WatchOS-iOS 통신 프로토콜, 배터리 최적화 알고리즘의 세부 구현 방식, 서버 연동 여부 등이 있다."
+        ],
+        "valuable_elements_ko": [
+          "단순한 수치 기록을 넘어 가상 펫의 감정 상태를 연동하여 운동 지속성을 높인 점",
+          "특정 장소 방문 시 보물을 획득하는 위치 기반 탐색 재미",
+          "불필요한 복잡함을 배제한 직관적인 UI와 대시보드 컴패니언 앱 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "펫스트리트: 일상 운동 파트너",
+            "core_idea_ko": "안드로이드 스마트폰과 웨어러블 기기를 활용하여 야외 달리기에 국한되지 않고 실내 스트레칭, 홈트레이닝, 일상 걸음 수까지 아우르는 종합 라이프스타일 펫 육성 앱입니다.",
+            "what_to_keep_ko": "운동량에 따라 캐릭터가 반응하고 행복해지는 감정적 동기 부여 방식과 목표 달성 보상 시스템을 계승합니다.",
+            "what_to_change_ko": "엄격한 실외 러닝/워킹 중심에서 실내 운동 및 일상 활동까지 측정 범위를 넓혀 날씨나 환경 제약 없이 이용할 수 있도록 규칙을 개선합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 켜고 오늘의 목표(걸음 수 또는 홈트 시간)를 설정한 뒤 활동을 시작하면, 백그라운드에서 센서가 감지하여 완료 시 펫이 아이템을 가져와 가상 방을 꾸밀 수 있게 합니다.",
+            "key_features_ko": [
+              "Android Activity Recognition API를 활용한 실내외 복합 운동 감지",
+              "획득한 보물과 재화로 꾸미는 가상 펫의 방 인테리어 시스템",
+              "날씨 및 사용자 컨디션을 반영한 맞춤형 일상 활동 제안"
+            ],
+            "solo_mvp_and_effort_ko": "Android 기본 위치 및 센서 API, 로컬 SQLite 저장소를 활용하며 간단한 2D 애니메이션으로 구현하여 1인 개발로 중간 난이도 수준에서 수행 가능합니다.",
+            "strengths_limits_ko": "범용성이 높아 타깃층이 넓지만, 달리기 전문 앱으로서의 특화된 매력이 희석될 수 있는 약점이 있습니다."
+          },
+          {
+            "title_ko": "우리동네 산책 크루: 투게더 펫",
+            "core_idea_ko": "지역 기반 GPS를 활용해 동네를 산책하며 다른 사용자들의 펫 흔적을 발견하고, 지역 주민들과 함께 공동의 목표를 달성하는 소셜 피트니스 앱입니다.",
+            "what_to_keep_ko": "산책 및 운동 중 특정 장소에서 보물을 획득하고 마일스톤을 달성하는 수집 요소를 계승합니다.",
+            "what_to_change_ko": "개인형 단독 플레이에서 벗어나 지역 지도 기반의 비동기 소셜 인카운터와 공동 목표 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "사용자가 동네 산책을 시작하면 지도 위에 주변 산책 중인 다른 사용자의 펫 흔적이 표시되고, 특정 구역을 통과해 지역 공동 미션을 달성합니다.",
+            "key_features_ko": [
+              "Google Maps API 기반 지역 기반 산책 경로 시각화",
+              "비동기 방식으로 다른 사용자와 교류하는 펫 흔적 시스템",
+              "지역 단위 주민 공동 기여형 산책 목표 보상"
+            ],
+            "solo_mvp_and_effort_ko": "백엔드 서버 구축과 실시간 위치 데이터 동기화가 필요하여 1인 개발 시 서버 유지 비용과 개발 공수가 높은 편입니다.",
+            "strengths_limits_ko": "강력한 소셜 참여 유도가 장점이나, 초기 유저가 적을 경우 콘텐츠가 비어 보일 수 있는 리스크가 있습니다."
+          },
+          {
+            "title_ko": "그린스텝: 숲속의 요정",
+            "core_idea_ko": "걷기, 자전거 타기, 대중교통 이용 등 탄소 배출을 줄이는 친환경 이동을 측정하여 시든 가상 숲을 생명의 숲으로 되살리는 에코 피트니스 앱입니다.",
+            "what_to_keep_ko": "이동 거리와 신체 활동을 캐릭터 성장에 직접 연결하는 직관적 성장 구조를 계승합니다.",
+            "what_to_change_ko": "단순 반려동물 육성에서 벗어나 친환경 이동 수단(자전거, 도보)을 세분화하여 탄소 절감량을 시각화하는 방향으로 테마를 전환합니다.",
+            "mobile_use_or_play_ko": "출퇴근이나 이동 시 앱을 활성화하면 이동 속도와 방식을 분석해 에코 포인트를 지급하고, 포인트를 사용해 가상 숲에 나무를 심고 정화합니다.",
+            "key_features_ko": [
+              "속도 및 모션 패턴 분석을 통한 이동 수단(도보/자전거/차량) 분류",
+              "탄소 절감량 계산 및 시각화 대시보드",
+              "황폐화된 숲을 꾸미는 샌드박스형 가상 정원 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "센서 데이터 기반 이동 수단 판별 알고리즘과 로컬 에셋 관리가 핵심이며, 중간 난이도의 1인 개발 MVP로 구현 가능합니다.",
+            "strengths_limits_ko": "ESG 및 친환경 트렌드에 부합하여 마케팅 소통이 유리하나, 이동 수단 오인식에 대한 사용자 피드백 관리가 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 범용성과 접근성에 초점을 맞추어 개발 부담이 낮고 실용적이며, 두 번째는 소셜 상호작용으로 재미를 극대화하지만 서버 구축 부담이 큽니다. 세 번째는 친환경이라는 뚜렷한 차별점을 가지며 일상적인 이동에 동기를 부여합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작이 가진 펫 육성과 운동 동기 부여의 본질을 가장 충실히 계승하면서도, 웨어러블 의존도를 낮추고 안드로이드 환경에서 실내외 범용적인 활용이 가능하여 1인 개발자가 현실적으로 완수할 수 있는 최적의 범위이기 때문입니다.",
+        "next_questions_ko": [
+          "안드로이드 환경에서 백그라운드 위치 및 활동 인식(Activity Recognition)의 배터리 소모를 어떻게 최소화할 것인가?",
+          "단순 걸음 수 측정 외에 사용자가 체감할 수 있는 펫과의 상호작용 피드백 종류는 무엇이 적절한가?"
+        ]
+      },
+      "brief_at": "2026-12-14T17:21:28+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1572,
+        "candidatesTokenCount": 1824,
+        "totalTokenCount": 5251,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1572
+          }
+        ],
+        "thoughtsTokenCount": 1855,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6839811631",
+        "product_kind": "app",
+        "selected_concept_title_ko": "펫스트리트: 일상 운동 파트너",
+        "project_goal_and_audience_ko": "실내외 구애 없이 일상 속 가벼운 신체 활동(걸음 수, 홈트레이닝 등)을 지속하려는 안드로이드 사용자를 위한 라이프스타일 펫 육성 앱입니다. 지루한 수치 기록에서 벗어나 가상 반려동물과의 감정적 교감을 통해 운동 지속 동기를 부여합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 운동량에 따른 펫의 감정 변화 및 목표 달성 보상 시스템을 계승하되, 야외 러닝과 특정 웨어러블에 국한하지 않고 안드로이드 환경에서 실내외 포괄적인 일상 활동을 지원하도록 범용성을 넓혔습니다.",
+        "core_user_experience_ko": "사용자가 아침에 앱을 실행해 오늘의 목표를 확인하고 활동을 시작하면, 백그라운드 센서가 움직임을 측정합니다. 목표 달성 시 펫이 기뻐하며 방을 꾸밀 수 있는 보물을 가져오고, 사용자는 펫의 방을 인테리어하며 성취감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실내외 복합 활동 감지",
+            "user_action_and_behavior_ko": "사용자가 걷거나 홈트레이닝을 수행하면 백그라운드에서 상태를 감지하여 진행도를 실시간 반영하고 펫의 애니메이션이 반응합니다.",
+            "practical_implementation_ko": "Android Activity Recognition API 및 Pedometer 센서를 활용하여 배터리 소모를 최소화하며 활동 유형과 걸음 수를 추적합니다."
+          },
+          {
+            "feature_ko": "가상 펫 방 인테리어 시스템",
+            "user_action_and_behavior_ko": "운동 목표 달성으로 획득한 보물로 가상 펫의 방에 가구를 배치하고 꾸미며 만족감을 얻습니다.",
+            "practical_implementation_ko": "그리드 기반 UI 레이아웃과 로컬 JSON 데이터로 가구 배치 상태를 관리하는 2D 렌더링 모듈을 구현합니다."
+          },
+          {
+            "feature_ko": "맞춤형 일상 활동 제안",
+            "user_action_and_behavior_ko": "날씨 정보나 최근 활동 부진 여부에 따라 펫이 먼저 말을 걸며 가벼운 스트레칭이나 산책을 제안합니다.",
+            "practical_implementation_ko": "기상청 Open API 또는 안드로이드 로컬 시간 조건문을 활용한 알림 및 대사 출력 로직을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 (펫의 방)",
+            "contents_and_actions_ko": "현재 펫의 상태, 오늘의 운동 목표 진행 바, 상점/인테리어 진입 버튼, 운동 시작 버튼을 제공합니다."
+          },
+          {
+            "screen_ko": "운동 측정 및 진행 화면",
+            "contents_and_actions_ko": "실시간 걸음 수, 타이머, 움직이는 펫 아이콘, 일시정지 및 완료 버튼을 제공합니다."
+          },
+          {
+            "screen_ko": "인테리어 및 보물 수집함",
+            "contents_and_actions_ko": "획득한 아이템 목록 확인, 방 꾸미기 편집 모드 진입 및 저장 기능을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin), Jetpack Compose, Room DB를 활용하여 단독 개발 시 UI 생산성과 로컬 데이터 관리를 최적화합니다. 위치 및 센서 처리는 Foreground Service를 통해 시스템에 의해 종료되지 않도록 안정성을 확보합니다.",
+        "data_and_storage_ko": [
+          "UserGoal: 사용자 설정 목표치(걸음 수, 홈트 시간), 달성 여부, 날짜 데이터를 Room DB에 일자별로 저장합니다.",
+          "PetStatus: 펫의 현재 친밀도, 하트 수, 마지막 접속 시간을 Room DB에 저장합니다.",
+          "Inventory: 획득한 보물 및 인테리어 아이템 ID 목록을 Room DB에 저장합니다."
+        ],
+        "mvp_scope_ko": "실내외 걸음 수 측정, 목표 달성 시 펫 하트 증가 및 기본 보물 획득, 메인 펫 방 꾸미기 기능만 구현합니다. 복잡한 소셜 공유 기능은 제외하여 1인 개발 기간을 단축합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: UI 레이아웃 및 대시보드 구축",
+            "deliverable_and_check_ko": "펫 방 뷰와 상태 표시 UI를 구현하고 화면 전환을 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 센서 연동 및 백그라운드 서비스",
+            "deliverable_and_check_ko": "활동 감지 및 걸음 수 측정 백그라운드 서비스를 구현하고 카운트 증가를 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 목표 달성 로직 및 로컬 DB 연동",
+            "deliverable_and_check_ko": "목표 달성 시 보상 지급 로직과 Room DB 저장소를 연동하여 데이터 유지를 확인합니다."
+          },
+          {
+            "stage_ko": "4단계: 인테리어 시스템 및 MVP 안정화",
+            "deliverable_and_check_ko": "인테리어 편집 모드와 예외 상황(배터리 절전 등) 테스트를 수행합니다."
+          }
+        ],
+        "possible_extensions_ko": "친구와의 활동 공유 기능, 요일별 특별 산책 이벤트, 주간 리포트 통계 그래프 강화 등을 나중에 확장합니다.",
+        "risks_and_open_decisions_ko": [
+          "백그라운드 센서 측정 시 안드로이드 제조사별 배터리 절전 모드로 인한 서비스 강제 종료 위험이 있어 Foreground Service 예외 처리가 필요합니다.",
+          "실내 홈트레이닝 시간 측정의 정확도 검증 방안은 타이머 기반 수동 입력과 센서 감지의 비율 조정을 통해 추후 확정합니다."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-14T17:21:44+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 2199,
+        "candidatesTokenCount": 1548,
+        "totalTokenCount": 6136,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2199
+          }
+        ],
+        "thoughtsTokenCount": 2389,
+        "serviceTier": "standard"
+      }
     }
   }
 }

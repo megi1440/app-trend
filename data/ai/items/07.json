@@ -16416,6 +16416,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-13"
+    },
+    "itch:06d12c2b2f98a2bb9147": {
+      "app_key": "itch:06d12c2b2f98a2bb9147",
+      "name": "Elf Zapper (Batteries Not Included) [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://tailzer.itch.io/elf-zapper-batteries-not-included",
+      "data_date": "2026-12-14",
+      "analysed_at": "2026-12-14T17:20:46+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "As Chief Quality Control Elf your job is to put the batteries into the toys to check they light up,",
+      "analysis": {
+        "app_key": "itch:06d12c2b2f98a2bb9147",
+        "summary_ko": "장난감 품질 관리 엘프가 되어 장난감에 배터리를 넣어 작동 여부를 확인하는 게임입니다. 제한된 시간 내에 정확하게 배터리를 장착하는 작업이 주된 경험입니다. 단순하고 직관적인 규칙을 가진 캐주얼 게임입니다.",
+        "features_ko": [
+          "장난감에 배터리를 장착하여 작동 여부를 검사합니다.",
+          "품질 관리 엘프라는 역할을 수행하며 업무를 처리합니다."
+        ],
+        "noteworthy_ko": "단순한 반복 작업에 시간 제한과 정확도라는 요소를 더해 긴장감을 조성하는 방식이 흥미롭습니다. 1인 개발자가 핵심 메커니즘을 빠르게 구현하고 폴리싱하기에 매우 적합한 구조입니다.",
+        "development_ko": "오브젝트 상호작용과 타이머 시스템이 핵심입니다. 장난감의 종류를 늘려 난이도를 조절하는 콘텐츠 확장성이 용이하며, 테스트와 밸런싱이 비교적 수월한 편입니다.",
+        "idea_ko": "배터리 장착 방식에 물리적 퍼즐 요소를 추가하여 단순히 넣는 것이 아니라 올바른 극성을 맞추는 방식을 제안합니다.",
+        "highlights_ko": [
+          "직관적이고 명확한 게임 목표.",
+          "품질 관리라는 테마를 활용한 캐주얼한 작업 방식."
+        ],
+        "systems_ko": [
+          "오브젝트 드래그 앤 드롭 시스템",
+          "타이머 및 점수 관리",
+          "장난감 상태 판정 로직",
+          "UI 및 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 규칙이 매우 단순하고 구현해야 할 시스템의 범위가 명확합니다. 1인 개발자가 단기간에 완성도 높은 결과물을 만들기에 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "배터리 장착 상호작용",
+            "장난감 작동 애니메이션",
+            "제한 시간 로직"
+          ],
+          "defer": [
+            "다양한 엘프 캐릭터 커스텀",
+            "복잡한 스토리 모드"
+          ],
+          "risks": [
+            "반복 작업으로 인한 지루함",
+            "조작의 정밀도 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "극성 주의보",
+            "concept": "배터리를 넣을 때 극성을 맞춰야 합니다. 잘못 넣으면 장난감이 폭발하거나 고장 나며, 이를 빠르게 수리해야 합니다.",
+            "first_step": "배터리 방향에 따른 성공/실패 판정 로직 구현."
+          },
+          {
+            "title": "불량품 선별",
+            "concept": "배터리를 넣기 전 장난감의 외관을 검사하여 불량품을 골라내야 합니다. 불량품을 배터리 장착 라인으로 보내면 감점됩니다.",
+            "first_step": "장난감 외관에 랜덤하게 흠집을 생성하는 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "캐주얼 게임의 핵심 루프를 설계하고 구현하는 연습을 하기에 매우 좋습니다. 단순한 메커니즘에 재미를 더하는 폴리싱 과정을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "배터리 장착 방식이 마우스 클릭인지 물리적 드래그인지, 장난감의 종류가 얼마나 다양한지 확인되지 않습니다.",
+        "name": "Elf Zapper (Batteries Not Included) [Free]",
+        "source": "itch",
+        "detail_url": "https://tailzer.itch.io/elf-zapper-batteries-not-included",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 290,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-14"
     }
   }
 }

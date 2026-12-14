@@ -35605,6 +35605,179 @@
         "thoughtsTokenCount": 3235,
         "serviceTier": "standard"
       }
+    },
+    "itch:6e077adf6720aa578229": {
+      "app_key": "itch:6e077adf6720aa578229",
+      "name": "Guardián del Tiempo · Juego completo (capítulos 2 a 9) [20% Off] [$3.99] [Educational] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ycm1984.itch.io/guardian-del-tiempo-juego-completo",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:6e077adf6720aa578229",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문에 따르면 이집트, 그리스, 로마를 배경으로 한 8개 챕터 구성의 역사 교육용 턴제 RPG입니다. AI 해석에 따르면 턴제 전투와 대화 퀘스트를 통해 역사적 사실을 습득하는 PC 게임으로 추정되나, 상세 전투 규칙이나 교육 콘텐츠 구현 방식은 확인되지 않은 상태입니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 이집트, 그리스, 로마 배경, 8개 챕터 구성, 역사 교육용 턴제 RPG, PC 다운로드 형식.",
+          "미확인 사항: 턴제 전투의 구체적 규칙, 교육용 퀴즈나 텍스트의 상호작용 방식, 1인 개발 시 데이터 관리 구조."
+        ],
+        "valuable_elements_ko": [
+          "역사적 배경과 턴제 RPG 전투를 결합하여 학습의 지루함을 줄이고 몰입감을 높인 점.",
+          "여러 시대(이집트, 그리스, 로마)를 아우르는 에피소드 중심의 확장성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "지임팩트: 역사 턴제 미니 RPG",
+            "core_idea_ko": "모바일 환경에 맞춰 플레이 타임을 단축하고, 역사적 사건 속 인물과의 대화와 짧은 턴제 전투를 반복하는 세로형 모바일 RPG입니다.",
+            "what_to_keep_ko": "원작의 역사적 서사와 턴제 전투의 조합을 유지하여 교육적 재미와 전략적 선택의 즐거움을 계승합니다.",
+            "what_to_change_ko": "PC 기반의 방대한 텍스트 위주 진행에서 벗어나, 모바일 세로 화면에 최적화된 3분 단위의 스테이지 클리어 형식으로 개편합니다.",
+            "mobile_use_or_play_ko": "사용자가 모바일에서 세로로 스테이지를 선택해 역사적 인물과의 대화 이벤트(퀴즈/선택지)를 거친 뒤 1~2분의 짧은 턴제 전투를 수행하고 보상을 얻습니다.",
+            "key_features_ko": [
+              "세로 화면 한 손 조작 턴제 전투",
+              "시대별 역사 상식 퀴즈 연계 버프 시스템",
+              "스테이지형 에피소드 진행 구조"
+            ],
+            "solo_mvp_and_effort_ko": "Godot 엔진을 활용하여 기본 턴제 전투 루프와 텍스트 대화 시스템만 구현하는 최소 기능 제품(MVP)으로 제작하며, 그래픽 리소스는 2D 에셋을 활용해 개발 공수를 최소화합니다.",
+            "strengths_limits_ko": "모바일 접근성이 높고 개발 부담이 적으나, 단순한 퀴즈-전투 반복으로 전락할 경우 깊이감이 떨어질 수 있는 한계가 있습니다."
+          },
+          {
+            "title_ko": "크로니클 덱: 역사 영웅 카드 배틀",
+            "core_idea_ko": "역사적 유물과 인물을 카드 형태로 수집하고 덱을 구성하여 적과 맞서 싸우는 덱빌딩 턴제 RPG입니다.",
+            "what_to_keep_ko": "역사적 배경과 턴제 전략 전투라는 핵심 구조를 유지하면서 플레이어의 전략적 빌드업 재미를 강화합니다.",
+            "what_to_change_ko": "직접적인 캐릭터 조작 전투 대신 카드 드로우와 코스트 관리 기반의 로그라이크 덱빌딩 규칙으로 완전히 전환합니다.",
+            "mobile_use_or_play_ko": "플레이어는 전투 시작 전 카드를 덱에 편성하고, 매 턴 주어지는 자원으로 역사 카드(병사, 전술, 유물)를 사용하여 적의 행동에 대응하고 승리합니다.",
+            "key_features_ko": [
+              "역사적 인물 및 유물 기반의 카드 시너지",
+              "로그라이크 방식의 무작위 전투 및 성장",
+              "턴당 자원 관리 전술"
+            ],
+            "solo_mvp_and_effort_ko": "카드 데이터 구조와 기본 턴 전투 엔진만 텍스트 및 간단한 2D UI로 구현하여 1인이 2~3개월 내 검증할 수 있는 범위로 설정합니다.",
+            "strengths_limits_ko": "반복 플레이와 수집욕을 자극하는 장점이 있으나, 카드 밸런스 조정에 많은 시간이 소요되는 약점이 있습니다."
+          },
+          {
+            "title_ko": "타임라인 비욘드: 역사 선택의 기로",
+            "core_idea_ko": "역사적 위기 상황에서 플레이어가 의사결정을 내리고 그 결과에 따라 턴제 전투의 난이도와 스토리 분기가 달라지는 인터랙티브 역사 시뮬레이션 RPG입니다.",
+            "what_to_keep_ko": "스토리 중심의 역사 탐구 경험을 유지하되, 플레이어의 선택이 게임에 직접적인 영향을 미치도록 합니다.",
+            "what_to_change_ko": "일자 가동식 챕터 진행에서 탈피하여 멀티 엔딩과 분기형 역사 시뮬레이션 요소를 전면 도입합니다.",
+            "mobile_use_or_play_ko": "플레이어는 역사적 사건의 지휘관이 되어 텍스트로 제시되는 딜레마 상황에서 선택을 내리고, 그에 따른 전력 상태로 턴제 전투를 치러 다음 분기로 나아갑니다.",
+            "key_features_ko": [
+              "역사적 딜레마 선택지 및 분기 시스템",
+              "선택 결과가 반영되는 턴제 전투 보정",
+              "다양한 역사적 엔딩 수집"
+            ],
+            "solo_mvp_and_effort_ko": "단일 시대(예: 이집트 1개 챕터)를 대상으로 3개의 주요 분기점과 기본 전투만 구현하여 리스크를 낮춘 MVP를 제작합니다.",
+            "strengths_limits_ko": "스토리 몰입감이 매우 높지만, 분기별 텍스트 분량이 방대해져 1인 개발 시 콘텐츠 제작 부담이 큽니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 모바일 최적화된 짧은 플레이 주기로 접근성을 높였고, 두 번째 아이디어는 덱빌딩을 통해 게임의 반복 재미를 강화했으며, 세 번째 아이디어는 역사적 선택과 분기를 강조하여 내러티브를 극대화했습니다. 제작 부담 면에서는 첫 번째가 가장 낮고, 세 번째가 가장 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 아이디어는 모바일 환경에서 1인 개발자가 구현하기에 가장 현실적인 범위(스테이지 단위 턴제 전투와 텍스트 이벤트)를 가지고 있으며, 원작의 역사 교육 및 턴제 RPG 경험을 가장 직관적으로 계승하면서도 모바일 사용성에 맞게 가볍게 변형했기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 세로 화면에서 텍스트와 턴제 전투 UI를 한 눈에 배치할 수 있는 최적의 레이아웃은 무엇인가?",
+          "역사적 교육 요소가 게임 플레이를 방해하지 않고 자연스럽게 녹아들도록 하는 퀴즈 또는 상호작용의 최소 단위는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-14T17:28:26+09:00",
+      "brief_quota_day": "2026-12-14",
+      "brief_usage": {
+        "promptTokenCount": 1228,
+        "candidatesTokenCount": 1628,
+        "totalTokenCount": 5812,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1228
+          }
+        ],
+        "thoughtsTokenCount": 2956,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:6e077adf6720aa578229",
+        "product_kind": "game",
+        "selected_concept_title_ko": "지임팩트: 역사 턴제 미니 RPG",
+        "project_goal_and_audience_ko": "이집트, 그리스, 로마 등의 역사적 배경을 바탕으로 한 손으로 가볍게 즐기는 세로형 모바일 턴제 RPG입니다. 역사 지식을 자연스럽게 접하고 짧은 시간 안에 턴제 전투의 전략적 재미를 느끼고 싶은 모바일 게이머와 학생층을 타깃으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심 경험인 역사적 배경과 턴제 RPG 전투의 결합을 유지하여 학습과 재미를 동시에 잡습니다. 차이점으로는 PC 기반의 방대한 텍스트 위주 진행을 탈피하고, 모바일 세로 화면에 최적화된 3분 단위 스테이지 클리어 방식과 퀴즈 연계 버프 시스템을 도입하여 접근성을 대폭 개선했습니다.",
+        "core_user_experience_ko": "사용자는 메인 화면의 스테이지 선택 맵에서 원하는 역사적 에피소드를 선택합니다. 스테이지 진입 후 인물 간 대화와 역사 상식 퀴즈를 풀고, 정답 시 전투 버프를 획득합니다. 이후 1~2분의 짧은 세로형 턴제 전투에서 스킬을 선택해 적을 처치하고 다음 스테이지로 나아가는 경험을 제공받습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "세로 화면 한 손 조작 턴제 전투 시스템",
+            "user_action_and_behavior_ko": "하단 UI에서 공격/방어/스킬 버튼을 엄지손가락으로 터치하여 선택하면 캐릭터가 행동하고 턴이 교체됩니다. 직관적인 조작감으로 모바일 몰입감을 높입니다.",
+            "practical_implementation_ko": "Godot 엔진의 2D 씬 트리 구조를 활용하고, 턴 상태 머신 패턴을 적용하여 플레이어 턴과 적 턴의 로직을 간결하게 분리 구현합니다."
+          },
+          {
+            "feature_ko": "역사 상식 퀴즈 연계 버프 시스템",
+            "user_action_and_behavior_ko": "전투 전 이벤트 페이즈에 역사 4지선다 퀴즈가 출제되며, 맞추면 해당 스테이지 전투에서 유리한 버프를 획득하여 학습 동기를 부여합니다.",
+            "practical_implementation_ko": "JSON 파일로 관리되는 역사 문제 데이터베이스에서 무작위로 문항을 로드하고, 선택지 입력에 따른 조건문 분기로 버프 상태 플래그를 활성화합니다."
+          },
+          {
+            "feature_ko": "스테이지형 에피소드 및 대화 이벤트",
+            "user_action_and_behavior_ko": "이집트, 그리스, 로마 챕터별 스테이지 목록을 확인하고 터치하여 진입하며, 대화창을 통해 역사적 인물의 스토리를 읽고 진행합니다.",
+            "practical_implementation_ko": "커스텀 대화 파서를 구현하여 텍스트 데이터와 캐릭터 아바타 스프라이트를 매칭하고 순차적으로 출력합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스테이지 선택 화면",
+            "contents_and_actions_ko": "시대별 챕터 및 스테이지 목록을 세로 스크롤로 표시. 스테이지 터치 시 상세 정보 팝업 출력 후 전투 진입."
+          },
+          {
+            "screen_ko": "대화 및 퀴즈 이벤트 화면",
+            "contents_and_actions_ko": "역사적 인물 일러스트와 대화창 출력. 대화 종료 후 4지선다 역사 퀴즈 출력 및 터치 입력으로 정답 확인 후 전투 화면 전환."
+          },
+          {
+            "screen_ko": "턴제 전투 화면",
+            "contents_and_actions_ko": "상단에 적과 아군 캐릭터 배치, 하단에 행동 선택 버튼 제공. 턴 종료 시 전투 결과 판정 후 보상 지급 화면으로 이동."
+          }
+        ],
+        "implementation_approach_ko": "Godot Engine 4.x와 GDScript를 메인 기술 스택으로 선택합니다. 가벼운 2D 게임 제작에 최적화되어 있고 빌드 용량이 작으며 모바일 크로스플랫폼 출력이 용이합니다. 상태 머신을 이용한 턴 관리 모듈과 JSON 기반 텍스트/퀴즈 데이터 로더를 결합하여 구조를 단순화합니다.",
+        "data_and_storage_ko": [
+          "StageData (스테이지 정보): stage_id, chapter, enemy_list, reward_item, cleared_status. JSON 파일로 관리하며 앱 로컬에 정적 저장.",
+          "QuizData (역사 퀴즈 데이터): quiz_id, question, options[], correct_index, buff_type. JSON 파일로 관리.",
+          "PlayerProfile (플레이어 데이터): user_level, cleared_stages[], current_gold, inventory. Godot FileAccess와 JSON을 통해 스테이지 클리어 시점에 자동 로컬 저장."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 이집트 챕터 내 3개의 스테이지, 기본 턴제 전투 루프, 그리고 1개의 역사 퀴즈 이벤트 연동까지만 구현합니다. 복잡한 성장 시스템, 장비 파밍 등은 제외하여 1인 개발자가 2~3주 내에 프로토타입 동작을 확인할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 UI 레이아웃",
+            "deliverable_and_check_ko": "Godot 프로젝트 생성, 세로 모드 해상도 설정, 메인 스테이지 선택 씬과 기본 버튼 배치 구현. 에뮬레이터에서 화면이 정상적으로 출력되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 대화 시스템 및 퀴즈 모듈 구현",
+            "deliverable_and_check_ko": "JSON에서 대화 데이터를 읽어와 텍스트 박스로 출력하는 기능과 4지선다 퀴즈 정답 판정 및 버프 적용 로직 구현. 텍스트 출력과 버프 플래그 작동 테스트."
+          },
+          {
+            "stage_ko": "3단계: 턴제 전투 루프 및 스테이지 클리어 연동",
+            "deliverable_and_check_ko": "플레이어 턴과 적 턴을 관리하는 상태 머신과 공격/스킬 처리 로직 구현, 전투 승리 시 다음 스테이지 해금 및 로컬 저장 연동. 전투 결과에 따른 흐름 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 그리스 및 로마 챕터 추가, 캐릭터 코스튬 및 장비 장착 시스템, 역사 상식 도감 기능, 업적 및 보상 시스템을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "역사 퀴즈의 난이도가 너무 어려울 경우 유저 이탈 위험이 있어 힌트 시스템 도입 여부를 추후 플레이테스트를 통해 결정해야 합니다.",
+          "Godot 모바일 빌드 시 UI 스케일링 이슈가 발생할 수 있으므로 초기 단계에서 다양한 해상도 테스트가 필요합니다.",
+          "턴제 전투의 전략적 깊이가 단순 반복으로 느껴질 수 있으므로 속성 상성이나 추가 스킬 규칙의 도입 여부를 열어둡니다."
+        ],
+        "draft_status_ko": "본 문서는 '지임팩트: 역사 턴제 미니 RPG'의 모바일 구현을 위한 개발 설계 초안이며, 실제 구현 및 플레이테스트나 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-14T17:28:42+09:00",
+      "plan_quota_day": "2026-12-14",
+      "plan_usage": {
+        "promptTokenCount": 1821,
+        "candidatesTokenCount": 1843,
+        "totalTokenCount": 6138,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1821
+          }
+        ],
+        "thoughtsTokenCount": 2474,
+        "serviceTier": "standard"
+      }
     }
   }
 }
