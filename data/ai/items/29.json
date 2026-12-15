@@ -16951,6 +16951,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-14"
+    },
+    "google:com.cast.to.tv.and.miracast.casttotv.nmiracast": {
+      "app_key": "google:com.cast.to.tv.and.miracast.casttotv.nmiracast",
+      "name": "Cast to TV - Miracast",
+      "developer": "Wanda Gallery Studio",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.cast.to.tv.and.miracast.casttotv.nmiracast&hl=en&gl=US",
+      "data_date": "2026-12-15",
+      "analysed_at": "2026-12-15T21:15:35+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Enjoy your favorite media on a bigger screen with Cast to TV - Miracast. Connect your phone to a compatible TV or supported casting device to enjoy videos, photos, music, and screen mirroring from the convenience of your phone. Whether you want to view photos with family, play videos on your TV, listen to music, or mirror your phone screen, this app brings useful casting features together in one place. Screen Mirroring Mirror your phone screen on a compatible TV or supported device. Display supported apps, browse content, and view your phone screen on a larger display. - Mirror your phone screen to a supported display. - View compatible apps on a larger screen. - Use your phone while sharing your screen. Screen mirroring availability depends on your device, TV, and supported connection method. Cast Videos to TV Enjoy supported videos on a bigger display. - Cast compatible video content to a supported TV. - Browse supported web content using the built-in browser. - Play compatible media when supported by your casting device. - Enjoy videos from your phone on a larger screen. Playback and casting support may vary depending on the video format, website, device, and TV. Cast Photos & Slideshows Share your favorite memories on a larger display. - Browse photos available on your device. - Display supported images on a compatible TV. - Enjoy photos with friends and family. - View your selected media on a bigger screen. Cast Music & Audio Listen to supported audio content through a compatible casting device. Enjoy your selected music and other supported audio files on an available connected display or playback device. Audio format and playback support depend on the selected content and receiving device. Built-In Browser Browse supported web content directly in the app and cast compatible media when available. - Open supported websites. - Access compatible online media. - Cast supported browser videos to a compatible device. Casting protected or restricted content may not be supported by some websites or streaming services. TV Remote Use the available remote-control interface to control supported TV functions when a compatible connection is established. Depending on your TV and connection, supported controls may include navigation, selection, playback, volume, channel, and other available functions. Remote-control availability varies by TV model and supported features. Connect to Compatible Devices For the best experience: - Connect your phone and TV to the same Wi-Fi network when required. - Ensure your TV or receiving device supports the selected casting or mirroring method. - Follow the connection instructions shown in the app. - Keep your devices connected to the required network during use. Not every TV supports every casting method. Additional hardware or compatible receiving software may be required. Enjoy Media on a Bigger Screen Cast to TV - Miracast brings screen mirroring, media casting, photo viewing, browser access, and supported remote-control features together in one convenient app. Install Cast to TV - Miracast and explore the available casting features with your compatible devices. Disclaimer This app is an independent casting and screen-mirroring utility. It is not affiliated with or endorsed by any TV manufacturer or third-party streaming service. Feature availability depends on device compatibility, network conditions, content restrictions, and supported connection protocols.",
+      "analysis": {
+        "app_key": "google:com.cast.to.tv.and.miracast.casttotv.nmiracast",
+        "summary_ko": "Cast to TV - Miracast는 스마트폰의 미디어와 화면을 TV로 전송하는 미러링 유틸리티 앱입니다. 사진, 영상, 음악을 큰 화면에서 감상할 수 있으며 내장 브라우저를 통한 웹 콘텐츠 캐스팅을 지원합니다. 호환되는 TV와 연결하여 리모컨 기능도 사용할 수 있습니다.",
+        "features_ko": [
+          "스마트폰 화면을 TV로 실시간 미러링합니다.",
+          "기기에 저장된 사진, 영상, 음악을 TV로 전송합니다.",
+          "내장 브라우저를 통해 웹 콘텐츠를 TV로 캐스팅합니다.",
+          "연결된 TV를 제어할 수 있는 리모컨 인터페이스를 제공합니다."
+        ],
+        "noteworthy_ko": "다양한 캐스팅 프로토콜을 하나의 앱으로 통합한 점이 특징입니다. 네트워크 환경에 따른 연결 안정성 확보가 개발의 핵심 과제로 보입니다.",
+        "development_ko": "다양한 디바이스와의 호환성 테스트가 가장 큰 부담입니다. 네트워크 프로토콜(DLNA, Miracast 등)에 대한 깊은 이해가 필요하며, UI/UX는 직관적인 연결 과정을 제공해야 합니다.",
+        "idea_ko": "특정 상황(예: 회의, 교육)에 맞춰 화면 공유 설정을 최적화하는 프로필 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "화면 미러링과 미디어 캐스팅을 통합한 편리한 인터페이스.",
+          "TV 리모컨 기능을 포함하여 별도의 기기 없이 제어 가능."
+        ],
+        "systems_ko": [
+          "네트워크 디바이스 검색 시스템",
+          "미디어 스트리밍 프로토콜 처리",
+          "화면 미러링 데이터 인코딩",
+          "원격 제어 명령 전송 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 TV 제조사의 프로토콜 호환성을 맞추는 것은 매우 복잡하며, 네트워크 환경에 따른 예외 처리가 많기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "로컬 네트워크 디바이스 검색",
+            "기본 미디어 캐스팅 기능"
+          ],
+          "defer": [
+            "화면 미러링",
+            "내장 브라우저",
+            "리모컨 기능"
+          ],
+          "risks": [
+            "기기별 호환성 문제",
+            "네트워크 지연 및 끊김 현상"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스마트 큐레이션",
+            "concept": "TV로 자주 전송하는 미디어 유형을 분석하여 연결 시 자동으로 추천 목록을 띄워줍니다.",
+            "first_step": "사용자의 미디어 전송 기록을 로컬 데이터베이스에 저장하는 기능을 구현합니다."
+          },
+          {
+            "title": "화면 공유 타이머",
+            "concept": "회의나 교육 시 화면 공유 시간을 설정하여 자동으로 종료하거나 알림을 주는 기능입니다.",
+            "first_step": "앱 내 타이머 로직과 연결 종료 명령을 연동합니다."
+          }
+        ],
+        "recommendation_ko": "네트워크 프로토콜과 안드로이드 시스템의 미디어 전송 구조를 배우기에 좋습니다. 다만, 하드웨어 호환성 문제로 인해 개인 개발자가 완성도를 높이기 매우 어렵습니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 구체적인 지원 프로토콜 규격, 보안 처리 방식, 외부 서비스 연동 여부는 확인되지 않습니다.",
+        "name": "Cast to TV - Miracast",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.cast.to.tv.and.miracast.casttotv.nmiracast&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 189,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-15"
     }
   }
 }

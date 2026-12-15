@@ -35783,6 +35783,351 @@
         "thoughtsTokenCount": 2760,
         "serviceTier": "standard"
       }
+    },
+    "google:com.animal.makeover.asmr.cleaning.pet": {
+      "app_key": "google:com.animal.makeover.asmr.cleaning.pet",
+      "name": "Animal Makeover: ASMR Cleaning",
+      "developer": "CAT Studio",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.animal.makeover.asmr.cleaning.pet&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.animal.makeover.asmr.cleaning.pet",
+        "product_kind": "game",
+        "original_experience_ko": "지저분한 상태의 동물들을 목욕, 그루밍, 스킨케어, 메이크업 등의 미니게임을 통해 깨끗하고 아름답게 변신시키는 힐링 시뮬레이션 게임입니다. ASMR 사운드와 터치 조작을 결합해 시청각적 만족감을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문 확인 사실: 목욕, 털깎기, 피부 관리, 발바닥 및 손톱 케어, 메이크업, 의상 착용 등의 미니게임 요소와 ASMR 사운드 제공.",
+          "미확인 사항: 텍스처 마스킹이나 ASMR의 구체적인 오디오 구현 방식, 게임 내 경제 구조 및 장기 리텐션 유도 장치."
+        ],
+        "valuable_elements_ko": [
+          "지저분한 상태에서 깨끗한 상태로 변화하는 극적인 시각적 대비와 성취감",
+          "단계별 세부 관리(목욕, 그루밍, 케어)를 통한 몰입감 유지",
+          "ASMR 사운드를 활용한 심리적 안정감과 힐링 경험"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "야생동물 리햅 센터: 숲으로의 귀환",
+            "core_idea_ko": "부상당한 야생동물을 구조해 오염 물질을 씻어내고 치료한 뒤 자연으로 돌려보내는 생태 복원 육성 게임입니다.",
+            "what_to_keep_ko": "세척 및 그루밍 과정에서 얻는 촉각적 만족감과 동물 케어의 힐링 요소를 계승합니다.",
+            "what_to_change_ko": "비현실적인 메이크업과 의상 착용을 배제하고, 실제 야생동물 구조 및 치료, 생태계 방사라는 현실적 목적과 도감 수집으로 개편합니다.",
+            "mobile_use_or_play_ko": "기름때가 묻은 올빼미를 터치와 스와이프로 부드럽게 씻겨내고 상처에 약을 바른 뒤, 건강을 회복해 숲으로 날아가는 모습을 감상합니다.",
+            "key_features_ko": [
+              "미세 오염물 제거 터치 인터랙션",
+              "야생동물 건강 상태 및 치료 시뮬레이션",
+              "재활 완료 동물 방사 및 생태 도감 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 기반의 오염 제거 셰이더 및 마스킹 처리와 기본 동물 스프라이트 조합으로 최소 개발 범위를 설정하며 그래픽 제작 리소스가 주요 부담입니다.",
+            "strengths_limits_ko": "감성적 깊이와 교육적 가치가 높으나, 판타지적 꾸미기를 선호하는 캐주얼 유저층에게는 소구력이 낮을 수 있습니다."
+          },
+          {
+            "title_ko": "시간의 공방: 앤티크 수선소",
+            "core_idea_ko": "녹슬고 파손된 골동품과 유물을 세척, 연마, 수리하여 원래의 가치를 되찾아주는 힐링 크래프트 시뮬레이션입니다.",
+            "what_to_keep_ko": "오염물을 제거하며 변화하는 비주얼 피드백과 ASMR 사운드를 통한 심리적 만족 루프를 계승합니다.",
+            "what_to_change_ko": "생명체 케어 대신 무기물 재질의 물리적 수선(녹 제거, 연마, 부품 조립)과 박물관 전시 요소로 전환합니다.",
+            "mobile_use_or_play_ko": "브러시와 스크레이퍼 툴을 이용해 녹슨 앤티크 시계의 틈새를 긁어내고 광을 낸 뒤 개인 박물관 쇼케이스에 전시합니다.",
+            "key_features_ko": [
+              "재질별 맞춤형 클리닝 툴(브러시, 스크레이퍼, 폴리셔)",
+              "파손 부위 조립 및 복원 미니게임",
+              "개인 박물관 전시 및 큐레이션 모드"
+            ],
+            "solo_mvp_and_effort_ko": "2D 텍스처 마스킹 기법을 활용한 스크래치 및 때 제거 효과 구현이 핵심이며, 다양한 유물 그래픽 소스 확보가 개발 난이도를 좌우합니다.",
+            "strengths_limits_ko": "폭넓은 연령층에게 직관적인 만족감을 주지만, 동물 캐릭터가 주는 고유한 애착 형성이 부족할 수 있습니다."
+          },
+          {
+            "title_ko": "플랜트 테라피: 상한 화분 살리기",
+            "core_idea_ko": "시들거나 해충이 낀 반려 식물을 정성껏 다듬고 분갈이하여 싱그럽게 되살리는 인테리어 테라피 게임입니다.",
+            "what_to_keep_ko": "손상된 대상을 단계적으로 케어하고 정화하는 반복 플레이 루프와 시각적 힐링 요소를 계승합니다.",
+            "what_to_change_ko": "동물 메이크업 대신 식물의 생장 환경 관리, 가지치기, 해충 방제, 화분 인테리어 데코레이션으로 차별화합니다.",
+            "mobile_use_or_play_ko": "핀셋으로 시든 잎을 솎아내고 분무기로 물을 준 뒤, 예쁜 세라믹 화분으로 분갈이하여 방 안을 꾸밉니다.",
+            "key_features_ko": [
+              "정밀 해충 방제 및 가지치기 터치 시스템",
+              "토양 영양 및 수분 관리 시뮬레이션",
+              "반려 식물 인테리어 배치 및 꾸미기"
+            ],
+            "solo_mvp_and_effort_ko": "2D 레이어 기반의 식물 애니메이션과 간단한 파티클 이펙트로 구현 가능하며, 식물 종류별 리소스 제작이 필요합니다.",
+            "strengths_limits_ko": "홈가데닝 트렌드와 맞물려 여성 및 힐링 장르 유저에게 매력적이나, 게임 내 콘텐츠 확장성에 한계가 올 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 동물 보호라는 감성적 서사를 더해 깊이 있는 몰입을 제공하며, 두 번째 아이디어는 무기물 수선의 직관적 쾌감과 대중성을 확보하고, 세 번째 아이디어는 반려 식물 트렌드와 인테리어 요소를 결합해 일상적 힐링을 노립니다. 세 기획 모두 2D 마스킹과 터치 상호작용이라는 원본의 핵심 재미를 공유하면서도 대상과 규칙을 차별화했습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "2번 아이디어(시간의 공방: 앤티크 수선소)는 원본의 '더러운 것을 깨끗하게 만드는 ASMR 쾌감'이라는 본질에 가장 충실하면서도, 동물 캐릭터 제작에 비해 그래픽 리소스의 일관성을 유지하기 쉽고 1인 개발 시 구현 범위가 명확합니다. 박물관 전시라는 수집 요소를 통해 장기 플레이 동기를 부여하기에도 유리합니다. 다만 동물 캐릭터가 주는 직관적인 귀여움이 부족하므로 사운드 피드백의 디테일에 공을 들여야 합니다.",
+        "next_questions_ko": [
+          "2D 텍스처 마스킹과 긁어내기 효과를 모바일 성능 저하 없이 부드럽게 구현할 렌더링 방식은 무엇인가?",
+          "수선 완료된 유물을 전시하는 박물관 시스템에서 유저의 재방문을 유도할 만한 추가 보상 루프는 어떤 것이 적절한가?"
+        ]
+      },
+      "brief_at": "2026-12-15T21:27:46+09:00",
+      "brief_quota_day": "2026-12-15",
+      "brief_usage": {
+        "promptTokenCount": 1756,
+        "candidatesTokenCount": 1906,
+        "totalTokenCount": 7187,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1756
+          }
+        ],
+        "thoughtsTokenCount": 3525,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.animal.makeover.asmr.cleaning.pet",
+        "product_kind": "game",
+        "selected_concept_title_ko": "시간의 공방: 앤티크 수선소",
+        "project_goal_and_audience_ko": "녹슬고 파손된 골동품과 유물을 세척, 연마, 수리하여 원래의 가치를 되찾아주는 힐링 크래프트 시뮬레이션 게임입니다. 복잡한 스트레스 없이 반복적인 터치와 몰입감 있는 ASMR 사운드를 통해 심리적 안정과 성취감을 얻고자 하는 캐주얼 게이머 및 힐링 콘텐츠 선호 유저를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본의 '더러운 상태에서 깨끗한 상태로 변화하는 극적인 시각적 대비', '단계별 세부 관리 루프', 그리고 'ASMR 사운드를 활용한 힐링 경험'이라는 핵심 가치를 그대로 계승합니다. 차별점으로 생명체 케어 대신 무기물 재질의 물리적 수선(녹 제거, 연마, 부품 조립) 과정을 도입하고, 수리한 유물을 전시하는 개인 박물관 큐레이션 요소를 결합하여 수집의 재미를 확장했습니다.",
+        "core_user_experience_ko": "사용자는 공방에 입고된 녹슨 앤티크 유물을 선택하고, 브러시나 스크레이퍼 등의 전문 툴을 터치 및 드래그하여 표면의 오염물과 녹을 깎아냅니다. 시스템은 드래그 경로에 맞춰 마스크 텍스처를 지우며 깨끗한 밑면을 드러내고, 긁어내는 속도와 재질에 맞는 실시간 ASMR 효과음을 출력합니다. 정화가 완료되면 파손된 부품을 제자리에 조립하고, 완성된 유물을 개인 박물관 쇼케이스에 진열하여 보상을 획득합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "재질별 맞춤형 클리닝 툴 시스템",
+            "user_action_and_behavior_ko": "사용자가 브러시, 스크레이퍼, 폴리셔 중 적절한 툴을 선택해 유물의 오염 부위를 문지르면, 텍스처의 알파 값이 지워지며 원래의 광택이 드러납니다. 시각적 진행도 바가 상승하며 청소 완료 시 성취감과 보상이 제공됩니다.",
+            "practical_implementation_ko": "Unity 2D 환경에서 픽셀 기반 텍스처 마스킹(Pixel Alpha Eraser Shader) 혹은 파티클 기반 지우개 로직을 구현하여 드래그 좌표에 따라 실시간으로 투명도가 변하도록 처리합니다."
+          },
+          {
+            "feature_ko": "파손 부위 조립 및 복원 미니게임",
+            "user_action_and_behavior_ko": "부서지거나 분리된 시계 바늘, 톱니바퀴 등의 부품을 드래그 앤 드롭으로 정확한 장착 위치에 가져다 놓으면 스냅되며 조립이 완료됩니다.",
+            "practical_implementation_ko": "2D 콜라이더와 레이캐스트를 이용한 드래그 앤 드롭 판정 로직을 적용하고, 목표 위치 근접 시 자석 효과(Snap-to-position)를 부여하여 조작 피로도를 줄입니다."
+          },
+          {
+            "feature_ko": "개인 박물관 전시 및 큐레이션 모드",
+            "user_action_and_behavior_ko": "수리가 완료된 유물을 박물관의 빈 쇼케이스에 배치하여 관람객 유치 및 주기적인 재화(골드/명성치) 수입을 발생시킵니다.",
+            "practical_implementation_ko": "로컬 저장소의 JSON 데이터를 기반으로 인벤토리 및 전시 슬롯 상태를 관리하고, 간단한 그리드 레이아웃으로 전시실을 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "공방 메인 / 의뢰 선택 화면",
+            "contents_and_actions_ko": "수리를 기다리는 앤티크 유물 리스트(예: 회중시계, 나침반, 고대 램프)를 확인하고 하나를 선택해 작업실로 진입합니다."
+          },
+          {
+            "screen_ko": "수선 작업실 화면",
+            "contents_and_actions_ko": "중앙에 배치된 유물을 대상으로 툴(브러시, 폴리셔 등)을 선택해 닦고 깎아내는 메인 플레이 영역입니다. 상단에 진행률 게이지가 표시됩니다."
+          },
+          {
+            "screen_ko": "박물관 전시실 화면",
+            "contents_and_actions_ko": "완성된 유물들이 진열된 쇼케이스를 감상하고, 누적된 보상을 수령하며 다음 의뢰를 확인합니다."
+          }
+        ],
+        "implementation_approach_ko": "1인 개발 환경에서 빠른 프로토타이핑과 원활한 2D 그래픽/오디오 핸들링을 위해 Unity (C#) 엔진을 채택합니다. 유물 표면 스크럽 처리를 위한 커스텀 셰이더 혹은 텍스처 조작 모듈을 핵심으로 하며, 사운드 믹서를 통해 마찰음의 피치와 볼륨을 다이내믹하게 제어하여 ASMR 만족감을 극대화합니다. 대안으로는 가벼운 2D 웹/모바일 빌드를 위해 Flutter와 Flame 엔진 조합을 검토할 수 있습니다.",
+        "data_and_storage_ko": [
+          "ArtifactData 객체: id, name, condition_score, dirty_sprite_path, clean_sprite_path, is_restored, slot_index.",
+          "UserInventory 객체: owned_artifact_ids (List), currency_gold, unlocked_tools (List).",
+          "저장 방식: 오프라인 플레이를 지원하기 위해 Unity의 Application.persistentDataPath 경로에 로컬 JSON 직렬화 방식으로 저장/로드합니다."
+        ],
+        "mvp_scope_ko": "첫 번째 프로토타입 버전에서는 3종의 유물(회중시계, 앤티크 나침반, 구형 다리미)과 2가지 기본 툴(브러시, 스크레이퍼)을 이용한 클리닝 및 조립 루프까지만 구현합니다. 복잡한 박물관 경영 시뮬레이션이나 다채로운 재화 경제 시스템은 제외하고, 오직 '청소의 쾌감과 수리 완료의 성취감'이라는 핵심 경험 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 UI 및 의뢰 시스템 구축",
+            "deliverable_and_check_ko": "메인 화면에서 유물을 선택하고 작업실 신으로 전환되는 흐름 구현. 리스트가 올바르게 로드되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 2D 텍스처 마스킹 클리닝 메커니즘 구현",
+            "deliverable_and_check_ko": "드래그 입력에 따라 오염 텍스처가 지워지고 사운드가 재생되는 핵심 플레이 모듈 제작. 터치 반응 속도와 지우기 판정 확인."
+          },
+          {
+            "stage_ko": "3단계: 부품 조립 및 박물관 전시 연동",
+            "deliverable_and_check_ko": "수리 완료 후 부품 드래그 조립 단계로 넘어가고, 최종적으로 박물관 쇼케이스에 유물이 안착되는 전체 루프 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 업데이트를 통해 희귀 유물 발굴 탐험 시스템, 공방 내부 인테리어 커스터마이징, 역사적 배경 스토리가 담긴 특별 의뢰 에피소드 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "기술적 위험: 고해상도 텍스처 마스킹 연산 시 저사양 모바일 기기에서의 프레임 드롭 가능성. (해결책: 텍스처 해상도 최적화 및 청크 단위 지우기 로직 적용)",
+          "기획적 불확실성: 반복되는 클리닝 작업이 지루해지지 않는 적절한 플레이 타임과 보상 밸런스 설계.",
+          "미확정 규칙: ASMR 사운드의 디테일 구현 방식(실시간 오디오 믹싱 vs 샘플 루프 재생)은 프로토타입 테스트 후 결정."
+        ],
+        "draft_status_ko": "본 문서는 '시간의 공방: 앤티크 수선소' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 최적화는 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-15T21:28:25+09:00",
+      "plan_quota_day": "2026-12-15",
+      "plan_usage": {
+        "promptTokenCount": 2410,
+        "candidatesTokenCount": 2104,
+        "totalTokenCount": 6421,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2410
+          }
+        ],
+        "thoughtsTokenCount": 1907,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:d7e9b113a34e3304e00d": {
+      "app_key": "itch:d7e9b113a34e3304e00d",
+      "name": "No Small Parts [Free] [Puzzle] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://rxlee84.itch.io/no-small-parts",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:d7e9b113a34e3304e00d",
+        "product_kind": "game",
+        "original_experience_ko": "원작은 스포트라이트를 조종해 AI 천산갑 배우를 유도하고, 그 캐릭터의 그림자를 물리적 통로로 삼아 쥐의 웨딩 케이크를 운반하는 독창적인 빛과 그림자 기반 퍼즐 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 스포트라이트 조종, AI 천산갑 배우 안내, 그림자 위로 케이크 운반이라는 핵심 소재가 확인됨.",
+          "구체적인 게임 엔진, 2D/3D 그래픽 차원, 물리 엔진 구현 방식, 퍼즐의 세부 규칙 등은 소개문만으로는 확인되지 않는 한계가 있음."
+        ],
+        "valuable_elements_ko": [
+          "정적인 오브젝트가 아닌 움직이는 캐릭터의 실시간 그림자를 퍼즐의 플랫폼이나 다리로 활용하는 역동적이고 창의적인 발상."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "그림자 무대 기획자",
+            "core_idea_ko": "2.5D 연극 무대 배경에서 플레이어가 조명 위치를 조정하고 동물 배우들의 연기 동선을 제어하여, 이들이 만드는 그림자 조합으로 소품을 안전하게 건너게 하는 퍼즐 게임.",
+            "what_to_keep_ko": "빛의 조준을 통해 AI 캐릭터를 유도하고, 캐릭터의 그림자를 운송 경로로 활용하는 핵심 메커니즘을 계승.",
+            "what_to_change_ko": "단일 스포트라이트에서 벗어나 다중 조명과 여러 배우의 타이밍을 맞추는 연극 연출적 요소를 결합하여 퍼즐의 복잡도와 시각적 재미를 확장.",
+            "mobile_use_or_play_ko": "화면을 터치해 조명 노드를 배치·회전하고 배우의 이동 타이밍 버튼을 눌러, 연기자의 그림자가 연결되는 순간 소품이 자동으로 건너가도록 플레이.",
+            "key_features_ko": [
+              "다중 광원 및 2D 그림자 교차 계산 시스템",
+              "동물 배우들의 대기 및 이동 스크립트 타임라인",
+              "그림자 영역 판정 및 소품 이동 물리 처리"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 Godot 엔진 기반으로 기본 2D 조명 에셋과 프리미티브 도형 배우를 활용해 5개 스테이지의 프로토타이핑 구현.",
+            "strengths_limits_ko": "연출적 매력이 높으나 모바일 환경에서 실시간 2D 그림자 연산과 다중 오브젝트 충돌 처리가 성능에 부담을 줄 수 있음."
+          },
+          {
+            "title_ko": "빛의 메신저: 그림자 배송반",
+            "core_idea_ko": "탑뷰 시점에서 자율주행 배송 드론들을 레이저 빛으로 유도하고, 드론 편대가 만드는 그림자의 벡터를 이용해 파손 위험이 있는 화물을 낭떠러지 건너편으로 운반하는 사이언스 픽션 퍼즐 게임.",
+            "what_to_keep_ko": "이동하는 AI 개체의 그림자를 다리처럼 활용해 화물을 목적지까지 옮긴다는 목적 지향적 흐름.",
+            "what_to_change_ko": "극적인 동물 연극 테마를 미래지향적인 드론 물류 테마로 바꾸고, 레이저 굴절과 반사 퍼즐 요소를 더해 두뇌 플레이 비중을 강화.",
+            "mobile_use_or_play_ko": "화면을 드래그하여 레이저 송출기의 각도를 조절하고, 드론의 대형을 변경하여 목적지까지 완벽한 그림자 가교를 완성하는 방식.",
+            "key_features_ko": [
+              "레이저 굴절 및 반사 그리드 시스템",
+              "드론 편대 이동 경로 자동 탐색",
+              "화물 무게에 따른 그림자 변형 및 하중 시뮬레이션"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반의 레이저 반사 로직과 간단한 벡터 계산으로 그림자 영역을 정의하여 구현 난이도를 낮춤.",
+            "strengths_limits_ko": "퍼즐의 명확한 규칙성과 확장성이 좋으나, SF 테마로 전환되면서 원작의 따뜻하고 독특한 감성이 희석될 수 있음."
+          },
+          {
+            "title_ko": "달빛 아래의 도둑들",
+            "core_idea_ko": "야간 야외를 배경으로 경비병과 순찰 로봇들의 탐조등을 피해 가며, 경비원들의 움직이는 그림자를 은폐물과 이동 통로 삼아 물건을 훔쳐 옮기는 잠입 퍼즐 게임.",
+            "what_to_keep_ko": "빛의 방향에 따라 시시각각 변하는 캐릭터의 그림자를 통로이자 핵심 상호작용 매개로 사용하는 방식.",
+            "what_to_change_ko": "물건을 옮기는 협력적 퍼즐에서 벗어나 경비원의 그림자를 역이용해 잠입하는 긴장감 넘치는 스텔스 및 타이밍 퍼즐로 규칙을 반전.",
+            "mobile_use_or_play_ko": "손가락으로 주변 가로등의 조명을 미세하게 조절해 경비병의 그림자 각도를 바꾸고, 그 그림자 속으로 도둑 캐릭터를 이동시켜 탈취 작전 성공.",
+            "key_features_ko": [
+              "경비 AI 순찰 패턴 및 동적 그림자 캐스팅",
+              "조명 제어와 스텔스 은신 판정 연동",
+              "타이밍 기반의 아이템 회수 페이즈"
+            ],
+            "solo_mvp_and_effort_ko": "기본 탑뷰 2D 스텔스 템플릿에 URP(Universal Render Pipeline) 2D 조명을 적용하여 단일 개발자가 구현 가능.",
+            "strengths_limits_ko": "플레이어에게 높은 몰입감과 긴장감을 주지만 퍼즐의 난이도가 급격히 높아질 수 있어 직관적인 피드백 설계가 필수적임."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 기획은 원작의 극적이고 따뜻한 연출 감성을 계승하며 복합 조명 퍼즐로 확장했고, 두 번째 기획은 레이저와 드론을 결합해 구조적 퍼즐의 재미를 높였으며, 세 번째 기획은 그림자를 은폐와 이동 수단으로 쓰는 스텔스 규칙으로 차별화했습니다. 세 안 모두 모바일에서 터치 기반 조작이 용이합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작이 가진 빛과 그림자 메커니즘의 의외성을 가장 극적으로 비틀어 새로운 게임 루프를 만들 수 있습니다. 경비병의 그림자를 이용해 잠입하고 물건을 옮기는 구조는 모바일 환경에서 짧고 강렬한 플레이 세션을 제공하며 제작 범위도 1인 개발 관점에서 관리하기 수월합니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 빛과 그림자를 손가락으로 조작할 때 직관성을 높이는 UI 인터랙션은 어떤 형태가 가장 적합한가?",
+          "캐릭터의 실시간 그림자 판정을 고성능 물리 엔진 없이 2D 벡터 연산만으로 가볍게 구현할 수 있는 최적화 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-15T22:13:11+09:00",
+      "brief_quota_day": "2026-12-15",
+      "brief_usage": {
+        "promptTokenCount": 1225,
+        "candidatesTokenCount": 1811,
+        "totalTokenCount": 5051,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1225
+          }
+        ],
+        "thoughtsTokenCount": 2015,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:d7e9b113a34e3304e00d",
+        "product_kind": "game",
+        "selected_concept_title_ko": "달빛 아래의 도둑들",
+        "project_goal_and_audience_ko": "퍼즐과 스텔스 장르를 결합한 모바일 게임으로, 짧은 시간 동안 전략적 판단과 긴장감을 즐기고 싶은 퍼즐 및 잠입 게임 팬들을 대상으로 합니다. 모바일 환경에 맞춘 직관적인 터치 조작으로 주변 환경을 제어하고 그림자 속으로 은신하는 몰입감 넘치는 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '움직이는 캐릭터의 실시간 그림자를 활용하는 핵심 경험'은 그대로 유지하면서, 협력적 오브젝트 운반 메커니즘을 '경비병의 그림자를 역이용하여 감시를 피해 잠입하고 보물을 훔치는 스텔스 퍼즐'로 완전히 전환하여 긴장감과 전략성을 높였습니다.",
+        "core_user_experience_ko": "플레이어는 화면 하단이나 주변의 가로등/조명 장치를 터치하여 빛의 각도를 미세 조절합니다. 순찰하는 경비병의 몸에 빛이 차단되면서 생기는 동적 그림자의 이동 경로를 파악하고, 도둑 캐릭터를 터치하여 그림자 은신 구역 안으로 이동시켜 경비병의 시야를 피해 목표물을 탈취하고 탈출합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "동적 그림자 스텔스 판정 시스템",
+            "user_action_and_behavior_ko": "광원과 경비병 오브젝트 위치에 따라 실시간 2D 그림자 영역이 생성되며, 도둑 캐릭터가 이 그림자 내부에 완전히 포함될 때만 경비병의 시야에 발각되지 않고 은신 상태가 유지됩니다.",
+            "practical_implementation_ko": "Unity URP 2D Light & ShadowCaster2D 컴포넌트를 활용하여 실시간 그림자를 구현하고, 2D 겹침 판정(Raycast / Polygon Overlap)으로 은신 여부를 판정합니다."
+          },
+          {
+            "feature_ko": "터치 기반 광원 각도 미세 제어",
+            "user_action_and_behavior_ko": "플레이어가 스테이지 내 고정 또는 이동식 조명을 터치 앤 드래그하여 회전시키거나 빛의 확산 범위를 조절하여 경비병의 그림자 위치를 유도합니다.",
+            "practical_implementation_ko": "드래그 벡터를 각도로 변환하여 조명 오브젝트의 Rotation 값을 갱신하고, 그림자 캐스팅을 실시간 연동합니다."
+          },
+          {
+            "feature_ko": "잠입 및 보물 회수 타이밍 페이즈",
+            "user_action_and_behavior_ko": "경비병의 순찰 패턴과 그림자의 이동 주기를 계산하여 안전한 타이밍에 도둑을 목표 지점으로 이동시키고 보물을 획득한 뒤 탈출구로 향하는 루프를 제공합니다.",
+            "practical_implementation_ko": "유한 상태 기계(FSM)를 이용해 경비병의 순찰 이동 패턴을 관리하고, 터치 경로 지정(Waypoints) 시스템으로 플레이어 캐릭터를 이동시킵니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스테이지 선택 맵",
+            "contents_and_actions_ko": "해금된 레벨 목록 표시, 별점 및 클리어 여부 확인, 스테이지 터치 시 게임 플레이 화면으로 진입."
+          },
+          {
+            "screen_ko": "메인 플레이 화면",
+            "contents_and_actions_ko": "탑뷰 2D 환경에서 경비병, 조명, 도둑, 보물, 탈출구 표시. 상단 조명 조작 슬라이더/터치 입력, 하단 캐릭터 이동 명령. 실패 시 재시도 팝업, 성공 시 다음 스테이지로 이동."
+          }
+        ],
+        "implementation_approach_ko": "Unity (C#) 엔진을 사용합니다. 2D 모바일 최적화와 URP 2D 조명 시스템이 검증되어 있어 1인 개발에 가장 유리합니다. 핵심 모듈은 광원 및 2D 그림자 처리 모듈, AI 순찰 및 FSM 모듈, 터치 입력 및 경로 지정 모듈, 스테이지 레벨 데이터 관리 모듈로 구성합니다. 대안으로 가벼운 웹/모바일 2D 구현을 위한 Cocos Creator를 고려할 수 있으나 유니티의 2D 라이팅 생산성이 더 높습니다.",
+        "data_and_storage_ko": [
+          "StageData (JSON): 스테이지별 경비병 초기 위치, 순찰 경로 웨이포인트, 조명 위치 및 회전 제한 각도, 보물 위치, 탈출구 위치 정보를 담고 있으며 앱 로컬에 저장되어 레벨 로드 시 읽어옴.",
+          "PlayerProgress (Local JSON): 클리어한 최고 스테이지 번호, 각 스테이지별 획득 별점, 사운드 설정 등을 저장하며 스테이지 클리어 시 갱신됨."
+        ],
+        "mvp_scope_ko": "기본 조명 1개와 순찰 경비병 1명이 등장하는 5개의 고정 스테이지로 구성합니다. 실시간 2D 그림자 은신 판정, 터치 조명 각도 조절, 도둑의 이동 및 보물 탈취 핵심 루프만 구현하고, 특수 아이템이나 복잡한 가드 패턴은 MVP 이후로 제외하여 1인 개발의 완성도를 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기초 환경 구축",
+            "deliverable_and_check_ko": "Unity URP 2D 프로젝트 세팅, 2D 타일맵 기반 배경 구성 및 도둑 이동 입력 처리 구현. 프로토타입에서 터치 입력에 따른 캐릭터 이동 반응을 확인."
+          },
+          {
+            "stage_ko": "2단계: 광원 및 그림자 연동",
+            "deliverable_and_check_ko": "URP 2D Light 및 ShadowCaster2D 배치, 터치 드래그에 따른 조명 회전 제어 구현. 조명 회전에 따라 그림자가 실시간으로 투영되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: AI 및 스텔스 판정",
+            "deliverable_and_check_ko": "경비병 순찰 AI(FSM) 구현과 그림자 영역 내 은신 여부 판정 로직 검증. 캐릭터가 그림자 안과 밖일 때 각각 발각 여부가 정상 판정되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 퍼즐 루프 및 UI 완성",
+            "deliverable_and_check_ko": "보물 획득, 탈출 조건, 스테이지 선택 및 결과 화면 제작 및 모바일 빌드 테스트. 스테이지 진입부터 탈출까지의 전체 루프 실행 확인."
+          }
+        ],
+        "possible_extensions_ko": "다양한 특수 장비(예: 연막탄, 그림자를 일시적으로 멈추는 시계 등), 보안 카메라나 감시견 같은 새로운 적 타입, 유저가 직접 레벨을 제작하고 공유하는 에디터 기능.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기에서 실시간 2D URP 조명 및 그림자 연산이 저사양 기기에서 발열이나 프레임 저하를 유발할 수 있으므로 광원 개수 제한 최적화 방안을 검증해야 함.",
+          "터치 디바이스 특성상 미세한 조명 각도 조절과 캐릭터 이동 조작이 복잡해질 수 있어, 조작 UI의 직관성에 대한 플레이테스트가 필수적임.",
+          "그림자 은신 판정의 허용 오차 범위를 어느 정도 세팅해야 플레이어가 부당함을 느끼지 않고 재미를 느낄 수 있을지 밸런스 조정이 필요함."
+        ],
+        "draft_status_ko": "본 문서는 원작의 핵심 경험을 모바일 스텔스 퍼즐로 재해석한 기획을 바탕으로 작성된 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-15T22:13:31+09:00",
+      "plan_quota_day": "2026-12-15",
+      "plan_usage": {
+        "promptTokenCount": 1795,
+        "candidatesTokenCount": 1970,
+        "totalTokenCount": 6331,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1795
+          }
+        ],
+        "thoughtsTokenCount": 2566,
+        "serviceTier": "standard"
+      }
     }
   }
 }

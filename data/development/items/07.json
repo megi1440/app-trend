@@ -33214,6 +33214,164 @@
         "thoughtsTokenCount": 1436,
         "serviceTier": "standard"
       }
+    },
+    "apple:1405459188": {
+      "app_key": "apple:1405459188",
+      "name": "Scriptable",
+      "developer": "Simon B. Støvring",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/scriptable/id1405459188",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1405459188",
+        "product_kind": "app",
+        "original_experience_ko": "스크립터블(Scriptable)은 자바스크립트 코딩을 통해 iOS 환경에서 맞춤형 위젯과 단축어 자동화를 구현하는 개발자 및 파워유저용 생산성 도구입니다. 코드를 통한 높은 자유도와 시스템 데이터 연동이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: JavaScript 기반 위젯 제작, 단축어 연동, 캘린더 및 파일 등 시스템 데이터 접근, iCloud 동기화 기능 제공.",
+          "미확인 사항 및 한계: 구체적인 보안 샌드박스의 내부 구조, 사용 가능한 API의 전체 범위, 외부 라이브러리 허용 여부는 공개되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 직접 코딩이나 로직을 구성하여 자신만의 홈 화면 위젯과 자동화 도구를 만드는 확장성.",
+          "캘린더, 파일 등 OS 시스템 데이터와 유기적으로 연동되는 실용적 아키텍처."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "블록스크립트 홈 위젯",
+            "core_idea_ko": "모바일 환경에서 텍스트 코딩의 진입장벽을 낮추기 위해, 블록 코딩(스마트 블록) 방식으로 안드로이드 홈 화면 위젯과 자동화 루틴을 제작하는 앱입니다.",
+            "what_to_keep_ko": "자유로운 위젯 디자인 구성, 시스템 데이터 연동, 작은 도구를 직접 만들어 쓰는 핵심 가치를 계승합니다.",
+            "what_to_change_ko": "복잡한 자바스크립트 텍스트 입력 대신 직관적인 드래그 앤 드롭 블록 조립 방식을 채택하여 일반 사용자도 쉽게 로직을 만들 수 있도록 진입장벽을 낮췄습니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 배터리 잔량 확인 및 특정 메시지 출력 블록을 조립하고 저장하면, 안드로이드 홈 화면 위젯에 실시간으로 반영되어 터치 시 바로 실행됩니다.",
+            "key_features_ko": [
+              "드래그 앤 드롭 방식의 모바일 최적화 블록 코딩 에디터",
+              "안드로이드 시스템 API 연동 블록 제공",
+              "위젯 레이아웃 커스텀 디자인 및 터치 이벤트 핸들러"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 웹뷰 기반 블록 엔진을 활용해 기본 블록 세트 5개를 구현하고 안드로이드 기본 홈 위젯 업데이트 파이프라인을 구축하는 데 집중합니다.",
+            "strengths_limits_ko": "장점은 코딩 지식이 없는 대중도 접근 가능하다는 점이며, 약점은 텍스트 코딩에 비해 표현의 자유도가 제한될 수 있다는 한계가 있습니다."
+          },
+          {
+            "title_ko": "퀵토글 마이크로 앱 메이커",
+            "core_idea_ko": "홈 화면 위젯을 넘어 안드로이드의 퀵 세팅(빠른 설정 창)에서 작동하는 초소형 자바스크립트 기반 유틸리티 툴을 만드는 앱입니다.",
+            "what_to_keep_ko": "JavaScript를 활용해 사용자가 직접 기능을 정의하고 실행하는 개발자 지향적 자율성과 스크립트 갤러리 공유 기능을 유지합니다.",
+            "what_to_change_ko": "실행 공간을 홈 화면 위젯에 국한하지 않고, 시스템 상단 빠른 설정 패널로 확장하여 언제 어디서나 빠르게 호출할 수 있게 바꿉니다.",
+            "mobile_use_or_play_ko": "사용자가 API 호출 후 결과를 상단 빠른 설정 타일에 텍스트로 띄우는 스크립트를 작성하면, 화면 위에서 아래로 쓸어내려 즉시 데이터를 확인하고 갱신할 수 있습니다.",
+            "key_features_ko": [
+              "안드로이드 퀵 세팅 타일 API 연동",
+              "가벼운 샌드박스형 자바스크립트 실행 환경",
+              "커뮤니티 스크립트 원클릭 다운로드 및 로컬 편집 기능"
+            ],
+            "solo_mvp_and_effort_ko": "모바일 JS 엔진 라이브러리를 연동하고 단일 퀵 세팅 타일에 스크립트 결과물을 렌더링하는 최소 기능 제품을 구현합니다. 보안 샌드박스 구현에 리소스가 소요됩니다.",
+            "strengths_limits_ko": "장점은 상호작용 속도가 매우 빠르고 실용적이라는 점이며, 약점은 안드로이드 OS 버전별 백그라운드 제한 정책에 따른 동작 불안정성 리스크가 있습니다."
+          },
+          {
+            "title_ko": "API 데이터 캔버스 위젯",
+            "core_idea_ko": "외부 웹 API의 JSON 데이터를 받아와 사용자가 원하는 차트와 텍스트 형태로 자유롭게 시각화하여 안드로이드 홈 화면에 배치하는 도구입니다.",
+            "what_to_keep_ko": "데이터를 가공하고 이를 커스텀 위젯 인터페이스로 표현하는 스크립트 기반 데이터 파이프라인 구조를 계승합니다.",
+            "what_to_change_ko": "범용적인 자동화보다는 데이터 시각화 및 API 연동에 특화시켜, 복잡한 로직 작성 없이 간단한 템플릿과 수식만으로 맞춤형 정보 대시보드를 만들 수 있게 개선합니다.",
+            "mobile_use_or_play_ko": "사용자가 API 주소와 JSON 파싱 규칙을 입력하고 막대그래프 템플릿을 선택하면, 실시간 환율 변동이 반영된 미니 차트 위젯이 홈 화면에 생성됩니다.",
+            "key_features_ko": [
+              "REST API 호출 및 JSON 응답 파싱 유틸리티",
+              "모바일 화면 맞춤형 미니 차트 렌더링 엔진",
+              "주기적 백그라운드 데이터 동기화 및 위젯 자동 갱신"
+            ],
+            "solo_mvp_and_effort_ko": "Http 네트워크 통신 모듈과 기본적인 캔버스 드로잉을 결합하여 단일 API 데이터를 위젯에 그리는 파이프라인을 1인 개발로 완수하는 데 집중합니다.",
+            "strengths_limits_ko": "장점은 실생활에 유용한 정보 대시보드를 쉽게 만들 수 있다는 점이며, 약점은 대상 API의 규격 변경 시 위젯이 깨지는 등의 유지보수 이슈가 발생할 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 블록스크립트 홈 위젯은 대중성과 쉬운 접근성에 초점을 맞추었으며, 두 번째 퀵토글 마이크로 앱 메이커는 강력한 시스템 접근과 빠른 실행 속도를 강조했습니다. 세 번째 API 데이터 캔버스 위젯은 외부 데이터 시각화와 정보 대시보드 구축에 특화되어 있습니다. 첫 번째는 진입장벽이 낮지만 표현력이 제한되고, 두 번째와 세 번째는 전문성이 높지만 개발 및 보안 리스크가 큽니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "모바일 환경에서 텍스트 코딩은 물리적 키보드 한계로 인해 UX 저하가 발생하기 쉽습니다. 따라서 블록 코딩 방식으로 원본의 확장성과 위젯 커스텀 재미를 계승한 첫 번째 아이디어가 1인 모바일 개발 현실성과 대중적 확장성 면에서 가장 균형 잡혀 있습니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 블록 코딩 UI를 구현하기 위해 오픈소스 라이브러리를 안드로이드 웹뷰 또는 네이티브 컴포넌트로 올리는 것이 개발 리소스 측면에서 타당한가?",
+          "안드로이드 홈 화면 위젯의 주기적 백그라운드 갱신 제한 문제를 어떻게 최소화할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-15T21:32:35+09:00",
+      "brief_quota_day": "2026-12-15",
+      "brief_usage": {
+        "promptTokenCount": 1487,
+        "candidatesTokenCount": 1893,
+        "totalTokenCount": 6594,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1487
+          }
+        ],
+        "thoughtsTokenCount": 3214,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1405459188",
+        "product_kind": "app",
+        "selected_concept_title_ko": "블록스크립트 홈 위젯",
+        "project_goal_and_audience_ko": "스마트폰 홈 화면을 자신만의 유용한 도구로 꾸미고 싶지만 복잡한 텍스트 코딩에 진입장벽을 느끼는 안드로이드 일반 사용자들을 위한 모바일 블록 코딩 기반 위젯 자동화 앱입니다.",
+        "source_relation_and_difference_ko": "원본 Scriptable의 자유로운 위젯 디자인 구성, 시스템 데이터 연동, 나만의 작은 도구를 만들어 쓰는 핵심 경험은 그대로 계승합니다. 차별점으로는 복잡한 자바스크립트 텍스트 입력 대신 직관적인 드래그 앤 드롭 블록 조립 방식을 채택하여 코딩 경험이 없는 대중도 손쉽게 로직을 구현할 수 있도록 개선했습니다.",
+        "core_user_experience_ko": "사용자는 앱 내 블록 에디터에서 배터리 잔량, 날씨, 일정 등의 데이터 블록과 조건문/출력 블록을 드래그하여 조립합니다. 조립된 로직을 저장하면 안드로이드 홈 화면 위젯에 실시간으로 반영되며, 위젯의 버튼을 터치하거나 주기적 백그라운드 갱신을 통해 사용자가 설정한 동작이 즉시 실행되고 시각적 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "드래그 앤 드롭 블록 코딩 에디터",
+            "user_action_and_behavior_ko": "사용자가 팔레트에서 데이터 및 제어 블록을 드래그하여 캔버스에 배치하고 연결합니다. 시각적으로 로직의 연결 상태를 검증하고 저장하면 내부 JSON 스크립트로 변환되어 사용자에게 즉각적인 작성 완료 가치를 줍니다.",
+            "practical_implementation_ko": "웹뷰 기반의 오픈소스 블록 코딩 라이브러리(예: Blockly)를 안드로이드 앱 내 WebView 컴포넌트에 임베드하고, JavaScript와 안드로이드 네이티브 간의 브릿지 통신을 통해 블록 데이터를 객체로 수신합니다."
+          },
+          {
+            "feature_ko": "안드로이드 시스템 API 연동 및 위젯 렌더링",
+            "user_action_and_behavior_ko": "조립된 블록 로직이 안드로이드 시스템 상태(배터리, 저장공간, 캘린더)를 읽어와 홈 화면 위젯의 텍스트와 UI 레이아웃을 주기적으로 업데이트하며, 터치 시 특정 앱 실행이나 값 토글을 수행합니다.",
+            "practical_implementation_ko": "Android AppWidgetProvider와 RemoteViews를 활용하여 백그라운드 작업(WorkManager) 주기마다 위젯 UI를 렌더링하고, PendingIntent를 통해 위젯 터치 이벤트를 처리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 및 위젯 목록 화면",
+            "contents_and_actions_ko": "사용자가 생성한 위젯 스크립트 목록 표시, 신규 생성 버튼 제공, 갤러리 탭으로 이동하여 샘플 위젯 확인 가능."
+          },
+          {
+            "screen_ko": "블록 에디터 화면",
+            "contents_and_actions_ko": "블록 팔레트와 캔버스가 표시되며, 블록 조립 및 수정 후 상단 저장 버튼을 통해 위젯 설정 반영 및 홈 화면 추가 가이드 제공."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin)와 WebView(Blockly 엔진)의 하이브리드 구조를 채택합니다. UI 레이아웃과 블록 에디터는 웹 기술의 유연성을 활용하고, 시스템 위젯 갱신 및 백그라운드 데이터 수집은 네이티브 성능을 활용하여 안정성을 확보합니다. 대안으로는 순수 네이티브 커스텀 뷰 기반 에디터가 있으나 개발 공수가 너무 커서 제외합니다.",
+        "data_and_storage_ko": [
+          "WidgetScript 객체: id, title, blockJsonString, updateInterval, widgetType 필드를 가짐. 앱 로컬 SQLite(Room)에 저장되어 위젯 설정 관리.",
+          "SystemDataCache 객체: 배터리, 날씨 등 최근 수집된 시스템 상태 값을 임시 보관하여 위젯 렌더링 시 활용."
+        ],
+        "mvp_scope_ko": "텍스트 코딩을 제외하고 기본 블록 세트 5개(배터리 조회, 텍스트 출력, 조건 분기, 탭 액션, 딜레이)와 단일 2x2 사이즈 안드로이드 홈 위젯 업데이트 파이프라인만 구현합니다. 이 범위로 사용자가 직접 만든 간단한 정보형 위젯이 홈 화면에 정상 작동하는지 검증하기에 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 블록 에디터 연동 및 기본 UI 구축",
+            "deliverable_and_check_ko": "웹뷰 기반 Blockly 환경을 앱에 임베드하고 기본 블록 조립 및 JSON 내보내기 기능 확인."
+          },
+          {
+            "stage_ko": "2단계: 안드로이드 위젯 렌더링 및 네이티브 연동",
+            "deliverable_and_check_ko": "AppWidgetProvider를 구현하고 에디터에서 생성된 데이터로 홈 화면 위젯이 갱신되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "사용자 커스텀 아이콘 업로드, 외부 REST API 호출 블록 추가, 클라우드를 통한 스크립트 백업 및 공유 기능.",
+        "risks_and_open_decisions_ko": [
+          "웹뷰 기반 블록 에디터와 안드로이드 네이티브 간의 브릿지 통신 지연 및 메모리 소비 리스크가 존재하며 프로토타입 단계에서 성능을 측정해야 합니다.",
+          "안드로이드 OS 버전별 백그라운드 위젯 갱신 주기 제한 정책에 따른 실시간성 확보 방안을 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 기획 방향성과 구현 가능성을 검토하기 위한 개발 설계 초안이며, 실제 구현 및 플레이테스트는 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-15T21:32:59+09:00",
+      "plan_quota_day": "2026-12-15",
+      "plan_usage": {
+        "promptTokenCount": 2087,
+        "candidatesTokenCount": 1509,
+        "totalTokenCount": 5900,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2087
+          }
+        ],
+        "thoughtsTokenCount": 2304,
+        "serviceTier": "standard"
+      }
     }
   }
 }

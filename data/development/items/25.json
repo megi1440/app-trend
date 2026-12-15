@@ -39414,6 +39414,181 @@
         "thoughtsTokenCount": 2815,
         "serviceTier": "standard"
       }
+    },
+    "google:com.bepresent.android": {
+      "app_key": "google:com.bepresent.android",
+      "name": "BePresent",
+      "developer": "Screen Detox Inc",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.bepresent.android&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.bepresent.android",
+        "product_kind": "app",
+        "original_experience_ko": "BePresent는 스마트폰 중독과 과도한 스크린 타임을 줄이기 위한 생산성 앱입니다. 원본 스토어 설명과 해석에 따르면, 소셜 미디어가 사용하는 도파민 유도 심리 기법을 역이용하여 스마트폰 멀리하기를 습관화하고, 안드로이드 접근성 서비스를 활용한 방해 앱 차단과 스트릭(연속 달성) 및 포인트 보상 시스템을 결합한 것이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "안드로이드 접근성 서비스를 사용하여 포그라운드 앱을 감지하고 로컬에서 처리한다는 점은 스토어 설명에 명시된 사실입니다.",
+          "스트릭, 포인트, 보상 등의 게이미피케이션 요소로 동기를 부여한다는 점도 명시된 사실입니다.",
+          "제시된 심리적 기법이 실제 사용자들의 장기적 행동 변화에 미치는 실효성이나 보안 안정성은 스토어 정보만으로는 검증할 수 없는 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 무의식적으로 스마트폰을 켜는 순간을 실시간으로 감지하고 개입하는 접근성 서비스 기반 모니터링 방식",
+          "강압적인 차단에 그치지 않고 연속 기록(Streak)과 보상을 통해 성취감을 주는 게이미피케이션 설계"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포커스 테라륨 (Focus Terrarium)",
+            "core_idea_ko": "스마트폰을 멀리하는 시간을 가상 생태계 양육과 결합하여, 집중하는 동안 아름다운 식물이 자라고 폰을 켜면 시드는 시각적 몰입형 디톡스 앱.",
+            "what_to_keep_ko": "접근성 서비스를 이용한 포그라운드 앱 차단 로직과 연속 집중(Streak)에 따른 보상 체계를 그대로 계승합니다.",
+            "what_to_change_ko": "추상적인 포인트 지급 방식에서 벗어나, 집중 시간에 비례해 자라나는 디지털 식물/테라륨이라는 직관적이고 감성적인 시각화 요소를 도입합니다.",
+            "mobile_use_or_play_ko": "사용자가 30분 집중 모드를 시작하면 스마트폰 화면에 가상의 작은 테라륨과 씨앗이 표시됩니다. 지정된 시간 동안 방해 앱을 열지 않으면 식물이 성숙하고, 도중에 유혹을 이기지 못하고 차단된 앱을 열면 테라륨의 성장이 멈추거나 시듭니다.",
+            "key_features_ko": [
+              "실시간으로 성장하는 가상 테라륨 시각화 엔진",
+              "접근성 서비스 기반 방해 앱 예외 처리 및 감지",
+              "집중 성공 시 다양한 식물 씨앗 및 꾸미기 아이템 보상"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 접근성 서비스 권한 처리와 로컬 Canvas 기반의 간단한 2D 애니메이션 구현이 주를 이룹니다. 백엔드 연동 없이 로컬 DB(Room)만으로 구현 가능하여 1인 개발 난이도는 보통 수준입니다.",
+            "strengths_limits_ko": "시각적 성취감이 높아 초기 진입 장벽이 낮지만, 애니메이션 리소스 제작 리소스가 필요하며 배터리 최적화 예외 설정을 사용자에게 유도해야 하는 약점이 있습니다."
+          },
+          {
+            "title_ko": "캠프파이어 릴레이 (Campfire Relay)",
+            "core_idea_ko": "친구들이나 실시간 매칭된 사용자들이 함께 모여 스마트폰을 멀리하고 가상의 모닥불을 지키는 소셜 협동 디톡스 앱.",
+            "what_to_keep_ko": "개인의 집중 세션 타이머와 스마트폰 사용 억제를 위한 심리적 동기 부여 메커니즘을 유지합니다.",
+            "what_to_change_ko": "개인 플레이 위주의 단조로운 습관 관리를 실시간 협동 멀티플레이 구조로 전환하여, 누군가 폰을 켜면 그룹 전체의 모닥불이 약해지는 소셜 페널티/버프 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "사용자가 4인 파티를 구성하여 1시간 공부/업무 세션을 시작합니다. 모든 멤버가 폰을 멀리하면 모닥불이 활활 타오르며 보너스 재화를 얻지만, 특정 멤버가 인스타그램을 켜는 순간 모닥불이 꺼지기 직전 상태가 되어 다른 팀원들의 부드러운 넛지(알림)를 받게 됩니다.",
+            "key_features_ko": [
+              "실시간 그룹 세션 동기화를 위한 Firebase 연동",
+              "그룹원 간 상호 알림(Nudge) 전송 기능",
+              "협동 달성도에 따른 공동 보상 및 아바타 커스텀"
+            ],
+            "solo_mvp_and_effort_ko": "실시간 방 관리와 소켓 통신(또는 Firestore) 백엔드가 필요하므로 1인 개발자에게는 서버 구축 부담이 다소 높습니다. MVP 단계에서는 최대 2인 소규모 매칭으로 범위를 줄여야 합니다.",
+            "strengths_limits_ko": "사회적 책임감과 친구 간 유대로 리텐션이 매우 높을 수 있으나, 매칭 풀이 부족할 경우 앱의 핵심 가치가 훼손되는 치명적 한계가 있습니다."
+          },
+          {
+            "title_ko": "마인드웨이브 체크 (Mindwave Check)",
+            "core_idea_ko": "방해 앱을 실행하려는 순간 무자비하게 차단하는 대신, 짧은 마이크로 저널링 팝업을 띄워 사용자에게 '지금 왜 이 앱을 켜려 하는지' 의도를 묻고 무지성 스크롤을 끊어내는 앱.",
+            "what_to_keep_ko": "접근성 서비스를 활용해 사용자가 특정 방해 앱을 여는 순간을 정확히 가로채는 모니터링 기능을 계승합니다.",
+            "what_to_change_ko": "강제 차단이나 보상 위주의 방식에서 탈피하여, 인지적 마찰(Cognitive Friction)을 통해 사용자의 무의식적 습관 회로를 끊어주는 질문 기반 인터럽트 시스템으로 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 습관적으로 인스타그램 아이콘을 누르는 순간, 접근성 서비스가 이를 감지하여 앱 진입을 일시 중단시킵니다. 화면에 '지금 이 순간 어떤 감정인가요?' 또는 '정말 필요한 확인인가요?'라는 5초짜리 질문 팝업이 뜨고, 사용자가 짧은 감정을 입력하거나 심호흡을 해야만 앱이 열리거나 우회할 수 있게 됩니다.",
+            "key_features_ko": [
+              "방해 앱 실행 직전 인터럽트 오버레이 뷰",
+              "사용자 감정 및 실행 의도 마이크로 로깅 시스템",
+              "무지성 사용 패턴 주간 통계 및 리포트 시각화"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 WindowManager를 이용한 오버레이 UI와 로컬 데이터베이스만 있으면 구현 가능하므로 백엔드 없이 1인 개발자가 가장 가볍고 빠르게 구현할 수 있는 구조입니다.",
+            "strengths_limits_ko": "사용자에게 짜증을 유발할 수 있는 피로도가 존재하므로, 인터럽트의 빈도와 피로도를 조절하는 UX 세밀함이 성공의 핵심 관건입니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(테라륨)은 시각적 재미와 감성으로 진입 장벽을 낮추나 애니메이션 리소스가 필요하며, 2안(캠프파이어)은 강력한 소셜 리텐션을 제공하나 서버 구현 부담과 유저 풀 확보가 난제입니다. 반면 3안(마인드웨이브 체크)은 백엔드 부담이 적고 강제 차단보다 심리적으로 세련된 방식으로 무의식적 습관을 교정하여 1인 개발 실현 가능성과 실용성이 가장 높습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "3안은 원본 앱이 가진 '행동 감지 및 심리적 개입'이라는 핵심 강점을 가장 독창적이고 가볍게 재해석했습니다. 복잡한 서버 인프라나 대규모 유저 풀 없이도 안드로이드 접근성 서비스와 로컬 오버레이 구현만으로 혼자 완성도 높은 MVP를 만들 수 있으며, 단순한 앱 차단기를 넘어 실질적인 인지 습관 개선 도구로 차별화를 확보할 수 있습니다.",
+        "next_questions_ko": [
+          "안드로이드 최신 버전에서 접근성 서비스가 백그라운드나 배터리 최적화로 인해 종료되는 예외 상황을 어떻게 안정적으로 방어할 것인가?",
+          "사용자가 방해 앱을 열 때 띄우는 인터럽트 팝업이 너무 성가시게 느껴지지 않도록 피로도를 낮추는 최적의 UI 타이밍은 무엇인가?",
+          "로컬에 저장되는 사용자의 앱 실행 통계 및 감정 로그 데이터를 사용자가 안심하고 활용할 수 있도록 보안과 투명성을 어떻게 확보할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-15T21:31:18+09:00",
+      "brief_quota_day": "2026-12-15",
+      "brief_usage": {
+        "promptTokenCount": 1381,
+        "candidatesTokenCount": 2231,
+        "totalTokenCount": 5758,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1381
+          }
+        ],
+        "thoughtsTokenCount": 2146,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.bepresent.android",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마인드웨이브 체크 (Mindwave Check)",
+        "project_goal_and_audience_ko": "스마트폰을 무의식적으로 켜서 시간을 낭비하는 현대인을 위한 인지적 마찰 기반 생산성 앱입니다. 방해 앱을 원천 차단하는 대신 짧은 질문으로 의도를 묻고 스스로 행동을 제어하도록 유도하여 디지털 웰빙을 돕습니다.",
+        "source_relation_and_difference_ko": "원본의 '안드로이드 접근성 서비스를 통한 포그라운드 앱 감지'라는 기술적 핵심 경험은 그대로 유지하되, 강압적 차단 및 보상 중심 구조에서 벗어나 '인지적 마찰을 통한 자기 성찰 유도'라는 새로운 개념으로 차별화합니다.",
+        "core_user_experience_ko": "사용자가 소셜 미디어 등의 방해 앱 아이콘을 터치하는 순간, 시스템이 접근성 서비스로 이를 감지하여 앱 진입을 일시 중단시킨 뒤 반투명 오버레이 팝업을 띄웁니다. 사용자는 '지금 어떤 감정인가요?'라는 질문에 답하거나 3초간 대기해야 앱에 진입할 수 있어 무의식적 습관을 끊어냅니다.",
+        "features_ko": [
+          {
+            "feature_ko": "접근성 기반 실시간 앱 인터럽트 오버레이",
+            "user_action_and_behavior_ko": "사용자가 지정된 방해 앱을 실행할 때, AccessibilityService가 포그라운드 전환을 캐치하여 WindowManager를 통해 전체 화면 위에 팝업 오버레이를 즉시 띄워 앱 실행을 일시 정지시킴.",
+            "practical_implementation_ko": "Android AccessibilityService API를 등록하여 TYPE_WINDOW_STATE_CHANGED 이벤트 감지, TYPE_APPLICATION_OVERLAY 권한을 획득한 Compose 기반 오버레이 뷰 컴포넌트 구현."
+          },
+          {
+            "feature_ko": "감정 및 의도 마이크로 로깅",
+            "user_action_and_behavior_ko": "오버레이 팝업에서 사용자가 지루함, 불안, 단순 심심함 등의 감정 태그를 선택하거나 3초 대기 후 진입 버튼을 눌러 자신의 상태를 기록하고 진입함.",
+            "practical_implementation_ko": "간단한 칩 형태의 UI 선택지와 로컬 Room DB의 인터럽트 로그 테이블(시간, 패키지명, 선택한 감정)을 연동하여 기록 저장."
+          },
+          {
+            "feature_ko": "무의식 패턴 주간 리포트 시각화",
+            "user_action_and_behavior_ko": "사용자가 하루 동안 어떤 앱을 열려고 했고 무슨 감정을 주로 느꼈는지 통계 차트와 요약 텍스트로 확인하여 자신의 디지털 습관을 객관화함.",
+            "practical_implementation_ko": "Room DB의 집계 쿼리를 활용해 요일별/앱별 인터럽트 횟수를 산출하고, Compose Canvas 또는 가벼운 오픈소스 차트 라이브러리로 시각화."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 및 앱 관리 화면",
+            "contents_and_actions_ko": "모니터링 대상 방해 앱 목록 토글 설정, 오늘 인터럽트 횟수 요약, 접근성 권한 상태 확인 및 안내."
+          },
+          {
+            "screen_ko": "인터럽트 오버레이 화면 (팝업)",
+            "contents_and_actions_ko": "방해 앱 실행 시 가로채어 표시되는 화면. 감정 선택 칩, 3초 타이머, '앱 실행하기' 및 '참기(홈으로)' 버튼 제공."
+          },
+          {
+            "screen_ko": "습관 회고 통계 화면",
+            "contents_and_actions_ko": "최근 7일간 방해 앱 실행 시도 횟수, 가장 많이 느낀 감정 분포 그래프, 무의식적 사용 빈도 변화 추이 표시."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브 환경에서 Kotlin과 Jetpack Compose를 채택합니다. 시스템 레벨의 창 제어와 접근성 서비스 연동이 필수적이므로 크로스플랫폼 프레임워크보다 네이티브 접근이 안정적입니다. 로컬 데이터 저장은 가볍고 빠른 Room DB를 사용하며, 백엔드 서버 없이 완전히 온디바이스로 구동하여 프라이버시를 보장합니다.",
+        "data_and_storage_ko": [
+          "InterruptLog Entity: id(PK), packageName(앱 패키지명), timestamp(발생 시간), emotionTag(선택한 감정 태그), actionTaken(진입 여부). 사용자가 오버레이에서 응답할 때마다 Room DB에 Insert됨.",
+          "TargetApp Entity: packageName(대상 앱), isEnabled(모니터링 활성화 여부). 사용자가 메인 화면에서 토글할 때마다 Update됨.",
+          "SharedPreferences / DataStore: 앱 첫 실행 여부, 알림 설정 등 간단한 앱 전역 설정값 저장."
+        ],
+        "mvp_scope_ko": "첫 번째 프로토타입은 안드로이드 접근성 서비스를 이용해 특정 방해 앱의 실행을 감지하고, WindowManager로 간단한 팝업 오버레이를 띄워 감정을 선택하게 한 뒤 로컬 DB에 기록하는 핵심 루프까지만 구현합니다. 화려한 통계나 커스텀 테마는 제외하고 텍스트 기반 로그 확인 기능으로 최소 요건을 충족합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "접근성 서비스 및 오버레이 기본 구현",
+            "deliverable_and_check_ko": "AccessibilityService 설정 및 특정 앱 패키지명 감지 확인, WindowManager를 통한 기본 팝업 오버레이 띄우기 테스트."
+          },
+          {
+            "stage_ko": "마이크로 로깅 UI 및 Room DB 연동",
+            "deliverable_and_check_ko": "Jetpack Compose 기반 인터럽트 팝업 UI 구현, 사용자의 감정 태그 선택 데이터를 Room DB에 저장하고 로그 리스트 화면에서 조회되는지 확인."
+          },
+          {
+            "stage_ko": "메인 대시보드 및 통계 요약 구현",
+            "deliverable_and_check_ko": "대상 앱 관리 토글 기능, 일자별 인터럽트 횟수 집계 쿼리 작성 및 대시보드 화면 연동 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자의 감정 변화에 따른 맞춤형 조언 메시지 제공, 집중 세션 연동 기능, 위젯을 통한 홈 화면 빠른 통계 요약 확인 등을 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 백그라운드 프로세스 킬 정책으로 인한 접근성 서비스 중단 위험 (Foreground Service 유지 검토 필요)",
+          "과도한 오버레이 팝업으로 인한 사용자 피로감 및 앱 삭제율 증가 가능성 (인터럽트 빈도 제한 로직 고민 필요)",
+          "접근성 권한 획득 과정에서의 사용자 이탈율 최소화를 위한 온보딩 UX 설계 필요"
+        ],
+        "draft_status_ko": "본 문서는 실제 기획 구현 및 플레이테스트/배터리 소모 성능 측정이 완료되지 않은 안드로이드 모바일 앱 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-15T21:31:40+09:00",
+      "plan_quota_day": "2026-12-15",
+      "plan_usage": {
+        "promptTokenCount": 2096,
+        "candidatesTokenCount": 1792,
+        "totalTokenCount": 6785,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2096
+          }
+        ],
+        "thoughtsTokenCount": 2897,
+        "serviceTier": "standard"
+      }
     }
   }
 }

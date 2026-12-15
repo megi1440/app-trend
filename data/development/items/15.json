@@ -35872,6 +35872,182 @@
         "thoughtsTokenCount": 3192,
         "serviceTier": "standard"
       }
+    },
+    "google:com.aichatbot.chatassistantapp": {
+      "app_key": "google:com.aichatbot.chatassistantapp",
+      "name": "AI 채팅 앱 - AI 챗봇",
+      "developer": "Airport Flights Status™",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.aichatbot.chatassistantapp&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.aichatbot.chatassistantapp",
+        "product_kind": "app",
+        "original_experience_ko": "범용 언어 모델을 기반으로 일상적인 대화, 글쓰기 보조, 번역, 오락적 추천 등 다양한 목적을 지원하는 가상 어시스턴트 경험입니다. 공개된 스토어 정보에 따르면 대화 기록 유지와 다국어 처리가 핵심입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 GPT-3 및 GPT-4 기반 기술을 활용하여 글쓰기, 번역, 스케줄링, 오락 등 다목적 지원을 제공합니다.",
+          "대화 기록 기억을 통한 연속성 제공과 연중무휴 가용성이 강조되어 있습니다.",
+          "운영 주체, API 비용 구조, 데이터 보안 및 개인정보 처리 방침에 대한 세부 정보는 스토어 정보만으로는 확인 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "이전 대화 기록을 유지하여 문맥이 끊기지 않는 대화 연속성 제공",
+          "생산성 업무(글쓰기, 번역)와 엔터테인먼트(추천, 잡담)를 아우르는 범용적 접근성",
+          "다양한 언어를 지원하여 글로벌 사용자나 학습자에게 유용한 확장성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "면접 트레이너 AI 어시스턴트",
+            "core_idea_ko": "범용 챗봇에서 벗어나 실전 모의 면접과 이력서 검증에 특화된 대화형 커리어 코칭 앱입니다. 사용자의 직무와 지원 기업 성향에 맞춘 가상 면접관과의 롤플레잉을 통해 답변 피드백을 제공합니다.",
+            "what_to_keep_ko": "대화의 연속성을 유지하는 기록 시스템과 자연스러운 문답 중심의 챗봇 인터페이스를 계승합니다.",
+            "what_to_change_ko": "무제한 일반 잡담 대신 직무별 면접 시나리오 구조화, 답변의 논리성 평가 리포트 생성, 오답 노트 기능으로 실용성을 높입니다.",
+            "mobile_use_or_play_ko": "사용자가 직무를 선택하고 면접 시작 버튼을 누르면 AI가 첫 질문을 던지고, 사용자가 음성 또는 텍스트로 답하면 AI가 즉각적인 피드백과 꼬리 질문을 이어갑니다.",
+            "key_features_ko": [
+              "직무 및 기업별 맞춤형 모듈",
+              "실시간 답변 평가 및 개선점 피드백",
+              "이전 면접 이력 기반 성장 추이 분석"
+            ],
+            "solo_mvp_and_effort_ko": "OpenAI API 연동 및 프롬프트 템플릿화, 로컬 데이터베이스를 통한 면접 이력 저장 기능 위주로 1인 개발이 가능하며, API 응답 속도 최적화가 주요 과제입니다.",
+            "strengths_limits_ko": "구직자라는 명확한 타겟층이 장점이나, 고도화된 면접관 페르소나 설정과 API 비용 관리 방안이 과제로 남습니다."
+          },
+          {
+            "title_ko": "상황별 언어 서바이벌 AI",
+            "core_idea_ko": "해외 여행이나 비즈니스 출장 등 구체적인 오프라인 상황을 가정하고 외국어로 대화하며 생존 기술을 익히는 실전 언어 학습 앱입니다.",
+            "what_to_keep_ko": "다국어 지원 능력과 24시간 언제든지 접속해 대화를 이어갈 수 있는 접근성을 계승합니다.",
+            "what_to_change_ko": "단순 번역 도구나 자유 대화에서 벗어나, 특정 상황(예: 공항 입국 심사, 식당 주문)별 미션 달성형 롤플레잉 규칙과 표현 교정 시스템을 결합합니다.",
+            "mobile_use_or_play_ko": "상황을 선택하고 입장하면 AI가 현지인 역할로 말을 걸고, 사용자가 외국어로 답변하면 문법 오류를 교정하며 대화를 진행해 미션을 완료합니다.",
+            "key_features_ko": [
+              "현실 밀착형 생존 시나리오 롤플레잉",
+              "실시간 문법 오류 교정 및 대체 표현 제안",
+              "틀린 표현 누적 복습 퀴즈 생성"
+            ],
+            "solo_mvp_and_effort_ko": "기본 텍스트 기반 대화 창과 프롬프트 제어 로직으로 MVP 구현이 가능하며, 음성 인식(STT/TTS) 연동은 추후 단계로 미루어 개발 부담을 낮춥니다.",
+            "strengths_limits_ko": "언어 학습이라는 명확한 목적성이 강점이지만, 기존 AI 학습 앱들과의 차별화된 시나리오 깊이를 확보해야 합니다."
+          },
+          {
+            "title_ko": "하루 회고 및 습관 코치 AI",
+            "core_idea_ko": "매일 저녁 사용자의 하루 일과를 대화 형태로 자연스럽게 회고하고, 감정 상태와 생산성 습관을 분석하여 맞춤형 조언과 인사이트를 제공하는 멘탈/자기관리 앱입니다.",
+            "what_to_keep_ko": "사용자의 전체 대화 기록을 기억하여 장기적인 맥락과 연속성 있는 상호작용을 유지하는 점을 계승합니다.",
+            "what_to_change_ko": "잡다한 지식 검색이나 오락적 추천 중심에서 벗어나, 구조화된 회고 루틴, 감정 분석 태깅, 주간/월간 습관 리포트 시각화 기능으로 발전시킵니다.",
+            "mobile_use_or_play_ko": "알림에 맞춰 앱을 열면 AI가 오늘 하루 어땠는지 부드럽게 묻고, 사용자가 감정과 일상을 털어놓으면 AI가 요약과 공감, 내일의 작은 목표를 제안합니다.",
+            "key_features_ko": [
+              "대화형 감정 및 일과 회고 인터페이스",
+              "주기적인 감정 상태 및 습관 트렌드 시각화",
+              "사용자 맞춤형 데일리 넛지(알림) 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 채팅 UI와 간단한 키워드 추출/요약 프롬프트만으로 1인 구현이 가능하며, 민감한 개인정보 보호를 위한 로컬 암호화 저장이 필수적입니다.",
+            "strengths_limits_ko": "현대인의 자기계발 및 멘탈케어 수요에 부합하나, 지속적인 사용을 유도하는 리텐션 장치와 일관된 페르소나 유지가 중요합니다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 모두 원본의 대화 연속성과 AI 어시스턴트 구조를 계승하되, 각각 구직 면접(커리어), 상황별 외국어(학습), 하루 회고(자기관리)라는 특화된 목적성을 가집니다. 면접 트레이너는 명확한 타겟 잠재력이 있으나 프롬프트 제어가 까다롭고, 언어 서바이벌은 대중성이 높으나 경쟁이 치열하며, 회고 코치는 감성적 만족도가 높으나 리텐션 확보가 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "면접 트레이너 AI 어시스턴트는 구직 및 이직이라는 명확한 사용자 페인포인트를 해결하며, 원본의 대화 연속성과 맞춤형 피드백 장점을 가장 실용적으로 발전시켰습니다. 모바일 환경에서 단문 위주의 문답으로 구현하기 적합하며 1인 개발 범위 내에서 MVP를 달성하기에 타당합니다.",
+        "next_questions_ko": [
+          "모의 면접 시 답변의 품질을 높이기 위해 프롬프트 체이닝 구조를 어떻게 설계할 것인가?",
+          "API 사용량 증가에 따른 비용 부담을 완화하기 위해 토큰 최적화 전략을 어떻게 가져갈 것인가?",
+          "사용자가 입력한 민감한 이력 정보와 대화 내용을 안전하게 보호하기 위한 로컬 및 서버 보안 정책은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-15T21:25:48+09:00",
+      "brief_quota_day": "2026-12-15",
+      "brief_usage": {
+        "promptTokenCount": 2260,
+        "candidatesTokenCount": 1970,
+        "totalTokenCount": 7276,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2260
+          }
+        ],
+        "thoughtsTokenCount": 3046,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.aichatbot.chatassistantapp",
+        "product_kind": "app",
+        "selected_concept_title_ko": "면접 트레이너 AI 어시스턴트",
+        "project_goal_and_audience_ko": "취업 및 이직을 준비하는 구직자와 직장인을 위한 모바일 커리어 코칭 앱. 단순한 잡담형 챗봇에서 벗어나 실전 모의 면접 환경을 제공하여 사용자가 면접 불안감을 해소하고 답변 역량을 키울 수 있도록 지원합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 대화 연속성을 보장하는 챗봇 인터페이스와 LLM 기반 언어 처리 능력을 계승하면서, 무제한 잡담 및 범용 글쓰기 대신 직무/기업 맞춤형 면접 시나리오와 실시간 평가 리포트라는 특화된 개선 요소를 결합했습니다.",
+        "core_user_experience_ko": "사용자가 희망 직무와 면접 유형을 선택하면 AI 면접관이 첫 번째 질문을 던집니다. 사용자가 텍스트로 답하면 시스템은 OpenAI API를 통해 답변의 논리성과 키워드를 실시간으로 분석하고 꼬리 질문이나 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "직무별 맞춤형 면접 세션 설정",
+            "user_action_and_behavior_ko": "사용자가 개발, 마케팅 등 원하는 직무와 면접 난이도를 선택하면 해당 조건에 맞는 시스템 프롬프트가 활성화되어 맞춤형 면접 환경을 제공합니다.",
+            "practical_implementation_ko": "직무별 프롬프트 템플릿을 JSON 형태로 정의하고, 선택 값에 따라 LLM 요청 메시지에 동적으로 주입하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "실시간 문답 및 AI 피드백 롤플레잉",
+            "user_action_and_behavior_ko": "사용자가 질문에 대한 답변을 입력하면 AI가 답변 내용에 대한 점수, 잘된 점, 개선할 점, 그리고 꼬리 질문을 생성하여 화면에 출력합니다.",
+            "practical_implementation_ko": "OpenAI Chat Completions API를 호출하며, 구조화된 JSON 출력을 유도하는 프롬프트 설계를 통해 파싱이 용이한 피드백 데이터를 받아옵니다."
+          },
+          {
+            "feature_ko": "면접 이력 및 성장 리포트 저장",
+            "user_action_and_behavior_ko": "종료된 면접 세션의 문답 내용과 점수를 기록하여 사용자가 자신의 과거 면접 기록을 확인하고 성장 추이를 파악할 수 있습니다.",
+            "practical_implementation_ko": "로컬 SQLite DB를 사용하여 세션별 대화 턴과 평가 점수를 저장하고 리스트 및 상세 화면으로 조회하도록 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 직무 선택 화면",
+            "contents_and_actions_ko": "지원할 직무와 면접 유형(인성/직무)을 선택하고 '면접 시작' 버튼을 눌러 대화 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "모의 면접 채팅 화면",
+            "contents_and_actions_ko": "AI 면접관의 질문과 사용자의 답변이 말풍선 형태로 표시되며, 하단 입력창을 통해 텍스트 답변을 전송합니다."
+          },
+          {
+            "screen_ko": "면접 결과 리포트 화면",
+            "contents_and_actions_ko": "세션 종료 후 전체 답변에 대한 평균 점수, 항목별 피드백, 개선 사항 요약을 확인하고 홈으로 돌아갑니다."
+          }
+        ],
+        "implementation_approach_ko": "Flutter 기반 크로스 플랫폼 모바일 앱으로 개발하여 안드로이드 환경에 배포합니다. API 키 보호를 위해 클라이언트에서 직접 LLM을 호출하지 않고 경량화된 백엔드 프록시 서버나 안전한 로컬 저장소를 연동합니다. 상태 관리는 Provider 패턴을 사용합니다.",
+        "data_and_storage_ko": [
+          "InterviewSession 객체: 세션 고유 ID, 직무명, 면접 유형, 생성 일시, 평균 점수. SQLite에 저장.",
+          "DialogueTurn 객체: 턴 ID, 세션 ID, 발화 주체(AI/User), 메시지 내용, 평가 점수 및 피드백. SQLite DB에 실시간 저장.",
+          "PromptTemplate 객체: 직무별 페르소나 및 초기 질문 목록. 앱 내부 정적 데이터로 관리."
+        ],
+        "mvp_scope_ko": "핵심 직무 3개에 대한 인성 면접 롤플레잉, 실시간 피드백 출력, 그리고 로컬 SQLite를 활용한 기본 이력 저장 기능만 구현합니다. 음성 인식이나 복잡한 통계 차트는 MVP 단계에서 제외하여 1인 개발 소요를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 UI 프로토타입 작성",
+            "deliverable_and_check_ko": "Flutter 프로젝트 세팅, 직무 선택 화면 및 채팅 UI 레이아웃 구현. 화면 간 원활한 전환 확인."
+          },
+          {
+            "stage_ko": "2단계: LLM API 연동 및 롤플레잉 로직 구현",
+            "deliverable_and_check_ko": "OpenAI API 클라이언트 연결, 프롬프트 템플릿 적용 및 AI 응답 출력 테스트. 실시간 문답 정상 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: 로컬 데이터베이스 연동 및 결과 리포트 구현",
+            "deliverable_and_check_ko": "SQLite 데이터베이스 연동, 대화 기록 저장 및 면접 결과 리포트 화면 구현. 데이터 저장 및 조회 정합성 확인."
+          }
+        ],
+        "possible_extensions_ko": "음성 인식(STT) 및 음성 합성(TTS)을 통한 구두 면접 연습 기능, 답변 녹음 및 다시 듣기, 면접 질문 즐겨찾기 및 오답 노트 기능.",
+        "risks_and_open_decisions_ko": [
+          "OpenAI API 호출 비용 및 토큰 한도 관리를 위한 입력 텍스트 길이 제한 필요.",
+          "AI의 평가 피드백이 일관성을 유지하도록 프롬프트 엔지니어링 고도화 방안 검토.",
+          "1인 개발 시 API 키 보안 문제를 해결하기 위한 안전한 프록시 서버 구축 여부 결정."
+        ],
+        "draft_status_ko": "본 문서는 면접 트레이너 AI 어시스턴트 앱의 구현 방향을 정리한 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-15T21:26:05+09:00",
+      "plan_quota_day": "2026-12-15",
+      "plan_usage": {
+        "promptTokenCount": 2905,
+        "candidatesTokenCount": 1614,
+        "totalTokenCount": 8041,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2905
+          }
+        ],
+        "thoughtsTokenCount": 3522,
+        "serviceTier": "standard"
+      }
     }
   }
 }

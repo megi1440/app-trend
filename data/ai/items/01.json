@@ -17264,6 +17264,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-14"
+    },
+    "itch:18510a2f8cbd422a57e7": {
+      "app_key": "itch:18510a2f8cbd422a57e7",
+      "name": "Better Call Paul – Interactive TikTok LIVE Game [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://seriouszocking.itch.io/better-call-paul-tiktok-live",
+      "data_date": "2026-12-15",
+      "analysed_at": "2026-12-15T21:14:15+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Clean up the mess under the highway bridge for lawyer Paul while your TikTok LIVE & Twitch viewers bring more.",
+      "analysis": {
+        "app_key": "itch:18510a2f8cbd422a57e7",
+        "summary_ko": "Better Call Paul은 TikTok 및 Twitch 시청자와 상호작용하며 진행하는 인터랙티브 시뮬레이션 게임입니다. 플레이어는 고속도로 다리 아래의 쓰레기를 치우는 변호사 폴을 돕습니다. 시청자의 참여가 게임 내 상황에 영향을 미치는 구조입니다.",
+        "features_ko": [
+          "실시간 스트리밍 플랫폼(TikTok, Twitch)과 연동하여 시청자 참여를 유도합니다.",
+          "시청자의 행동이 게임 내 환경 변화를 유발하는 인터랙티브 시스템을 갖췄습니다.",
+          "쓰레기 청소라는 단순한 작업을 시뮬레이션 요소로 활용합니다."
+        ],
+        "noteworthy_ko": "스트리밍 플랫폼의 채팅이나 이벤트를 게임 로직과 연결하는 방식이 매우 흥미롭습니다. 시청자가 게임의 난이도나 환경을 직접 제어하게 함으로써 시청자와의 유대감을 강화하는 구조로 추정됩니다.",
+        "development_ko": "스트리밍 플랫폼의 API 연동이 핵심 기술이며, 채팅 데이터를 게임 내 이벤트로 변환하는 파서 구현이 필요합니다. 시청자 참여에 따른 실시간 게임 상태 변화를 동기화하는 것이 제작의 주요 부담입니다.",
+        "idea_ko": "시청자의 투표로 게임 내 아이템을 생성하거나 방해 요소를 배치하는 스트리머 전용 시뮬레이션을 추천합니다.",
+        "highlights_ko": [
+          "스트리밍 플랫폼 시청자와 상호작용하는 독특한 게임 방식입니다.",
+          "시청자의 참여가 게임의 진행에 직접적인 영향을 미칩니다."
+        ],
+        "systems_ko": [
+          "스트리밍 플랫폼 API 연동 모듈",
+          "채팅 데이터 파싱 및 이벤트 트리거",
+          "실시간 게임 상태 동기화 시스템",
+          "사용자 인터페이스(UI) 및 시청자 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "외부 플랫폼 API 연동과 실시간 데이터 처리의 복잡성 때문에 기술적 난이도가 높습니다. 또한 시청자 참여가 게임 밸런스를 무너뜨리지 않도록 설계하는 것이 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "Twitch 채팅 연동 모듈",
+            "채팅 키워드 기반 이벤트 트리거",
+            "기본 청소 시뮬레이션 로직"
+          ],
+          "defer": [
+            "TikTok 연동",
+            "복잡한 시청자 보상 시스템"
+          ],
+          "risks": [
+            "API 정책 변경에 따른 서비스 중단",
+            "채팅 스팸으로 인한 게임 로직 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "채팅 기반 퀴즈 배틀",
+            "concept": "시청자들이 채팅으로 정답을 입력하여 게임 내 캐릭터의 행동을 결정하는 퀴즈 게임입니다. 다수결이나 속도에 따라 캐릭터의 운명이 결정됩니다.",
+            "first_step": "채팅창에서 특정 키워드를 감지하여 점수를 합산하는 간단한 봇을 구현합니다."
+          },
+          {
+            "title": "시청자 참여형 방탈출",
+            "concept": "시청자들이 채팅으로 단서를 제공하거나 아이템을 투표하여 방탈출을 돕는 게임입니다. 스트리머는 시청자의 의견을 수렴하여 퍼즐을 풉니다.",
+            "first_step": "채팅 투표 결과를 UI에 실시간으로 표시하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "스트리밍 플랫폼 연동 게임을 개발하고 싶은 분께 추천합니다. 시청자와 소통하는 게임의 가능성을 탐구하기에 좋습니다.",
+        "source_limitations_ko": "구체적인 API 연동 방식, 시청자 참여의 범위, 게임 내 보상 체계에 대한 정보가 부족합니다.",
+        "name": "Better Call Paul – Interactive TikTok LIVE Game [Free] [Simulation] [Windows]",
+        "source": "itch",
+        "detail_url": "https://seriouszocking.itch.io/better-call-paul-tiktok-live",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 299,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-15"
+    },
+    "google:com.gymbros.app": {
+      "app_key": "google:com.gymbros.app",
+      "name": "Liftoff - Ranked Gym Workouts",
+      "developer": "Liftoff Labs Inc.",
+      "source": "google",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gymbros.app&hl=en&gl=US",
+      "data_date": "2026-12-15",
+      "analysed_at": "2026-12-15T21:18:26+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Liftoff is the best workout tracker app that ranks your gym performance. Get feedback on 600+ exercises, track progress, and compete with friends. Download the #1 gym rank app & join over 4 million lifters today! Gamified Workout Tracker | Ranks | Streaks | Accountability | Logger Boost Your Fitness Journey with Liftoff app Connect and Compete Join a vibrant community of fitness enthusiasts who make every workout count. Liftoff is a social platform where you can connect, compete, and share your fitness journey with friends and other gym-goers. - Community Engagement: Dive into a fitness community that motivates and inspires. Follow friends, exchange tips, and celebrate each other’s successes. - Global Leaderboards: See how you stack up against the world. Participate in community challenges and climb the leaderboards by staying active and consistent. Track and Progress With Liftoff, monitoring your fitness progress has never been easier and more enjoyable. Use advanced visualizations and get detailed insights into your workouts and overall fitness evolution. - Comprehensive Tracking: Log workouts seamlessly, noting every exercise, set, and rep. Experience the joy of tracking with our intuitive interface. - Progress Visualization: Watch your progress unfold with detailed charts and bodygraphs. Understand your strengths and areas for improvement at a glance. Daily Deals and Rewards Stay motivated with daily deals and exclusive bundles available in the Liftoff Shop. Earn rewards by completing daily and weekly quests. - Earn and Spend: Collect eggs through workouts and challenges. Use them to unlock exciting rewards like new cosmetics, gear, and workout plans. - Exclusive Offers: Access daily deals and special bundles that make your fitness journey rewarding Customization at Your Fingertips Personalize your workout experience with custom exercises and adjustable presets. Tailor everything to fit your needs, from workout duration to intensity, ensuring a truly personalized fitness routine. - Custom Exercises: Add your exercises with custom images and descriptions, making your workouts yours. - Adaptive Workouts: Adjust presets and routines on the fly based on your current fitness level and goals. Engagement and Motivation Liftoff makes your fitness journey exciting with ranks, streaks, quests, and achievements, keeping you motivated every step of the way. - Invite & Earn Together: Bring friends along for the ride! Earn rewards when friends join through your invite. - Share Your Wins: Show off your progress and achievements with easy, stylish social sharing, inspiring others and keeping your motivation high. Designed for All Whether you're a beginner or a seasoned athlete, Liftoff caters to all. With support for various types of exercise tracking—from weightlifting to cardio—every workout counts. - Inclusive Fitness: Track all types of workouts, including strength training, cardio sessions, and more. - Accessibility Features: Enjoy a user-friendly interface with accessibility options to ensure everyone can join the Liftoff community. Support and Updates Constantly evolving, Liftoff is committed to improving your experience with regular updates and quality-of-life changes. Our support team is always ready to assist you in your fitness journey. - Regular Updates: Stay on top of the latest features and enhancements. We continually refine Liftoff based on user feedback. - Dedicated Support: Encounter an issue or have a suggestion? Our responsive support team is here to help you keep your workouts on track. Join Liftoff Today Ready to elevate your fitness game? Download Liftoff now and transform the way you exercise. Become part of a community that’s as passionate about fitness as you are! Privacy Policy: https://info.liftoffrank.com/en/privacy Terms of Service: https://info.liftoffrank.com/en/terms",
+      "analysis": {
+        "app_key": "google:com.gymbros.app",
+        "summary_ko": "운동 기록을 추적하고 성과를 랭킹화하여 친구들과 경쟁할 수 있는 피트니스 앱입니다. 600개 이상의 운동 정보를 제공하며 운동 진행 상황을 시각화합니다. 커뮤니티 기능을 통해 동기 부여를 얻고 보상을 획득할 수 있습니다.",
+        "features_ko": [
+          "600개 이상의 운동 데이터를 기록하고 추적할 수 있습니다.",
+          "글로벌 리더보드를 통해 전 세계 사용자와 운동 성과를 경쟁합니다.",
+          "운동 완료 시 보상을 획득하여 코스메틱 아이템 등을 잠금 해제할 수 있습니다.",
+          "차트와 그래프를 통해 운동 진행 상황을 시각적으로 분석합니다.",
+          "사용자 정의 운동을 추가하여 개인화된 루틴을 설정할 수 있습니다."
+        ],
+        "noteworthy_ko": "운동 기록 앱에 게임화 요소를 도입하여 지속적인 사용자 참여를 유도하는 점이 흥미롭습니다. 소셜 기능과 보상 시스템을 통해 단순 기록 앱을 넘어선 커뮤니티 플랫폼으로 확장하려는 시도가 돋보입니다.",
+        "development_ko": "방대한 운동 데이터베이스 구축과 사용자 기록의 실시간 동기화가 핵심입니다. 데이터 시각화를 위한 차트 라이브러리 활용과 게임화 로직(퀘스트, 랭킹) 구현이 필요하며, 사용자 간 데이터 공유를 위한 백엔드 서버가 필수적입니다.",
+        "idea_ko": "운동 기록을 바탕으로 가상의 캐릭터를 성장시키는 RPG형 피트니스 앱.",
+        "highlights_ko": [
+          "운동 기록에 랭킹과 보상 시스템을 결합하여 동기 부여를 극대화합니다.",
+          "사용자 정의 운동 추가 기능을 통해 높은 개인화 수준을 제공합니다."
+        ],
+        "systems_ko": [
+          "운동 데이터베이스 관리",
+          "사용자 기록 및 통계 시스템",
+          "랭킹 및 리더보드 엔진",
+          "보상 및 인벤토리 시스템",
+          "소셜 네트워크 및 친구 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "방대한 데이터 관리와 실시간 랭킹 시스템, 소셜 기능 등 백엔드 의존도가 매우 높습니다. 1인 개발자가 모든 기능을 안정적으로 운영하기에는 서버 유지보수와 데이터 보안 부담이 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "운동 기록 로깅 기능",
+            "기본적인 통계 그래프",
+            "사용자 프로필"
+          ],
+          "defer": [
+            "글로벌 리더보드",
+            "인앱 상점 및 보상 시스템",
+            "실시간 소셜 채팅"
+          ],
+          "risks": [
+            "데이터베이스 설계 복잡성",
+            "사용자 유지율 관리"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "운동 루틴 공유 커뮤니티",
+            "concept": "자신만의 운동 루틴을 공유하고 다른 사용자가 이를 따라 할 수 있는 플랫폼입니다.",
+            "first_step": "루틴 생성 및 공유 게시판 기능 구현."
+          },
+          {
+            "title": "AI 기반 운동 자세 교정",
+            "concept": "카메라를 통해 운동 자세를 분석하고 실시간으로 피드백을 제공합니다.",
+            "first_step": "기본적인 자세 분석 라이브러리 연동 테스트."
+          }
+        ],
+        "recommendation_ko": "데이터 기반 앱 개발과 게임화 기법을 배우기에 좋은 사례입니다. 다만, 소셜 및 서버 기능이 많으므로 단계적으로 기능을 확장하는 전략이 필요합니다.",
+        "source_limitations_ko": "보상 아이템의 실제 가치, 서버 인프라 구성, 데이터 보안 정책 등에 대한 구체적인 정보는 확인되지 않습니다.",
+        "name": "Liftoff - Ranked Gym Workouts",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.gymbros.app&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-15"
     }
   }
 }

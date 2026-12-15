@@ -17930,6 +17930,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-14"
+    },
+    "apple:6475672172": {
+      "app_key": "apple:6475672172",
+      "name": "Color Clash Arena",
+      "developer": "Voodoo",
+      "source": "apple",
+      "country": "KR",
+      "category": "game_card",
+      "detail_url": "https://apps.apple.com/kr/app/color-clash-arena/id6475672172?uo=2",
+      "data_date": "2026-12-15",
+      "analysed_at": "2026-12-15T21:15:35+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "전략과 생동감 넘치는 혼돈이 만나는 스릴 넘치는 전투 아레나로 뛰어들어 보세요! 이 카드 게임에서 플레이어들은 빨강과 파랑 사이에서 영토를 차지하기 위해 아레나를 색칠합니다. 각 카드는 특별한 능력을 가진 독특한 유닛을 발휘하여 상대방을 제압하고 게임을 지배하게 합니다. 싸우고, 전략을 세우고, 승리를 향해 색칠하세요! 권력의 팔레트를 요구할 준비가 되셨나요?",
+      "analysis": {
+        "app_key": "apple:6475672172",
+        "summary_ko": "Color Clash Arena는 영토를 차지하기 위해 아레나를 색칠하는 전략 카드 게임입니다. 플레이어는 독특한 능력을 가진 유닛 카드를 사용하여 상대방을 제압합니다. 전략적인 카드 배치와 색칠을 통해 승리를 쟁취하는 것이 목표입니다.",
+        "features_ko": [
+          "카드를 사용하여 아레나의 영토를 색칠합니다.",
+          "각 유닛 카드는 고유한 특수 능력을 보유합니다.",
+          "상대방의 영토를 점령하여 게임을 지배합니다.",
+          "전략적인 카드 선택과 배치가 승패를 결정합니다."
+        ],
+        "noteworthy_ko": "카드 게임과 영토 점령(Area Control) 메커니즘을 결합한 점이 흥미롭습니다. 시각적인 색칠 요소가 게임의 전략적 깊이를 어떻게 시각화하는지가 관건입니다.",
+        "development_ko": "카드 밸런스 설계와 영토 점령 로직 구현이 핵심입니다. 시각적 효과를 위한 렌더링 최적화와 카드 간의 상성 관계를 테스트하는 데 많은 시간이 소요됩니다.",
+        "idea_ko": "색칠한 영역이 특정 패턴을 만들면 추가 보너스를 얻는 퍼즐 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "전략과 색칠 메커니즘의 독특한 결합.",
+          "유닛별 고유 능력으로 인한 다양한 전술 가능성."
+        ],
+        "systems_ko": [
+          "카드 덱 관리 시스템",
+          "영토 점령 판정 로직",
+          "유닛 능력 발동 시스템",
+          "게임 상태 관리 및 턴 처리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "카드 게임의 기본 로직은 구현 가능하나, 밸런스 조정과 영토 점령 로직의 예외 처리가 까다로울 수 있기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카드 덱 시스템",
+            "기본 영토 점령 로직",
+            "턴제 전투 시스템"
+          ],
+          "defer": [
+            "온라인 멀티플레이어",
+            "복잡한 애니메이션 효과"
+          ],
+          "risks": [
+            "카드 간 밸런스 붕괴",
+            "영토 점령 로직의 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영토 시너지 시스템",
+            "concept": "인접한 같은 색 영토가 많을수록 유닛의 능력이 강화되는 시스템입니다.",
+            "first_step": "영토의 인접 상태를 확인하는 그리드 기반 알고리즘을 구현합니다."
+          },
+          {
+            "title": "색상 반전 카드",
+            "concept": "상대방의 영토 색상을 자신의 색으로 즉시 반전시키는 강력한 카드를 도입합니다.",
+            "first_step": "특정 영역의 색상 데이터를 업데이트하는 함수를 작성합니다."
+          }
+        ],
+        "recommendation_ko": "카드 게임의 밸런스 설계와 그리드 기반의 게임 로직을 배우기에 적합합니다. 전략 게임을 좋아하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 구체적인 카드 수, 유닛 종류, 멀티플레이어 지원 여부, 결제 시스템은 확인되지 않습니다.",
+        "name": "Color Clash Arena",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/color-clash-arena/id6475672172?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 186,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 18,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-15"
     }
   }
 }
