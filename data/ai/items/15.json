@@ -18033,6 +18033,180 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-15"
+    },
+    "itch:677209d439b6fdf3865e": {
+      "app_key": "itch:677209d439b6fdf3865e",
+      "name": "Lot Out [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://yutopialab.itch.io/lot-out",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:52:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Slide jammed cars. Clear the exit lane. Empty the entire lot.",
+      "analysis": {
+        "app_key": "itch:677209d439b6fdf3865e",
+        "summary_ko": "Lot Out은 주차장에 갇힌 자동차들을 밀어서 출구로 내보내는 퍼즐 게임입니다. 플레이어는 정해진 공간 내에서 차들을 이동시켜 출구 경로를 확보해야 합니다. 모든 차를 주차장에서 완전히 비우는 것이 목표입니다.",
+        "features_ko": [
+          "자동차를 상하좌우로 밀어 이동시키는 슬라이딩 퍼즐 메커니즘을 제공합니다.",
+          "출구 경로를 가로막는 장애물을 제거하여 통로를 확보합니다.",
+          "주차장 내의 모든 차량을 밖으로 내보내면 스테이지가 완료됩니다."
+        ],
+        "noteworthy_ko": "고전적인 슬라이딩 퍼즐의 규칙을 주차장이라는 테마로 직관적으로 재해석했습니다. 복잡한 연쇄 이동을 계산해야 하는 퍼즐 설계가 개발 관점에서 흥미로운 요소입니다.",
+        "development_ko": "그리드 기반의 2D 배열을 활용한 위치 데이터 관리가 핵심입니다. 차량 간 충돌 판정과 이동 가능 여부를 확인하는 로직 구현이 필요하며, 난이도별 레벨 디자인 데이터 구축이 중요합니다.",
+        "idea_ko": "주차장이라는 테마를 유지하면서, 특정 시간 내에 차를 빼야 하는 타임 어택 모드를 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "직관적인 슬라이딩 퍼즐 규칙으로 누구나 쉽게 접근 가능합니다.",
+          "주차장이라는 일상적인 소재를 활용하여 퍼즐의 몰입도를 높였습니다."
+        ],
+        "systems_ko": [
+          "그리드 기반 맵 데이터 관리 시스템",
+          "객체 이동 및 충돌 판정 로직",
+          "스테이지 클리어 조건 검사 시스템",
+          "UI 기반 레벨 선택 및 진행 상황 저장"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순한 그리드 이동 기반이므로 1인 개발로 구현하기에 기술적 난이도가 낮습니다. 물리 엔진보다는 논리적인 퍼즐 설계 역량이 더 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "그리드 기반 차량 배치 및 이동 로직",
+            "출구 도달 판정 시스템",
+            "기본 레벨 10개 구성"
+          ],
+          "defer": [
+            "다양한 차량 스킨",
+            "힌트 시스템",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "퍼즐의 난이도 밸런스 조절 실패",
+            "이동 로직의 예외 처리 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "긴급 출동 모드",
+            "concept": "제한 시간 내에 특정 차량을 먼저 빼내야 하는 긴급 상황을 설정합니다. 일반적인 퍼즐보다 더 빠른 판단과 조작이 요구됩니다.",
+            "first_step": "타이머 UI를 추가하고 특정 차량이 출구에 닿았을 때 게임이 종료되는 로직을 구현합니다."
+          },
+          {
+            "title": "장애물 배치 퍼즐",
+            "concept": "움직일 수 없는 고정 장애물을 추가하여 이동 경로를 더 복잡하게 만듭니다. 공간 활용의 제약을 극대화하여 난이도를 높입니다.",
+            "first_step": "기존 그리드에 이동 불가 속성을 가진 타일 타입을 추가합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본이 되는 그리드 시스템과 논리 로직을 학습하기에 매우 좋습니다. 단순한 규칙으로도 깊이 있는 퍼즐을 만들 수 있음을 경험할 수 있습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 게임의 구체적인 레벨 디자인 방식, 이동 제한 횟수 여부, 그래픽 스타일 등은 확인되지 않았습니다.",
+        "name": "Lot Out [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://yutopialab.itch.io/lot-out",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 344,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 12,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
+    },
+    "itch:3662f0ce38c1311bef19": {
+      "app_key": "itch:3662f0ce38c1311bef19",
+      "name": "Dark Terror (ARCHIVE, WORKING SERVERS) [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://lethal-ape-archiver.itch.io/dark-terror-archive",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:53:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "That one gtag fangame that everyone forgot about after 2024",
+      "analysis": {
+        "app_key": "itch:3662f0ce38c1311bef19",
+        "summary_ko": "Dark Terror는 Gorilla Tag 스타일의 팬 게임입니다. 현재 서버가 작동 중인 상태로 제공되는 멀티플레이어 게임으로 추정됩니다.",
+        "features_ko": [
+          "Gorilla Tag와 유사한 이동 및 상호작용 메커니즘을 제공합니다."
+        ],
+        "noteworthy_ko": "특정 팬덤 기반의 게임이 시간이 흐른 뒤에도 서버를 유지하고 있다는 점이 흥미롭습니다. 커뮤니티 기반 멀티플레이어 게임의 지속 가능성에 대한 사례 연구가 될 수 있습니다.",
+        "development_ko": "멀티플레이어 동기화와 물리 기반 이동 구현이 핵심입니다. 서버 운영 비용과 네트워크 지연 시간 최적화가 주요 과제입니다.",
+        "idea_ko": "특정 구역에서 술래를 피해 생존하는 미니 게임 모드 구현.",
+        "highlights_ko": [
+          "Gorilla Tag 팬 게임으로서의 정체성.",
+          "현재 작동 중인 서버 환경 제공."
+        ],
+        "systems_ko": [
+          "네트워크 동기화 시스템",
+          "물리 기반 캐릭터 이동",
+          "멀티플레이어 매치메이킹",
+          "실시간 채팅 또는 음성 통신"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "멀티플레이어 환경에서의 물리 동기화는 1인 개발자에게 매우 높은 기술적 난이도를 요구합니다. 서버 인프라 관리 또한 지속적인 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 물리",
+            "멀티플레이어 접속 기능"
+          ],
+          "defer": [
+            "복잡한 맵 디자인",
+            "커스텀 스킨 시스템"
+          ],
+          "risks": [
+            "네트워크 지연 문제",
+            "서버 유지 비용"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고스트 태그 서바이벌",
+            "concept": "술래가 보이지 않는 상태에서 소리만으로 위치를 파악해 도망치는 공포 요소 추가.",
+            "first_step": "오디오 거리 감쇠 시스템 구현."
+          },
+          {
+            "title": "협동 장애물 코스",
+            "concept": "두 명의 플레이어가 협동해야만 통과할 수 있는 퍼즐 구간 배치.",
+            "first_step": "동기화된 스위치와 문 상호작용 구현."
+          }
+        ],
+        "recommendation_ko": "멀티플레이어 게임의 네트워크 구조를 공부하고 싶다면 참고할 만합니다. 다만, 서버 운영 경험이 없다면 학습 난이도가 매우 높습니다.",
+        "source_limitations_ko": "게임의 구체적인 규칙, 맵 구성, 멀티플레이어 인원 제한 등 상세 정보가 부족합니다.",
+        "name": "Dark Terror (ARCHIVE, WORKING SERVERS) [Free]",
+        "source": "itch",
+        "detail_url": "https://lethal-ape-archiver.itch.io/dark-terror-archive",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 296,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }

@@ -16605,6 +16605,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-15"
+    },
+    "itch:029fe4e0af9496256ead": {
+      "app_key": "itch:029fe4e0af9496256ead",
+      "name": "Crowd Dash [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://yutopialab.itch.io/crowd-dash",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:52:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Pick the biggest gate. Grow your squad. Smash the finish fortress.",
+      "analysis": {
+        "app_key": "itch:029fe4e0af9496256ead",
+        "summary_ko": "Crowd Dash는 가장 큰 게이트를 선택하여 군단을 키우고 요새를 부수는 액션 게임입니다. 플레이어는 달리는 동안 게이트를 통과하며 군단의 규모를 조절합니다. 최종 목적지인 요새를 파괴하는 것이 목표입니다.",
+        "features_ko": [
+          "게이트를 선택하여 군단의 수를 늘리거나 줄이는 메커니즘을 제공합니다.",
+          "달리는 동안 군단을 성장시키는 액션 플레이를 경험합니다.",
+          "최종 목적지인 요새를 군단으로 공격하여 파괴합니다."
+        ],
+        "noteworthy_ko": "군단의 규모를 실시간으로 조절하며 장애물을 돌파하는 방식이 흥미롭습니다. 수많은 캐릭터를 동시에 제어하는 군중 시뮬레이션 구현이 개발 관점에서 도전적입니다.",
+        "development_ko": "수많은 캐릭터의 이동을 처리하기 위한 최적화가 필수적입니다. 게이트 통과 시 군단 수 계산 로직과 요새와의 충돌 판정 시스템 구현이 핵심입니다.",
+        "idea_ko": "군단의 형태를 자유롭게 바꾸어 장애물을 피하는 전략적 요소를 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "군단을 성장시키는 직관적인 액션 방식을 채택했습니다.",
+          "요새를 파괴하는 시각적 쾌감을 제공합니다."
+        ],
+        "systems_ko": [
+          "군중 이동 및 제어 시스템",
+          "게이트 통과 및 수치 계산 로직",
+          "요새 파괴 및 충돌 판정",
+          "성능 최적화를 위한 오브젝트 풀링"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "많은 수의 캐릭터를 동시에 제어하고 최적화하는 것은 1인 개발자에게 기술적으로 높은 난이도입니다. 물리 엔진의 부하를 관리하는 것이 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 군단 이동 및 게이트 통과 로직",
+            "군단 수 증감 시스템",
+            "요새 파괴 판정"
+          ],
+          "defer": [
+            "다양한 캐릭터 스킨",
+            "복잡한 장애물 패턴",
+            "온라인 멀티플레이"
+          ],
+          "risks": [
+            "많은 캐릭터로 인한 성능 저하",
+            "군단 이동 로직의 불안정성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "군단 형태 변환",
+            "concept": "군단의 형태를 일렬, 원형 등으로 바꾸어 장애물을 피합니다. 상황에 맞는 형태를 선택하는 전략적 재미를 줍니다.",
+            "first_step": "군단 캐릭터들의 위치를 계산하는 알고리즘을 수정하여 형태를 변경합니다."
+          },
+          {
+            "title": "요새 방어전",
+            "concept": "요새를 파괴하는 것뿐만 아니라, 요새의 반격을 피하며 군단을 보호합니다. 공격과 방어의 균형이 중요합니다.",
+            "first_step": "요새에서 발사되는 투사체를 구현하고 군단 캐릭터와의 충돌 시 제거 로직을 추가합니다."
+          }
+        ],
+        "recommendation_ko": "군중 시뮬레이션과 성능 최적화에 관심 있는 개발자에게 추천합니다. 많은 객체를 효율적으로 관리하는 방법을 배우기 좋습니다.",
+        "source_limitations_ko": "군단의 최대 규모, 게이트의 종류, 요새의 방어 방식 등 구체적인 게임 규칙은 소개문만으로 파악하기 어렵습니다.",
+        "name": "Crowd Dash [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://yutopialab.itch.io/crowd-dash",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 326,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 18,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }

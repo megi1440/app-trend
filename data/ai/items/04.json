@@ -18623,6 +18623,182 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-15"
+    },
+    "itch:865f915f162ad165cd20": {
+      "app_key": "itch:865f915f162ad165cd20",
+      "name": "Temple Guardian [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://zarrarhayat.itch.io/temple-guardian",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:52:02+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Sneak in, take the relic, get out. Get seen too long and you turn to stone.",
+      "analysis": {
+        "app_key": "itch:865f915f162ad165cd20",
+        "summary_ko": "사원에 잠입하여 유물을 훔쳐 탈출하는 잠입 게임입니다. 너무 오랫동안 발각된 상태로 있으면 돌로 변하는 독특한 규칙을 가지고 있습니다.",
+        "features_ko": [
+          "사원 내부를 몰래 이동하며 유물을 찾습니다.",
+          "적에게 발각되면 돌로 변하는 페널티가 적용됩니다.",
+          "유물을 획득한 후 안전하게 탈출해야 합니다."
+        ],
+        "noteworthy_ko": "잠입 게임에 '돌로 변한다'는 시간 제한적 페널티를 추가하여 긴장감을 높인 점이 흥미롭습니다. 1인 개발 시 적의 시야각과 AI 패턴 구현이 핵심입니다.",
+        "development_ko": "적의 시야각 AI 구현과 잠입 메커니즘이 핵심입니다. 돌로 변하는 상태 변화 연출과 레벨 디자인이 게임의 재미를 결정합니다.",
+        "idea_ko": "돌로 변하는 페널티를 활용하여, 돌이 된 상태에서만 통과할 수 있는 지형을 만드는 등 전략적 요소를 추가할 수 있습니다.",
+        "highlights_ko": [
+          "잠입과 시간 제한의 결합.",
+          "독특한 페널티 시스템."
+        ],
+        "systems_ko": [
+          "적 시야각 및 순찰 AI",
+          "잠입 및 은신 시스템",
+          "상태 변화(돌) 관리 시스템",
+          "레벨 디자인 및 탈출 로직"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "잠입 게임의 기본 AI 구현은 난이도가 있으나, 핵심 규칙이 명확하여 1인 개발로 충분히 구현 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "적 시야각 구현",
+            "돌로 변하는 상태 로직"
+          ],
+          "defer": [
+            "복잡한 레벨 디자인",
+            "다양한 적 유형"
+          ],
+          "risks": [
+            "AI 패턴의 단조로움",
+            "잠입 판정의 불합리함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "그림자 잠입자",
+            "concept": "빛에 노출되면 그림자가 사라져 이동할 수 없습니다. 그림자 속에서만 이동 가능한 잠입 게임입니다.",
+            "first_step": "빛과 그림자 판정 로직 구현."
+          },
+          {
+            "title": "시간 정지 도둑",
+            "concept": "움직일 때만 시간이 흐릅니다. 멈춰 있으면 적도 멈추지만, 특정 구역에서는 시간이 흐릅니다.",
+            "first_step": "시간 흐름 제어 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "잠입 게임의 기본 AI와 상태 관리 시스템을 배우기에 좋습니다. 긴장감 있는 게임을 만들고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "사원의 규모, 적의 종류, 유물 획득 방식 등 구체적인 게임 플레이 정보는 확인되지 않습니다.",
+        "name": "Temple Guardian [Free]",
+        "source": "itch",
+        "detail_url": "https://zarrarhayat.itch.io/temple-guardian",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 371,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
+    },
+    "itch:fb916228aa52bf0182a3": {
+      "app_key": "itch:fb916228aa52bf0182a3",
+      "name": "Bolt Pop [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://yutopialab.itch.io/bolt-pop",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:52:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Unscrew matching bolts. Drop layered acrylic plates. Clear every box.",
+      "analysis": {
+        "app_key": "itch:fb916228aa52bf0182a3",
+        "summary_ko": "Bolt Pop은 볼트를 풀어서 아크릴 판을 떨어뜨리는 퍼즐 게임입니다. 플레이어는 겹쳐진 아크릴 판들을 제거하기 위해 올바른 순서로 볼트를 풀어야 합니다. 모든 상자를 비우는 것이 게임의 목표입니다.",
+        "features_ko": [
+          "볼트를 클릭하여 제거하는 상호작용을 제공합니다.",
+          "볼트가 제거되면 고정되어 있던 아크릴 판이 아래로 떨어집니다.",
+          "겹쳐진 판들을 순차적으로 제거하여 화면을 비웁니다."
+        ],
+        "noteworthy_ko": "물리적인 고정 장치를 제거하여 구조물을 무너뜨리는 퍼즐 방식이 특징입니다. 볼트의 위치와 판의 무게 중심을 고려한 퍼즐 설계가 흥미롭습니다.",
+        "development_ko": "객체 간의 부모-자식 관계를 설정하여 볼트가 판을 고정하는 구조를 구현해야 합니다. 2D 물리 엔진을 활용하여 판이 떨어지는 애니메이션을 처리하는 것이 핵심입니다.",
+        "idea_ko": "볼트를 풀 때마다 판이 떨어지는 순서를 다르게 설계하여 전략적인 퍼즐을 만드는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "볼트를 제거한다는 직관적인 조작 방식을 채택했습니다.",
+          "아크릴 판이 떨어지는 시각적 피드백을 통해 퍼즐 해결의 쾌감을 제공합니다."
+        ],
+        "systems_ko": [
+          "객체 고정 및 해제 로직",
+          "2D 물리 엔진을 활용한 낙하 처리",
+          "스테이지 데이터 관리",
+          "입력 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용해야 하므로 단순 그리드 퍼즐보다 구현 난이도가 조금 높습니다. 객체 간의 고정 관계를 관리하는 데이터 구조 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "볼트 클릭 및 제거 기능",
+            "볼트와 판의 연결 관계 로직",
+            "판의 낙하 애니메이션"
+          ],
+          "defer": [
+            "다양한 재질의 판",
+            "특수 볼트(폭탄 등)",
+            "배경 음악 및 효과음"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성으로 인한 객체 겹침 현상",
+            "복잡한 스테이지 설계의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중력 반전 퍼즐",
+            "concept": "특정 볼트를 풀면 중력 방향이 바뀌어 판이 위로 떨어지게 합니다. 기존의 낙하 방식에 변화를 주어 새로운 퍼즐 경험을 제공합니다.",
+            "first_step": "전역 중력 값을 변경하는 트리거를 볼트에 추가합니다."
+          },
+          {
+            "title": "연쇄 볼트 퍼즐",
+            "concept": "하나의 볼트를 풀면 연결된 다른 볼트들도 함께 풀리는 연쇄 반응을 도입합니다. 효율적인 순서를 찾는 것이 핵심입니다.",
+            "first_step": "볼트 간의 연결 리스트를 만들어 제거 시 연쇄 호출 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진과 객체 간의 관계를 다루는 방법을 배우기에 적합합니다. 퍼즐 게임에서 시각적 피드백이 얼마나 중요한지 확인하기 좋습니다.",
+        "source_limitations_ko": "볼트의 종류, 판의 물리적 속성, 스테이지의 복잡도 등 구체적인 게임 규칙은 소개문만으로 파악하기 어렵습니다.",
+        "name": "Bolt Pop [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://yutopialab.itch.io/bolt-pop",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 338,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 14,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }

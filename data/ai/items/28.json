@@ -18149,6 +18149,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-15"
+    },
+    "itch:a40ed4418c86dcf5aa6d": {
+      "app_key": "itch:a40ed4418c86dcf5aa6d",
+      "name": "ASH & EMBER [Free]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://derek-81.itch.io/ash-and-ember",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T00:53:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Nine waves, three streets, one guard who watches you. Plays in the browser, keyboard or touch.",
+      "analysis": {
+        "app_key": "itch:a40ed4418c86dcf5aa6d",
+        "summary_ko": "ASH & EMBER는 9개의 웨이브와 3개의 거리로 구성된 게임입니다. 플레이어를 감시하는 경비병을 피해 진행하며 웹 브라우저에서 키보드나 터치로 플레이할 수 있습니다.",
+        "features_ko": [
+          "총 9개의 웨이브로 구성된 게임 진행 방식을 가집니다.",
+          "3개의 거리 환경에서 플레이가 이루어집니다.",
+          "플레이어를 감시하는 경비병 메커니즘이 존재합니다.",
+          "웹 브라우저 환경에서 키보드 및 터치 입력을 지원합니다."
+        ],
+        "noteworthy_ko": "제한된 공간과 감시자라는 요소를 통해 긴장감을 조성하는 방식이 흥미롭습니다. 짧은 호흡의 게임 디자인이 모바일 환경에 적합해 보입니다.",
+        "development_ko": "경비병의 시야각과 이동 경로 알고리즘 구현이 핵심입니다. 웨이브별 난이도 조절과 입력 반응성 최적화가 필요합니다.",
+        "idea_ko": "경비병의 시야를 일시적으로 가릴 수 있는 연막탄 아이템 추가.",
+        "highlights_ko": [
+          "감시자를 피하는 긴장감 있는 게임 플레이.",
+          "웹 기반의 접근성 높은 플랫폼 지원."
+        ],
+        "systems_ko": [
+          "경비병 AI 및 시야 시스템",
+          "웨이브 관리 시스템",
+          "입력 처리 시스템",
+          "게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "AI의 시야 시스템은 구현이 명확하며, 웨이브 기반의 구조는 개발 범위를 한정하기 좋습니다. 1인 개발자가 완성하기 적절한 규모입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동",
+            "경비병 시야 판정",
+            "웨이브 전환 로직"
+          ],
+          "defer": [
+            "복잡한 그래픽 효과",
+            "다양한 캐릭터 스킨"
+          ],
+          "risks": [
+            "AI 패턴의 단순함",
+            "플레이 타임의 짧음"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "그림자 숨기 시스템",
+            "concept": "특정 구역의 그림자 속에 있으면 경비병에게 들키지 않는 메커니즘.",
+            "first_step": "영역 기반 은신 판정 로직 구현."
+          },
+          {
+            "title": "경비병 유인하기",
+            "concept": "소리를 내어 경비병의 시선을 다른 곳으로 돌리는 기능.",
+            "first_step": "소리 발생 지점과 AI 반응 로직 연결."
+          }
+        ],
+        "recommendation_ko": "잠입 게임의 기초적인 AI 구현과 레벨 디자인을 배우기에 좋습니다. 웹 환경에서의 최적화 경험을 쌓을 수 있습니다.",
+        "source_limitations_ko": "경비병의 구체적인 행동 패턴이나 게임의 승리/패배 조건 등 상세 정보가 부족합니다.",
+        "name": "ASH & EMBER [Free]",
+        "source": "itch",
+        "detail_url": "https://derek-81.itch.io/ash-and-ember",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }
