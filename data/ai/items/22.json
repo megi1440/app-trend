@@ -21710,6 +21710,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-16"
+    },
+    "apple:6800382207": {
+      "app_key": "apple:6800382207",
+      "name": "DFAS myPay",
+      "developer": "Defense Finance & Accounting Service",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T16:27:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "myPay is the official account management system for military members, military retirees, annuitants and former spouses, and federal civilian employees (DoW, VA, HHS, DoE, USAGM). myPay displays your current pay account information and allows you to make select changes to your DFAS pay record. With myPay, YOU can: *Features may vary by Service and Status • View, print, or save pay and tax statements • Leave and Earnings Statement • Retiree and Annuitant Account Statements • Foreign Entitlements Statement • IRS Forms 1095 • IRS Form W-2 for your wages, travel and miscellaneous income • IRS Form 1099R for retiree, annuitant and former spouse • Court Orders and Debt Letters • Travel Voucher Advice of Payment Additional features will be added in later updates to the DFAS myPay mobile app.",
+      "analysis": {
+        "app_key": "apple:6800382207",
+        "summary_ko": "군인, 퇴직자 및 연방 공무원을 위한 공식 급여 관리 시스템인 myPay의 모바일 앱입니다. 사용자는 자신의 급여 및 세금 명세서를 조회, 인쇄, 저장할 수 있습니다. 또한 급여 기록과 관련된 특정 변경 사항을 관리할 수 있는 기능을 제공합니다.",
+        "features_ko": [
+          "급여 및 세금 명세서를 조회하고 인쇄하거나 저장할 수 있습니다.",
+          "퇴직자 및 연금 수령자를 위한 계좌 명세서를 제공합니다.",
+          "IRS Form W-2 및 1099R 등 세금 관련 서류를 확인할 수 있습니다.",
+          "법원 명령 및 부채 관련 통지서를 조회할 수 있습니다."
+        ],
+        "noteworthy_ko": "정부 기관의 민감한 개인 정보를 다루는 앱으로서, 높은 수준의 보안과 데이터 무결성이 요구되는 사례입니다. 일반 개발자가 구현하기에는 인증 및 보안 인프라 구축의 장벽이 매우 높습니다.",
+        "development_ko": "금융 및 개인 정보 보호를 위한 강력한 암호화 기술과 다중 인증(MFA) 시스템이 필수적입니다. 정부 시스템과의 안정적인 데이터 연동이 핵심이며, 보안 감사 및 규정 준수(Compliance)를 위한 테스트 부담이 매우 큽니다.",
+        "idea_ko": "개인 개발자가 직접 구현하기에는 보안 리스크가 크므로, 공공 데이터 API를 활용한 '개인 자산 관리 대시보드' 형태의 학습용 프로젝트를 권장합니다.",
+        "highlights_ko": [
+          "공식적인 급여 및 세금 서류를 모바일에서 즉시 확인할 수 있는 접근성을 제공합니다.",
+          "다양한 신분(군인, 퇴직자, 공무원)에 맞춘 맞춤형 서류 조회 기능을 지원합니다."
+        ],
+        "systems_ko": [
+          "보안 인증 및 세션 관리 시스템",
+          "PDF 문서 생성 및 뷰어 시스템",
+          "데이터 암호화 및 전송 시스템",
+          "사용자 권한 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 및 개인 정보 보안 규정을 준수해야 하며, 정부 기관 시스템과의 연동은 개인 개발자가 접근하기 매우 어렵고 책임 소재가 분명해야 하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 로그인 및 인증",
+            "문서 조회 및 뷰어"
+          ],
+          "defer": [
+            "실시간 급여 변경 기능",
+            "부채 관리 기능"
+          ],
+          "risks": [
+            "개인 정보 유출 및 보안 사고",
+            "정부 데이터 연동의 기술적 제약"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 세금 서류 보관함",
+            "concept": "사용자가 직접 업로드한 세금 서류를 안전하게 분류하고 관리하는 앱입니다. 로컬 암호화를 통해 개인 정보 보호를 강조합니다.",
+            "first_step": "파일 선택 및 로컬 저장소에 암호화하여 저장하는 기능을 구현합니다."
+          },
+          {
+            "title": "급여 변화 추적기",
+            "concept": "사용자가 수동으로 입력한 급여 데이터를 바탕으로 연간 소득 변화를 그래프로 보여줍니다. 세금 공제액을 시각화합니다.",
+            "first_step": "급여 데이터를 입력받아 차트로 출력하는 간단한 대시보드를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "보안이 중요한 앱에서 데이터를 어떻게 안전하게 다루는지, 그리고 복잡한 문서 구조를 어떻게 모바일 환경에 최적화하여 보여주는지 학습할 수 있습니다. 다만, 실제 금융 앱 개발은 전문적인 보안 지식 없이는 비추천합니다.",
+        "source_limitations_ko": "소개문에는 인증 방식(생체 인식 등), 데이터 전송 프로토콜, 서버 인프라에 대한 정보가 전혀 없습니다. 실제 구현을 위해서는 정부 기관의 공식 API 가이드라인이 필요합니다.",
+        "name": "DFAS myPay",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/dfas-mypay/id6800382207",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 63,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }

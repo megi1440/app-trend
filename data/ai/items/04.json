@@ -18799,6 +18799,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-16"
+    },
+    "apple:1527063669": {
+      "app_key": "apple:1527063669",
+      "name": "Four | Buy Now, Pay Later",
+      "developer": "Four Technologies, Inc",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/four-buy-now-pay-later/id1527063669",
+      "data_date": "2026-12-16",
+      "analysed_at": "2026-12-16T16:27:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "FOUR MAKES ONLINE SHOPPING SIMPLE, FLEXIBLE, AND REWARDING. Buy now, pay later at hundreds of online retailers. Split your purchase into 4 easy payments—paid every two weeks—so you can shop what you love while staying on budget. Manage every order in one shopping app and enjoy a faster, smoother checkout experience. Upgrade to Four+ for access to exclusive stores, special offers, and more ways to shop online. WHY SHOP WITH FOUR? • PAY IN 4 INSTALLMENTS Split payments over time with clear schedules so you know exactly what’s due and when. • FLEXIBLE PAYMENT PLANS Stay on budget with predictable due dates and helpful payment reminders. • ONE SHOPPING APP FOR EVERYTHING Browse partner stores, track orders, and manage your payment methods in one place. HOW FOUR WORKS 1. DOWNLOAD the Four shopping app and sign up in minutes. 2. SHOP ONLINE at your favorite Four partner retailers. 3. TAP “PAY WITH FOUR” at the bottom of your screen when you’re ready to check out. 4. PAY EVERY TWO WEEKS — your first payment today, the rest in 2-week intervals. WHY USERS CHOOSE FOUR • Quick and easy sign-up process • Access to hundreds of online shopping options • Manage your installment plans and track spending • Get notified before each payment is due • Works with top online retailers for a seamless checkout DOWNLOAD FOUR TODAY and discover a better way to shop online—buy now, pay later in 4 installments, and stay in control of your spending. Users must be 18 or older, a U.S. resident, and meet additional eligibility requirements. Not available in NM. By using the Four app, you agree to Four’s User Agreement and Privacy Policy. https://www.paywithfour.com/legal/user-agreement https://www.paywithfour.com/legal/privacy-policy",
+      "analysis": {
+        "app_key": "apple:1527063669",
+        "summary_ko": "온라인 쇼핑 시 구매 금액을 4회에 걸쳐 분할 납부할 수 있는 '선구매 후결제(BNPL)' 서비스 앱입니다. 사용자는 제휴 쇼핑몰에서 상품을 구매하고 정해진 일정에 따라 결제를 분할할 수 있습니다. 앱 내에서 주문 관리, 결제 일정 확인 및 알림 기능을 제공하여 예산 관리를 돕습니다.",
+        "features_ko": [
+          "구매 금액을 2주 간격으로 4회 분할 납부할 수 있는 결제 방식을 제공합니다.",
+          "제휴 쇼핑몰을 브라우징하고 결제 시 'Pay with Four'를 선택하여 결제할 수 있습니다.",
+          "결제 예정일과 금액을 확인할 수 있는 스케줄 관리 기능을 제공합니다.",
+          "결제일 전 알림을 통해 연체를 방지하는 기능을 포함합니다.",
+          "모든 주문 내역과 결제 수단을 한곳에서 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "결제 시스템과 사용자 예산 관리 기능을 결합하여 구매 전환율을 높이는 비즈니스 모델이 핵심입니다. 결제 주기 관리와 알림 시스템은 사용자 경험을 유지하는 데 매우 중요한 요소입니다.",
+        "development_ko": "결제 게이트웨이(PG) 연동 및 금융 거래의 안정성이 최우선입니다. 분할 납부 로직과 연체 관리 시스템을 구현해야 하며, 사용자 신용 정보와 관련된 데이터 처리가 필요합니다. 금융 규제 준수 및 보안 테스트가 개발의 큰 비중을 차지합니다.",
+        "idea_ko": "개인 개발자라면 결제 기능 대신, 사용자의 지출 습관을 기록하고 예산을 관리하는 '지출 계획 도우미' 앱을 만드는 것이 실현 가능합니다.",
+        "highlights_ko": [
+          "복잡한 분할 납부 일정을 직관적인 UI로 제공하여 사용자의 예산 관리를 돕습니다.",
+          "결제 전 알림 기능을 통해 사용자가 계획적인 소비를 할 수 있도록 유도합니다."
+        ],
+        "systems_ko": [
+          "결제 게이트웨이 연동 시스템",
+          "결제 스케줄링 및 알림 엔진",
+          "사용자 주문 및 결제 이력 관리 시스템",
+          "데이터 보안 및 암호화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 결제 시스템을 직접 구현하는 것은 높은 보안 수준과 법적 규제 준수가 필요하며, 개인 개발자가 PG사와 직접 계약하여 시스템을 구축하는 것은 매우 어렵기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "지출 기록 및 예산 설정",
+            "결제 예정일 알림"
+          ],
+          "defer": [
+            "실제 결제 게이트웨이 연동",
+            "신용 평가 시스템"
+          ],
+          "risks": [
+            "금융 데이터 보안 사고",
+            "결제 로직의 오류로 인한 금전적 손실"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "할부 계산기",
+            "concept": "사용자가 구매하려는 상품 가격을 입력하면, 다양한 할부 조건에 따른 월 납부액을 계산해 주는 도구입니다. 예산 범위 내 구매인지 판단해 줍니다.",
+            "first_step": "가격과 할부 개월 수를 입력받아 월 납부액을 계산하는 간단한 UI를 구현합니다."
+          },
+          {
+            "title": "지출 알림 캘린더",
+            "concept": "고정 지출이나 할부 결제일을 캘린더에 등록하고, 결제일 전날 알림을 보내주는 앱입니다. 지출 계획을 시각화합니다.",
+            "first_step": "캘린더 라이브러리를 사용하여 결제일을 등록하고 로컬 알림을 설정하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "사용자의 지출 데이터를 관리하는 앱의 UI/UX 설계와 알림 시스템 구현을 배우기에 좋습니다. 다만, 실제 결제 시스템을 다루는 것은 전문적인 금융 서비스 개발 환경이 필요하므로 학습용으로만 접근하세요.",
+        "source_limitations_ko": "소개문에는 결제 승인 프로세스, 신용 확인 절차, PG사 연동 방식에 대한 기술적 세부 사항이 없습니다. 실제 금융 앱 개발을 위해서는 관련 법규 및 보안 표준(PCI-DSS 등)에 대한 별도의 학습이 필요합니다.",
+        "name": "Four | Buy Now, Pay Later",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/four-buy-now-pay-later/id1527063669",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 89,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-16"
     }
   }
 }
