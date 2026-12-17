@@ -19021,6 +19021,366 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "itch:6c6e4e048364f10ed36b": {
+      "app_key": "itch:6c6e4e048364f10ed36b",
+      "name": "Growing Mr. Lumber [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://lovfall.itch.io/growing-mr-lumber",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:57:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A relaxing incremental game about growing Mr. Lumber into the clouds. Chop trees, mine rocks, and harvest crops.",
+      "analysis": {
+        "app_key": "itch:6c6e4e048364f10ed36b",
+        "summary_ko": "나무꾼을 구름까지 성장시키는 방치형 시뮬레이션 게임입니다. 나무를 베고, 광석을 캐고, 작물을 수확하며 자원을 얻습니다. 점진적으로 성장하는 재미를 강조한 게임입니다.",
+        "features_ko": [
+          "나무를 베어 자원을 획득합니다.",
+          "광석을 채굴하여 추가 자원을 얻습니다.",
+          "작물을 수확하여 수익을 창출합니다.",
+          "나무꾼을 점진적으로 성장시킵니다."
+        ],
+        "noteworthy_ko": "방치형 게임의 핵심인 자원 순환 구조가 잘 드러나 있습니다. 단순한 클릭커 요소와 성장 요소의 결합이 개발 관점에서 구현하기 좋은 모델입니다.",
+        "development_ko": "데이터 저장 및 로드 시스템이 가장 중요합니다. 자원 획득과 성장 수치 계산을 위한 밸런스 설계가 필요합니다. UI를 통해 성장 과정을 시각적으로 보여주는 것이 핵심입니다.",
+        "idea_ko": "성장 단계에 따라 나무꾼의 외형이 변화하거나 새로운 도구를 얻는 시각적 보상을 강화하는 아이디어를 추천합니다.",
+        "highlights_ko": [
+          "자원 채집과 성장이 결합된 방치형 루프.",
+          "구름까지 성장한다는 명확한 목표 제시."
+        ],
+        "systems_ko": [
+          "자원 데이터 관리 시스템",
+          "자동 채집 타이머 로직",
+          "성장 수치 계산 엔진",
+          "UI 상태 업데이트 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "방치형 게임은 복잡한 물리 엔진이나 실시간 반응이 필요 없어 1인 개발자가 구현하기에 가장 적합한 장르입니다. 데이터 관리와 UI 구성만으로도 충분히 완성도 있는 결과물을 만들 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "자원 클릭 및 획득 로직",
+            "성장 수치 저장 시스템",
+            "기본 UI 구성"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "클라우드 저장 기능"
+          ],
+          "risks": [
+            "성장 밸런스 붕괴",
+            "콘텐츠 부족으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "나무꾼의 계절 변화",
+            "concept": "계절에 따라 수확 가능한 작물과 나무의 종류가 변하는 시스템. 계절별로 특수 자원을 얻어 나무꾼을 더 빠르게 성장시킵니다.",
+            "first_step": "시간 흐름에 따른 자원 테이블 변경 로직 구현."
+          },
+          {
+            "title": "자동화 기계 도입",
+            "concept": "나무꾼이 직접 일하는 대신 자동화 기계를 설치하여 효율을 높이는 시스템. 기계 업그레이드를 통해 방치 효율을 극대화합니다.",
+            "first_step": "자동 채집기 오브젝트와 자원 획득 로직 연결."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 데이터 구조와 UI 연동을 배우기에 매우 좋습니다. 밸런스 조절의 중요성을 체감할 수 있는 좋은 프로젝트입니다.",
+        "source_limitations_ko": "성장 수치의 구체적인 공식, 게임 내 재화의 종류, 업그레이드 트리 등에 대한 상세 정보는 없습니다.",
+        "name": "Growing Mr. Lumber [Free] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://lovfall.itch.io/growing-mr-lumber",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 308,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "google:appinventor.ai_agiapplications.CountYourSteps": {
+      "app_key": "google:appinventor.ai_agiapplications.CountYourSteps",
+      "name": "歩数計 - カロリーカウンター",
+      "developer": "AGI Applications",
+      "source": "google",
+      "country": "JP",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=appinventor.ai_agiapplications.CountYourSteps&hl=ja&gl=JP",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:59:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "使いやすい歩数計アプリを使って、アクティブに活動してフィットネス目標を達成しましょう。 当社の歩数追跡アプリは、最新のテクノロジーを使用して、歩数、距離、消費カロリーを正確に追跡します。 さらに、毎日の歩数目標を設定し、時間の経過とともに進捗状況を追跡することもできます。 使いやすいインターフェイスとカスタマイズ可能な機能を使用して、エクスペリエンスをカスタマイズして独自のものにすることができます。 初心者でも経験豊富なフィットネス愛好家でも、私たちのアプリは健康とウェルネスの向上を目指す人に最適です。 私たちのアプリの主な機能は次のとおりです。 ・最新技術による正確な歩数登録 • カスタマイズ可能な毎日の歩数目標 • 詳細なグラフと統計を使用して、時間の経過とともに進行状況を監視します • ユーザーフレンドリーなインターフェースとカスタマイズ可能な機能 • 距離と消費カロリーを追跡 • アプリを開かなくても、携帯電話の通知で進行状況を確認できます。 • 最も正確な結果が得られるようにステップ サイズを調整します。 • 開発チームからサポートとアドバイスを受けてください。 私たちはあなたのフィットネスの旅をお手伝いする準備ができています。 毎日 10,000 歩歩くと、次のような多くの潜在的な健康上の利点が得られます。 • 体の健康状態の改善: ウォーキングなどの定期的な運動は、体を強化するのに役立ちます。 • 消費カロリーの増加: ウォーキングは、カロリーの消費と減量の促進に役立つ、負荷の少ない有酸素運動です。 歩数が増えるほど、より多くのカロリーが消費されます。 • 気分と精神的健康の改善: ウォーキングなどの運動は、ストレス、不安、うつ病を軽減し、気分と全体的な精神的健康を改善するのに役立ちます。 10,000 歩はすべての人にとって適切な目標ではないかもしれませんが、身体活動レベルを高め、全体的な健康状態を改善したいと考えている人にとっては有用なガイドラインとなります。 さらに、歩数計アプリを使用して歩数を追跡すると、1 日を通じてよりアクティブに活動するよう動機づけられ、時間の経過とともに進捗状況を追跡できます。 では、なぜ待つのでしょうか？ 今すぐ歩数計アプリをダウンロードして、フィットネス目標の達成を始めましょう。 当社の広範な追跡機能とサポート機能により、健康を維持するために必要なものがすべて揃っています。 当社のアプリは新機能や改善点で定期的に更新されるため、最新の歩数計アプリを安心してご使用いただけます。 ウォーキング: 歩数計ダイエットはあなたの活動を正確に追跡するので、どれだけ進んだかを確認できます。 今すぐ歩数計アプリをダウンロードして、フィットネス目標を達成するために歩数の追跡を始めてください。",
+      "analysis": {
+        "app_key": "google:appinventor.ai_agiapplications.CountYourSteps",
+        "summary_ko": "이 앱은 사용자의 일상적인 활동을 추적하여 건강 관리를 돕는 보수계 앱입니다. 걸음 수, 이동 거리, 소모 칼로리를 정확하게 측정하고 통계 그래프를 제공합니다. 사용자는 목표를 설정하고 자신의 건강 상태를 지속적으로 모니터링할 수 있습니다.",
+        "features_ko": [
+          "최신 기술을 활용하여 사용자의 걸음 수를 정확하게 측정합니다.",
+          "매일 달성할 수 있는 개인별 걸음 수 목표를 설정할 수 있습니다.",
+          "상세한 그래프와 통계를 통해 시간 경과에 따른 활동 변화를 확인합니다.",
+          "이동 거리와 소모 칼로리를 자동으로 계산하여 보여줍니다.",
+          "앱을 실행하지 않아도 알림을 통해 현재 진행 상황을 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "건강 데이터의 시각화와 사용자 동기 부여를 위한 목표 설정 기능이 핵심입니다. 개인 개발자 입장에서는 센서 데이터의 노이즈를 어떻게 처리하고 정확도를 높일지가 가장 흥미로운 기술적 과제입니다.",
+        "development_ko": "기기 내 가속도 센서 및 자이로 센서 데이터를 실시간으로 수집하고 처리하는 기술이 필요합니다. 배터리 소모를 최소화하면서 백그라운드에서 동작하도록 구현하는 것이 중요합니다. 다양한 기기 환경에서의 센서 보정 테스트가 필수적입니다.",
+        "idea_ko": "사용자의 활동량에 따라 캐릭터가 성장하는 게임화된 보수계 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "데이터 시각화: 상세한 통계 그래프를 통해 활동 내역을 직관적으로 확인합니다.",
+          "사용자 맞춤형 설정: 보폭 조절 및 목표 설정을 통해 개인화된 경험을 제공합니다."
+        ],
+        "systems_ko": [
+          "센서 데이터 수집 및 필터링 시스템",
+          "데이터베이스 기반 활동 기록 저장",
+          "백그라운드 서비스 및 알림 시스템",
+          "데이터 시각화 차트 엔진",
+          "사용자 설정 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "센서 데이터 활용은 표준 API가 잘 갖춰져 있어 구현 난이도는 낮으나, 정확도 보정과 배터리 최적화는 지속적인 테스트가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "걸음 수 측정 및 표시",
+            "일일 목표 설정",
+            "기본 통계 화면"
+          ],
+          "defer": [
+            "소셜 공유 기능",
+            "전문적인 건강 조언 제공"
+          ],
+          "risks": [
+            "기기별 센서 성능 차이로 인한 측정 오차",
+            "백그라운드 프로세스 강제 종료 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "성장형 펫 보수계",
+            "concept": "걸음 수에 따라 펫이 성장하고 진화하는 게임 요소를 결합합니다. 활동량이 곧 펫의 경험치가 됩니다.",
+            "first_step": "걸음 수 데이터와 펫 이미지 상태를 연결하는 로직 구현."
+          },
+          {
+            "title": "산책 경로 기록기",
+            "concept": "걸음 수와 함께 GPS를 활용하여 산책한 경로를 지도에 기록하고 공유합니다.",
+            "first_step": "GPS 위치 정보 수집 및 경로 선 그리기 구현."
+          }
+        ],
+        "recommendation_ko": "센서 데이터 처리와 백그라운드 서비스 구현을 배우기에 매우 좋은 프로젝트입니다. 건강 관련 앱은 사용자의 지속적인 참여를 유도하는 UI/UX 설계가 중요함을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에 언급된 '최신 기술'의 구체적인 구현 방식이나 데이터의 외부 서버 전송 여부, 보안 정책은 확인되지 않습니다.",
+        "name": "歩数計 - カロリーカウンター",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=appinventor.ai_agiapplications.CountYourSteps&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "google:com.wastickerkit.stickerkit": {
+      "app_key": "google:com.wastickerkit.stickerkit",
+      "name": "スタンプ祭り – 毎日配布＆全部無料",
+      "developer": "StickerTech",
+      "source": "google",
+      "country": "JP",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wastickerkit.stickerkit&hl=ja&gl=JP",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:59:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "🎍✨ 新年のトークをもっと華やかに、もっと楽しく！ 「スタンプ祭り – 毎日配布＆全部無料」へようこそ！ 新年のごあいさつやお祝いにぴったりの、かわいい無料スタンプが盛りだくさん！🎊 お正月らしい華やかなデザインから、かわいい動物やキャラクター、毎日の会話で使いやすいスタンプまで、豊富な種類を取り揃えています。 家族や友達、大切な人との新年のトークに、お気に入りのスタンプを添えてみませんか？🧧 🎍 **新年・お正月スタンプがいっぱい！** 新しい一年の始まりを彩る、さまざまなお正月スタンプをご用意しました！ ・「あけましておめでとうございます」などの新年のごあいさつ ・「今年もよろしくお願いします」などの新年メッセージ ・門松、鏡餅、だるまなどのお正月らしいデザイン ・干支やかわいい動物をモチーフにしたスタンプ ・家族や友達に送りたくなるお祝いスタンプ ・新年の気持ちを伝えるかわいいリアクション 華やかで縁起の良いスタンプを使って、新年のメッセージをもっと楽しく、心温まるものにしましょう！🌅 🎊 **豊富なジャンルのかわいいスタンプ！** お正月だけでなく、毎日のトークで使えるスタンプもたくさん！ ・🌸 新年・お正月のごあいさつ ・🐰 かわいい動物・キャラクター ・💌 ありがとう・よろしく・おつかれさま ・☀️ おはよう・こんにちは・おやすみ ・🎂 誕生日・お祝い・記念日 ・💕 気持ちを伝えるかわいいスタンプ かわいいデザインから、日常で使いやすいあいさつまで、さまざまなシーンにぴったりのスタンプが見つかります。 ✨ **新しいスタンプが続々登場！** 季節やイベントに合わせた新しいスタンプをスピーディーに追加！ 新年の特別なスタンプはもちろん、毎日の会話で使いたくなるデザインも続々登場します。 いつアプリを開いても、新しいお気に入りに出会える楽しさをお届けします！ 🆓 **すべて無料！気軽に楽しめる！** スタンプはすべて無料でダウンロードできます！ お気に入りのスタンプを見つけて、気軽に楽しみましょう。 登録不要で、好きなスタンプをいつでもチェック！ 毎日のトークをもっとかわいく、もっと楽しく彩ります🎁 💡 **こんな方におすすめ！** ・🎍 新年やお正月のごあいさつに使えるスタンプを探している方 ・🧧 かわいいお正月スタンプをたくさん楽しみたい方 ・🐰 動物やかわいいキャラクターが好きな方 ・💌 家族や友達とのトークをもっと楽しくしたい方 ・✨ 新しいスタンプをいち早くチェックしたい方 ・🆓 無料でたくさんのスタンプを使いたい方 🎊 **新しい一年も、スタンプ祭りと一緒に！** 新年のごあいさつも、毎日の何気ない会話も、お気に入りのスタンプでもっと楽しく！ 家族や友達、大切な人とのつながりを、かわいいスタンプで彩りましょう。 🎍 さあ、今すぐ「スタンプ祭り」を楽しんでみませんか？ あなたのお気に入りが、きっと見つかります！✨",
+      "analysis": {
+        "app_key": "google:com.wastickerkit.stickerkit",
+        "summary_ko": "スタンプ祭り는 메신저 대화에서 사용할 수 있는 다양한 무료 스티커를 제공하는 앱입니다. 새해 인사, 동물, 캐릭터 등 일상 대화에 활용하기 좋은 풍부한 디자인의 스티커를 매일 업데이트합니다. 별도의 회원가입 없이 누구나 무료로 다운로드하여 사용할 수 있으며, 계절이나 이벤트에 맞춘 스티커를 빠르게 확인할 수 있습니다.",
+        "features_ko": [
+          "새해 인사, 동물, 캐릭터 등 다양한 테마의 스티커를 제공합니다.",
+          "매일 새로운 스티커가 추가되어 지속적인 콘텐츠 업데이트를 지원합니다.",
+          "회원가입 절차 없이 즉시 스티커를 다운로드하여 사용할 수 있습니다.",
+          "일상적인 대화에서 활용 가능한 다양한 감정 표현 스티커를 포함합니다."
+        ],
+        "noteworthy_ko": "사용자 편의성을 위해 회원가입을 배제하고 즉각적인 접근성을 강조한 점이 인상적입니다. 콘텐츠 중심의 앱으로서 매일 새로운 디자인을 제공하여 사용자의 재방문을 유도하는 전략이 효과적입니다.",
+        "development_ko": "핵심 기술은 이미지 리소스 관리와 효율적인 다운로드 시스템입니다. 콘텐츠 제작 부담은 높으나, 앱 구조 자체는 단순합니다. 테스트 시 다양한 기기에서의 이미지 로딩 속도와 메신저 앱과의 연동 호환성을 확인해야 합니다.",
+        "idea_ko": "사용자가 직접 찍은 사진을 스티커로 변환해주는 '나만의 스티커 만들기' 기능을 추가하여 사용자 참여를 유도하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "모든 스티커가 무료로 제공되어 사용자의 진입 장벽이 매우 낮습니다.",
+          "시즌별 테마를 반영하여 대화의 즐거움을 더해주는 디자인을 제공합니다."
+        ],
+        "systems_ko": [
+          "이미지 리소스 관리 및 CDN 연동",
+          "스티커 카테고리 분류 시스템",
+          "사용자 다운로드 및 즐겨찾기 관리",
+          "푸시 알림(신규 스티커 알림)"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "이미지 리소스를 관리하고 사용자에게 제공하는 단순한 구조이므로 1인이 구현하기에 매우 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "스티커 목록 표시",
+            "이미지 다운로드 기능",
+            "카테고리 필터링"
+          ],
+          "defer": [
+            "사용자 제작 스티커 기능",
+            "소셜 공유 기능",
+            "푸시 알림 시스템"
+          ],
+          "risks": [
+            "이미지 저작권 문제",
+            "서버 트래픽 비용"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스티커 조합기",
+            "concept": "여러 스티커를 조합하여 하나의 새로운 스티커를 만드는 기능입니다. 사용자의 창의성을 발휘할 수 있습니다.",
+            "first_step": "이미지 합성 라이브러리를 사용하여 두 개의 이미지를 하나로 합치는 기능을 구현합니다."
+          },
+          {
+            "title": "오늘의 추천 스티커",
+            "concept": "사용자의 대화 상황이나 날씨에 맞춰 스티커를 추천해주는 큐레이션 서비스입니다.",
+            "first_step": "날씨 API를 연동하여 날씨에 맞는 카테고리의 스티커를 상단에 노출하는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "콘텐츠 관리 시스템과 이미지 최적화 기술을 배우고 싶은 개발자에게 추천합니다. 단순한 기능으로 시작하여 점진적으로 기능을 확장하기 좋은 프로젝트입니다.",
+        "source_limitations_ko": "소개문에는 스티커의 저작권 확보 방식이나 이미지 파일의 형식, 메신저 앱과의 구체적인 연동 방식(API 사용 여부 등)이 명시되어 있지 않아 검증이 필요합니다.",
+        "name": "スタンプ祭り – 毎日配布＆全部無料",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.wastickerkit.stickerkit&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "google:com.mobile.uhc": {
+      "app_key": "google:com.mobile.uhc",
+      "name": "UnitedHealthcare",
+      "developer": "UNITED HEALTHCARE SERVICES, INC.",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.mobile.uhc&hl=en&gl=US",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T05:01:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "† Not all UHC plans are currently supported by the app, not all features are available for every plan Managing health care on the go just got easier with the UnitedHealthcare app! It's designed to save you time by providing easy access to your information. Features available are based on your personal health plan and can include: Find and Manage Providers - Find doctors, specialists, or health care facilities with our guided and location-based search. - Save your favorite doctors or facilities for easy access. Manage Claims† - Review your claims by member, provider, status, facility, service or date. - Review your claims payment breakdown and Explanation of Benefits. ID Card - Never lose your insurance card again! View and share your ID card. View Cost Estimates† - Know how much you could pay for treatments and specialty services. Reference Copays, deductibles, and out-of-pocket expenses† - View your copay, deductible, and out-of-pocket expenses. View Account Balances† - Know your health reimbursement, flexible spending, and Optum Bank health savings account balances. Easily Sign In - Use HealthSafe ID™ (a new, enhanced login that lets you access nearly all UnitedHealthcare digital tools with one username and password) to securely access your app. - Never forget your password again with fingerprint login. Manage Your Health† - View personalized recommendations for preventative care.",
+      "analysis": {
+        "app_key": "google:com.mobile.uhc",
+        "summary_ko": "UnitedHealthcare 앱은 사용자가 이동 중에도 자신의 건강 보험 정보를 쉽게 관리할 수 있도록 돕는 도구입니다. 보험 가입자는 의료 서비스 제공자를 찾고, 보험 청구 내역을 검토하며, 비용 견적을 확인할 수 있습니다. 또한 디지털 ID 카드를 보관하고 개인화된 예방 치료 권장 사항을 제공받는 등 건강 관리를 효율화합니다.",
+        "features_ko": [
+          "위치 기반 검색을 통해 의사, 전문의 또는 의료 시설을 찾고 즐겨찾기에 저장할 수 있습니다.",
+          "멤버, 제공자, 상태, 서비스 유형별로 보험 청구 내역과 혜택 설명서를 검토할 수 있습니다.",
+          "디지털 ID 카드를 앱 내에서 확인하고 공유하여 분실 위험을 방지합니다.",
+          "치료 및 전문 서비스에 대한 예상 비용과 본인 부담금을 조회할 수 있습니다.",
+          "건강 상환금, 유연 지출 계좌 등 계정 잔액을 실시간으로 확인합니다.",
+          "HealthSafe ID를 통해 하나의 계정으로 통합 로그인하고 지문 인식을 지원합니다."
+        ],
+        "noteworthy_ko": "보험사의 방대한 데이터를 사용자 친화적인 모바일 인터페이스로 변환하여 복잡한 행정 절차를 간소화한 점이 흥미롭습니다. 특히 비용 견적과 청구 내역의 투명한 공개는 사용자 신뢰를 높이는 핵심 요소로 추정됩니다.",
+        "development_ko": "보안이 최우선인 금융·의료 데이터 연동이 핵심이며, 다양한 보험 플랜별로 기능을 동적으로 노출하는 구조가 필요합니다. 서버와의 실시간 데이터 동기화 및 민감 정보 암호화 처리가 중요하며, 사용자 경험을 위해 직관적인 대시보드 설계가 필수적입니다.",
+        "idea_ko": "사용자의 건강 기록과 보험 혜택을 연동하여, 특정 질환 예방을 위한 맞춤형 건강 관리 체크리스트를 제공하는 기능이 유용할 것입니다.",
+        "highlights_ko": [
+          "개인화된 건강 플랜에 맞춘 맞춤형 정보 제공 기능을 갖추고 있습니다.",
+          "보험 청구부터 비용 확인까지 건강 관리의 전 과정을 앱 하나로 통합했습니다."
+        ],
+        "systems_ko": [
+          "사용자 인증 및 보안 관리 시스템",
+          "보험 데이터 연동 API 인터페이스",
+          "위치 기반 검색 및 지도 연동 시스템",
+          "개인화된 데이터 대시보드 UI",
+          "실시간 알림 및 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "개인 개발자가 실제 보험사 데이터베이스와 연동하는 것은 불가능하며, 보안 규정 준수와 민감 정보 처리의 난이도가 매우 높습니다. 단순 UI 구현을 넘어선 데이터 무결성 확보가 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용자 프로필 및 보험 정보 입력",
+            "청구 내역 리스트 조회",
+            "디지털 카드 이미지 저장 및 표시"
+          ],
+          "defer": [
+            "실시간 비용 견적 계산",
+            "위치 기반 병원 검색",
+            "복잡한 계좌 잔액 연동"
+          ],
+          "risks": [
+            "개인정보 유출 및 보안 취약점",
+            "데이터 동기화 오류로 인한 정보 불일치"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "보험 혜택 알림이",
+            "concept": "사용자가 가입한 보험 정보를 입력하면, 놓치기 쉬운 건강 검진 시기나 혜택을 푸시 알림으로 알려줍니다.",
+            "first_step": "사용자가 직접 혜택 항목을 입력하고 알림 주기를 설정하는 기능을 구현합니다."
+          },
+          {
+            "title": "의료비 지출 기록장",
+            "concept": "보험 청구와 별개로 사용자가 직접 병원 방문 기록과 지출 비용을 기록하여 연간 의료비 통계를 시각화합니다.",
+            "first_step": "날짜, 병원명, 비용을 입력하고 월별 합계를 보여주는 리스트를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "복잡한 데이터를 구조화하여 사용자에게 필요한 정보만 선별해 보여주는 정보 설계 방식을 배우기에 좋습니다. 다만, 실제 의료·금융 앱 개발은 높은 보안 전문성이 요구되므로 학습용으로만 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 API 연동 방식이나 보안 기술 사양, 실제 보험사 데이터와의 통신 규격이 명시되어 있지 않습니다. 또한 모든 보험 플랜이 지원되지 않는다는 점으로 보아 데이터 파편화 문제가 존재할 것으로 보입니다.",
+        "name": "UnitedHealthcare",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.mobile.uhc&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 88,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
     }
   }
 }

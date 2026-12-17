@@ -19481,6 +19481,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "google:ai.nousresearch.hermes.mobile": {
+      "app_key": "google:ai.nousresearch.hermes.mobile",
+      "name": "Hermes Agent",
+      "developer": "Nous Research Inc.",
+      "source": "google",
+      "country": "US",
+      "category": "app_productivity",
+      "detail_url": "https://play.google.com/store/apps/details?id=ai.nousresearch.hermes.mobile&hl=en&gl=US",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:59:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Hermes Mobile is the app version of Hermes Agent, the open source AI agent from Nous Research. Setup couldn’t be simpler: sign in with Apple or Google, pick a plan, and your agent spins up on Hermes Cloud automatically. Then just give it a name and start chatting. Send your agent a task from your phone, and it gets to work while you're away from your desk. It can search the web, write and run code, edit files, make images and use the apps you connect, and it remembers what you tell it. When a task is done or your agent needs your approval, you get a notification, and you can reply or approve from the notification. • Live voice lets you talk to your agent hands-free, and you can send voice messages too. • Share links, photos, videos and files to any agent from another app. • Your agent can use apps like Notion, Slack, Asana and Canva once you connect them. • Set up routines that run on a schedule, like a briefing every morning. • Create more agents, each with its own name, picture, skills and memory, and put several in one group chat. • A Live Activity on your Lock Screen and in the Dynamic Island shows which agents are working. • Siri, Shortcuts, Control Center and the Action button can start a chat or live voice. With your permission, your agents can work with what's on your iPhone: calendars, reminders, contacts, location, alarms and timers, and Apple Health. Each agent starts with no access, and you choose what it can use, agent by agent. Apple Health access lets an agent answer questions about your sleep or workouts and log what you ask, like water or a meal. Hermes Mobile never changes or deletes existing Health data. You can also lock the app with Face ID. Hermes Agent can also run on your own computer or server. If you already run it, connect the app over your home Wi-Fi, Tailscale, HTTPS or SSH, and your agents, chats, skills and memory are all there. You can add Hermes Cloud machines and your own servers side by side, and every agent shows up in one list. Chats stay in sync with Hermes Desktop, so you can start a conversation at your computer and continue it on your phone. Each chat can use a different model, and you can connect a model provider account you already have. Skills, plugins, MCP servers, API keys and the config file each have their own screen, so you can manage Hermes from your phone. Notification previews are encrypted on your Hermes and decrypted on your phone. Download Hermes Mobile and put your agent to work from anywhere.",
+      "analysis": {
+        "app_key": "google:ai.nousresearch.hermes.mobile",
+        "summary_ko": "Hermes Mobile은 Nous Research의 오픈 소스 AI 에이전트인 Hermes Agent를 모바일에서 활용할 수 있게 해주는 생산성 도구입니다. 사용자는 에이전트를 생성하고 이름을 붙여 웹 검색, 코드 작성, 파일 편집, 이미지 생성 등의 작업을 지시할 수 있습니다. 에이전트는 사용자가 오프라인일 때도 작업을 수행하며, 완료 시 알림을 통해 보고합니다. 또한 Notion, Slack 등 외부 앱과 연동하거나 Siri 및 단축어를 통해 음성으로 제어할 수 있습니다.",
+        "features_ko": [
+          "사용자의 지시에 따라 웹 검색, 코드 작성, 파일 편집 및 이미지 생성을 수행합니다.",
+          "Notion, Slack, Asana, Canva 등 외부 서비스와 연동하여 작업을 자동화합니다.",
+          "음성 대화 기능을 통해 핸즈프리로 에이전트와 소통할 수 있습니다.",
+          "사용자의 일정에 맞춰 정기적인 브리핑이나 루틴을 실행할 수 있습니다.",
+          "Apple Health와 연동하여 수면이나 운동 데이터를 기록하고 질문에 답변합니다.",
+          "로컬 서버나 데스크톱 버전과 연동하여 채팅 기록과 설정을 동기화합니다."
+        ],
+        "noteworthy_ko": "이 앱은 로컬 서버와 클라우드 환경을 동시에 지원하며, 에이전트별로 권한을 세밀하게 제어할 수 있다는 점이 흥미롭습니다. 특히 사용자의 로컬 데이터와 클라우드 AI를 연결하는 하이브리드 구조를 채택하여 개인화된 자동화 경험을 제공합니다.",
+        "development_ko": "핵심 기술은 LLM 기반의 에이전트 오케스트레이션과 외부 API 연동입니다. 콘텐츠 제작 부담은 낮으나, 다양한 외부 서비스와의 안정적인 API 연결 및 데이터 동기화 구현이 복잡합니다. 테스트 측면에서는 에이전트의 작업 수행 정확도와 권한 관리의 보안성을 검증하는 것이 중요합니다.",
+        "idea_ko": "특정 도메인(예: 개인 가계부 관리)에 특화된 에이전트를 생성하고, 사용자의 영수증 사진을 분석하여 자동으로 지출을 기록하는 '가계부 에이전트' 아이디어가 실현 가능합니다.",
+        "highlights_ko": [
+          "에이전트별로 접근 권한을 개별적으로 설정하여 사용자 프라이버시를 보호합니다.",
+          "Dynamic Island 및 잠금 화면 라이브 활동을 통해 에이전트의 작업 상태를 실시간으로 확인합니다."
+        ],
+        "systems_ko": [
+          "LLM API 연동 및 프롬프트 관리 시스템",
+          "외부 서비스 API 인증 및 데이터 동기화 모듈",
+          "사용자 권한 및 보안 설정 관리자",
+          "음성 인식 및 텍스트 변환(STT) 엔진",
+          "작업 스케줄링 및 알림 푸시 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 외부 API와의 연동 및 안정적인 에이전트 상태 유지, 그리고 보안이 중요한 권한 관리 시스템을 1인이 모두 구현하기에는 기술적 복잡도가 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 채팅 인터페이스",
+            "LLM API 연동",
+            "작업 완료 알림 기능"
+          ],
+          "defer": [
+            "Apple Health 연동",
+            "로컬 서버 동기화",
+            "그룹 채팅 기능"
+          ],
+          "risks": [
+            "LLM API 호출 비용 관리",
+            "사용자 데이터 보안 및 프라이버시 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 독서 기록 에이전트",
+            "concept": "책의 내용을 사진으로 찍어 올리면 요약하고 독서 노트를 작성해주는 에이전트입니다. 사용자의 독서 취향을 기억하여 다음 읽을 책을 추천합니다.",
+            "first_step": "OCR API를 사용하여 책 페이지 텍스트를 추출하고 LLM으로 요약하는 기능을 구현합니다."
+          },
+          {
+            "title": "식단 관리 에이전트",
+            "concept": "먹은 음식을 사진으로 찍으면 칼로리를 계산하고 영양 성분을 분석합니다. 하루 섭취량을 기록하고 건강 목표를 달성하도록 조언합니다.",
+            "first_step": "이미지 인식 API를 통해 음식 종류를 식별하고 칼로리 데이터베이스와 매칭하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "AI 에이전트의 워크플로우를 이해하고 싶은 개발자에게 추천합니다. 다만, 보안과 API 연동의 복잡성을 고려하여 작은 기능부터 단계적으로 접근하는 것이 좋습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 LLM 모델의 종류나 API 연동 방식, 보안 암호화 알고리즘에 대한 기술적 상세 정보가 명시되어 있지 않습니다. 또한 외부 서비스 연동 시 발생하는 데이터 처리 방식에 대한 검증이 필요합니다.",
+        "name": "Hermes Agent",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=ai.nousresearch.hermes.mobile&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "google:com.sango.nimi.global": {
+      "app_key": "google:com.sango.nimi.global",
+      "name": "Ninja Miles - Type & Earn",
+      "developer": "Sango Technologies Inc.",
+      "source": "google",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.sango.nimi.global&hl=en&gl=US",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T05:00:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A new way to earn points for busy people! Transform your daily typing into a rewarding experience with \"Ninja Miles\"! Hello! Are you someone who's interested in earning points but thinks it seems like too much trouble? Then you should definitely try \"Ninja Miles\"! Our app is a new point-earning service that lets you accumulate miles simply by changing your usual keyboard. It's incredibly easy to use, yet offers tons of benefits! Let us explain in detail here.",
+      "analysis": {
+        "app_key": "google:com.sango.nimi.global",
+        "summary_ko": "Ninja Miles는 평소 사용하는 키보드를 변경하여 포인트를 적립할 수 있는 리워드 서비스입니다. 바쁜 일상 속에서 별도의 큰 노력 없이도 마일리지를 쌓을 수 있도록 설계되었습니다. 사용자는 키보드 사용이라는 일상적인 행위를 통해 보상을 얻는 경험을 하게 됩니다.",
+        "features_ko": [
+          "기존 키보드를 앱에서 제공하는 키보드로 교체하여 사용합니다.",
+          "키보드 입력 활동에 따라 마일리지가 자동으로 적립됩니다.",
+          "적립된 마일리지를 다양한 혜택으로 교환할 수 있습니다."
+        ],
+        "noteworthy_ko": "사용자의 입력 데이터를 직접적으로 다루는 키보드 앱의 특성상 보안과 개인정보 보호 정책이 매우 중요합니다. 단순히 키보드 교체만으로 수익 모델을 구축하는 방식이 실제 사용자에게 얼마나 지속적인 동기를 부여할 수 있을지가 관건입니다.",
+        "development_ko": "핵심 기술은 커스텀 키보드 확장 프로그램 개발과 입력 이벤트 감지 및 서버 연동입니다. 콘텐츠 제작 부담은 적으나, 키보드 입력 지연을 최소화하는 최적화와 보안 이슈 대응이 중요합니다. 테스트 시 다양한 기기에서의 키보드 호환성 확인이 필수적입니다.",
+        "idea_ko": "특정 단어를 입력할 때마다 환경 보호 기부금이 적립되는 '기부형 키보드' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "일상적인 키보드 타이핑을 보상 체계와 연결한 직관적인 서비스입니다.",
+          "복잡한 과정 없이 키보드 변경만으로 참여가 가능합니다."
+        ],
+        "systems_ko": [
+          "커스텀 키보드 인터페이스 구현",
+          "입력 이벤트 감지 및 처리 시스템",
+          "포인트 적립 및 데이터베이스 관리",
+          "사용자 인증 및 계정 관리",
+          "보안 및 개인정보 암호화 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "키보드 앱은 운영체제 수준의 권한이 필요하며, 입력 지연 없는 성능 최적화와 보안 신뢰성 확보가 매우 어렵습니다. 또한 서버와의 안정적인 데이터 동기화와 부정 적립 방지 시스템 구축이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 커스텀 키보드 레이아웃",
+            "입력 횟수 카운팅 로직",
+            "로컬 포인트 저장 기능"
+          ],
+          "defer": [
+            "외부 포인트 교환 연동",
+            "복잡한 테마 커스터마이징"
+          ],
+          "risks": [
+            "운영체제별 키보드 권한 정책 변경",
+            "사용자 입력 데이터 보안 우려"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기부형 키보드",
+            "concept": "타이핑할 때마다 소액의 기부 포인트가 쌓여 연말에 선택한 단체에 기부됩니다. 사용자는 자신의 타이핑이 사회적 가치를 만든다는 보람을 느낍니다.",
+            "first_step": "특정 단어 입력 시 카운트가 올라가는 로컬 키보드 프로토타입 제작."
+          },
+          {
+            "title": "언어 학습 키보드",
+            "concept": "타이핑 시 자주 틀리는 단어를 자동으로 교정해주거나 외국어 단어를 추천해줍니다. 학습과 타이핑을 동시에 해결하는 생산성 도구입니다.",
+            "first_step": "단어 사전 데이터베이스를 연동한 자동 완성 기능 구현."
+          }
+        ],
+        "recommendation_ko": "키보드 앱 개발을 통해 운영체제의 입력 시스템과 보안 정책을 깊이 있게 학습할 수 있습니다. 다만, 수익 모델의 지속 가능성과 보안 이슈에 대한 충분한 고민이 필요합니다.",
+        "source_limitations_ko": "소개문에는 포인트 적립의 구체적인 메커니즘, 서버 통신 방식, 보안 정책, 수익 모델의 상세 내용이 명시되어 있지 않습니다. 실제 서비스 구현을 위해서는 외부 API 연동 여부와 개인정보 처리 방침에 대한 검증이 필요합니다.",
+        "name": "Ninja Miles - Type & Earn",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.sango.nimi.global&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
     }
   }
 }

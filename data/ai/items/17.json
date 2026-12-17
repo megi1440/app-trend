@@ -19429,6 +19429,456 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "itch:6853bcff52be1d4a36a3": {
+      "app_key": "itch:6853bcff52be1d4a36a3",
+      "name": "Siege Raiders: Idle Attack [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://lb-digital-works.itch.io/siege-raiders",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:56:34+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Lead the goblin horde instead of defending the castle – an idle siege game.",
+      "analysis": {
+        "app_key": "itch:6853bcff52be1d4a36a3",
+        "summary_ko": "고블린 군단을 이끌고 성을 공격하는 방치형 전략 게임입니다. 기존의 성 방어 게임과 달리 공격자의 입장에서 플레이하는 독특한 경험을 제공합니다. 방치형 요소를 통해 지속적인 성장을 도모하는 구조로 보입니다.",
+        "features_ko": [
+          "고블린 군단을 지휘하여 성을 공격하는 방치형 메커니즘을 제공합니다.",
+          "공격자 중심의 전략적 선택을 통해 게임을 진행합니다."
+        ],
+        "noteworthy_ko": "방어자가 아닌 공격자의 시점에서 방치형 게임을 구성했다는 점이 흥미롭습니다. 고블린이라는 테마를 활용해 물량 공세의 재미를 어떻게 구현했는지 확인이 필요합니다.",
+        "development_ko": "방치형 게임의 핵심인 자동 연산과 보상 시스템 구현이 중요합니다. 고블린 유닛의 생성과 공격 로직을 최적화하는 것이 기술적 과제이며, 밸런스 조절을 위해 공격력과 성의 방어력 간의 수치 설계가 필요합니다.",
+        "idea_ko": "고블린 군단의 병종을 다양화하여 상성 관계를 추가하는 방안이 가장 적합합니다.",
+        "highlights_ko": [
+          "공격자 시점의 방치형 전략 게임이라는 차별화된 컨셉을 가집니다.",
+          "고블린 군단을 육성하고 관리하는 재미에 집중합니다."
+        ],
+        "systems_ko": [
+          "유닛 생성 및 자동 공격 로직",
+          "재화 획득 및 업그레이드 시스템",
+          "게임 상태 저장 및 오프라인 보상 계산",
+          "UI 기반의 군단 관리 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "방치형 게임의 기본 구조는 명확하지만, 공격자 시점에서의 밸런스 조정이 까다로울 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "고블린 유닛 자동 생성",
+            "공격 대상(성) 체력 시스템",
+            "기본 업그레이드 메뉴"
+          ],
+          "defer": [
+            "복잡한 스킬 트리",
+            "멀티플레이어 요소"
+          ],
+          "risks": [
+            "단조로운 플레이 루프",
+            "수치 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고블린 병종 상성 시스템",
+            "concept": "고블린의 종류에 따라 성의 특정 방어 시설에 강하거나 약한 상성을 부여합니다. 전략적인 유닛 배치를 유도하여 단순 방치를 넘어선 재미를 줍니다.",
+            "first_step": "두 가지 유닛 타입과 두 가지 방어 시설 간의 상성 데미지 계산 로직을 구현합니다."
+          },
+          {
+            "title": "성벽 파괴 연출 강화",
+            "concept": "성벽이 파괴되는 과정을 시각적으로 단계별로 보여주어 성취감을 높입니다. 파괴된 성벽의 잔해를 수집하는 요소를 추가합니다.",
+            "first_step": "성벽의 체력에 따른 스프라이트 교체 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 기본 루프를 학습하기에 적합합니다. 공격자 시점의 게임 디자인을 고민해보고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 게임 규칙, 유닛 종류, 성장 요소 등 핵심 메커니즘에 대한 정보가 부족합니다.",
+        "name": "Siege Raiders: Idle Attack [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://lb-digital-works.itch.io/siege-raiders",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 375,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 1,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "itch:1c088dcef36ee4d90074": {
+      "app_key": "itch:1c088dcef36ee4d90074",
+      "name": "Project Viper [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://themaldore.itch.io/projectviper",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:56:34+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Do you have what it takes to sneak in undetected?",
+      "analysis": {
+        "app_key": "itch:1c088dcef36ee4d90074",
+        "summary_ko": "들키지 않고 잠입하는 것을 목표로 하는 액션 게임입니다. 플레이어는 은밀하게 움직이며 목표를 달성해야 합니다. 긴장감 있는 잠입 경험을 제공하는 것이 핵심입니다.",
+        "features_ko": [
+          "적의 시야를 피해 이동하는 잠입 메커니즘을 포함합니다.",
+          "발각되지 않고 목표 지점에 도달하는 것이 주요 규칙입니다."
+        ],
+        "noteworthy_ko": "잠입 액션은 AI의 시야각과 경로 탐색 구현이 핵심입니다. 1인 개발 시 AI의 복잡도를 조절하는 것이 관건으로 보입니다.",
+        "development_ko": "적의 시야각을 처리하는 레이캐스트(Raycast) 기술과 경로 탐색 알고리즘이 필요합니다. 레벨 디자인에 따라 잠입 경로를 다양하게 구성해야 하며, 테스트를 통해 난이도를 세밀하게 조정해야 합니다.",
+        "idea_ko": "소리를 활용한 유인 시스템을 추가하여 잠입의 전략성을 높이는 것이 좋습니다.",
+        "highlights_ko": [
+          "잠입 액션 장르의 긴장감을 강조합니다.",
+          "발각되지 않아야 한다는 명확한 목표를 제시합니다."
+        ],
+        "systems_ko": [
+          "적 AI 시야각 및 감지 시스템",
+          "플레이어 이동 및 은신 상태 관리",
+          "레벨 디자인 및 장애물 배치",
+          "게임 오버 및 재시작 로직"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AI의 인공지능 구현과 레벨 디자인의 정교함이 요구되어 1인 개발 시 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 이동 및 은신",
+            "적의 시야각 시각화 및 감지",
+            "목표 지점 도달 판정"
+          ],
+          "defer": [
+            "복잡한 적의 순찰 경로",
+            "다양한 도구 및 아이템"
+          ],
+          "risks": [
+            "AI 버그로 인한 불합리한 난이도",
+            "레벨 디자인의 단조로움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "소리 유인 시스템",
+            "concept": "플레이어가 물건을 던져 소리를 내고 적의 시선을 돌릴 수 있습니다. 적이 소리가 난 곳으로 이동하는 동안 안전하게 지나갈 수 있습니다.",
+            "first_step": "특정 위치에 소리 발생기를 배치하고 적 AI가 이를 감지하여 이동하게 만듭니다."
+          },
+          {
+            "title": "그림자 은신 모드",
+            "concept": "빛이 없는 그림자 영역에 있을 때만 적에게 보이지 않는 시스템입니다. 조명을 끄거나 피하는 전략이 필요합니다.",
+            "first_step": "플레이어 위치의 밝기 값을 체크하여 투명도나 감지 여부를 결정하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "AI 프로그래밍과 레벨 디자인의 기초를 배우기에 좋습니다. 잠입 액션의 긴장감을 구현하는 법을 익히고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 조작 방식, 적의 종류, 레벨 구성 등에 대한 정보가 전혀 없습니다.",
+        "name": "Project Viper [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://themaldore.itch.io/projectviper",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "apple:6759580674": {
+      "app_key": "apple:6759580674",
+      "name": "Sheeran Looper",
+      "developer": "InTime Audio Ltd",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/sheeran-looper/id6759580674",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:56:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Build a whole performance from your voice, your instrument and an iPhone or iPad. Sheeran Looper brings the looping workflow behind Ed Sheeran’s live performances to your hands. Record a rhythm, add a guitar part, layer your voice, and hear your ideas become a performance—one loop at a time. Whether you’re trying looping for the first time or putting together a compact live rig, you can start simply and grow from there. MAKE YOUR FIRST LOOP Plug in your headphones and use the built-in microphone to capture your voice or acoustic instrument. Audio Threshold Recording starts recording when you begin playing, so you can keep your hands on your instrument. Four stereo loop tracks give you room to build. Add layers to a loop, bring different parts in and out, and experiment with harmonies and rhythms as you play. Undo and redo let you try an idea and take it back. A WORKFLOW BUILT FOR PERFORMANCE Based on the Sheeran Looper workflow, developed through years of live performance on some of the world’s biggest stages, Sheeran Looper keeps recording, overdubbing and playback within easy reach. Start with a beat. Build a backing part. Bring in your voice. Shape the performance as it happens. TAKE YOUR LOOPS SOMEWHERE NEW Reverse a loop, transpose it into a new key, or change its playback speed. Build longer phrases with Multiply, peel back a layer, or fade a part out. Explore new directions without stopping the music. BUILT-IN FX Shape your sound with built-in effects. Add depth to vocals with reverb and delay, widen your guitar sound with chorus, or give it some bite with amp processing. Combine effects into chains on your live inputs or individual loop tracks—all included and ready to play. RECORD THE WHOLE PERFORMANCE Session Recording captures your performance as a stereo recording, including the way you build, change and mix your loops. Keep a spontaneous idea, listen back to a rehearsal, or share a finished performance. GROW YOUR SETUP WITH PRO The optional Sheeran Looper Pro in-app upgrade expands your live setup: • Control looping with MIDI foot controllers, keeping your hands free to play. • Connect a compatible multichannel audio interface for microphones, instruments and separate outputs. • Host AUv3 effects to build your sound inside the app—from guitar processing to vocal effects. • Record individual loops and audio inputs separately, alongside the full mix, for mixing and further production. From a first idea on the couch to a performance on stage, build it one loop at a time. Headphones are recommended when using the built-in microphone. Connecting electric instruments or external microphones requires a compatible audio interface. External hardware and third-party AUv3 effects are sold separately.",
+      "analysis": {
+        "app_key": "apple:6759580674",
+        "summary_ko": "Sheeran Looper는 Ed Sheeran의 라이브 공연 워크플로우를 모바일에서 구현한 루퍼 앱입니다. 사용자는 자신의 목소리나 악기를 녹음하여 4개의 스테레오 트랙에 레이어를 쌓으며 공연을 구성할 수 있습니다. 실시간으로 루프를 역재생하거나 속도를 변경하고, 내장된 효과를 적용하여 음악적 아이디어를 즉석에서 발전시킬 수 있습니다.",
+        "features_ko": [
+          "오디오 임계값 녹음 기능을 통해 악기 연주를 시작하면 자동으로 녹음이 시작됩니다.",
+          "4개의 스테레오 루프 트랙을 제공하여 다양한 파트를 겹쳐 쌓을 수 있습니다.",
+          "루프의 역재생, 키 변환, 재생 속도 조절 기능을 통해 실시간으로 사운드를 변형합니다.",
+          "보컬용 리버브/딜레이, 기타용 코러스/앰프 프로세싱 등 내장 효과를 제공합니다.",
+          "전체 공연 과정을 스테레오로 녹음하여 세션 파일로 저장할 수 있습니다."
+        ],
+        "noteworthy_ko": "라이브 공연에 최적화된 직관적인 인터페이스와 루프 제어 워크플로우가 핵심입니다. 실시간 오디오 처리와 다중 트랙 동기화는 기술적으로 높은 완성도를 요구하며, 특히 레이어링과 효과 체인 구성이 흥미롭습니다.",
+        "development_ko": "핵심 구현 기술로는 저지연 오디오 엔진(Audio Engine)과 실시간 오디오 버퍼 처리가 필수적입니다. 콘텐츠 제작 부담은 낮으나, 루프 간의 완벽한 동기화와 효과 적용 시의 오디오 끊김 방지 등 테스트 및 밸런스 조정에 많은 노력이 필요합니다.",
+        "idea_ko": "특정 악기나 장르에 특화된 루프 템플릿을 제공하여 초보자도 쉽게 루프 음악을 시작할 수 있게 돕는 '루프 튜토리얼 모드'가 적합합니다.",
+        "highlights_ko": [
+          "Ed Sheeran의 실제 라이브 워크플로우를 기반으로 설계된 사용자 경험.",
+          "실시간 루프 변형 및 효과 체인 적용을 통한 즉흥적인 사운드 디자인."
+        ],
+        "systems_ko": [
+          "실시간 오디오 입력 및 처리 엔진",
+          "멀티 트랙 루프 동기화 시스템",
+          "오디오 효과 체인 관리 시스템",
+          "사용자 입력 및 MIDI 제어 인터페이스",
+          "오디오 파일 저장 및 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 오디오 처리에서 발생하는 지연 시간(Latency)을 최소화하는 기술적 난이도가 매우 높습니다. 또한 다중 트랙의 완벽한 동기화와 안정적인 오디오 엔진 구축은 개인 개발자에게 큰 도전입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "단일 트랙 녹음 및 재생",
+            "루프 오버더빙 기능",
+            "기본 오디오 입력 및 출력 관리"
+          ],
+          "defer": [
+            "MIDI 컨트롤러 연동",
+            "AUv3 효과 호스팅",
+            "다채널 오디오 인터페이스 지원"
+          ],
+          "risks": [
+            "오디오 지연 시간 문제",
+            "다중 트랙 재생 시의 CPU 부하 및 오디오 끊김"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "루프 챌린지 모드",
+            "concept": "제한된 시간 내에 특정 리듬이나 멜로디를 루프로 완성하는 게임화된 모드입니다. 사용자는 제시된 샘플을 활용하여 루프를 구성해야 합니다.",
+            "first_step": "제한 시간 타이머와 루프 녹음 시작/종료 로직을 연동하는 프로토타입 제작."
+          },
+          {
+            "title": "루프 공유 커뮤니티",
+            "concept": "사용자가 만든 루프 세션을 다른 사용자와 공유하고, 서로의 루프 위에 자신의 파트를 덧입히는 협업 플랫폼입니다.",
+            "first_step": "오디오 파일을 서버에 업로드하고 다운로드하여 재생하는 기본 기능 구현."
+          }
+        ],
+        "recommendation_ko": "오디오 프로그래밍과 실시간 신호 처리에 관심 있는 개발자에게 강력히 추천합니다. 다만, 하드웨어 연동과 저지연 성능 확보가 필수적이므로 오디오 프레임워크에 대한 깊은 이해가 필요합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 오디오 엔진 기술 스택이나 내부 구현 방식이 명시되지 않았습니다. 또한 인앱 결제(Pro 버전)의 상세 기능 범위와 외부 하드웨어 호환성 검증은 실제 테스트가 필요합니다.",
+        "name": "Sheeran Looper",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/sheeran-looper/id6759580674",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 363,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "JP",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "google:com.perfect.jp.gp": {
+      "app_key": "google:com.perfect.jp.gp",
+      "name": "ブラッドオース -宿命の刃-",
+      "developer": "SPIRIT FOX NETWORK TECHNOLOGY CO.,LIMITED",
+      "source": "google",
+      "country": "JP",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.perfect.jp.gp&hl=ja&gl=JP",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:58:23+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "虚無教団が禁断の力に手を伸ばした時、複数の文明が交差し、世界は崩壊の一途を辿っていた。 失われた「理」を取り戻すため、君は終末の世界へと降り立つ――。 『ブラッドオース -宿命の刃-』は、壮大な多文明融合ファンタジーMMORPGだ！ ▶ 多文明が交差する、王道大世界探索！ Unreal Engine 5が描き出す極上のグラフィック。 小人の国の樹冠にそびえる都市国家から、神都のサイバー巨塔まで、異なる文化が混ざり合う広大な世界を、自由に駆け巡れ。 道中で待つ奇遇や隠された遺跡、そして崩壊の謎を解き明かせ！ ▶ 誰もが伝説になれる！日本限定クラス登場！ 三本の太刀を操り、鬼の力を宿す「剣鬼」。そして、彼の暴走を祓う「祓魔巫女」。 切なくも熱き宿命の絆を体験せよ。他にも、竜姫や影狩りなど、個性豊かなクラスが揃い踏み！ ▶ 英雄軍団を収集・育成！ 多文明を越えて集結する伝説の英雄たち。 君だけの最強パーティを編成し、100人規模のGVG大乱戦で頂点を目指せ！ ▶ 爽快な打撃感と、白熱のボス戦！ リアルなアクションとエフェクトが、臨場感あふれる戦闘体験を実現。 深淵の巨獣から穢れに堕ちた神々まで、知恵と戦略を駆使して打ち破れ！ さあ、宿命の刃を手に、崩壊しゆく世界の未来を切り開け。 君は、運命に立ち向かう覚悟ができているか？",
+      "analysis": {
+        "app_key": "google:com.perfect.jp.gp",
+        "summary_ko": "다양한 문명이 융합된 판타지 세계를 배경으로 하는 MMORPG입니다. 언리얼 엔진 5를 활용한 고품질 그래픽과 광활한 오픈 월드 탐험을 제공합니다. 다양한 클래스를 선택하고 영웅을 수집하여 대규모 전투에 참여할 수 있습니다.",
+        "features_ko": [
+          "언리얼 엔진 5를 사용하여 고품질의 그래픽과 환경을 구현했습니다.",
+          "다양한 문명이 섞인 오픈 월드를 자유롭게 탐험할 수 있습니다.",
+          "검귀, 祓魔巫女 등 개성 있는 클래스를 선택하여 플레이할 수 있습니다.",
+          "전설적인 영웅들을 수집하고 파티를 구성하여 육성할 수 있습니다.",
+          "100인 규모의 GVG(길드 대 길드) 대규모 전투를 지원합니다."
+        ],
+        "noteworthy_ko": "다양한 문명을 융합한 세계관 설정이 시각적으로 매우 흥미롭습니다. MMORPG 특성상 대규모 동시 접속자 처리와 서버 동기화 기술이 핵심적인 개발 과제일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술로는 언리얼 엔진 5의 최적화, 서버-클라이언트 간 실시간 동기화, 대규모 데이터베이스 관리가 필요합니다. 콘텐츠 제작 부담이 매우 크며, 밸런스 테스트와 서버 안정성 확보에 막대한 인력과 시간이 소요됩니다.",
+        "idea_ko": "MMORPG 전체를 구현하기보다, 특정 지역을 배경으로 한 소규모 파티 기반의 던전 탐험 게임으로 축소 구현하는 것이 적합합니다.",
+        "highlights_ko": [
+          "언리얼 엔진 5를 활용한 시각적 몰입감이 뛰어납니다.",
+          "다양한 클래스와 영웅 수집 요소로 플레이어의 성취감을 자극합니다."
+        ],
+        "systems_ko": [
+          "서버-클라이언트 동기화 시스템",
+          "대규모 멀티플레이어 매칭 및 관리",
+          "캐릭터 육성 및 아이템 데이터베이스",
+          "실시간 전투 판정 및 물리 엔진",
+          "길드 및 커뮤니티 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "MMORPG는 1인 개발자가 구현하기에 너무 방대한 시스템과 서버 인프라를 요구합니다. 네트워크 동기화, 대규모 데이터 처리, 보안 등 고려해야 할 기술적 요소가 매우 많습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 전투 로직",
+            "간단한 퀘스트 시스템",
+            "데이터 저장 시스템"
+          ],
+          "defer": [
+            "대규모 GVG 전투",
+            "복잡한 영웅 수집 및 가챠 시스템",
+            "오픈 월드 전체 구현"
+          ],
+          "risks": [
+            "서버 비용 및 관리 부담",
+            "콘텐츠 제작 속도 저하",
+            "네트워크 지연 및 동기화 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "소규모 파티 던전 탐험",
+            "concept": "MMORPG의 던전 요소만 추출하여 3~4명이 협동하여 보스를 공략하는 게임입니다.",
+            "first_step": "보스 몬스터의 패턴과 플레이어의 스킬 상호작용을 구현합니다."
+          },
+          {
+            "title": "영웅 수집형 턴제 전략",
+            "concept": "MMORPG의 영웅 수집 요소를 턴제 전략 게임으로 변환하여 전투의 재미에 집중합니다.",
+            "first_step": "영웅별 고유 스킬과 턴제 전투 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "MMORPG의 거대한 시스템을 이해하고, 그중 핵심적인 재미 요소인 '전투'와 '성장'을 어떻게 분리하여 구현할지 고민하는 개발자에게 추천합니다. 전체 구현보다는 특정 시스템의 프로토타이핑에 집중하세요.",
+        "source_limitations_ko": "소개문에는 서버 아키텍처나 구체적인 데이터 처리 방식에 대한 정보가 없습니다. 또한, 언리얼 엔진 5의 특정 기능 활용 여부나 실제 게임 내 밸런스 수치는 확인되지 않습니다.",
+        "name": "ブラッドオース -宿命の刃-",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.perfect.jp.gp&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 222,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 6,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "apple:6781959351": {
+      "app_key": "apple:6781959351",
+      "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
+      "developer": "Hunyeon Studio",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/bake-ai-%EC%88%8F%ED%8F%BC-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%A6%B4%EC%8A%A4-%EC%87%BC%EC%B8%A0-%EB%8F%99%EC%98%81%EC%83%81-%ED%8E%B8%EC%A7%91/id6781959351",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T05:00:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "쉽게 꾸준하게 나다운 영상을 만들어보세요. bake는 사진과 영상을 9:16 숏폼으로 완성하고, 꾸준한 업로드 습관까지 관리할 수 있는 영상 제작 앱입니다. 회원가입 없이도 촬영, 편집, 저장, 홈 갤러리를 바로 사용할 수 있어요. 영상 편집 • 사진과 영상 촬영 및 불러오기 • 필요한 장면만 자르고 원하는 순서로 배치 • 제목·본문 자막 추가 • 폰트·색상·위치·속도·모션을 내 스타일대로 조정 • 배경음악과 효과음 추가 • 직접 더빙하거나 선택형 AI 음성으로 내레이션 완성 • 완성한 영상 저장 및 공유 AI로 더 쉽게 시작하세요 • 직접 입력한 주제와 선택한 공개 상품 참고자료를 바탕으로 영상 구성 제안 • 내 정체성·스타일·콘텐츠 방향을 반영한 기획 • 원하는 방향으로 내용을 수정하며 나만의 영상 완성 꾸준한 기록을 한눈에 • 업로드 기록 캘린더 • 주간 목표 설정 및 달성 현황 확인 • 홈 화면 위젯으로 간편하게 기록 확인 내 콘텐츠는 내 기기에 편집 프로젝트와 미디어는 기기에 저장되며 bake 서버에 자동으로 동기화되거나 백업되지 않습니다. 중요한 영상은 사진 앱이나 파일에 내보내 보관해 주세요. bake Pro bake Pro는 월간 자동 갱신 구독으로, 결제 주기마다 100 Pro 크레딧과 AI 음성 10,000자를 제공합니다. 지급된 미사용 Pro 크레딧은 만료되지 않으며, 구독은 App Store에서 관리하거나 앱에서 복원할 수 있습니다. 이용약관 (Apple 표준 EULA) https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "analysis": {
+        "app_key": "apple:6781959351",
+        "summary_ko": "bake는 사진과 영상을 활용해 9:16 비율의 숏폼 콘텐츠를 제작하고 업로드 습관을 관리하는 앱입니다. 회원가입 없이도 촬영부터 편집, 저장까지 즉시 가능하며 직관적인 편집 도구를 제공합니다. AI를 활용한 영상 구성 제안 기능을 통해 초보자도 쉽게 콘텐츠를 기획할 수 있습니다.",
+        "features_ko": [
+          "사진과 영상을 불러와 9:16 비율로 편집할 수 있습니다.",
+          "영상 자르기, 순서 배치, 자막 추가 등 기본적인 편집 기능을 제공합니다.",
+          "배경음악, 효과음, AI 내레이션 음성을 추가할 수 있습니다.",
+          "주제와 참고자료를 입력하면 AI가 영상 구성을 제안합니다.",
+          "업로드 기록 캘린더와 위젯을 통해 꾸준한 기록을 관리합니다."
+        ],
+        "noteworthy_ko": "사용자 기기 내에서 모든 편집이 이루어지는 로컬 우선 방식은 서버 비용과 보안 측면에서 유리합니다. AI를 활용한 기획 보조 기능은 숏폼 제작의 진입 장벽을 낮추는 핵심 요소로 보입니다.",
+        "development_ko": "영상 편집 엔진(FFmpeg 등) 활용 능력과 AI API 연동이 핵심입니다. UI/UX는 숏폼 제작에 최적화된 직관적인 인터페이스가 필요하며, 로컬 저장소 관리와 성능 최적화가 중요합니다. 테스트 시 다양한 미디어 포맷 호환성과 편집 시의 메모리 관리 부담이 큽니다.",
+        "idea_ko": "특정 테마(예: 요리, 운동)에 특화된 숏폼 템플릿을 제공하고, AI가 해당 테마에 맞는 컷 편집을 자동으로 수행하는 앱이 적합합니다.",
+        "highlights_ko": [
+          "회원가입 없이 즉시 사용 가능한 높은 접근성.",
+          "AI 기반의 영상 기획 보조 및 꾸준한 기록 관리 기능."
+        ],
+        "systems_ko": [
+          "미디어 파일 처리 및 편집 엔진",
+          "AI 기반 텍스트-영상 구성 알고리즘",
+          "로컬 데이터베이스 및 파일 관리 시스템",
+          "캘린더 및 위젯 연동 시스템",
+          "구독 및 크레딧 관리 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "영상 편집 엔진의 안정적인 구현과 AI API 연동, 그리고 대용량 미디어 파일을 다루는 로컬 저장소 관리는 개인 개발자에게 기술적 난이도가 높습니다. 특히 숏폼 편집의 사용자 경험을 매끄럽게 만드는 UI/UX 설계가 복잡합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "영상 불러오기 및 자르기",
+            "자막 추가 기능",
+            "로컬 저장 및 내보내기"
+          ],
+          "defer": [
+            "AI 음성 생성",
+            "클라우드 동기화",
+            "위젯 기능"
+          ],
+          "risks": [
+            "영상 편집 시 메모리 부족 문제",
+            "다양한 기기에서의 미디어 호환성 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "테마별 숏폼 템플릿",
+            "concept": "요리, 운동 등 특정 카테고리에 맞는 컷 편집 템플릿을 제공합니다. 사용자는 영상만 넣으면 AI가 자동으로 템플릿에 맞춰 편집해줍니다.",
+            "first_step": "특정 템플릿 구조에 맞춰 영상을 배치하는 기본 스크립트 작성."
+          },
+          {
+            "title": "데일리 숏폼 챌린지",
+            "concept": "매일 하나의 주제를 제시하고, 사용자가 15초 영상을 올리면 기록이 쌓이는 커뮤니티형 챌린지 앱입니다.",
+            "first_step": "오늘의 주제를 보여주고 영상 업로드 기록을 저장하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "미디어 처리 기술과 AI API 활용법을 배우기에 매우 좋은 프로젝트입니다. 다만, 영상 편집 앱은 기능 범위가 넓으므로 핵심 기능에 집중하여 점진적으로 확장하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 AI 모델의 구체적인 종류, 영상 편집 엔진의 기술적 기반, 구독 결제 시스템의 상세 구현 방식이 명시되어 있지 않습니다. 실제 구현 시에는 외부 라이브러리 사용 여부와 결제 API 연동에 대한 검증이 필요합니다.",
+        "name": "bake: AI 숏폼 만들기, 릴스·쇼츠·동영상·편집",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/bake-ai-%EC%88%8F%ED%8F%BC-%EB%A7%8C%EB%93%A4%EA%B8%B0-%EB%A6%B4%EC%8A%A4-%EC%87%BC%EC%B8%A0-%EB%8F%99%EC%98%81%EC%83%81-%ED%8E%B8%EC%A7%91/id6781959351",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 48,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
     }
   }
 }

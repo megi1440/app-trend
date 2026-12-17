@@ -20418,6 +20418,189 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "apple:6800863020": {
+      "app_key": "apple:6800863020",
+      "name": "Spawn Worlds",
+      "developer": "Spawn",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/spawn-worlds/id6800863020?uo=2",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:59:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Say what you want and stand in it. Send a link and your friend lands next to you. Or pick a game somebody made, press Play and you're in it. Start small. A deer. Make the deer very big. Ask for a cat. Ask for lava. Each time it's the same place with the same people in it, and one more thing somebody asked for. Savi does the building. She's an AI with her own taste, and you decide what stays. PLAY • Open Spawn and play. No account needed, for you or for the friend you send a link to. • The games are made by the people who play them, and each one has its own box. • See which game your friends are in, and join them. • Talk while you play. Make a party and go from game to game together. • Walk through a portal and you're in the next game. MAKE • Press New game and tell Savi what you want to play, out loud or typed. • Ask for land, light, weather, rules, music, characters who talk back. • 3D, from above, from the side. • Give her a photo from your phone to use in the game. • Let a friend build it with you. PUBLISH • Pick a cover. Your game gets a box, a page and a link. • Players review it. You see how many came, and how many came back. YOU • Make your character. It comes with you into the games you join. • Your games, your trophies and a den of your own. GOOD TO KNOW Every message to Savi is free. Some games sell things for spoins, which you can buy in the app. Games need iOS 26 or newer. Sign in to publish what you make, and to report a game. Spawn is for people 13 and older. Something broken? spawn.co/support",
+      "analysis": {
+        "app_key": "apple:6800863020",
+        "summary_ko": "Spawn Worlds는 사용자가 말하거나 입력한 내용을 바탕으로 AI가 3D 게임 세계를 즉석에서 생성해주는 플랫폼입니다. 친구와 함께 링크를 통해 접속하여 게임을 즐길 수 있으며, 사용자가 직접 게임의 규칙, 날씨, 캐릭터 등을 설정할 수 있습니다. AI인 Savi가 게임 제작을 담당하며, 사용자는 생성된 세계를 탐험하고 수정하며 공유할 수 있습니다.",
+        "features_ko": [
+          "음성이나 텍스트 지시를 통해 3D 게임 환경을 즉시 생성합니다.",
+          "링크 공유를 통해 친구와 함께 실시간으로 게임에 접속할 수 있습니다.",
+          "게임 내 규칙, 날씨, 조명, 캐릭터 등을 사용자가 직접 설정할 수 있습니다.",
+          "사용자의 사진을 게임 내 에셋으로 활용하여 세계를 커스터마이징합니다.",
+          "생성한 게임을 게시하고 다른 플레이어들의 리뷰를 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "AI를 활용하여 게임 개발의 진입 장벽을 극단적으로 낮춘 점이 매우 혁신적입니다. 사용자가 게임의 창조자가 되는 경험을 제공하며, 실시간 멀티플레이어와 AI 생성을 결합하여 독특한 사용자 경험을 창출합니다.",
+        "development_ko": "핵심 기술은 AI 기반의 3D 에셋 생성 및 실시간 멀티플레이어 동기화입니다. 콘텐츠 제작 부담은 AI가 상당 부분 해소하지만, 게임 엔진의 안정성과 AI 생성물의 품질 제어가 어렵습니다. 테스트 시 다양한 지시어에 대한 AI의 반응성과 멀티플레이어 환경에서의 지연 시간을 검증해야 합니다.",
+        "idea_ko": "사용자가 생성한 게임 세계를 기반으로 간단한 퀘스트를 자동으로 생성해주는 '자동 퀘스트 생성기' 아이디어가 실현 가능합니다.",
+        "highlights_ko": [
+          "계정 없이도 링크만으로 즉시 게임에 참여할 수 있는 높은 접근성을 제공합니다.",
+          "AI가 사용자의 취향을 학습하여 게임의 일관성을 유지하도록 돕습니다."
+        ],
+        "systems_ko": [
+          "AI 기반 3D 월드 생성 엔진",
+          "실시간 멀티플레이어 동기화 시스템",
+          "사용자 입력 처리 및 자연어 이해(NLP) 모듈",
+          "게임 에셋 관리 및 커스터마이징 시스템",
+          "게임 게시 및 리뷰 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AI를 활용한 실시간 3D 월드 생성과 멀티플레이어 동기화는 고도의 기술력을 요구하며, 1인이 전체 시스템을 구축하기에는 매우 복잡합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 3D 환경 생성",
+            "사용자 캐릭터 이동",
+            "링크 공유 기능"
+          ],
+          "defer": [
+            "AI 기반 복잡한 규칙 생성",
+            "사용자 사진 에셋 활용",
+            "게임 게시 및 리뷰 시스템"
+          ],
+          "risks": [
+            "AI 생성물의 품질 제어",
+            "서버 비용 및 멀티플레이어 동기화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "AI 맵 빌더",
+            "concept": "텍스트로 지형을 설명하면 자동으로 3D 맵을 생성해주는 도구입니다. 게임 개발자의 프로토타이핑을 돕습니다.",
+            "first_step": "간단한 3D 오브젝트 배치 API를 사용하여 텍스트 기반의 맵 생성 로직을 구현합니다."
+          },
+          {
+            "title": "협동 스토리텔링",
+            "concept": "친구와 함께 AI가 생성하는 이야기를 따라가며 게임을 진행하는 모드입니다. 선택지에 따라 이야기가 바뀝니다.",
+            "first_step": "LLM을 사용하여 대화형 스토리 생성 로직을 만들고 멀티플레이어 채팅과 연동합니다."
+          }
+        ],
+        "recommendation_ko": "AI와 게임 엔진의 결합에 관심 있는 개발자에게 추천합니다. 기술적으로 매우 도전적인 프로젝트이며, 최신 AI 기술을 게임에 어떻게 적용할지 고민해볼 수 있는 좋은 사례입니다.",
+        "source_limitations_ko": "소개문에는 AI가 어떤 모델을 기반으로 작동하는지, 3D 생성 시 사용하는 엔진이나 라이브러리가 무엇인지 명시되어 있지 않습니다. 또한 멀티플레이어의 동기화 방식이나 보안 정책에 대한 정보가 부족하여 검증이 필요합니다.",
+        "name": "Spawn Worlds",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/spawn-worlds/id6800863020?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
+    },
+    "apple:6842475106": {
+      "app_key": "apple:6842475106",
+      "name": "MoneyBattery",
+      "developer": "geunwoo kim",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/moneybattery/id6842475106",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T05:01:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "이번 달 돈을 하루치 배터리로 나눠 보여 주는 가계부예요. ■ 오늘 쓸 돈만 보면 돼요 월급에서 고정지출 · 저축 · 예산 봉투를 빼고, 남은 생활비를 매일 아침 하루치씩 충전해요. 이번 달이 얼마 남았는지 계산할 필요 없이 오늘 배터리만 보면 돼요. ■ 결제하면 알아서 깎여요 은행 · 카드 앱 결제 알림과 Apple Pay를 단축어로 연결하면, 앱을 열지 않아도 오늘 남은 돈이 바로 줄어요. 현금 · 이체는 원터치 버튼으로 1초 만에 적어요. ■ 목돈은 예산 봉투로 여행 · 경조사 · 연간 구독처럼 큰돈은 봉투로 나눠 두고, 봉투 안에서만 써요. ■ 잠금화면에서도 한눈에 잠금화면 위젯과 실시간 현황으로 폰을 켤 때마다 오늘 남은 돈이 보여요. ■ 자꾸 새는 곳은 절전 챌린지로 배달 · 카페 · 택시처럼 자주 새는 곳에 주간 목표를 걸고, 넘기 전에 알려 줘요. ■ 남은 돈은 저금통으로 하루가 끝나면 남은 배터리가 저금통에 모이고, 목표 저금통으로 나눠 담을 수 있어요. ■ 내 기록은 내 폰과 내 iCloud에만 머니배터리는 돈을 보관하거나 이체하지 않아요. 기록은 운영자 서버로 보내지 않아요. 머니배터리 플러스(월간 · 연간 구독, 평생 소장): 잠금화면 위젯 전체, 챌린지 여러 개, 충동소비 알림, 목표 저금통 · 예산 봉투 무제한. 월간 · 연간 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동 갱신돼요. 평생 소장은 한 번만 결제해요. 이용약관: https://efficacious-galliform-955.notion.site/42bd21a3c4c780f2af64c6efc2d6e206 개인정보 처리방침: https://efficacious-galliform-955.notion.site/42bd21a3c4c7806388eced4e77ca8d0c",
+      "analysis": {
+        "app_key": "apple:6842475106",
+        "summary_ko": "머니배터리는 월급에서 고정지출을 제외한 남은 생활비를 하루 단위의 '배터리'로 환산하여 보여주는 가계부 앱입니다. 매일 충전되는 배터리 개념을 통해 사용자가 오늘 쓸 수 있는 돈을 직관적으로 파악하게 합니다. 결제 알림 연동과 위젯 기능을 통해 일상적인 소비 관리를 돕습니다.",
+        "features_ko": [
+          "월 예산을 일일 단위로 나누어 배터리 형태로 시각화하여 보여줍니다.",
+          "단축어를 통해 결제 알림을 연동하여 앱을 열지 않아도 잔액이 자동으로 차감됩니다.",
+          "여행, 구독 등 큰 지출을 관리하기 위한 예산 봉투 기능을 제공합니다.",
+          "잠금화면 위젯을 통해 실시간으로 남은 예산을 확인할 수 있습니다.",
+          "자주 지출하는 항목에 대해 주간 목표를 설정하고 초과 시 알림을 보냅니다.",
+          "하루가 지난 후 남은 배터리를 저금통으로 옮겨 저축 습관을 유도합니다."
+        ],
+        "noteworthy_ko": "가계부를 '배터리'라는 게임적 요소로 치환하여 사용자의 심리적 부담을 낮춘 점이 매우 창의적입니다. 결제 알림을 단축어로 자동화하여 사용자 입력을 최소화한 점은 개인 개발자가 참고할 만한 훌륭한 UX 사례입니다.",
+        "development_ko": "iOS 단축어 및 알림 접근 권한을 활용한 자동화 구현이 핵심이며, 로컬 데이터 저장(iCloud)을 통해 보안을 강화했습니다. UI는 직관적인 게이지 바와 위젯 구현에 집중해야 하며, 예산 계산 로직의 정확성이 중요합니다.",
+        "idea_ko": "배터리 잔량에 따라 캐릭터의 표정이 변하거나, 절약 성공 시 캐릭터가 성장하는 등 게이미피케이션 요소를 강화하면 지속적인 사용을 유도할 수 있습니다.",
+        "highlights_ko": [
+          "복잡한 계산 없이 오늘 쓸 돈만 보여주는 직관적인 인터페이스를 갖췄습니다.",
+          "사용자의 개인 데이터를 서버로 보내지 않고 기기와 iCloud에만 저장하여 보안을 강조했습니다."
+        ],
+        "systems_ko": [
+          "일일 예산 계산 및 배터리 게이지 로직",
+          "iOS 단축어 연동 및 알림 처리 시스템",
+          "로컬 데이터베이스 및 iCloud 동기화",
+          "잠금화면 위젯 UI 구현",
+          "사용자 설정 목표 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 로직은 단순한 산술 계산이지만, iOS 위젯과 단축어 연동 등 플랫폼 특화 기능을 구현하는 데 학습 비용이 발생합니다. 데이터 보안을 위해 서버 없이 로컬 환경에서만 동작하도록 설계하는 것이 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "일일 예산 설정 및 잔액 표시",
+            "수동 지출 입력 기능",
+            "오늘의 배터리 게이지 UI"
+          ],
+          "defer": [
+            "자동 결제 알림 연동",
+            "예산 봉투 세분화",
+            "저금통 및 챌린지 기능"
+          ],
+          "risks": [
+            "사용자 입력 누락으로 인한 잔액 불일치",
+            "위젯 업데이트 지연 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "소비 습관 리포트",
+            "concept": "배터리 소모 패턴을 분석하여 사용자가 가장 많이 지출하는 시간대와 카테고리를 주간 리포트로 제공합니다.",
+            "first_step": "지출 데이터를 카테고리별로 분류하여 파이 차트로 보여주는 화면을 구현합니다."
+          },
+          {
+            "title": "절약 듀오",
+            "concept": "친구와 함께 배터리 잔량을 공유하며 누가 더 많이 저축했는지 경쟁하는 소셜 기능을 추가합니다.",
+            "first_step": "CloudKit을 사용하여 두 기기 간의 저축 데이터를 동기화하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "사용자의 일상적인 문제를 창의적인 비유로 해결하는 기획력을 배우기에 최적의 앱입니다. 특히 개인정보 보호를 중시하는 개발자라면 로컬 우선 설계 방식을 참고하기 좋습니다.",
+        "source_limitations_ko": "소개문에는 결제 알림을 어떻게 정확히 파싱하는지에 대한 기술적 상세 내용이 없습니다. 또한 구독 모델의 결제 처리 로직이나 서버리스 환경에서의 데이터 백업 상세 과정은 확인되지 않습니다.",
+        "name": "MoneyBattery",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/moneybattery/id6842475106",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 89,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
     }
   }
 }

@@ -38558,6 +38558,96 @@
         ],
         "thoughtsTokenCount": 3760,
         "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6812625111",
+        "product_kind": "app",
+        "selected_concept_title_ko": "생활 속 물리 시뮬레이션 '스마트 모션 랩'",
+        "project_goal_and_audience_ko": "일상에서 접하는 운동과 힘의 상황(자전거 주행 중 가속, 낙하물, 도르래 등)을 다룬 실생활 물리 문제를 통해, 과학적 사고력과 직관적 물리 이해가 필요한 중고등학생 및 과학 학습자를 위한 모바일 학습 앱. 텍스트로 된 복잡한 물리 현상을 변수 입력과 애니메이션 시뮬레이션으로 시각화하여 학습의 진입 장벽을 낮춤.",
+        "source_relation_and_difference_ko": "원본의 '속도와 움직임 문제를 텍스트 분석, 작도/입력, 애니메이션 시각화, 계산의 단계로 분리하는 핵심 교육 메커니즘'을 그대로 계승하면서, 교과 수학의 좁은 범위를 넘어 실생활 물리 현상(힘, 마찰, 가속도 등) 전반으로 확장하고 2D 물리 엔진 기반의 동적 시뮬레이션 환경을 도입함.",
+        "core_user_experience_ko": "사용자는 일상적 물리 시나리오 텍스트를 읽고, 물체의 질량·초기 속도·방향 등의 변수를 카드 형태로 배치(작도 페이즈)한 뒤, 시스템이 제공하는 예상 지점 예측 영역을 터치함. 이후 재생 버튼을 누르면 2D 물리 엔진 애니메이션이 실행되어 물체가 어떻게 움직이는지 시각적으로 확인하고, 계산 페이즈에서 수식을 완성해 정답을 도출함.",
+        "features_ko": [
+          {
+            "feature_ko": "물리 변수 구조화 입력 및 예측 인터페이스",
+            "user_action_and_behavior_ko": "문제 텍스트에서 질량, 속도, 마찰력 등 필요한 물리 변수를 카드 형태로 선택·입력하고, 물체의 예상 이동 위치를 화면 상에 터치하여 예측. 사용자의 직관적 상황 파악을 보조함.",
+            "practical_implementation_ko": "Flutter 또는 React Native의 그리드 및 카드 UI 컴포넌트를 활용하여 터치 기반 드래그 앤 드롭 또는 선택형 입력 인터페이스 구현."
+          },
+          {
+            "feature_ko": "2D 물리 엔진 기반 실시간 시각화",
+            "user_action_and_behavior_ko": "사용자가 입력한 변수를 바탕으로 2D 물리 엔진이 물체의 운동 궤적, 충돌, 가속을 애니메이션으로 렌더링. 텍스트 속 상황이 시각적 움직임으로 전환되는 피드백 제공.",
+            "practical_implementation_ko": "가벼운 오픈소스 2D 물리 엔진 라이브러리(예: JavaScript 기반의 Matter.js 또는 Dart용 물리 엔진)를 WebView 또는 Native Canvas에 연동하여 구현."
+          },
+          {
+            "feature_ko": "단계별 공식 대입 및 계산 페이즈",
+            "user_action_and_behavior_ko": "애니메이션으로 확인한 물리 현상을 바탕으로, 속력·가속도·일의 양 등 관련 공식을 선택하고 빈칸을 채워 수치적 정답에 도달. 오답 시 어느 단계에서 틀렸는지 확인 가능.",
+            "practical_implementation_ko": "상태 관리 기반의 수식 입력 모듈과 정답 판정 로직을 결합하여 단계별로 조건 충족 시 다음 단계로 진행하는 제어 흐름 구현."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "문제 선택 화면",
+            "contents_and_actions_ko": "카테고리별(운동, 힘, 에너지) 실생활 물리 문제 리스트 표시, 풀이 완료 상태 확인 및 특정 문제 선택."
+          },
+          {
+            "screen_ko": "작도 및 예측 화면 (페이즈 1)",
+            "contents_and_actions_ko": "문제 텍스트 제공, 변수 카드 입력 영역, 예상 충돌/도착 지점 터치 예측 인터페이스 및 다음 단계(시뮬레이션) 이동 버튼."
+          },
+          {
+            "screen_ko": "시뮬레이션 애니메이션 화면 (페이즈 2)",
+            "contents_and_actions_ko": "입력된 변수에 따른 2D 물리 움직임 재생 및 시각화 확인, 애니메이션 재생/일시정지 조작."
+          },
+          {
+            "screen_ko": "계산 및 공식 대입 화면 (페이즈 3)",
+            "contents_and_actions_ko": "시뮬레이션 결과를 바탕으로 빈칸 계산 및 최종 정답 도출, 단계별 해설 제공 및 문제 클리어 처리."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크(Flutter 또는 React Native)를 사용하여 iOS/Android 동시 개발을 도모하고, 가벼운 2D 물리 연산을 위해 JavaScript 기반의 Matter.js 또는 Dart용 2D 물리 라이브러리를 활용함. 텍스트 파싱과 수식 계산은 클라이언트 내장 로직으로 처리하여 오프라인 학습 지원.",
+        "data_and_storage_ko": [
+          "문제 데이터 객체 (id, title, description, initial_variables, physics_parameters, correct_formulas, target_answer)",
+          "사용자 진척도 데이터 (user_id, solved_problems[], clear_status, clear_time)",
+          "데이터 저장 및 복구: 로컬 스토리지(SQLite 또는 SharedPreferences/AsyncStorage)를 활용해 오프라인에서 학습 기록 및 풀이 상태를 안전하게 저장하고 불러옴."
+        ],
+        "mvp_scope_ko": "복잡한 3D 그래픽이나 멀티플레이어 요소는 제외하고, 1인 개발이 가능한 선형 운동, 자유 낙하, 간단한 도르래 등 핵심 물리 시나리오 30문항과 2D 물리 엔진 기반의 기본 시각화, 단계별 계산 기능만 탑재한 버전을 MVP로 설정함.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터 구조 정의 및 UI 레이아웃",
+            "deliverable_and_check_ko": "문제 JSON 구조 설계, 문제 선택 화면 및 변수 입력 화면 UI 프로토타입 구현. UI 터치 반응 및 텍스트 데이터 렌더링 검증."
+          },
+          {
+            "stage_ko": "2단계: 2D 물리 엔진 연동 및 애니메이션 시각화",
+            "deliverable_and_check_ko": "입력된 변수를 물리 엔진 파라미터로 변환하여 2D 애니메이션으로 렌더링하는 모듈 구현. 변수 변경에 따라 물체의 움직임 궤적이 달라지는지 시뮬레이션 테스트."
+          },
+          {
+            "stage_ko": "3단계: 계산 페이즈 및 정답 판정 로직 추가",
+            "deliverable_and_check_ko": "시뮬레이션 완료 후 공식 빈칸 채우기, 수치 검증 및 다음 문제 해금 로직 구현. 정답 입력 시 올바른 판정 및 진척도 저장 확인."
+          },
+          {
+            "stage_ko": "4단계: 30선 콘텐츠 적재 및 UX 다듬기",
+            "deliverable_and_check_ko": "MVP 대상 30개 문제 데이터 작성 및 애니메이션 속도 조절, 피드백 UI 개선. 전반적인 학습 흐름의 자연스러움 점검."
+          }
+        ],
+        "possible_extensions_ko": "사용자가 직접 변수를 커스텀하여 실험할 수 있는 '자유 실험실(Sandbox)' 모드 추가, 친구와 물리 문제 해결 속도를 겨루는 챌린지 모드, AR(증강현실)을 통한 실생활 물체 궤적 시각화 확장.",
+        "risks_and_open_decisions_ko": [
+          "물리 엔진의 정밀도와 모바일 기기 성능 간의 균형 문제 (저사양 기기에서 프레임 저하 가능성 검토 필요)",
+          "학습자가 물리 법칙을 오해하지 않도록 애니메이션 시각화와 실제 수식의 연계성을 검증할 과학교육적 감수 체계 부재 (전문가 자문 또는 오픈소스 물리 교재 참고 결정 과제)",
+          "문제 난이도의 스텝 바이 스텝 적절성 검증 여부 (실제 플레이어 테스트를 통한 난이도 곡선 조정 필요)"
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-18T05:02:39+09:00",
+      "plan_quota_day": "2026-12-18",
+      "plan_usage": {
+        "promptTokenCount": 4167,
+        "candidatesTokenCount": 2033,
+        "totalTokenCount": 8466,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 4167
+          }
+        ],
+        "thoughtsTokenCount": 2266,
+        "serviceTier": "standard"
       }
     },
     "itch:c441c5e92d641ad6878c": {
@@ -38725,6 +38815,187 @@
           }
         ],
         "thoughtsTokenCount": 2895,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.sango.nimi.global": {
+      "app_key": "google:com.sango.nimi.global",
+      "name": "Ninja Miles - Type & Earn",
+      "developer": "Sango Technologies Inc.",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.sango.nimi.global&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.sango.nimi.global",
+        "product_kind": "app",
+        "original_experience_ko": "원본 스토어 정보에 따르면 'Ninja Miles'는 평소 사용하는 스마트폰 키보드를 교체하는 것만으로 타이핑 행위에 비례해 마일리지 포인트를 적립할 수 있는 바쁜 현대인을 위한 라이프스타일 리워드 서비스 앱입니다. AI 해석에 따르면 이는 커스텀 키보드 인터페이스와 입력 이벤트 감지 시스템을 활용해 작동하며, OS 수준의 권한과 보안 관리가 핵심 요소인 구조를 가집니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 키보드 변경만으로 타이핑을 통해 마일리지를 적립할 수 있는 리워드 서비스 앱이다.",
+          "한계점: 포인트의 구체적 적립 메커니즘, 환전 방식, 서버 통신 구조, 보안 및 암호화 정책이 스토어 소개문에 명시되어 있지 않다."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 별도의 앱을 실행하거나 미션을 수행하는 번거로움 없이, 일상적인 스마트폰 사용 행위(타이핑) 자체를 보상과 연결하여 높은 자연 리텐션을 유도하는 구조",
+          "스마트폰의 필수 인터페이스인 키보드를 플랫폼 접점으로 활용하여 지속적인 서비스 노출을 확보하는 방식"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마음결: 감정 일기 키보드",
+            "core_idea_ko": "일상적인 타이핑 내용의 감성을 실시간으로 분석하여 마음 상태를 요약하고, 멘탈 케어 리포트와 함께 제휴 상품 교환용 리워드 포인트를 제공하는 라이프스타일 앱.",
+            "what_to_keep_ko": "키보드 입력 인터페이스를 백그라운드로 활용하여 사용자에게 추가적인 행위 강요 없이 데이터를 수집하고 보상을 주는 핵심 흐름을 계승.",
+            "what_to_change_ko": "순수한 단순 포인트 적립에서 나아가 타이핑의 감정 분석(긍정/부정/스트레스 지수)을 결합해 정신 건강 관리라는 자기돌봄 가치를 추가.",
+            "mobile_use_or_play_ko": "사용자가 평소처럼 메신저나 메모에 글을 입력하면, 키보드 상단 바에 현재 감정 키워드가 미니 아이콘으로 표시되고 누적 데이터에 따라 힐링 리포트와 포인트가 지급됨.",
+            "key_features_ko": [
+              "온디바이스 감정 키워드 분석 모듈",
+              "키보드 상단 실시간 감정 피드백 바",
+              "일일 멘탈 케어 요약 리포트 제공",
+              "보상 포인트 및 힐링 혜택 교환 연동"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 Custom Keyboard 기본 뼈대 구축 후, 로컬 룰베이스 사전을 이용한 키워드 감성 분석을 적용하여 MVP 구현. 1인 개발 시 감정 분석의 복잡도를 낮추는 것이 핵심 타협점.",
+            "strengths_limits_ko": "단순 리워드 앱 대비 차별화된 심리적 가치를 주나, 키보드 입력 내용 수집에 대한 철저한 프라이버시 보호 및 투명한 보안 정책 입증이 필수적임."
+          },
+          {
+            "title_ko": "코딩스니펫: 개발자 단축키 키보드",
+            "core_idea_ko": "모바일 환경에서 공부나 메모를 하는 개발자·학생을 위해 자주 쓰는 코드 조각과 특수문자를 빠르게 입력하게 돕고, 타이핑 양에 따라 개발 리소스 포인트를 제공하는 생산성 앱.",
+            "what_to_keep_ko": "키보드 변경을 통한 일상적 타이핑 기반의 보상 구조와 접근성 유지.",
+            "what_to_change_ko": "일반 대중 대상의 단순 포인트 적립에서 벗어나 개발 및 학습 직군에 특화된 유틸리티(코드 템플릿, 특수기호 레이아웃)와 리워드를 결합.",
+            "mobile_use_or_play_ko": "모바일로 코딩 관련 글을 읽거나 메모할 때 전용 키보드로 전환하여 특수기호나 코드 템플릿을 빠르게 입력하고 타이핑 횟수에 따라 마일리지를 획득함.",
+            "key_features_ko": [
+              "개발자 특화 특수기호 및 괄호 빠른 입력 레이아웃",
+              "자주 쓰는 코드 템플릿 단축 입력",
+              "타이핑 활동 시간 측정 및 마일리지 적립",
+              "개발 리소스 및 기프티콘 교환 스토어 연동"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 기본 키보드 서비스에서 특수문자 전용 탭과 커스텀 뷰를 구현하고 타이핑 카운트 기반의 단순 포인트 서버 연동으로 개발 가능.",
+            "strengths_limits_ko": "타겟층이 명확해 충성도 높은 사용자 확보가 가능하나, 모바일 환경에서 실제 코딩 및 긴 타이핑 작업의 빈도가 낮아 활성 사용자 유지에 한계가 있음."
+          },
+          {
+            "title_ko": "보캐불로: 외국어 한 줄 암기 키보드",
+            "core_idea_ko": "스마트폰으로 소통할 때, 사용자가 설정한 외국어 단어나 표현을 키보드 영역에 자연스럽게 노출하고 타이핑 실습을 유도하여 보상과 어학 학습을 동시에 제공하는 학습 앱.",
+            "what_to_keep_ko": "키보드 인터페이스를 백그라운드로 활용해 사용자의 추가 행동 없이 자연스러운 인지 및 리워드 획득 흐름을 계승.",
+            "what_to_change_ko": "수동적 포인트 적립에서 탈피해 타이핑 과정에 외국어 단어 퀴즈나 자동완성 추천 기능을 접목하여 실질적인 어학 학습 효과를 창출.",
+            "mobile_use_or_play_ko": "키보드 상단바에 오늘의 외국어 단어가 노출되고 사용자가 타이핑하는 동안 해당 단어의 예문을 완성하거나 퀴즈를 풀면 추가 마일리지가 적립되어 학습 교재 쿠폰으로 교환 가능.",
+            "key_features_ko": [
+              "키보드 상단 어휘 노출 및 한 줄 퀴즈 바",
+              "외국어 단어 자동완성 추천 연동",
+              "학습 성취도 및 타이핑 마일리지 연동 시스템",
+              "맞춤형 단어장 및 레벨 설정 기능"
+            ],
+            "solo_mvp_and_effort_ko": "커스텀 키보드 UI에 텍스트뷰 추가 및 단어 데이터베이스 연동을 통해 1인 개발 가능. 퀴즈 UI가 키보드 영역을 방해하지 않도록 UX 최적화 필요.",
+            "strengths_limits_ko": "리워드와 학습의 결합으로 실용성이 높지만 키보드 사용성을 해치지 않도록 직관적이고 가벼운 UI 설계가 요구됨."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 모두 키보드 대체라는 원본의 핵심 접점을 유지하되, 제공하는 가치를 각각 감정 멘탈 케어(1안), 개발자 생산성(2안), 외국어 학습(3안)으로 차별화했습니다. 1안은 대중적 감성을 자극하나 프라이버시 우려가 크고, 2안은 타겟이 명확하나 모바일 타이핑 빈도의 한계가 있으며, 3안은 학습과 리워드의 실용적 결합으로 범용성과 유용성의 균형을 잡았습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "3안(보캐불로: 외국어 한 줄 암기 키보드)은 단순히 포인트를 쌓는 것을 넘어 '어학 학습'이라는 명확한 실용적 가치를 더해 사용자가 키보드 변경을 유지할 당위성을 높여줍니다. 원본의 리워드 모델을 계승하면서도 교육용 앱으로서의 차별성을 가지며, 1인 개발 시 단어 DB와 간단한 UI 팝업 구조로 MVP 구현이 비교적 용이합니다. 다만 키보드 사용 시 사용자의 타이핑 흐름을 방해하지 않는 UX 정밀 설계가 불확실성으로 남습니다.",
+        "next_questions_ko": [
+          "안드로이드에서 커스텀 키보드 구현 시 입력 지연(Latency)을 최소화하기 위해 네이티브 레벨의 성능 최적화가 가능한가?",
+          "사용자가 타이핑하는 민감한 개인정보 영역에서 키보드 앱이 입력을 수집하지 않도록 안전하게 예외 처리를 구현할 수 있는가?",
+          "포인트 서버와의 통신 및 부정 적립을 방지하기 위한 최소한의 검증 로직은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-18T06:08:57+09:00",
+      "brief_quota_day": "2026-12-18",
+      "brief_usage": {
+        "promptTokenCount": 1355,
+        "candidatesTokenCount": 2134,
+        "totalTokenCount": 6534,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1355
+          }
+        ],
+        "thoughtsTokenCount": 3045,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.sango.nimi.global",
+        "product_kind": "app",
+        "selected_concept_title_ko": "보캐불로: 외국어 한 줄 암기 키보드",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 별도의 어학 학습 시간을 내기 어려운 직장인과 학생을 위한 외국어 어휘 암기 및 리워드 결합 모바일 앱. 스마트폰에서 메시지를 주고받는 일상적인 타이핑 행위를 외국어 단어 학습 및 포인트 적립 기회로 전환하여, 자연스럽고 지속적인 어학 학습 경험과 실질적인 혜택을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 핵심 경험인 '키보드 변경을 통한 일상적 리워드 적립 구조'는 그대로 유지하면서, 단순 수동 적립 방식에서 벗어나 외국어 단어 노출, 한 줄 퀴즈 및 자동완성 추천 기능을 접목하여 실질적인 어학 학습이라는 차별화된 가치를 창출합니다.",
+        "core_user_experience_ko": "사용자는 앱을 설치하고 기본 키보드를 '보캐불로 키보드'로 변경합니다. 일상적인 채팅이나 검색을 위해 키보드를 활성화하면, 키보드 상단 미니 바에 오늘의 외국어 단어와 간단한 뜻, 또는 예문이 자연스럽게 노출됩니다. 사용자가 타이핑하는 도중 단어 연관 퀴즈를 풀거나 추천된 외국어 표현을 선택해 입력하면, 시스템이 이를 정답으로 인식하고 포인트(마일리지)를 적립해 줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "키보드 상단 어휘 노출 및 한 줄 퀴즈 바",
+            "user_action_and_behavior_ko": "키보드 상단 영역에 단어, 뜻, 간단한 퀴즈를 표시. 사용자가 퀴즈 답안을 탭하거나 키 입력으로 맞추면 시각적 피드백과 함께 포인트 적립 상태를 갱신함.",
+            "practical_implementation_ko": "Android InputMethodService를 확장하여 기본 키보드 뷰 상단에 커스텀 LinearLayout 오버레이 배치. 단어 데이터는 로컬 SQLite(Room)에서 주기적으로 로드하여 네트워크 지연 방지."
+          },
+          {
+            "feature_ko": "외국어 단어 자동완성 및 추천 연동",
+            "user_action_and_behavior_ko": "사용자가 특정 단어를 입력할 때, 대응하는 외국어 표현이나 학습 중인 단어를 키보드 추천 단어 영역에 우선 노출하여 자연스러운 문장 작성을 유도함.",
+            "practical_implementation_ko": "InputMethodService 내부에 로컬 트리 기반 Trie 구조 또는 가벼운 검색 알고리즘을 구현하여 입력 텍스트와 매칭되는 단어 리스트를 실시간 필터링하여 후보로 제시."
+          },
+          {
+            "feature_ko": "학습 성취도 및 타이핑 마일리지 연동 시스템",
+            "user_action_and_behavior_ko": "퀴즈 정답률과 타이핑 누적 횟수를 집계하여 사용자에게 마일리지를 지급하고, 마일리지는 앱 내 상점에서 교환할 수 있는 기능.",
+            "practical_implementation_ko": "로컬 DB에 일일 적립 횟수와 포인트를 기록하고, 백그라운드 Worker를 통해 일 1회 서버와 동기화하여 부정 적립 방지 및 데이터 무결성 유지."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 키보드 활성화 설정 화면",
+            "contents_and_actions_ko": "앱 최초 실행 시 서비스 소개 및 안드로이드 시스템 설정에서 키보드를 활성화하고 기본 키보드로 변경하도록 안내하는 가이드 및 버튼 제공."
+          },
+          {
+            "screen_ko": "메인 대시보드 및 학습 설정 화면",
+            "contents_and_actions_ko": "학습할 외국어 선택, 일일 학습 목표 설정, 현재 적립된 마일리지 잔액, 리워드 교환 상점 진입 메뉴 제공."
+          },
+          {
+            "screen_ko": "키보드 인터페이스 화면 (실행 중)",
+            "contents_and_actions_ko": "모든 앱의 텍스트 입력 시 활성화되며, 일반 자판 영역 상단에 단어 노출 바, 미니 퀴즈 버튼, 자동완성 후보군이 표시됨."
+          },
+          {
+            "screen_ko": "리워드 교환 및 상점 화면",
+            "contents_and_actions_ko": "적립된 마일리지를 활용해 모바일 쿠폰, 어학 교재 할인권 등으로 교환하는 목록 및 상세 팝업."
+          }
+        ],
+        "implementation_approach_ko": "Android 플랫폼 표준인 Kotlin과 Jetpack Compose를 활용해 앱 내 설정 및 관리 화면을 구현하고, 키보드 코어는 Android InputMethodService를 기반으로 구현합니다. 키보드는 입력 지연이 발생하면 사용자 경험이 치명적으로 저해되므로, 복잡한 비즈니스 로직을 키보드 프로세스 내에 두지 않고 UI 렌더링을 최적화합니다. 단어 데이터 및 상태 관리는 Room DB를 사용하며, 외부 서버 통신은 최소화하여 배터리 소모와 지연을 줄입니다.",
+        "data_and_storage_ko": [
+          "UserAccount: user_id, selected_language, daily_goal_count, total_miles, last_sync_date. 앱 내부 SharedPreferences 및 서버 동기화용 객체.",
+          "WordItem: word_id, language, source_word, target_word, example_sentence, difficulty_level. 로컬 Room DB에 저장되며, 매일 혹은 주기적으로 다운로드하여 오프라인에서도 작동.",
+          "TypingLog: log_id, word_id, action_type(quiz_correct, auto_complete_used), timestamp. 키보드 사용 시 로컬에 누적 저장 후 배치 형태로 서버에 전송."
+        ],
+        "mvp_scope_ko": "키보드 활성화 설정 및 기본 영어 단어 한 줄 노출, 터치 시 간단한 퀴즈 풀이 및 마일리지 적립 기능까지만 구현. 복잡한 다국어 지원, 외부 상점 연동, 상세 통계 그래프는 제외하고, 로컬 DB 기반의 단어 순환과 포인트 적립 루프가 정상 작동하는지 검증하는 데 집중함.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 키보드 기본 뼈대 및 설정 가이드 구현",
+            "deliverable_and_check_ko": "Android InputMethodService를 이용한 기본 커스텀 키보드 UI 구축 및 시스템 키보드 활성화 전환 흐름 구현. 에뮬레이터 및 실기기에서 키보드 전환이 원활한지 확인."
+          },
+          {
+            "stage_ko": "2단계: 단어 노출 및 퀴즈 바 결합",
+            "deliverable_and_check_ko": "키보드 상단에 SQLite(Room) 연동 단어 바 구현 및 탭 시 퀴즈 팝업/정답 처리 로직 추가. 타이핑 중 레이아웃 깨짐이나 입력 끊김 현상이 없는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 마일리지 적립 및 대시보드 앱 화면 구현",
+            "deliverable_and_check_ko": "Jetpack Compose를 이용한 메인 대시보드 및 마일리지 적립 현황 화면 제작. 키보드 내 활동이 앱 화면의 마일리지 수치에 실시간으로 반영되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "사용자 맞춤형 나만의 단어장 추가 기능, 오답 노트 중심의 집중 학습 모드, 친구와 함께 단어 암기 경쟁을 벌이는 소셜 랭킹 시스템, 다양한 프리미엄 테마 스킨 제공.",
+        "risks_and_open_decisions_ko": [
+          "키보드 앱 특성상 사용자가 입력하는 개인정보 수집에 대한 보안 우려를 해소하기 위해 키보드 내 입력 데이터는 절대 서버로 전송하지 않고 오직 퀴즈 정답 여부와 마일리지 로그만 처리함을 명확히 안내해야 함.",
+          "타이핑 속도나 사용 패턴에 따라 키보드 상단 바가 사용자의 타이핑 몰입을 방해할 리스크가 존재하므로, 사용자가 팝업 바를 최소화하거나 끌 수 있는 토글 옵션 설계가 필요함.",
+          "네트워크 연결이 끊긴 오프라인 환경에서도 단어 학습과 마일리지 적립이 정상 작동하도록 로컬 DB 우선 설계의 안정성 검증 필요."
+        ],
+        "draft_status_ko": "본 문서는 '보캐불로: 외국어 한 줄 암기 키보드' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안으로, 실제 구현, 플레이테스트, 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-18T06:09:19+09:00",
+      "plan_quota_day": "2026-12-18",
+      "plan_usage": {
+        "promptTokenCount": 2065,
+        "candidatesTokenCount": 2120,
+        "totalTokenCount": 7403,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2065
+          }
+        ],
+        "thoughtsTokenCount": 3218,
         "serviceTier": "standard"
       }
     }

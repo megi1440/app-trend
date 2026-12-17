@@ -19059,6 +19059,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "itch:606b656d36e2b2b943b4": {
+      "app_key": "itch:606b656d36e2b2b943b4",
+      "name": "Engine Works [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://freddyfab.itch.io/engine-works",
+      "data_date": "2026-12-18",
+      "analysed_at": "2026-12-18T04:57:26+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Tap the engine, buy parts, keep it cool. Build 12 real engines from 1908 to today.",
+      "analysis": {
+        "app_key": "itch:606b656d36e2b2b943b4",
+        "summary_ko": "엔진을 탭하여 부품을 구매하고 냉각 상태를 유지하며 1908년부터 현재까지의 엔진 12개를 제작하는 방치형 시뮬레이션 게임입니다. 플레이어는 엔진 제작 과정을 관리하며 효율을 높이는 재미를 느낄 수 있습니다. 엔진의 역사적 변천사를 경험할 수 있는 구성입니다.",
+        "features_ko": [
+          "엔진을 탭하여 자원을 획득하는 방치형 클릭커 메커니즘을 제공합니다.",
+          "획득한 자원으로 엔진 부품을 구매하고 업그레이드할 수 있습니다.",
+          "엔진의 과열을 방지하기 위한 냉각 관리 시스템이 포함되어 있습니다.",
+          "1908년부터 현대까지 총 12개의 실제 엔진 모델을 제작할 수 있습니다."
+        ],
+        "noteworthy_ko": "방치형 게임의 핵심인 성장 루프와 엔진이라는 구체적인 테마를 잘 결합했습니다. 시대별 엔진 모델을 수집하는 요소가 플레이어의 동기 부여를 강화할 것으로 추정됩니다.",
+        "development_ko": "클릭커 게임의 경제 밸런스 설계가 가장 중요합니다. 엔진 모델별 데이터 관리와 업그레이드 로직을 체계적으로 구현해야 합니다. 1인 개발 시 UI/UX가 방치형 게임의 몰입도를 결정하므로 직관적인 인터페이스 제작에 집중해야 합니다.",
+        "idea_ko": "엔진 제작과 관리를 테마로 한 방치형 시뮬레이션 게임입니다.",
+        "highlights_ko": [
+          "1908년부터 현대까지의 엔진 변천사를 다루는 교육적 요소가 있습니다.",
+          "탭과 냉각 관리라는 단순하지만 명확한 게임 루프를 제공합니다."
+        ],
+        "systems_ko": [
+          "클릭커 자원 획득 시스템",
+          "업그레이드 및 상점 시스템",
+          "엔진 상태(온도) 관리 시스템",
+          "데이터 저장 및 로드 시스템",
+          "UI 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "방치형 게임은 메커니즘이 정형화되어 있어 구현 난이도가 낮습니다. 12개의 엔진 모델이라는 콘텐츠 양도 1인 개발자가 충분히 관리 가능한 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "탭 클릭 이벤트",
+            "자원 수치 관리",
+            "기본 업그레이드 시스템"
+          ],
+          "defer": [
+            "복잡한 엔진 애니메이션",
+            "오프라인 보상 시스템"
+          ],
+          "risks": [
+            "경제 밸런스 붕괴",
+            "반복적인 플레이로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "엔진 정비소",
+            "concept": "엔진 제작을 넘어 고장 난 엔진을 수리하는 미니게임을 추가합니다. 퍼즐 요소를 통해 부품을 조립합니다.",
+            "first_step": "부품 드래그 앤 드롭 조립 시스템 구현."
+          },
+          {
+            "title": "엔진 박물관",
+            "concept": "제작한 엔진을 전시하고 관람객으로부터 수익을 얻는 경영 요소를 추가합니다. 전시관을 꾸미는 재미를 더합니다.",
+            "first_step": "전시 배치 시스템 및 수익 발생 로직 구현."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 경제 밸런스 설계와 데이터 관리 구조를 배우기에 최적입니다. 간단한 게임 루프를 완성하고 확장하는 경험을 원하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "엔진별 구체적인 업그레이드 효과나 냉각 시스템의 상세 로직은 알 수 없습니다. 수익 모델이나 외부 광고 연동 여부는 확인되지 않았습니다.",
+        "name": "Engine Works [Free] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://freddyfab.itch.io/engine-works",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 320,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-18"
     }
   }
 }
