@@ -18207,6 +18207,100 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-16"
+    },
+    "google:net.apex_designs.pb3": {
+      "app_key": "google:net.apex_designs.pb3",
+      "name": "Payback 3",
+      "developer": "Apex Designs Games LLP",
+      "source": "google",
+      "country": "US",
+      "category": "game_arcade",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=ja&gl=JP",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:47:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Payback 3 is the open-world sequel to Payback 2. Where Payback 2 packed its mayhem into small arenas, Payback 3 sets it loose across a huge world of over 1,000 km² of cities, villages, arctic and tropical mountains and even a volcano. A WAR FOR TERRITORY The campaign pits you against the gangs that run the map. Storm a gang's base, take down its boss and the zone and those gang members will now do your bidding. A DOZEN GAME MODES Play endless exciting events across a dozen game modes, locally or online: Races, Brawls, Knockout, Capture The Swag, Kingpin, Pursuit and more. Or set up your own event anywhere on the map with Custom mode. MULTIPLAYER Take on the world in online matches and leaderboards, or just play with your friends in private matches. LAND, SEA AND AIR Supercars, buggies, monster trucks, tanks, helicopters, planes, bikes and many more. Take to the road, the sea or the sky. A WORLD THAT CHANGES A full day/night cycle, variable weather from sunshine to rain and snow, and vehicle damage that tears parts off as you crash.",
+      "analysis": {
+        "app_key": "google:net.apex_designs.pb3",
+        "summary_ko": "Payback 3는 1,000km² 이상의 방대한 오픈 월드에서 펼쳐지는 액션 게임입니다. 도시, 마을, 산악 지대 등 다양한 환경에서 갱단과 싸우며 영토를 확장합니다. 육해공을 아우르는 다양한 탈것과 12가지 이상의 게임 모드를 제공합니다.",
+        "features_ko": [
+          "1,000km² 이상의 방대한 오픈 월드 맵을 탐험합니다.",
+          "갱단 기지를 점령하여 영토를 확장하고 보스를 처치합니다.",
+          "레이스, 난투, 킹핀 등 12가지 이상의 게임 모드를 지원합니다.",
+          "자동차, 탱크, 헬리콥터 등 다양한 육해공 탈것을 조종합니다.",
+          "실시간 낮/밤 주기와 날씨 변화 시스템이 적용됩니다.",
+          "온라인 멀티플레이어 및 개인 매치 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "오픈 월드와 다양한 탈것, 멀티플레이어까지 포함된 매우 방대한 규모의 프로젝트입니다. 개인 개발자가 이를 그대로 구현하는 것은 불가능에 가까우며, 특정 메커니즘(예: 차량 물리 또는 맵 스트리밍)을 분리하여 학습하는 것이 좋습니다.",
+        "development_ko": "방대한 맵을 처리하기 위한 맵 스트리밍 기술과 최적화가 필수적입니다. 차량 물리 엔진, AI 갱단 시스템, 멀티플레이어 동기화 등 고난도 기술이 복합적으로 사용됩니다. 개인 개발 시에는 이 중 한 가지 요소(예: 차량 조작)에 집중하는 것이 현실적입니다.",
+        "idea_ko": "전체 오픈 월드 대신 특정 도시 구역 하나만을 배경으로 한 소규모 갱단 점령 액션 게임으로 축소하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "방대한 오픈 월드와 다양한 환경 변화.",
+          "육해공을 아우르는 다채로운 탈것 시스템."
+        ],
+        "systems_ko": [
+          "오픈 월드 맵 스트리밍 및 최적화",
+          "차량 물리 및 조작 시스템",
+          "AI 갱단 및 영토 점령 로직",
+          "멀티플레이어 네트워크 동기화",
+          "날씨 및 시간 변화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "오픈 월드 게임은 시스템 복잡도가 매우 높고 최적화 난이도가 극도로 높습니다. 1인 개발자가 전체 기능을 구현하는 것은 현실적으로 불가능하며, 핵심 시스템 하나만 구현하는 데도 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 차량 조작 및 물리",
+            "간단한 맵 환경",
+            "기본적인 적 AI"
+          ],
+          "defer": [
+            "멀티플레이어 네트워크",
+            "방대한 맵 스트리밍",
+            "날씨 시스템"
+          ],
+          "risks": [
+            "범위 확대로 인한 개발 중단 위험",
+            "최적화 문제로 인한 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "도심 추격전",
+            "concept": "오픈 월드 대신 제한된 도심 구역에서 경찰이나 갱단을 따돌리는 추격전 중심의 게임입니다. 차량 조작감과 파괴 효과에 집중합니다.",
+            "first_step": "차량 물리 엔진을 적용한 기본 주행 환경 구현."
+          },
+          {
+            "title": "영토 점령 전략",
+            "concept": "액션보다는 갱단원을 배치하고 영토를 관리하는 전략적 요소에 집중합니다. 텍스트 기반이나 간단한 2D 맵에서 시작합니다.",
+            "first_step": "영토 점령 상태를 관리하는 데이터 구조 설계."
+          }
+        ],
+        "recommendation_ko": "오픈 월드 게임의 구조와 시스템 간의 상호작용을 이해하는 데 도움이 됩니다. 다만, 개인 개발자에게는 너무 큰 프로젝트이므로 특정 모듈(차량 물리 등)을 벤치마킹하는 용도로 추천합니다.",
+        "source_limitations_ko": "소개문은 마케팅 문구 위주로 작성되어 실제 구현된 기술 스택이나 네트워크 아키텍처는 알 수 없습니다. 결제 시스템, 서버 인프라, 보안 관련 정보는 전혀 확인되지 않습니다.",
+        "name": "Payback 3",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=net.apex_designs.pb3&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 372,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 6,
+        "countries": [
+          "JP",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
     }
   }
 }

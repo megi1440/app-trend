@@ -34695,6 +34695,88 @@
         ],
         "thoughtsTokenCount": 2085,
         "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:2781e23b7b79a1e254f0",
+        "product_kind": "game",
+        "selected_concept_title_ko": "에코 킹덤: 숲의 부활",
+        "project_goal_and_audience_ko": "일상 속 피로감을 느끼며 힐링을 추구하는 모바일 게이머를 대상으로 합니다. 직관적인 머지 퍼즐의 재미와 오염된 자연을 정화하고 동물들이 모여드는 시각적 성취감을 동시에 제공하여 편안하고 몰입감 있는 플레이 경험을 선사합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 드래그 앤 드롭 방식의 머지 퍼즐 규칙과 아늑한 픽셀 아트 감성을 온전히 계승합니다. 차별점으로는 단순한 아이템 수집을 넘어 씨앗, 물방울, 거름 같은 자연 요소를 조합해 환경을 복원하고 숲의 지형과 생태계를 직접 변화시키는 시뮬레이션 요소를 결합했습니다.",
+        "core_user_experience_ko": "유저는 2D 그리드 보드 위에서 동일한 단계의 자연물 아이템을 드래그하여 상위 단계로 진화시킵니다. 최종 완성된 정화 아이템을 터치하여 맵의 오염된 구역에 배치하면, 해당 구역의 칙칙한 픽셀 그래픽이 푸른 숲으로 변하며 새로운 동물 주민이 찾아와 정착하는 시각적·청각적 피드백을 받습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "자연물 단계별 머지 체인",
+            "user_action_and_behavior_ko": "유저가 보드 위에서 같은 아이템을 겹쳐 상위 등급의 자원으로 발전시킵니다. 씨앗-새싹-나무, 물방울-샘물-강줄기 형태의 체인을 통해 단계적 성취감을 줍니다.",
+            "practical_implementation_ko": "2D 배열 기반의 그리드 데이터 구조를 활용하고, 아이템 ID와 레벨 데이터를 가진 ScriptableObject 기반 데이터 구조로 유연하게 관리합니다."
+          },
+          {
+            "feature_ko": "구역별 서식지 정화 및 동물 영입",
+            "user_action_and_behavior_ko": "완성된 정화 아이템을 월드 맵의 오염 구역에 소모하여 타일 상태를 변경합니다. 정화된 구역에는 특정 조건을 만족하는 픽셀 동물들이 등장해 거주하게 됩니다.",
+            "practical_implementation_ko": "타일맵 컴포넌트를 활용해 구역별 상태를 관리하고, 정화 시 타일 스프라이트 교체와 동물 오브젝트 스폰 로직을 연동합니다."
+          },
+          {
+            "feature_ko": "주야간 아늑한 픽셀 뷰",
+            "user_action_and_behavior_ko": "게임 내 시간에 따라 배경 조명과 컬러 팔레트가 부드럽게 전환되어 아늑하고 편안한 분위기를 조성합니다.",
+            "practical_implementation_ko": "글로벌 2D 라이팅 또는 카메라 컬러 멀티플라이어를 시간대별 코루틴으로 제어하여 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 머지 보드 화면",
+            "contents_and_actions_ko": "그리드 보드에서 아이템 생성 및 머지 수행, 상단에 재화 및 미션 표시, 하단 메뉴로 맵/도감 이동."
+          },
+          {
+            "screen_ko": "에코 월드 맵 화면",
+            "contents_and_actions_ko": "해금된 숲 구역들의 상태를 조망하고, 정화 구역을 선택하거나 동물 주민들의 상태를 확인."
+          },
+          {
+            "screen_ko": "동물 도감 및 서식지 관리 화면",
+            "contents_and_actions_ko": "발견한 동물들의 프로필과 설명 확인, 동물들이 주는 보상 수령."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 2D 게임 개발에 최적화된 유니티 엔진을 선택합니다. 2D Tilemap 시스템과 UI 툴킷을 활용해 그리드 기반 퍼즐과 직관적인 터치 인터페이스를 안정적으로 구현할 수 있으며, 1인 개발 시 풍부한 에셋 스토어 리소스와 레퍼런스를 활용할 수 있는 장점이 있습니다.",
+        "data_and_storage_ko": [
+          "GridBoardData: 그리드 좌표와 아이템 고유 ID, 레벨 정보를 담은 데이터 객체. 앱 종료 시점 또는 아이템 머지 직후 JSON 직렬화하여 로컬 저장.",
+          "ZoneStatusData: 각 숲 구역의 정화 여부, 해금된 동물 리스트를 관리하는 데이터 객체. PlayerPrefs 또는 JSON 파일로 저장.",
+          "경제 및 재화 데이터: 유저가 보유한 에너지, 특수 재화 등의 수치 저장 및 관리."
+        ],
+        "mvp_scope_ko": "전체 장소 중 3개의 핵심 초기 구역만 구현하고, 머지 체인도 기본 식물류로 한정합니다. 스토리 파트는 1파트만 우선 적용하여 1인 개발 시 개발 공수를 최소화하면서도 코지 머지와 자연 복원의 핵심 게임 루프를 완벽히 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 머지 시스템 구축",
+            "deliverable_and_check_ko": "그리드 시스템 위에서 아이템 드래그 앤 드롭 및 동일 레벨 머지 로직 구현. 터치 반응 속도와 머지 판정 정확도 확인."
+          },
+          {
+            "stage_ko": "2단계: 맵 타일 시스템 및 정화 루프 연결",
+            "deliverable_and_check_ko": "타일맵을 통한 구역별 오염/정화 상태 전환 구현, 머지 결과물이 맵에 적용되는 흐름 테스트."
+          },
+          {
+            "stage_ko": "3단계: UI, 픽셀 아트 그래픽 및 동물 스폰 연동",
+            "deliverable_and_check_ko": "메인 화면, 월드 맵, 도감 UI 연동 및 아늑한 픽셀 스프라이트/사운드 적용 후 빌드 및 구동 테스트."
+          }
+        ],
+        "possible_extensions_ko": "날씨 변화 시스템, 동물들과의 상호작용 및 꾸미기 아이템 배치, 추가 테마 지역 확장 등.",
+        "risks_and_open_decisions_ko": [
+          "기술·기획 위험: 단순 머지 반복 플레이로 인한 지루함 유발 가능성 (확인 방법: 소규모 프로토타입 플레이 테스트를 통해 구역 정화 주기 조절)",
+          "미확정 새 규칙: 동물 영입 조건의 세부 밸런스 및 보상 체계 (결정 과제: MVP 단계에서 단순화 후 플레이 반응 수렴)",
+          "리소스 제작: 픽셀 아트 에셋 제작 및 리소스 일관성 유지 (오픈 소스 픽셀 에셋 활용 및 컬러 팔레트 통일로 해결)"
+        ],
+        "draft_status_ko": "본 문서는 '에코 킹덤: 숲의 부활' 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 최적화 작업은 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-17T07:59:45+09:00",
+      "plan_quota_day": "2026-12-17",
+      "plan_usage": {
+        "promptTokenCount": 1905,
+        "candidatesTokenCount": 1780,
+        "totalTokenCount": 6917,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1905
+          }
+        ],
+        "thoughtsTokenCount": 3232,
+        "serviceTier": "standard"
       }
     },
     "apple:6828510797": {
@@ -34870,6 +34952,352 @@
           }
         ],
         "thoughtsTokenCount": 2661,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:e4f11f656bf6cdf26877": {
+      "app_key": "itch:e4f11f656bf6cdf26877",
+      "name": "Star Catcher [Free] [Other]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://paradoxgamin.itch.io/star-catcher",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:e4f11f656bf6cdf26877",
+        "product_kind": "game",
+        "original_experience_ko": "다채롭고 끊임없이 변화하는 하늘 배경 아래에서 떨어지는 보물을 수집하는 단순하고 직관적인 아케이드 및 시각적 몰입 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 '끊임없이 변화하는 다채로운 하늘 아래에서 보물 낚기'라는 대략적인 컨셉만 확인됩니다.",
+          "정확한 조작 방식, 보물의 종류, 승패 조건, 게임의 구체적 규칙 등은 스토어 정보만으로는 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "변화하는 하늘이라는 시각적 요소는 단순한 수집 플레이에 감성적인 깊이와 몰입감을 주므로 계승해야 합니다.",
+          "떨어지는 오브젝트를 받아내는 직관적인 아케이드 조작은 모바일 환경에서 매우 높은 접근성을 가집니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "오로라 멜로디: 별빛 악보",
+            "core_idea_ko": "하늘의 색상과 오로라 변화가 음악의 리듬과 연동되어 떨어지는 별빛 음표를 정확한 타이밍에 낚아채는 리듬 캐치 게임입니다.",
+            "what_to_keep_ko": "역동적으로 변화하는 아름다운 하늘 배경과 무언가를 타이밍에 맞춰 받아내는 직관적 수집 경험을 유지합니다.",
+            "what_to_change_ko": "단순 무작위 낙하에서 벗어나 음악 비트에 맞춰 오브젝트가 떨어지도록 규칙을 개편하고 리듬 액션 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "플레이어가 화면 하단에서 좌우로 이동하며 떨어지는 음표를 터치해 받아내면, 배경의 하늘이 음악 고조에 따라 화려한 색상으로 변합니다.",
+            "key_features_ko": [
+              "하늘 색상 변동과 연동된 실시간 리듬 싱크 시스템",
+              "음표 종류별 특수 효과 및 콤보 유지 메커니즘",
+              "곡의 분위기에 따라 변화하는 파스텔톤 다변화 스카이 셰이더"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 2D 스프라이트와 단일 곡 연동 낙하 시스템을 우선 구현하며, 사운드 매칭과 배경 셰이더 최적화에 개발 공수가 집중됩니다.",
+            "strengths_limits_ko": "시각적 청각적 만족도가 높으나, 리듬 게임 장르 특성상 판정 세밀화와 음원 저작권 문제가 한계로 작용할 수 있습니다."
+          },
+          {
+            "title_ko": "별자리 직조사: 밤하늘의 조각",
+            "core_idea_ko": "시시각각 변하는 황혼과 밤하늘 아래에서 떨어지는 별빛 조각을 모아 주어진 시간 내에 특정 별자리를 완성하는 퍼즐 수집 게임입니다.",
+            "what_to_keep_ko": "하늘 아래에서 떨어지는 오브젝트를 받아내는 기본 조작과 시시각각 변하는 아름다운 하늘 연출을 계승합니다.",
+            "what_to_change_ko": "무한 수집이나 단순 점수 경쟁에서 벗어나, 수집한 조각들을 조합해 별자리를 완성하는 목적성 있는 퍼즐 규칙을 추가합니다.",
+            "mobile_use_or_play_ko": "사용자는 좌우 패들로 떨어지는 별 조각을 받아 인벤토리에 담고, 일정량이 모이면 선으로 이어 별자리를 완성해 스테이지를 클리어합니다.",
+            "key_features_ko": [
+              "떨어지는 조각들의 속성과 제한 시간을 관리하는 인벤토리 시스템",
+              "시간대별(석양, 밤, 새벽)로 변화하는 하늘 배경과 시각적 테마",
+              "완성한 별자리에 담긴 이야기를 해금하는 도감 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "단순 드래그/캐치 조작과 2~3개의 고정 별자리 조합 로직을 우선 개발하며, 아트 리소스 연출 관리에 집중하는 저예산 MVP 구축이 가능합니다.",
+            "strengths_limits_ko": "목적성이 명확해 몰입감이 높지만, 퍼즐 패턴이 단조로워지면 반복 플레이 유인이 떨어질 수 있습니다."
+          },
+          {
+            "title_ko": "오비탈 캐쳐: 중력 오로라",
+            "core_idea_ko": "변화무쌍한 하늘의 기상 조건(바람, 중력 변동) 속에서 회전하는 수집 링을 조작해 무작위로 쏟아지는 우주 보물을 획득하는 물리 아케이드 게임입니다.",
+            "what_to_keep_ko": "끊임없이 변화하는 환경(하늘)과 그 아래에서 이루어지는 보물 수집이라는 핵심 경험을 가져갑니다.",
+            "what_to_change_ko": "단순 직선 낙하를 탈피하고 하늘의 기상 변화에 따라 오브젝트의 궤도가 휘어지는 물리 시뮬레이션 요소를 도입합니다.",
+            "mobile_use_or_play_ko": "플레이어는 원형 궤도를 터치하여 회전시키고, 하늘의 바람 방향에 따라 꺾여 떨어지는 보물을 궤도 안에 정확히 포착합니다.",
+            "key_features_ko": [
+              "하늘의 기상 변화에 실시간으로 반응하는 물리 궤도 시스템",
+              "희귀도에 따라 다른 무게와 낙하 패턴을 가진 보물 오브젝트",
+              "수집 성공 시 화면 전체에 펼쳐지는 다채로운 파티클 연출"
+            ],
+            "solo_mvp_and_effort_ko": "2D 물리 엔진을 활용한 기본 캐치 판정과 단일 기상 조건 루프 구현을 1인 MVP 목표로 잡고 물리 연산 부하를 관리합니다.",
+            "strengths_limits_ko": "물리 기반의 손맛과 예측 불허의 재미가 장점이나, 조작이 지나치게 어려워지면 캐주얼 유저가 이탈할 위험이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 음악과의 결합으로 몰입감이 높으나 음원 이슈가 있고, 두 번째 아이디어는 퍼즐과 수집의 목적성이 명확해 완성도가 높으며, 세 번째 아이디어는 물리 엔진을 통한 손맛을 주나 난이도 설계가 까다롭습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "별자리 직조사는 원본의 시각적 감성(변화하는 하늘)과 수집 재미를 가장 직관적으로 확장하면서도, 단순한 아케이드를 넘어선 명확한 목표(별자리 완성 및 도감)를 제공합니다. 1인 개발 시 복잡한 리듬 싱크나 물리 부하를 피하고 비주얼과 퍼즐 로직에 집중할 수 있어 현실적인 구현 가능성이 가장 높습니다.",
+        "next_questions_ko": [
+          "별자리 조합 퍼즐의 난이도 곡선이 지루해지지 않도록 어떤 방해 요소를 추가할 것인가?",
+          "변화하는 하늘 배경이 플레이어의 수집 조작 시인성을 방해하지 않도록 색상 대비를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-17T08:21:59+09:00",
+      "brief_quota_day": "2026-12-17",
+      "brief_usage": {
+        "promptTokenCount": 1132,
+        "candidatesTokenCount": 1789,
+        "totalTokenCount": 5689,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1132
+          }
+        ],
+        "thoughtsTokenCount": 2768,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:e4f11f656bf6cdf26877",
+        "product_kind": "game",
+        "selected_concept_title_ko": "별자리 직조사: 밤하늘의 조각",
+        "project_goal_and_audience_ko": "아름다운 밤하늘의 감성을 느끼며 간단한 터치 조작으로 퍼즐을 완성하는 힐링 수집형 모바일 게임을 목표로 합니다. 감성적인 비주얼과 가벼운 퍼즐 경험을 선호하는 캐주얼 게이머층을 타깃으로 합니다.",
+        "source_relation_and_difference_ko": "원본의 '변화하는 하늘 배경'과 '떨어지는 오브젝트를 받아내는 직관적 조작'이라는 핵심 감성 경험을 유지하면서, 단순한 무한 수집에서 벗어나 수집한 별 조각으로 별자리를 완성하는 명확한 퍼즐 목적성과 도감 해금 요소를 추가했습니다.",
+        "core_user_experience_ko": "사용자는 스마트폰 화면 하단의 패들을 좌우로 드래그하여 하늘에서 떨어지는 다양한 속성의 별빛 조각을 받아냅니다. 조각이 인벤토리에 쌓이면, 퍼즐 인터페이스에서 이 조각들을 선으로 이어 특정 별자리를 완성하고 도감에 등록하여 다음 단계로 진행합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "별빛 조각 낙하 및 캐치 시스템",
+            "user_action_and_behavior_ko": "화면 하단 패들 드래그 조작으로 떨어지는 오브젝트 수집. 종류별 점수 및 인벤토리 가산. 플레이어에게 직관적인 아케이드 손맛 제공.",
+            "practical_implementation_ko": "무거운 2D 물리 엔진 대신 단순 2D 좌표 비교(AABB/Circle collision)로 충돌을 판정하여 최적화를 도모하고 1인 개발 구현을 간소화합니다."
+          },
+          {
+            "feature_ko": "별자리 직조 및 조합 퍼즐 시스템",
+            "user_action_and_behavior_ko": "수집한 별빛 조각들을 슬롯에 배치하고 선으로 연결해 별자리를 완성. 스테이지 클리어 및 새로운 별자리 스토리 해금.",
+            "practical_implementation_ko": "노드 기반 데이터 구조(좌표 배열과 연결선 정의)를 활용해 수집된 조각이 지정된 조건에 부합하는지 판정하는 판정 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "실시간 변화하는 하늘 배경 연출",
+            "user_action_and_behavior_ko": "시간 흐름(석양-밤-새벽)에 따라 부드럽게 그라데이션이 전환되는 배경 감상. 시각적 몰입감 극대화.",
+            "practical_implementation_ko": "타이머 기반 UI 색상 인터폴레이션(Color.Lerp) 또는 간단한 2D 텍스처 블렌딩을 활용하여 가볍게 셰이더 효과를 모사합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 화면",
+            "contents_and_actions_ko": "스테이지 선택, 도감 확인, 게임 시작 버튼 배치. 차분한 밤하늘 테마의 UI 제공."
+          },
+          {
+            "screen_ko": "게임플레이(캐치) 화면",
+            "contents_and_actions_ko": "떨어지는 별 조각 수집, 제한 시간 및 인벤토리 상태 표시, 조작 패들 배치."
+          },
+          {
+            "screen_ko": "별자리 직조(퍼즐) 화면",
+            "contents_and_actions_ko": "수집한 조각으로 별자리 선 잇기 퍼즐 풀이, 성공 시 도감 해금 팝업 출력."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼과 2D 그래픽 렌더링에 유리한 Unity 엔진과 C# 스크립트를 채택합니다. 가벼운 모바일 최적화를 위해 불필요한 3D 연산을 배제하고 2D URP 기반의 간편한 그래픽 연출을 적용합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 플레이어 보유 재화, 해금된 별자리 도감 리스트 저장 (PlayerPrefs 또는 SQLite를 이용해 로컬 저장)",
+          "ConstellationData: 각 스테이지별 목표 별자리 구조, 필요 조각 종류 및 개수를 담은 ScriptableObject 기반 데이터",
+          "GameSessionState: 진행 중인 스테이지의 획득 조각 카운트 및 제한 시간 관리 (런타임 메모리 관리)"
+        ],
+        "mvp_scope_ko": "떨어지는 조각 캐치 아케이드 루프와 3가지 고정 별자리 조합 퍼즐, 기본 로비 및 도감 화면으로 구성된 단일 세션을 완성합니다. 상점, 과금, 복잡한 사운드 연출은 제외하여 1인 개발 리소스를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 아케이드 프로토타입",
+            "deliverable_and_check_ko": "패들 이동 및 별 조각 낙하/충돌 로직 구현. 터치 드래그로 조각을 받아내는 조작감 확인."
+          },
+          {
+            "stage_ko": "2단계: 퍼즐 및 도감 연동",
+            "deliverable_and_check_ko": "수집된 조각을 활용해 선을 잇는 별자리 완성 UI 및 판정 로직 구현. 퍼즐 성공 시 도감 해금 확인."
+          },
+          {
+            "stage_ko": "3단계: 비주얼 폴리싱 및 스테이지 확장",
+            "deliverable_and_check_ko": "시간대별 하늘 배경 변화 연출 적용, 사운드 추가 및 전체 스테이지 흐름 검증."
+          }
+        ],
+        "possible_extensions_ko": "다양한 특수 능력을 가진 패들 아이템 추가, 무한 별빛 수집 랭킹 모드, 별자리에 얽힌 짧은 내레이션 및 스토리 북 기능.",
+        "risks_and_open_decisions_ko": [
+          "조작감 검증: 모바일 터치 시 패들이 손가락에 가려지는 시야 방해 문제 해결을 위한 오프셋 드래그 적용 여부 결정 필요.",
+          "퍼즐 난이도 균형: 조각 수집 난이도와 별자리 연결 퍼즐의 직관성 간의 밸런스 조정 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-17T08:22:16+09:00",
+      "plan_quota_day": "2026-12-17",
+      "plan_usage": {
+        "promptTokenCount": 1745,
+        "candidatesTokenCount": 1605,
+        "totalTokenCount": 5672,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1745
+          }
+        ],
+        "thoughtsTokenCount": 2322,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6747667342": {
+      "app_key": "apple:6747667342",
+      "name": "모두의 AI - 모아이",
+      "developer": "Damin Yoon",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%AA%A8%EB%91%90%EC%9D%98-ai-%EB%AA%A8%EC%95%84%EC%9D%B4/id6747667342",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6747667342",
+        "product_kind": "app",
+        "original_experience_ko": "사용자가 메모 작성, 회의 녹음, 30개 언어 학습 및 번역, 무료 음악 듣기와 AI 음악 생성, 번역되는 1:1 채팅 등 다양한 일상 생산성과 창작·학습 기능을 하나의 애플리케이션 안에서 종합적으로 경험하도록 설계되었습니다. (공개된 스토어 설명과 AI 분석을 바탕으로 한 해석이며, 실제 기능 간의 연동 수준이나 완성도는 직접 검증되지 않음)",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 메모장, 녹음, 다국어 학습·번역, AI 음악 생성, 번역 1:1 채팅 기능을 통합 제공합니다.",
+          "사용된 AI 모델의 종류, 데이터 보안 및 암호화 정책, 오프라인 지원 여부 등은 스토어 텍스트만으로는 확인되지 않습니다.",
+          "서로 다른 도메인(생산성, 어학, 음악 창작, 채팅)의 기능들이 실제 UI/UX 상에서 어떤 흐름으로 매끄럽게 연결되는지는 검증되지 않은 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "여러 개로 분산되기 쉬운 일상 AI 도구(메모, 녹음, 번역, 음악 생성)를 하나의 허브 앱에 담아 전환 비용을 낮춘 점.",
+          "단순한 도구 제공에 그치지 않고 단계별 디지털 교과서, 퀴즈, 스토리북, 번역 채팅 등 목적 지향적인 학습 및 창작 흐름을 유도한 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "보이스로그 링구아 (VoiceLog Lingua)",
+            "core_idea_ko": "일상 음성 녹음과 회의록 요약 기능을 외국어 청취 및 회화 학습과 결합하여, 사용자가 자신의 실제 발화나 관심사 기록을 소재로 언어를 학습하는 AI 마이크로 러닝 앱.",
+            "what_to_keep_ko": "원본의 '음성 녹음' 및 '다국어 학습·번역' 기능을 계승하여, 일상적인 기록이 단순 보관에 그치지 않고 맞춤형 학습 콘텐츠로 전환되는 핵심 흐름을 유지합니다.",
+            "what_to_change_ko": "백과사전식 기능 나열에서 벗어나 '음성 녹음 -> STT 요약 및 스크립트 추출 -> 맞춤형 어휘/표현 퀴즈 생성'이라는 하나의 명확한 어학 학습 파이프라인으로 압축·개선합니다.",
+            "mobile_use_or_play_ko": "사용자가 외국어 회화 연습이나 일상 메모를 음성으로 녹음하면, 앱이 즉시 텍스트로 변환하고 주요 표현을 추출해 미니 퀴즈와 피드백을 제공하는 흐름입니다.",
+            "key_features_ko": [
+              "실시간 음성 STT 및 화자 분리 요약",
+              "개인 녹음 기반 맞춤형 어휘 퀴즈 자동 생성",
+              "원문과 번역이 대조되는 인터랙티브 스크립트 뷰어"
+            ],
+            "solo_mvp_and_effort_ko": "외부 STT API와 LLM API를 연동하여 오디오 저장, 텍스트 변환, 기본 요약 및 퀴즈 추출 기능만 구현하는 MVP. UI는 심플한 리스트와 단일 학습 화면으로 구성하여 1인 개발 가능.",
+            "strengths_limits_ko": "장점은 내 일상을 소재로 하므로 학습 몰입도가 높다는 점이며, 약점은 외부 API 호출 비용(STT, LLM)과 오디오 처리 지연(Latency) 관리가 필요하다는 점입니다."
+          },
+          {
+            "title_ko": "뮤직 앤 뮤즈 (Music & Muse)",
+            "core_idea_ko": "감정 메모나 일기를 작성하면 그 감성과 키워드에 맞는 AI 배경 음악(BGM)이 생성되고, 해당 음악의 무드에 어울리는 글이나 가사를 함께 빌드업하는 창작 보조 앱.",
+            "what_to_keep_ko": "원본의 '나만의 메모장'과 'AI 음악 만들기' 기능을 결합하여 텍스트 기록과 음악 창작이 상호작용하는 경험을 계승합니다.",
+            "what_to_change_ko": "다양한 기능의 혼재에서 벗어나 '감정 메모 작성 -> 키워드 기반 AI 음악 생성 -> 음악 연동형 텍스트 에디터'라는 크리에이터 중심의 단일 워크플로로 집중합니다.",
+            "mobile_use_or_play_ko": "사용자가 오늘 느낀 감정을 메모로 적고 '음악 생성'을 누르면, 1분 내외의 감성적인 BGM이 만들어지고 그 음악을 들으며 글의 영감을 얻어 수정하는 흐름입니다.",
+            "key_features_ko": [
+              "텍스트 감정 분석 기반 AI 음악 프롬프트 자동 변환",
+              "생성된 음악 플레이어와 연동된 실시간 텍스트 에디터",
+              "메모 및 음악 프로젝트 로컬 저장 및 아카이빙"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 입력 및 로컬 저장 기능에 가벼운 음악 생성 API(또는 사전 정의된 샘플 매칭)를 붙여 MVP 구현. 복잡한 소셜 공유 기능은 배제하고 개인 창작 보조에 집중.",
+            "strengths_limits_ko": "장점은 감성적 가치를 자극하여 체류 시간이 길고 차별화가 쉽다는 점이며, 약점은 음악 생성 API의 퀄리티 편차와 비용 통제가 까다롭다는 점입니다."
+          },
+          {
+            "title_ko": "글로벌 테크 챗 (Global Tech Chat)",
+            "core_idea_ko": "글로벌 원격 근무자나 IT 스터디 그룹을 위한 실시간 다국어 번역 회의록 및 1:1/그룹 롤플레이 시뮬레이션 앱.",
+            "what_to_keep_ko": "원본의 '회의 녹음'과 '번역되는 1:1 채팅' 기능을 핵심으로 유지하여 언어 장벽이 있는 소통 환경을 지원합니다.",
+            "what_to_change_ko": "일반 학습용 기능을 축소하고, 다국어 실시간 커뮤니케이션 및 비즈니스 미팅 상황에서의 전문 용어 번역 최적화 및 회의록 아카이빙에 특화시킵니다.",
+            "mobile_use_or_play_ko": "모바일 메신저 형태로 외국인 동료와 채팅을 하거나 음성 미팅을 진행할 때, 실시간으로 원문과 번역문이 교차 표시되며 미팅 후 요약본이 자동 생성되는 흐름입니다.",
+            "key_features_ko": [
+              "실시간 인라인 번역 메시징 인터페이스",
+              "미팅 음성의 자동 회의록 템플릿 변환",
+              "비즈니스/테크니컬 용어 사전 연동 기능"
+            ],
+            "solo_mvp_and_effort_ko": "기본 채팅 UI 위에 LLM 기반 번역 API를 붙이고 로컬 DB에 대화 내용을 저장하는 구조로 구현. 1인 개발 시 서버 부하를 줄이기 위해 클라우드 BaaS 활용.",
+            "strengths_limits_ko": "장점은 명확한 업무/학습 목적을 가져 실용성이 높다는 점이며, 약점은 기존 거대 메신저(슬랙, 왓츠앱 등)와의 경쟁 및 실시간 동기화 이슈가 존재한다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "보이스로그 링구아는 개인의 음성 기록과 어학 학습을 결합하여 실용성을 극대화했고, 뮤직 앤 뮤즈는 메모와 AI 음악 생성을 통해 감성적 창작 경험에 집중했으며, 글로벌 테크 챗은 업무 및 실시간 소통 환경의 번역·회고에 초점을 맞추었습니다. 첫 번째 안은 학습 동기가 명확하고, 두 번째 안은 독창적 감성 가치를 제공하며, 세 번째 안은 실무 활용도가 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "보이스로그 링구아(1번 안)는 원본이 가진 녹음 기능과 어학 학습/번역 기능을 가장 유기적으로 결합하여, 파편화된 앱의 단점을 극복하고 '내 목소리로 하는 외국어 공부'라는 명확한 사용자 효용을 제공합니다. 1인 개발 시 API 연동 범위가 비교적 명확하고 MVP 구현 난이도가 적정합니다.",
+        "next_questions_ko": [
+          "외부 STT 및 LLM API 호출 비용을 지속 가능한 비즈니스 모델(구독 또는 광고)로 감당할 수 있는가?",
+          "음성 녹음 데이터 처리 시 사용자의 프라이버시 및 보안 요구사항을 로컬 처리나 안전한 암호화로 충족할 수 있는가?",
+          "다양한 기능을 한 앱에 무리하게 넣기보다 특정 기능을 메인으로 내세웠을 때 초기 진입 장벽이 낮아지는가?"
+        ]
+      },
+      "brief_at": "2026-12-17T08:32:25+09:00",
+      "brief_quota_day": "2026-12-17",
+      "brief_usage": {
+        "promptTokenCount": 1559,
+        "candidatesTokenCount": 2178,
+        "totalTokenCount": 6625,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1559
+          }
+        ],
+        "thoughtsTokenCount": 2888,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6747667342",
+        "product_kind": "app",
+        "selected_concept_title_ko": "보이스로그 링구아 (VoiceLog Lingua)",
+        "project_goal_and_audience_ko": "외국어 학습과 일상 기록을 동시에 해결하고자 하는 언어 학습자 및 직장인을 위한 모바일 앱입니다. 자신이 실제 발화한 음성이나 관심사 기록을 맞춤형 학습 소재로 활용하여 학습 몰입도와 실용성을 극대화합니다.",
+        "source_relation_and_difference_ko": "원본이 가진 '음성 녹음' 및 '다국어 학습·번역'의 핵심 경험을 계승하되, 백과사전식 기능 나열 구조에서 탈피하여 '녹음-STT-요약-퀴즈'로 이어지는 일원화된 어학 학습 파이프라인을 구축한 것이 차별점입니다.",
+        "core_user_experience_ko": "사용자가 앱에서 음성 녹음 버튼을 눌러 외국어 회화나 일상 메모를 말하면, 시스템이 이를 오디오 파일로 저장하고 외부 STT API를 통해 텍스트로 변환합니다. 이후 LLM API가 핵심 표현과 번역, 맞춤형 퀴즈를 생성하여 대화형 스크립트 뷰어와 퀴즈 화면에 즉시 피드백으로 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 음성 STT 및 스크립트 변환",
+            "user_action_and_behavior_ko": "사용자가 녹음 버튼을 터치하여 음성을 입력하고 정지하면, 오디오가 로컬에 임시 저장되고 STT 엔진을 거쳐 텍스트 스크립트로 출력되어 사용자에게 즉각적인 시각적 피드백을 제공합니다.",
+            "practical_implementation_ko": "React Native 또는 Flutter 기반 클라이언트에서 기기 내장 오디오 녹음 라이브러리를 사용하고, 외부 STT API를 호출하여 텍스트를 파싱합니다."
+          },
+          {
+            "feature_ko": "개인 녹음 기반 맞춤형 어휘 및 표현 퀴즈 생성",
+            "user_action_and_behavior_ko": "변환된 스크립트 텍스트를 바탕으로 LLM이 중요 어휘와 문장을 추출하여 객관식 및 빈칸 채우기 미니 퀴즈를 자동 생성하며, 사용자가 이를 풀며 어휘력을 강화합니다.",
+            "practical_implementation_ko": "STT 결과 텍스트를 LLM API에 프롬프트와 함께 전송하여 JSON 형식으로 핵심 어휘와 퀴즈 데이터를 받아온 뒤 클라이언트에서 렌더링합니다."
+          },
+          {
+            "feature_ko": "원문과 번역 대조 인터랙티브 스크립트 뷰어",
+            "user_action_and_behavior_ko": "녹음된 대화나 메모의 원문과 타겟 언어 번역본을 줄 단위로 나란히 또는 토글 형태로 확인하며, 특정 문장을 터치하여 오디오 재생 위치를 점프할 수 있습니다.",
+            "practical_implementation_ko": "타임스탬프가 포함된 STT 결과 데이터 구조를 활용해 UI 컴포넌트의 스크롤 및 재생 싱크를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "녹음 홈 및 기록 리스트 화면",
+            "contents_and_actions_ko": "과거 녹음 목록 표시, 신규 녹음 시작 버튼, 각 항목별 학습 상태 및 퀴즈 진입점 제공."
+          },
+          {
+            "screen_ko": "녹음 및 처리 중 화면",
+            "contents_and_actions_ko": "오디오 녹음 파형 시각화, 일시정지/완료 버튼, STT 및 LLM 처리 상태 로딩 표시."
+          },
+          {
+            "screen_ko": "학습 및 스크립트 상세 화면",
+            "contents_and_actions_ko": "원문 및 번역 스크립트 뷰어, 오디오 재생 컨트롤, 자동 생성된 퀴즈 풀기 모듈 연결."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 iOS와 Android 동시 개발을 목표로 합니다. 오디오 녹음, 로컬 DB, 외부 AI API 통신 모듈을 분리하여 유지보수성을 높이며, API 키 관리와 네트워크 에러 처리를 위한 견고한 상태 관리를 적용합니다.",
+        "data_and_storage_ko": [
+          "RecordObject: id, title, audio_file_path, duration, created_at, stt_text, translation_text, timestamp_data. 로컬 저장소에 메타데이터를 저장하고 오디오 파일은 앱 전용 디렉토리에 보관.",
+          "QuizObject: id, record_id, question_type, question_text, options, correct_answer. LLM 응답을 기반으로 생성되어 로컬 DB에 캐싱되며 퀴즈 풀이 시 읽고 업데이트됨."
+        ],
+        "mvp_scope_ko": "외부 STT API와 LLM API 연동을 통한 기본 음성 녹음, 텍스트 변환, 번역, 1개 유형의 어휘 퀴즈 생성을 핵심 MVP로 삼습니다. 화자 분리나 복잡한 소셜 공유 기능 등 부가 요소는 제외하고 핵심 학습 파이프라인 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 오디오 녹음 구현",
+            "deliverable_and_check_ko": "Flutter 기본 레이아웃 구성 및 기기 마이크 권한 획득, 로컬 오디오 파일 저장 기능 프로토타입 확인."
+          },
+          {
+            "stage_ko": "2단계: STT 및 LLM API 연동",
+            "deliverable_and_check_ko": "녹음된 오디오를 외부 API로 전송하여 텍스트 및 번역 결과를 받아오고 콘솔/화면 출력 확인."
+          },
+          {
+            "stage_ko": "3단계: 스크립트 뷰어 및 퀴즈 UI 구현",
+            "deliverable_and_check_ko": "원문-번역 스크립트 대조 화면 및 자동 생성된 퀴즈 풀기 기능 통합 후 사용자 플로우 테스트."
+          }
+        ],
+        "possible_extensions_ko": "학습 통계 및 연속 학습일 트래킹, 클라우드 백업 및 기기 간 동기화, 사용자 발음 정확도 평가 기능 추가.",
+        "risks_and_open_decisions_ko": [
+          "외부 API 호출 비용 증가에 따른 사용자 토큰 제한 또는 부분 유료화 모델 검토 필요.",
+          "긴 오디오 파일 처리 시 API 타임아웃 및 네트워크 지연 문제 해결 방안 마련 필요.",
+          "오디오 파일 저장 용량 관리를 위한 오래된 파일 자동 삭제 또는 압축 정책 결정 과제."
+        ],
+        "draft_status_ko": "본 문서는 보이스로그 링구아 앱의 1인 개발을 위한 설계 초안으로, 실제 구현 및 성능 테스트, API 응답 최적화 과정은 추후 개발 단계에서 검증되어야 합니다."
+      },
+      "plan_at": "2026-12-17T08:32:49+09:00",
+      "plan_quota_day": "2026-12-17",
+      "plan_usage": {
+        "promptTokenCount": 2283,
+        "candidatesTokenCount": 1713,
+        "totalTokenCount": 6865,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2283
+          }
+        ],
+        "thoughtsTokenCount": 2869,
         "serviceTier": "standard"
       }
     }

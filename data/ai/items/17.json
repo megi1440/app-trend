@@ -19162,6 +19162,273 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-15"
+    },
+    "itch:2cd5c7d95e0686015093": {
+      "app_key": "itch:2cd5c7d95e0686015093",
+      "name": "SOTBOT [$2.99] [Platformer] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sergiosotomayor.itch.io/sotbot",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:47:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A tiny robot. Fifteen handcrafted worlds. Find your way out.",
+      "analysis": {
+        "app_key": "itch:2cd5c7d95e0686015093",
+        "summary_ko": "SOTBOT은 작은 로봇을 조종하여 15개의 수작업으로 제작된 세계를 탐험하는 플랫폼 게임입니다. 플레이어는 각 레벨의 출구를 찾아 탈출하는 것을 목표로 합니다. 단순하고 명확한 목표를 가진 2D 플랫폼 장르의 게임입니다.",
+        "features_ko": [
+          "작은 로봇 캐릭터를 조종하여 플랫폼 환경을 이동합니다.",
+          "총 15개의 개별적으로 디자인된 레벨을 탐험합니다.",
+          "각 레벨의 출구를 찾아 다음 단계로 진행합니다."
+        ],
+        "noteworthy_ko": "15개의 수작업 레벨이라는 제한된 볼륨은 개인 개발자가 레벨 디자인의 완성도를 높이는 데 집중하기 좋은 구조입니다. 플랫폼 장르의 핵심인 조작감과 레벨 설계의 조화를 연구하기에 적합해 보입니다.",
+        "development_ko": "핵심 구현 기술로는 2D 물리 엔진과 캐릭터 컨트롤러가 필요합니다. 콘텐츠 제작은 15개의 레벨 디자인에 집중되며, 테스트는 각 레벨의 난이도 곡선을 조정하는 데 중점을 둡니다. 개인 개발 시 레벨 에디터를 미리 구축하면 제작 효율을 크게 높일 수 있습니다.",
+        "idea_ko": "로봇의 배터리 잔량을 제한하여 특정 구역을 빠르게 통과해야 하는 타임 어택 모드를 추가하는 것이 가장 실현 가능합니다.",
+        "highlights_ko": [
+          "15개의 수작업 레벨로 구성된 명확한 게임 플레이 구조.",
+          "작은 로봇이라는 캐릭터성을 활용한 플랫폼 액션."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 점프 물리 시스템",
+          "레벨 전환 및 데이터 관리 시스템",
+          "충돌 판정 및 타일맵 기반 렌더링",
+          "UI 및 메뉴 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "플랫폼 게임의 핵심 메커니즘은 비교적 구현이 정형화되어 있습니다. 15개의 레벨이라는 명확한 목표가 있어 개인 개발자가 범위를 조절하기 용이합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 점프",
+            "타일 기반 레벨 맵",
+            "레벨 클리어 및 다음 단계 이동"
+          ],
+          "defer": [
+            "복잡한 적 AI",
+            "다양한 캐릭터 스킨"
+          ],
+          "risks": [
+            "조작감의 미세한 차이가 게임 경험을 크게 좌우함",
+            "레벨 디자인의 반복성으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "배터리 관리 플랫폼",
+            "concept": "로봇의 배터리가 실시간으로 소모되며, 특정 아이템을 먹어야 연장됩니다. 자원 관리와 플랫폼 액션을 결합하여 긴장감을 높입니다.",
+            "first_step": "배터리 감소 UI와 아이템 획득 시 회복 로직 구현."
+          },
+          {
+            "title": "중력 반전 로봇",
+            "concept": "특정 구역에서 중력을 반전시켜 이동하는 기믹을 추가합니다. 기존 플랫폼 게임과 차별화된 퍼즐 요소를 제공합니다.",
+            "first_step": "캐릭터의 중력 값을 반전시키는 간단한 스크립트 작성."
+          }
+        ],
+        "recommendation_ko": "플랫폼 게임의 기초적인 물리 구현과 레벨 디자인의 흐름을 배우기에 좋습니다. 단순한 구조에서 시작해 점진적으로 기능을 확장하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식, 적의 존재 여부, 물리 엔진의 특성 등을 확인할 수 없습니다. 실제 게임의 깊이와 시스템은 직접 플레이하거나 추가 정보가 필요합니다.",
+        "name": "SOTBOT [$2.99] [Platformer] [Windows] [macOS] [Linux]",
+        "source": "itch",
+        "detail_url": "https://sergiosotomayor.itch.io/sotbot",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 374,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 2,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
+    },
+    "itch:ed9a79c8201df6b61ef5": {
+      "app_key": "itch:ed9a79c8201df6b61ef5",
+      "name": "SimShip [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://maxwazny112-pixel.itch.io/simship",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:47:59+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Huge Open World Ship Simulator Based In Godot 4",
+      "analysis": {
+        "app_key": "itch:ed9a79c8201df6b61ef5",
+        "summary_ko": "SimShip은 Godot 4 엔진을 기반으로 제작된 오픈 월드 선박 시뮬레이터입니다. 광활한 바다를 배경으로 선박을 운항하는 경험을 제공합니다. 오픈 월드 환경에서의 자유로운 탐험이 주요 특징입니다.",
+        "features_ko": [
+          "Godot 4 엔진을 사용하여 개발된 시뮬레이션 게임입니다.",
+          "오픈 월드 환경에서 선박을 운항할 수 있습니다.",
+          "선박의 물리적 움직임을 시뮬레이션합니다."
+        ],
+        "noteworthy_ko": "Godot 4 엔진의 성능을 활용한 오픈 월드 구현이 개발 관점에서 흥미롭습니다. 대규모 맵에서의 최적화와 선박 물리 엔진의 구현이 핵심적인 도전 과제입니다.",
+        "development_ko": "선박의 부력과 파도 물리 구현이 핵심 기술입니다. 오픈 월드 맵의 로딩과 최적화가 콘텐츠 제작의 큰 부담이 될 것입니다. 테스트는 다양한 기상 조건에서의 선박 움직임과 충돌 판정을 검증하는 데 집중해야 합니다.",
+        "idea_ko": "특정 항로를 따라 화물을 운송하는 미션 시스템을 추가하여 시뮬레이션의 목적성을 부여하는 것이 적합합니다.",
+        "highlights_ko": [
+          "Godot 4 엔진을 활용한 현대적인 개발 환경.",
+          "오픈 월드 바다를 배경으로 한 자유로운 항해 경험."
+        ],
+        "systems_ko": [
+          "선박 물리 및 부력 시스템",
+          "오픈 월드 맵 스트리밍 시스템",
+          "기상 및 파도 시뮬레이션",
+          "선박 조종 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "오픈 월드 환경에서의 최적화와 복잡한 물리 시뮬레이션은 1인 개발자에게 큰 부담입니다. 특히 바다와 선박의 상호작용을 자연스럽게 구현하는 것은 높은 기술력을 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 선박 조종 시스템",
+            "부력 물리 적용",
+            "기본적인 바다 환경"
+          ],
+          "defer": [
+            "복잡한 화물 시스템",
+            "다양한 선박 종류",
+            "날씨 변화 시스템"
+          ],
+          "risks": [
+            "대규모 맵 최적화 실패",
+            "물리 엔진의 불안정성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "항구 물류 관리",
+            "concept": "선박 운항뿐만 아니라 항구에서의 하역 작업을 시뮬레이션합니다. 물류 흐름을 관리하는 경영 요소를 결합합니다.",
+            "first_step": "하역 인터페이스 및 물류 데이터 구조 설계."
+          },
+          {
+            "title": "해양 탐사 미션",
+            "concept": "바다 속 유물을 찾거나 해양 생물을 관찰하는 탐사 미션을 추가합니다. 탐험의 재미를 강화합니다.",
+            "first_step": "탐사 대상 오브젝트 배치 및 발견 판정 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진과 오픈 월드 최적화에 관심 있는 개발자에게 추천합니다. 시뮬레이션 게임의 기초를 다지기에 좋은 프로젝트입니다.",
+        "source_limitations_ko": "오픈 월드의 구체적인 규모나 선박의 종류, 물리 엔진의 상세 구현 방식은 알 수 없습니다. 게임 내 미션이나 목표의 유무는 확인되지 않습니다.",
+        "name": "SimShip [Free] [Simulation] [Windows]",
+        "source": "itch",
+        "detail_url": "https://maxwazny112-pixel.itch.io/simship",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 305,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
+    },
+    "google:games.trueloop.angrysmash": {
+      "app_key": "google:games.trueloop.angrysmash",
+      "name": "Chaos Crew: Tower Smash",
+      "developer": "Supercraft",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=games.trueloop.angrysmash&hl=en&gl=US",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:51:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Load the cannon, pick your spot and bring the whole tower down on the Redlings! Chaos Crew is a physics puzzle about knocking things down. Each level gives you a handful of cannonballs and a wobbly building full of cheeky little red monsters called Redlings. Find the weak spot, fire, and let gravity do the rest. AIM. FIRE. CHAOS. Tap where you want the cannon to shoot. Hit what holds the tower up and it all falls down: walls crack, floors drop and Redlings go flying. Your balls are limited, so every shot counts. MEET THE REDLINGS They crash-landed on the farm, they are stealing every egg, and they are not leaving. They panic, they scream and they taunt you. The further you go, the trickier they get: the Sneak hides in crates, the Balloon Rider floats out of reach, the Shield Bearer blocks your shots and the Magician swaps places. SMASH IT YOUR WAY Wood breaks, glass shatters, stone takes a beating and ice slides. Blow up TNT, swing the wrecking ball, set off fireworks, tip over domino rows and crack open a piñata. New things to knock down keep arriving for hundreds of levels. 500+ LEVELS IN 30 WORLDS Chase the Redlings from Sunny Farm Valley to Dragon Peaks, through Seaside Pier, Candy World, Pirate Bay, Dino Valley, Haunted Mansion, Moon Base and many more. Every world has its own look and its own music. Hard and Super Hard levels put your aim to the test. FOUR BOOSTERS • Triple Shot fires three balls at once • Auto-Shoot fires eight balls in a row • Bomb explodes on impact • Fire sets wood and Redlings alight EVENTS EVERY DAY Win in a row to climb the Chaos Tower, race three rivals in Chaos Dash, keep your streak alive in the Cliff Run and open five chests on the weekend Treasure Trail. CHAOS PASS AND COLLECTION Win levels to earn stars in the monthly Chaos Pass. Collect dozens of Redling avatars and frames, open a gift in every new world and pick up your Daily Bonus. QUICK, SATISFYING SESSIONS A knock-down physics puzzle for short breaks: short levels, chunky physics and one-thumb portrait play. Available in 12 languages. Load the cannon, knock it all down and smash every last Redling!",
+      "analysis": {
+        "app_key": "google:games.trueloop.angrysmash",
+        "summary_ko": "Chaos Crew: Tower Smash는 물리 엔진을 활용하여 건물을 무너뜨리고 적을 물리치는 퍼즐 게임입니다. 사용자는 대포를 조준하고 발사하여 구조물의 약점을 공략해야 합니다. 다양한 월드와 레벨을 통해 물리 퍼즐의 재미를 느낄 수 있습니다.",
+        "features_ko": [
+          "대포를 조준하고 발사하여 건물을 무너뜨리는 물리 퍼즐 규칙을 가집니다.",
+          "제한된 포탄 개수 내에서 목표를 달성해야 합니다.",
+          "다양한 특성을 가진 적(Redlings)을 공략해야 합니다.",
+          "폭탄, 도미노 등 물리적 상호작용이 가능한 오브젝트가 존재합니다.",
+          "500개 이상의 레벨과 30개의 월드를 제공합니다."
+        ],
+        "noteworthy_ko": "물리 엔진을 활용한 파괴의 쾌감이 핵심인 게임입니다. 레벨마다 다른 구조물과 적의 특성을 배치하여 퍼즐의 깊이를 더한 점이 흥미롭습니다.",
+        "development_ko": "핵심 기술은 2D/3D 물리 엔진 활용과 레벨 디자인입니다. 콘텐츠 제작 부담은 수많은 레벨의 밸런스 조정에 있으며, 물리 연산 최적화가 성능 유지에 중요합니다.",
+        "idea_ko": "사용자가 직접 물리 구조물을 배치하고 다른 사용자가 이를 무너뜨리게 하는 레벨 에디터 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "한 손으로 조작 가능한 직관적인 인터페이스를 제공합니다.",
+          "다양한 부스터 아이템을 통해 전략적인 플레이가 가능합니다."
+        ],
+        "systems_ko": [
+          "물리 엔진 기반 상호작용 시스템",
+          "레벨 데이터 관리 시스템",
+          "게임 상태(승패, 점수) 관리 시스템",
+          "UI 및 입력 처리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 퍼즐 게임은 핵심 메커니즘 구현이 명확하며, 레벨 디자인을 통해 난이도를 조절할 수 있어 1인 개발에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "대포 발사 및 물리 충돌 구현",
+            "기본적인 건물 파괴 로직",
+            "레벨 클리어 판정 시스템"
+          ],
+          "defer": [
+            "500개 이상의 대규모 레벨",
+            "멀티플레이 이벤트",
+            "복잡한 캐릭터 수집 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 불안정한 연산",
+            "레벨 디자인의 반복성으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "물리 퍼즐 레벨 에디터",
+            "concept": "사용자가 직접 블록과 장애물을 배치하여 나만의 퍼즐을 만드는 기능입니다. 만든 레벨을 공유하고 다른 사람이 도전하게 합니다.",
+            "first_step": "드래그 앤 드롭으로 오브젝트를 배치하고 저장하는 기능을 구현합니다."
+          },
+          {
+            "title": "중력 반전 모드",
+            "concept": "특정 구역에서 중력이 반전되거나 변하는 규칙을 추가합니다. 기존 물리 퍼즐에 예측 불가능한 변수를 더합니다.",
+            "first_step": "물리 엔진의 중력 벡터 값을 실시간으로 변경하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진의 기초를 다지고 레벨 디자인의 재미를 배우기에 매우 좋습니다. 퍼즐 게임 특성상 핵심 메커니즘만 잘 구현해도 충분한 재미를 줄 수 있습니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 물리 엔진의 종류나 구체적인 최적화 기법은 알 수 없으며, 실제 게임의 밸런스 데이터는 직접 테스트가 필요합니다.",
+        "name": "Chaos Crew: Tower Smash",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=games.trueloop.angrysmash&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 79,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
     }
   }
 }

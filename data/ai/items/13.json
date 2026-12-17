@@ -16309,6 +16309,272 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-16"
+    },
+    "itch:fc3eec0560c1bfdb9673": {
+      "app_key": "itch:fc3eec0560c1bfdb9673",
+      "name": "Pulse Warden [Free] [Action] [Windows] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://airmaster16.itch.io/pulse-warden",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:47:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Вращай щит, отбивай импульсы и пропускай искры к последнему ядру.",
+      "analysis": {
+        "app_key": "itch:fc3eec0560c1bfdb9673",
+        "summary_ko": "Pulse Warden은 방패를 회전시켜 날아오는 임펄스를 튕겨내고, 이를 통해 에너지를 코어로 전달하는 액션 게임입니다. 플레이어는 정확한 타이밍에 방패를 조작하여 마지막 코어까지 에너지를 전달해야 합니다. 단순한 조작으로 높은 집중력을 요구하는 게임입니다.",
+        "features_ko": [
+          "방패를 회전시켜 날아오는 임펄스를 튕겨냅니다.",
+          "튕겨낸 임펄스를 코어 방향으로 유도합니다.",
+          "마지막 코어까지 에너지를 전달하여 목표를 달성합니다."
+        ],
+        "noteworthy_ko": "방패 회전이라는 단일 메커니즘을 중심으로 게임성을 극대화한 점이 흥미롭습니다. 조작의 직관성과 물리적인 반사각 계산이 게임의 핵심 재미 요소로 작용할 것으로 추정됩니다.",
+        "development_ko": "회전하는 방패의 충돌 판정과 임펄스의 반사각 계산이 핵심 기술입니다. 콘텐츠 제작 부담은 적으나, 조작의 정밀함을 높이는 밸런스 작업이 중요합니다. 물리 엔진을 활용하거나 직접 벡터 연산을 구현하여 테스트해야 합니다.",
+        "idea_ko": "방패의 모양을 변경하거나, 튕겨낼 때마다 색상이 변하는 임펄스를 특정 색상의 코어에 맞춰야 하는 퍼즐 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "방패 회전이라는 직관적이고 독특한 조작 방식.",
+          "임펄스 반사를 통한 퍼즐 및 액션 요소."
+        ],
+        "systems_ko": [
+          "방패 회전 및 입력 처리",
+          "물리 기반 반사각 계산",
+          "임펄스 및 코어 상호작용 로직",
+          "게임 상태 관리(성공/실패)"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 명확하고 구현 범위가 좁습니다. 개인 개발자가 핵심 재미를 검증하고 완성하기에 매우 적합한 규모입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "방패 회전 조작",
+            "임펄스 발사 및 충돌 판정",
+            "코어 도달 시 성공 처리"
+          ],
+          "defer": [
+            "다양한 스테이지 테마",
+            "화려한 시각 효과"
+          ],
+          "risks": [
+            "반사각 계산의 부자연스러움",
+            "조작감의 피로도"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "컬러 매칭 임펄스",
+            "concept": "임펄스마다 색상이 있으며, 같은 색상의 코어에만 전달해야 합니다. 방패를 회전시켜 색상을 필터링하는 전략적 요소가 추가됩니다.",
+            "first_step": "임펄스 색상 데이터와 코어 색상 비교 로직 구현."
+          },
+          {
+            "title": "다중 코어 방어",
+            "concept": "여러 개의 코어가 동시에 공격받으며, 방패를 빠르게 회전시켜 모든 코어를 보호해야 합니다. 멀티태스킹 능력을 요구합니다.",
+            "first_step": "여러 코어 위치를 배치하고 임펄스 타겟팅 로직 수정."
+          }
+        ],
+        "recommendation_ko": "단일 메커니즘을 깊게 파고드는 게임 디자인을 배우기에 최적입니다. 구현이 간결하여 프로토타이핑부터 완성까지의 과정을 경험하기 좋습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 게임의 난이도 곡선, 스테이지 구성 방식, 시각적 피드백의 상세 내용은 알 수 없습니다. 실제 게임의 볼륨과 시스템은 추가 확인이 필요합니다.",
+        "name": "Pulse Warden [Free] [Action] [Windows] [Android]",
+        "source": "itch",
+        "detail_url": "https://airmaster16.itch.io/pulse-warden",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 371,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
+    },
+    "itch:f737bb4f725540acfbe1": {
+      "app_key": "itch:f737bb4f725540acfbe1",
+      "name": "Box Crew: A Murder Mystery [Free] [Role Playing]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sambasseghi.itch.io/box-crew-a-murder-mystery",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:47:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The truth is in the room. So is the killer.",
+      "analysis": {
+        "app_key": "itch:f737bb4f725540acfbe1",
+        "summary_ko": "이 게임은 밀실 살인 사건을 다루는 추리 롤플레잉 게임입니다. 플레이어는 제한된 공간 내에서 진실을 파헤치고 범인을 찾아내야 합니다. 사건 현장을 조사하며 단서를 수집하는 경험을 제공합니다.",
+        "features_ko": [
+          "밀실을 배경으로 한 추리 및 조사 시스템을 제공합니다.",
+          "사건 현장에서 단서를 수집하고 범인을 추론합니다."
+        ],
+        "noteworthy_ko": "밀실이라는 제한된 공간 설정은 개발 시 맵 제작 범위를 좁혀주어 1인 개발자에게 매우 효율적입니다. 서사 중심의 게임 구조가 핵심일 것으로 추정됩니다.",
+        "development_ko": "대화 시스템과 단서 수집 로직이 핵심입니다. 추리 게임 특성상 논리적인 스토리라인 구성이 가장 큰 제작 부담입니다. 테스트 시 플레이어가 단서를 놓치지 않도록 유도하는 레벨 디자인이 중요합니다.",
+        "idea_ko": "단서 간의 관계를 시각적으로 연결하는 '추리 보드' 시스템을 도입하여 플레이어의 논리적 사고를 돕는 방식이 적합합니다.",
+        "highlights_ko": [
+          "밀실 살인 사건이라는 명확한 장르적 테마.",
+          "제한된 공간을 활용한 집중도 높은 서사."
+        ],
+        "systems_ko": [
+          "대화 및 선택지 시스템",
+          "아이템 조사 및 인벤토리 시스템",
+          "사건 일지 및 단서 기록 시스템",
+          "범인 지목 및 엔딩 분기 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기술적 구현보다는 시나리오와 추리 로직의 완성도가 중요합니다. 1인 개발 시 복잡한 연출보다는 텍스트와 UI 중심의 구현으로 난이도를 조절할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "대화 시스템",
+            "조사 가능한 오브젝트 배치",
+            "단서 수집 및 확인 UI"
+          ],
+          "defer": [
+            "고급 3D 컷신",
+            "음성 더빙"
+          ],
+          "risks": [
+            "스토리의 논리적 허점",
+            "플레이어의 추리 과정이 너무 어렵거나 쉬울 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "단서 연결망",
+            "concept": "수집한 단서들을 선으로 연결하여 사건의 전말을 밝히는 시스템입니다. 플레이어가 직접 추리 과정을 시각화하게 합니다.",
+            "first_step": "단서 카드를 화면에 배치하고 연결하는 UI 구현."
+          },
+          {
+            "title": "시간 제한 추리",
+            "concept": "범인이 탈출하기 전까지 특정 시간 내에 단서를 모두 찾아야 하는 긴박한 추리 게임입니다.",
+            "first_step": "타이머 시스템과 게임 오버 조건 구현."
+          }
+        ],
+        "recommendation_ko": "스토리텔링과 논리적 구조를 설계하는 능력을 기르기에 좋습니다. 텍스트 기반의 게임을 선호하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 진행 방식(포인트 앤 클릭, 1인칭 등)과 분량, 추리 메커니즘의 깊이를 확인할 수 없습니다.",
+        "name": "Box Crew: A Murder Mystery [Free] [Role Playing]",
+        "source": "itch",
+        "detail_url": "https://sambasseghi.itch.io/box-crew-a-murder-mystery",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 335,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 15,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
+    },
+    "google:com.myxznskr.gp": {
+      "app_key": "google:com.myxznskr.gp",
+      "name": "OMG:여신키우기",
+      "developer": "Miaowu Culture",
+      "source": "google",
+      "country": "KR",
+      "category": "game_card",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.myxznskr.gp&hl=ko&gl=KR",
+      "data_date": "2026-12-17",
+      "analysed_at": "2026-12-17T07:50:32+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "OMG:여신키우기 12별자리 여신부터 신화 속 전설의 여신들까지! 다양한 여신들을 만나고, 나만의 여신 팀을 완성하세요. 개성 넘치는 여신들과 함께 특별한 모험을 시작하세요! 쉽고 자유로운 영웅 육성 메인 스토리와 영웅별 스토리를 진행하며 다양한 육성 콘텐츠를 하나씩 해금하세요. 원하는 영웅을 얻지 못해도 걱정하지 마세요! 메인 영웅을 직접 육성하고, 과금 없이도 강력한 영웅으로 성장시킬 수 있습니다. 다채로운 던전과 끊임없는 도전 던전 스테이지마다 새로운 이벤트와 다양한 도전이 기다립니다. 골드와 보물 상자 획득부터 돌발 전투, 강력한 보스와의 대결까지! 스토리 이벤트와 시시각각 변하는 날씨 등 예상치 못한 다양한 이벤트를 만나보세요. 특별한 별자리 시스템과 여신의 축복 OMG:여신키우기만의 특별한 별자리 시스템을 만나보세요! 영웅마다 고유한 별자리가 있으며, 여신의 축복을 통해 더욱 강력한 힘을 얻을 수 있습니다. 12별자리 여신들을 구출하고, 그녀들과 함께 전투를 펼치세요! 함께 즐기는 소셜 콘텐츠 길드에서 동료들과 힘을 모으고, 실시간 채팅으로 자유롭게 소통하세요! 다른 유저들과 실력을 겨루는 PVP까지! 다양한 소셜 콘텐츠를 통해 모험의 재미를 더해보세요. 다양한 여신들과 함께하는 특별한 모험! OMG:여신키우기에서 나만의 여신 팀을 완성하세요!",
+      "analysis": {
+        "app_key": "google:com.myxznskr.gp",
+        "summary_ko": "다양한 별자리 여신들을 수집하고 육성하여 모험을 떠나는 카드 수집형 RPG입니다. 메인 스토리와 영웅별 스토리를 통해 육성 콘텐츠를 해금하며, 과금 없이도 강력한 영웅으로 성장시킬 수 있는 구조를 갖추고 있습니다. 별자리 시스템과 여신의 축복을 통해 독특한 성장 경험을 제공하며, 길드 및 PVP 등 소셜 콘텐츠도 포함되어 있습니다.",
+        "features_ko": [
+          "12별자리 여신을 포함한 다양한 캐릭터를 수집하고 팀을 구성합니다.",
+          "메인 스토리와 영웅별 스토리를 통해 육성 콘텐츠를 단계적으로 해금합니다.",
+          "별자리 시스템과 여신의 축복을 통해 캐릭터를 강화합니다.",
+          "던전 스테이지에서 돌발 전투, 보스 대결 등 다양한 이벤트를 경험합니다.",
+          "길드 및 실시간 채팅을 통해 다른 유저와 소통하고 PVP를 즐깁니다."
+        ],
+        "noteworthy_ko": "별자리라는 테마를 육성 시스템과 결합한 점이 매력적입니다. 수집형 RPG의 전형적인 구조를 따르고 있으나, '과금 없이도 성장 가능'함을 강조하여 진입 장벽을 낮춘 점이 개발 관점에서 주목할 만합니다.",
+        "development_ko": "핵심 기술로는 캐릭터 수집 및 강화 시스템, 그리고 턴제 전투 엔진이 필요합니다. 콘텐츠 제작 부담은 캐릭터 일러스트와 스토리 제작에 집중되며, 밸런스 부담은 캐릭터 간 성능 격차를 조절하는 데 있습니다.",
+        "idea_ko": "별자리의 특성을 활용한 '별자리 조합 퍼즐 RPG'를 제안합니다.",
+        "highlights_ko": [
+          "별자리 테마를 활용한 독특한 육성 시스템.",
+          "스토리 중심의 단계적 콘텐츠 해금 구조."
+        ],
+        "systems_ko": [
+          "캐릭터 수집 및 가챠 시스템",
+          "캐릭터 육성 및 강화 엔진",
+          "턴제 전투 시스템",
+          "길드 및 소셜 네트워크 시스템",
+          "이벤트 및 던전 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "수집형 RPG는 캐릭터의 수와 밸런스, 그리고 지속적인 콘텐츠 업데이트가 필수적입니다. 1인 개발자가 이 모든 것을 유지하는 것은 매우 큰 도전입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 캐릭터 수집 및 팀 구성",
+            "간단한 턴제 전투",
+            "캐릭터 레벨업 시스템"
+          ],
+          "defer": [
+            "길드 및 PVP 시스템",
+            "방대한 스토리 및 이벤트",
+            "복잡한 별자리 강화 로직"
+          ],
+          "risks": [
+            "캐릭터 아트 리소스 제작의 높은 비용",
+            "수집형 게임 특유의 밸런스 붕괴 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "별자리 수호자",
+            "concept": "별자리를 연결하여 마법을 사용하는 퍼즐 기반의 전투 게임입니다.",
+            "first_step": "별자리를 드래그하여 연결하는 인터랙션 구현."
+          },
+          {
+            "title": "여신들의 일상",
+            "concept": "전투보다는 여신들과 소통하고 매장을 운영하는 힐링 중심의 시뮬레이션입니다.",
+            "first_step": "캐릭터 대화 시스템 및 호감도 로직 구현."
+          }
+        ],
+        "recommendation_ko": "수집형 RPG 개발을 꿈꾸는 개발자에게 추천합니다. 캐릭터 데이터 설계와 전투 시스템의 기초를 배우기에 좋습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 전투 메커니즘이나 소셜 기능의 구현 방식이 명시되어 있지 않습니다. 실제 개발 시에는 캐릭터 밸런스 시뮬레이션과 서버 인프라 구축이 필수적입니다.",
+        "name": "OMG:여신키우기",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.myxznskr.gp&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-17"
     }
   }
 }
