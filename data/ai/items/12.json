@@ -18512,6 +18512,92 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-18"
+    },
+    "itch:eac0c7ea208d20d02c4d": {
+      "app_key": "itch:eac0c7ea208d20d02c4d",
+      "name": "FFBot [Free] [Role Playing] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://elbody.itch.io/ffbot",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:34:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A Final Fantasy idle game for Twitch Chat",
+      "analysis": {
+        "app_key": "itch:eac0c7ea208d20d02c4d",
+        "summary_ko": "FFBot은 Twitch 채팅과 연동되는 Final Fantasy 테마의 방치형 게임입니다. 시청자들이 채팅을 통해 게임에 참여하며 진행하는 방식입니다.",
+        "features_ko": [
+          "Twitch 채팅과 연동되어 시청자의 입력을 게임 내 행동으로 변환합니다.",
+          "방치형 게임 규칙을 따라 자동으로 캐릭터가 성장하거나 자원을 획득합니다."
+        ],
+        "noteworthy_ko": "Twitch API를 활용하여 커뮤니티와 상호작용하는 방치형 게임이라는 점이 개발 관점에서 매우 흥미롭습니다. 실시간 채팅 데이터 처리와 게임 상태의 동기화가 핵심입니다.",
+        "development_ko": "Twitch API 연동 기술과 서버-클라이언트 간의 실시간 데이터 통신이 필수적입니다. 콘텐츠 제작은 Final Fantasy 테마의 아이템과 성장 요소 설계에 집중됩니다. 테스트는 다수의 채팅 입력이 동시에 들어올 때의 서버 부하와 데이터 처리 안정성을 검증해야 합니다.",
+        "idea_ko": "시청자들이 채팅으로 투표하여 게임 내 보스전의 전략을 결정하는 협동 방치형 게임 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "Twitch 채팅을 게임의 입력 도구로 활용하는 독특한 상호작용 방식을 가집니다.",
+          "방치형 게임의 특성을 살려 시청자가 지속적으로 참여할 수 있는 환경을 제공합니다."
+        ],
+        "systems_ko": [
+          "Twitch API 연동 및 채팅 파싱",
+          "방치형 성장 및 자원 관리 시스템",
+          "데이터베이스 기반 캐릭터 상태 저장",
+          "실시간 이벤트 처리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "외부 API 연동과 실시간 채팅 데이터 처리는 개인 개발자에게 기술적 난도가 높으며, 서버 안정성 확보가 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "Twitch 채팅 메시지 수신 기능",
+            "기본적인 방치형 성장 로직"
+          ],
+          "defer": [
+            "복잡한 그래픽 연출",
+            "다양한 캐릭터 커스터마이징"
+          ],
+          "risks": [
+            "Twitch API 정책 변경에 따른 서비스 중단",
+            "채팅 과부하로 인한 서버 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "채팅 레이드",
+            "concept": "시청자들이 채팅으로 공격 스킬을 입력하여 보스를 물리치는 협동 게임입니다.",
+            "first_step": "특정 명령어 입력 시 보스 체력이 감소하는 기능 구현."
+          },
+          {
+            "title": "채팅 펫 키우기",
+            "concept": "시청자들의 채팅 빈도에 따라 펫의 성장 속도가 달라지는 방치형 게임입니다.",
+            "first_step": "채팅 메시지 개수를 카운트하여 경험치로 변환하는 로직."
+          }
+        ],
+        "recommendation_ko": "외부 API 연동과 실시간 데이터 처리를 배우고 싶은 개발자에게 추천합니다. 커뮤니티와 상호작용하는 게임의 기초를 다지기에 좋습니다.",
+        "source_limitations_ko": "Twitch API 연동 방식, 데이터 저장소의 종류, 게임 내 구체적인 성장 수치 등은 확인되지 않았습니다. 외부 서비스 연동 시 해당 플랫폼의 이용 약관을 반드시 확인해야 합니다.",
+        "name": "FFBot [Free] [Role Playing] [Windows]",
+        "source": "itch",
+        "detail_url": "https://elbody.itch.io/ffbot",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 287,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 31,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
     }
   }
 }

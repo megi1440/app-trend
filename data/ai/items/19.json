@@ -18085,6 +18085,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-18"
+    },
+    "apple:6792947497": {
+      "app_key": "apple:6792947497",
+      "name": "Divine Worship Pew Missal",
+      "developer": "Bil Kimes",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/divine-worship-pew-missal/id6792947497",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:35:26+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Divine Worship Pew Missal is a companion for the faithful of the Personal Ordinariates. It is built for the pew, for home, and for adoration. The text follows the printed Divine Worship Pew Missal so you can pray the Mass and the prayers of the Ordinariate without ads, subscriptions, or extra purchases. WHAT IS INCLUDED • The Order of Mass • Preparatory prayers and rites, including the Asperges and Vidi Aquam • Prayers before and after Mass and Communion • Confession preparation • The Great Litany • Adoration and Benediction • The Angelus and the Regina Coeli • Sanctifying the Hours • Prayers for the Church and the Prayer Intentions of the Ordinariate • Search across the missal prayers Ordinariate Resources open in the browser and require an internet connection. The missal itself is on the device. This app is not a substitute for the official printed liturgical books of Divine Worship. Divine Worship texts are used with permission of the copyright holder. St Clement ePress is solely responsible for the app. It is not an official publication of The Ordinariate of the Chair of Saint Peter. In memory of Ms. Susan Thurber. No ads. No subscriptions. Please pray for the mission of the Personal Ordinariate of the Chair of Saint Peter. St Clement ePress",
+      "analysis": {
+        "app_key": "apple:6792947497",
+        "summary_ko": "Divine Worship Pew Missal은 개인 오디너리엇 신자들을 위한 전례서 앱입니다. 미사 통상문, 기도문, 성무일도 등 다양한 전례 자료를 광고나 구독료 없이 오프라인에서 이용할 수 있습니다. 가정이나 성당에서 기도 생활을 돕기 위해 제작되었습니다.",
+        "features_ko": [
+          "미사 통상문과 준비 기도 및 예식 전문을 제공합니다.",
+          "미사 전후 기도문과 성체성사 관련 기도문을 포함합니다.",
+          "성무일도 및 주요 축일 기도문을 수록하고 있습니다.",
+          "미사 기도문 전체에 대한 검색 기능을 지원합니다.",
+          "외부 리소스는 웹 브라우저를 통해 연결하여 확인합니다."
+        ],
+        "noteworthy_ko": "특정 종교 공동체의 전례서를 디지털화하여 접근성을 높인 점이 흥미롭습니다. 광고와 구독 모델을 배제하고 순수하게 신앙 생활의 보조 도구로 설계된 점이 개발 철학 측면에서 주목할 만합니다.",
+        "development_ko": "텍스트 기반의 콘텐츠 관리 시스템이 핵심이며, 방대한 전례 문헌을 구조화하여 검색 가능하게 만드는 데이터 설계가 중요합니다. 오프라인 우선 환경을 위해 로컬 데이터베이스 최적화가 필요하며, UI는 가독성과 정숙한 분위기를 유지하는 것이 핵심입니다.",
+        "idea_ko": "특정 종교나 단체의 문헌을 디지털화하여 검색과 북마크 기능을 제공하는 개인 맞춤형 전례/기도 앱 개발.",
+        "highlights_ko": [
+          "광고나 인앱 결제 없이 모든 기능을 무료로 제공하는 사용자 중심의 설계.",
+          "오프라인 환경에서도 미사 기도문을 즉시 확인할 수 있는 높은 접근성."
+        ],
+        "systems_ko": [
+          "텍스트 데이터베이스 관리 시스템",
+          "키워드 기반 검색 엔진",
+          "사용자 설정(글자 크기, 테마) 저장 시스템",
+          "북마크 및 즐겨찾기 관리",
+          "웹 뷰어 연동 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "복잡한 게임 로직이나 실시간 네트워크 통신이 필요 없으며, 정적인 텍스트 데이터를 효율적으로 보여주는 UI 구현이 주된 작업이기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "전례 텍스트 뷰어",
+            "카테고리별 목차 탐색",
+            "검색 기능"
+          ],
+          "defer": [
+            "사용자 계정 동기화",
+            "커뮤니티 게시판"
+          ],
+          "risks": [
+            "저작권이 있는 텍스트 사용 시 허가 문제",
+            "텍스트 데이터의 정확성 검수 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "나만의 기도 수첩",
+            "concept": "사용자가 직접 기도문을 입력하고 분류하여 나만의 기도집을 만드는 앱입니다. 특정 날짜에 알림을 설정하여 규칙적인 기도 생활을 돕습니다.",
+            "first_step": "텍스트 입력 및 저장 기능을 갖춘 로컬 데이터베이스 앱 구현."
+          },
+          {
+            "title": "전례력 알리미",
+            "concept": "교회력에 따른 오늘의 성경 구절과 기도문을 매일 푸시 알림으로 제공합니다. 간단한 캘린더 뷰를 통해 연간 전례 일정을 보여줍니다.",
+            "first_step": "날짜별 텍스트 데이터를 매칭하여 보여주는 캘린더 UI 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 구조화와 UI 가독성 설계의 기초를 배우기에 적합합니다. 단순한 정보 제공 앱을 넘어 사용자 경험을 고려한 인터페이스 구성 능력을 기를 수 있습니다.",
+        "source_limitations_ko": "공식 전례서와의 정확한 일치 여부, 데이터 업데이트 방식, 외부 웹 리소스의 구체적인 연결 방식은 소개문만으로 확인이 불가능합니다.",
+        "name": "Divine Worship Pew Missal",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/divine-worship-pew-missal/id6792947497",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
+    },
+    "google:com.clearmint.mintfinishpk": {
+      "app_key": "google:com.clearmint.mintfinishpk",
+      "name": "ClearMint",
+      "developer": "KRT Financial Group LLC",
+      "source": "google",
+      "country": "KR",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.clearmint.mintfinishpk&hl=ko&gl=KR",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:35:46+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "빠르고 완벽한 정리 정밀 스캔: 앱 캐시, 오래된 APK 파일, 빈 폴더 등을 정확하게 찾아냅니다. 영향력 정렬: 크기와 심각도 순으로 검색 결과를 정렬하여 공간을 가장 많이 차지하는 파일부터 먼저 정리할 수 있도록 도와줍니다. 완벽한 제어: 삭제 전 모든 파일을 검토하고, 보존하고 싶은 파일은 선택을 해제할 수 있습니다. 원스텝 삭제: 한 번만 확인하면 선택한 모든 파일이 즉시 삭제됩니다.",
+      "analysis": {
+        "app_key": "google:com.clearmint.mintfinishpk",
+        "summary_ko": "ClearMint는 기기 내 불필요한 파일과 캐시를 정리하여 저장 공간을 확보하는 도구 앱입니다. 정밀 스캔을 통해 캐시, 오래된 APK, 빈 폴더를 찾아내고 사용자가 직접 검토 후 삭제할 수 있도록 돕습니다.",
+        "features_ko": [
+          "앱 캐시, 오래된 APK 파일, 빈 폴더를 정밀하게 스캔합니다.",
+          "검색된 파일을 크기와 심각도 순으로 정렬하여 보여줍니다.",
+          "삭제 전 사용자가 파일을 직접 검토하고 선택할 수 있습니다.",
+          "한 번의 확인으로 선택한 모든 파일을 즉시 삭제합니다."
+        ],
+        "noteworthy_ko": "사용자의 제어권을 강조하는 인터페이스가 특징입니다. 자동 삭제가 아닌 '검토 후 삭제' 방식을 채택하여 중요한 데이터가 실수로 삭제되는 것을 방지하는 설계가 돋보입니다.",
+        "development_ko": "Android 파일 시스템 접근 권한(Storage Access Framework) 구현이 핵심입니다. 파일의 메타데이터를 읽어와 크기순으로 정렬하는 성능 최적화와 삭제 시 안전성을 보장하는 예외 처리가 중요합니다.",
+        "idea_ko": "파일 삭제뿐만 아니라, 중복된 사진이나 스크린샷을 찾아내어 정리해 주는 기능을 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "사용자 중심의 검토 과정을 통해 데이터 삭제의 안전성을 높였습니다.",
+          "직관적인 정렬 기능을 통해 사용자가 가장 효율적으로 공간을 확보할 수 있게 합니다."
+        ],
+        "systems_ko": [
+          "파일 시스템 스캔 엔진",
+          "파일 메타데이터 분석 및 정렬 시스템",
+          "사용자 선택 및 삭제 관리 UI",
+          "파일 접근 권한 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "파일 시스템 접근 권한과 기본적인 파일 관리 로직은 구현 가능하지만, 최신 Android 버전의 보안 정책에 따른 파일 접근 제한을 해결하는 과정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "특정 폴더 스캔 기능",
+            "파일 목록 표시 및 선택 UI",
+            "파일 삭제 기능"
+          ],
+          "defer": [
+            "심각도 기반 자동 정렬",
+            "실시간 캐시 모니터링"
+          ],
+          "risks": [
+            "시스템 파일 삭제로 인한 앱 오작동",
+            "Android 버전별 권한 정책 차이"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스크린샷 정리 도우미",
+            "concept": "오래된 스크린샷을 감지하여 삭제를 제안합니다. 텍스트가 포함된 스크린샷은 별도로 분류하여 보관할 수 있게 합니다.",
+            "first_step": "이미지 파일의 생성 날짜를 읽어와 목록화하는 기능을 구현합니다."
+          },
+          {
+            "title": "대용량 파일 탐색기",
+            "concept": "기기 내에서 가장 용량을 많이 차지하는 상위 10개 파일을 찾아 보여줍니다. 사용자가 직접 삭제 여부를 결정하게 합니다.",
+            "first_step": "파일 크기순으로 정렬된 파일 목록을 출력하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "Android 파일 시스템 접근과 권한 관리의 기초를 배우기에 적합합니다. 다만, 시스템 파일 삭제 위험이 있으므로 안전한 파일 범위 내에서 개발하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 스캔 범위, 파일 유형별 삭제 알고리즘, 보안 관련 정책이 명시되어 있지 않아 검증이 필요합니다.",
+        "name": "ClearMint",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.clearmint.mintfinishpk&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
     }
   }
 }

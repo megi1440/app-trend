@@ -34760,6 +34760,359 @@
         "thoughtsTokenCount": 2620,
         "serviceTier": "standard"
       }
+    },
+    "apple:1296722934": {
+      "app_key": "apple:1296722934",
+      "name": "GiGO ONLINE CRANE -おトクなクレーンゲーム",
+      "developer": "GENDA GiGO Entertainment Inc.",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/jp/app/gigo-online-crane-%E3%81%8A%E3%83%88%E3%82%AF%E3%81%AA%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%B3%E3%82%B2%E3%83%BC%E3%83%A0/id1296722934?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1296722934",
+        "product_kind": "game",
+        "original_experience_ko": "실제 물리 크레인 기기를 실시간 영상 스트리밍으로 원격 조작하여 경품을 획득하고 집으로 배송받는 온라인 아케이드 시뮬레이션 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 근거: 실제 크레인 게임기 원격 제어, 실시간 영상 스트리밍, 연습용 무료 플레이 제공, 일본 전국 무료 배송 조건.",
+          "한계: 하드웨어와 앱 간 통신 프로토콜, 영상 스트리밍 솔루션, 물류 및 배송 시스템 연동의 세부 정보는 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "실제 물리 법칙이 작용하는 크레인 조작의 긴장감과 성공의 성취감.",
+          "본격적인 플레이 전 감을 잡을 수 있는 연습대 제공.",
+          "희소성 있는 굿즈를 수집하고 소유하는 재미."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "시뮬레이션 클라우드 아케이드: 3D 피직스 크레인",
+            "core_idea_ko": "실제 하드웨어 대신 서버 권위형 3D 물리 엔진을 활용하여, 유저들이 공유된 가상 크레인 기기를 실시간으로 원격 조작하고 디지털 수집품을 획득하는 모바일 아케이드 게임.",
+            "what_to_keep_ko": "원격으로 기계를 조작하는 긴장감과 다른 사용자의 플레이를 지켜보는 대기열 및 참관 시스템을 계승.",
+            "what_to_change_ko": "실제 하드웨어와 물류 배송의 한계를 제거하고, 서버 기반의 확정적 3D 물리 시뮬레이션과 디지털 굿즈 크래프팅 시스템으로 대체.",
+            "mobile_use_or_play_ko": "앱 접속 후 빈 기기를 선택하고, 가상 조이스틱으로 클로를 이동 및 하강시켜 캡슐을 떨어뜨려 디지털 피규어를 획득.",
+            "key_features_ko": [
+              "서버 동기화 기반 3D 물리 크레인 조작",
+              "다른 유저의 플레이를 관전하는 실시간 참관 채팅",
+              "획득한 디지털 굿즈를 커스텀하고 전시하는 방 꾸미기 기능"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 엔진을 활용한 클라이언트 3D 물리 구현 및 기본 백엔드 연동으로 1인 개발 가능. 하드웨어/물류 비용이 들지 않아 MVP 구축 부담이 적음.",
+            "strengths_limits_ko": "장점은 물리 하드웨어 리스크가 없다는 점이며, 약점은 실제 물품을 받는 맛이 없어 가상 보상의 매력도를 높여야 한다는 과제가 있음."
+          },
+          {
+            "title_ko": "메카닉 구조대: 협동 크레인 퍼즐",
+            "core_idea_ko": "원격 크레인 조작 메커니즘을 퍼즐 게임으로 재해석하여, 유저들이 협력하거나 순차적으로 장비를 조작해 복잡한 미로 속 보물을 구출하는 모바일 협동 아케이드.",
+            "what_to_keep_ko": "기계 장치를 정밀하게 다루는 조작감과 어려울 때 타인의 도움을 받는 어시스트 시스템 계승.",
+            "what_to_change_ko": "순수 뽑기 확률 요소에서 벗어나, 물리 퍼즐을 푸는 협동 및 전략 요소로 게임 규칙을 전면 개편.",
+            "mobile_use_or_play_ko": "스테이지 진입 후 제한 시간 내에 크레인과 자석 암을 교대로 조작해 장애물을 치우고 목표 아이템을 탈출구로 이동.",
+            "key_features_ko": [
+              "다단계 기계 장치 조작 인터페이스",
+              "실패 시 타 유저나 AI가 개입해 도와주는 어시스트 시스템",
+              "요일별 다양한 기믹의 스테이지 구성"
+            ],
+            "solo_mvp_and_effort_ko": "2D/3D 하이브리드 퍼즐 구조로 1인 개발이 용이하며, 네트워크 요소를 간소화하여 싱글플레이 위주의 MVP 제작 가능.",
+            "strengths_limits_ko": "퍼즐성 덕분에 실력 개입 여지가 커서 만족도가 높지만, 원작의 뽑기가 주는 도파민과는 결이 다를 수 있음."
+          },
+          {
+            "title_ko": "AR 탁상용 크레인: 홈 아케이드 랩",
+            "core_idea_ko": "스마트폰 AR 기술을 활용해 사용자의 실제 책상 위에 가상 크레인 기기를 소환하고, 직접 물리 조작을 연습하며 일일 미션을 수행하는 AR 시뮬레이션 게임.",
+            "what_to_keep_ko": "연습대를 통해 부담 없이 감을 익히는 프로세스와 아케이드 기기의 친숙한 외형 계승.",
+            "what_to_change_ko": "원격 스트리밍 방식에서 벗어나 온디바이스 AR 환경에서 로컬 물리 연산을 수행하여 지연 시간 문제를 완전히 해결.",
+            "mobile_use_or_play_ko": "카메라로 책상을 비추어 AR 크레인 기기를 배치하고, 화면 버튼을 눌러 인형을 집어 올린 뒤 AR 바구니에 골인시키기.",
+            "key_features_ko": [
+              "ARKit/ARCore 기반의 실감나는 책상 위 크레인 배치",
+              "네트워크 지연 없는 제로 랙 물리 조작",
+              "매일 리프레시되는 AR 미션과 수집 보상"
+            ],
+            "solo_mvp_and_effort_ko": "AR 템플릿과 기본 물리 엔진을 활용해 1인 개발 가능하나, 기기 호환성 테스트에 다소 시간이 소요됨.",
+            "strengths_limits_ko": "스트리밍 서버 비용이 전혀 들지 않고 즉각적인 조작감이 장점이지만, AR 환경 인식에 따른 사용 제약이 약점."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 서버 기반 물리 시뮬레이션으로 원작의 공유 아케이드 경험을 확장했고, 두 번째 아이디어는 퍼즐 협동성으로 게임성을 강화했으며, 세 번째 아이디어는 AR 온디바이스로 스트리밍 지연과 비용 문제를 해결했습니다. 세 가지 모두 하드웨어와 물류의 제약을 벗어나면서 원작의 조작과 수집 재미를 서로 다른 기술적 접근으로 재해석했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 아이디어는 원작의 '온라인으로 다함께 기기를 바라보고 조작하며 수집하는' 핵심 커뮤니티 및 긴장감 경험을 가장 직관적으로 계승하면서도, 실물 하드웨어와 배송이라는 거대한 운영 리스크를 완벽하게 우회할 수 있어 1인 개발자가 도전하기에 가장 현실적이면서도 확장성 있는 방향이기 때문입니다.",
+        "next_questions_ko": [
+          "서버 권위형 3D 물리 엔진 동기화 시 플레이어 간 지연과 클라이언트 체감 조작감의 괴리를 어떻게 최소화할 것인가?",
+          "디지털 수집품의 가치를 유지하기 위한 인게임 경제 구조를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-19T07:51:22+09:00",
+      "brief_quota_day": "2026-12-19",
+      "brief_usage": {
+        "promptTokenCount": 2085,
+        "candidatesTokenCount": 1792,
+        "totalTokenCount": 9178,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2085
+          }
+        ],
+        "thoughtsTokenCount": 5301,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1296722934",
+        "product_kind": "game",
+        "selected_concept_title_ko": "시뮬레이션 클라우드 아케이드: 3D 피직스 크레인",
+        "project_goal_and_audience_ko": "실제 크레인 게임의 손맛과 수집의 재미를 스마트폰에서 즐기고 싶어 하지만 실물 배송이나 하드웨어 지연의 번거로움을 피하고 싶은 유저들을 위한 3D 물리 기반 모바일 아케이드 게임입니다. 언제 어디서나 가볍게 접속해 조작의 긴장감을 느끼고 디지털 수집품을 모으는 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 실시간 기기 조작의 긴장감, 대기열 및 다른 유저의 플레이를 지켜보는 관전 요소를 그대로 유지했습니다. 반면, 실제 하드웨어와 물리적 배송 시스템을 배제하고 서버 권위형 3D 물리 시뮬레이션과 디지털 수집품 크래프팅으로 대체하여 운영 리스크를 없애고 접근성을 높였습니다.",
+        "core_user_experience_ko": "유저는 메인 로비에서 비어 있는 3D 크레인 기기를 선택해 입장합니다. 가상 조이스틱과 이동 버튼을 이용해 클로를 X, Z축으로 이동시킨 뒤 하강 버튼을 누르면 서버가 물리 연산 결과를 실시간으로 클라이언트에 반영하여 캡슐을 집거나 떨어뜨립니다. 성공 시 디지털 피규어가 인벤토리에 즉시 지급됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "서버 권위형 3D 물리 크레인 조작",
+            "user_action_and_behavior_ko": "유저의 조작 입력(이동, 하강)이 서버로 전송되고, 서버의 3D 물리 엔진이 클로와 경품의 상호작용을 계산하여 모든 접속자에게 동기화된 화면을 전달합니다.",
+            "practical_implementation_ko": "Unity 엔진의 3D 물리 기능을 활용하되, 부정 행위 방지를 위해 핵심 물리 연산은 서버사이드 또는 신뢰할 수 있는 클라이언트-서버 동기화 구조를 적용합니다."
+          },
+          {
+            "feature_ko": "실시간 참관 및 대기열 시스템",
+            "user_action_and_behavior_ko": "다른 유저가 플레이 중인 기기에 접속해 실시간으로 화면을 관전하고 응원 채팅을 남길 수 있으며, 기기가 비어있지 않은 경우 대기열에 등록해 차례를 기다립니다.",
+            "practical_implementation_ko": "Photon PUN 또는 WebSockets 기반의 실시간 세션 관리를 통해 방 단위로 유저들을 연결하고 상태를 동기화합니다."
+          },
+          {
+            "feature_ko": "디지털 피규어 전시 마이룸",
+            "user_action_and_behavior_ko": "뽑기로 획득한 디지털 굿즈를 가상의 방에 진열하고 커스텀하여 자신만의 공간을 꾸미고 다른 유저에게 자랑할 수 있습니다.",
+            "practical_implementation_ko": "로컬 저장소 또는 서버 DB에 유저의 방 배치 정보를 JSON 형태로 저장하고, 3D 그리드 시스템을 기반으로 간단한 드래그 앤 드롭 배치 UI를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "기기 선택 로비",
+            "contents_and_actions_ko": "현재 이용 가능한 3D 크레인 기기 목록, 각 기기의 배치된 경품 종류 확인, 터치 시 해당 기기 세션으로 입장."
+          },
+          {
+            "screen_ko": "크레인 플레이 및 관전 화면",
+            "contents_and_actions_ko": "3D 카메라 시점 전환, 가상 조이스틱 및 하강 버튼, 다른 유저의 참관 채팅창, 성공/실패 결과 팝업."
+          },
+          {
+            "screen_ko": "마이룸(인벤토리)",
+            "contents_and_actions_ko": "획득한 디지털 굿즈 목록 확인, 방 인테리어 아이템 배치 및 저장."
+          }
+        ],
+        "implementation_approach_ko": "클라이언트는 모바일 크로스 플랫폼에 유리한 Unity를 사용하고, 실시간 물리 동기화 및 세션 관리를 위해 Node.js 기반의 커스텀 웹소켓 서버 또는 Photon Realtime 엔진을 활용합니다. 실제 하드웨어 제어가 필요 없어 개발 공수가 대폭 줄어듭니다.",
+        "data_and_storage_ko": [
+          "User Profile (user_id, nickname, currency, created_at): 유저 기본 정보 및 재화 관리, 로그인 시 서버 DB에서 로드.",
+          "Machine State (machine_id, current_user_id, queue_list, prize_status): 기기별 점유 상태 및 대기열 관리, 실시간 메모리 DB에 저장.",
+          "User Inventory (user_id, item_id, acquired_at, room_position): 획득한 디지털 굿즈 및 방 배치 좌표 정보 저장."
+        ],
+        "mvp_scope_ko": "네트워크 다중 접속보다는 1인 플레이 중심의 단일 기기 3D 물리 조작과 인벤토리 획득에 집중합니다. 복잡한 관전 채팅이나 대기열은 최소화하고, 가상 물리 크레인으로 디지털 아이템을 뽑는 핵심 경험을 검증하는 데 초점을 맞춥니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "3D 물리 크레인 코어 구현",
+            "deliverable_and_check_ko": "Unity에서 클로와 캡슐의 물리 상호작용 프로토타입 제작. 조작에 따라 캡슐이 정상적으로 움직이고 집히는지 로컬 환경에서 테스트."
+          },
+          {
+            "stage_ko": "네트워크 및 세션 연동",
+            "deliverable_and_check_ko": "서버와 클라이언트 간 입력 전송 및 물리 상태 동기화 구현. 여러 클라이언트에서 동일한 기기 화면을 볼 수 있는지 확인."
+          },
+          {
+            "stage_ko": "인벤토리 및 보상 시스템 구축",
+            "deliverable_and_check_ko": "크레인 성공 시 보상이 유저 인벤토리에 정상 반영되고 마이룸에 표시되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "클랜 시스템을 통한 협동 크레인 미니게임, 시즌별 한정 디지털 피규어 가챠, 유저 간 디지털 굿즈 마켓플레이스.",
+        "risks_and_open_decisions_ko": [
+          "클라이언트와 서버 간 물리 연산 차이로 인한 싱크 어긋남 문제 검토 필요.",
+          "실물 경품이 없는 디지털 보상만으로 지속적인 플레이 동기를 부여할 수 있는지 유저 리텐션 검증 필요.",
+          "실시간 웹소켓 서버 구축 비용 및 동시 접속자 처리 용량에 대한 대안 마련."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 물리 최적화 및 플레이테스트가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-19T07:51:39+09:00",
+      "plan_quota_day": "2026-12-19",
+      "plan_usage": {
+        "promptTokenCount": 2718,
+        "candidatesTokenCount": 1711,
+        "totalTokenCount": 7423,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2718
+          }
+        ],
+        "thoughtsTokenCount": 2994,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6798908996": {
+      "app_key": "apple:6798908996",
+      "name": "SUZU - 相性診断と性格16タイプ・恋愛相談",
+      "developer": "DeNA Co., Ltd.",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/suzu-%E7%9B%B8%E6%80%A7%E8%A8%BA%E6%96%AD%E3%81%A8%E6%80%A7%E6%A0%BC16%E3%82%BF%E3%82%A4%E3%83%97-%E6%81%8B%E6%84%9B%E7%9B%B8%E8%AB%87/id6798908996",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6798908996",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 정보에 따르면, SUZU는 16가지 성격 유형과 점술을 결합하여 연인이나 친구 간의 상성을 진단하고, AI를 통해 관계 상담을 받으며, 폐쇄된 1대1 및 그룹 공간에서 소통하는 앱입니다. 핵심 경험은 불특정 다수와의 매칭이 아닌, 소중한 타인과의 깊은 관계 이해와 안전한 프라이빗 소통입니다. 다만 AI의 구체적 학습 모델이나 점술 알고리즘의 실체는 스토어 정보만으로 확인하기 어렵습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 생년월일과 성격 유형/점술을 활용한 상성 진단, AI 챗봇 상담, 친구 간 프라이빗 룸(메시지, 편지, 스티커), 3인 이상 그룹 상관도 시각화, 광고 없음, 13세 이상 이용가.",
+          "확인되지 않은 한계: 구체적인 점술 로직의 타당성, AI 상담 모델의 프롬프트 및 응답 정확도, 실제 서버의 데이터 동기화 및 보안 아키텍처는 외부에서 검증할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "불특정 다수 공개 매칭을 배제하고 지인·연인 등 아는 사람 중심의 폐쇄형 관계(프라이빗 룸)를 제공하는 점은 심리적 안전감을 주므로 계승할 가치가 큽니다.",
+          "진단 결과나 일상 대화에 그치지 않고, AI가 관계의 맥락을 이해하고 조언을 건네는 상담 기능은 소통 윤활유로서 유용합니다.",
+          "그룹 내 인원들의 관계를 시각화하는 상관도 기능은 다인 관계 파악에 직관적 흥미를 유발합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "투게더웨이 (TogetherWay)",
+            "core_idea_ko": "정적 진단 위주의 상성 앱에서 벗어나, 커플이나 절친이 함께 매일의 작은 습관과 목표를 공유하고 달성하는 '관계 동행 및 습관 싱크 앱'입니다.",
+            "what_to_keep_ko": "지인 중심의 폐쇄형 1대1 프라이빗 룸 구조와, 관계의 상태를 점검하고 조언을 주는 AI 코칭 시스템을 그대로 유지합니다.",
+            "what_to_change_ko": "일회성 생년월일/점술 진단 대신, 두 사람이 함께 실천하는 실시간 습관 체크와 협동 미션 규칙으로 변경하여 능동적 참여를 유도합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 매일 아침 함께 지킬 습관(예: 영양제 먹기, 책 3페이지 읽기)을 등록하고, 상대방이 인증하면 푸시 알림과 함께 AI가 두 사람의 협동 점수를 요약해 줍니다.",
+            "key_features_ko": [
+              "1대1 공동 습관 캘린더 및 실시간 인증 동기화",
+              "협동 달성률에 따른 AI 관계 코칭 및 격려 메시지",
+              "친구 초대 및 프라이빗 룸 내 간편 이모지 리액션"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite와 간단한 Firebase Realtime Database 연동을 활용해 1대1 습관 공유 및 푸시 알림 기능을 구현합니다. AI 연동은 외부 API를 단순 호출하는 방식으로 개발 공수를 최소화합니다.",
+            "strengths_limits_ko": "장점은 진단에 머물지 않고 매일 앱을 켜야 하는 명확한 동기를 부여한다는 점입니다. 약점은 상대방이 참여하지 않으면 앱의 가치가 급감하므로 온보딩 시 커플 유도 장치가 필수적입니다."
+          },
+          {
+            "title_ko": "팀케미 (TeamChemi)",
+            "core_idea_ko": "연애 중심의 상성을 소모임이나 스터디 등 3인 이상의 소그룹 팀워크 분석 및 역할 분담 도우미로 확장한 '소그룹 협업 케미 분석 앱'입니다.",
+            "what_to_keep_ko": "다인원 그룹의 관계를 한눈에 보여주는 상관도 시각화 엔진과, 성격 유형 기반의 분석 틀을 그대로 계승합니다.",
+            "what_to_change_ko": "개인 간의 감정적 상성 진단에서 벗어나, 팀 프로젝트 내에서 각자의 업무 스타일과 소통 성향을 분석하고 최적의 역할 분담을 제안하는 실무적 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "팀원이 앱에 접속해 간단한 성향 테스트를 완료하면, 그룹 대시보드에 팀원 간 협업 시너지와 주의할 점이 상관도 네트워크 그래프로 시각화되어 나타납니다.",
+            "key_features_ko": [
+              "3인 이상 그룹 성향 기반 네트워크 상관도 그래프 시각화",
+              "팀 내 갈등 요소 예측 및 AI 회의 조율 가이드 제공",
+              "프로젝트 역할 분담 추천 시뮬레이터"
+            ],
+            "solo_mvp_and_effort_ko": "캔버스(Canvas)나 가벼운 그래프 라이브러리를 활용해 3~6인 규모의 노드 기반 상관도 시각화를 구현합니다. 복잡한 협업툴 연동은 배제하고 성향 분석과 시각화 단일 기능에 집중합니다.",
+            "strengths_limits_ko": "장점은 타겟층을 커플에서 스터디·소모임 팀원으로 넓혀 바이럴 확산성이 높다는 점입니다. 약점은 진단 결과가 실제 협업 성과로 이어지는지 체감하기 어려워 피드백 구조 설계가 까다롭습니다."
+          },
+          {
+            "title_ko": "마음동기 (HeartSync)",
+            "core_idea_ko": "점술이나 복잡한 성격 진단 대신, 바쁜 일상 속에서 연인이나 친한 친구의 '현재 감정 온도'를 안전하게 공유하고 비대칭 소통을 돕는 '감정 싱크 및 비동기 소통 앱'입니다.",
+            "what_to_keep_ko": "공개 타임라인이나 타인과의 매칭을 완전히 배제하고, 딱 맞는 두 사람만의 독립된 프라이빗 공간에서 편지와 메시지를 주고받는 구조를 유지합니다.",
+            "what_to_change_ko": "미래 예측이나 점술 요소 전면 삭제, 현재 감정 상태(에너지 레벨, 기분)를 직관적으로 체크하고 상대방에게 부담 없이 전달하는 감정 동기화 규칙으로 개편합니다.",
+            "mobile_use_or_play_ko": "앱을 켜고 오늘의 기분 상태(예: 피곤함, 차분함)를 이모지로 선택하면, 상대방 홈화면의 감정 온도계가 업데이트되고 맞춤형 위로 메시지를 전송할 수 있습니다.",
+            "key_features_ko": [
+              "원터치 감정 상태 체크 및 실시간 위젯 연동",
+              "감정 상태에 따른 맞춤형 대화 주제 및 편지 템플릿 추천",
+              "두 사람만의 기록이 쌓이는 비동기 타임캡슐 갤러리"
+            ],
+            "solo_mvp_and_effort_ko": "Jetpack Compose 기반의 깔끔한 UI와 로컬 데이터 캐싱, 간단한 푸시 알림만으로 MVP 구현이 가능합니다. AI 기능 대신 사전 정의된 템플릿을 활용해 개발 부담을 낮춥니다.",
+            "strengths_limits_ko": "장점은 복잡한 진단이나 AI 비용 없이도 감성적 만족감과 높은 재방문율을 얻을 수 있다는 점입니다. 약점은 감정 공유 외의 장기적 락인(Lock-in) 요소가 부족할 수 있다는 것입니다."
+          }
+        ],
+        "concept_comparison_ko": "세 기획 모두 원본의 '지인 중심의 프라이빗 관계 형성'이라는 핵심 가치를 계승하면서 확장 방향을 달리했습니다. 1안(투게더웨이)은 습관과 행동 공유를 통한 능동적 협동에 초점을 맞추어 재방문율이 높지만 상대방의 참여가 필수적입니다. 2안(팀케미)은 소그룹 팀워크로 타겟을 넓혀 확장성이 크나 실제 효용성 검증이 다소 복잡합니다. 3안(마음동기)은 감정 공유와 가벼운 위로에 집중해 구현 난이도가 가장 낮고 감성적 만족감이 높으나 장기 락인 장치가 약합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안(투게더웨이)을 추천합니다. 원본이 가진 'AI 코칭'과 '지인 간 프라이빗 룸'이라는 강점을 그대로 이어받으면서, 단순 진단이나 수동적 소통을 넘어 '매일 함께 습관을 지킨다'는 명확한 행동 동기를 부여하기 때문입니다. 모바일 환경에서 푸시 알림과 협동 미션을 통해 자연스러운 재방문(Retention)을 유도할 수 있으며, 1인 개발자가 Firebase와 외부 AI API를 활용해 현실적으로 MVP를 구축하기에 가장 적합한 범위입니다.",
+        "next_questions_ko": [
+          "1대1 습관 공유 시 양측 중 한쪽이 참여하지 않을 경우 이탈을 방지하기 위한 보조 장치(예: 넛지 알림, 대체 미션)로 어떤 규칙이 적합한가?",
+          "AI 코칭 메시지가 사용자에게 실질적인 도움을 준다고 느끼게 하려면 어떤 프롬프트 구조와 문맥 데이터(최근 며칠간의 달성률 등)가 필요한가?",
+          "신규 유저가 앱을 깔고 파트너를 초대하는 온보딩 퍼널에서 이탈률을 낮추기 위해 어떤 가입 유도 장치를 배치해야 하는가?"
+        ]
+      },
+      "brief_at": "2026-12-19T08:24:48+09:00",
+      "brief_quota_day": "2026-12-19",
+      "brief_usage": {
+        "promptTokenCount": 1875,
+        "candidatesTokenCount": 2384,
+        "totalTokenCount": 7780,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1875
+          }
+        ],
+        "thoughtsTokenCount": 3521,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6798908996",
+        "product_kind": "app",
+        "selected_concept_title_ko": "투게더웨이 (TogetherWay)",
+        "project_goal_and_audience_ko": "연인, 절친, 가족 등 친밀한 관계의 두 사람이 매일의 작은 습관과 목표를 함께 공유하고 인증하며 관계의 유대감을 높이고 지속적인 앱 사용을 유도하는 모바일 습관 싱크 앱입니다. 혼자서는 꾸준히 지키기 어려운 일상을 서로의 동기부여를 통해 함께 달성하도록 돕는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 '지인 중심의 프라이빗 룸 구조'와 'AI 관계 코칭 시스템'이라는 핵심 강점은 그대로 유지하고 계승합니다. 차별점으로는, 일회성 생년월일/점술 진단이라는 수동적 콘텐츠에서 벗어나, 두 사람이 매일 실천하는 '공동 습관 인증 및 협동 미션'이라는 능동적 참여 규칙으로 전환하여 실질적인 관계 유지 동기를 부여합니다.",
+        "core_user_experience_ko": "사용자는 앱에서 파트너와 함께 지킬 오늘의 습관(예: 영양제 먹기, 책 3페이지 읽기)을 등록합니다. 파트너 중 한 명이 습관을 수행하고 인증 버튼을 누르면 상대방에게 실시간 푸시 알림과 함께 화면이 동기화되며, 양쪽 모두 인증을 완료하면 AI 코치가 오늘의 두 사람 협동 점수를 분석하고 격려 메시지를 전달합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "1대1 프라이빗 룸 및 초대 페어링",
+            "user_action_and_behavior_ko": "사용자가 앱 가입 후 생성되는 초대 링크나 코드를 파트너에게 공유하고, 파트너가 이를 입력하면 두 사람만의 폐쇄형 룸이 생성되어 데이터가 격리되고 상호 연결됩니다.",
+            "practical_implementation_ko": "Firebase Authentication으로 익명/소셜 로그인을 구현하고, Firestore의 'rooms' 컬렉션에 사용자 ID 쌍을 저장하여 1대1 매핑 구조를 간단히 구축합니다."
+          },
+          {
+            "feature_ko": "공동 습관 캘린더 및 실시간 인증 싱크",
+            "user_action_and_behavior_ko": "두 사람이 공통으로 수행할 습관 항목을 추가하고, 하루 동안 각자의 완료 여부를 체크합니다. 한쪽이 체크하면 즉시 상대방 화면의 체크 상태가 변경됩니다.",
+            "practical_implementation_ko": "Firebase Realtime Database를 활용해 습관 데이터의 변경 사항을 실시간 양방향으로 동기화하고, FCM(Firebase Cloud Messaging)을 통해 상대방의 인증 시 푸시 알림을 발송합니다."
+          },
+          {
+            "feature_ko": "AI 협동 코칭 및 리포트",
+            "user_action_and_behavior_ko": "매일 밤 두 사람의 습관 달성 현황을 기반으로 AI가 관계의 친밀도를 수치화하고 유머러스하거나 따뜻한 격려 메시지를 생성하여 홈 화면에 띄워줍니다.",
+            "practical_implementation_ko": "달성 현황 데이터를 조합하여 간단한 프롬프트를 구성한 뒤, 외부 LLM API(예: OpenAI API)를 호출하여 텍스트 응답을 받아 앱 내에 캐시하고 표시합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 페어링 화면",
+            "contents_and_actions_ko": "닉네임 설정 후 '혼자 시작하기' 또는 '파트너 초대하기' 선택. 초대 코드 입력 시 상대방의 룸에 즉시 접속."
+          },
+          {
+            "screen_ko": "프라이빗 룸 메인 (습관 캘린더)",
+            "contents_and_actions_ko": "오늘의 공통 습관 리스트 표시. 터치 한 번으로 완료 상태 토글. 상대방의 실시간 완료 상태와 이모지 리액션 전송 기능 제공."
+          },
+          {
+            "screen_ko": "AI 코칭 요약 화면",
+            "contents_and_actions_ko": "양쪽의 습관 달성률을 종합한 오늘의 AI 코칭 메시지 카드 확인 및 과거 달성 히스토리 조회."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드와 iOS 동시 출시를 고려하여 Flutter 크로스플랫폼 프레임워크를 채택합니다. 백엔드 서버 구축 부담을 줄이기 위해 Firebase(Auth, Firestore, Realtime DB, FCM)를 서버리스 백엔드로 활용하며, AI 기능은 REST API 방식으로 외부 LLM을 호출합니다. 대안으로는 Node.js + Express 기반의 자체 서버 구축이 있으나 1인 개발 속도를 위해 Firebase 중심 구조를 우선 선택합니다.",
+        "data_and_storage_ko": [
+          "User 객체: uid, nickname, partner_id, created_at. 로컬 SharedPreferences에 기본 세션 저장.",
+          "PrivateRoom 객체: room_id, user_a_id, user_b_id, status. Firebase Firestore에 저장.",
+          "Habit 객체: habit_id, room_id, title, is_completed_a, is_completed_b, date_string. Firebase Realtime Database를 통해 실시간 동기화.",
+          "모든 데이터는 네트워크가 불안정한 환경을 대비해 로컬 캐싱을 적용하며, 앱 재시작 시 서버 데이터를 최우선 동기화."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 불필요한 복잡한 커뮤니티나 다인 그룹 기능을 배제하고, 딱 2명이 연결되는 '1대1 프라이빗 페어링', '하루 2개의 공통 습관 체크 및 실시간 동기화', 그리고 '기본적인 AI 격려 메시지 출력' 기능까지만 구현합니다. 이것만으로도 파트너와 함께 앱을 써야 하는 핵심 가치를 충분히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 UI 설계",
+            "deliverable_and_check_ko": "Flutter 프로젝트 생성, 기본 네비게이션 구조 및 홈/인증 화면 UI 와이어프레임 구현. 로컬 상태 관리 동작 확인."
+          },
+          {
+            "stage_ko": "2단계: Firebase 연동 및 1대1 페어링 구현",
+            "deliverable_and_check_ko": "Firebase Auth 로그인 및 초대 코드 생성/입력을 통한 프라이빗 룸 매칭 로직 구현. 두 계정 간 연결 상태가 정상 반영되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 습관 체크 실시간 동기화 및 푸시 알림",
+            "deliverable_and_check_ko": "Realtime DB를 이용한 습관 체크박스 양방향 동기화 및 FCM 푸시 알림 연동. 한쪽이 체크했을 때 상대방 기기에서 반응하는지 테스트."
+          },
+          {
+            "stage_ko": "4단계: AI 코칭 연동 및 MVP 마무리",
+            "deliverable_and_check_ko": "습관 달성 데이터 기반 OpenAI API 호출 및 결과 메시지 출력 UI 구현. 전체적인 사용자 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "3인 이상 그룹 확장 기능, 관계 상관도 시각화 맵, 감정 상태 스티커 및 디지털 편지 교환 기능, 주간/월간 습관 리포트 통계 그래픽 추가.",
+        "risks_and_open_decisions_ko": [
+          "파트너 중 한 명이 앱을 완전히 이탈하거나 참여하지 않을 경우 핵심 경험이 손상되는 참여도 비대칭 리스크가 존재하며, 이를 완화할 가벼운 넛지 알림 규칙 보완이 필요함.",
+          "외부 AI API 호출 비용 및 응답 지연 시간 발생 시의 예외 처리(Fallback 메시지 제공 등) 방안을 개발 과정에서 결정해야 함."
+        ],
+        "draft_status_ko": "본 문서는 투게더웨이 앱의 1인 모바일 개발을 위한 기획 및 아키텍처 설계 초안으로, 실제 코드 구현, 필드 테스트 및 성능 측정은 아직 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-19T08:25:11+09:00",
+      "plan_quota_day": "2026-12-19",
+      "plan_usage": {
+        "promptTokenCount": 2657,
+        "candidatesTokenCount": 1963,
+        "totalTokenCount": 6728,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2657
+          }
+        ],
+        "thoughtsTokenCount": 2108,
+        "serviceTier": "standard"
+      }
     }
   }
 }

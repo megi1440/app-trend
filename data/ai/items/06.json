@@ -19220,6 +19220,365 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-17"
+    },
+    "itch:82e12e7d8432bf75e3d1": {
+      "app_key": "itch:82e12e7d8432bf75e3d1",
+      "name": "SWEEPRIG [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://hoberuou.itch.io/sweeprig",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:33:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Minesweeper, rigged: cut the wires, chain the cascades, bank before one mine wipes your cash.",
+      "analysis": {
+        "app_key": "itch:82e12e7d8432bf75e3d1",
+        "summary_ko": "지뢰 찾기 게임에 변형 규칙을 더한 퍼즐 게임입니다. 전선을 자르고 연쇄 반응을 일으키며, 지뢰가 터지기 전에 자금을 확보해야 합니다. 긴장감 있는 퍼즐 경험을 제공합니다.",
+        "features_ko": [
+          "지뢰 찾기 기반의 그리드 퍼즐 규칙을 따릅니다.",
+          "전선을 자르는 상호작용을 통해 게임을 진행합니다.",
+          "연쇄 반응(Cascade) 시스템을 통해 점수를 획득합니다.",
+          "지뢰가 터지기 전 자금을 은행에 예치하는 전략 요소가 있습니다."
+        ],
+        "noteworthy_ko": "고전적인 지뢰 찾기에 자금 관리와 연쇄 반응이라는 동적인 요소를 결합한 점이 독특합니다. 단순한 운 게임에서 전략적 퍼즐 게임으로의 전환이 개발 관점에서 흥미롭습니다.",
+        "development_ko": "핵심 기술은 그리드 데이터 관리와 연쇄 반응 알고리즘입니다. 콘텐츠 제작 부담은 적으나, 지뢰 배치와 자금 밸런스를 맞추는 테스트가 중요합니다.",
+        "idea_ko": "지뢰 찾기 규칙에 제한 시간 내에 특정 패턴을 완성해야 하는 미션 모드를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "지뢰 찾기의 변형된 규칙을 적용한 퍼즐 게임입니다.",
+          "자금 확보와 지뢰 회피 사이의 긴장감을 강조합니다."
+        ],
+        "systems_ko": [
+          "그리드 생성 및 지뢰 배치 알고리즘",
+          "입력 판정 및 상태 관리",
+          "자금 및 점수 계산 시스템",
+          "UI/UX 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "지뢰 찾기 로직은 구현하기 명확하지만, 자금 시스템과 연쇄 반응의 밸런스를 맞추는 과정에서 복잡도가 발생하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 그리드 생성",
+            "지뢰 찾기 로직",
+            "자금 예치 기능"
+          ],
+          "defer": [
+            "다양한 난이도 모드",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "지뢰 배치 시 난이도 조절 실패",
+            "연쇄 반응 로직의 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "타임 어택 지뢰 찾기",
+            "concept": "지뢰를 찾는 대신 제한 시간 내에 안전한 구역을 최대한 많이 확보하는 모드입니다. 시간이 줄어들수록 지뢰가 추가됩니다.",
+            "first_step": "기본 지뢰 찾기 판에서 타이머와 지뢰 추가 로직을 구현합니다."
+          },
+          {
+            "title": "퍼즐 콤보 모드",
+            "concept": "특정 색상의 타일을 연속으로 제거하여 콤보를 쌓는 방식입니다. 콤보가 높을수록 보너스 자금을 얻습니다.",
+            "first_step": "타일 색상 구분 로직과 콤보 카운터 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 규칙을 변형하여 새로운 재미를 만드는 방법을 배우기에 좋습니다. 단순한 로직을 확장하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문만으로는 구체적인 연쇄 반응의 규칙이나 자금 시스템의 상세 작동 방식을 알 수 없습니다.",
+        "name": "SWEEPRIG [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://hoberuou.itch.io/sweeprig",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
+    },
+    "google:com.wjcsen.android": {
+      "app_key": "google:com.wjcsen.android",
+      "name": "Skyblade: Idle Immortal",
+      "developer": "BOLTRAY GAMES",
+      "source": "google",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wjcsen.android&hl=en&gl=US",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:34:27+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Every great hero starts from nothing. Welcome to an Epic Martial Arts Idle RPG where you begin as a mere mortal and rise to become a legendary God. Step into a magical eastern wuxia realm where limitless power is yours for the taking. No endless grinding, no heavy burden—just an effortless mortal to god adventure. Claim your divine power and let your journey begin! Pick Your Path, Forge a Legend Start your superhero journey by choosing your unique martial arts class. Your epic destiny begins with a single tap. Idle to Grow, Tap to Soar Level up effortlessly even while you sleep! Tap the screen to summon your magical sword and soar through the skies. Enjoy chill gameplay combined with epic flight views. Build Your Skills, Smash the Screen Mix and match legendary martial arts, and watch your hero automatically unleash screen-shattering ultimate attacks. Team up to Raid, Massive Epic Loot Team up with friends to defeat mythical bosses in a stress-free multiplayer mode. Watch as epic gear and legendary treasures rain down on your screen. Awaken Your Avatar, Unleash God-like Power Awaken a giant, magical avatar to fight by your side. Experience the ultimate thrill of wiping out thousands of enemies in seconds with world-shattering force. Easy Roguelike, Dominate the Ranks Dive into ever-changing roguelike dungeons filled with random surprises. Grab crazy power-ups, crush the trials with ease, and climb to the top of the global leaderboards.",
+      "analysis": {
+        "app_key": "google:com.wjcsen.android",
+        "summary_ko": "동양 판타지 세계관을 배경으로 한 방치형 무협 RPG입니다. 사용자는 평범한 인간에서 시작해 신으로 성장하는 과정을 경험합니다. 자동 전투와 성장을 통해 복잡한 조작 없이도 캐릭터를 육성할 수 있습니다.",
+        "features_ko": [
+          "다양한 무협 클래스를 선택하여 자신만의 영웅을 육성합니다.",
+          "화면을 탭하여 마법 검을 소환하고 비행하며 이동합니다.",
+          "로그라이크 방식의 던전을 탐험하며 무작위 보상을 획득합니다.",
+          "멀티플레이어 모드를 통해 다른 유저와 협력하여 보스를 처치합니다.",
+          "거대한 마법 아바타를 소환하여 다수의 적을 동시에 공격합니다."
+        ],
+        "noteworthy_ko": "방치형 메커니즘과 로그라이크 던전 탐험을 결합하여 성장의 재미와 전략적 선택을 동시에 제공하려는 시도가 돋보입니다. 자동 전투와 수동 조작의 비중을 어떻게 조절했는지가 핵심적인 개발 포인트로 추정됩니다.",
+        "development_ko": "방치형 게임의 핵심인 자동 성장 시스템과 서버 기반의 멀티플레이어 보스 레이드 구현이 필요합니다. 로그라이크 던전의 무작위 맵 생성 알고리즘과 다양한 스킬 조합에 따른 밸런스 조정이 제작의 주요 부담 요소입니다.",
+        "idea_ko": "로그라이크 던전 탐험 시 선택하는 스킬 카드에 따라 캐릭터의 외형과 공격 방식이 완전히 변하는 '변신 로그라이크' 시스템을 제안합니다.",
+        "highlights_ko": [
+          "방치형 게임임에도 불구하고 화려한 액션과 비행 연출을 강조합니다.",
+          "로그라이크 요소를 도입하여 매번 새로운 던전 경험을 제공합니다."
+        ],
+        "systems_ko": [
+          "자동 전투 및 오프라인 보상 계산 시스템",
+          "로그라이크 던전 무작위 생성기",
+          "캐릭터 스킬 및 장비 데이터 관리",
+          "멀티플레이어 동기화 및 보스 레이드 로직",
+          "UI/UX 및 탭 입력 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "멀티플레이어 보스 레이드와 로그라이크 던전 시스템을 동시에 구현하는 것은 1인 개발자에게 상당한 기술적 난이도를 요구합니다. 특히 실시간 동기화와 데이터 밸런싱 작업이 매우 복잡합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 자동 전투 및 성장 로직",
+            "캐릭터 스킬 시스템",
+            "기초 던전 탐험 기능"
+          ],
+          "defer": [
+            "멀티플레이어 레이드",
+            "글로벌 랭킹 시스템"
+          ],
+          "risks": [
+            "방치형 게임 특유의 반복적인 콘텐츠로 인한 지루함",
+            "데이터 밸런스 붕괴 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "변신 로그라이크",
+            "concept": "던전에서 획득한 아이템에 따라 캐릭터의 종족이나 클래스가 실시간으로 변하는 시스템입니다. 변신마다 고유한 스킬셋이 활성화되어 전략적 재미를 높입니다.",
+            "first_step": "두 가지 형태의 캐릭터 모델과 스킬셋을 교체하는 기본 프로토타입 제작."
+          },
+          {
+            "title": "무협 방치형 영지전",
+            "concept": "개인 영지를 발전시켜 자원을 생산하고, 이를 방어하거나 타인의 영지를 약탈하는 비동기 PvP 시스템입니다.",
+            "first_step": "영지 건물 건설 및 자원 생산 타이머 로직 구현."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 수익 모델과 자동 성장 시스템의 구조를 학습하기에 적합합니다. 다만 멀티플레이어 기능은 구현 난이도가 높으므로 초기 개발 시 제외하는 것을 권장합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 데이터 저장 방식, 멀티플레이어 통신 프로토콜, 결제 시스템 연동 방식에 대한 정보가 없습니다. 실제 게임의 밸런스 수치나 구체적인 로그라이크 알고리즘은 확인할 수 없습니다.",
+        "name": "Skyblade: Idle Immortal",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.wjcsen.android&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 228,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 4,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
+    },
+    "apple:1629410476": {
+      "app_key": "apple:1629410476",
+      "name": "Flash Doc Scanner - PDF Maker",
+      "developer": "JOYWE NETWORK TECH LIMITED",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/flash-doc-scanner-pdf-maker/id1629410476?uo=2",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:36:46+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Flash Doc Scanner: Smart & Efficient – Your Portable Scanning Expert! Say goodbye to complexity and hello to efficiency! Flash Doc Scanner is designed for iOS users, a powerful and easy-to-use scanning app with no registration required, instantly upgrading your iPhone. Key Features: Lightning-Fast Document Scan: Quickly convert physical documents, receipts, notes, and more into crisp, high-quality PDF files. Smart recognition ensures flawless scans every time. All-in-One QR/Barcode Recognition: Beyond documents, swiftly scan and decode various QR codes and barcodes for more convenient information retrieval. Private & Secure, No Registration: Download and use instantly, without needing to provide any personal information, ensuring a pure and secure scanning experience. Batch Processing, Time-Saving: Easily capture multiple pages and automatically merge them into a single PDF, significantly boosting your productivity. Easy Sharing, Seamless Collaboration: Share your scanned documents and QR code information rapidly via email, social media, and other platforms. Flash Doc Scanner makes your mobile work and life smarter and more efficient! Download now for ultimate convenience.",
+      "analysis": {
+        "app_key": "apple:1629410476",
+        "summary_ko": "Flash Doc Scanner는 물리적 문서를 고품질 PDF로 변환하는 iOS용 스캔 도구입니다. 영수증, 메모 등 다양한 문서를 빠르게 디지털화할 수 있습니다. QR 코드 및 바코드 인식 기능을 포함하여 정보 검색 효율을 높입니다. 별도의 회원가입 없이 즉시 사용 가능한 보안 중심의 스캔 환경을 제공합니다.",
+        "features_ko": [
+          "물리적 문서를 고품질 PDF 파일로 빠르게 변환합니다.",
+          "QR 코드와 바코드를 스캔하여 정보를 즉시 추출합니다.",
+          "여러 페이지를 한 번에 스캔하여 하나의 PDF로 병합합니다.",
+          "이메일이나 소셜 미디어를 통해 스캔한 문서를 즉시 공유합니다."
+        ],
+        "noteworthy_ko": "회원가입 절차를 생략하여 사용자 진입 장벽을 낮춘 점이 인상적입니다. 개인정보 수집을 최소화하는 설계는 보안을 중시하는 사용자에게 매력적인 포인트가 될 것으로 추정됩니다.",
+        "development_ko": "iOS의 Vision 프레임워크를 활용한 문서 인식 및 이미지 처리 기술이 핵심입니다. 배치 처리 시 메모리 관리와 PDF 생성 라이브러리의 최적화가 중요합니다. UI는 단순한 스캔 워크플로우를 유지하면서도 직관적인 공유 기능을 구현하는 데 집중해야 합니다.",
+        "idea_ko": "문서 스캔과 동시에 텍스트를 자동 요약하여 클라우드 메모장에 저장하는 스마트 정리 도구 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "회원가입 없는 즉각적인 사용성으로 보안과 편의성을 동시에 확보했습니다.",
+          "배치 스캔 기능을 통해 다량의 문서 처리 시간을 단축합니다."
+        ],
+        "systems_ko": [
+          "카메라 이미지 캡처 및 보정 시스템",
+          "이미지 텍스트 인식(OCR) 엔진",
+          "PDF 생성 및 파일 관리 시스템",
+          "공유 및 외부 앱 연동 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "이미지 보정 및 PDF 변환 라이브러리 활용은 가능하나, 고품질의 실시간 문서 경계 인식과 왜곡 보정 알고리즘을 직접 구현하는 것은 난도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카메라 스캔 기능",
+            "이미지 자르기 및 필터 적용",
+            "PDF 저장 기능"
+          ],
+          "defer": [
+            "클라우드 동기화",
+            "고급 OCR 텍스트 추출"
+          ],
+          "risks": [
+            "다양한 조명 환경에서의 인식률 저하",
+            "대용량 이미지 처리 시 앱 성능 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영수증 가계부 자동화",
+            "concept": "스캔한 영수증에서 금액과 날짜를 추출하여 가계부에 자동 입력하는 기능입니다.",
+            "first_step": "OCR 라이브러리를 사용하여 영수증 이미지에서 숫자 데이터만 추출하는 프로토타입 제작."
+          },
+          {
+            "title": "문서 요약 스캐너",
+            "concept": "스캔된 문서의 내용을 AI가 요약하여 핵심 키워드만 보여주는 기능입니다.",
+            "first_step": "스캔된 텍스트를 외부 LLM API로 전송하여 요약문을 받아오는 인터페이스 구현."
+          }
+        ],
+        "recommendation_ko": "이미지 처리와 파일 시스템 관리에 대한 실무적인 경험을 쌓기에 좋습니다. 단순한 기능이라도 완성도 높은 UI/UX를 구현하는 연습용으로 추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 '스마트 인식'의 구체적인 기술적 근거가 부족하며, 외부 클라우드 저장소 연동 여부나 OCR 엔진의 정확도에 대한 정보는 확인되지 않습니다.",
+        "name": "Flash Doc Scanner - PDF Maker",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/flash-doc-scanner-pdf-maker/id1629410476?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
+    },
+    "apple:1604719290": {
+      "app_key": "apple:1604719290",
+      "name": "파리바게뜨",
+      "developer": "Paris Croissant Co., Ltd.",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8/id1604719290",
+      "data_date": "2026-12-19",
+      "analysed_at": "2026-12-19T07:37:24+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "파리바게뜨 전용앱 ‘파바앱‘ 을 설치하여 결제는 심플하게 혜택은 가득하게 파리바게뜨를 즐기세요. 파바앱에서 누구나 픽업주문을 통해 원하는 제품을 쉽게 주문하고 빠르게 매장에서 픽업할 수 있습니다. 자주 찾는 단골매장의 재고와 소식 그리고 혜택을 확인하고, 통합바코드를 통해 오프라인에서 한 번의 결제로 적립/할인/쿠폰의 혜택을 간편하게 받을 수 있습니다. [해피포인트 통합계정] - 해피포인트 회원기반으로 별도 회원가입 없이 간편한 동의만으로 간편한 로그인과 결제 그리고 적립이 가능 ※ 해피포인트와 동일하게 제품 구매금액의 5%를 적립할 수 있으며, 현금처럼 사용 가능 [메인화면] - 내게 딱 맞는 혜택으로 포인트, 쿠폰, 픽업, 주문내역까지 필요한 정보만 한 눈에 확인 [통합바코드] - 간편한 결제를 원한다면 쉽고 빠른 통합바코드로 적립/할인/쿠폰/결제까지 한번에 해결 [단골매장] - 찜한 매장을 한곳에서 확인하고 매일매일 혜택이 가득한 소식과 갓구운빵의 알람까지, 내가 자주가는 매장의 정보를 파바앱에서 확인 [픽업/예약주문] - 더 쉽고 간편해진 픽업/예약 주문, 내가 찜한 상품을 원하는 점포에서 편리하게 주문 [제품찾기] - 원하는 제품을 쉽게 찾고, 제품의 유무를 빠르게 확인하고, 원하는 매장에서 픽업할 수 있는 서비스 ※ 접근권한 안내 서비스 이용을 위해 권한 허용이 필요합니다. 허용하지 않으셔도 앱 이용은 가능하나 일부 서비스 이용에 제한이 있을 수 있습니다. [필수적 접근 권한] - 없음 [선택적 접근 권한] - 위치(선택) : 주변 매장 검색 시 사용 - 카메라(선택) : 상품권 등록 시 사용 - 사진(선택): 상품권 등록 시 사용 * 고객님은 동의하지 않을 권리가 있으며, 비 허용 시에도 해당 기능 외 서비스 이용이 가능합니다. * Wi-Fi와 데이터 네트워크 환경에서 모두 이용하실 수 있으나, 무제한 요금제가 아닐 경우 데이터 요금이 발생할 수 있습니다. * 애플리케이션의 안정된 사용을 위해 업데이트 버전 등록 시, 고객님의 지속적인 업데이트를 부탁 드립니다. * 파바앱 고객센터 : 1670-6183 (앱 사용 중 문제가 발생하거나 불편하신 사항이 있을 경우, 문의 주시기 바랍니다.) * 해피포인트 고객센터 : 080-320-1234 (통합회원제로 회원정보변경, 신규가입에 대한 문의는 해피포인트 고객센터로 문의 주시기 바랍니다.)",
+      "analysis": {
+        "app_key": "apple:1604719290",
+        "summary_ko": "파리바게뜨 전용 앱은 픽업 주문, 제품 재고 확인, 멤버십 혜택을 제공하는 서비스입니다. 사용자는 단골 매장을 설정하여 해당 매장의 소식과 혜택을 확인할 수 있습니다. 통합 바코드를 통해 결제와 적립, 쿠폰 사용을 한 번에 처리할 수 있습니다.",
+        "features_ko": [
+          "원하는 제품을 미리 주문하고 매장에서 픽업할 수 있습니다.",
+          "단골 매장을 설정하여 재고 확인 및 매장 소식을 알림으로 받습니다.",
+          "통합 바코드를 사용하여 결제, 적립, 쿠폰 사용을 한 번에 해결합니다.",
+          "해피포인트 계정과 연동하여 포인트 적립 및 사용이 가능합니다.",
+          "제품 찾기 기능을 통해 원하는 제품의 매장 내 재고 유무를 확인합니다."
+        ],
+        "noteworthy_ko": "오프라인 매장과 앱을 긴밀하게 연결하여 재고 확인과 픽업 주문을 가능하게 한 점이 핵심입니다. 단골 매장 중심의 알림 기능은 고객 재방문을 유도하는 효과적인 전략으로 보입니다.",
+        "development_ko": "매장별 실시간 재고 관리 시스템과 사용자 위치 기반 매장 검색 기능이 중요합니다. 해피포인트와 같은 외부 멤버십 시스템과의 API 연동이 필요하며, 결제 안정성이 최우선입니다. UI는 다양한 연령층이 쉽게 사용할 수 있도록 직관적으로 설계해야 합니다.",
+        "idea_ko": "사용자의 구매 이력을 분석하여 선호하는 빵 종류를 추천하거나, 매장별 마감 할인 정보를 실시간으로 알려주는 기능을 제안합니다.",
+        "highlights_ko": [
+          "통합 바코드를 통해 오프라인 결제 과정을 획기적으로 단축했습니다.",
+          "단골 매장 설정으로 개인화된 혜택과 정보를 제공합니다."
+        ],
+        "systems_ko": [
+          "위치 기반 매장 검색 시스템",
+          "실시간 재고 관리 및 동기화 시스템",
+          "통합 바코드 생성 및 스캔 시스템",
+          "멤버십 포인트 연동 시스템",
+          "주문 및 픽업 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실제 매장 재고와 실시간으로 연동되는 시스템은 복잡한 백엔드 인프라를 필요로 합니다. 1인 개발자가 모든 매장의 데이터를 관리하고 결제 시스템을 안정적으로 운영하는 것은 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "매장 목록 조회",
+            "제품 메뉴판 조회",
+            "간편 결제 UI"
+          ],
+          "defer": [
+            "실시간 재고 연동",
+            "매장별 푸시 알림",
+            "외부 포인트 시스템 연동"
+          ],
+          "risks": [
+            "데이터 동기화 오류",
+            "결제 보안 취약점",
+            "매장별 데이터 관리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "동네 빵집 재고 공유 커뮤니티",
+            "concept": "사용자들이 동네 빵집의 갓 구운 빵 시간을 공유하고 정보를 나누는 플랫폼입니다. 특정 빵의 재고가 들어왔을 때 알림을 설정할 수 있습니다.",
+            "first_step": "사용자가 특정 매장의 빵 입고 시간을 등록하고 공유하는 게시판 기능을 구현합니다."
+          },
+          {
+            "title": "나만의 빵 취향 기록장",
+            "concept": "먹어본 빵을 기록하고 평점을 남기는 앱입니다. 비슷한 취향을 가진 사용자들의 추천 빵 목록을 확인할 수 있습니다.",
+            "first_step": "빵 종류를 데이터베이스화하고 사용자가 평점을 남기는 간단한 CRUD 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "O2O(Online to Offline) 서비스의 기본 구조를 이해하는 데 도움이 됩니다. 다만, 실제 결제나 재고 연동은 난이도가 높으므로 학습용으로만 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "해피포인트 연동을 위한 상세 API 명세나 매장 재고 시스템의 기술적 구현 방식은 소개문에 명시되지 않았습니다. 결제 보안 및 개인정보 처리 방식에 대한 정보도 부족합니다.",
+        "name": "파리바게뜨",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8/id1604719290",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 79,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-19"
     }
   }
 }

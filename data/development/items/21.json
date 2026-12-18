@@ -37416,6 +37416,348 @@
         "thoughtsTokenCount": 2893,
         "serviceTier": "standard"
       }
+    },
+    "google:com.sciplay.ultimatefirelink": {
+      "app_key": "google:com.sciplay.ultimatefirelink",
+      "name": "Ultimate Fire Link™ Slots",
+      "developer": "SciPlay",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.sciplay.ultimatefirelink&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.sciplay.ultimatefirelink",
+        "product_kind": "game",
+        "original_experience_ko": "Ultimate Fire Link Slots는 실제 카지노 슬롯머신의 확률적 재미와 시각적 몰입감을 모바일 환경에 구현한 소셜 카지노 게임입니다. 화면의 심벌 회전, 특정 심벌(파이어볼) 고정 및 리스핀(Hold & Respin)을 통한 잭팟 누적 시스템이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 상에서 파이어볼 고정, 리스핀, 잭팟 연출 등의 시각적·청각적 몰입 요소를 강조하고 있음을 확인함.",
+          "현금 결제가 필수가 아니며 성인 대상의 오락용 소셜 카지노라는 점을 명시함.",
+          "실제 확률 엔진(RNG)의 구체적인 구현 방식이나 리텐션 설계의 세부 데이터는 공개되지 않아 외부 관측에 한계가 있음."
+        ],
+        "valuable_elements_ko": [
+          "파이어볼이 고정된 후 추가 리스핀 기회를 주며 긴장감을 극대화하는 'Hold & Respin' 메커니즘은 플레이어의 도파민 분비를 자극하는 훌륭한 핵심 피드백 루프임.",
+          "단순한 결과 표시를 넘어 화면 전체에 불꽃이 튀거나 잭팟이 누적되는 연출은 몰입감을 높이는 데 크게 기여함."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "파이어볼 디펜스 랩",
+            "core_idea_ko": "슬롯머신의 수동적 베팅 구조 대신, 무작위로 등장하는 에너지 코어를 선택적으로 고정(Lock)하고 리스핀하여 방어막을 완성하는 격자형 전략 퍼즐 방어 게임.",
+            "what_to_keep_ko": "핵심 심벌이 제자리에 멈춰 서서 추가 리스핀 기회를 얻고 보상이 누적되는 'Hold & Respin'의 긴장감과 연쇄 보상 구조를 계승합니다.",
+            "what_to_change_ko": "사행성 기반의 베팅과 단순 확률 게임 규칙을 제거하고, 플레이어가 직접 자원을 배치하고 고정해 웨이브를 막아내는 전략 퍼즐 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 턴 시작 시 무작위 슬롯 형태의 자원을 받고, 필요한 자원만 잠금(Lock) 처리한 뒤 남은 슬롯을 리스핀하여 최적의 방어 진형을 완성하고 적의 공격을 방어합니다.",
+            "key_features_ko": [
+              "선택적 잠금 리스핀 루프",
+              "연쇄 폭발 게이지(잭팟 대체)",
+              "웨이브별 난이도 스케일링"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 UI와 단순한 리스핀 애니메이션 구현을 중심으로 1인 개발 가능. 복잡한 그래픽 리소스 대신 직관적인 아이콘 위주로 구현하여 개발 공수를 최소화.",
+            "strengths_limits_ko": "장점은 원작의 강력한 리스핀 재미를 전략 게임으로 참신하게 이식한 점이며, 약점은 슬롯의 직관성이 떨어져 퍼즐 유저에게 학습 곡선이 존재한다는 점입니다."
+          },
+          {
+            "title_ko": "로그 슬롯 인벤토리",
+            "core_idea_ko": "슬롯 머신의 회전과 잠금 메커니즘을 로그라이크 인벤토리 관리 규칙에 결합하여, 무작위 장비 중 핵심 아이템을 잠그고 조합해 던전을 탐험하는 싱글 플레이어 게임.",
+            "what_to_keep_ko": "아이템이나 심벌을 한 번 고정해 두고 다음 턴에 시너지를 확장하는 '락(Lock) & 리스핀'의 쾌감과 누적 성장 구조를 계승합니다.",
+            "what_to_change_ko": "단일 화면의 반복 스핀에서 벗어나 인벤토리 칸 제한 속에서 아이템 조합과 장비 스탯 관리를 결합한 로그라이크 성장 구조로 확장합니다.",
+            "mobile_use_or_play_ko": "전투 턴마다 인벤토리 칸의 장비들이 슬롯처럼 갱신될 때, 유저는 특정 고성능 장비를 '잠금'하고 나머지를 리스핀하여 강력한 콤보 공격을 발동합니다.",
+            "key_features_ko": [
+              "인벤토리 슬롯 잠금 시스템",
+              "장비 조합 시너지 트리",
+              "층별 스테이지 클리어 구조"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 간단한 2D 아이콘 기반 UI로 MVP를 구축하여 그래픽 제작 부담을 낮추고, 핵심 콤보 로직과 밸런스 조정에 집중.",
+            "strengths_limits_ko": "장점은 중독성 있는 인벤토리 관리와 슬롯의 손맛이 결합되어 리플레이성이 높다는 점이며, 약점은 밸런스 붕괴 요소를 통제하기 위한 철저한 테스트가 필요하다는 점입니다."
+          },
+          {
+            "title_ko": "체인 락 퍼즐 퀘스트",
+            "core_idea_ko": "떨어지는 블록이나 타일을 조합하는 낙하물 퍼즐에 슬롯의 '파이어볼 고정 및 연쇄 확장' 규칙을 도입하여, 특정 블록을 잠그고 점수를 극대화하는 캐주얼 퍼즐 게임.",
+            "what_to_keep_ko": "화면 내 특정 요소를 고정시켜 연속 보상을 이끌어내는 'Fire Link' 계열의 연쇄 성취감을 계승합니다.",
+            "what_to_change_ko": "운에 의존하는 슬롯머신 대신 플레이어의 공간 지각 능력과 타일 배치 능력이 개입하는 액션 퍼즐 방식으로 전환합니다.",
+            "mobile_use_or_play_ko": "플레이어가 타일을 맞추어 특정 특수 타일이 생성되면 이를 '락(Lock)' 상태로 지정해 다음 턴들 동안 유지하며 연쇄 폭발을 유도하여 목표 점수를 달성합니다.",
+            "key_features_ko": [
+              "타일 락앤홀드 시스템",
+              "프로그레시브 연쇄 멀티플라이어",
+              "제한 턴 내 최대 점수 달성 모드"
+            ],
+            "solo_mvp_and_effort_ko": "Godot 또는 Unity 기반의 2D 퍼즐 보드 구현, 단일 게임 모드와 기본 이펙트만 포함하여 1인 개발자가 단기간에 완성 가능.",
+            "strengths_limits_ko": "장점은 누구나 쉽게 이해할 수 있는 캐주얼 퍼즐 문법에 원작의 쫄깃한 긴장감을 더한 점이며, 약점은 기존 퍼즐 게임들과의 차별성을 뚜렷하게 보여주지 못하면 흔한 장르로 묻힐 수 있다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 '파이어볼 디펜스 랩'은 방어 전략과 리스핀을 결합해 참신성이 높지만 퍼즐 유저에게 진입 장벽이 있을 수 있습니다. 두 번째 '로그 슬롯 인벤토리'는 로그라이크 마니아층에게 높은 몰입감을 주나 밸런스 조정이 까다롭습니다. 세 번째 '체인 락 퍼즐 퀘스트'는 대중성이 높으나 기존 퍼즐 게임과의 차별화 과제가 있습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "로그 슬롯 인벤토리는 원작의 '잠금과 리스핀'이 주는 전략적 선택의 쾌감을 로그라이크의 성장 및 아이템 조합 재미로 가장 밀접하고 매력적으로 확장할 수 있습니다. 1인 개발 환경에서도 텍스트와 2D 아이콘 중심으로 깊이 있는 게임 플레이를 구현하기에 유리합니다. 단, 아이템 간 시너지 밸런스와 무작위성에 대한 플레이어 피드백 검증이 필요합니다.",
+        "next_questions_ko": [
+          "인벤토리 내 슬롯 잠금 횟수 제한이 플레이어의 전략적 선택에 어떤 긴장감을 부여하는가?",
+          "리스핀 과정에서 발생하는 무작위성이 좌절감이 아닌 도전 의식으로 작용하도록 하는 최소한의 보정 장치는 무엇인가?",
+          "그래픽 리소스 최소화를 위해 텍스트와 심볼릭 아이콘 중심의 UI만으로도 충분한 시각적 타격감을 줄 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-19T08:23:29+09:00",
+      "brief_quota_day": "2026-12-19",
+      "brief_usage": {
+        "promptTokenCount": 1993,
+        "candidatesTokenCount": 2050,
+        "totalTokenCount": 7411,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1993
+          }
+        ],
+        "thoughtsTokenCount": 3368,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.sciplay.ultimatefirelink",
+        "product_kind": "game",
+        "selected_concept_title_ko": "로그 슬롯 인벤토리",
+        "project_goal_and_audience_ko": "이 게임은 슬롯 머신의 '잠금과 리스핀(Lock & Respin)' 메커니즘과 로그라이크 인벤토리 관리 규칙을 결합한 싱글 플레이어 2D 전략 게임입니다. 무작위로 주어지는 장비 아이템을 인벤토리에 배치하고, 매 턴 슬롯처럼 갱신되는 아이템 중 핵심 장비를 잠근 뒤 나머지를 리스핀하여 강력한 콤보를 완성하는 재미를 추구합니다. 로그라이크 및 덱빌딩, 인벤토리 최적화 장르를 선호하는 모바일 게이머를 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원본 슬롯 머신에서 핵심이었던 '특정 심벌을 잠그고 남은 칸을 리스핀하여 보상을 극대화하는 쾌감'을 그대로 유지했습니다. 차이점은 단순 자금 베팅과 카지노 연출에서 벗어나, 인벤토리 칸 제한 속에서 장비를 조합하고 던전 층을 탐험하는 전략적 로그라이크 성장 구조로 완전히 확장했다는 점입니다.",
+        "core_user_experience_ko": "플레이어는 전투 턴마다 인벤토리(슬롯 그리드)에 무작위로 등장하는 아이템들을 확인합니다. 이 중 시너지가 좋은 핵심 아이템을 '잠금(Lock)' 상태로 지정하고, 나머지 칸을 '리스핀(Respin)'하여 추가 아이템을 뽑습니다. 잠긴 아이템과 새로 나온 아이템이 조합되어 콤보 공격력이 계산되고 적에게 피해를 입히며, 턴 종료 후 골드와 장비를 획득해 다음 층으로 나아갑니다.",
+        "features_ko": [
+          {
+            "feature_ko": "인벤토리 슬롯 잠금 및 리스핀 시스템",
+            "user_action_and_behavior_ko": "사용자가 인벤토리 내 특정 아이템을 터치하여 잠금(Lock)하고 리스핀 버튼을 누르면, 잠긴 아이템은 유지된 채 나머지 칸이 갱신됨. 플레이어에게 전략적 선택의 손맛을 제공.",
+            "practical_implementation_ko": "2D 그리드 UI 구현, 아이템 상태값(isLocked: boolean) 관리, 리스핀 시 잠기지 않은 인덱스만 무작위로 재추첨하는 배열 필터링 로직 구현."
+          },
+          {
+            "feature_ko": "장비 시너지 및 조합 트리",
+            "user_action_and_behavior_ko": "인접한 아이템 간의 태그(예: 화염, 냉기, 물리)가 일치할 때 추가 배수가 적용되어 전투 데미지가 급증함.",
+            "practical_implementation_ko": "아이템 데이터 구조에 tag 속성과 effectMultiplier를 정의하고, 턴 종료 시 그리드 좌표 기반(상하좌우 인접)으로 시너지 판정을 수행하는 유틸 함수 작성."
+          },
+          {
+            "feature_ko": "층별 던전 탐험 및 보상 시스템",
+            "user_action_and_behavior_ko": "적을 물리치면 골드를 획득하고, 상점이나 보상 선택지를 통해 새로운 인벤토리 칸 확장이나 장비 구매를 진행.",
+            "practical_implementation_ko": "스테이지 관리 매니저 클래스를 두고 현재 층 수, 적 체력, 보상 목록을 상태 머신 형태로 관리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 게임 시작",
+            "contents_and_actions_ko": "게임 시작 버튼, 간단한 게임 규칙 도움말 확인 후 전투 스테이지로 진입."
+          },
+          {
+            "screen_ko": "전투 및 인벤토리 슬롯 화면",
+            "contents_and_actions_ko": "상단에 적의 정보와 체력바, 하단에 인벤토리 그리드(장비 아이템 배치), 잠금 버튼, 리스핀 잔여 횟수, 턴 종료 버튼 표시. 아이템 터치 시 잠금/해제, 리스핀 실행."
+          },
+          {
+            "screen_ko": "보상 및 상점 화면",
+            "contents_and_actions_ko": "전투 승리 후 3개의 무작위 장비 중 하나 선택 또는 인벤토리 칸 확장 구매."
+          }
+        ],
+        "implementation_approach_ko": "Unity 또는 Godot 엔진을 활용하여 2D 그리드 UI를 효율적으로 구성합니다. 1인 개발이므로 복잡한 3D 그래픽을 배제하고 직관적인 2D 아이콘과 텍스트 위주로 개발합니다. 핵심 상태 관리는 단일 게임 매니저 싱글톤 구조로 처리하여 데이터 추적이 용이하도록 합니다.",
+        "data_and_storage_ko": [
+          "Item Data: id, name, type, damage, tags[], isLocked, slotIndex 속성을 가진 객체 배열을 정적 JSON 데이터로 탑재.",
+          "Player Save Data: currentFloor, gold, inventorySlotsCount, equippedItems[] 상태를 턴 종료 및 스테이지 클리어 시 로컬 파일 시스템에 JSON으로 자동 저장."
+        ],
+        "mvp_scope_ko": "복잡한 던전 이벤트나 방대한 아이템 풀을 배제하고, 3x3 인벤토리 그리드와 10종의 기본 장비, 3개의 스테이지 층만 구현합니다. 핵심인 '잠금 및 리스핀'과 '인접 시너지' 루프가 정상 작동하는지 확인하는 것에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 시스템 및 UI 그리드 구현",
+            "deliverable_and_check_ko": "3x3 그리드 UI와 아이템 배치, 터치 시 잠금 상태 토글 및 리스핀 시 미지정 아이템 변경 기능 확인."
+          },
+          {
+            "stage_ko": "2단계: 전투 및 시너지 계산 로직 추가",
+            "deliverable_and_check_ko": "인접 아이템 태그 일치 여부에 따른 데미지 계산 및 적 체력 감소 루프가 정확히 작동하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 스테이지 진행 및 세이브 시스템 구축",
+            "deliverable_and_check_ko": "전투 승리 후 상점/보상 화면 전환 및 로컬 데이터 저장/불러오기 기능 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 장비 등급(일반/희귀/전설) 시스템 도입, 특수 직업 선택 기능, 일일 도전 모드 및 다양한 패시브 유물(Relic) 추가.",
+        "risks_and_open_decisions_ko": [
+          "기술 위험: 1인 개발 시 다양한 모바일 해상도에 대응하는 UI 그리드 레이아웃 정렬.",
+          "기획 위험: 리스핀과 잠금 메커니즘에서 플레이어가 특정 조합만 반복 노리게 되는 밸런스 고착화 현상.",
+          "미확정 규칙: 리스핀 횟수를 스테이지마다 고정할 것인지, 아니면 자원으로 소모하게 할 것인지 추가 플레이테스트를 통해 결정 필요."
+        ],
+        "draft_status_ko": "본 문서는 로그 슬롯 인벤토리 게임의 1인 모바일 개발을 위한 설계 초안이며, 실제 구현 및 플레이테스트를 통한 성능 측정 및 밸런스 검증은 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-19T08:23:45+09:00",
+      "plan_quota_day": "2026-12-19",
+      "plan_usage": {
+        "promptTokenCount": 2672,
+        "candidatesTokenCount": 1806,
+        "totalTokenCount": 6827,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2672
+          }
+        ],
+        "thoughtsTokenCount": 2349,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:f698bc93ee2a5509b49c": {
+      "app_key": "itch:f698bc93ee2a5509b49c",
+      "name": "Brrrillionaire [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://xvgia.itch.io/brrrillionaire",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:f698bc93ee2a5509b49c",
+        "product_kind": "game",
+        "original_experience_ko": "원작 'Brrrillionaire'는 스토어 소개문에 근거할 때, 거대한 빙산을 파헤쳐 그 속에 숨겨진 엉뚱한 비밀을 밝혀내는 시뮬레이션 게임입니다. 헤어드라이어와 같은 일상적이고 비상식적인 도구를 동원해 빙산을 녹이고 깎아내는 유머러스한 파괴/굴착 경험을 제공하는 것으로 해석됩니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: Windows 플랫폼용 무료 시뮬레이션 게임이며, 'Dig an iceberg down to its ridiculous secret. With a hair dryer, if needed.'라는 문구가 명시되어 있음.",
+          "미확인 사항 및 한계: 실제 물리 엔진의 구체적인 작동 방식, 도구의 종류와 해금 구조, 게임의 전체 플레이 타임이나 승리 조건 등은 스토어 문구만으로는 알 수 없으며 AI 해석에 의존함."
+        ],
+        "valuable_elements_ko": [
+          "거대한 단일 구조물(빙산)을 점진적으로 파고 들어가며 깊이에 따른 호기심을 유발하는 구조.",
+          "진지한 중장비 대신 헤어드라이어 같은 엉뚱한 도구를 사용하는 독특하고 유머러스한 콘셉트."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "빙하 속 카페 창업기 (Glacier Cafe Tycoon)",
+            "core_idea_ko": "헤어드라이어로 빙산을 녹여 공간을 확보하고, 그 안에 비밀 카페를 확장해 나가는 모바일 경영 시뮬레이션 게임.",
+            "what_to_keep_ko": "빙산을 파고 들어가며 비밀을 찾는 굴착 경험과 일상적 도구를 활용하는 유머러스한 콘셉트를 계승.",
+            "what_to_change_ko": "순수한 파괴에서 벗어나 파낸 공간에 시설을 배치하고 자원을 관리하는 경영(Tycoon) 요소를 결합.",
+            "mobile_use_or_play_ko": "화면을 터치해 헤어드라이어 열풍을 조준하여 빙하를 녹이고, 확보된 공간에 테이블을 설치해 손님을 받고 수익을 얻는 순환 구조.",
+            "key_features_ko": [
+              "열풍 조준 및 녹이기 터치 조작",
+              "파낸 공간의 격자형 시설 배치 시스템",
+              "깊이별로 등장하는 고대 유물 및 레시피 해금"
+            ],
+            "solo_mvp_and_effort_ko": "2D 타일맵 기반의 간단한 파괴 및 배치 로직으로 구현 가능하여 1인 개발 난이도가 낮음.",
+            "strengths_limits_ko": "대중적인 타이쿤 요소를 결합해 몰입도가 높으나, 파괴 시뮬레이션의 손맛이 원작보다 약해질 수 있음."
+          },
+          {
+            "title_ko": "아이스버그 클리너: 심층 청소부 (Iceberg Deep Cleaner)",
+            "core_idea_ko": "거대한 빙하 속에 낀 쓰레기와 외계 유물을 고압 스팀기와 헤어드라이어 등으로 청소하고 발굴하는 ASMR형 퍼즐 시뮬레이션 게임.",
+            "what_to_keep_ko": "빙하 속 숨겨진 비밀을 찾아내는 탐구 동기와 비상식적인 도구 사용의 재미를 계승.",
+            "what_to_change_ko": "무작정 파내는 방식 대신, 빙하의 밀도와 얼룩을 정밀하게 제거하는 청소/퍼즐 메커니즘을 도입.",
+            "mobile_use_or_play_ko": "모바일 화면을 드래그하여 도구를 문지르면 빙하가 녹아내리며 숨겨진 보물 파편이 드러나는 방식의 터치 피드백 제공.",
+            "key_features_ko": [
+              "도구별 녹이기/깎기 범위와 속도 차별화",
+              "빙하 속 오염 물질과 유물 파편의 시각적 피드백",
+              "ASMR 효과음 및 진동 연동"
+            ],
+            "solo_mvp_and_effort_ko": "2D 텍스처 알파 채널 조작이나 간단한 파티클 이펙트로 구현할 수 있어 MVP 개발이 용이함.",
+            "strengths_limits_ko": "시각적/청각적 만족감이 높으나, 반복 플레이 시 콘텐츠 소모가 빠를 수 있음."
+          },
+          {
+            "title_ko": "빙하기 시간 여행자 탭 (Glacial Time-Travel Tapper)",
+            "core_idea_ko": "끊임없이 자라는 빙산을 헤어드라이어와 레이저 빔으로 탭하며 파괴하고, 지층 속 숨겨진 고대 문명의 유물을 수집하는 방치형/클리커 게임.",
+            "what_to_keep_ko": "빙산을 파헤쳐 엉뚱한 비밀을 발견한다는 원작의 핵심 내러티브를 계승.",
+            "what_to_change_ko": "실시간 물리 굴착 대신 방치형 성장과 오프라인 보상, 자동 굴착 드론 시스템을 도입.",
+            "mobile_use_or_play_ko": "화면을 연타해 빙하를 깎아내리고, 모은 재화로 다양한 드라이어와 드릴을 업그레이드하여 자동으로 빙산을 파 내려가는 흐름.",
+            "key_features_ko": [
+              "연타(Tap) 및 방치형 자동 채굴의 하이브리드 구조",
+              "도구 업그레이드 및 장비 커스텀",
+              "층별 돌발 이벤트 및 고대 비밀 스토리 북 해금"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 UI 중심의 구조이므로 그래픽 리소스 부담이 적어 1인 개발에 최적화됨.",
+            "strengths_limits_ko": "단기 몰입도가 높고 구현이 쉬우나, 기존 클리커 게임들과의 차별화 포인트를 스토리로 강하게 어필해야 함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(빙하 속 카페 창업기)는 타이쿤 장르를 결합해 지속적인 플레이 동기를 부여하고, 두 번째(아이스버그 클리너)는 ASMR 감성을 자극하는 촉각적 만족감에 집중하며, 세 번째(시간 여행자 탭)는 모바일에 최적화된 방치형 구조로 진입장벽을 낮춥니다. 타이쿤 결합안은 복잡도가 약간 있으나 재미의 폭이 가장 넓고, 방치형은 구현이 쉽지만 독창성이 다소 떨어질 수 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 '빙하 파괴와 비밀 발굴'이라는 독특한 행위에 '공간 활용 및 경영'이라는 목적성을 부여하여 단순 노가다를 넘어선 지속적인 플레이 동기를 제공합니다. 모바일 환경에서 탭 및 드래그 조작으로 직관적으로 구현할 수 있으며, 1인 개발 시 2D 타일맵과 간단한 자원 관리 로직으로 MVP를 안정적으로 검증할 수 있습니다.",
+        "next_questions_ko": [
+          "빙하를 녹이는 과정에서 발생하는 공간의 형태가 고정형인지 절차적 생성(무작위)인지 결정해야 하는가?",
+          "도구의 종류와 업그레이드가 플레이어의 전략적 선택에 유의미한 영향을 미치는가?"
+        ]
+      },
+      "brief_at": "2026-12-19T08:33:48+09:00",
+      "brief_quota_day": "2026-12-19",
+      "brief_usage": {
+        "promptTokenCount": 1185,
+        "candidatesTokenCount": 1819,
+        "totalTokenCount": 5613,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1185
+          }
+        ],
+        "thoughtsTokenCount": 2609,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:f698bc93ee2a5509b49c",
+        "product_kind": "game",
+        "selected_concept_title_ko": "빙하 속 카페 창업기 (Glacier Cafe Tycoon)",
+        "project_goal_and_audience_ko": "거대한 빙산을 엉뚱한 도구인 헤어드라이어로 녹여 공간을 확보하고, 그 안에 아늑한 카페를 경영하는 모바일 경영 시뮬레이션 게임입니다. 캐주얼한 방치형 및 타이쿤 게임을 선호하는 유저를 대상으로 하며, 파괴의 통쾌함과 경영의 성장 재미를 동시에 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '헤어드라이어로 빙산을 녹이며 깊은 비밀을 파헤치는 굴착 경험'이라는 독특한 유머 콘셉트를 그대로 유지하면서, 순수 파괴에서 벗어나 확보된 공간에 시설을 배치하고 손님을 받아 수익을 내는 '타이쿤 경영 요소'를 결합하여 지속적인 플레이 동기를 부여합니다.",
+        "core_user_experience_ko": "사용자는 화면을 터치하고 드래그하여 헤어드라이어의 열풍을 빙하의 특정 위치에 조준합니다. 열풍이 지속되면 빙하가 녹아내려 빈 격자(타일) 공간이 드러납니다. 유저는 이 빈 공간에 테이블이나 커피 머신 같은 카페 시설을 설치할 수 있고, 방문하는 손님들로부터 골드를 획득해 헤어드라이어를 강화하거나 더 깊은 빙하를 해금합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "열풍 조준 및 해동 시스템",
+            "user_action_and_behavior_ko": "화면 터치 및 홀드를 통해 헤어드라이어 바람을 특정 빙하 타일에 집중시켜 내구도를 깎고 녹이는 조작. 해동이 완료되면 빈 격자 공간으로 전환되며 유저에게 성취감을 제공합니다.",
+            "practical_implementation_ko": "2D 그리드(타일맵) 배열을 활용하여 각 타일의 체력(Health) 값을 정의하고, 터치 좌표와 드라이어 화력에 따라 매 프레임 체력을 감소시키는 간단한 로직으로 구현합니다."
+          },
+          {
+            "feature_ko": "격자형 카페 시설 배치 시스템",
+            "user_action_and_behavior_ko": "해동된 빈 타일 위에 테이블, 카운터 등 카페 가구를 드래그 앤 드롭으로 배치하여 손님이 찾아오고 자동으로 수익이 발생하는 경제 순환 구조를 완성합니다.",
+            "practical_implementation_ko": "타일 상태값(0: 얼음, 1: 빈 공간, 2: 시설 배치됨)을 체크하는 유효성 검사 로직과 가구별 수익 생성 타이머를 구현합니다."
+          },
+          {
+            "feature_ko": "심층 유물 발굴 및 레시피 해금",
+            "user_action_and_behavior_ko": "빙하의 특정 깊이(Y축 좌표)에 도달할 때마다 고대 유물이 발견되며, 새로운 카페 메뉴 레시피가 해금되어 매출이 증대되고 탐험 동기가 부여됩니다.",
+            "practical_implementation_ko": "최대 도달 깊이를 실시간으로 추적하고, 특정 깊이 도달 시 이벤트 트리거를 발동하여 보상 데이터를 플레이어 인벤토리에 지급합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 빙하 카페 화면",
+            "contents_and_actions_ko": "빙산 단면 구조, 현재 설치된 카페 시설, 손님 이동 모습, 드라이어 열풍 조작 영역을 표시합니다. 해동 모드와 배치 모드를 전환할 수 있는 토글 버튼이 존재합니다."
+          },
+          {
+            "screen_ko": "업그레이드 및 상점 화면",
+            "contents_and_actions_ko": "카페 운영으로 얻은 골드를 소모하여 헤어드라이어 화력 강화, 바람 범위 확대, 신규 가구 및 레시피를 구매하는 화면입니다."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 타일맵 기반 게임 제작에 최적화된 Godot Engine 또는 Unity를 활용합니다. 2D 그리드 데이터 구조와 간단한 타이머 기반 경제 시스템을 조합하여 모바일 환경에서 저사양으로도 부드럽게 구동되도록 설계합니다. 로컬 저장소 기반의 JSON 직렬화를 통해 데이터 백업 및 복구를 지원합니다.",
+        "data_and_storage_ko": [
+          "플레이어 자산 데이터: 현재 골드, 드라이어 레벨, 해금된 레시피 목록 (앱 종료 및 일시 중지 시 로컬 JSON에 자동 저장)",
+          "빙하 그리드 상태 데이터: 2차원 배열 형태로 각 타일의 종류, 체력, 배치된 시설 정보를 저장",
+          "시설 및 아이템 정적 데이터: 가구 종류, 가격, 수익률, 요구 그리드 크기를 담은 마스터 데이터 파일"
+        ],
+        "mvp_scope_ko": "10x10 크기의 기본 빙하 그리드, 헤어드라이어 터치 해동 메커니즘, 1종의 테이블과 커피 머신 배치, 그리고 기본 골드 획득 및 드라이어 업그레이드 기능까지만 구현합니다. 복잡한 손님 AI 애니메이션이나 멀티플로어 확장 등은 MVP 단계에서 제외하여 개발 공수를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계 - 타일맵 및 해동 프로토타입 구현",
+            "deliverable_and_check_ko": "화면 터치 시 지정된 타일의 얼음이 녹아 사라지는 기본 시뮬레이션 구현. 터치 반응 속도와 해동 연출의 시각적 피드백 확인."
+          },
+          {
+            "stage_ko": "2단계 - 시설 배치 및 경영 루프 연결",
+            "deliverable_and_check_ko": "해동된 공간에 테이블을 배치하고 시간이 지남에 따라 골드가 적립되는 경제 루프 추가. 자원 수급 밸런스 확인."
+          },
+          {
+            "stage_ko": "3단계 - 업그레이드 UI 및 저장 기능 완성",
+            "deliverable_and_check_ko": "상점 UI를 구축하고 데이터 로컬 저장 및 불러오기 기능 검증. 세션 유지 및 재접속 시 정상 복구 여부 확인."
+          }
+        ],
+        "possible_extensions_ko": "계절별 특수 빙하(얼음 속성이 다른 블록), 자동 해동을 돕는 드론 도우미 NPC, 랜덤으로 등장하는 까다로운 손님 이벤트, 수집한 유물을 전시하는 박물관 콘텐츠 추가",
+        "risks_and_open_decisions_ko": [
+          "기술/기획 위험: 단순 반복적인 해동 작업이 지루해질 수 있으므로, 광역 열풍 아이템이나 터치 연타 보너스 등의 동적 요소를 추후 검토해야 합니다.",
+          "미확정 규칙: 모바일 화면 크기에 따른 최적의 그리드 타일 기본 크기 및 줌인/줌아웃 인터랙션 방식은 프로토타입 테스트 후 결정합니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-19T08:34:10+09:00",
+      "plan_quota_day": "2026-12-19",
+      "plan_usage": {
+        "promptTokenCount": 1759,
+        "candidatesTokenCount": 1760,
+        "totalTokenCount": 5201,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1759
+          }
+        ],
+        "thoughtsTokenCount": 1682,
+        "serviceTier": "standard"
+      }
     }
   }
 }
