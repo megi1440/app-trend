@@ -19220,6 +19220,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "itch:1272992e4c270ed85bc0": {
+      "app_key": "itch:1272992e4c270ed85bc0",
+      "name": "Graveharvest [Free] [Simulation] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://jbi2109.itch.io/graveharvest",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T06:44:22+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A dark idle game of reaping. Raise the dead, harvest Souls, take the Long Death. Free beta.",
+      "analysis": {
+        "app_key": "itch:1272992e4c270ed85bc0",
+        "summary_ko": "Graveharvest는 죽은 자를 일으켜 영혼을 수확하는 어두운 분위기의 방치형 게임입니다. 플레이어는 영혼을 수확하며 긴 죽음의 과정을 경험하게 됩니다. 현재 무료 베타 버전으로 제공되고 있습니다.",
+        "features_ko": [
+          "죽은 자를 일으켜 영혼을 수확하는 방치형 메커니즘을 제공합니다.",
+          "영혼 수확을 통해 게임 내 자원을 획득하고 성장하는 구조를 갖추고 있습니다."
+        ],
+        "noteworthy_ko": "어두운 테마와 방치형 장르의 결합이 흥미롭습니다. 죽음이라는 소재를 자원 수확이라는 게임적 메커니즘으로 치환한 점이 개발 관점에서 독특한 분위기를 형성합니다.",
+        "development_ko": "핵심 구현 기술로는 방치형 게임의 시간 경과에 따른 자원 누적 로직이 필요합니다. 콘텐츠 제작 부담은 낮으나, 어두운 분위기를 유지하기 위한 아트워크와 사운드 디자인에 노력이 필요할 것으로 보입니다. 밸런스 측면에서는 영혼 수확 속도와 보상 간의 적절한 조절이 중요합니다.",
+        "idea_ko": "영혼 수확의 효율을 높이기 위해 죽은 자들의 등급을 관리하는 전략적 요소를 추가하는 것이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "죽음과 수확이라는 테마를 방치형 게임 규칙에 녹여냈습니다.",
+          "무료 베타 버전을 통해 초기 피드백을 수집하는 운영 방식을 취하고 있습니다."
+        ],
+        "systems_ko": [
+          "시간 기반 자원 누적 시스템",
+          "영혼 수확 및 소비 로직",
+          "UI 상태 관리",
+          "데이터 저장 및 불러오기"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "방치형 게임은 핵심 로직이 단순하여 1인 개발로 구현하기에 적합합니다. 복잡한 물리 엔진이나 실시간 네트워크 통신이 필요하지 않아 개발 난이도가 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "자동 영혼 수확 로직",
+            "수확한 영혼을 표시하는 UI",
+            "기본적인 게임 루프"
+          ],
+          "defer": [
+            "복잡한 스토리 연출",
+            "멀티플레이어 요소",
+            "다양한 유료 결제 모델"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 빠른 지루함 유발",
+            "방치형 게임 특유의 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "영혼 등급 관리 시스템",
+            "concept": "수확한 영혼의 등급에 따라 수확 효율이 달라지는 시스템입니다. 낮은 등급의 영혼을 합성하여 높은 등급으로 만드는 전략적 재미를 추가합니다.",
+            "first_step": "영혼 합성 버튼과 등급별 수확량 변수 구현."
+          },
+          {
+            "title": "죽음의 시간대 이벤트",
+            "concept": "특정 시간대에만 발생하는 특별한 수확 이벤트입니다. 게임 내 시간 개념을 도입하여 몰입감을 높입니다.",
+            "first_step": "시스템 시간과 연동된 이벤트 트리거 구현."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 기본 구조와 데이터 관리 방식을 학습하기에 좋은 프로젝트입니다. 단순한 메커니즘을 어떻게 매력적인 테마로 포장할지 고민해 볼 수 있는 좋은 사례입니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 게임의 구체적인 수치, UI 구성, 성장 요소의 깊이 등을 확인할 수 없습니다. 실제 게임의 플레이 방식과 시스템의 상세 구현 내용은 직접 확인이 필요합니다.",
+        "name": "Graveharvest [Free] [Simulation] [Windows]",
+        "source": "itch",
+        "detail_url": "https://jbi2109.itch.io/graveharvest",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
     }
   }
 }
