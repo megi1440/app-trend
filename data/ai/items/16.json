@@ -19933,6 +19933,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-19"
+    },
+    "google:com.tilechime.mahjongtime": {
+      "app_key": "google:com.tilechime.mahjongtime",
+      "name": "Tile Chime: Mahjong Time",
+      "developer": "NETWORK WARAOS",
+      "source": "google",
+      "country": "US",
+      "category": "game_puzzle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.tilechime.mahjongtime&hl=en&gl=US",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:19:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Begin your morning with a match. Tile Chime: Mahjong Time helps make the move from bed to your day feel more inviting. Pair your alarm with a Mahjong challenge, find the matching tiles, and enjoy a small sense of accomplishment as you get ready to start your morning. Tile Chime: Mahjong Time is an alarm app that offers a Mahjong board as part of dismissal. Choose the time you need, then decide whether that alarm should stop directly or lead into a tile-matching challenge. A familiar game at a useful moment When a matching alarm sounds, look for two identical tiles that are available to select. A tile must be uncovered and have an open left or right side. Removing a pair reveals more of the layout, helping you work toward an empty table. Open Table provides a smaller layout. Layered Table adds more tiles and deeper stacks for a more involved challenge. Once the board is clear, confirm to dismiss the alarm. Skip Matching is available if you need to stop it without finishing. Keep the routine flexible Arrange one-time alarms or repeat them on selected days. Pick your preferred chime and vibration setting, and manage your scheduled times together. Use Sound Only for alarms that do not need a game. Tile Chime brings your chosen time and a thoughtful matching activity together, while leaving the dismissal method up to you.",
+      "analysis": {
+        "app_key": "google:com.tilechime.mahjongtime",
+        "summary_ko": "아침 기상 시간을 마작 퍼즐과 결합한 알람 앱입니다. 사용자는 알람을 해제하기 위해 마작 타일 맞추기 게임을 수행하거나 일반 알람으로 설정할 수 있습니다. 기상 직후 간단한 성취감을 제공하여 하루의 시작을 돕는 것이 목적입니다.",
+        "features_ko": [
+          "알람 해제 조건으로 마작 타일 맞추기 게임을 선택할 수 있습니다.",
+          "타일은 좌우가 열려 있는 것만 선택 가능하며 짝을 맞춰 제거합니다.",
+          "난이도에 따라 타일 배치가 적은 오픈 테이블과 층이 쌓인 레이어드 테이블을 제공합니다.",
+          "게임 없이 알람만 울리는 소리 전용 모드를 지원합니다.",
+          "알람을 반복 설정하거나 특정 요일에만 울리도록 관리할 수 있습니다."
+        ],
+        "noteworthy_ko": "알람이라는 강제성 있는 도구에 게임을 결합하여 사용자의 기상 루틴을 유도하는 점이 흥미롭습니다. 게임 완료가 알람 해제와 직결되므로 사용자의 몰입도를 높이는 설계가 중요할 것으로 추정됩니다.",
+        "development_ko": "알람 매니저를 통한 백그라운드 작업 처리와 마작 퍼즐 로직 구현이 핵심입니다. 퍼즐의 난이도별 배치 생성 알고리즘이 필요하며, 알람 해제 시 게임 상태를 안전하게 종료하는 처리가 중요합니다. 테스트 시 알람이 울리지 않거나 게임이 멈추는 상황을 방지하는 것이 가장 큰 부담입니다.",
+        "idea_ko": "기상 후 뇌를 깨우는 간단한 퀴즈나 퍼즐을 알람 해제 조건으로 설정하는 루틴 빌더 앱.",
+        "highlights_ko": [
+          "기상 루틴과 퍼즐 게임의 결합으로 아침 시간을 생산적으로 활용하게 합니다.",
+          "사용자의 선호에 따라 게임 해제와 일반 해제를 선택할 수 있는 유연성을 제공합니다."
+        ],
+        "systems_ko": [
+          "알람 스케줄러",
+          "마작 퍼즐 로직",
+          "게임 상태 관리",
+          "UI/UX 인터페이스",
+          "진동 및 사운드 제어"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "알람 시스템의 안정적인 구현과 마작 퍼즐의 알고리즘 설계가 병행되어야 합니다. 특히 안드로이드/iOS의 백그라운드 알람 제약 사항을 고려해야 하므로 기술적 난이도가 존재합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "알람 설정 및 예약 기능",
+            "마작 타일 매칭 로직",
+            "알람 해제 시 게임 호출 시스템"
+          ],
+          "defer": [
+            "다양한 타일 테마",
+            "복잡한 통계 기능"
+          ],
+          "risks": [
+            "OS 정책에 따른 알람 실행 제한",
+            "퍼즐 배치의 불가능한 경우 발생 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "단어 연상 알람",
+            "concept": "알람 해제 시 제시된 단어와 연관된 단어를 입력해야 합니다. 언어 학습과 기상을 동시에 해결합니다.",
+            "first_step": "단어 리스트를 불러와 화면에 표시하고 입력값과 비교하는 로직 구현."
+          },
+          {
+            "title": "사진 찍기 알람",
+            "concept": "특정 사물을 촬영해야 알람이 꺼집니다. 사용자가 침대 밖으로 나오도록 유도합니다.",
+            "first_step": "카메라 API를 연동하여 특정 객체 인식 여부를 확인하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "유틸리티와 게임의 결합을 통해 사용자 경험을 확장하는 방법을 배울 수 있습니다. 알람이라는 필수 기능을 게임의 보상으로 활용하는 구조를 연구하기 좋습니다.",
+        "source_limitations_ko": "소개문에는 외부 서비스 연동, 결제, 보안 기능에 대한 언급이 없습니다. 실제 알람의 정확한 동작 방식이나 퍼즐 생성 알고리즘의 상세 내용은 확인되지 않습니다.",
+        "name": "Tile Chime: Mahjong Time",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.tilechime.mahjongtime&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
+    },
+    "apple:1289166872": {
+      "app_key": "apple:1289166872",
+      "name": "tutuanna チュチュアンナ | 下着・靴下の公式通販",
+      "developer": "TuTuanna Co.,Ltd.",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/tutuanna-%E3%83%81%E3%83%A5%E3%83%81%E3%83%A5%E3%82%A2%E3%83%B3%E3%83%8A-%E4%B8%8B%E7%9D%80-%E9%9D%B4%E4%B8%8B%E3%81%AE%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/id1289166872",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:19:31+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ショップもオンラインも。アプリで広がる、便利とオトク！ 全国のチュチュアンナで使える会員証と、オンラインショッピングの機能をひとつに。 貯まったポイントは、店舗でもオンラインでも1ポイント1円でご利用いただけます。 アプリだけのオトクなクーポン配信もございます。 【アプリの特徴】 ・商品がすぐに見つかる！ ・ポイントが貯まる！使える！ ・おトクな案内が届く！ ・お気に入り商品を登録できる ・ご購入履歴を保存できる ・店舗在庫を確認できる 【プッシュ通知について】 お得な情報をプッシュ通知でお知らせします。初回起動時に通知設定を「オン」にして頂きますようお願いします。なお、オン・オフの設定は後からでも変更できます。 【位置情報の取得について】 お近くの店舗を探す目的およびその他の情報配信を目的とし、位置情報の取得をさせて頂く場合がございます。 位置情報は個人情報と関連するものではなく、また本アプリ以外での利用は行いませんので安心してご利用ください。 【著作権について】 本アプリに記載されている内容の著作権は株式会社チュチュアンナに帰属し、いかなる目的であっても無断での複製、引用、転送、頒布、改編、修正、追加など一切の行為を禁止いたします。",
+      "analysis": {
+        "app_key": "apple:1289166872",
+        "summary_ko": "tutuanna의 공식 쇼핑 앱으로 매장과 온라인 쇼핑을 통합하여 관리합니다. 회원증 기능을 통해 포인트를 적립하고 사용할 수 있으며, 앱 전용 쿠폰과 상품 정보를 제공합니다. 매장 재고 확인 및 구매 이력 관리 기능을 지원합니다.",
+        "features_ko": [
+          "매장과 온라인에서 공통으로 사용할 수 있는 회원증을 제공합니다.",
+          "구매 시 포인트를 적립하고 1포인트당 1엔으로 사용할 수 있습니다.",
+          "앱 전용 할인 쿠폰을 정기적으로 배포합니다.",
+          "관심 상품을 등록하고 구매 이력을 관리할 수 있습니다.",
+          "현재 위치를 기반으로 가까운 매장과 재고를 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "온오프라인 통합 멤버십을 통해 고객 경험을 일관되게 유지하는 전략이 흥미롭습니다. 위치 정보를 활용한 매장 안내는 오프라인 방문을 유도하는 효과적인 방법입니다.",
+        "development_ko": "핵심 기술은 서버 연동 API와 위치 기반 서비스입니다. 콘텐츠 제작 부담은 상품 데이터베이스 관리와 쿠폰 시스템 운영에 있으며, 테스트는 서버와 앱 간의 데이터 동기화 안정성이 중요합니다.",
+        "idea_ko": "사용자의 구매 이력을 기반으로 어울리는 양말이나 속옷을 추천해 주는 개인화 큐레이션 기능을 추가하는 것이 적합합니다.",
+        "highlights_ko": [
+          "온오프라인 통합 포인트 시스템으로 사용자 편의성을 극대화했습니다.",
+          "위치 기반 매장 찾기 기능으로 오프라인 매장 방문을 지원합니다."
+        ],
+        "systems_ko": [
+          "회원 인증 및 포인트 관리 시스템",
+          "상품 데이터베이스 연동",
+          "위치 기반 매장 검색",
+          "푸시 알림 서비스",
+          "구매 이력 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "서버와의 데이터 통신이 핵심이며, 보안이 중요한 회원 정보와 결제 관련 데이터를 다루기 때문에 신중한 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "상품 목록 및 상세 페이지",
+            "회원 가입 및 로그인",
+            "쿠폰함 기능"
+          ],
+          "defer": [
+            "실시간 매장 재고 확인",
+            "위치 기반 매장 찾기"
+          ],
+          "risks": [
+            "서버 데이터 동기화 오류",
+            "개인정보 보호 및 보안 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "코디 추천기",
+            "concept": "구매한 상품을 바탕으로 어울리는 다른 상품을 조합하여 코디를 제안합니다.",
+            "first_step": "상품 카테고리별 매칭 데이터를 기반으로 추천 리스트를 보여줍니다."
+          },
+          {
+            "title": "사이즈 기록장",
+            "concept": "사용자의 신체 사이즈를 기록하여 상품 구매 시 적절한 사이즈를 추천합니다.",
+            "first_step": "사용자 프로필에 사이즈 입력 폼을 추가합니다."
+          }
+        ],
+        "recommendation_ko": "커머스 앱의 기본 구조와 서버 연동을 배우기에 적합합니다. 데이터베이스 설계와 사용자 경험을 고려한 UI 구성 능력을 키울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 결제 시스템의 상세 구현 방식이나 서버 인프라에 대한 정보가 없습니다. 보안 관련 정책이나 개인정보 처리의 구체적인 기술적 근거는 확인되지 않습니다.",
+        "name": "tutuanna チュチュアンナ | 下着・靴下の公式通販",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/tutuanna-%E3%83%81%E3%83%A5%E3%83%81%E3%83%A5%E3%82%A2%E3%83%B3%E3%83%8A-%E4%B8%8B%E7%9D%80-%E9%9D%B4%E4%B8%8B%E3%81%AE%E5%85%AC%E5%BC%8F%E9%80%9A%E8%B2%A9/id1289166872",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 61,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
     }
   }
 }

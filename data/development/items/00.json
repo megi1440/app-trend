@@ -34900,6 +34900,179 @@
         "thoughtsTokenCount": 1886,
         "serviceTier": "standard"
       }
+    },
+    "itch:642486e938968b864551": {
+      "app_key": "itch:642486e938968b864551",
+      "name": "Zorik Remake! [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://zorikstudiogame.itch.io/zorik-remake",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:642486e938968b864551",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문에 근거할 때, 'Zorik Remake'는 야망 있는 캐릭터 '조릭'을 주인공으로 내세운 2D 플랫폼 액션 게임입니다. AI 분석의 해석에 의존하면, 플레이어는 캐릭터를 조작해 다양한 지형을 탐험하고 장애물을 돌파하며 스테이지를 진행하는 전형적인 플랫포머의 경험을 제공하는 것으로 추정됩니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 스토어 소개문(Zorik Remake - игра платформер об амбициозном Зорике!)을 통해 게임 장르가 플랫포머이며 주인공 이름이 조릭이라는 점.",
+          "한계점: 구체적인 조작 방식, 레벨 구조, 적 캐릭터의 존재 여부, 고유 규칙 등 핵심적인 게임 플레이 요소는 정보 부족으로 전혀 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "지형의 장애물을 극복하며 앞으로 나아가는 직관적인 2D 횡스크롤/종스크롤 탐험 구조",
+          "주인공의 성격이나 야망을 서사적 모티브로 활용하여 단순 반복 플레이에 동기를 부여하는 방향성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "야망의 수직 등반가 조릭",
+            "core_idea_ko": "가로형 스테이지 진행에서 벗어나, 끝없이 위로 도약하며 탑을 오르는 수직형 로그라이크 플랫포머 게임입니다.",
+            "what_to_keep_ko": "조릭의 야망이라는 서사적 모티브와 정교한 점프 및 이동 물리 조작감을 그대로 계승합니다.",
+            "what_to_change_ko": "고정된 스테이지 클리어 방식 대신 매번 절차적으로 생성되는 수직 무작위 지형과 능력치 선택 로그라이크 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "화면 좌우 터치로 조릭을 이동시키고 자동 점프 또는 탭 점프를 활용해 무너지는 발판을 피해 최고층에 도달합니다.",
+            "key_features_ko": [
+              "절차적 수직 지형 생성 시스템",
+              "등반 중 획득하는 야망 특성(버프) 선택지",
+              "추락 위험을 보완하는 체크포인트 훅"
+            ],
+            "solo_mvp_and_effort_ko": "단일 수직 맵과 3종의 발판 패턴을 구현하여 3주 내 유니티 엔진 기반 MVP 완성 가능.",
+            "strengths_limits_ko": "조작의 손맛이 좋으나 수직 로그라이크 장르 내 경쟁작들과의 차별점 확보가 과제입니다."
+          },
+          {
+            "title_ko": "야망의 질주: 조릭 스피드런",
+            "core_idea_ko": "탐색 요소를 배제하고 극대화된 속도감과 리플레이 공유를 중심으로 한 원터치 아케이드 플랫포머 게임입니다.",
+            "what_to_keep_ko": "장애물을 타이밍에 맞춰 주파하는 플랫폼 액션의 핵심 흐름을 유지합니다.",
+            "what_to_change_ko": "복잡한 조작을 없애고 1버튼(원터치) 조작 규칙으로 변경하여 모바일 환경에 최적화된 짧고 강렬한 몰입감을 제공합니다.",
+            "mobile_use_or_play_ko": "화면을 터치해 점프하거나 길게 눌러 슬라이딩하며 장애물을 회피하고 최소 시간 내 골인 지점에 도달합니다.",
+            "key_features_ko": [
+              "모바일 최적화 1버튼 인터랙션",
+              "내 최고 기록과 경쟁하는 고스트 시스템",
+              "초단기 클리어가 가능한 스테이지 구조"
+            ],
+            "solo_mvp_and_effort_ko": "5개의 단기 스테이지와 물리 타이머를 구성하여 2주 내 프로토타입 개발 가능.",
+            "strengths_limits_ko": "모바일 세로 화면 대응에 유리하나 콘텐츠 소모 속도가 빠르다는 약점이 있습니다."
+          },
+          {
+            "title_ko": "퍼즐 플랫포머: 조릭의 야망 설계도",
+            "core_idea_ko": "액션 컨트롤보다 퍼즐적 사고와 오브젝트 배치를 통해 길을 만들어 나가는 지능형 플랫포머 게임입니다.",
+            "what_to_keep_ko": "지형을 극복하고 목표 지점에 도달하는 성취감과 목표 지향적 캐릭터 서사를 계승합니다.",
+            "what_to_change_ko": "반응 속도로 승부하는 액션 규칙 대신, 플레이어가 직접 발판과 도구를 배치해 조릭의 이동 경로를 설계하도록 변경합니다.",
+            "mobile_use_or_play_ko": "제한 시간 내에 블록을 드래그하여 배치한 뒤 플레이 버튼을 눌러 조릭이 안전하게 목적지에 도달하는지 관찰합니다.",
+            "key_features_ko": [
+              "오브젝트 드래그 앤 드롭 배치 에디터",
+              "물리 법칙 기반 퍼즐 스테이지",
+              "실패 시 원인 분석을 위한 리플레이 재생"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 기반 퍼즐 엔진과 기본 이동 스크립트를 결합해 4주 소요 예상.",
+            "strengths_limits_ko": "하드코어 컨트롤을 기피하는 유저에게 어필할 수 있으나 정교한 레벨 디자인 검증에 많은 노력이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 로그라이크의 반복 플레이성과 무작위성을 강조하고, 두 번째 아이디어는 모바일 환경에 맞춘 원터치 스피드런의 직관성을 극대화하며, 세 번째 아이디어는 컨트롤 부담을 줄이고 퍼즐 해결의 재미를 추구합니다. 1인 개발 관점에서는 개발 범위가 명확하고 조작 피드백 검증이 용이한 두 번째 아이디어가 가장 실현 가능성이 높습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "원본의 플랫폼 액션 본질을 유지하면서 모바일 환경에 적합한 1버튼 스피드런 구조로 재해석하여 1인 개발자가 적은 리소스로도 높은 완성도의 조작감을 구현할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 세로 화면과 가로 화면 중 어떤 레이아웃이 스피드런 조작감에 더 적합한가?",
+          "터치 입력 지연(Input Latency)을 최소화하기 위한 최적의 엔진 물리 설정은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-20T04:45:19+09:00",
+      "brief_quota_day": "2026-12-20",
+      "brief_usage": {
+        "promptTokenCount": 1133,
+        "candidatesTokenCount": 1661,
+        "totalTokenCount": 5339,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1133
+          }
+        ],
+        "thoughtsTokenCount": 2545,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:642486e938968b864551",
+        "product_kind": "game",
+        "selected_concept_title_ko": "야망의 질주: 조릭 스피드런",
+        "project_goal_and_audience_ko": "야망 넘치는 주인공 조릭을 조작해 모바일 화면 단 한 번의 터치로 장애물을 주파하며 최고 기록을 경신하는 하이퍼캐주얼 스피드런 플랫포머 게임입니다. 짧은 시간을 활용해 몰입감 있는 액션을 즐기고 싶은 모바일 게이머를 타깃으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 2D 플랫폼 액션과 장애물 극복이라는 핵심 재미를 유지하면서, 모바일 환경에 불필요한 복잡한 이동 조작을 제거하고 원터치(탭/홀드) 기반의 자동 전진 스피드런 시스템으로 재해석하여 직관성과 속도감을 극대화했습니다.",
+        "core_user_experience_ko": "플레이어는 화면을 짧게 터치해 점프하고, 길게 눌러 슬라이딩하며 시시각각 다가오는 장애물을 회피합니다. 캐릭터는 자동으로 앞으로 질주하며, 시스템은 충돌 여부와 경과 시간을 실시간으로 계산해 즉각적인 피드백과 기록을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "원터치 인터랙션 컨트롤러",
+            "user_action_and_behavior_ko": "화면 탭 시 점프, 길게 누르기 시 슬라이딩을 수행하여 즉각적인 액션 피드백을 제공하고 조작 스트레스를 최소화합니다.",
+            "practical_implementation_ko": "Input.GetMouseButtonDown 및 Touch phase를 감지하여 탭과 홀드 시간을 판정하고 리지드바디에 수직 힘 또는 크기 조정을 적용합니다."
+          },
+          {
+            "feature_ko": "실시간 고스트 레이싱 시스템",
+            "user_action_and_behavior_ko": "내 최고 기록의 플레이 궤적이 반투명 고스트로 재생되어 지속적인 경쟁 심리와 도전 의식을 유발합니다.",
+            "practical_implementation_ko": "플레이어의 위치(x, y)와 상태 값을 일정 프레임마다 배열에 기록하고, 재시작 시 타임스탬프에 맞춰 재생합니다."
+          },
+          {
+            "feature_ko": "타임어택 스테이지 및 기록 저장",
+            "user_action_and_behavior_ko": "골인 지점 도달 시 클리어 시간을 측정하고 신기록 달성 여부를 시각적으로 노출하여 리플레이 동기를 부여합니다.",
+            "practical_implementation_ko": "스테이지 시작 시점부터 골 도달 시점까지의 DeltaTime을 누적 계산하고 Local Storage(SharedPreferences / JSON)에 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 화면",
+            "contents_and_actions_ko": "스테이지 선택, 내 최고 기록 확인, '시작하기' 버튼 터치 시 게임 플레이 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "게임 플레이 화면",
+            "contents_and_actions_ko": "조릭의 자동 질주, 상단 타이머 표시, 터치/홀드 조작 영역, 장애물 회피 및 실시간 결과 피드백을 제공합니다."
+          },
+          {
+            "screen_ko": "결과 화면",
+            "contents_and_actions_ko": "클리어 타임, 신기록 달성 여부 표시, 재도전 및 로비 복귀 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "유니티(Unity) 엔진과 C#을 활용하여 2D 플랫폼 게임의 물리 연산(Rigidbody2D)을 가볍고 안정적으로 구현합니다. 모바일 세로 화면(Portrait) 기준의 해상도 대응이 용이하며, 빠른 프로토타이핑에 가장 적합한 구조입니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 로컬 저장용 JSON 객체 (최고 기록, 해금된 스테이지 번호)",
+          "StageData: 정적 스테이지 배치 정보 (장애물 좌표, 구간 길이, 목표 시간)",
+          "GhostData: 최고 기록 실행 시 프레임별 위치/동작 배열 데이터 (로컬 캐시 저장)"
+        ],
+        "mvp_scope_ko": "3개의 단기 스테이지, 1버튼 점프/슬라이딩 조작, 로컬 최고 기록 저장 및 기본 타이머 기능만 구현하여 2주 내 핵심 플레이 루프를 검증할 수 있는 프로토타입 제작.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 이동 및 물리 구현",
+            "deliverable_and_check_ko": "자동 전진하는 캐릭터와 1버튼 점프/슬라이딩 물리 반응 확인."
+          },
+          {
+            "stage_ko": "2단계: 스테이지 및 장애물 배치",
+            "deliverable_and_check_ko": "2D 타일맵 또는 간단한 스프라이트 기반의 장애물 배치 및 충돌 판정 구현."
+          },
+          {
+            "stage_ko": "3단계: 타이머 및 UI/UX 연동",
+            "deliverable_and_check_ko": "게임 시작, 골인, 리셋 흐름과 로컬 기록 저장 및 결과 화면 구성."
+          }
+        ],
+        "possible_extensions_ko": "캐릭터 스킨 커스터마이징, 전 세계 유저와 경쟁하는 글로벌 리더보드, 다양한 특수 지형(점프대, 부스터 등) 추가",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면 비율에 따른 2D 카메라 시야각(Orthographic Size) 조정 최적화 필요",
+          "원터치 탭과 홀드의 터치 입력 간 간섭 및 오작동 방지 로직 검증 필요",
+          "원작 조릭의 서사적 모티브를 단기 스피드런 흐름 속에서 어떤 연출로 녹여낼지 추가 기획 필요"
+        ],
+        "draft_status_ko": "본 문서는 1인 개발을 위한 모바일 게임 기획 및 개발 설계 초안이며, 실제 구현 및 플레이테스트를 통한 성능 최적화와 수치 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-20T04:45:34+09:00",
+      "plan_quota_day": "2026-12-20",
+      "plan_usage": {
+        "promptTokenCount": 1632,
+        "candidatesTokenCount": 1534,
+        "totalTokenCount": 5303,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1632
+          }
+        ],
+        "thoughtsTokenCount": 2137,
+        "serviceTier": "standard"
+      }
     }
   }
 }

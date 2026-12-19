@@ -35643,6 +35643,361 @@
         "thoughtsTokenCount": 2673,
         "serviceTier": "standard"
       }
+    },
+    "google:com.alibaba.intl.android.apps.poseidon": {
+      "app_key": "google:com.alibaba.intl.android.apps.poseidon",
+      "name": "Alibaba.com - B2B marketplace",
+      "developer": "Alibaba Mobile",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.alibaba.intl.android.apps.poseidon&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.alibaba.intl.android.apps.poseidon",
+        "product_kind": "app",
+        "original_experience_ko": "전 세계의 구매자와 공급업체를 연결하여 대규모 제품 소싱, 맞춤형 제조 견적 요청(RFQ), 거래 안전 보장(Trade Assurance), 실시간 다국어 소통을 지원하는 글로벌 B2B 전자상거래 마켓플레이스 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 전 세계 공급업체 소싱, 무역 보증(Trade Assurance), 맞춤형 제품 생산, 견적 요청(RFQ), 다국어 및 다중 통화 지원, 물류 추적 및 품질 검사 서비스가 존재함을 확인했습니다.",
+          "정확한 서버 백엔드 아키텍처, 결제 게이트웨이 연동 방식, 실시간 번역 모델의 성능, 데이터베이스 규모 및 매칭 알고리즘의 세부 구현 내역은 스토어 정보만으로는 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "단순 카탈로그 쇼핑을 넘어 구매자가 원하는 사양을 제시하고 공급업체로부터 맞춤형 견적을 받는 RFQ(Request for Quotation) 시스템.",
+          "글로벌 거래에서 발생할 수 있는 리스크를 줄이기 위한 단계별 결제 보증(Escrow) 및 품질 검사 모니터링 체계.",
+          "언어 장벽을 낮추기 위한 실시간 번역 및 공급업체와의 직접 소통(채팅/라이브스트림) 기능."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메이커매치 미니 (소상공인-국내 소공장 맞춤형 B2B 직거래 링커)",
+            "core_idea_ko": "글로벌 대규모 무역 대신 지역 내(예: 국내) 소규모 브랜드 창업자와 의류·인쇄·굿즈 소공장을 직접 연결하여 소량 맞춤 생산을 조율하고 관리하는 모바일 B2B 매칭 플랫폼입니다.",
+            "what_to_keep_ko": "원석이나 완제품 구매가 아닌 '사양서 등록 후 견적 받기(RFQ)'와 '제조사 맞춤형 커스텀 소싱'이라는 핵심 흐름을 계승합니다.",
+            "what_to_change_ko": "복잡하고 거대한 글로벌 해상 운송 및 54개국 통화 결제 대신, 국내 물류 택배 연동, 원클릭 샘플 선주문 에스크로, 모바일 기반의 직관적인 사진·도면 승인 프로세스로 간소화합니다.",
+            "mobile_use_or_play_ko": "창업자가 제작하고 싶은 굿즈의 수량과 도안을 등록하면, 조건에 맞는 인근 소공장들로부터 모바일로 입찰 견적을 받고, 앱 내 샘플 사진 승인 후 본 생산 에스크로 결제로 이어집니다.",
+            "key_features_ko": [
+              "모바일 맞춤 사양서(RFQ) 간편 작성 폼",
+              "시제품(샘플) 승인을 위한 타임라인별 사진/체크리스트 공유",
+              "국내 소공장 인증 및 리뷰 기반 평판 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 단일 카테고리(예: 소량 의류 프린팅 또는 굿즈 제작)로 범위를 좁히고, 채팅, 견적 게시판, 기본 에스크로 연동 기능을 우선 구현합니다. DB 구조가 단순하여 현실적인 MVP 구축이 가능합니다.",
+            "strengths_limits_ko": "글로벌 물류와 다국어 번역 부담이 없어 구현 난이도가 낮고 소상공인 수요가 명확하지만, 초기 공급업체(소공장) 풀을 직접 확보해야 하는 영업적 한계가 존재합니다."
+          },
+          {
+            "title_ko": "에코소스 트래커 (친환경 지속 가능 소재 B2B 소싱 허브)",
+            "core_idea_ko": "친환경 소재, 리사이클 원단, 제로웨이스트 포장재를 필요로 하는 브랜드와 인증된 친환경 제조사를 연결해 주는 버티컬 B2B 소싱 플랫폼입니다.",
+            "what_to_keep_ko": "다양한 공급업체의 카탈로그 검색, 샘플 키트 주문, 그리고 공급사 검증 및 품질 관리 모니터링 시스템을 유지합니다.",
+            "what_to_change_ko": "일반 소비재 중심의 무분별한 카탈로그에서 벗어나, 모든 제품에 ESG 인증서(GOTS, RCS 등) PDF 등록 및 배출량 추적 스탬프를 의무화하여 투명한 지속 가능성 데이터를 제공합니다.",
+            "mobile_use_or_play_ko": "브랜드 담당자가 '친환경 포장재'를 검색하고 각 공급사의 친환경 인증 마크와 검증 보고서를 모바일로 확인한 뒤, 샘플 키트를 즉시 주문하여 품질을 검증하고 대량 발주를 진행합니다.",
+            "key_features_ko": [
+              "ESG 및 친환경 인증서 진위 여부 확인 배지 시스템",
+              "품목별 탄소 배출 절감 수치 계산기 및 비교 대시보드",
+              "친환경 샘플 키트 신속 배송 주문 흐름"
+            ],
+            "solo_mvp_and_effort_ko": "수십만 개의 상품 대신 검증된 친환경 공급사 20~30곳을 큐레이션하여 등록하고, 상품 디테일 페이지, 인증서 보기, 1:1 문의 폼 위주로 1인 개발을 진행합니다.",
+            "strengths_limits_ko": "성장하는 친환경 트렌드에 부합하며 명확한 차별점이 있으나, 공급사가 등록하는 친환경 인증 데이터의 신뢰성을 플랫폼이 검증해야 하는 운영적 부담이 있습니다."
+          },
+          {
+            "title_ko": "드랍허브 AI (이커머스 셀러를 위한 무재고 화이트라벨 소싱 앱)",
+            "core_idea_ko": "틱톡샵, 쇼피파이, 쿠팡 등에서 무재고 판매(Dropshipping)를 하는 1인 셀러들이 도매 제조사의 화이트라벨 제품을 쉽게 소싱하고, AI가 생성해 주는 마케팅 소스를 활용해 즉시 판매를 시작할 수 있게 돕는 앱입니다.",
+            "what_to_keep_ko": "다양한 산업군의 준비된 상품(ready-to-ship) 카탈로그와 제조사 직거래 할인, 프로모션 정보를 활용하는 구조를 계승합니다.",
+            "what_to_change_ko": "전통적인 대량 컨테이너 무역 대신, 단 1개의 샘플도 빠르게 배송받을 수 있는 드랍쉬핑 연동 구조와 제조사 이미지를 활용해 쇼핑몰 상세페이지와 숏폼 영상을 자동 생성해 주는 AI 기능을 결합합니다.",
+            "mobile_use_or_play_ko": "셀러가 트렌딩 상품을 검색하고 'AI 마케팅 소스 생성'을 누르면 상품 이미지 기반 쇼핑몰 등록 텍스트와 숏폼 대본이 완성되며, 1개 단위로 샘플을 주문해 테스트 후 판매를 개시합니다.",
+            "key_features_ko": [
+              "도매처 상품 데이터 기반 AI 상세페이지 및 홍보 텍스트 생성",
+              "1개 단위 소량 샘플 및 드랍쉬핑 연동 큐",
+              "인기 트렌딩 제품 실시간 푸시 알림 피드"
+            ],
+            "solo_mvp_and_effort_ko": "외부 소셜 플랫폼 API 연동을 최소화하고, 도매 데이터는 CSV 파일 임포트로 시작하며, 생성형 AI API를 연동하여 모바일에서 상품 홍보 문구를 빠르게 생성하는 기능 위주로 구현합니다.",
+            "strengths_limits_ko": "개인 셀러 및 1인 창업자들의 즉각적인 페인포트를 해결하여 매력적이지만, 공급업체의 실시간 재고 연동 및 배송 지연 리스크를 플랫폼이 통제하기 어렵다는 약점이 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '메이커매치 미니'는 국내 소공장과 크리에이터를 연결해 글로벌 물류 부담을 없앤 실용적인 모델이며, 두 번째 '에코소스 트래커'는 ESG 인증이라는 특정 버티컬에 집중해 신뢰성을 강조한 모델이고, 세 번째 '드랍허브 AI'는 1인 셀러를 위해 AI 마케팅 자동화와 무재고 소싱을 결합한 모델입니다. 1번은 초기 공급망 구축이 현실적 과제이고, 2번은 인증 데이터 검증이 필요하며, 3번은 빠른 재고/배송 연동이 핵심 도전 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "글로벌 B2B 마켓플레이스의 거대한 인프라와 결제 시스템을 1인이 구현하는 것은 불가능에 가깝습니다. 하지만 첫 번째 '메이커매치 미니' 아이디어는 지역 소공장과 소규모 창업자로 대상을 좁히고, 복잡한 글로벌 무역 대신 국내 소량 맞춤 제작 프로세스에 집중함으로써 1인 개발자가 MVP를 완성하고 검증할 수 있는 가장 현실적이고 실현 가능한 범위이기 때문입니다.",
+        "next_questions_ko": [
+          "타겟으로 삼을 초기 제조 카테고리(예: 의류 프린팅, 아크릴 굿즈, 소형 패키지 등) 중 어떤 분야의 공급자 모집이 더 용이한가?",
+          "복잡한 에스크로 결제 시스템 구축 전, 단순 수수료 기반의 선급금 및 수동 정산 프로세스로 MVP를 대체할 수 있는가?",
+          "소공장들이 모바일 앱 인터페이스를 통해 견적을 실시간으로 입력하고 응답하는 사용성에 익숙해질 수 있는 진입 장벽 완화 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-20T04:32:16+09:00",
+      "brief_quota_day": "2026-12-20",
+      "brief_usage": {
+        "promptTokenCount": 1741,
+        "candidatesTokenCount": 2351,
+        "totalTokenCount": 5828,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1741
+          }
+        ],
+        "thoughtsTokenCount": 1736,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.alibaba.intl.android.apps.poseidon",
+        "product_kind": "app",
+        "selected_concept_title_ko": "메이커매치 미니 (소상공인-국내 소공장 맞춤형 B2B 직거래 링커)",
+        "project_goal_and_audience_ko": "본 앱은 소규모 브랜드 창업자(의류, 굿즈, 인쇄 등)와 지역 내 소공장을 직접 연결하여 소량 맞춤 생산을 조율하고 안전하게 거래할 수 있도록 돕는 모바일 B2B 직거래 플랫폼입니다. 거대 글로벌 무역 대신 국내 소상공인과 소공장 간의 정보 비대칭을 해소하고, 복잡한 유통 단계를 줄여 빠르고 합리적인 비용으로 시제품 및 본 생산을 진행할 수 있는 가치를 제공합니다.",
+        "source_relation_and_difference_ko": "알리바바 앱의 광범위한 글로벌 소싱 및 '사양서 등록 후 견적 받기(RFQ)'라는 핵심 흐름을 계승합니다. 차이점으로는 복잡한 54개국 통화 결제, 글로벌 해상 운송 및 통관 시스템을 과감히 생략하고, 국내 소상공인 맞춤형 UI/UX, 국내 택배/화물 연동, 직관적인 사진 기반 시제품(샘플) 승인 및 에스크로 결제 프로세스로 간소화하여 1인 개발자가 현실적으로 구현할 수 있도록 최적화했습니다.",
+        "core_user_experience_ko": "창업자가 제작하고자 하는 제품의 수량, 예산, 도안 파일, 마감일을 포함한 간편 사양서(RFQ)를 모바일로 등록하면, 조건에 부합하는 인근 소공장들이 앱을 통해 견적서를 제출합니다. 창업자는 각 공장의 프로필과 견적을 비교해 최적의 파트너를 선택하고 채팅으로 세부 조율을 거칩니다. 샘플 제작 단계에서는 공장이 올린 실시간 사진과 체크리스트를 앱에서 확인하고 승인한 뒤, 본 생산 에스크로 결제와 국내 물류 배송 추적까지 하나의 모바일 흐름으로 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "모바일 맞춤 사양서(RFQ) 간편 작성 및 견적 입찰 시스템",
+            "user_action_and_behavior_ko": "창업자가 카테고리(의류/굿즈 등), 수량, 예산, 도안 이미지를 입력해 사양서를 등록하면 시스템이 반경 내 또는 조건에 맞는 소공장 리스트에 푸시 알림을 발송합니다. 소공장은 앱에서 사양을 확인하고 견적 금액과 납기를 입력해 입찰합니다.",
+            "practical_implementation_ko": "Flutter 기반의 모바일 프론트엔드와 Node.js/Express 백엔드를 구성하고, 관계형 DB에 사양서 및 견적 테이블을 설계합니다. 알림은 Firebase Cloud Messaging(FCM)을 활용해 구현합니다."
+          },
+          {
+            "feature_ko": "시제품(샘플) 승인 타임라인 및 실시간 채팅/조율",
+            "user_action_and_behavior_ko": "소공장이 샘플 제작 과정의 중간 사진과 체크리스트를 앱에 업로드하면, 창업자는 타임라인 형태로 이를 확인하고 수정 요청이나 '샘플 승인' 버튼을 누릅니다. 세부 사항은 실시간 채팅으로 조율합니다.",
+            "practical_implementation_ko": "이미지 업로드를 위해 AWS S3 또는 Firebase Storage를 연동하고, 실시간 채팅은 Socket.io 또는 Firebase Firestore의 실시간 리스너 기능을 활용하여 구현 복잡도를 낮춥니다."
+          },
+          {
+            "feature_ko": "국내 소공장 인증 및 에스크로 기반 거래 안전망",
+            "user_action_and_behavior_ko": "소공장은 사업자등록증 및 공장 가동 사진을 인증받아 신뢰 배지를 획득하며, 창업자는 에스크로(결제 대금 예치) 방식을 통해 샘플 승인 전까지 안전하게 자금을 보호받고 최종 검수 후 대금이 정산됩니다.",
+            "practical_implementation_ko": "PG사의 에스크로/일반 결제 API를 연동하여 안전 결제 모듈을 구축하고, 관리자 웹 콘솔을 통해 소공장 사업자 인증 서류를 수동 검토 및 승인합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈/대시보드 화면",
+            "contents_and_actions_ko": "진행 중인 프로젝트 현황 요약, 신규 견적 요청 버튼, 추천 소공장 리스트 제공."
+          },
+          {
+            "screen_ko": "사양서(RFQ) 작성 및 등록 화면",
+            "contents_and_actions_ko": "품목 선택, 수량, 예산, 도안 이미지 업로드 폼 입력 후 등록 완료."
+          },
+          {
+            "screen_ko": "견적 비교 및 공장 상세 프로필 화면",
+            "contents_and_actions_ko": "들어온 견적 리스트(가격, 납기) 비교, 공장 리뷰 및 인증 확인, 채팅 및 계약 진행 버튼."
+          },
+          {
+            "screen_ko": "샘플 타임라인 및 채팅 화면",
+            "contents_and_actions_ko": "제작 단계별 사진 확인, 수정 요청 피드백, 샘플 최종 승인 및 에스크로 결제 전환."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 선택하여 안드로이드 앱 개발 공수를 최소화합니다. 백엔드는 개발 속도가 빠르고 JSON 처리가 용이한 Node.js (Express)와 PostgreSQL 조합을 사용합니다. 실시간 채팅과 알림은 Firebase 서비스(Firestore/FCM)를 활용하여 백엔드 인프라 구축 부담을 줄이고 핵심 비즈니스 로직에 집중합니다. 대안으로는 Supabase 기반의 BaaS 활용을 검토할 수 있습니다.",
+        "data_and_storage_ko": [
+          "User 객체: id, user_type(buyer/maker), name, business_license, verified_status, contact_info. (PostgreSQL에 저장)",
+          "RFQ(사양서) 객체: id, buyer_id, category, title, quantity, budget, deadline, design_file_url, status. (CRUD 연산 및 리스트 필터링 구현)",
+          "Quotation(견적) 객체: id, rfq_id, maker_id, price, estimated_days, comment, status. (견적 제출 및 채택 상태 변경)",
+          "SampleLog(샘플 타임라인) 객체: id, rfq_id, image_url, description, step_status, created_at. (이미지 저장소 연동 및 타임라인 렌더링)",
+          "Transaction(거래/에스크로) 객체: id, rfq_id, amount, escrow_status(held/released/refunded), pg_transaction_id. (결제 API 연동 데이터)"
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 단일 카테고리(예: 소량 의류 프린팅 또는 굿즈 제작)로 범위를 엄격히 제한합니다. 글로벌 물류, 다국어 번역, 복잡한 쿠폰 시스템은 제외하고, '사양서 등록 -> 견적 입찰 -> 실시간 채팅 -> 샘플 사진 승인 -> 기본 에스크로 결제'까지의 핵심 닫힌 루프를 완성하는 데 집중합니다. 이를 통해 소상공인과 소공장 간 거래 가능성을 가장 빠르고 저렴하게 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터베이스 및 API 서버 구축",
+            "deliverable_and_check_ko": "PostgreSQL DB 스키마 설계 및 Node.js REST API(사용자, RFQ, 견적) 구현. Postman을 통한 API 통신 테스트 확인."
+          },
+          {
+            "stage_ko": "2단계: 모바일 프론트엔드 기본 UI 및 사양서/견적 흐름 구현",
+            "deliverable_and_check_ko": "Flutter 기반 홈, 사양서 작성, 견적 비교 화면 구현. 모바일 에뮬레이터에서 사양서 등록 및 견적 조회 동작 확인."
+          },
+          {
+            "stage_ko": "3단계: 실시간 채팅, 샘플 타임라인 및 결제 연동",
+            "deliverable_and_check_ko": "Firebase 채팅 및 이미지 업로드 연동, PG사 테스트 결제 연동. 실제 기기에서 사양서 등록부터 샘플 승인 및 결제까지의 전체 플로우 테스트."
+          }
+        ],
+        "possible_extensions_ko": "MVP 검증 후, 세부 카테고리 확장(패션, 가구, 패키지 등), 정식 양산(본 생산) 단계의 진척도 관리 모듈 추가, 세금계산서 발행 및 현금영수증 자동화 연동, 우수 소공장 대상 프로모션 및 광고 배너 기능 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "초기 소공장(공급업체) 풀 확보 리스크: 플랫폼 특성상 공급자가 없으면 작동하지 않으므로, 지역 소공장을 직접 대면 영업하거나 제휴하는 초기 전략이 필수적입니다.",
+          "에스크로 및 결제 수수료 법적/기술적 검토: 국내 전자금융거래법 및 PG사 연동 심사 요건을 사전에 확인해야 합니다.",
+          "도안 저작권 및 분쟁 리스크: 창업자가 업로드한 도안의 지식재산권 침해나 샘플 불만족 시 발생하는 분쟁 해결을 위한 이용약관 및 중재 프로세스 마련이 필요합니다.",
+          "미확정 규칙: 샘플 승인 반려 시 재작업 비용 부담 주체에 대한 플랫폼 표준 정책은 추후 운영 데이터를 통해 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 제품 구현, 상용 서비스 배포, 소공장 파트너십 확보 및 실제 플레이테스트/성능 측정이 완료되지 않은 아이디어 단계의 기획 설계 문서입니다."
+      },
+      "plan_at": "2026-12-20T04:32:34+09:00",
+      "plan_quota_day": "2026-12-20",
+      "plan_usage": {
+        "promptTokenCount": 2537,
+        "candidatesTokenCount": 2407,
+        "totalTokenCount": 8086,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2537
+          }
+        ],
+        "thoughtsTokenCount": 3142,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:6266cac78ebe0a24df9c": {
+      "app_key": "itch:6266cac78ebe0a24df9c",
+      "name": "Ultimate Blockout Level Design Toolkit DEMO [Free] [Other]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ldtoolkit.itch.io/ultimateblockoutldtoolkit",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:6266cac78ebe0a24df9c",
+        "product_kind": "game",
+        "original_experience_ko": "원본은 언리얼 엔진 기반의 '블록아웃(Blockout) 레벨 디자인 에셋 팩 데모'로, 개발자가 게임 공간의 뼈대와 동선을 빠르게 프로토타이핑하는 경험을 제공한다. 사실 관측에 따르면 언리얼 엔진 에셋 팩의 데모이며, 해석에 따르면 이는 공간 구성과 초기 레벨 설계를 돕는 용도이다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에 따르면 언리얼 엔진용 Ultimate Blockout Level Design 에셋 팩의 데모 버전이다.",
+          "실제 포함된 에셋의 종류, 수량, 엔진 버전 호환성 등 구체적인 사양은 스토어 텍스트만으로는 확인할 수 없다.",
+          "카탈로그상 게임으로 분류되어 있으나 실제 성격은 개발 툴 및 에셋 팩의 데모에 가깝다."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 그래픽 디테일 없이 기본 도형(Primitive)만으로 신속하게 공간을 구성하는 블록아웃 방식.",
+          "레벨 디자인 초기 단계에서 플레이어의 이동 동선과 공간 스케일을 직관적으로 테스트하는 접근법."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포켓 블록아웃: 스페이스 퍼즐",
+            "core_idea_ko": "기본 블록 에셋을 터치로 배치하여 주어진 공간 조건과 목적지를 연결하는 모바일 3D 퍼즐 게임이다.",
+            "what_to_keep_ko": "다양한 기본형 블록(벽, 바닥, 경사로 등)을 활용한 공간 구성 경험을 계승한다.",
+            "what_to_change_ko": "개발 툴이 아닌 일반 유저가 즐기는 퍼즐 게임으로 전환하여 제한된 블록으로 목표 지점에 도달하는 명확한 클리어 규칙을 도입한다.",
+            "mobile_use_or_play_ko": "플레이어가 터치 드래그로 3D 그리드에 블록을 배치하고, 시뮬레이션 버튼을 눌러 캐릭터가 목적지까지 이동하는지 확인한다.",
+            "key_features_ko": [
+              "직관적인 3D 그리드 스냅 블록 배치 시스템",
+              "배치 완료 후 즉시 실행되는 동선 시뮬레이션 및 검증 피드백",
+              "모듈형 블록을 활용한 점진적 난이도의 퍼즐 스테이지 구성"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 3D 그리드 시스템과 유니티 기본 메시를 활용하여 프로토타입 구현이 가능하며, 1인 개발 난이도는 보통 수준이다.",
+            "strengths_limits_ko": "직관적인 조작과 공간 퍼즐의 재미가 장점이나, 모바일 터치 환경에서의 3D 시점 조작과 정밀 배치 피로도가 약점이다."
+          },
+          {
+            "title_ko": "블록아웃 스피드런: 1분 맵 메이커",
+            "core_idea_ko": "플레이어가 직접 블록아웃 타일로 짧은 장애물 코스를 빠르게 만들고 곧바로 주파하여 기록에 도전하는 하이브리드 액션 게임이다.",
+            "what_to_keep_ko": "원본의 신속한 프로토타이핑과 기본 블록 구조를 활용한 빠른 공간 제작 방식을 유지한다.",
+            "what_to_change_ko": "제작에 머무르지 않고 캐릭터 이동 액션 및 타임어택 경쟁 요소를 결합해 플레이 중심의 루프로 바꾼다.",
+            "mobile_use_or_play_ko": "간편한 탭 인터페이스로 장애물 블록을 배치한 뒤 곧바로 플레이어블 캐릭터로 코스를 질주하여 클리어 시간을 측정한다.",
+            "key_features_ko": [
+              "초고속 탭-투-플레이트 장애물 블록 배치 인터페이스",
+              "제작과 플레이 테스트를 오가는 즉시 전환 모드",
+              "단기 코스 클리어 기록 공유 및 타임어택 경쟁"
+            ],
+            "solo_mvp_and_effort_ko": "프리미티브 메시와 기본 물리 엔진을 활용하여 싱글 플레이 중심의 코스 제작 및 주파 루프를 단기 구현할 수 있다.",
+            "strengths_limits_ko": "창작과 플레이의 빠른 순환이 장점이며, 맵 에디터 UI가 모바일 화면에서 복잡해지지 않도록 간소화해야 하는 과제가 있다."
+          },
+          {
+            "title_ko": "블록아웃 아키텍트: 미니멀 스튜디오",
+            "core_idea_ko": "의뢰인의 요구사항에 맞춰 회색 기본 도형 블록만으로 건물의 뼈대와 동선을 효율적으로 설계하고 납품하는 시뮬레이션 게임이다.",
+            "what_to_keep_ko": "정형화되지 않은 순수 공간 구성과 블록 형태 중심의 시각적 미감을 계승한다.",
+            "what_to_change_ko": "기술적 에셋 팩을 비즈니스 경영 및 의뢰 해결형 타이쿤 장르로 변환하여 예산과 조건 만족에 집중한다.",
+            "mobile_use_or_play_ko": "의뢰서의 제약 조건을 확인하고 그리드 위에 조건에 맞는 블록 조합을 배치한 뒤, 효율성 평가를 받아 수익을 얻는다.",
+            "key_features_ko": [
+              "의뢰인 조건부 공간 배치 최적화 규칙 시스템",
+              "블록 사용량 및 예산 관리 타이쿤 메커니즘",
+              "미니멀리즘 회색조 디자인 테마와 모듈형 확장"
+            ],
+            "solo_mvp_and_effort_ko": "2.5D 아이소메트릭 뷰 또는 간소화된 3D 뷰를 적용하고 데이터 기반 타이쿤 로직을 구현하여 1인 개발 가능.",
+            "strengths_limits_ko": "퍼즐 및 타이쿤 장르 팬층에게 어필할 수 있으나, 비주얼이 단조로워 시각적 화려함을 선호하는 유저에게는 매력이 낮을 수 있다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원본의 '블록아웃과 공간 프로토타이핑'이라는 핵심 요소를 각각 퍼즐, 액션 메이커, 타이쿤 장르로 확장하였다. 퍼즐은 공간 지각력과 논리적 배치를, 액션 메이커는 신속한 제작과 주파의 쾌감을, 타이쿤은 제약 조건 내 효율성 최적화를 강조한다. 세 기획 모두 프리미티브 메시를 활용해 그래픽 리소스 제작 부담이 적어 1인 모바일 개발에 적합하다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본의 '공간 구성 및 초기 레벨 설계(블록아웃)'라는 본질을 가장 직관적으로 일반 게이머용 퍼즐 게임으로 전환했기 때문입니다. 모바일 환경에서 3D 그리드 조작의 재미를 살리면서도 1인 개발자가 프리미티브 도형만으로 완성도 높은 MVP를 구현하기 가장 용이하며 불확실성이 적습니다.",
+        "next_questions_ko": [
+          "모바일 터치 환경에서 3D 그리드 블록 배치가 유저에게 피로감을 주지 않고 얼마나 직관적으로 구현될 수 있는가?",
+          "퍼즐 스테이지별 클리어 조건을 시각적으로 명확하게 전달할 수 있는 UI 규칙은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-20T04:43:27+09:00",
+      "brief_quota_day": "2026-12-20",
+      "brief_usage": {
+        "promptTokenCount": 1144,
+        "candidatesTokenCount": 1826,
+        "totalTokenCount": 7553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1144
+          }
+        ],
+        "thoughtsTokenCount": 4583,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:6266cac78ebe0a24df9c",
+        "product_kind": "game",
+        "selected_concept_title_ko": "포켓 블록아웃: 스페이스 퍼즐",
+        "project_goal_and_audience_ko": "모바일 환경에서 3D 공간 감각과 퍼즐 해결의 재미를 동시에 느끼고 싶은 유저들을 위한 게임입니다. 복잡한 그래픽 리소스 없이 프리미티브 블록 조합만으로 공간을 구성하고 캐릭터의 동선을 완성하는 몰입감 있는 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 '기본 도형을 이용한 신속한 공간 구성(블록아웃)'이라는 핵심 경험은 계승하되, 전문가용 개발 툴이 아닌 일반 유저가 즐기는 '목표 지점 연결 3D 퍼즐 게임'으로 재해석하여 명확한 클리어 규칙과 스테이지 진행 방식을 도입했습니다.",
+        "core_user_experience_ko": "플레이어는 터치 제스처로 3D 그리드 상에서 블록(바닥, 경사로, 벽 등)을 회전 및 배치합니다. 배치가 끝나면 '시뮬레이션' 버튼을 눌러 출발점에서 캐릭터가 블록을 타고 목적지까지 무사히 도달하는지 확인하며 성취감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "3D 그리드 스냅 블록 배치 시스템",
+            "user_action_and_behavior_ko": "유저가 화면의 3D 그리드 칸을 터치해 선택하고, 블록 종류(바닥, 경사로, 벽)를 골라 배치하거나 회전시킵니다. 정밀한 스냅 기능으로 오조작을 줄이고 빠르고 직관적인 공간 조립 가치를 줍니다.",
+            "practical_implementation_ko": "Unity 엔진의 Raycast를 활용한 터치 위치 감지 및 3D Grid 좌표계 스냅핑 로직 구현. 기본 Cube, Cylinder 프리미티브 메시를 재사용."
+          },
+          {
+            "feature_ko": "동선 시뮬레이션 및 검증 피드백",
+            "user_action_and_behavior_ko": "블록 배치를 마친 뒤 '시뮬레이션' 버튼을 누르면 캐릭터가 그리드 위를 이동합니다. 목적지 도착 시 스테이지 클리어 연출이 출력되고, 추락하거나 막히면 실패 피드백이 제공됩니다.",
+            "practical_implementation_ko": "유저가 배치한 블록들의 노드 정보를 기반으로 한 간단한 A* 또는 웨이포인트 이동 검증 알고리즘 적용. 캐릭터 애니메이션은 유니티 기본 Animator 컨트롤러 활용."
+          },
+          {
+            "feature_ko": "모듈형 퍼즐 스테이지 관리",
+            "user_action_and_behavior_ko": "제한된 블록 개수와 고정된 시작/목표 지점이 주어지는 스테이지들을 순차적으로 클리어하며 난이도가 상승하는 퍼즐 경험을 제공합니다.",
+            "practical_implementation_ko": "JSON 기반의 스테이지별 그리드 데이터 및 제한 블록 수 정의 구조 설계. ScriptableObject를 이용한 스테이지 메타데이터 관리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "해금된 스테이지 목록 표시, 사운드 설정 및 빠른 게임 시작 버튼. 스테이지 선택 시 해당 레벨 플레이 화면으로 진입."
+          },
+          {
+            "screen_ko": "3D 퍼즐 플레이 화면",
+            "contents_and_actions_ko": "3D 그리드 뷰포트, 카메라 회전/줌 컨트롤, 하단 블록 팔레트(남은 개수 표시), 우측 상단 '시뮬레이션' 및 '초기화' 버튼."
+          },
+          {
+            "screen_ko": "결과 팝업 화면",
+            "contents_and_actions_ko": "클리어 시 별점 및 다음 스테이지 이동 버튼, 실패 시 재시도 버튼 출력."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 개발이 용이하고 3D 그리드 시스템 구현에 최적화된 Unity 엔진과 C#을 채택합니다. 가벼운 프리미티브 메시를 사용하여 모바일 기기에서의 렌더링 부하를 최소화하며, 복잡한 물리 엔진 연산 대신 그리드 기반 논리 이동 처리를 선택하여 성능을 확보합니다.",
+        "data_and_storage_ko": [
+          "StageData 구조체: 스테이지 ID, 그리드 크기(X, Y, Z), 시작점 좌표, 목표점 좌표, 허용 블록 종류 및 개수 배열.",
+          "PlayerProgress 구조체: 클리어한 최고 스테이지 번호 및 별점 기록.",
+          "데이터 저장 및 불러오기: 모바일 로컬 환경을 위해 Application.persistentDataPath 경로에 JSON 직렬화 방식으로 진행 상황을 저장."
+        ],
+        "mvp_scope_ko": "복잡한 복셀 편집이나 커스텀 에셋 제작 기능은 제외하고, 고정된 5종 이내의 기본 프리미티브 블록(바닥, 경사로 등)과 10개의 기본 스테이지로 구성된 3D 경로 연결 퍼즐 루프 구현에 집중합니다. 1인 개발자가 핵심 플레이의 재미를 빠르게 검증하기에 가장 충분한 범위입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 3D 그리드 터치 제어",
+            "deliverable_and_check_ko": "Unity 3D 프로젝트 셋업, 카메라 조작(회전/줌) 및 터치 위치에 따른 3D 그리드 블록 배치 프로토타입 구현 확인."
+          },
+          {
+            "stage_ko": "2단계: 블록 관리 및 동선 시뮬레이션 로직 구현",
+            "deliverable_and_check_ko": "블록 회전, 제한 개수 차감 시스템, 캐릭터가 배치된 블록 위를 이동하는 길찾기 시뮬레이션 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: 스테이지 시스템 및 UI/UX 연동",
+            "deliverable_and_check_ko": "JSON 기반 스테이지 로드 기능, 클리어/실패 판정 팝업 및 레벨 선택 UI 연결 상태 확인."
+          }
+        ],
+        "possible_extensions_ko": "유저가 직접 스테이지를 제작하고 공유하는 '레벨 에디터 및 커뮤니티 공유 기능', 다양한 스킨(사이버펑크, 중세 성 등) 적용, 특수 블록(일회용 블록, 점프대 등) 추가.",
+        "risks_and_open_decisions_ko": [
+          "모바일 터치 환경에서 3D 카메라 조작과 블록 배치가 동시에 이루어질 때 발생하는 조작감의 피로도 확인 방법 필요.",
+          "그리드 기반 이동 경로 판정 시 예외 상황(비스듬한 경사로 연결 등)에서 발생하는 버그 처리 규칙 미확정.",
+          "원작 에셋의 구체적인 폴리곤 수나 사양 정보가 없으므로 자체 저폴리곤 프리미티브 도형을 기준으로 삼는 가설의 타당성 검토 필요."
+        ],
+        "draft_status_ko": "본 문서는 포켓 블록아웃: 스페이스 퍼즐의 개념을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-20T04:43:37+09:00",
+      "plan_quota_day": "2026-12-20",
+      "plan_usage": {
+        "promptTokenCount": 1730,
+        "candidatesTokenCount": 1786,
+        "totalTokenCount": 3516,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1730
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   }
 }

@@ -34810,6 +34810,184 @@
         "thoughtsTokenCount": 4940,
         "serviceTier": "standard"
       }
+    },
+    "google:com.Polystation.BuildABabe": {
+      "app_key": "google:com.Polystation.BuildABabe",
+      "name": "Build A Queen",
+      "developer": "Supersonic Studios LTD",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.Polystation.BuildABabe&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.Polystation.BuildABabe",
+        "product_kind": "game",
+        "original_experience_ko": "빠른 속도로 런웨이를 달리며 의상, 헤어, 메이크업 등의 패션 파츠를 수집해 캐릭터의 외형을 실시간으로 완성하고 최종 무대에서 승패를 겨루는 캐주얼 러너 및 꾸미기 게임 경험. (공개된 스토어 설명에 기반하며, 실제 내부 점수 산정 방식이나 밸런스 등은 미확인 상태)",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에서 확인된 사실: 좌우 스와이프를 통한 런웨이 이동, 의상/헤어/메이크업 아이템 수집, 패션 배틀 승리 및 싱글 플레이어 중심의 오프라인 진행.",
+          "확인되지 않은 한계: 구체적인 점수 계산 알고리즘, 실시간 멀티플레이어 배틀 여부, 아이템 데이터 구조 및 물리 충돌 판정의 세부 구현 방식."
+        ],
+        "valuable_elements_ko": [
+          "달리는 도중 아이템을 누적하여 캐릭터의 외형이 즉각적으로 변하는 직관적인 시각적 피드백.",
+          "좌우 스와이프 한 손 조작으로 누구나 쉽게 접근할 수 있는 높은 대중성과 속도감.",
+          "수집 행위가 곧바로 최종 런웨이 평가로 연결되는 명확하고 단순한 보상 루프."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "업사이클 패션 런웨이: 스트리트 메이크오버",
+            "core_idea_ko": "기존의 단순 완제품 수집 러너를 발전시켜, 런웨이에서 폐기물과 기초 원단을 수집한 후 종점에서 즉석에서 재봉·염색 미니게임을 통해 고부가가치 스트리트 패션을 완성하는 제작 결합형 러너 게임.",
+            "what_to_keep_ko": "좌우 스와이프를 통한 런웨이 이동 및 장애물 회피, 최종 무대에서 심사위원의 평가를 받는 기본 흐름 계승.",
+            "what_to_change_ko": "단순 장착 방식을 탈피하여 골인 지점에서 탭 기반의 재봉틀 미니게임을 수행해야 최종 의상 품질이 결정되도록 제작/퍼즐 요소를 추가.",
+            "mobile_use_or_play_ko": "플레이어가 좌우로 움직여 데님 천 조각과 단추를 획득하고 장애물을 피해 골인한 뒤, 제한 시간 내에 화면을 두드려 바지를 리폼하고 심사위원에게 최고 등급을 받는 흐름.",
+            "key_features_ko": [
+              "런웨이 원단 및 부자재 수집 물리 판정",
+              "종점에서의 실시간 리폼 및 재봉 미니게임",
+              "완성된 스트리트 패션 의상 도감 및 공유 기능"
+            ],
+            "solo_mvp_and_effort_ko": "2D/저폴리 3D 에셋을 활용해 기본 러너 템플릿에 간단한 탭퍼(Tapper) 미니게임을 붙이는 구조로, 1인 개발자가 2~3개월 내에 MVP 구현 가능.",
+            "strengths_limits_ko": "러닝의 스릴과 제작의 손맛을 동시에 제공하나, 러닝 직후 미니게임으로 전환되는 템포가 게임 흐름을 끊지 않도록 UI/UX 설계에 주의가 필요."
+          },
+          {
+            "title_ko": "타임슬립 패션 크로니클",
+            "core_idea_ko": "고대 이집트, 중세 유럽, 르네상스 등 역사적 시대별 배경의 런웨이를 달리며 각 시대에 맞는 복식 요소를 정확히 수집하여 고증에 맞는 의상을 완성하고 타임라인을 통과하는 교육적 캐주얼 러너.",
+            "what_to_keep_ko": "달리면서 의상 파츠를 모아 캐릭터의 형태와 스타일이 바뀌는 핵심 시각적 재미 유지.",
+            "what_to_change_ko": "단순한 미적 취향 선택이 아니라 역사적 고증 조건(예: 특정 시대의 모자와 드레스 조합)에 맞게 파츠를 골라 담아야 하는 지식 결합형 규칙 도입.",
+            "mobile_use_or_play_ko": "로코코 시대 배경의 런웨이를 질주하며 가발과 코르셋 파츠를 골라 담고, 마지막 왕실 무도회장에 도착해 역사적 NPC의 고증 평가를 통과하여 다음 세기로 진입.",
+            "key_features_ko": [
+              "시대별 복식 테마 및 조건부 수집 시스템",
+              "역사적 고증 조건 부합 여부 판정 로직",
+              "시대별 의상 및 유물 수집 도감"
+            ],
+            "solo_mvp_and_effort_ko": "기존 러너 엔진을 재사용하고 에셋 스토어의 시대별 의상 리소스를 활용하면 구현 난이도는 보통 수준이며, 데이터 구성 위주로 개발 가능.",
+            "strengths_limits_ko": "캐주얼 게임에 역사적 탐구와 수집의 재미를 더해 차별화되나, 타겟 플레이어층이 패션 단일 장르에 비해 다소 한정될 수 있음."
+          },
+          {
+            "title_ko": "몬스터 테일러: 별난 손님 의상실",
+            "core_idea_ko": "인간 모델이 아닌 개성 있는 판타지 몬스터(오크, 마녀, 드래곤 등) 손님들이 찾아오는 의상실을 배경으로, 손님의 기괴하고 독특한 체형에 맞는 특수 파츠를 런닝 스테이지에서 채집하여 납품하는 비대칭 매칭 러너.",
+            "what_to_keep_ko": "아이템 수집에 따라 캐릭터의 신체나 외형이 동적으로 변형되는 실시간 모델링 피드백 구조 계승.",
+            "what_to_change_ko": "표준형 인간 모델에서 탈피하여 비인간형 체형과 이색적인 취향을 가진 몬스터 손님의 요구사항에 맞춘 맞춤형 파츠 조합 규칙 적용.",
+            "mobile_use_or_play_ko": "거대한 거미 손님의 주문서를 받고 런웨이를 달려 거미줄 실크와 날개 파츠를 수집, 골인 지점에서 손님에게 입혀 만족도 바를 채우고 상점을 확장하는 흐름.",
+            "key_features_ko": [
+              "비인간형 체형 변형 및 동적 리깅 렌더링",
+              "몬스터 손님별 맞춤형 주문 매칭 알고리즘",
+              "의상실 상점 경영 및 인테리어 확장 요소"
+            ],
+            "solo_mvp_and_effort_ko": "비정형 3D 모델링의 애니메이션과 리깅 작업량이 많아 1인 개발 시 단순 도형 변형이나 공용 뼈대 구조로 타협해야 하며 제작 부담이 높은 편.",
+            "strengths_limits_ko": "독특한 비주얼과 코믹한 콘셉트로 숏폼 마케팅에 매우 유리하나, 리소스 제작 비용과 난이도가 높다는 약점이 존재."
+          }
+        ],
+        "concept_comparison_ko": "아이디어 1(업사이클 패션)은 제작 미니게임을 결합해 게임성을 확장하면서도 1인 개발 범위가 안정적이며, 아이디어 2(타임슬립)는 고증이라는 명확한 규칙으로 퍼즐 요소를 강화했습니다. 아이디어 3(몬스터 테일러)은 비주얼 차별성이 가장 높지만 3D 리소스 제작 부담이 큽니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "아이디어 1은 원본의 핵심인 런웨이 수집의 재미와 시각적 변화를 그대로 유지하면서, 종점에서의 리폼 미니게임이라는 실질적인 규칙 개선을 더해 단순 반복 플레이의 지루함을 효과적으로 보완합니다. 1인 모바일 개발 환경에서 구현 난이도와 콘텐츠 확장성 측면에서 가장 균형 잡힌 선택입니다.",
+        "next_questions_ko": [
+          "런웨이 수집 조작 외에 종점 미니게임이 플레이어에게 충분한 조작의 손맛을 제공하는지 프로토타입으로 검증할 필요가 있음.",
+          "의상 파츠 조합에 따른 시각적 변화를 1인 개발자가 효율적으로 처리할 수 있는 모듈식 3D 모델링 파이프라인이 구축 가능한지 확인해야 함."
+        ]
+      },
+      "brief_at": "2026-12-20T04:30:23+09:00",
+      "brief_quota_day": "2026-12-20",
+      "brief_usage": {
+        "promptTokenCount": 1577,
+        "candidatesTokenCount": 2060,
+        "totalTokenCount": 6051,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1577
+          }
+        ],
+        "thoughtsTokenCount": 2414,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.Polystation.BuildABabe",
+        "product_kind": "game",
+        "selected_concept_title_ko": "업사이클 패션 런웨이: 스트리트 메이크오버",
+        "project_goal_and_audience_ko": "패션과 꾸미기 요소를 사랑하는 캐주얼 게이머 및 1020세대를 위한 모바일 게임으로, 단순한 자동 수집을 넘어 수집한 재료를 직접 리폼하는 제작의 손맛을 결합하여 성취감과 몰입감을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 좌우 스와이프 런웨이 이동과 장애물 회피, 최종 심사 구조라는 핵심 경험은 유지하되, 완제품을 무작정 줍는 방식에서 벗어나 런웨이에서 폐기물과 원단 조각을 모은 뒤 종점에서 탭 기반 재봉 미니게임을 통해 의상을 업사이클링하는 규칙을 추가했습니다.",
+        "core_user_experience_ko": "유저는 화면을 좌우로 드래그해 캐릭터를 조작하여 런웨이 상의 데님 원단, 단추, 부자재를 획득하고 장애물을 피합니다. 골인 지점에 도달하면 작업대 화면으로 전환되며, 제한 시간 동안 화면을 두드려 의상의 완성도를 높이고 최종 심사위원에게 평가받아 보상을 획득합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "런웨이 수집 및 장애물 회피 시스템",
+            "user_action_and_behavior_ko": "좌우 스와이프 조작으로 캐릭터를 이동시켜 원단/부자재를 누적 획득하고 장애물 충돌 시 재료가 차감되며, 캐릭터 실루엣이 실시간으로 변화하여 즉각적인 시각적 피드백을 줍니다.",
+            "practical_implementation_ko": "Unity 엔진의 CharacterController와 3차원 물리 충돌(BoxCollider, Trigger)을 활용하며, 아이템 획득 시 리스트에 데이터를 추가하고 캐릭터 파츠 메쉬를 동적으로 활성화합니다."
+          },
+          {
+            "feature_ko": "종점 업사이클 재봉 미니게임",
+            "user_action_and_behavior_ko": "러닝 종료 후 작업대 화면으로 전환되어, 제한 시간 동안 패턴에 맞춘 탭 입력을 통해 의상의 품질 등급(S~C)을 결정하는 손맛 중심의 인터랙션을 제공합니다.",
+            "practical_implementation_ko": "UI 패널에 타이머와 탭 게이지 UI를 배치하고, OnClick 이벤트 발생 시 누적 점수 변수를 가산하여 최종 등급을 산출하는 경량 스크립트로 구현합니다."
+          },
+          {
+            "feature_ko": "스트리트 패션 도감 및 의상 보관함",
+            "user_action_and_behavior_ko": "플레이 보상으로 획득한 재화와 등급별 도감을 확인하고, 완성된 커스텀 아바타를 로비 화면에서 감상하고 장착할 수 있습니다.",
+            "practical_implementation_ko": "JSON 구조의 로컬 저장소(PlayerPrefs 또는 SQLite)를 활용하여 해금된 아이템 ID 리스트와 장착 상태를 안전하게 관리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 화면",
+            "contents_and_actions_ko": "현재 장착된 아바타 표시, '런웨이 시작' 버튼, 의상 도감/상점 진입 버튼 제공. '시작' 터치 시 스테이지로 진입."
+          },
+          {
+            "screen_ko": "런웨이 플레이 화면",
+            "contents_and_actions_ko": "3D 트랙 위를 전진하는 캐릭터, 좌우 스와이프 조작계, 상단 진행도 바 및 실시간 수집 재료 카운터 표시. 골인 시 미니게임 화면으로 전환."
+          },
+          {
+            "screen_ko": "리폼 및 심사 화면",
+            "contents_and_actions_ko": "작업대 위 완성된 의상 리폼 미니게임 UI, 제한 시간 종료 후 심사위원의 점수 채점 연출, 최종 보상 정산 후 로비 복귀."
+          }
+        ],
+        "implementation_approach_ko": "빠른 프로토타이핑과 모바일 최적화를 위해 Unity 엔진(C#)을 채택합니다. 2D/3D 하이브리드 캐주얼 스타일로 구현하며, 모듈은 러닝 제어, 아이템 충돌/상태 관리, UI 미니게임 제어, 로컬 데이터 저장 모듈로 분리하여 유지보수성을 높입니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: user_id(string), gold(int), unowned_parts(List<string>), equipped_outfit(Dictionary<string, string>). 로비 진입 시 로드, 스테이지 클리어 및 상점 구매 시 즉시 저장.",
+          "StageData: stage_id(int), runway_length(float), item_spawn_patterns(JSON array), target_score(int). 스테이지 시작 시 읽기 전용으로 로드.",
+          "InventoryItem: item_id(string), category(string), is_unlocked(bool). 아이템 해금 조건 만족 시 상태 변경 후 로컬 저장소에 반영."
+        ],
+        "mvp_scope_ko": "단일 런웨이 트랙, 3종의 수집 아이템, 1개의 탭 기반 리폼 미니게임, 기본 1명의 모델과 3벌의 최종 의상 세트를 포함하는 수직적 슬라이스만 구현합니다. 상점 고도화나 온라인 순위표 등 부가 기능은 제외하여 2~3개월 내 1인 개발 완성에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 러닝 루프",
+            "deliverable_and_check_ko": "캐릭터 전진 이동 및 좌우 스와이프 조작, 트랙 오브젝트 배치. 조작감과 충돌 판정이 원활한지 시뮬레이션 확인."
+          },
+          {
+            "stage_ko": "2단계: 아이템 수집 및 실시간 메쉬 변화 구현",
+            "deliverable_and_check_ko": "트랙 위 아이템 획득 시 카운트 증가 및 캐릭터 외형 파츠 활성화 로직 구현. 수집 시각 피드백 검증."
+          },
+          {
+            "stage_ko": "3단계: 리폼 미니게임 및 결과 심사 시스템 연동",
+            "deliverable_and_check_ko": "골인 지점 도달 시 작업대 미니게임 씬 전환, 탭 입력에 따른 점수 산출 및 심사위원 점수 출력 연동."
+          },
+          {
+            "stage_ko": "4단계: UI 고도화, 데이터 저장 및 패키징",
+            "deliverable_and_check_ko": "메인 로비, 도감, 로컬 저장소 연동 및 안드로이드 APK 빌드 테스트 수행."
+          }
+        ],
+        "possible_extensions_ko": "주간 테마별 패션 콘테스트(비동기 멀티플레이어 투표), 날씨 변화에 따른 런웨이 환경 변수 추가, 유저 간 의상 디자인 마켓플레이스 등 핵심 루프가 안정된 후 확장할 예정입니다.",
+        "risks_and_open_decisions_ko": [
+          "러닝 직후 미니게임으로 전환될 때 템포가 끊기거나 유저가 지루해할 수 있으므로, 미니게임의 플레이 시간을 10초 이내로 압축할지 추가 검증 필요.",
+          "모바일 저사양 기기에서 실시간 3D 메쉬 교체 시 발생하는 드로우 콜 부하 문제에 대한 최적화 방안 결정 필요.",
+          "원작과의 유사성 논란을 피하기 위해 독창적인 스트리트/업사이클 콘셉트 비주얼 에셋 확보 전략 수립 필요."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 제품 구현, 플레이테스트, 성능 최적화가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-20T04:30:41+09:00",
+      "plan_quota_day": "2026-12-20",
+      "plan_usage": {
+        "promptTokenCount": 2269,
+        "candidatesTokenCount": 1955,
+        "totalTokenCount": 7144,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2269
+          }
+        ],
+        "thoughtsTokenCount": 2920,
+        "serviceTier": "standard"
+      }
     }
   }
 }

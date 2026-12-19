@@ -19579,6 +19579,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-19"
+    },
+    "google:com.PLAYISM.GNOSIA": {
+      "app_key": "google:com.PLAYISM.GNOSIA",
+      "name": "グノーシア",
+      "developer": "PLAYISM",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.PLAYISM.GNOSIA&hl=ja&gl=JP",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:18:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "グノーシアは嘘をつく。 人間のふりをして近づき、だまし、人間達を消し去っていく―― ＳＦ世界を舞台に、いわゆる人狼系ゲームを１人で何度でも遊ぶことができます。 宇宙船の乗員の１人となり、議論と投票を通じて、生き残りつつ勝利を目指して下さい。 １プレイは15分程度。人数や主人公の役割などを自由に選んで遊ぶことができます。人狼系のゲームを知らない方でも、段階的にルールを理解できますので、ご安心を！ プレイ中に発生するイベントを追い、14人の登場人物達を深く知っていくことで、物語は進んでいきます。 このループする宇宙の謎を、ぜひ解き明かして下さい。 それでは皆様、良い旅を！",
+      "analysis": {
+        "app_key": "google:com.PLAYISM.GNOSIA",
+        "summary_ko": "그노시아는 SF 세계관을 배경으로 한 1인용 인랑 게임입니다. 우주선의 승무원이 되어 토론과 투표를 통해 정체를 숨긴 그노시아를 찾아내고 생존해야 합니다. 반복되는 루프 속에서 14명의 등장인물과 교류하며 우주선의 비밀을 밝혀내는 것이 핵심 경험입니다.",
+        "features_ko": [
+          "인랑 게임 규칙을 기반으로 한 토론 및 투표 시스템을 제공합니다.",
+          "플레이어는 우주선의 승무원으로서 생존을 목표로 합니다.",
+          "1회 플레이 시간은 약 15분 정도로 구성되어 있습니다.",
+          "참가 인원과 주인공의 역할을 자유롭게 선택할 수 있습니다.",
+          "이벤트를 통해 14명의 등장인물과 관계를 맺고 스토리를 진행합니다."
+        ],
+        "noteworthy_ko": "인랑 게임을 싱글 플레이어 경험으로 성공적으로 이식한 점이 흥미롭습니다. AI 캐릭터들의 행동 패턴과 루프 시스템을 결합하여 매번 새로운 상황을 연출하는 구조가 개발 관점에서 매우 정교해 보입니다.",
+        "development_ko": "핵심 구현 기술로는 캐릭터별 성격과 논리적 판단을 처리하는 AI 상태 머신이 필요합니다. 콘텐츠 제작 측면에서는 다양한 이벤트 시나리오와 대사 분기가 큰 비중을 차지할 것으로 보입니다. 밸런스 조정은 각 역할의 승률을 맞추기 위해 반복적인 시뮬레이션 테스트가 필수적입니다.",
+        "idea_ko": "특정 상황에서만 발동하는 캐릭터 고유의 '비밀 능력'을 추가하여 토론의 변수를 만드는 시스템이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "반복되는 루프 구조를 통해 인랑 게임의 피로도를 줄이고 서사적 깊이를 더했습니다.",
+          "초보자도 단계적으로 규칙을 익힐 수 있는 친절한 게임 디자인을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 AI 행동 트리",
+          "투표 및 토론 로직",
+          "이벤트 트리거 관리",
+          "게임 상태 저장 및 로드",
+          "UI 대화창 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다수의 AI 캐릭터가 논리적으로 상호작용하는 시스템을 설계하고, 그에 따른 방대한 대사 분기를 관리하는 것이 1인 개발자에게는 매우 높은 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 투표 시스템",
+            "캐릭터별 역할 할당",
+            "간단한 대화 UI"
+          ],
+          "defer": [
+            "복잡한 이벤트 분기",
+            "고급 AI 추론 알고리즘"
+          ],
+          "risks": [
+            "AI 캐릭터의 논리적 오류 발생",
+            "게임 플레이의 단조로움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "기억 조각 수집가",
+            "concept": "루프마다 특정 캐릭터의 기억 조각을 수집하여 다음 루프에서 그 캐릭터의 거짓말을 간파할 수 있는 힌트를 얻는 시스템입니다.",
+            "first_step": "캐릭터별로 고유한 대사 데이터베이스를 구축하고 특정 조건에서 출력되도록 구현합니다."
+          },
+          {
+            "title": "제한된 토론 시간",
+            "concept": "토론 시간을 실시간으로 제한하여 긴박감을 높이고, 특정 아이템을 사용해 시간을 연장하는 전략적 요소를 추가합니다.",
+            "first_step": "타이머 UI를 구현하고 시간이 종료되면 자동으로 투표 단계로 넘어가는 로직을 작성합니다."
+          }
+        ],
+        "recommendation_ko": "캐릭터 기반의 서사 게임을 만들고 싶은 개발자에게 추천합니다. AI 캐릭터의 상호작용을 설계하는 법을 배우기에 좋으나, 방대한 텍스트 작업이 필요함을 인지해야 합니다.",
+        "source_limitations_ko": "소개문에는 AI의 구체적인 판단 알고리즘이나 데이터 구조에 대한 정보가 없습니다. 실제 게임 내의 모든 역할군과 이벤트 발생 조건은 직접 플레이하거나 상세 문서를 확인해야 검증 가능합니다.",
+        "name": "グノーシア",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.PLAYISM.GNOSIA&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
+    },
+    "apple:6835375529": {
+      "app_key": "apple:6835375529",
+      "name": "Ornelyx: AI Home Design",
+      "developer": "GREEN CODE NETWORK TECHNOLOGY LIMITED",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/ornelyx-ai-home-design/id6835375529?uo=2",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:19:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "See a new direction for the space you already have. Ornelyx helps you explore design concepts using a photo of your own space. Start with a room, patio, backyard, or garden. Choose a look that interests you, see the result, and try another direction whenever you want. FIND YOUR STARTING POINT Browse ideas for living rooms, bedrooms, kitchens, bathrooms, outdoor areas, and gardens. Explore different looks before creating a design for your own space. DESIGN WITH YOUR PHOTO Take a photo or choose one from your library. Select a style and generate a visual concept for the space you want to change. EXPLORE INSIDE AND OUT Try ideas for a single room, a front yard, a patio, a pool area, or a garden. Move between spaces as your plans take shape. SAVE WHAT FEELS RIGHT Keep designs you like in My Photos. Save a result to revisit later, or generate another version to explore a different look. Whether you have one room in mind or ideas for the whole property, Ornelyx gives you a place to see what could work for your space.",
+      "analysis": {
+        "app_key": "apple:6835375529",
+        "summary_ko": "사용자의 공간 사진을 활용하여 인테리어 디자인 컨셉을 제안하는 앱입니다. 거실, 침실, 정원 등 다양한 공간의 사진을 업로드하면 AI가 새로운 디자인 방향을 제시합니다. 마음에 드는 디자인을 저장하고 여러 스타일을 비교해 볼 수 있습니다.",
+        "features_ko": [
+          "사용자가 촬영한 공간 사진을 기반으로 디자인 컨셉을 생성합니다.",
+          "거실, 주방, 정원 등 다양한 공간 유형을 선택할 수 있습니다.",
+          "다양한 스타일을 적용하여 공간의 변화를 시각적으로 확인할 수 있습니다.",
+          "마음에 드는 디자인을 사진첩에 저장하여 나중에 다시 볼 수 있습니다.",
+          "여러 버전의 디자인을 생성하여 비교하고 선택할 수 있습니다."
+        ],
+        "noteworthy_ko": "사용자의 실제 공간 데이터를 AI로 변환하여 시각화하는 방식이 매우 실용적입니다. 이미지 생성 AI 모델을 앱 서비스에 어떻게 통합하고 최적화했는지가 개발 관점에서 흥미로운 부분입니다.",
+        "development_ko": "이미지 생성 AI 모델 연동과 사진 업로드/처리 로직이 핵심입니다. 사용자의 사진을 분석하고 스타일을 입히는 과정에서 서버 자원 관리와 처리 속도 최적화가 필요합니다. 테스트 시 다양한 조명과 공간 환경에서 일관된 품질의 결과를 얻는 것이 가장 큰 부담입니다.",
+        "idea_ko": "가구 배치 시뮬레이션과 결합된 AI 인테리어 디자인 앱.",
+        "highlights_ko": [
+          "실제 자신의 공간을 바탕으로 디자인을 시뮬레이션할 수 있습니다.",
+          "다양한 스타일을 빠르게 생성하여 인테리어 고민을 줄여줍니다."
+        ],
+        "systems_ko": [
+          "이미지 업로드 및 처리",
+          "AI 모델 연동(API)",
+          "데이터 저장 및 관리",
+          "UI/UX 인터페이스",
+          "사용자 설정 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "AI 모델을 직접 개발하거나 API를 안정적으로 연동하는 것은 높은 기술력을 요구합니다. 특히 이미지 처리와 결과물의 품질을 보장하는 것은 1인 개발자에게 큰 도전입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사진 업로드 기능",
+            "AI 이미지 생성 API 연동",
+            "결과물 저장 및 보기 기능"
+          ],
+          "defer": [
+            "가구 구매 링크 연동",
+            "실시간 AR 배치 기능"
+          ],
+          "risks": [
+            "AI 이미지 생성 품질의 불확실성",
+            "서버 비용 및 API 호출 비용 관리"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가구 배치 시뮬레이터",
+            "concept": "AI가 제안한 디자인에 실제 가구 크기를 대입하여 배치 가능 여부를 확인합니다.",
+            "first_step": "사진 위에 가구 크기의 사각형을 배치하는 간단한 UI 구현."
+          },
+          {
+            "title": "색상 팔레트 추천",
+            "concept": "공간 사진을 분석하여 어울리는 벽지나 소품 색상을 추천합니다.",
+            "first_step": "이미지의 주요 색상을 추출하여 팔레트로 보여주는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "AI 기술을 활용한 서비스 개발을 경험하고 싶은 개발자에게 추천합니다. 이미지 처리와 사용자 경험 설계의 중요성을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 AI 모델의 종류, 서버 연동 방식, 결제 및 구독 모델에 대한 정보가 없습니다. 보안 및 개인정보 보호 정책에 대한 상세 내용은 확인되지 않습니다.",
+        "name": "Ornelyx: AI Home Design",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/ornelyx-ai-home-design/id6835375529?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
     }
   }
 }

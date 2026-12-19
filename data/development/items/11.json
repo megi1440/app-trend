@@ -37693,6 +37693,179 @@
         "thoughtsTokenCount": 2923,
         "serviceTier": "standard"
       }
+    },
+    "google:com.yolo.hiddenobjects": {
+      "app_key": "google:com.yolo.hiddenobjects",
+      "name": "隠されたアイテム探し-アイテムを見つけよう！",
+      "developer": "Yolo Game Studios",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.yolo.hiddenobjects&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.yolo.hiddenobjects",
+        "product_kind": "game",
+        "original_experience_ko": "이 게임은 고해상도 이미지 속에서 숨겨진 물건을 찾아내는 퍼즐 게임으로, 시간 제한 없이 여유롭게 시각적 집중력과 관찰력을 발휘하며 휴식을 취하는 핵심 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 고해상도 이미지, 줌 기능, 타이머 부재, 무제한 힌트, 깔끔한 인터페이스를 갖추고 있음을 확인했습니다.",
+          "실제 레벨 데이터 구조, 이미지 에셋 관리 방식, 구체적인 수익 모델이나 서버 연동 여부는 스토어 정보만으로 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "경쟁 요소를 배제하고 편안한 마음으로 즐길 수 있는 '타이머 없는 여유로운 탐색' 구조는 사용자 피로도를 낮추는 장점입니다.",
+          "고해상도 이미지에서 미세한 요소를 찾아내는 줌/팬(Zoom & Pan) 인터랙션은 모바일 터치 환경에 매우 적합합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "비밀 수사관의 방: 흔적을 찾아서",
+            "core_idea_ko": "사건 현장이나 밀실의 고해상도 일러스트에서 숨겨진 증거를 찾아내어 미스터리 사건을 해결해 나가는 내러티브형 숨은물건 찾기 게임입니다.",
+            "what_to_keep_ko": "고해상도 이미지 탐색 및 줌/팬 인터랙션, 압박감 없는 여유로운 관찰 플레이 경험을 그대로 계승합니다.",
+            "what_to_change_ko": "단순한 무작위 물건 나열에서 벗어나, 발견한 물건들이 사건 일지와 연계되어 스토리를 전개하는 내러티브 구조를 도입합니다.",
+            "mobile_use_or_play_ko": "모바일 화면에서 두 손가락으로 사건 현장 이미지를 확대하고, 특정 증거를 터치하면 수사 일지에 기록되며 다음 스토리 단계가 해금됩니다.",
+            "key_features_ko": [
+              "사건 일지 및 증거물 수집 시스템",
+              "시간대나 날씨에 따라 변화하는 현장 이미지 변형",
+              "스토리 전개형 스테이지 해금 구조"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 Unity 또는 Godot 엔진을 활용하여 정적 일러스트 기반의 2D 씬을 구성하고, JSON 데이터로 오브젝트 좌표와 판정 영역을 관리하는 방식으로 구현 난이도를 낮출 수 있습니다.",
+            "strengths_limits_ko": "몰입감 있는 서사를 제공하여 리텐션을 높일 수 있으나, 스테이지마다 고품질의 일러스트와 시나리오 텍스트가 대량으로 필요하다는 제작 부담이 있습니다."
+          },
+          {
+            "title_ko": "시간을 되돌리는 복원사",
+            "core_idea_ko": "손상되거나 오염된 역사적 유물 및 회화 이미지 속에서 이질적인 현대 물품이나 숨겨진 파편을 찾아내어 원래의 완벽한 상태로 복원하는 퍼즐 게임입니다.",
+            "what_to_keep_ko": "세밀한 일러스트를 구석구석 살펴보는 재미와 줌 기능을 활용한 디테일 탐색 경험을 유지합니다.",
+            "what_to_change_ko": "물건을 찾는 것에 그치지 않고, 모든 물건을 찾았을 때 일러스트 레이어가 손상된 상태에서 복원된 화려한 상태로 시각적으로 변화하는 연출을 추가합니다.",
+            "mobile_use_or_play_ko": "낡은 공방이나 그림 이미지를 확대하여 위화감 있는 오브젝트를 터치해 제거하고, 완료 시 애니메이션과 함께 복원된 버전을 감상합니다.",
+            "key_features_ko": [
+              "이미지 레이어 전환을 통한 복원 시각 효과",
+              "시대별 유물 및 예술품 도감 수집",
+              "복원 과정에서의 단계별 진행도 시각화"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트 렌더링과 투명도 조절 기능을 활용하여 복원 전후 이미지를 겹쳐 표현하며, 에셋 수량을 조절하여 1인 개발 범위를 축소할 수 있습니다.",
+            "strengths_limits_ko": "클리어 시각 보상이 명확하여 성취감이 높지만, 복원 전후 두 장의 일러스트 에셋이 쌍으로 필요하여 그래픽 제작 리소스가 배로 소요됩니다."
+          },
+          {
+            "title_ko": "마이크로 나노 탐험대",
+            "core_idea_ko": "나뭇잎 표면, 물 한 방울 속 등 미시 세계의 거대 일러스트 속에서 숨겨진 미생물과 위장한 곤충들을 찾아내며 생태계를 기록하는 탐험 퍼즐 게임입니다.",
+            "what_to_keep_ko": "넓은 시각 공간에서 세밀한 요소를 찾아내는 핵심 관찰 메커니즘과 스트레스 없는 플레이 흐름을 계승합니다.",
+            "what_to_change_ko": "단순한 평면 줌을 넘어, 거시적 뷰에서 미시적 뷰로 단계적으로 파고드는 다중 줌 계층 구조와 생태 도감 수집 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "자연 환경 일러스트를 깊게 핀치 줌하여 안쪽에 숨겨진 미생물을 발견하고, 도감에 등록하여 생태계 정보를 해금합니다.",
+            "key_features_ko": [
+              "다중 계층 줌 및 스케일 탐색",
+              "생태계 도감 및 미생물 정보 수집",
+              "환경 상호작용 애니메이션"
+            ],
+            "solo_mvp_and_effort_ko": "단일 씬 내에서 UI 캔버스 스케일링과 터치 바운딩 박스를 제어하는 방식으로 구현할 수 있으며, 복잡한 물리 엔진 없이 2D 그래픽 중심으로 가볍게 구축 가능합니다.",
+            "strengths_limits_ko": "독창적인 자연/과학 테마로 차별성이 크지만, 다중 줌 단계에 따른 고해상도 에셋의 메모리 최적화와 해상도 관리가 까다로울 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 내러티브와 서사 중심의 몰입감을 주나 시나리오 제작 부담이 있으며, 두 번째 아이디어는 시각적 복원 보상이 확실한 반면 일러스트 에셋 소모가 큽니다. 세 번째 아이디어는 다중 줌이라는 독특한 탐색 경험을 제공하지만 모바일 메모리 최적화 과제가 있습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "시간을 되돌리는 복원사는 원본의 고해상도 이미지 탐색 재미를 가장 직관적으로 확장하면서도, 복원 완료라는 명확한 시각적 전환 보상을 통해 퍼즐의 동기부여를 강하게 강화합니다. 1인 개발 관점에서 레이어 스프라이트 관리와 도감 시스템은 비교적 통제 가능한 범위 내에서 구현할 수 있습니다.",
+        "next_questions_ko": [
+          "복원 전후 일러스트 제작 시 일관된 화풍을 유지하기 위한 효율적인 에셋 파이프라인은 무엇인가?",
+          "모바일 화면에서 줌 조작 시 터치 반응 속도와 렌더링 성능을 최적화하기 위한 적절한 이미지 압축 포맷은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-20T04:58:52+09:00",
+      "brief_quota_day": "2026-12-20",
+      "brief_usage": {
+        "promptTokenCount": 1557,
+        "candidatesTokenCount": 1853,
+        "totalTokenCount": 6754,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1557
+          }
+        ],
+        "thoughtsTokenCount": 3344,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.yolo.hiddenobjects",
+        "product_kind": "game",
+        "selected_concept_title_ko": "시간을 되돌리는 복원사",
+        "project_goal_and_audience_ko": "역사적 유물과 예술품을 사랑하며 차분하게 관찰하고 복원하는 성취감을 즐기는 모바일 게이머를 대상으로 하며, 시간 제한 없이 세밀한 일러스트를 탐색하고 시각적 보상을 얻는 재미를 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 타이머 없는 여유로운 탐색과 줌/팬 인터랙션을 그대로 유지하되, 단순한 물건 찾기를 넘어 일러스트 복원 연출과 도감 수집이라는 서사적·시각적 보상을 결합하여 몰입감을 높였습니다.",
+        "core_user_experience_ko": "사용자는 훼손된 회화나 유물 이미지 위에서 핀치 투 줌으로 세밀한 부분을 관찰하고, 시대에 맞지 않는 이질적인 현대 물품이나 파편을 터치해 제거합니다. 모든 요소를 제거하면 화면이 페이드 인/아웃되며 화려하게 복원된 원본 일러스트로 전환되는 쾌감을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "줌/팬 및 이질 오브젝트 터치 판정",
+            "user_action_and_behavior_ko": "사용자가 두 손가락으로 화면을 확대/축소하고 드래그하여 이미지를 탐색한 뒤, 숨겨진 오브젝트를 터치합니다. 시스템은 터치 좌표와 오브젝트의 바운딩 박스를 대조하여 정답 시 오브젝트를 소멸시키고 시각 효과를 줍니다.",
+            "practical_implementation_ko": "Unity 또는 Flutter의 캔버스 뷰를 활용해 이미지뷰어 컴포넌트에 제스처 리스너를 붙이고, 오브젝트별 로컬 좌표 영역(Rect)을 데이터로 관리합니다."
+          },
+          {
+            "feature_ko": "이미지 레이어 전환 및 복원 연출",
+            "user_action_and_behavior_ko": "모든 이질 오브젝트를 제거하면 훼손된 텍스처 레이어의 알파값이 점진적으로 투명해지고 아래에 숨겨진 복원된 원본 일러스트가 드러나며 도감에 등록됩니다.",
+            "practical_implementation_ko": "두 장의 스프라이트(훼손 버전, 복원 버전)를 위아래로 겹치고 코루틴이나 애니메이션 매니저를 통해 알파(Alpha) 값 조정 및 파티클 이펙트를 처리합니다."
+          },
+          {
+            "feature_ko": "시대별 유물 도감 시스템",
+            "user_action_and_behavior_ko": "클리어한 유물 및 회화가 도감에 등록되며, 사용자는 언제든 복원 전후 상태를 비교하고 상세 설명을 열람할 수 있습니다.",
+            "practical_implementation_ko": "로컬 JSON 파일 또는 SQLite에 해금 상태와 복원 기록을 저장하고, 그리드 뷰 UI로 도감 리스트를 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 공방 / 유물 선택 화면",
+            "contents_and_actions_ko": "복원 가능한 유물 카드 목록 표시, 각 유물의 복원 진행도 확인, 스테이지 선택 시 상세 화면으로 이동."
+          },
+          {
+            "screen_ko": "유물 복원 (탐색) 화면",
+            "contents_and_actions_ko": "훼손된 유물 일러스트 렌더링, 상단에 남은 오브젝트 카운트 및 힌트 버튼, 하단에 줌/팬 컨트롤, 터치 시 오브젝트 제거 피드백."
+          },
+          {
+            "screen_ko": "복원 완료 및 도감 화면",
+            "contents_and_actions_ko": "완료 축하 애니메이션, 복원 전후 비교 슬라이더 또는 토글, 도감 수집 완료 보상 및 설명 열람."
+          }
+        ],
+        "implementation_approach_ko": "모바일 크로스플랫폼 환경(Flutter) 또는 가볍고 빠른 2D 게임 엔진(Godot, Unity)을 활용합니다. 정밀한 이미지 렌더링과 부드러운 줌/팬 제스처 처리가 핵심이므로, UI 캔버스와 2D 스프라이트 최적화가 용이한 툴을 선택합니다.",
+        "data_and_storage_ko": [
+          "Artifact 객체: id, title, era, damaged_image_path, restored_image_path, hidden_objects(id, x, y, radius/rect)",
+          "UserProgress 객체: artifact_id, is_unlocked, is_completed, found_object_ids",
+          "SharedPreferences 또는 로컬 SQLite를 이용해 플레이어의 진행 데이터와 도감 해금 상태를 비동기로 읽고 저장합니다."
+        ],
+        "mvp_scope_ko": "총 5개의 시대별 유물 스테이지, 줌/팬 기능, 기본 터치 오브젝트 판정, 레이어 알파값 전환 복원 연출, 간단한 도감 화면까지만 구현하여 핵심 루프를 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 줌/팬 이미지 뷰어 구현",
+            "deliverable_and_check_ko": "이미지 에셋을 로드하고 모바일 화면에서 자유롭게 확대/축소 및 이동이 가능한 기본 뷰어 프로토타입 구현 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 오브젝트 터치 판정 및 상태 관리 구현",
+            "deliverable_and_check_ko": "특정 좌표 영역을 터치했을 때 오브젝트가 사라지고 남은 카운트가 줄어드는 로직 구현 여부 확인."
+          },
+          {
+            "stage_ko": "3단계: 복원 연출 및 도감 연동",
+            "deliverable_and_check_ko": "모든 오브젝트 제거 시 레이어 알파값이 변하며 복원된 이미지가 나타나고, 로컬 저장소에 완료 상태가 기록되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "타임어택 챌린지 모드, 요일별 특별 유물 이벤트, 복원 에피소드 스토리텔링 텍스트 추가 등",
+        "risks_and_open_decisions_ko": [
+          "고해상도 복원 전후 일러스트 쌍이 필요하므로 그래픽 에셋 제작 리소스가 큼. MVP 단계에서는 AI 보정 이미지나 무료 에셋을 활용해 검증 필요.",
+          "모바일 화면 크기 및 해상도에 따른 줌/팬 터치 좌표 매핑 오차 가능성 검토 필요.",
+          "힌트 시스템의 구체적인 제공 횟수나 재충전 규칙은 플레이테스트 후 결정 과제로 남김."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현·플레이테스트 및 성능 최적화가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-20T04:59:07+09:00",
+      "plan_quota_day": "2026-12-20",
+      "plan_usage": {
+        "promptTokenCount": 2184,
+        "candidatesTokenCount": 1697,
+        "totalTokenCount": 6128,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2184
+          }
+        ],
+        "thoughtsTokenCount": 2247,
+        "serviceTier": "standard"
+      }
     }
   }
 }

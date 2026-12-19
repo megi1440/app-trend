@@ -18480,6 +18480,367 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-19"
+    },
+    "google:com.niceplaygames.PotionCraft": {
+      "app_key": "google:com.niceplaygames.PotionCraft",
+      "name": "Potion Craft: Alchemist Sim",
+      "developer": "tinyBuild",
+      "source": "google",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.niceplaygames.PotionCraft&hl=ko&gl=KR",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:16:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Potion Craft is an alchemist simulator where you physically interact with your tools and ingredients to brew potions. You're in full control of the whole shop: invent new recipes, attract customers, and experiment to your heart's content. Just remember: the whole town is counting on you. Play the first two chapters for free as much as you like, and unlock the full game with a one-time purchase. LEARN THE ART OF POTION MAKING Concoct your potion plan. Grind ingredients and carefully mix them in your cauldron. Heat the coals. Boil and stir. Add the base: water, oil, or… something else. Congrats on your first potion! Was it easy to learn? Now try mastering it! EXPERIMENT AND INVENT NEW RECEPIES Carefully plan your route via the Alchemy Map to combine different effects. Be mindful of common sense: you won’t find a market for a poisonous healing potion… right? Or would you? SELL POTIONS Every day customers will come to your store looking for solutions to their problems. You will face consequences depending on what you decide to sell them. Attract guilds, befriend notable figures (or feud with them), gain riches and influence - and one day, you may even decide the fate of the whole town. BUY INGREDIENTS OR GROW YOUR OWN Every alchemist needs ingredients. You can buy them from traveling merchants: it can be pricey, but successful haggling may save you some coin. Or you can just grow your own! GET CREATIVE WITH CUSTOMIZING Want to give a special appearance to your best potions? Go ahead! Change bottle shape, label type, icon, and colors. You can even give it a custom name and label description. Carefully arrange your unique potions to showcase them on your shop’s shelves and tables… or carelessly throw them around - we’re not gonna tell you what to do, just have fun!",
+      "analysis": {
+        "app_key": "google:com.niceplaygames.PotionCraft",
+        "summary_ko": "Potion Craft는 연금술사가 되어 도구와 재료를 직접 다루며 물약을 제조하는 시뮬레이션 게임입니다. 재료를 빻고 섞고 끓이는 물리적 과정을 통해 나만의 레시피를 개발합니다. 손님들의 요구를 들어주며 가게를 운영하고 마을의 운명에 영향을 미칠 수 있습니다.",
+        "features_ko": [
+          "절구와 솥을 사용하여 재료를 직접 빻고 섞는 물리적 상호작용을 제공합니다.",
+          "연금술 지도를 탐험하며 새로운 효과를 가진 물약 레시피를 발명합니다.",
+          "가게를 방문하는 손님들의 문제를 해결하고 물약을 판매합니다.",
+          "재료를 상인에게 구매하거나 직접 재배하여 수급합니다.",
+          "물약 병의 모양, 라벨, 색상 등을 자유롭게 커스터마이징할 수 있습니다."
+        ],
+        "noteworthy_ko": "물리적 도구 조작과 연금술 지도를 결합한 독창적인 인터페이스가 매우 흥미롭습니다. 재료의 조합과 결과물의 관계를 탐구하는 과정이 플레이어에게 깊은 몰입감을 제공할 것으로 보입니다.",
+        "development_ko": "물리 엔진을 활용한 도구 조작과 2D 맵 탐색 시스템 구현이 핵심입니다. 다양한 재료와 물약의 조합 데이터를 관리하는 데이터베이스 설계가 중요하며, 손님들의 요구사항을 처리하는 이벤트 시스템이 필요합니다.",
+        "idea_ko": "물약 제조 과정을 자동화하는 기계 장치를 설계하고, 효율적인 공정을 구축하는 경영 시뮬레이션 요소를 추가하는 아이디어를 제안합니다.",
+        "highlights_ko": [
+          "재료를 직접 다루는 물리적 상호작용 중심의 게임플레이를 제공합니다.",
+          "자유로운 커스터마이징을 통해 나만의 물약을 전시할 수 있습니다."
+        ],
+        "systems_ko": [
+          "물리 기반 도구 상호작용 시스템",
+          "연금술 지도 및 경로 탐색 시스템",
+          "재료 조합 및 레시피 데이터 관리",
+          "상점 경영 및 손님 이벤트 시스템",
+          "커스터마이징 UI 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "물리적 상호작용, 복잡한 데이터 관리, 다양한 시스템 간의 연동이 필요하여 1인 개발 시 상당한 시간과 노력이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "재료 빻기 및 솥 섞기 기본 로직",
+            "물약 제조 결과물 생성 시스템",
+            "기본 상점 판매 인터페이스"
+          ],
+          "defer": [
+            "복잡한 연금술 지도 시스템",
+            "마을 운명 결정 이벤트",
+            "상세한 커스터마이징 기능"
+          ],
+          "risks": [
+            "물리 엔진과 UI 간의 충돌 및 최적화 문제",
+            "방대한 데이터 관리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "연금술 공장 자동화",
+            "concept": "물약을 대량 생산하기 위해 컨베이어 벨트와 자동 빻기 기계를 배치하는 경영 게임입니다.",
+            "first_step": "재료를 자동으로 빻고 솥에 넣는 간단한 자동화 루프를 구현합니다."
+          },
+          {
+            "title": "마법 약초 정원사",
+            "concept": "물약 제조를 위한 약초를 재배하고, 환경에 따라 변하는 약초의 특성을 연구하는 게임입니다.",
+            "first_step": "약초의 성장 상태와 환경 변수 간의 관계를 정의하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "복잡한 시스템을 유기적으로 연결하는 설계 능력을 기르기에 매우 좋습니다. 시뮬레이션 게임의 깊이 있는 콘텐츠 구성 방식을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 명시되지 않은 외부 서비스 연동, 결제, 보안 기능 등은 구현 범위에서 제외해야 합니다.",
+        "name": "Potion Craft: Alchemist Sim",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.niceplaygames.PotionCraft&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 345,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 15,
+        "countries": [
+          "JP",
+          "KR",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
+    },
+    "itch:c7164cc19a17d50fbc78": {
+      "app_key": "itch:c7164cc19a17d50fbc78",
+      "name": "Dungeon Breaker [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://dungeonbreaker.itch.io/dungeon-breaker",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:16:58+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Clear the board. Break the dark. A block puzzle where every line you clear is a sword strike.",
+      "analysis": {
+        "app_key": "itch:c7164cc19a17d50fbc78",
+        "summary_ko": "Dungeon Breaker는 블록 퍼즐과 액션이 결합된 게임입니다. 보드 위의 블록을 제거하면 캐릭터가 적에게 검을 휘두르는 방식으로 전투가 진행됩니다.",
+        "features_ko": [
+          "블록 퍼즐을 해결하여 전투를 수행합니다.",
+          "라인을 제거할 때마다 검 공격이 발동합니다.",
+          "보드 위의 블록을 전략적으로 배치하거나 제거합니다."
+        ],
+        "noteworthy_ko": "퍼즐과 전투를 결합한 메커니즘이 매우 흥미롭습니다. 퍼즐의 결과가 즉각적으로 전투 액션으로 이어지는 피드백 루프가 게임의 핵심 재미 요소로 추정됩니다.",
+        "development_ko": "핵심 기술은 그리드 기반의 퍼즐 로직과 전투 시스템의 연동입니다. 콘텐츠 제작은 퍼즐 난이도 설계와 전투 이펙트에 집중해야 하며, 테스트는 퍼즐 해결 속도와 전투 밸런스를 맞추는 데 중점을 둡니다.",
+        "idea_ko": "블록을 제거하는 방식에 따라 검술의 종류가 달라지는 콤보 시스템을 도입하여 퍼즐의 전략성을 높이는 아이디어를 제안합니다.",
+        "highlights_ko": [
+          "퍼즐 해결이 곧 공격으로 이어지는 독특한 규칙을 가지고 있습니다.",
+          "전략적인 블록 제거가 전투의 승패를 결정합니다."
+        ],
+        "systems_ko": [
+          "그리드 기반 퍼즐 로직",
+          "전투 액션 시스템",
+          "데이터 관리",
+          "UI 및 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 로직과 전투 시스템을 각각 구현한 뒤 이 둘을 연결하는 이벤트 시스템을 구축해야 하므로 중간 정도의 난이도가 예상됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "그리드 퍼즐 보드",
+            "라인 제거 로직",
+            "공격 애니메이션 트리거"
+          ],
+          "defer": [
+            "복잡한 스킬 트리",
+            "다양한 적 유형"
+          ],
+          "risks": [
+            "퍼즐과 전투의 밸런스 불균형",
+            "반복적인 플레이의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "속성 블록 전투",
+            "concept": "블록의 색상에 따라 공격 속성이 달라지며, 적의 약점을 공략하는 전략적 퍼즐입니다.",
+            "first_step": "블록 색상 정보를 기반으로 공격 타입을 결정하는 로직을 구현합니다."
+          },
+          {
+            "title": "연쇄 공격 콤보",
+            "concept": "여러 라인을 동시에 제거하면 강력한 필살기가 발동되는 시스템입니다.",
+            "first_step": "동시 제거 라인 수를 계산하여 공격력을 증폭시키는 함수를 작성합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐과 액션 장르를 결합하는 방식을 배우고 싶은 개발자에게 추천합니다. 시스템 간의 상호작용을 설계하는 능력을 기를 수 있습니다.",
+        "source_limitations_ko": "게임의 구체적인 보드 크기, 적의 공격 방식, 레벨 디자인의 깊이에 대한 정보가 부족하여 상세한 분석이 어렵습니다.",
+        "name": "Dungeon Breaker [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://dungeonbreaker.itch.io/dungeon-breaker",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 332,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
+    },
+    "apple:6843378499": {
+      "app_key": "apple:6843378499",
+      "name": "냥독 - 고양이와 독서 기록",
+      "developer": "Chanhui Jeong",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%83%A5%EB%8F%85-%EA%B3%A0%EC%96%91%EC%9D%B4%EC%99%80-%EB%8F%85%EC%84%9C-%EA%B8%B0%EB%A1%9D/id6843378499",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:18:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "고양이랑 같이 읽어요. 한 권만 읽어도 예쁜 카드가 남아요. 한 번 사면 계속 내 것이에요. 구독도, 광고도, 로그인도 없어요. 가입은 없어도 기록은 iCloud에 저절로 백업돼요. 폰을 바꿔도 그대로예요. 냥독은 픽셀 아트 고양이와 함께 책을 읽고 기록하는 앱이에요. ■ 고양이가 옆에서 읽어요 처음 만나면 이름을 지어 주세요. 타이머를 켜면 고양이가 책을 들고 같이 읽어요. 며칠 안 읽어도 혼내지 않아요. 조금 삐질 뿐이에요. ■ 화면을 꺼도 정확한 독서 타이머 10분부터 120분까지 5분 단위로 맞추거나, 시간을 정하지 않고 읽을 수도 있어요. 화면을 끄거나 다른 앱을 써도 시간은 계속 흘러요. 잠금 화면에서도 타이머가 보여요. 중간에 책을 덮어도 읽은 시간은 그대로 남아요. 조금만 더 읽고 싶으면 5분씩 늘릴 수 있어요. ■ 쪽수만 적어도 돼요 타이머가 부담스러운 날엔 어디까지 읽었는지만 적어도 기록돼요. 전자책은 %로 기록해요. ■ 서재와 하트 달력 읽는 중, 다 읽은 책, 읽고 싶은 책으로 나눠 정리해요. 책을 읽은 날엔 달력에 하트가 찍혀요. 책을 검색하거나 바코드를 찍으면 표지와 쪽수가 채워지고, 빠진 정보나 검색이 안 되는 책은 직접 적을 수 있어요. 올해 몇 권 읽을지 정하면 얼마나 왔는지 보여요. '올해 기록'에는 다 읽은 책 표지가 책장에 꽂히고, 읽은 날과 읽은 시간, 달마다 읽은 책 수가 모여요. ■ 밑줄과 기록 카드 마음에 남은 문장을 적거나 카메라로 찍어 담으면 한곳에 모여요. 한 달 동안 읽은 책을 영수증이나 책탑 카드로 만들어 공유할 수 있어요. 한 권만 읽은 달도 예뻐요. ■ 매달 1일, 고양이의 편지 고양이가 지난달 같이 읽은 날과 다 읽은 책 소식을 편지로 보내요. ■ 읽어서 모은 생선으로 꾸미기 읽은 시간과 쪽수에 따라 생선을 받아요. 모은 생선으로 옷 세트와 소품, 가구, 털색을 선물해 주세요. 북카페, 탐정, 마법사, 가을 독서, 코켓, 다크 아카데미아, 클린걸 세트가 있어요. ■ 내 기록은 내 것 회원가입이 없어요. 독서 기록은 내 휴대폰과 내 iCloud에만 저장돼요. iCloud를 켜 두면 자동으로 백업돼서, 같은 Apple 계정의 새 폰에서도 그대로 불러올 수 있어요. 다른 독서 앱에서 내보낸 CSV 파일을 가져올 수 있고, 냥독 기록도 언제든 CSV 파일로 내보낼 수 있어요. ■ 결제 안내 앱은 한 번 결제로 끝이에요. 앱 테마 네 가지와 밤샘 독서·사서 세트는 처음부터 들어 있고, 나머지 옷 세트와 소품, 가구, 털색은 읽어서 모은 생선으로 사요. 도서 정보 제공: 카카오 · 예스24 · Open Library 문의: contact@awakeroom.app 개인정보 처리방침: https://awakeroom.app/nyangdok/privacy",
+      "analysis": {
+        "app_key": "apple:6843378499",
+        "summary_ko": "냥독은 픽셀 아트 고양이와 함께 독서 시간을 기록하는 앱입니다. 타이머를 켜고 책을 읽으면 고양이가 함께하며, 읽은 시간과 쪽수를 기록하여 서재를 관리할 수 있습니다. 구독이나 광고 없이 한 번의 구매로 모든 기능을 사용할 수 있습니다.",
+        "features_ko": [
+          "독서 타이머를 통해 읽은 시간을 정확하게 측정합니다.",
+          "책의 쪽수나 전자책의 읽은 비율을 기록할 수 있습니다.",
+          "읽은 책을 서재에 정리하고 달력에 기록을 남깁니다.",
+          "마음에 드는 문장을 기록하거나 사진으로 저장할 수 있습니다.",
+          "독서량에 따라 생선을 모아 고양이와 서재를 꾸밀 수 있습니다."
+        ],
+        "noteworthy_ko": "사용자의 독서 습관을 게임화(Gamification)하여 지속적인 동기를 부여하는 점이 흥미롭습니다. 로그인 없이 iCloud 백업을 지원하여 사용자 편의성과 데이터 소유권을 동시에 확보한 점이 개발 관점에서 훌륭합니다.",
+        "development_ko": "핵심 구현 기술은 로컬 데이터베이스 관리와 iCloud 동기화입니다. 픽셀 아트 에셋 제작과 꾸미기 시스템의 UI/UX 설계에 많은 노력이 필요합니다. 타이머가 백그라운드에서도 정확하게 동작하도록 하는 것이 기술적 핵심입니다.",
+        "idea_ko": "독서 기록을 기반으로 사용자의 독서 취향을 분석하여 다음 읽을 책을 추천해 주는 간단한 알고리즘을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "로그인과 광고가 없는 깔끔한 사용자 경험을 제공합니다.",
+          "고양이라는 캐릭터를 통해 독서 기록 과정을 즐거운 놀이로 변환했습니다."
+        ],
+        "systems_ko": [
+          "독서 타이머 로직",
+          "로컬 데이터베이스(CoreData/SQLite)",
+          "iCloud 동기화 시스템",
+          "아이템 상점 및 꾸미기 UI",
+          "도서 정보 검색 API 연동"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터 관리와 UI 구현이 핵심이며, 복잡한 서버 연동 없이 로컬 위주로 개발 가능하여 1인 개발자에게 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "독서 타이머",
+            "독서 기록 저장 기능",
+            "기본 서재 리스트"
+          ],
+          "defer": [
+            "꾸미기 아이템 상점",
+            "도서 정보 자동 검색"
+          ],
+          "risks": [
+            "데이터 동기화 오류",
+            "타이머 백그라운드 중단 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "독서 챌린지 메이트",
+            "concept": "친구와 함께 독서 목표를 설정하고 서로의 기록을 공유하며 응원하는 소셜 기능입니다.",
+            "first_step": "기록 데이터를 공유할 수 있는 간단한 링크 생성 기능을 구현합니다."
+          },
+          {
+            "title": "문장 필사 챌린지",
+            "concept": "매일 한 문장씩 필사하고 이를 이미지로 공유하여 독서의 즐거움을 나누는 기능입니다.",
+            "first_step": "텍스트를 예쁜 배경 이미지와 합성하여 저장하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "개인 개발자가 사용자 경험(UX)과 감성적인 디자인을 어떻게 조화시킬지 배우기에 매우 좋은 사례입니다. 데이터 관리와 로컬 저장소 활용을 연습하기에 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 데이터베이스 스키마나 iCloud 동기화 구현 방식이 명시되지 않았습니다. 외부 API 연동 시 발생하는 예외 처리나 데이터 충돌 해결 방식은 검증이 필요합니다.",
+        "name": "냥독 - 고양이와 독서 기록",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EB%83%A5%EB%8F%85-%EA%B3%A0%EC%96%91%EC%9D%B4%EC%99%80-%EB%8F%85%EC%84%9C-%EA%B8%B0%EB%A1%9D/id6843378499",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
+    },
+    "apple:1570996001": {
+      "app_key": "apple:1570996001",
+      "name": "EmergeNYC Sirens & Horns Pro",
+      "developer": "Rafael Fernandez",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/emergenyc-sirens-horns-pro/id1570996001",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-20T04:18:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Wind up a mechanical Q, switch an electronic siren from wail to yelp, or hold the air horn. EmergeNYC Sirens & Horns Pro brings the controls and sounds of New York emergency vehicles featured in \"EmergeNYC\" to your iPhone and iPad. Choose a control head and work its knobs, switches, and pedals. Try a wide variety of different sirens. Select a siren style and a rig air horn, or pair a mechanical siren with a second electronic one. In the new City Drive, take the wheel of a wide variety of vehicles from \"EmergeNYC\". Listen how the sounds muffle from the driver's seat, open the windows and hear them change, orbit the truck with the chase camera, or hear a rig passing from the sidewalk. Try the same block by day, at night, or in rain or snow to hear and see how the scene changes. You can also have AI drive the truck so you can ride as a passenger or spectate. This app is meant solely for entertainment purposes ONLY. Do not use it while driving. FlipSwitch Games is not held liable for any illegal activity conducted while using this app including impersonating a law enforcement officer or first responder, or responding as an emergency responder. All sounds and sirens are based on their real life counterparts but are not affiliated with or licensed by the manufacturers.",
+      "analysis": {
+        "app_key": "apple:1570996001",
+        "summary_ko": "EmergeNYC Sirens & Horns Pro는 뉴욕 긴급 차량의 사이렌과 경적 소리를 제어하고 체험할 수 있는 앱입니다. 다양한 차량의 컨트롤 패널을 조작하며 실제와 유사한 소리를 들을 수 있습니다. 도시 주행 모드를 통해 차량을 관찰하거나 AI 주행을 감상할 수 있습니다.",
+        "features_ko": [
+          "다양한 긴급 차량의 사이렌과 경적 소리를 제공합니다.",
+          "실제 차량의 컨트롤 패널을 모사한 인터페이스를 조작할 수 있습니다.",
+          "도시 주행 모드에서 차량의 움직임을 관찰할 수 있습니다.",
+          "AI가 주행하는 차량의 조수석에 탑승하여 감상할 수 있습니다.",
+          "날씨와 시간대에 따른 환경 변화를 시각적으로 체험할 수 있습니다."
+        ],
+        "noteworthy_ko": "특정 매니아층을 겨냥한 시뮬레이션 앱으로, 사운드와 인터페이스의 디테일이 핵심입니다. 실제 차량의 조작감을 모바일 환경에서 어떻게 구현했는지에 대한 기술적 접근이 흥미롭습니다.",
+        "development_ko": "핵심 구현 기술은 고품질 오디오 엔진과 물리 기반의 차량 제어 시스템입니다. 도시 환경을 구현하기 위한 3D 그래픽 리소스 제작 부담이 큽니다. 사운드의 공간감과 환경 변화에 따른 오디오 믹싱 테스트가 중요합니다.",
+        "idea_ko": "사용자가 직접 사이렌 소리를 커스터마이징하여 자신만의 조합을 만들고 공유하는 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "긴급 차량의 사운드와 조작법을 매우 상세하게 구현했습니다.",
+          "다양한 환경 설정을 통해 몰입감 있는 시뮬레이션 경험을 제공합니다."
+        ],
+        "systems_ko": [
+          "오디오 재생 및 믹싱 엔진",
+          "차량 컨트롤 인터페이스",
+          "3D 환경 렌더링",
+          "AI 차량 주행 로직",
+          "카메라 시점 전환 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "고품질의 3D 그래픽과 오디오 엔진을 통합해야 하며, 차량 물리 시뮬레이션 구현이 1인 개발자에게는 상당한 기술적 도전입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사이렌 사운드 재생 버튼",
+            "기본 차량 컨트롤 UI"
+          ],
+          "defer": [
+            "3D 도시 주행 모드",
+            "AI 주행 시스템"
+          ],
+          "risks": [
+            "오디오 지연 시간 발생",
+            "3D 리소스 최적화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "긴급 차량 사운드 믹서",
+            "concept": "여러 종류의 사이렌 소리를 섞어 자신만의 독특한 긴급 차량 사운드를 만드는 앱입니다.",
+            "first_step": "여러 오디오 트랙을 동시에 재생하고 볼륨을 조절하는 믹서 UI를 구현합니다."
+          },
+          {
+            "title": "긴급 차량 수집가",
+            "concept": "다양한 국가의 긴급 차량 소리를 수집하고 정보를 확인하는 도감형 앱입니다.",
+            "first_step": "차량별 사운드와 정보를 담은 리스트 뷰를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "오디오 엔진과 3D 시뮬레이션에 관심 있는 개발자에게 추천합니다. 특정 분야의 디테일을 극대화하는 방식이 성공 요인임을 배울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 사용된 오디오 엔진의 종류나 3D 그래픽 최적화 기법이 명시되지 않았습니다. 실제 물리 엔진의 정확도나 AI 주행 로직의 복잡도는 확인이 불가능합니다.",
+        "name": "EmergeNYC Sirens & Horns Pro",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/emergenyc-sirens-horns-pro/id1570996001",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-20"
     }
   }
 }
