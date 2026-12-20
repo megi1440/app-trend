@@ -19397,6 +19397,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "itch:14e6fd51ac8f725baf07": {
+      "app_key": "itch:14e6fd51ac8f725baf07",
+      "name": "Harbor Load Demo [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://korayynp.itch.io/harbor-load-demo",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T06:58:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Play the first 15 levels free in your browser. Load every container onto the right ship.",
+      "analysis": {
+        "app_key": "itch:14e6fd51ac8f725baf07",
+        "summary_ko": "Harbor Load Demo는 컨테이너를 올바른 배에 싣는 퍼즐 게임입니다. 웹 브라우저에서 처음 15개 레벨을 무료로 플레이할 수 있습니다.",
+        "features_ko": [
+          "컨테이너를 올바른 배에 적재하는 퍼즐 규칙을 가집니다.",
+          "웹 브라우저에서 즉시 플레이 가능한 데모 버전을 제공합니다.",
+          "총 15개의 레벨로 구성된 퍼즐을 해결합니다."
+        ],
+        "noteworthy_ko": "물류 적재라는 일상적인 소재를 퍼즐로 치환한 점이 흥미롭습니다. 레벨이 진행될수록 복잡해지는 퍼즐 구조를 설계하는 것이 핵심입니다.",
+        "development_ko": "핵심 기술은 그리드 기반 퍼즐 로직과 상태 관리입니다. 콘텐츠 제작은 레벨 난이도 설계와 퍼즐 규칙의 점진적 확장에 집중됩니다.",
+        "idea_ko": "제한된 공간에 물건을 효율적으로 배치하는 퍼즐 게임이 적합합니다.",
+        "highlights_ko": [
+          "물류 적재를 테마로 한 퍼즐 메커니즘.",
+          "웹 브라우저 접근성."
+        ],
+        "systems_ko": [
+          "그리드 기반 배치 시스템",
+          "레벨 데이터 관리 시스템",
+          "승리 조건 판정 로직",
+          "UI 및 레벨 선택 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "그리드 기반 퍼즐은 로직 구현이 명확하고 물리 엔진 의존도가 낮아 1인 개발자가 관리하기에 적절합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "그리드 시스템",
+            "아이템 드래그 앤 드롭",
+            "레벨 클리어 판정"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "레벨 에디터"
+          ],
+          "risks": [
+            "퍼즐 난이도 조절 실패",
+            "반복적인 게임 플레이의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "테트리스 물류",
+            "concept": "다양한 모양의 컨테이너를 배에 빈틈없이 채우는 퍼즐입니다. 모양에 따른 배치 전략이 중요합니다.",
+            "first_step": "그리드에 물체를 배치하고 회전시키는 기능을 구현합니다."
+          },
+          {
+            "title": "시간 제한 적재",
+            "concept": "배가 떠나기 전까지 빠르게 컨테이너를 실어야 합니다. 시간이 지날수록 배가 이동하여 난이도가 상승합니다.",
+            "first_step": "타이머 시스템과 배치 성공 판정을 연결합니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 레벨 디자인을 배우고 싶은 개발자에게 추천합니다. 규칙을 단순하게 유지하면서 난이도를 높이는 방법을 배울 수 있습니다.",
+        "source_limitations_ko": "게임의 구체적인 퍼즐 규칙, 컨테이너의 종류, 배의 이동 방식 등은 설명에서 확인할 수 없습니다.",
+        "name": "Harbor Load Demo [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://korayynp.itch.io/harbor-load-demo",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 362,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 6,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

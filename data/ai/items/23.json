@@ -19334,6 +19334,93 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "itch:0308b7f1764f5eb97819": {
+      "app_key": "itch:0308b7f1764f5eb97819",
+      "name": "Duck Wars: Bathtub Brawl [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://rick-games-dev.itch.io/duck-wars-bathtub-brawl",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T06:58:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Command a torpedo-armed rubber duck through bathtubs, Roman baths, a tropical lagoon and Tokyo Harbor!",
+      "analysis": {
+        "app_key": "itch:0308b7f1764f5eb97819",
+        "summary_ko": "Duck Wars: Bathtub Brawl은 어뢰로 무장한 고무 오리를 조종하여 다양한 장소에서 전투를 벌이는 액션 게임입니다. 욕조부터 도쿄 항구까지 다양한 배경에서 전투가 펼쳐집니다.",
+        "features_ko": [
+          "어뢰를 발사하여 적을 공격합니다.",
+          "욕조, 로마 목욕탕, 열대 석호, 도쿄 항구 등 다양한 맵을 탐험합니다.",
+          "고무 오리를 조종하여 액션 전투를 수행합니다."
+        ],
+        "noteworthy_ko": "일상적인 소재를 액션 게임으로 치환한 발상이 흥미롭습니다. 배경에 따라 변화하는 환경 요소가 게임의 재미를 더할 것으로 추정됩니다.",
+        "development_ko": "캐릭터 이동과 투사체 발사 시스템이 핵심입니다. 다양한 맵 환경에 따른 충돌 판정과 배경 오브젝트 상호작용 구현이 필요합니다. 적 AI의 행동 패턴을 다양화하여 전투의 재미를 높이는 것이 중요합니다.",
+        "idea_ko": "오리의 종류에 따라 어뢰의 성능이나 이동 방식이 달라지는 캐릭터 선택 시스템을 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "고무 오리와 어뢰라는 이색적인 조합.",
+          "다양한 배경의 맵 구성."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 조작",
+          "투사체 발사 및 물리",
+          "적 AI 행동 로직",
+          "맵 전환 및 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 맵과 적 AI, 투사체 물리 등 액션 게임의 복합적인 요소가 포함되어 있어 1인 개발 시 구현 부담이 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "오리 이동 및 어뢰 발사",
+            "기본 적 AI"
+          ],
+          "defer": [
+            "다양한 맵 환경",
+            "복잡한 적 패턴"
+          ],
+          "risks": [
+            "조작감의 불편함",
+            "다양한 맵 구현의 리소스 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "오리 커스터마이징",
+            "concept": "전투에서 얻은 부품으로 오리의 장갑이나 어뢰 성능을 강화하는 시스템을 추가합니다.",
+            "first_step": "오리의 능력치 변수를 만들고 아이템 획득 시 이를 변경하는 로직을 구현합니다."
+          },
+          {
+            "title": "환경 상호작용",
+            "concept": "맵의 물 흐름이나 장애물을 활용하여 어뢰의 궤적을 바꾸는 전략적 전투를 도입합니다.",
+            "first_step": "물 흐름 벡터를 정의하고 투사체 이동 시 이를 적용하는 물리 연산을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 기본기인 이동, 공격, AI를 종합적으로 학습하기 좋습니다. 다만 규모가 크므로 핵심 메커니즘 위주로 축소 구현하는 것을 추천합니다.",
+        "source_limitations_ko": "구체적인 조작 방식, 적의 종류, 전투 시스템의 상세 규칙 등은 확인되지 않습니다.",
+        "name": "Duck Wars: Bathtub Brawl [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://rick-games-dev.itch.io/duck-wars-bathtub-brawl",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 329,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

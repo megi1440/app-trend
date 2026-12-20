@@ -17800,6 +17800,92 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "itch:82191f20d4f4d8f12b58": {
+      "app_key": "itch:82191f20d4f4d8f12b58",
+      "name": "Santa Drop [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://tinytoddlerlearners.itch.io/santa-drop",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T06:58:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Help Santa drop presents down chimneys! A TinyToddlerLearners game.",
+      "analysis": {
+        "app_key": "itch:82191f20d4f4d8f12b58",
+        "summary_ko": "Santa Drop은 산타가 되어 굴뚝으로 선물을 떨어뜨리는 어드벤처 게임입니다. TinyToddlerLearners 시리즈의 일환으로 제작되었습니다.",
+        "features_ko": [
+          "산타를 조종하여 굴뚝 위치를 조준합니다.",
+          "선물을 굴뚝 안으로 정확히 떨어뜨리는 조작을 수행합니다."
+        ],
+        "noteworthy_ko": "단순한 조작을 통해 명확한 목표를 달성하는 캐주얼 게임의 전형입니다. 타겟 연령층에 맞춘 직관적인 인터페이스 설계가 중요합니다.",
+        "development_ko": "투사체 물리 엔진과 굴뚝의 위치 판정이 핵심입니다. 조준을 돕는 가이드라인 구현이 필요할 수 있습니다. 난이도에 따른 굴뚝의 이동 속도나 크기 변화를 구현하는 것이 중요합니다.",
+        "idea_ko": "굴뚝마다 원하는 선물의 종류가 달라지는 규칙을 추가하여 단순함을 보완하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "산타와 굴뚝이라는 명확한 테마.",
+          "투사체 조준 방식의 게임 플레이."
+        ],
+        "systems_ko": [
+          "투사체 물리 시스템",
+          "조준 및 발사 로직",
+          "충돌 판정",
+          "점수 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하여 구현 난이도가 낮고, 캐주얼한 게임 구조를 연습하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "선물 발사 로직",
+            "굴뚝 충돌 판정"
+          ],
+          "defer": [
+            "다양한 선물 종류",
+            "복잡한 점수 시스템"
+          ],
+          "risks": [
+            "조작감의 단조로움",
+            "물리 엔진의 불안정성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "선물 분류기",
+            "concept": "굴뚝마다 색깔이 지정되어 있어, 같은 색의 선물을 골라 던져야 하는 규칙을 추가합니다.",
+            "first_step": "선물과 굴뚝에 색상 태그를 부여하고 일치 여부를 판정하는 로직을 구현합니다."
+          },
+          {
+            "title": "바람의 영향",
+            "concept": "바람의 방향과 세기에 따라 선물의 궤적이 변하는 환경 요소를 추가합니다.",
+            "first_step": "발사 시 힘 벡터에 바람 벡터를 더하는 물리 연산을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 기반의 캐주얼 게임을 처음 개발하는 분들에게 추천합니다. 조작의 재미를 만드는 기초를 다지기에 좋습니다.",
+        "source_limitations_ko": "게임의 구체적인 조작 방식, 레벨 구성, 물리 엔진의 세부 설정 등은 확인되지 않습니다.",
+        "name": "Santa Drop [Free] [Adventure]",
+        "source": "itch",
+        "detail_url": "https://tinytoddlerlearners.itch.io/santa-drop",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 341,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 13,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

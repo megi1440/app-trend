@@ -18112,6 +18112,92 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "itch:eb64e7f9f0f0127dd32f": {
+      "app_key": "itch:eb64e7f9f0f0127dd32f",
+      "name": "Harbor Load [$2.88] [Puzzle] [Windows] [macOS] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://korayynp.itch.io/harbor-load",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T06:58:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Load every container onto the right ship. Keep the harbor moving.",
+      "analysis": {
+        "app_key": "itch:eb64e7f9f0f0127dd32f",
+        "summary_ko": "Harbor Load는 항구에서 컨테이너를 올바른 배에 싣는 퍼즐 게임입니다. 플레이어는 항구의 물류 흐름을 관리하며 효율적으로 작업을 수행해야 합니다.",
+        "features_ko": [
+          "컨테이너를 목적지에 맞는 배로 이동시킵니다.",
+          "항구의 물류 흐름을 유지하는 퍼즐 규칙이 적용됩니다."
+        ],
+        "noteworthy_ko": "물류 최적화라는 테마는 퍼즐 게임의 논리적 구조를 설계하는 데 좋은 예시가 됩니다. 제한된 공간 내에서 효율을 극대화하는 방식이 흥미롭습니다.",
+        "development_ko": "그리드 기반의 배치 시스템과 경로 탐색 알고리즘이 핵심입니다. 컨테이너의 종류와 배의 목적지를 매칭하는 데이터 구조 설계가 필요합니다. 퍼즐의 난이도 곡선을 설계하는 밸런스 작업이 중요합니다.",
+        "idea_ko": "시간 제한이나 갑작스러운 배의 도착 등 돌발 상황을 추가하여 퍼즐의 긴박함을 높이는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "항구 물류를 테마로 한 퍼즐 구성.",
+          "정확한 분류를 요구하는 게임 규칙."
+        ],
+        "systems_ko": [
+          "그리드 기반 배치 시스템",
+          "객체 드래그 앤 드롭",
+          "목표 매칭 로직",
+          "레벨 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "퍼즐 로직 자체는 명확하나, 다양한 컨테이너와 배의 조합을 관리하는 시스템 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "컨테이너 이동 시스템",
+            "목표 매칭 판정"
+          ],
+          "defer": [
+            "다양한 항구 테마",
+            "복잡한 애니메이션"
+          ],
+          "risks": [
+            "퍼즐의 난이도 조절 실패",
+            "사용자 인터페이스의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우선순위 배송",
+            "concept": "시간 제한이 있는 긴급 컨테이너를 우선적으로 처리해야 하는 규칙을 추가합니다.",
+            "first_step": "컨테이너에 타이머 변수를 추가하고 시간 초과 시 실패하는 로직을 구현합니다."
+          },
+          {
+            "title": "항구 확장",
+            "concept": "수익을 통해 항구의 크기를 늘리고 더 많은 배를 동시에 처리하는 시뮬레이션 요소를 결합합니다.",
+            "first_step": "레벨 클리어 시 재화를 획득하고 이를 통해 슬롯을 해금하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 논리 구조와 데이터 관리 방식을 배우기에 좋습니다. 시스템 중심의 게임 개발을 선호하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "퍼즐의 구체적인 규칙, 레벨 수, 컨테이너의 종류 등 상세한 게임 메커니즘은 확인되지 않습니다.",
+        "name": "Harbor Load [$2.88] [Puzzle] [Windows] [macOS] [Linux]",
+        "source": "itch",
+        "detail_url": "https://korayynp.itch.io/harbor-load",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 353,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }
