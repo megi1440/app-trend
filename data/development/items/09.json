@@ -35370,6 +35370,182 @@
         "thoughtsTokenCount": 3454,
         "serviceTier": "standard"
       }
+    },
+    "google:com.eh.miami.gangster.crime.sim.game": {
+      "app_key": "google:com.eh.miami.gangster.crime.sim.game",
+      "name": "Miami Gangster Crime Sim Game",
+      "developer": "Elites Hub",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.eh.miami.gangster.crime.sim.game&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.eh.miami.gangster.crime.sim.game",
+        "product_kind": "game",
+        "original_experience_ko": "광활한 오픈 월드에서 범죄 조직의 일원이 되어 미션을 수행하고 차량을 운전하며 하급 부랑자에서 도시의 지배자로 성장하는 갱스터 액션 경험입니다. 스토어 소개문 기반의 사실은 오픈 월드 탐험, 미션 수행, 차량 운전, 범죄 제국 건설이며, 세부적인 물리 엔진이나 AI 작동 방식은 AI의 해석입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 오픈 월드 범죄 도시 탐험, 미션 수행, 차량 운전, 범죄 제국 건설 기능이 포함되어 있음.",
+          "한계: 구체적인 조작 방식, 물리 엔진 사양, 맵의 실질적 크기나 최적화 상태는 스토어 정보만으로 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "부랑자에서 거물로 성장하는 뚜렷한 성장 동기 및 서사 구조",
+          "이동의 자유로움과 미션 목표가 결합된 액션 루프"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "언더커버 브로커: 범죄 제국 경영",
+            "core_idea_ko": "직접 3D 오픈 월드를 돌아다니는 액션 대신, UI 기반의 전략 경영과 카드/텍스트 이벤트 조율을 통해 배후에서 범죄 조직을 확장하는 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "부랑자에서 범죄 제국을 건설하고 세력을 확장하는 핵심 성장 동기와 범죄 테마를 유지합니다.",
+            "what_to_change_ko": "1인 개발이 어려운 3D 오픈 월드 및 물리 기반 액션을 과감히 제외하고, 효율적인 UI/UX 중심의 경영 및 자원 관리 규칙으로 변경합니다.",
+            "mobile_use_or_play_ko": "메인 도시 지도 UI에서 각 구역의 자원 수입을 확인하고, 부하 조직원을 파견하여 미션을 해결하며 자금을 모아 조직을 확장합니다.",
+            "key_features_ko": [
+              "UI 기반의 구역 점령 및 자원 관리 시스템",
+              "랜덤 이벤트 카드를 통한 돌발 상황 대처",
+              "조직원 고용 및 능력치 성장 트리"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 2D UI 리소스로 구성된 턴제/타이머 기반 시스템으로, Unity 또는 Godot 엔진을 사용해 단기간에 MVP 구현 가능.",
+            "strengths_limits_ko": "3D 그래픽 부담이 없어 1인 개발에 매우 유리하나, 액션성이 부족하므로 전략적 선택의 재미와 텍스트 연출의 완성도가 중요합니다."
+          },
+          {
+            "title_ko": "블랙 마켓 드라이버",
+            "core_idea_ko": "광활한 오픈 월드 대신 스테이지 분할형 미션 드라이버 구조로 재해석하여, 제한된 시간 내에 도심을 주파하고 밀수품을 배달하는 모바일 액션 게임입니다.",
+            "what_to_keep_ko": "도시 환경에서의 차량 운전 조작감과 긴장감 넘치는 미션 수행 경험을 계승합니다.",
+            "what_to_change_ko": "자유도 높은 오픈 월드 탐색 대신 목표 지점 도달형 스테이지 방식을 채택하여 1인 개발의 맵 제작 부담을 대폭 줄입니다.",
+            "mobile_use_or_play_ko": "스테이지 선택 후 밀수품을 싣고 출발, 경찰 및 라이벌의 추격을 따돌리며 제한 시간 내 목적지에 도달해 보상을 획득합니다.",
+            "key_features_ko": [
+              "스테이지별 독립된 드라이빙 미션 목표",
+              "모바일 터치에 최적화된 조향 및 부스터 조작",
+              "차량 성능 업그레이드 및 커스텀 차고 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "단일 맵 블록아웃과 기본 차량 물리 컨트롤러를 적용한 3개의 테스트 스테이지 구축으로 MVP 완성.",
+            "strengths_limits_ko": "드라이빙 액션의 재미를 살리면서도 맵 제작 리스크를 낮출 수 있으나, 스테이지 반복 플레이 시 지루함을 방지할 기믹 추가가 필요합니다."
+          },
+          {
+            "title_ko": "스트리트 테리토리: 구역 방어 갱스터",
+            "core_idea_ko": "오픈 월드 탐험을 제외하고, 라이벌 조직과 경찰의 공격으로부터 자신의 아거스를 방어하는 타일 기반 디펜스 및 전술 배치 게임입니다.",
+            "what_to_keep_ko": "도시 속 범죄 세력 간의 영역 다툼과 적대 세력과의 대결 구도를 유지합니다.",
+            "what_to_change_ko": "자유로운 이동과 탐색 대신 고정된 전장에서 유닛 배치와 방어선 구축이라는 전략적 플레이로 전면 개편합니다.",
+            "mobile_use_or_play_ko": "웨이브 시작 전 구역에 부하들을 배치하고, 적의 공격 웨이브가 시작되면 실시간 스킬을 사용하여 구역을 방어하고 영토를 넓힙니다.",
+            "key_features_ko": [
+              "그리드 기반의 전략적 유닛 배치 시스템",
+              "웨이브 단위의 방어 및 전투 루프",
+              "캐릭터 고유 스킬 및 방어 시설 강화 트리"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑뷰 또는 간단한 3D 로우폴리곤 환경에서 10개의 방어 웨이브 스테이지를 구현하여 개발 검증.",
+            "strengths_limits_ko": "전투와 방어의 몰입감이 높고 1인 개발 난이도가 합리적이지만, 원본의 '이동과 탐험'이라는 감성에서는 다소 거리가 멀어질 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "아이디어 1(언더커버 브로커)은 경영 중심이며 3D 그래픽 부담이 없어 1인 개발에 가장 안전하지만 액션성이 낮고, 아이디어 2(블랙 마켓 드라이버)는 드라이빙 액션의 재미를 살리면서도 스테이지 구조로 리스크를 줄였으며, 아이디어 3(스트리트 테리토리)은 방어 전략에 집중하여 전투 몰입감을 높입니다. 세 가지 모두 오픈 월드의 과도한 제작 부담을 현실적으로 우회하면서 갱스터 테마를 다르게 재해석했습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "원작의 핵심 요소 중 하나인 '차량 운전과 미션 수행'이라는 동적인 경험을 가장 잘 살리면서도, 1인 개발자가 감당하기 힘든 방대한 오픈 월드 맵 제작을 스테이지 방식으로 깔끔하게 해결했기 때문입니다. 모바일 환경에서 짧고 강렬한 플레이 세션을 제공하기에 가장 적합합니다.",
+        "next_questions_ko": [
+          "스테이지 드라이빙 미션에서 모바일 터치 조작감이 직관적이고 피로하지 않게 구현될 수 있는가?",
+          "단순 주행을 넘어선 차별화된 미션 규칙(예: 역추격, 화물 보호 등)을 몇 가지나 확보할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:46:00+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1310,
+        "candidatesTokenCount": 1798,
+        "totalTokenCount": 7391,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1310
+          }
+        ],
+        "thoughtsTokenCount": 4283,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.eh.miami.gangster.crime.sim.game",
+        "product_kind": "game",
+        "selected_concept_title_ko": "블랙 마켓 드라이버",
+        "project_goal_and_audience_ko": "이 게임은 모바일 환경에서 짧고 강렬한 드라이빙 액션을 즐기고자 하는 유저를 위한 스테이지형 밀수 배달 액션 게임입니다. 방대한 오픈 월드의 복잡함을 줄이고, 제한 시간 내에 도심을 주파하고 추격을 따돌리는 주행의 재미에 집중합니다.",
+        "source_relation_and_difference_ko": "원본의 '도시 배경 드라이빙과 긴장감 넘치는 범죄 미션'이라는 핵심 경험을 계승하되, 1인 개발이 어려운 광활한 오픈 월드 탐색 대신 스테이지 분할형 미션 구조를 채택하여 개발 리스크를 낮추고 완성도를 높였습니다.",
+        "core_user_experience_ko": "유저는 차고에서 차량을 정비하고 스테이지를 선택해 출발합니다. 가상 스티어링과 페달 버튼으로 차량을 조작하며, 경찰의 추격을 따돌리고 밀수품을 실은 채 제한 시간 내에 목적지에 도달하면 보상을 획득하는 일련의 루프를 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "스테이지 기반 드라이빙 미션 시스템",
+            "user_action_and_behavior_ko": "유저가 스테이지를 선택하면 특정 도심 구간에서 미션이 시작되며, 제한 시간 내 도착 시 승리, 시간 초과나 차량 파괴 시 패배 처리가 되어 직관적인 긴장감을 제공합니다.",
+            "practical_implementation_ko": "StageManager 스크립트를 통해 각 스테이지별 목표 시간, 스폰 포인트, 체크포인트 데이터를 관리하고 승패 판정 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "모바일 최적화 터치 조향 및 부스터 컨트롤",
+            "user_action_and_behavior_ko": "화면 좌측의 가상 터치 스티어링/버튼으로 좌우 조향을 하고, 우측의 가속 및 부스터 버튼으로 속도를 제어하여 모바일 환경에서 직관적인 주행 조작감을 느낄 수 있습니다.",
+            "practical_implementation_ko": "Unity UI EventTrigger와 Rigidbody 기반 차량 물리 컨트롤러를 연동하여 모바일 터치 입력값에 따른 토크 및 속도 변화를 구현합니다."
+          },
+          {
+            "feature_ko": "차고 및 차량 업그레이드 시스템",
+            "user_action_and_behavior_ko": "미션 보상으로 획득한 재화를 사용해 차량의 속도, 핸들링, 내구도를 업그레이드하여 다음 스테이지의 난이도에 대응할 수 있는 성장 요소를 제공합니다.",
+            "practical_implementation_ko": "PlayerStats 클래스에 스탯 데이터를 정의하고, UI 버튼 클릭 시 재화 차감 및 스탯 수치 상승이 로컬 데이터에 반영되도록 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 / 차고 화면",
+            "contents_and_actions_ko": "현재 보유 자금과 차량 상태 표시, 스테이지 선택 맵으로 이동하는 진입 버튼 및 차량 업그레이드 메뉴 제공."
+          },
+          {
+            "screen_ko": "스테이지 선택 맵 화면",
+            "contents_and_actions_ko": "해금된 스테이지 리스트 표시, 각 스테이지의 예상 난이도와 보상 확인 후 미션 시작 버튼 클릭 시 로딩 및 게임 진입."
+          },
+          {
+            "screen_ko": "드라이빙 액션 플레이 화면",
+            "contents_and_actions_ko": "상단에 제한 시간 및 미니맵/목표 방향 표시, 하단에 좌우 조향 및 가속·부스터 터치 UI 배치, 주행 상황 실시간 피드백."
+          },
+          {
+            "screen_ko": "결과 및 보상 화면",
+            "contents_and_actions_ko": "미션 성공/실패 여부, 획득한 보상 자금 표시 및 로비로 돌아가기 또는 재시도 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진을 활용하여 모바일 플랫폼에 적합한 3D 드라이빙 환경을 구축합니다. Rigidbody 물리 컴포넌트와 WheelCollider를 조합하여 기본적인 차량 주행감을 구현하며, 리소스 최적화를 위해 로우폴리곤 도심 에셋과 오브젝트 풀링을 적용합니다. 2D 탑뷰 방식은 대안으로 고려할 수 있으나 액션성과 몰입감을 위해 3D 저사양 최적화 노선을 선택합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 보유 자금(Cash), 해금된 스테이지 번호, 장착된 차량 및 업그레이드 레벨 정보",
+          "StageConfig: 각 스테이지별 제한 시간, 목표 좌표, 보상 재화 양을 정의하는 ScriptableObject 데이터",
+          "저장 방식: Application.persistentDataPath 경로에 JSON 파일 형태로 직렬화하여 로컬 저장 및 불러오기 처리"
+        ],
+        "mvp_scope_ko": "단일 도심 블록 맵 1개, 기본 차량 1종, 스테이지 3개로 구성된 주행 및 시간 제한 미션 루프 구현. 사운드 이펙트나 복잡한 차량 커스텀은 제외하고 핵심 드라이빙과 클리어 판정에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 환경 및 물리 컨트롤러 구현",
+            "deliverable_and_check_ko": "간이 도로 블록 위에서 터치 입력으로 차량이 전진, 후진, 선회하는 프로토타입 제작 및 조작감 확인."
+          },
+          {
+            "stage_ko": "2단계: 스테이지 미션 루프 및 UI 연동",
+            "deliverable_and_check_ko": "제한 시간 타이머, 목적지 도달 판정, 승패 결과 화면 전환 흐름이 정상 작동하는지 테스트."
+          },
+          {
+            "stage_ko": "3단계: 차고 및 업그레이드 시스템 추가",
+            "deliverable_and_check_ko": "미션 보상 획득 시 자금이 누적되고 차량 스탯 업그레이드가 반영되어 다음 스테이지 난이도에 영향을 미치는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "날씨 및 시간대 변화에 따른 주행 시야 기믹 추가, 경찰 외에 라이벌 추격 차량 AI 도입, 다양한 차량 모델 및 외형 커스터마이제이션 옵션 확장.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기 사양에 따른 물리 연산 부하 및 프레임 드랍 가능성 - 저사양 에셋 사용 및 물리 서브스텝 조절로 최적화 검증 필요",
+          "단순 드라이빙 반복 시 지루함 유발 가능성 - 스테이지별 장애물 배치 및 시간 압박 요소를 조절하여 재미의 완급 조절 필요"
+        ],
+        "draft_status_ko": "본 문서는 '블랙 마켓 드라이버'의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며, 실제 플레이테스트와 성능 측정은 향후 프로토타입 구현 과정에서 검증되어야 합니다."
+      },
+      "plan_at": "2026-12-21T04:46:17+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 1865,
+        "candidatesTokenCount": 1776,
+        "totalTokenCount": 5677,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1865
+          }
+        ],
+        "thoughtsTokenCount": 2036,
+        "serviceTier": "standard"
+      }
     }
   }
 }

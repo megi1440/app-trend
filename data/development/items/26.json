@@ -36990,6 +36990,350 @@
         "thoughtsTokenCount": 3447,
         "serviceTier": "standard"
       }
+    },
+    "google:com.initialcoms.ridi": {
+      "app_key": "google:com.initialcoms.ridi",
+      "name": "만화 웹툰 웹소설 도서는 리디",
+      "developer": "RIDI Corporation",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.initialcoms.ridi&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.initialcoms.ridi",
+        "product_kind": "app",
+        "original_experience_ko": "리디는 만화, 웹툰, 웹소설, 전자책 등 다양한 디지털 콘텐츠를 하나의 플랫폼에서 탐색하고 감상할 수 있는 서비스입니다. 스토어 소개에 따르면 자동 스크롤, TTS, 형광펜, 메모, 독서노트 등 깊은 몰입을 돕는 도구와 함께 AI 추천, 굿즈 판매(리디샵), 이미지 공유 등의 팬덤 및 커뮤니티 요소를 결합하고 있습니다. 이는 단순한 뷰어 제공을 넘어 콘텐츠 소비를 지속적인 문화적 경험으로 확장하는 구조를 가집니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 확인 가능한 사실: 만화, 웹툰, 웹소설, 전자책 카테고리 제공, 자동 스크롤 및 TTS 듣기 기능, 형광펜/메모/책갈피 독서노트, AI 추천, 굿즈샵 및 이미지 공유 기능이 존재함.",
+          "확인되지 않은 한계: 대규모 콘텐츠 라이선스 및 저작권 보호를 위한 DRM 기술의 구체적인 구현 방식, 서버 아키텍처, 추천 알고리즘의 세부 가중치는 스토어 정보만으로 파악할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "콘텐츠 감상의 피로도를 낮추는 자동 스크롤 및 자연스러운 TTS 음성 합성 기능은 모바일 환경에서 독서 지속성을 높이는 핵심 장점입니다.",
+          "독서 중 마음에 드는 문장을 기록하고 이를 감각적인 이미지로 변환해 공유하는 기능은 사용자 간 바이럴과 취향 표현을 유도하는 훌륭한 요소입니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "글빛: 인디 소설 & 오디오 캔버스",
+            "core_idea_ko": "거대 출판 콘텐츠 대신 인디 작가와 아마추어 창작자의 초단편 텍스트를 중심에 두고, 문단별 맞춤형 앰비언트 사운드와 실시간 여백 댓글을 결합한 모바일 독서 플랫폼입니다.",
+            "what_to_keep_ko": "긴 글의 몰입을 돕는 독서노트 기능과 문장 하이라이트, 텍스트 기반 콘텐츠의 직관적인 감상 흐름을 계승합니다.",
+            "what_to_change_ko": "기성 출판물 유통 중심의 무거운 구조를 탈피하고, 문단 단위로 재생되는 분위기별 배경음악 싱크와 문장 마진에 직접 글을 남기는 사운드클라우드 스타일의 협업형 여백 소통 기능을 도입합니다.",
+            "mobile_use_or_play_ko": "앱 실행 -> 3분 소요의 초단편 인디 소설 선택 -> 본문 스크롤에 맞춰 은은한 환경음 자동 재생 -> 인상적인 문장 드래그 후 공감 탭 및 공개 여백 메모 작성 -> 감성 카드 이미지로 변환하여 SNS 공유.",
+            "key_features_ko": [
+              "문단 동기화형 앰비언트 오디오 루프 재생 엔진",
+              "문장별 독립된 마진형 퍼블릭 메모 및 피드백 시스템",
+              "문장 카드 스타일링 및 원클릭 이미지 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 마크다운 파서 기반 텍스트 뷰어와 Web Audio API를 활용한 사운드 재생, Firebase Firestore를 이용한 문장별 메모 저장소 구축. 1인 개발 시 오디오 싱크 타이밍 최적화에 다소 난이도가 있으나 가벼운 구조로 MVP 제작 가능.",
+            "strengths_limits_ko": "기성 저작권 계약의 부담 없이 인디 생태계를 구축할 수 있으나, 초기 콘텐츠 공급 부족과 창작자 유치 문제가 성패를 가르는 주요 과제입니다."
+          },
+          {
+            "title_ko": "독서의 온도: 개인화 문장 아카이브 및 회고 앱",
+            "core_idea_ko": "특정 플랫폼의 콘텐츠 스토어를 배제하고, 사용자가 읽은 모든 책(종이책, e북 등)의 명문장과 단상을 수집하여 간격 주기에 따라 리마인드해주는 개인화 지식 아카이브 및 회고 유틸리티 앱입니다.",
+            "what_to_keep_ko": "형광펜, 메모, 책갈피를 활용한 기록의 즐거움과 마음에 드는 문장을 이미지로 멋지게 공유하는 핵심 가치를 계승합니다.",
+            "what_to_change_ko": "콘텐츠 소비 스토어 모델에서 개인 기록 관리 유틸리티로 전환하여, 카메라 OCR을 통한 간편한 텍스트 추출과 망각 곡선 기반의 스마트 플래시카드(간격 반복 학습) 알림 시스템을 핵심 규칙으로 결합합니다.",
+            "mobile_use_or_play_ko": "종이책이나 화면의 좋은 구절을 스마트폰 카메라로 촬영 -> 기기 내 OCR로 텍스트 자동 추출 -> 태그 및 단상 기록 -> 주말마다 무작위로 푸시 알림으로 과거의 문장 카드 리마인드.",
+            "key_features_ko": [
+              "온디바이스 ML Kit OCR을 활용한 책 페이지 텍스트 추출",
+              "망각 곡선 알고리즘 기반 문장 회고 및 플래시카드 알림",
+              "맞춤형 템플릿 기반 감성 명문장 카드 제작기"
+            ],
+            "solo_mvp_and_effort_ko": "Local SQLite 데이터베이스와 ML Kit OCR, 로컬 알림 스케줄러 조합으로 서버 비용 없이 1인이 완성도 높게 구현할 수 있으며 개발 난이도와 유지보수 부담이 낮음.",
+            "strengths_limits_ko": "저작권 및 서버 운영 리스크가 전무하고 실용성이 높지만, 플랫폼 자체의 콘텐츠 소비나 소셜 커뮤니티적 재미 요소가 부족하여 리텐션 확보 방안이 필요합니다."
+          },
+          {
+            "title_ko": "이야기 직조소: 독자 참여형 릴레이 웹소설",
+            "core_idea_ko": "매주 연재되는 웹소설의 결정적 분기점에서 독자들이 투표와 직접 작성한 시나리오로 다음 전개를 결정하는 크라우드 소싱 기반 인터랙티브 웹소설 플랫폼입니다.",
+            "what_to_keep_ko": "웹소설 특유의 빠른 호흡과 다음 화를 기다리게 만드는 몰입감, 그리고 에피소드 단위의 연속적인 독서 흐름을 계승합니다.",
+            "what_to_change_ko": "작품을 일방적으로 소비하는 기존 구조에서 벗어나, 챕터 끝의 클리프행어 구간에서 독자가 직접 다음 전개 투표나 문장 기여에 참여하고, 채택된 시나리오가 다음 주차 정식 원고에 반영되는 참여형 서사 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "웹소설 에피소드 감상 -> 결말부 도달 시 두 가지 분기점 중 하나에 투표하거나 짧은 반전 아이디어 제출 -> 다음 주 업데이트 시 내가 투표한 방향으로 스토리 전개가 이어졌는지 확인.",
+            "key_features_ko": [
+              "챕터별 분기 투표 및 실시간 집계 시스템",
+              "독자 시나리오 제출 및 채택 커뮤니티 피드",
+              "웹소설 가독성에 최적화된 마크다운 기반 뷰어"
+            ],
+            "solo_mvp_and_effort_ko": "기본 텍스트 게시판 CMS와 투표 집계 모듈을 결합한 웹뷰 기반 모바일 앱. 1인 개발 가능하나 유저가 생성하는 텍스트의 어뷰징 방지와 스토리 일관성 유지를 위한 운영 공수가 큼.",
+            "strengths_limits_ko": "독자들의 강력한 참여 유도와 높은 몰입도를 만들 수 있으나, 군중 제어 실패 시 스토리의 개연성이 붕괴될 위험과 초기 유저 풀 확보의 어려움이 존재합니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(글빛)은 오디오와 인디 문학을 결합해 감성적 몰입을 노리나 오디오 싱크 개발 공수가 듭니다. 2안(독서의 온도)은 OCR과 회고 유틸리티로 구현 난이도가 낮고 법적 리스크가 없으나 콘텐츠 소비의 재미가 적습니다. 3안(이야기 직조소)은 참여형 재미가 극대화되나 커뮤니티 관리 부담이 큽니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "리디 앱이 제공하는 '기록, 하이라이트, 이미지 공유'라는 핵심 가치를 가장 군더더기 없이 계승하면서도, 1인 개발자가 대규모 저작권 계약이나 복잡한 스트리밍 서버 구축의 리스크 없이 온전히 완성도 높은 유틸리티 앱으로 구현할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "OCR 인식률이 실제 인쇄물 환경에서 얼마나 안정적으로 작동하는가?",
+          "단순한 텍스트 기록 보관을 넘어서 사용자가 지속적으로 앱을 열게 만드는 트리거(알림 주기의 최적화)는 어떻게 설계할 것인가?",
+          "이미지 공유 카드의 디자인 템플릿이 바이럴을 유도할 만큼 매력적으로 구성될 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:50:53+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1991,
+        "candidatesTokenCount": 2251,
+        "totalTokenCount": 6486,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1991
+          }
+        ],
+        "thoughtsTokenCount": 2244,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.initialcoms.ridi",
+        "product_kind": "app",
+        "selected_concept_title_ko": "독서의 온도: 개인화 문장 아카이브 및 회고 앱",
+        "project_goal_and_audience_ko": "책을 읽으며 얻은 깨달음이나 감명 깊은 문장을 쉽게 기록하고, 망각 곡선 기반의 회고 알림을 통해 장기 기억으로 전환하고자 하는 독서가들을 위한 모바일 유틸리티 앱입니다. 서버 비용과 저작권 리스크 없이 로컬 중심의 깔끔한 아카이브 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 독서노트(형광펜, 메모, 책갈피)와 좋은 문장 이미지 공유라는 핵심 가치를 계승하면서, 타사 콘텐츠 스토어 및 스트리밍 구조는 배제했습니다. 대신 스마트폰 카메라 OCR 인식과 망각 곡선 기반 스마트 리마인드 알림 시스템을 결합하여 개인 지식 관리 도구로 차별화했습니다.",
+        "core_user_experience_ko": "사용자는 종이책이나 전자책을 읽다가 마음에 드는 문장을 스마트폰 카메라로 촬영합니다. 온디바이스 OCR 엔진이 이미지를 텍스트로 즉시 추출하고, 사용자는 간단한 태그와 함께 저장합니다. 시스템은 망각 곡선 알고리즘에 따라 과거의 문장을 무작위 혹은 주기별로 푸시 알림 카드로 제공하여 사용자가 일상 속에서 문장을 자연스럽게 되새기도록 유도합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "온디바이스 OCR 문장 추출",
+            "user_action_and_behavior_ko": "사용자가 책 페이지를 촬영하거나 갤러리 이미지를 불러오면, 텍스트 영역을 지정해 빠르게 디지털 텍스트로 변환하고 수정합니다.",
+            "practical_implementation_ko": "Google ML Kit Text Recognition API를 활용해 별도의 서버 통신 없이 온디바이스로 고속 구현."
+          },
+          {
+            "feature_ko": "간격 반복(망각 곡선) 회고 알림",
+            "user_action_and_behavior_ko": "저장된 문장들이 1일, 3일, 7일, 30일 등 망각 곡선 주기에 맞춰 푸시 알림이나 메인 화면 플래시카드로 노출되어 기억을 자극합니다.",
+            "practical_implementation_ko": "SQLite에 다음 알림 예정일 필드를 두고 WorkManager로 로컬 알림 스케줄링 구현."
+          },
+          {
+            "feature_ko": "감성 명문장 카드 제작 및 공유",
+            "user_action_and_behavior_ko": "추출한 문장과 출처를 미려한 배경 템플릿과 폰트에 배치하여 이미지로 렌더링하고 SNS나 메신저로 공유합니다.",
+            "practical_implementation_ko": "Flutter 또는 Android Canvas API 기반의 View-to-Bitmap 캡처 기능을 활용해 로컬 이미지 파일 생성 후 공유 Intent 호출."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 회고 피드 화면",
+            "contents_and_actions_ko": "오늘 복습할 문장 플래시카드 표시, 최근 기록한 문장 목록 리스트, 하단바를 통한 문장 추가 액션 진입."
+          },
+          {
+            "screen_ko": "OCR 촬영 및 편집 화면",
+            "contents_and_actions_ko": "카메라 프리뷰 및 가이드라인, 촬영 후 OCR 결과 텍스트 영역 교정 및 책 제목/저자 태그 입력."
+          },
+          {
+            "screen_ko": "카드 제작 및 공유 화면",
+            "contents_and_actions_ko": "문장 텍스트, 폰트 스타일, 배경 테마 선택 UI, 이미지 저장 및 공유 버튼."
+          }
+        ],
+        "implementation_approach_ko": "오프라인 중심의 빠르고 안정적인 작동을 위해 Android Native(Kotlin + Jetpack Compose) 또는 크로스플랫폼(Flutter) 기반으로 구축합니다. 로컬 데이터베이스로는 SQLite(Room)를 사용하여 개인정보 유출 우려를 없애고 별도의 백엔드 서버 구축 비용을 제로화합니다.",
+        "data_and_storage_ko": [
+          "Sentence Entity: id (PK), text (String), book_title (String), author (String), memo (String), created_at (Timestamp), review_count (Int), next_review_date (Timestamp). 앱 내 Room DB에 로컬 저장.",
+          "Template Meta Data: 카드 공유 시 사용할 배경 이미지 및 폰트 메타데이터 리스트 (앱 로컬 assets에 정적 저장)."
+        ],
+        "mvp_scope_ko": "카메라 촬영을 통한 온디바이스 OCR 텍스트 추출, 로컬 Room DB 저장, 기본 목록 조회 및 간소화된 텍스트 카드 공유 기능만 포함합니다. 망각 곡선 알고리즘에 따른 복잡한 통계나 클라우드 백업은 제외하여 1인이 2~3주 내에 안정적으로 프로토타입을 완성할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 요구사항 정의 및 DB 설계",
+            "deliverable_and_check_ko": "Room DB 스키마 정의 및 기본 UI 와이어프레임 작성. 로컬 데이터 CRUD 테스트 완료 확인."
+          },
+          {
+            "stage_ko": "2단계: OCR 및 텍스트 편집 모듈 구현",
+            "deliverable_and_check_ko": "ML Kit 연동을 통한 카메라 촬영-텍스트 추출-수정 플로우 구현. 인식률 및 예외 처리 검증."
+          },
+          {
+            "stage_ko": "3단계: 회고 피드 및 카드 공유 기능 구현",
+            "deliverable_and_check_ko": "메인 피드 UI 및 Canvas를 이용한 문장 이미지 공유 기능 구현. 실제 공유 Intent 작동 확인."
+          },
+          {
+            "stage_ko": "4단계: 로컬 알림 및 최종 MVP 다듬기",
+            "deliverable_and_check_ko": "WorkManager 기반 일일 회고 알림 스케줄러 탑재 및 UI 폴리싱."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자의 독서 성향 통계 시각화(월별 읽은 책 수, 자주 쓰는 태그 분석), 기기 간 동기화를 위한 가벼운 개인 클라우드 연동, 그리고 독서 모임이나 친구 간 문장 공유 피드 기능으로 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "기술적 리스크: 조도나 필기체 등 복잡한 환경에서 온디바이스 OCR의 인식률 한계가 존재하므로 수동 편집 기능을 필수로 보완해야 합니다.",
+          "기획적 리스크: 스토어 기반 콘텐츠 소비 경험이 없기 때문에 초기 사용자가 직접 문장을 입력해야 하는 번거로움으로 인해 리텐션이 낮을 수 있습니다.",
+          "미확정 결정: 망각 곡선 주기를 사용자가 커스텀하게 설정하게 할 것인지, 고정된 스마트 주기로 제공할 것인지 프로토타입 사용자 테스트를 통해 결정 예정."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 플레이테스트, 사용자 피드백 수집 및 성능 측정이 완료되지 않은 아이디어 단계의 모바일 앱 설계 문서입니다."
+      },
+      "plan_at": "2026-12-21T04:51:11+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2688,
+        "candidatesTokenCount": 1760,
+        "totalTokenCount": 7035,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2688
+          }
+        ],
+        "thoughtsTokenCount": 2587,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.xmrkpgame.android": {
+      "app_key": "google:com.xmrkpgame.android",
+      "name": "Outbreak War: New Dawn",
+      "developer": "MOREFUN（H.K.) LIMITED",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.xmrkpgame.android&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.xmrkpgame.android",
+        "product_kind": "game",
+        "original_experience_ko": "원작은 좀비 아포칼립스를 배경으로 테마파크 등에서 펼쳐지는 빠른 템포의 회피 슈팅과, 진행 중 문(Gate)을 통한 전략적 선택(병력 증강 및 무기 획득), 기지 건설 및 영토 확장을 결합한 전략 슈팅 게임으로 유도됩니다. (근거: 스토어 소개문, 해석: 캐주얼한 러너블 슈팅과 기지 경영/멀티플레이어 요소의 결합으로 추정)",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 놀이공원 배경, 회피 슈팅, 문 선택에 따른 무기/병력 증강, 기지 건설 및 연합/경쟁 요소를 확인할 수 있습니다.",
+          "멀티플레이어 서버 인프라, 구체적인 전투 밸런스 수치, AI 알고리즘 등은 스토어 텍스트만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "이동 중 실시간으로 문을 선택하여 보상이나 손실이 결정되는 직관적인 러너블 전략 선택 메커니즘",
+          "슈팅 액션의 긴장감과 기지 건설·자원 관리의 성장 루프가 결합된 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "서바이벌 카라반: 이동형 기지 방어전",
+            "core_idea_ko": "고정된 기지 건설에서 벗어나 이동하는 카라반(차량 기지)을 중심으로, 도로 위에서 펼쳐지는 러너블 게이트 선택과 차량 내부 업그레이드를 결합한 싱글플레이어 생존 전략 게임입니다.",
+            "what_to_keep_ko": "원작의 핵심인 '진행 중 문(Gate) 선택에 따른 전력 변화'와 '자원 수집 및 기지(차량) 확장'의 재미를 그대로 계승합니다.",
+            "what_to_change_ko": "복잡한 멀티플레이어 영토 전쟁과 고정 기지 방어 대신, 움직이는 차량 내부 공간 경영과 도로 위 실시간 게이트 선택 회피 액션으로 단일 플레이 완성도를 높입니다.",
+            "mobile_use_or_play_ko": "화면 하단에서 전방을 향해 달리는 카라반을 좌우로 조작하여 유리한 문을 통과하고, 획득한 자원으로 차량 내부에 정비소나 온실을 건설해 다음 웨이브를 준비합니다.",
+            "key_features_ko": [
+              "도로 위 실시간 좌우 조작 및 게이트 선택 시스템",
+              "카라반 내부 방(Room) 커스텀 및 생존자 배치",
+              "일일 탐사 및 무작위 이벤트 로그라이크 루프"
+            ],
+            "solo_mvp_and_effort_ko": "2D/간이 3D 탑뷰 시점으로 구현하여 물리 엔진 부담을 줄이고, 1인 개발자가 오프라인 싱글 플레이 환경에서 핵심 루프를 검증할 수 있도록 최소 기능 제품(MVP)을 구성합니다.",
+            "strengths_limits_ko": "복잡한 멀티 서버가 필요 없어 개발 부담이 적으나, 반복 플레이 시 카라반 경영과 주행 파트의 시너지 밸런스를 맞추는 과제가 남습니다."
+          },
+          {
+            "title_ko": "게이트 택틱스: 디펜스 그리드",
+            "core_idea_ko": "슈팅 액션을 과감히 제외하고, 밀려오는 좀비 웨이브를 막기 위해 매 라운드마다 두 개의 게이트 중 하나를 선택해 타워와 방어 규칙을 변형하는 순수 전략 디펜스 게임입니다.",
+            "what_to_keep_ko": "'선택에 따라 결과가 극적으로 갈리는 게이트 시스템'과 '방어 거점 구축 및 자원 수급'의 성장 경험을 유지합니다.",
+            "what_to_change_ko": "순발력을 요구하는 슈팅/회피 요소를 배제하고, 배치와 규칙 선택에 집중하는 전술 디펜스로 전환하여 전략성을 극대화합니다.",
+            "mobile_use_or_play_ko": "맵 중앙에 몰려드는 적들을 향해 타워를 배치한 뒤, 웨이브 사이마다 제시되는 두 가지 규칙 게이트(예: '공격력 2배 단 사거리 감소' vs '방어 타워 비용 절감') 중 하나를 선택해 맵을 방어합니다.",
+            "key_features_ko": [
+              "웨이브마다 규칙이 변하는 게이트 체인 시스템",
+              "타워 조합 및 자원 채굴 효율 극대화 전략",
+              "단계별 보스 웨이브 및 특수 좀비 대응"
+            ],
+            "solo_mvp_and_effort_ko": "타일맵 기반의 2D 디펜스 구조로 구현하여 그래픽 리소스와 물리 연산 부하를 최소화하고 1인 개발 완성도를 높입니다.",
+            "strengths_limits_ko": "조작 피로도가 낮아 모바일 세션에 적합하지만, 슈팅 액션이 주는 직접적인 타격감과 시각적 호쾌함이 사라지는 점이 약점입니다."
+          },
+          {
+            "title_ko": "웨이스트랜드 덱러너: 선택의 분기점",
+            "core_idea_ko": "탐험대원들을 이끌고 폐허가 된 도시를 탐색하며, 물리적 이동 대신 카드와 텍스트 분기 형태의 게이트 선택으로 전투와 자원 수급을 해결하는 로그라이크 덱빌딩 게임입니다.",
+            "what_to_keep_ko": "'어떤 선택을 하느냐에 따라 병력이나 자원이 손실되거나 증폭되는 리스크/리턴 메커니즘'을 계승합니다.",
+            "what_to_change_ko": "실시간 액션을 카드 드로우와 턴제 전략 탐험으로 변경하여 모바일 환경에서 한 손으로 가볍게 즐길 수 있도록 개편합니다.",
+            "mobile_use_or_play_ko": "탐사 경로 상에서 두 갈래의 게이트(카드)를 마주하면, 현재 보유한 탄약과 생존자 상태를 고려해 한쪽을 선택하고 전투나 보상 획득 결과를 확인합니다.",
+            "key_features_ko": [
+              "분기형 카드 선택 및 탐사 로그라이크 메커니즘",
+              "생존자 덱 구성 및 장비 업그레이드",
+              "자원 관리와 사기(Morale) 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 UI 중심의 2D 턴제 구조로 구현하여 그래픽 제작 비용을 절감하고 알고리즘 밸런스에 집중합니다.",
+            "strengths_limits_ko": "직관적인 조작과 높은 리플레이성을 제공하나, 시각적인 슈팅 액션의 재미를 기대한 유저에게는 소외감을 줄 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(서바이벌 카라반)는 원작의 이동/회피 액션과 기지 경영의 요소를 이동형 차량이라는 독창적 컨셉으로 계승하며 싱글 플레이에 최적화했습니다. 두 번째 아이디어(게이트 택틱스)는 슈팅을 걷어내고 전략 디펜스에 집중하여 깊이 있는 전술적 재미를 줍니다. 세 번째 아이디어(웨이스트랜드 덱러너)는 턴제 카드 게임으로 전환하여 1인 개발에 가장 유리한 구조를 가집니다. 세 아이디어 모두 원작의 핵심인 '게이트를 통한 전략적 선택'을 각기 다른 장르 문법으로 재해석했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'서바이벌 카라반'은 원작이 가진 빠른 템포의 이동/회피 경험과 기지 건설의 재미를 1인 개발 환경에 맞게 가장 직관적으로 재해석한 기획입니다. 멀티플레이어 서버 인프라 구축의 위험을 제거하면서도, 실시간 조작과 자원 관리의 손맛을 동시에 챙길 수 있어 모바일 플랫폼에 적합합니다. 다만 차량 업그레이드와 주행 파트 간의 성장 주기 밸런스를 검증해야 하는 과제가 남습니다.",
+        "next_questions_ko": [
+          "카라반 이동 중 게이트 선택 인터페이스가 세로 화면 모바일에서 한 손 조작으로 원활하게 작동하는가?",
+          "내부 차량 방(Room) 건설과 외부 주행 액션 간의 플레이 세션 길이를 어느 정도가 가장 적절한가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:59:58+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1511,
+        "candidatesTokenCount": 2063,
+        "totalTokenCount": 6736,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1511
+          }
+        ],
+        "thoughtsTokenCount": 3162,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.xmrkpgame.android",
+        "product_kind": "game",
+        "selected_concept_title_ko": "서바이벌 카라반: 이동형 기지 방어전",
+        "project_goal_and_audience_ko": "빠른 템포의 러너블 조작과 전략적인 기지 경영의 재미를 동시에 원하는 모바일 게이머를 대상으로 하며, 복잡한 멀티플레이어 없이 오프라인 환경에서도 몰입감 있는 생존 성장 루프를 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심 경험인 주행 중 문(Gate) 선택에 따른 전력 변화와 자원 수집 후 기지 확장 루프를 그대로 계승합니다. 차이점으로 복잡한 멀티플레이어 영토 전쟁을 배제하고, 움직이는 차량 내부 공간 경영과 도로 위 실시간 회피 주행을 결합해 1인 개발 완성도를 높였습니다.",
+        "core_user_experience_ko": "사용자는 화면을 좌우로 드래그하여 전방으로 달리는 카라반의 차선을 변경하고, 더 나은 보상이나 유닛을 제공하는 게이트를 통과합니다. 주행이 끝나면 획득한 자원으로 차량 내부에 정비소, 온실 등을 건설·업그레이드하여 다음 웨이브에 대비합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "도로 위 실시간 게이트 선택 주행",
+            "user_action_and_behavior_ko": "화면 좌우 터치 및 드래그로 차량 위치를 이동시키고, 전방의 두 갈래 게이트 중 하나를 통과해 자원 획득 혹은 유닛 증감을 실시간으로 판정받음.",
+            "practical_implementation_ko": "2D 탑뷰 또는 로우폴리 3D 환경에서 무한 스크롤 배경과 충돌 감지(Collider) 컴포넌트를 활용해 가볍게 구현."
+          },
+          {
+            "feature_ko": "카라반 내부 공간 경영 및 업그레이드",
+            "user_action_and_behavior_ko": "수집한 자원으로 차량 내부 구역을 해제하고 방어력이나 자원 생산 효율을 높이는 건물(모듈)을 배치함.",
+            "practical_implementation_ko": "그리드 기반 UI 또는 방 배치 인터페이스를 구축하고, 로컬 데이터(JSON)로 각 방의 레벨과 상태를 관리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 카라반 대시보드",
+            "contents_and_actions_ko": "차량 내부 전경 표시, 보유 자원 현황 확인, 업그레이드 메뉴 진입 및 탐사 출격 버튼 제공."
+          },
+          {
+            "screen_ko": "주행 및 게이트 선택 스테이지",
+            "contents_and_actions_ko": "실시간으로 전진하는 카라반 조작, 전방에 나타나는 게이트 통과 및 장애물 회피."
+          },
+          {
+            "screen_ko": "정산 및 보상 화면",
+            "contents_and_actions_ko": "스테이지 클리어 후 획득한 자원 집계 및 차량 개조 진입."
+          }
+        ],
+        "implementation_approach_ko": "유니티(Unity) 또는 고도(Godot) 엔진을 사용합니다. 멀티플레이 서버 연동이 필요 없는 오프라인 싱글 게임이므로 1인 개발 시 클라이언트 단독 구조로 빠르게 개발할 수 있으며, 상태 관리는 모듈화된 싱글톤 매니저 패턴을 적용합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 보유 골드, 식량, 부품 자원 수량 저장 (Local JSON / PlayerPrefs).",
+          "CaravanState: 장착된 내부 방 모듈 종류, 레벨, 생존자 배치 상태 정보.",
+          "StageData: 주행 웨이트 및 게이트 등장 확률 패턴 정의 설정 파일."
+        ],
+        "mvp_scope_ko": "단일 주행 트랙과 2개의 게이트 선택지, 그리고 2종의 내부 방(정비소, 창고) 업그레이드 루프만 포함하여 핵심 조작감과 성장 재미를 먼저 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로토타입 환경 구축",
+            "deliverable_and_check_ko": "카라반 이동 및 좌우 터치 조작, 기본 장애물/게이트 충돌 판정 구현. 조작감 확인."
+          },
+          {
+            "stage_ko": "핵심 루프 및 자원 연동",
+            "deliverable_and_check_ko": "주행 종료 후 자원 획득 및 간이 인벤토리/내부 방 업그레이드 UI 연결."
+          },
+          {
+            "stage_ko": "폴리싱 및 밸런스 조정",
+            "deliverable_and_check_ko": "스테이지 난이도 곡선 조절, 사운드 및 이펙트 추가."
+          }
+        ],
+        "possible_extensions_ko": "다양한 차량 외형 커스텀, 무작위 돌발 이벤트 카드 시스템, 날씨 및 지형 변화에 따른 주행 페널티 도입.",
+        "risks_and_open_decisions_ko": [
+          "주행 파트의 속도감과 내부 경영 파트의 템포 조화가 끊기지 않는지 UX 검증 필요.",
+          "모바일 화면에서 터치 조작 시 손가락에 가려지는 시야 문제 해결 방안 검토."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-21T05:00:12+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2204,
+        "candidatesTokenCount": 1372,
+        "totalTokenCount": 5809,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2204
+          }
+        ],
+        "thoughtsTokenCount": 2233,
+        "serviceTier": "standard"
+      }
     }
   }
 }

@@ -18653,6 +18653,98 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:com.gm.chevrolet.nomad.ownership": {
+      "app_key": "google:com.gm.chevrolet.nomad.ownership",
+      "name": "myChevrolet",
+      "developer": "General Motors (GM)",
+      "source": "google",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gm.chevrolet.nomad.ownership&hl=en&gl=US",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Stay connected to your Chevrolet from the palm of your hand with the myChevrolet app. Use your phone to locate your vehicle from anywhere, check its health, manage charging, prepare your cabin before you leave, and get help when you need it. Download the app that is always with you to make every drive easier. With the myChevrolet app, you can: • Remotely start, lock, and unlock your vehicle. • Check fuel level, tire pressure, oil life, and more. • Set your preferred cabin temperature. • View charging status and locate charging stations. • Plan trips and navigate with maps. • Request help with Roadside Assistance. • Schedule service, find your dealership, and more. Disclosures: Mobile app functionality is available on select devices and requires data connection. Services availability, features and functionality vary by vehicle, device and the plan you are enrolled in. Roadside service availability and providers vary by country. Map coverage, features and functionality varies by country. See onstar.com for details and limitations.",
+      "analysis": {
+        "app_key": "google:com.gm.chevrolet.nomad.ownership",
+        "summary_ko": "myChevrolet은 쉐보레 차량 소유자를 위한 통합 관리 애플리케이션입니다. 사용자는 스마트폰을 통해 차량의 상태를 실시간으로 확인하고 원격 제어 기능을 활용할 수 있습니다. 또한 차량 위치 추적, 충전 관리, 서비스 예약 등 운전 편의를 돕는 다양한 기능을 제공합니다.",
+        "features_ko": [
+          "차량의 시동을 원격으로 걸거나 문을 잠그고 해제할 수 있습니다.",
+          "연료 잔량, 타이어 공기압, 엔진 오일 수명 등 차량의 주요 상태를 모니터링합니다.",
+          "원격으로 차량 내부 온도를 사전에 설정할 수 있습니다.",
+          "전기차의 경우 충전 상태를 확인하고 충전소를 검색할 수 있습니다.",
+          "지도 서비스를 통해 경로를 계획하고 내비게이션 기능을 활용합니다.",
+          "긴급 상황 시 도로 지원 서비스를 요청할 수 있습니다."
+        ],
+        "noteworthy_ko": "차량의 하드웨어 데이터와 모바일 앱을 실시간으로 연동하는 IoT 기반의 서비스입니다. 차량의 상태 정보를 클라우드와 동기화하여 사용자에게 전달하는 구조로, 보안과 데이터 통신 안정성이 핵심입니다.",
+        "development_ko": "차량 통신 프로토콜 연동을 위한 API 개발이 핵심이며, 차량별로 지원 기능이 달라 유연한 데이터 구조 설계가 필요합니다. 실시간 상태 업데이트를 위한 서버 인프라 구축과 사용자 인증 보안이 중요하며, 국가별 지도 및 서비스 정책 차이를 고려한 로컬라이제이션이 필요합니다.",
+        "idea_ko": "사용자의 운전 습관을 분석하여 차량 유지보수 시기를 예측하고 맞춤형 관리 팁을 제공하는 개인화 대시보드 아이디어입니다.",
+        "highlights_ko": [
+          "차량 상태 모니터링과 원격 제어를 결합하여 사용자 편의성을 극대화했습니다.",
+          "서비스 예약 및 도로 지원 요청 등 차량 관리의 전 과정을 앱 하나로 통합했습니다."
+        ],
+        "systems_ko": [
+          "차량 데이터 통신 인터페이스",
+          "사용자 인증 및 보안 시스템",
+          "실시간 알림 및 푸시 서비스",
+          "지도 및 위치 기반 서비스(LBS)",
+          "차량 상태 데이터베이스 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실제 차량 제조사의 API 연동이 필수적이며, 보안 및 안전과 직결된 기능이 많아 개인 개발자가 구현하기에는 기술적, 법적 장벽이 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "차량 상태 대시보드 UI",
+            "사용자 계정 관리",
+            "기본적인 차량 정보 입력 기능"
+          ],
+          "defer": [
+            "원격 시동 제어",
+            "실시간 위치 추적",
+            "결제 및 서비스 예약 시스템"
+          ],
+          "risks": [
+            "차량 데이터 접근 권한 확보의 어려움",
+            "보안 취약점 발생 시 개인정보 유출 위험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "차량 관리 일기",
+            "concept": "사용자가 직접 주유, 정비 기록을 입력하고 차량의 연비와 유지비를 시각화하여 관리하는 앱입니다.",
+            "first_step": "차량 정보 입력 폼과 정비 기록 저장 기능을 포함한 간단한 CRUD 앱을 구현합니다."
+          },
+          {
+            "title": "주차 위치 기록기",
+            "concept": "주차한 위치를 GPS로 저장하고 사진을 찍어두어 복잡한 주차장에서 차량을 쉽게 찾게 돕습니다.",
+            "first_step": "현재 위치의 위도와 경도를 저장하고 지도에 마커를 표시하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "IoT 기기와 모바일 앱의 연동 구조를 이해하는 데 도움이 됩니다. 다만, 실제 차량 제어 기능은 제조사 협력 없이는 구현이 불가능하므로 학습용으로만 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 차량과 앱 간의 구체적인 통신 방식이나 API 명세가 명시되어 있지 않습니다. 또한, 실제 서비스 이용을 위한 구독 모델이나 특정 차량 모델에 대한 제한 사항은 확인되지 않습니다.",
+        "name": "myChevrolet",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.gm.chevrolet.nomad.ownership&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

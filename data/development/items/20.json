@@ -37428,6 +37428,185 @@
         "thoughtsTokenCount": 2284,
         "serviceTier": "standard"
       }
+    },
+    "google:com.gm.chevrolet.nomad.ownership": {
+      "app_key": "google:com.gm.chevrolet.nomad.ownership",
+      "name": "myChevrolet",
+      "developer": "General Motors (GM)",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gm.chevrolet.nomad.ownership&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.gm.chevrolet.nomad.ownership",
+        "product_kind": "app",
+        "original_experience_ko": "myChevrolet는 차량 소유자가 스마트폰을 통해 원격으로 차량 상태를 모니터링하고 제어하며, 주행 및 유지보수를 관리하는 라이프스타일/IoT 연동 앱입니다. (근거: 스토어 소개문 및 AI 해석)",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 원격 시동, 문 잠금/해제, 연료 잔량, 타이어 공기압, 온도 설정, 충전 상태 확인, 지도 및 내비게이션, 도로 지원 요청, 서비스 예약 기능이 확인됨.",
+          "차량 하드웨어와의 구체적인 통신 방식, API 명세, 구독 모델 여부는 스토어 정보만으로 확인되지 않음.",
+          "AI 해석을 통해 차량 제조사 API 연동 및 보안/안전성 확보가 필수적인 고난도 IoT 서비스라는 점이 도출됨."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 하드웨어 상태를 직관적인 모바일 대시보드로 시각화하여 사용자가 한눈에 파악하게 하는 구조.",
+          "원격 제어와 실시간 상태 모니터링을 결합하여 일상적 편의성을 극대화하는 사용자 흐름.",
+          "유지보수 일정 관리 및 서비스 예약으로 이어지는 끊김 없는(Seamless) 라이프스타일 연계 경험."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "HomeEco Hub (스마트 홈 가전 및 에너지 통합 관리 앱)",
+            "core_idea_ko": "가정 내 스마트 가전, 태양광 발전기, 홈 EV 충전기의 상태를 실시간 모니터링하고 원격으로 제어 및 스케줄링하여 에너지 효율을 극대화하는 통합 라이프스타일 IoT 앱.",
+            "what_to_keep_ko": "원격 제어, 실시간 상태 대시보드, 충전 상태 모니터링 및 예약 기능 등 차량 관리 앱의 핵심 IoT 제어 구조를 계승합니다.",
+            "what_to_change_ko": "단일 자동차 브랜드에 국한된 제어에서 벗어나, 멀티 브랜드 가전 및 홈 에너지 시스템을 통합하고 탄소 절감량 및 전기세 시뮬레이션 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 메인 대시보드에서 현재 집의 전력 소비량과 EV 충전 상태 확인 -> 원격으로 거실 에어컨 예약 설정 및 충전기 ECO 모드 활성화 -> 월간 에너지 절감 리포트 푸시 알림 수신.",
+            "key_features_ko": [
+              "멀티 디바이스 통합 대시보드 및 실시간 상태 모니터링",
+              "가전 및 충전기 원격 제어 및 스마트 스케줄링",
+              "실시간 전력 소비량 시각화 및 에너지 절감 리포트",
+              "기기 이상 감지 및 유지보수/필터 교체 알림"
+            ],
+            "solo_mvp_and_effort_ko": "MQTT 브로커와 Firebase를 활용해 가상 IoT 디바이스(시뮬레이터)의 상태 데이터를 연동하고, Flutter로 크로스플랫폼 대시보드 UI를 구현하는 수준으로 1인 개발 가능 (난이도 중).",
+            "strengths_limits_ko": "가정 내 에너지 절감이라는 실용적 가치가 높으나, 다양한 가전 제조사별 오픈 API나 표준 프로토콜(Matter 등) 연동의 한계가 존재함."
+          },
+          {
+            "title_ko": "RidePulse (개인형 모빌리티 통합 관리 및 정비 기록 앱)",
+            "core_idea_ko": "전동 킥보드, 전기 자전거, 일반 자전거 등 개인형 모빌리티(LEV) 소유자가 배터리 상태, 소모품 수명, 실시간 위치를 추적하고 정비를 관리하는 컴패니언 앱.",
+            "what_to_keep_ko": "배터리 잔량 및 상태 체크, 지도 기반 위치 추적, 부품 수명 관리 및 서비스(정비소) 예약 기능 계승.",
+            "what_to_change_ko": "자동차 대신 개인형 이동수단(LEV)에 맞추어 체인, 브레이크 패드, 타이어 마모도 같은 물리적 소모품 중심의 라이프사이클 관리와 주행 경로 기록 기능으로 특화.",
+            "mobile_use_or_play_ko": "라이딩 전 앱으로 전동 자전거 배터리 상태 및 타이어 점검 권고사항 확인 -> GPS 기반 주행 경로 기록 시작 -> 주행 후 브레이크 마모 경고 알림 수신 -> 주변 지정 정비소에 수리 예약 신청.",
+            "key_features_ko": [
+              "블루투스(BLE) 기반 모빌리티 텔레메트리 및 배터리 모니터링",
+              "부품별 마모도 및 교체 주기 자동 추적 시스템",
+              "GPS 기반 주행 로그 및 경로 계획 내비게이션",
+              "지역 정비소 위치 검색 및 간편 예약"
+            ],
+            "solo_mvp_and_effort_ko": "스마트폰 GPS와 수동 입력 기반의 소모품 기록 기능 우선 구현 후, BLE 통신 모듈을 점진적으로 추가하는 방식으로 1인 개발 타당함 (난이도 하~중).",
+            "strengths_limits_ko": "자전거 및 퍼스널 모빌리티 동호인층의 명확한 니즈를 충족하지만, 차량 제조사 앱처럼 하드웨어 제조사와의 공식 연동이 어려워 범용 BLE 센서 의존도가 높음."
+          },
+          {
+            "title_ko": "PetCare Link (반려동물 스마트 가전 통합 원격 케어 앱)",
+            "core_idea_ko": "자동 급식기, 스마트 급수기, 온습도 조절 펫하우스, 웨어러블 활동량 측정기 등 반려동물용 스마트 디바이스들을 하나의 앱으로 통합 제어하고 건강 상태를 관리하는 서비스.",
+            "what_to_keep_ko": "원격 제어, 실시간 환경 모니터링, 이상 징후 알림, 관련 서비스(동물병원/미용실) 예약 시스템 계승.",
+            "what_to_change_ko": "차량 관리에서 반려동물 케어로 대상 전환, 사료 잔량 및 반려동물 생체 데이터(활동량, 체온) 연동 및 수의사 상담 연계 기능 강화.",
+            "mobile_use_or_play_ko": "외출 중 앱을 통해 펫하우스 내부 온도 및 급식기 사료 잔량 확인 -> 원격으로 간식 토출 및 에어컨 온도 조절 -> 반려동물 활동량 저하 알림 수신 -> 제휴 동물병원 진료 예약.",
+            "key_features_ko": [
+              "반려동물 IoT 가전 멀티 제어 대시보드",
+              "사료/물 잔량 및 환경(온습도) 실시간 모니터링",
+              "활동량 및 생체 데이터 기반 건강 이상 알림",
+              "동물병원 및 펫시터 서비스 간편 예약"
+            ],
+            "solo_mvp_and_effort_ko": "가상 스마트 기기 API와 RESTful 서버를 구축하여 모바일 앱에서 원격 제어 및 푸시 알림을 테스트하는 구조로 1인 개발 가능 (난이도 중).",
+            "strengths_limits_ko": "반려동물 양육 인구의 높은 관여도로 몰입도가 크나, 다양한 반려동물 가전 브랜드 간 파편화된 SDK를 통합해야 하는 부담이 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어 모두 물리적 기기(가전/에너지, 퍼스널 모빌리티, 반려동물 스마트 기기)와 모바일 앱을 연동하는 원격 관리 및 상태 모니터링 경험을 공유합니다. 1안(HomeEco Hub)은 에너지 절감과 광범위한 홈 디바이스 연동이라는 확장성이 있으나 표준화 문제가 있으며, 2안(RidePulse)은 개인형 이동수단 라이더의 명확한 니즈를 타겟팅하나 BLE 하드웨어 연동 범위가 제한적입니다. 3안(PetCare Link)은 반려동물 시장의 높은 관여도를 활용하여 감성적 가치와 실용성을 동시에 제공하지만 기기 파편화 대응이 과제입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안(HomeEco Hub)은 원본 앱의 핵심인 '원격 제어, 상태 모니터링, 대시보드 관리' 구조를 가정용 스마트 디바이스와 에너지 관리 영역으로 가장 논리적으로 확장합니다. 차량이라는 고위험 하드웨어 대신 가정 내 IoT 기기와 충전기를 대상으로 하여 1인 개발자가 API 시뮬레이션 및 로컬 서버를 통해 MVP를 구현하기에 현실적이며, 최근 에너지 절감 트렌드와 결합하여 높은 실용성을 가집니다.",
+        "next_questions_ko": [
+          "개인 개발 환경에서 테스트할 수 있는 오픈소스 홈 IoT 플랫폼(예: Home Assistant)과의 연동 테스트 방안은 무엇인가?",
+          "다양한 제조사의 기기 상태 데이터를 표준화된 JSON 포맷으로 수집하기 위한 데이터 모델 설계안은 적절한가?",
+          "실시간 푸시 알림 및 원격 제어 명령 전송 시 지연 시간을 최소화하기 위한 MQTT 브로커 구축 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:48:27+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1490,
+        "candidatesTokenCount": 2245,
+        "totalTokenCount": 6093,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1490
+          }
+        ],
+        "thoughtsTokenCount": 2358,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.gm.chevrolet.nomad.ownership",
+        "product_kind": "app",
+        "selected_concept_title_ko": "HomeEco Hub (스마트 홈 가전 및 에너지 통합 관리 앱)",
+        "project_goal_and_audience_ko": "가정 내 스마트 가전, 홈 EV 충전기, 태양광 발전기의 상태를 실시간으로 모니터링하고 원격 제어 및 에너지 최적화를 원하는 1인 가구 및 스마트홈 사용자들을 위한 통합 라이프스타일 IoT 앱입니다. 사용자는 언제 어디서나 집안의 에너지 소비를 파악하고 가전 작동을 제어하여 전기세 절감과 친환경 생활의 편의를 동시에 누릴 수 있습니다.",
+        "source_relation_and_difference_ko": "원본 차량 관리 앱의 '원격 제어, 실시간 상태 대시보드, 충전 상태 모니터링 및 예약'이라는 핵심 IoT 제어 구조를 그대로 계승합니다. 차이점으로는 단일 자동차 브랜드 중심에서 벗어나 다양한 스마트 홈 가전과 홈 에너지 시스템을 통합 관리하며, 탄소 절감량 및 전기세 시뮬레이션 기능을 추가하여 확장성과 실용성을 높였습니다.",
+        "core_user_experience_ko": "사용자는 스마트폰 앱을 실행해 메인 대시보드에서 현재 집의 실시간 전력 소비량과 EV 충전 상태를 한눈에 파악합니다. 거실 에어컨이나 조명을 터치하여 원격으로 켜거나 끄고, 심야 전력 시간에 맞춰 EV 충전기 ECO 모드를 예약합니다. 시스템은 MQTT 브로커를 통해 가상 IoT 기기 상태를 실시간 동기화하고, 임계치 초과 시 푸시 알림을 발송하여 즉각적인 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "멀티 디바이스 통합 대시보드",
+            "user_action_and_behavior_ko": "사용자가 앱을 실행하면 등록된 모든 가전 및 에너지 설비의 상태(온도, 전력량, 작동 여부)가 카드 형태로 요약 표시됨. 터치 시 상세 제어 화면으로 즉시 전환.",
+            "practical_implementation_ko": "Flutter 기반 UI 구축, Provider/Riverpod을 이용한 로컬 상태 관리, Firebase Firestore를 통한 디바이스 메타데이터 동기화."
+          },
+          {
+            "feature_ko": "원격 제어 및 스마트 스케줄링",
+            "user_action_and_behavior_ko": "가전의 전원, 온도, 모드를 원격으로 변경하거나 특정 시간대 작동 예약을 설정하여 전력 효율을 최적화함.",
+            "practical_implementation_ko": "MQTT 프로토콜(HiveMQ 클라우드 등 무료 브로커 활용)을 통해 명령 토픽 발행 및 상태 토픽 구독 처리."
+          },
+          {
+            "feature_ko": "실시간 전력 소비량 시각화 및 리포트",
+            "user_action_and_behavior_ko": "일간/월간 전력 사용량 추이를 그래프로 확인하고, 예상 전기세 및 탄소 절감 효과를 수치로 제공받음.",
+            "practical_implementation_ko": "fl_chart 라이브러리를 활용한 커스텀 차트 렌더링, 로컬 SQLite에 일별 누적 데이터 캐싱 후 요약 집계."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "로그인 및 홈 대시보드 화면",
+            "contents_and_actions_ko": "현재 집의 총 전력 소비량, 태양광 발전량, 등록된 가전 기기 목록 요약 카드 표시. 기기 카드 터치 시 상세 제어 화면으로 이동."
+          },
+          {
+            "screen_ko": "기기 상세 제어 및 스케줄러 화면",
+            "contents_and_actions_ko": "선택한 가전(에어컨, EV 충전기 등)의 전원 조작, 온도 슬라이더 조절, 요일/시간대별 예약 스케줄 입력 및 저장."
+          },
+          {
+            "screen_ko": "에너지 통계 및 리포트 화면",
+            "contents_and_actions_ko": "시간대별/기기별 전력 사용량 막대/선 그래프 표시, 이번 달 예상 요금 및 절감 팁 안내."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발과 IoT 프로토콜 연동이 용이한 Flutter와 Dart를 메인 기술 스택으로 채택합니다. 백엔드 및 실시간 통신은 Firebase(인증, Firestore)와 가벼운 MQTT 브로커를 연동하여 서버 구축 비용을 최소화합니다. 대안으로는 React Native를 고려할 수 있으나, 풍부한 위젯 라이브러리와 원활한 차트 렌더링 성능을 고려하여 Flutter를 선택했습니다.",
+        "data_and_storage_ko": [
+          "User 데이터 객체: uid, email, home_id. Firebase Auth를 통해 앱 실행 시 읽고 인증 상태 유지.",
+          "Device 데이터 객체: device_id, name, type(AC, EV_CHARGER, LIGHT), status(on/off, power, temp). Firestore에 저장되며 상태 변경 시 MQTT를 통해 양방향 동기화.",
+          "EnergyLog 데이터 객체: log_id, timestamp, consumption_kwh. 로컬 SQLite에 시간별로 저장하여 오프라인 상태에서도 그래프 통계 조회 가능."
+        ],
+        "mvp_scope_ko": "가상 IoT 디바이스 3대(에어컨, 스마트 플러그, EV 충전기 시뮬레이터)를 등록하고, 메인 대시보드에서 전원 제어 및 실시간 상태 모니터링, 간단한 전력 사용량 그래프를 구현하는 범위로 한정합니다. 복잡한 서드파티 제조사 API 연동이나 자동화 룰 엔진은 MVP에서 제외하여 1인 개발자가 핵심 IoT 제어 루프를 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 UI 와이어프레임 제작",
+            "deliverable_and_check_ko": "Flutter 프로젝트 세팅, Firebase 연동, 대시보드 및 상세 제어 화면 UI 구현. 스태틱 데이터를 이용해 화면 간 이동 흐름 확인."
+          },
+          {
+            "stage_ko": "2단계: MQTT 통신 및 가상 디바이스 시뮬레이터 연동",
+            "deliverable_and_check_ko": "MQTT 클라이언트 패키지 도입, 로컬 PC에서 작동하는 파이썬 기반 가상 디바이스 시뮬레이터와 앱 간의 원격 제어 및 상태 반영 확인."
+          },
+          {
+            "stage_ko": "3단계: 데이터 시각화 및 로컬 스토리지 구현",
+            "deliverable_and_check_ko": "fl_chart를 이용한 전력 소비량 그래프 렌더링, SQLite를 이용한 로그 데이터 저장 및 통계 요약 기능 구현 및 테스트."
+          }
+        ],
+        "possible_extensions_ko": "Matter 표준 프로토콜 연동을 통한 실제 스마트홈 가전 확장, 위치 기반(Geofencing) 자동 외출 모드 전환, 가족 구성원 간 권한 공유 및 알림 분기 기능.",
+        "risks_and_open_decisions_ko": [
+          "실제 상용 가전사(삼성 SmartThings, LG ThinQ 등)의 폐쇄형 API 정책으로 인해 오픈 API 연동 시 기술적 제한이 발생할 수 있음 -> MVP 단계에서는 MQTT 시뮬레이터로 대체 검증 후 추후 개방형 표준(Matter) 적용 검토.",
+          "네트워크 불안정 환경에서 MQTT 연결 끊김 발생 시 사용자에게 노출되는 피드백 UX 명확화 필요.",
+          "1인 개발자가 클라우드 MQTT 브로커 유지 비용과 안정성을 관리하기 위한 적절한 무료 티어 서비스 선정 고민."
+        ],
+        "draft_status_ko": "본 문서는 'HomeEco Hub' 기획을 바탕으로 작성된 모바일 앱 개발 설계 초안이며, 실제 하드웨어 연동 테스트, 성능 최적화, 사용성 테스트는 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-21T04:48:44+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2233,
+        "candidatesTokenCount": 1918,
+        "totalTokenCount": 7172,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2233
+          }
+        ],
+        "thoughtsTokenCount": 3021,
+        "serviceTier": "standard"
+      }
     }
   }
 }

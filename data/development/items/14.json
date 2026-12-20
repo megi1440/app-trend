@@ -39595,6 +39595,349 @@
         "thoughtsTokenCount": 3463,
         "serviceTier": "standard"
       }
+    },
+    "apple:6768545062": {
+      "app_key": "apple:6768545062",
+      "name": "TranslateAll: Live Translator",
+      "developer": "Aurora Borealis Culture Media Limited",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/translateall-live-translator/id6768545062?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6768545062",
+        "product_kind": "app",
+        "original_experience_ko": "텍스트, 음성, 카메라를 활용하여 언어 장벽을 즉각적으로 해소하는 실시간 번역 유틸리티 앱입니다. 일상 대화, 여행, 메뉴판 해독 등 다양한 상황에서 직관적인 도구로 활용되도록 설계되었습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 텍스트 입력, 음성 인식, 카메라 OCR 번역 기능이 제공됨을 확인했습니다.",
+          "Apple의 네이티브 온디바이스 기술을 언급하고 있으나 Android 플랫폼 확장 시의 구체적인 번역 엔진이나 오프라인 모드 지원 여부는 명시되지 않았습니다.",
+          "구독 결제 시스템의 백엔드 연동 방식과 일일 사용량 제한의 기술적 구현 방법은 미확인 상태입니다."
+        ],
+        "valuable_elements_ko": [
+          "복잡한 메뉴나 설정을 배제하고 번역이라는 단일 목적에 집중한 직관적이고 간결한 UI/UX",
+          "텍스트, 음성, 카메라라는 다중 입력 방식을 통해 사용자의 다양한 상황(읽기, 말하기, 보기)에 즉각 대응하는 접근성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로컬리얼: 실시간 대화 번역 메신저",
+            "core_idea_ko": "단발성 번역을 넘어, 서로 다른 언어를 사용하는 사용자들이 실시간으로 메시지를 주고받을 때 각자의 모국어로 자동 변환되어 표시되는 대화형 소통 앱입니다.",
+            "what_to_keep_ko": "원작의 음성 및 텍스트 실시간 번역 인터페이스와 직관적인 조작 흐름을 계승합니다.",
+            "what_to_change_ko": "일회성 번역 조회를 넘어, 대화 기록이 히스토리로 남고 상대방의 언어가 내 언어로 실시간 동기화되는 양방향 채팅 룸 구조로 전면 확장합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 대화방 개설 -> 마이크로 한국어로 말하거나 타이핑 -> 상대방 화면에는 현지 언어로 즉각 번역된 말풍선과 음성이 출력됨",
+            "key_features_ko": [
+              "양방향 실시간 말풍선 번역 동기화",
+              "음성 입력 및 텍스트 하이브리드 입력 지원",
+              "대화 맥락 유지를 위한 히스토리 저장소"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 로컬 번역 API와 웹소켓 기반의 간단한 채팅 서버를 연동하여 구현 가능하며, 난이도는 보통 수준입니다.",
+            "strengths_limits_ko": "소통의 연속성이 높아 리텐션 확보에 유리하나, 실시간 동기화 서버 유지 비용과 네트워크 지연 문제가 약점입니다."
+          },
+          {
+            "title_ko": "스냅메뉴: AR 미식 가이드",
+            "core_idea_ko": "해외 여행 및 외국어 식당에서 카메라로 메뉴판을 비추면 번역뿐만 아니라 음식의 실제 사진, 주요 식재료, 알러지 주의 태그를 증강현실(AR) 형태로 오버레이해주는 특화 유틸리티입니다.",
+            "what_to_keep_ko": "카메라를 통한 실시간 텍스트 인식(OCR)과 즉각적인 화면 오버레이 번역의 핵심 경험을 유지합니다.",
+            "what_to_change_ko": "단순 문자 번역에 그치지 않고, 요리 이름과 매칭되는 음식 데이터베이스 및 시각적 태그를 결합하여 실용성을 극대화합니다.",
+            "mobile_use_or_play_ko": "카메라 실행 후 외국어 메뉴판 촬영 -> 인식된 메뉴에 번역과 함께 '매운맛', '해산물 포함' 아이콘이 화면에 즉시 표시됨 -> 터치 시 상세 설명 확인",
+            "key_features_ko": [
+              "AR 기반 메뉴판 실시간 텍스트 및 아이콘 오버레이",
+              "식재료 및 알러지 위험 요소 자동 태깅 시스템",
+              "사용자 미식 노트 및 즐겨찾기 저장"
+            ],
+            "solo_mvp_and_effort_ko": "모바일 카메라 프레임워크와 로컬 음식 JSON 데이터베이스를 활용하여 구현할 수 있으며, 서버 부담이 적어 1인 개발에 용이합니다.",
+            "strengths_limits_ko": "여행이라는 명확한 타겟 상황에서 강력한 유용성을 발휘하지만, 타 도메인으로의 확장성이 제한적입니다."
+          },
+          {
+            "title_ko": "글로벌 노트: 번역 어휘 수집기",
+            "core_idea_ko": "외국어 문서나 대화를 번역하면서 자연스럽게 마주친 모르는 표현을 원클릭으로 개인 단어장에 수집하고, 맞춤형 퀴즈로 복습하는 어학 학습 연계 앱입니다.",
+            "what_to_keep_ko": "텍스트 및 음성 입력 기반의 빠르고 간편한 번역 조회 기능을 그대로 계승합니다.",
+            "what_to_change_ko": "일회성 소비되는 번역 결과를 개인화된 학습 자산으로 자동 전환하여, 유틸리티를 넘어 어학 학습 습관을 형성하도록 규칙을 바꿉니다.",
+            "mobile_use_or_play_ko": "외국어 문장을 번역 -> 결과 화면의 '단어장에 추가' 버튼 터치 -> 귀가 길에 알림으로 전달되는 맞춤형 플래시카드 퀴즈 풀기",
+            "key_features_ko": [
+              "원클릭 번역-단어장 자동 연동",
+              "문맥 기반 맞춤형 플래시카드 퀴즈 생성",
+              "오답 노트 및 주기적 복습 알림 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 데이터베이스(Room)를 활용한 저장소 구축과 기본 퀴즈 UI 구현으로 1인 개발이 매우 수월하며 서버 비용이 거의 들지 않습니다.",
+            "strengths_limits_ko": "유틸리티의 단점을 보완해 지속적인 앱 실행을 유도할 수 있으나, 사용자가 학습 동기를 유지해야 하는 마케팅 과제가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "1안은 실시간 소통 중심의 메신저 확장으로 범용성과 몰입도가 높지만 서버 관리 부담이 있고, 2안은 여행/식당이라는 특정 상황에서 강력한 편의성을 제공하나 활용 범위가 좁으며, 3안은 번역을 어학 학습으로 연결하여 리텐션을 높이기에 유리하지만 학습 유도가 필요합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "번역 유틸리티 앱의 고질적인 한계인 낮은 일상 리텐션 문제를 '학습 노트'라는 명확한 가치로 해결할 수 있으며, 서버 구축 부담이 적어 1인 개발자가 완성도 높은 MVP를 안정적으로 구현하기에 가장 적합하기 때문입니다.",
+        "next_questions_ko": [
+          "1인 개발 환경에서 오프라인 환경을 지원하기 위한 경량 온디바이스 번역 모델의 적용 가능 여부",
+          "번역 API 호출 비용을 절감하기 위한 캐싱 및 무료 API 연동 한계 검토",
+          "학습 퀴즈 기능이 유틸리티 사용자의 기본 기대 흐름을 방해하지 않는 UI 배치 방안"
+        ]
+      },
+      "brief_at": "2026-12-21T04:46:39+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1666,
+        "candidatesTokenCount": 1798,
+        "totalTokenCount": 7885,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1666
+          }
+        ],
+        "thoughtsTokenCount": 4421,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6768545062",
+        "product_kind": "app",
+        "selected_concept_title_ko": "글로벌 노트: 번역 어휘 수집기",
+        "project_goal_and_audience_ko": "해외 여행자, 외국어 원서 독서가, 어학 학습자를 대상으로 하며, 단순한 일회성 번역 검색을 넘어 일상 속에서 마주친 외국어 표현을 개인 어학 자산으로 자동 수집하고 복습하게 만드는 모바일 어학 학습 연계 앱입니다.",
+        "source_relation_and_difference_ko": "원작의 핵심 경험인 텍스트·음성·카메라 기반의 빠르고 직관적인 번역 조회 기능을 그대로 유지하면서, 번역 결과를 일회성 소비로 끝나지 않고 원클릭으로 개인 단어장에 적재하고 맞춤형 퀴즈로 연결하는 학습 습관 형성 루프를 새롭게 추가했습니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행해 외국어 문장을 텍스트 입력, 음성 대화, 카메라 촬영으로 번역하고, 번역 결과 화면에서 마음에 드는 표현의 단어장 추가 버튼을 누릅니다. 시스템은 해당 원문, 번역문, 문맥 정보를 로컬 DB에 저장하고, 사용자가 설정한 시간에 맞춰 맞춤형 플래시카드 퀴즈 알림을 제공하여 자연스럽게 복습을 유도합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "다중 입력 번역 및 원클릭 단어장 저장",
+            "user_action_and_behavior_ko": "사용자가 텍스트, 음성, 카메라로 외국어를 입력해 번역 결과를 확인한 뒤, 결과 카드 우측의 북마크 및 단어장 추가 아이콘을 터치하면 단어와 문맥이 즉시 저장되고 토스트 메시지로 확인됨.",
+            "practical_implementation_ko": "기존 번역 API 연동 결과를 UI State로 관리하고, 버튼 클릭 시 ViewModel을 통해 Room DB의 VocabularyEntity에 비동기로 삽입."
+          },
+          {
+            "feature_ko": "문맥 기반 플래시카드 퀴즈",
+            "user_action_and_behavior_ko": "저장된 단어장 데이터를 바탕으로 랜덤 객관식 또는 카드 뒤집기 형태의 퀴즈 화면이 구성되며, 사용자가 정답을 맞히면 숙련도 지표가 상승함.",
+            "practical_implementation_ko": "Room DB에서 최근 학습일과 숙련도 점수가 낮은 항목을 쿼리하여 퀴즈 세트를 동적으로 생성하고, 간단한 카드 전환 애니메이션으로 구현."
+          },
+          {
+            "feature_ko": "주기적 복습 알림 시스템",
+            "user_action_and_behavior_ko": "사용자가 지정한 시간에 푸시 알림이 발송되어 오늘의 미니 퀴즈 풀기로 유도하며, 앱 리텐션을 높이는 가치를 제공.",
+            "practical_implementation_ko": "Android WorkManager를 활용하여 일정한 주기로 로컬 DB를 조회하고, 복습 대상 단어가 존재할 경우 Local Notification을 트리거."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "번역 및 입력 홈 화면",
+            "contents_and_actions_ko": "텍스트 입력창, 마이크 버튼, 카메라 모드 진입 버튼 배치. 번역 결과가 실시간 표시되며 하단에 단어장에 추가 버튼 제공."
+          },
+          {
+            "screen_ko": "개인 단어장 노트 화면",
+            "contents_and_actions_ko": "저장된 단어 및 번역문 목록 조회, 검색 및 필터링 기능, 개별 항목 삭제 및 상세 문맥 확인."
+          },
+          {
+            "screen_ko": "플래시카드 퀴즈 화면",
+            "contents_and_actions_ko": "카드를 넘기거나 보기 중 선택하여 정답 여부를 판정하고, 결과 요약 및 단어 숙련도 업데이트 처리."
+          }
+        ],
+        "implementation_approach_ko": "Android Native인 Kotlin과 Jetpack Compose를 채택하여 간결하고 반응성 높은 UI를 구현합니다. 데이터베이스는 가볍고 안정적인 Room DB를 사용하며, 외부 서버 없이 온디바이스 처리를 우선하여 1인 개발자의 인프라 비용과 서버 관리 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "VocabularyEntity: id, originalText, translatedText, contextNote, masteryLevel, createdAt, lastReviewedAt 필드를 포함하며 Room DB를 통해 로컬에 영구 저장.",
+          "QuizLogEntity: logId, vocabularyId, isCorrect, reviewedAt 필드를 포함하며 퀴즈 히스토리 추적 및 숙련도 계산에 활용.",
+          "UserPreferenceData: SharedPreferences 또는 DataStore를 활용하여 알림 시간 설정 및 학습 목표치 저장."
+        ],
+        "mvp_scope_ko": "텍스트 입력 번역 기능, 원클릭 단어장 저장, 그리고 기본 플래시카드 퀴즈 화면까지만 MVP 범위로 정의합니다. 카메라 OCR이나 고급 음성 인식 등 복잡한 부가 기능은 후속 버전으로 미루어 초기 개발 속도를 극대화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 셋업 및 UI 레이아웃 구현",
+            "deliverable_and_check_ko": "Compose 기반의 메인 번역 화면 및 단어장 탭 네비게이션 구조 완성. 더미 데이터로 화면 전환 확인."
+          },
+          {
+            "stage_ko": "번역 연동 및 Room DB 저장 모듈 개발",
+            "deliverable_and_check_ko": "번역 결과 출력 후 단어장 추가 시 Room DB에 데이터가 정상 적재되고 단어장 목록에 반영되는지 로그 및 UI로 확인."
+          },
+          {
+            "stage_ko": "플래시카드 퀴즈 및 알림 로직 구현",
+            "deliverable_and_check_ko": "단어장 데이터를 활용한 퀴즈 풀이 화면 작동 및 WorkManager 기반 로컬 알림 트리거 테스트."
+          }
+        ],
+        "possible_extensions_ko": "클라우드 동기화, AI 기반 맞춤형 예문 자동 생성, 음성 발음 듣기 기능, 위젯을 통한 홈 화면 단어 복습 기능 등.",
+        "risks_and_open_decisions_ko": [
+          "번역 품질 및 API 호출 비용 문제: 초기 MVP 단계에서는 무료 오픈소스 번역 API 또는 온디바이스 번역 라이브러리를 활용해 비용을 절감하는 방안 검토.",
+          "사용자 학습 동기 유지: 알림 푸시와 간단한 게이미피케이션을 도입했으나, 실제 이탈률을 낮추기 위한 UI적 장치는 추가 검증 필요.",
+          "카메라 OCR 구현 복잡도: MVP 범위에서 제외했으나 향후 추가 시 카메라 라이브러리 연동 난이도 조절 필요."
+        ],
+        "draft_status_ko": "본 문서는 글로벌 노트 번역 어휘 수집기 앱의 1인 모바일 개발을 위한 개념 설계 초안으로, 실제 코딩이나 사용자 테스트가 완료되지 않은 기획 단계의 산출물입니다."
+      },
+      "plan_at": "2026-12-21T04:46:56+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2238,
+        "candidatesTokenCount": 1697,
+        "totalTokenCount": 6827,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2238
+          }
+        ],
+        "thoughtsTokenCount": 2892,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.novopdf.pdfreader.scan.document": {
+      "app_key": "google:com.novopdf.pdfreader.scan.document",
+      "name": "NovoPDF: PDF Scanner & Reader",
+      "developer": "Mee Game Inc",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.novopdf.pdfreader.scan.document&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.novopdf.pdfreader.scan.document",
+        "product_kind": "app",
+        "original_experience_ko": "문서 스캔부터 편집, 병합, 서명, 뷰어 기능까지 하나의 앱에서 처리하여 종이 문서를 디지털 파일로 통합 관리하는 생산성 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 카메라 기반 문서 스캔, 자르기/회전/필터, 파일 병합 및 분할, 터치 서명, 다양한 포맷(PDF, Word 등) 뷰어 및 정리 기능이 지원됨을 확인했습니다.",
+          "OCR(광학 문자 인식) 기능의 탑재 여부와 클라우드 동기화 방식 등 세부 아키텍처는 스토어 정보만으로는 명확히 확인되지 않는 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "물리적 문서나 사진을 촬영하여 즉시 디지털화하고, 여러 장을 하나의 PDF로 묶거나 서명하는 일련의 작업 흐름이 단절 없이 이어집니다.",
+          "파일 포맷 필터링과 정렬을 통한 직관적인 문서 보관함 구조는 파일 탐색의 피로도를 낮춰줍니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "빌바인더: 스마트 경비 리포트 스캐너",
+            "core_idea_ko": "일반적인 문서 스캐너를 넘어, 프리랜서와 직장인의 영수증 및 지출 증빙 관리에 특화되어 스캔된 영수증의 금액과 날짜를 자동 추출하고 월간 경비 보고서 PDF로 자동 취합·서명하는 생산성 앱입니다.",
+            "what_to_keep_ko": "카메라를 통한 문서 캡처, 다중 페이지 병합, 터치 서명 및 PDF 저장이라는 핵심 입력/출력 흐름을 계승합니다.",
+            "what_to_change_ko": "단순한 파일 보관을 넘어, OCR을 통한 자동 텍스트 인식으로 경비 항목(금액, 날짜, 상호)을 분류하고 회계용 양식에 맞춰 자동 정렬하는 지능형 규칙을 결합합니다.",
+            "mobile_use_or_play_ko": "사용자가 지출 영수증을 촬영하면 앱이 자동으로 영역을 인식하고 날짜와 금액을 추출하여 리스트업한 뒤, '월간 보고서 생성'을 누르면 서명이 포함된 공식 지출결의서 PDF가 완성됩니다.",
+            "key_features_ko": [
+              "영수증 특화 자동 에지 컷팅 및 텍스트(OCR) 필드 추출",
+              "카테고리별/월별 자동 그룹화 및 경비 리포트 PDF 빌더",
+              "자주 사용하는 결재 서명 템플릿 저장 및 원터치 날인"
+            ],
+            "solo_mvp_and_effort_ko": "기본 카메라 촬영 및 뷰어 기능에 오픈소스 OCR 라이브러리(또는 모바일 기본 비전 API)를 연동하여 영수증 인식 기능을 구현하며, 1인 개발 시 UI 복잡도를 줄이고 로컬 DB 저장 위주로 MVP를 구성합니다.",
+            "strengths_limits_ko": "직장인과 프리랜서의 명확한 페인 포인트(경비 정산)를 해결하지만, OCR 인식률의 정확도 확보와 다양한 영수증 포맷 대응에 추가 테스트 공수가 필요합니다."
+          },
+          {
+            "title_ko": "노트스캔 스터디: 강의 노트 바인더 및 요약 메이커",
+            "core_idea_ko": "학생들을 대상으로 칠판 판서, 출력물, 교과서 페이지 등 흩어진 수업 사진을 촬영해 하나의 과목별 스터디 바인더로 묶고, 핵심 키워드를 추출해 복습용 요약 노트를 자동 생성하는 학습 보조 앱입니다.",
+            "what_to_keep_ko": "갤러리 또는 카메라 사진을 선택해 순서를 정렬하고 하나의 문서로 병합하는 파일 결합 아키텍처를 그대로 유지합니다.",
+            "what_to_change_ko": "일반 문서 읽기 기능 대신, 스캔된 노트 페이지에서 중요 키워드를 하이라이트하고 간단한 퀴즈나 요약 카드를 생성하는 학습 중심의 후처리 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "학생이 수업 중 촬영한 여러 장의 필기 사진을 앱에 불러와 순서를 맞춘 뒤 병합하면, 앱이 챕터별 스터디 바인더를 생성하고 하단에 주요 용어 정리 리스트를 요약해 줍니다.",
+            "key_features_ko": [
+              "과목별/단원별 다중 페이지 스터디 바인더 구조",
+              "스캔된 텍스트 기반 핵심 키워드 자동 하이라이트",
+              "학습자 주석 및 펜 플러그인 작성 기능"
+            ],
+            "solo_mvp_and_effort_ko": "파일 병합과 PDF 뷰어 기본 모듈에 간단한 텍스트 추출 및 메모 레이어를 얹는 방식으로, 1인 개발 시 복잡한 학습 알고리즘보다 UI 직관성에 집중해 빠르게 구현할 수 있습니다.",
+            "strengths_limits_ko": "학생 타겟층의 일상적 학습 보조 도구로 유용하나, 기존 노션이나 에버노트 등 대형 노트 앱과의 차별성을 증명하기 위한 뚜렷한 스캔 특화 장점이 필요합니다."
+          },
+          {
+            "title_ko": "서명잇다: 계약서 템플릿 및 모바일 서명 스튜디오",
+            "core_idea_ko": "소상공인과 프리랜서가 자주 쓰는 표준 계약서 양식을 내장하고, 카메라로 실물 계약서 사본을 스캔하거나 템플릿을 불러와 간편하게 빈칸을 채우고 다중 서명을 완료하는 비대면 계약 관리 앱입니다.",
+            "what_to_keep_ko": "문서 내 서명 배치, 크기 조정, 내 서명 저장 기능과 PDF 뷰어/공유 기능을 계승하여 문서 완성도를 높입니다.",
+            "what_to_change_ko": "단순 파일 서명에서 벗어나 계약서 필드(이름, 날짜, 금액 등) 템플릿 입력 기능과 서명 요청 링크 생성 등 거래 중심의 사용 흐름으로 확장합니다.",
+            "mobile_use_or_play_ko": "사용자가 표준 계약서 템플릿을 선택하거나 종이 계약서를 스캔한 후, 빈칸에 내용을 입력하고 저장된 내 서명을 드래그하여 배치한 뒤 PDF로 상대방에게 공유합니다.",
+            "key_features_ko": [
+              "표준 계약서 템플릿 라이브러리 및 변수 입력 폼",
+              "저장된 서명(최대 5개 이상)의 프리셋 배치 및 투명도 조절",
+              "서명 완료된 문서의 보안 암호화 및 원클릭 공유"
+            ],
+            "solo_mvp_and_effort_ko": "문서 뷰어 및 이미지 오버레이 서명 기능을 확장하여 템플릿 텍스트 렌더링 로직을 추가하는 수준으로, 1인 개발 시 PDF 파싱 및 서명 좌표 저장 로직에 집중하여 구현합니다.",
+            "strengths_limits_ko": "계약 및 서명이 빈번한 소상공인에게 실용성이 높지만, 법적 효력이나 보안 암호화 수준에 대한 신뢰도 확보가 주요 과제입니다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원본의 '스캔-편집-서명-정리'라는 공통 유전자를 공유하면서도, 각각 경비 정산(빌바인더), 학습 노트(노트스캔 스터디), 계약 서명(서명잇다)이라는 구체적인 도메인 페인 포인트를 해결합니다. 빌바인더는 명확한 금전적 효용으로 전환율이 높고, 노트스캔은 범용 학생층을 타겟으로 하며, 서명잇다는 비즈니스 거래에 집중합니다. 세 기획 모두 1인 개발자가 핵심 모듈(카메라 스캔, PDF 병합, 오버레이 서명)을 재사용하여 구현할 수 있으나, 도메인 특화 기능의 완성도가 성공 여부를 결정합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "빌바인더는 원본의 문서 스캔 및 서명 기능을 가장 실용적인 금전 관리 맥락(경비 정산)에 결합하여 사용자의 명확한 지불 의사나 지속 사용 동기를 이끌어낼 수 있습니다. OCR 및 리포트 자동화라는 명확한 차별점이 있어 범용 PDF 스캐너들과의 경쟁에서 뚜렷한 포지셔닝이 가능하며, 1인 개발 시 로컬 중심의 MVP로 빠르게 검증할 수 있습니다.",
+        "next_questions_ko": [
+          "모바일 기기에서 온디바이스 OCR을 처리할 때 속도와 정확도를 담보할 수 있는 최적의 라이브러리 조합은 무엇인가?",
+          "생성된 경비 보고서 PDF를 사용자의 로컬 저장소 외에 어떤 방식으로 안전하게 백업하거나 외부로 전송할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:54:47+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 2041,
+        "candidatesTokenCount": 2183,
+        "totalTokenCount": 7882,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2041
+          }
+        ],
+        "thoughtsTokenCount": 3658,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.novopdf.pdfreader.scan.document",
+        "product_kind": "app",
+        "selected_concept_title_ko": "빌바인더: 스마트 경비 리포트 스캐너",
+        "project_goal_and_audience_ko": "이동이 잦은 직장인, 프리랜서, 개인사업자를 대상으로 하며, 흩어져 있는 지출 영수증을 손쉽게 스캔·디지털화하고 자동으로 금액과 날짜를 추출하여 월간 경비 리포트 PDF로 신속하게 정리할 수 있는 모바일 생산성 앱입니다. 영수증 수작업 정산의 번거로움을 덜어주는 명확한 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 카메라 문서 캡처, 다중 페이지 병합, 서명 및 PDF 저장이라는 핵심 입력/출력 흐름을 그대로 계승합니다. 차별점으로는 단순 파일 보관을 넘어, OCR을 통한 영수증 자동 텍스트 파싱과 회계용 월간 지출결의서 양식 자동 생성 기능을 결합하여 경비 정산 효율성을 극대화했습니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행해 카메라로 영수증을 촬영하면, 시스템이 실시간으로 영수증 영역을 감지하고 모서리를 잘라낸 뒤 OCR을 통해 금액, 날짜, 상호명을 추출하여 리스트에 등록합니다. 사용자는 추출된 정보를 확인 및 수정하고 '월간 리포트 생성' 버튼을 눌러 저장된 서명을 원터치로 날인한 공식 경비 리포트 PDF를 즉시 생성하고 공유할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "영수증 특화 자동 에지 컷팅 및 OCR 추출",
+            "user_action_and_behavior_ko": "카메라로 영수증을 비추면 자동 감지 및 촬영 후, 앱 내 비전 처리 모듈이 영수증 윤곽을 자르고 텍스트를 분석해 금액·날짜·상호 필드를 자동 채웁니다. 사용자는 필요 시 수동으로 수정할 수 있습니다.",
+            "practical_implementation_ko": "Jetpack CameraX 라이브러리와 모바일 기본 Vision API 또는 가벼운 온디바이스 OCR 라이브러리를 연동하여 장치 내부에서 에지 검출 및 텍스트 파싱을 처리합니다."
+          },
+          {
+            "feature_ko": "월간 경비 리포트 자동 빌더 및 서명 날인",
+            "user_action_and_behavior_ko": "선택한 월의 영수증 목록을 합산하여 총 지출액을 계산하고, 회계용 표 양식의 PDF 문서로 자동 컴파일합니다. 사용자가 등록한 서명을 원터치로 배치하여 최종 문서를 확정합니다.",
+            "practical_implementation_ko": "Android PdfDocument API를 활용하여 사전에 정의된 표 형태의 레이아웃 템플릿에 파싱된 텍스트와 이미지 데이터를 동적으로 렌더링하고 PDF 파일로 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 월별 경비 대시보드",
+            "contents_and_actions_ko": "이번 달 누적 지출 요약 카드, 최근 스캔한 영수증 목록 표시, 하단 중앙의 '영수증 스캔' 및 '리포트 생성' 진입 버튼 제공."
+          },
+          {
+            "screen_ko": "카메라 촬영 및 텍스트 검토 화면",
+            "contents_and_actions_ko": "카메라 뷰파인더 및 자동 에지 감지 가이드라인 표시, 촬영 후 추출된 금액·날짜·상호 필드의 검토 및 수정 입력 폼."
+          },
+          {
+            "screen_ko": "리포트 미리보기 및 서명 날인 화면",
+            "contents_and_actions_ko": "컴파일된 월간 경비 리포트 PDF 미리보기, 저장된 서명 선택 및 위치 지정 후 'PDF 내보내기 및 공유' 실행."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin) 환경을 채택합니다. 카메라 제어와 실시간 이미지 처리 작업에서 최적의 성능과 매끄러운 UI 반응 속도를 보장하기 때문입니다. 핵심 모듈은 카메라 캡처 모듈, 온디바이스 OCR 파싱 모듈, PDF 렌더링 모듈로 분리하며, 로컬 데이터 관리를 위해 Room DB를 채택하여 인터넷 연결 없이도 오프라인에서 안전하게 데이터를 저장합니다.",
+        "data_and_storage_ko": [
+          "ReceiptEntity: id(PK), imagePath(로컬 이미지 경로), storeName(상호명), totalAmount(금액), expenseDate(날짜), isSigned(서명 여부). Room DB를 통해 로컬 영구 저장.",
+          "SignatureEntity: id(PK), signatureImageUri(서명 이미지 파일 경로), createdAt(생성일). 사용자의 서명 템플릿 최대 5개 로컬 저장.",
+          "MonthlyReportEntity: id(PK), yearMonth(연월), totalSum(합계 금액), pdfPath(생성된 PDF 파일 경로). 리포트 생성 시점에 PDF 파일 빌드 후 저장."
+        ],
+        "mvp_scope_ko": "카메라 촬영, 기본 OCR 영수증 데이터 자동 추출(금액/날짜), 간단한 수동 수정, 단일 월간 경비 PDF 생성 및 공유 기능까지를 MVP 범위로 설정합니다. 클라우드 자동 동기화나 다국어 통화 환산 등 부가 기능은 제외하여 1인이 빠르고 안정적으로 핵심 가치를 구현할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 구조 및 카메라 캡처 구현",
+            "deliverable_and_check_ko": "CameraX를 이용한 기본 촬영 기능 및 로컬 파일 저장소 연동 구현. 앱 내에서 촬영한 영수증 이미지가 로컬 저장소에 정상 저장되는지 확인."
+          },
+          {
+            "stage_ko": "OCR 파싱 및 Room DB 연동",
+            "deliverable_and_check_ko": "비전 API 연동으로 이미지에서 날짜 및 금액 텍스트 추출 로직 구현. 추출된 값이 영수증 객체로 Room DB에 정상 저장 및 조회되는지 확인."
+          },
+          {
+            "stage_ko": "PDF 리포트 생성 및 서명 기능 구현",
+            "deliverable_and_check_ko": "PdfDocument API를 이용해 데이터 리스트를 표 형태의 PDF로 렌더링하고, 터치 서명을 합성하여 공유 기능이 원활히 작동하는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "향후 구글 드라이브 등 클라우드 스토리지 백업, 법인카드 엑셀(CSV) 내보내기 기능, AI 기반 지출 카테고리 자동 분류 고도화.",
+        "risks_and_open_decisions_ko": [
+          "모바일 온디바이스 OCR의 구겨진 영수증 인식률 한계 및 이에 대한 예외 처리 UI 대안 검토 필요.",
+          "다양한 영수증 양식(길이, 폰트 차이)에 따른 정규식 파싱의 정확도 검증 필요.",
+          "서명 및 PDF 생성 시 화면 해상도에 따른 렌더링 깨짐 현상 방지 대책 마련."
+        ],
+        "draft_status_ko": "본 문서는 실제 제품 구현 및 사용자 필드 테스트, OCR 정확도 성능 측정이 완료되지 않은 1인 개발용 설계 초안입니다."
+      },
+      "plan_at": "2026-12-21T04:55:03+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2779,
+        "candidatesTokenCount": 1795,
+        "totalTokenCount": 7155,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2779
+          }
+        ],
+        "thoughtsTokenCount": 2581,
+        "serviceTier": "standard"
+      }
     }
   }
 }

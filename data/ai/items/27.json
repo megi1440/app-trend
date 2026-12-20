@@ -19598,6 +19598,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:com.flyingcat.spades": {
+      "app_key": "google:com.flyingcat.spades",
+      "name": "Spades - Classic Card Game",
+      "developer": "Mouse Games",
+      "source": "google",
+      "country": "US",
+      "category": "game_card",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flyingcat.spades&hl=en&gl=US",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Welcome to the ultimate classic spades card game on Google Play! Whether you're a seasoned spades player or a newcomer, this game offers you a great experience with gorgeous graphics and fully customizable gameplay. Bid, take tricks, strategize with your partner and win chips. Feel the thrill and catch your lucky break! Play now to advance your skills, gain experience, make new friends and become the best Spades player ever! Spades is one of the traditional trick-taking classic card games like Bid Whist, Hearts, Euchre & Canasta, but this game is played in pairs in which spades is always the trump. Spades Features: - Hop into the classic Spades card gameplay you love - Smart and adaptive partner and opponents AI - Breathtakingly realistic graphics and Beautiful Design - Outstanding card animations - Customizable background and cards - Play with or without Sandbag penalty - Play with or without Blind NIL - Drop-in-drop-out gameplay means Spades is ready to play whenever you are Precision, strategy and good planning will be key to master the game!",
+      "analysis": {
+        "app_key": "google:com.flyingcat.spades",
+        "summary_ko": "전통적인 트릭 테이킹 카드 게임인 Spades를 모바일에서 즐길 수 있는 게임입니다. 파트너와 협력하여 전략을 세우고 승리하는 것이 목표입니다. 다양한 커스터마이징 옵션과 AI 대전 기능을 제공합니다.",
+        "features_ko": [
+          "파트너와 팀을 이루어 진행하는 클래식 Spades 규칙을 따릅니다.",
+          "상황에 적응하는 스마트한 AI 파트너 및 상대와 대전할 수 있습니다.",
+          "배경과 카드 디자인을 사용자의 취향대로 변경할 수 있습니다.",
+          "Sandbag 페널티나 Blind NIL 등 다양한 규칙 옵션을 선택할 수 있습니다.",
+          "언제든 게임을 시작하고 나갈 수 있는 유연한 플레이 환경을 제공합니다."
+        ],
+        "noteworthy_ko": "전통적인 카드 게임의 규칙을 모바일 환경에 맞게 최적화한 점이 흥미롭습니다. 특히 AI의 전략적 판단과 커스터마이징 요소가 게임의 깊이를 더해줍니다.",
+        "development_ko": "카드 게임의 핵심인 턴제 로직과 승패 판정 시스템이 중요합니다. AI의 전략적 판단을 위한 알고리즘 설계와 다양한 규칙 옵션을 처리하는 유연한 구조가 필요합니다. 카드 애니메이션과 UI의 반응성이 게임의 완성도를 결정합니다.",
+        "idea_ko": "AI의 전략을 사용자가 직접 설정하거나 학습시킬 수 있는 기능을 추가하면 차별화될 것입니다.",
+        "highlights_ko": [
+          "전통적인 Spades 규칙을 충실히 구현하여 정통성을 유지합니다.",
+          "다양한 규칙 옵션과 커스터마이징으로 개인화된 플레이가 가능합니다."
+        ],
+        "systems_ko": [
+          "카드 게임 턴제 로직 및 규칙 엔진",
+          "AI 전략 판단 알고리즘",
+          "카드 애니메이션 및 UI 시스템",
+          "게임 상태 저장 및 데이터 관리",
+          "사용자 설정 및 옵션 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "카드 게임의 규칙은 복잡하며, AI의 전략적 판단을 구현하는 것은 높은 난이도를 요구합니다. 다양한 규칙 옵션을 모두 처리하는 시스템 설계가 매우 까다롭습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 카드 게임 로직",
+            "카드 드래그 및 배치 기능",
+            "승패 판정 시스템"
+          ],
+          "defer": [
+            "고급 AI 전략",
+            "다양한 커스터마이징 옵션"
+          ],
+          "risks": [
+            "AI의 전략적 완성도 부족",
+            "복잡한 규칙 처리의 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "전략 공유 커뮤니티",
+            "concept": "자신만의 전략을 공유하고 다른 사용자의 전략을 불러와 AI에 적용하는 기능입니다.",
+            "first_step": "전략 데이터를 JSON으로 저장하고 불러오는 기능 구현."
+          },
+          {
+            "title": "카드 게임 튜토리얼",
+            "concept": "초보자를 위해 게임 상황별로 최선의 수를 제안해주는 튜토리얼 모드입니다.",
+            "first_step": "상황별 추천 수 로직 구현."
+          }
+        ],
+        "recommendation_ko": "카드 게임의 복잡한 로직과 AI 설계를 배우고 싶은 개발자에게 추천합니다. 시스템 설계 능력을 키우기에 매우 좋은 프로젝트입니다.",
+        "source_limitations_ko": "소개문에는 AI의 구체적인 구현 방식이나 멀티플레이어 지원 여부, 게임 내 재화의 실제 가치 등에 대한 정보는 없습니다.",
+        "name": "Spades - Classic Card Game",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.flyingcat.spades&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
+    },
+    "google:puzzle.sand.art.drop": {
+      "app_key": "google:puzzle.sand.art.drop",
+      "name": "Sand Tap!",
+      "developer": "kiwilab",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=puzzle.sand.art.drop&hl=ja&gl=JP",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:40+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "🌈 色鮮やかな砂を、満足感のあるパズルに変身させてみませんか？「サンドタップ！」は、砂絵と色分け遊びを融合させた、遊び心あふれるゲームです。流れる砂粒、鮮やかな絵、そして巧妙なチャレンジが満載。カラフルなデザインが小さな砂粒に溶けていく様子を眺めながら、パズルのスキルを駆使しましょう。 🧩 それぞれの絵には新しいチャレンジが隠されています。砂をこすって動くコンベアベルトに流し込み、同じ色の箱に砂粒を集めましょう。コンベアベルト上のスペースをうまく使い、正しい順番で砂を並べることで、それぞれのパズルを完成させることができます。色分けのスキルを駆使して、パズルを完成させましょう。 💡 砂絵が崩れていくにつれて、様々な色がコンベアベルト上で混ざり合います。動いている色をよく観察し、どの箱を選ぶかを計画しましょう。それぞれの色分けチャレンジでは、砂が落ちる様子を眺めるシンプルな楽しさと、慎重な判断力が求められます。 ✨ 砂の一滴一滴が楽しいのはなぜ？ - 流れる砂と、心地よい粒子効果。 - 考え抜いた動きが報われる色分けチャレンジ。 - 鮮やかなイラストと、細部までこだわった砂の質感。 - 動くコンベアとマッチする箱を使った仕分けパズル。 - 難しい場面で役立つブースター。 🌿 砂パズルでリラックスしたり、各レベルをよりスムーズにクリアする方法に挑戦したりしてみませんか。色とりどりの砂粒が優しく動く様子は、どのカラーパズルにも心地よい癒しを与えてくれます。変化するパターンは、あなたの思考を刺激し続けます。箱が埋まり、絵が徐々に消えていくにつれて、小さな満足感を味わってください。 🎮 Sand Tap で、新しいカラー仕分けパズルを体験しよう！色を合わせて絵を消して、次のドロップがどこへ連れて行ってくれるか見てみよう！",
+      "analysis": {
+        "app_key": "google:puzzle.sand.art.drop",
+        "summary_ko": "Sand Tap!은 흐르는 모래를 활용한 색상 분류 퍼즐 게임입니다. 사용자는 컨베이어 벨트 위로 떨어지는 모래를 올바른 색상의 상자에 담아 퍼즐을 완성합니다. 모래가 섞이는 과정을 관찰하며 전략적으로 상자를 선택하는 재미를 제공합니다.",
+        "features_ko": [
+          "컨베이어 벨트에서 흐르는 모래를 같은 색상의 상자에 담습니다.",
+          "공간을 효율적으로 사용하여 올바른 순서로 모래를 정렬합니다.",
+          "모래가 섞이는 과정을 관찰하며 다음 행동을 계획해야 합니다.",
+          "어려운 상황에서 사용할 수 있는 부스터 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "모래의 물리적 흐름과 색상 분류 퍼즐을 결합한 점이 독특합니다. 모래 입자의 움직임을 시뮬레이션하는 물리 엔진 활용 여부가 개발의 핵심 포인트로 보입니다.",
+        "development_ko": "물리 엔진을 활용한 입자 효과 구현과 색상 분류 로직이 핵심입니다. 콘텐츠 제작 시 모래가 섞이는 패턴을 다양하게 설계해야 하며, 사용자에게 시각적 쾌감을 주는 입자 효과 최적화가 중요합니다.",
+        "idea_ko": "모래를 사용하여 그림을 그리는 샌드 아트 모드가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "모래의 흐름을 이용한 시각적 힐링과 퍼즐의 재미를 동시에 제공합니다.",
+          "컨베이어 벨트라는 동적인 요소를 활용한 전략적 퍼즐입니다."
+        ],
+        "systems_ko": [
+          "입자 물리 시뮬레이션 시스템",
+          "컨베이어 벨트 및 모래 흐름 제어 로직",
+          "색상 매칭 및 상자 담기 판정 시스템",
+          "레벨 난이도 조절 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "물리 엔진을 활용한 입자 효과는 성능 최적화가 매우 어렵습니다. 특히 모래가 섞이는 로직을 퍼즐로 구현하는 과정에서 예상치 못한 버그가 발생할 가능성이 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 입자 이동 로직",
+            "색상 분류 판정 시스템",
+            "컨베이어 벨트 애니메이션"
+          ],
+          "defer": [
+            "복잡한 물리 효과",
+            "부스터 아이템",
+            "다양한 모래 질감"
+          ],
+          "risks": [
+            "모바일 기기 성능 최적화 문제",
+            "물리 엔진 구현의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "샌드 아트 캔버스",
+            "concept": "퍼즐을 넘어 사용자가 원하는 색상의 모래를 뿌려 자유롭게 그림을 그리는 샌드 아트 모드입니다.",
+            "first_step": "터치 위치에 입자를 생성하고 중력에 따라 아래로 흐르게 하는 물리 로직 구현."
+          },
+          {
+            "title": "모래 폭포 퍼즐",
+            "concept": "위에서 아래로 떨어지는 모래를 장애물을 배치하여 원하는 상자로 유도하는 퍼즐입니다.",
+            "first_step": "장애물과 입자 간의 충돌 판정 및 경로 변경 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진과 입자 시스템을 다루는 기술을 배우기에 매우 좋습니다. 퍼즐 게임에 물리적 요소를 더해 차별화를 꾀하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "사용된 물리 엔진의 종류나 입자 처리 방식에 대한 정보는 없습니다. 또한 레벨 생성 알고리즘이나 부스터 아이템의 구체적인 효과는 확인되지 않습니다.",
+        "name": "Sand Tap!",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=puzzle.sand.art.drop&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 92,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

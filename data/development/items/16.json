@@ -40169,6 +40169,175 @@
         "thoughtsTokenCount": 3349,
         "serviceTier": "standard"
       }
+    },
+    "apple:6845293451": {
+      "app_key": "apple:6845293451",
+      "name": "Pod Duo",
+      "developer": "Tyronne Leon-Fernandez",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/pod-duo/id6845293451",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6845293451",
+        "product_kind": "app",
+        "original_experience_ko": "Pod Duo는 클래식 음악 플레이어의 물리적 조작감과 회전 휠 인터페이스를 현대 모바일 기기 환경에 재현한 앱으로, 햅틱과 사운드를 통한 아날로그 감성 경험과 프라이빗 음악 재생을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에서 회전 휠, 햅틱 틱, 클릭 사운드, Apple Music 및 로컬 라이브러리 연동, 백그라운드 재생, 개인정보 보호 설계를 확인할 수 있습니다.",
+          "구체적인 Apple Music API 연동 방식이나 햅틱 엔진 구현 소스, 기기별 레이아웃 처리의 내부 로직은 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "소프트웨어 UI를 통해 아날로그 물리 기기의 조작감(회전 휠, 햅틱 피드백)을 시뮬레이션하여 디지털 피로도를 낮추는 UX 설계.",
+          "계정 로그인이나 데이터 추적을 배제한 철저한 프라이빗 로컬 중심 설계.",
+          "한 손으로 조작하기 편리한 미니멀 인터페이스 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "다이얼 보이스",
+            "core_idea_ko": "아날로그 회전 휠 감성을 활용해 음성 메모와 일기를 기록하고 탐색하는 프라이빗 기록 앱.",
+            "what_to_keep_ko": "회전 휠 인터페이스, 정밀한 햅틱 및 클릭 사운드, 서버 저장 없는 완전 로컬 프라이빗 구조.",
+            "what_to_change_ko": "음악 재생 대신 음성 녹음 파일의 타임라인 탐색 및 날짜별 관리에 회전 휠 제스처를 적용.",
+            "mobile_use_or_play_ko": "앱을 켜고 휠을 돌려 과거 음성 일기 목록을 탐색하고 중앙 버튼을 눌러 재생하거나 길게 눌러 새 음성을 녹음.",
+            "key_features_ko": [
+              "휠 기반 타임라인 오디오 스크러빙",
+              "로컬 암호화 음성 저장 및 관리",
+              "햅틱 기반 녹음 및 재생 제어"
+            ],
+            "solo_mvp_and_effort_ko": "Android 오디오 레코더와 커스텀 회전 뷰 조합으로 구현 가능하며 난이도는 보통 수준.",
+            "strengths_limits_ko": "아날로그 감성과 프라이빗 보안성이 장점이지만, 텍스트 대신 음성 입력만 지원하여 사용성에 제약이 있을 수 있음."
+          },
+          {
+            "title_ko": "휠 타이머",
+            "core_idea_ko": "복잡한 디지털 설정 대신 물리적 다이얼을 돌리는 듯한 조작감으로 집중 시간을 설정하는 타이머 앱.",
+            "what_to_keep_ko": "회전 휠 뷰, 햅틱 피드백, 직관적인 단일 화면 조작 체계.",
+            "what_to_change_ko": "오디오 트랙 선택에서 시간 설정 및 카운트다운 관리로 목적 전환.",
+            "mobile_use_or_play_ko": "앱 실행 후 휠을 돌려 원하는 집중 시간을 맞추고 터치하여 타이머를 시작하며 종료 시 진동 피드백 수신.",
+            "key_features_ko": [
+              "휠 각도 연동 실시간 시간 설정",
+              "백그라운드 타이머 및 알림 서비스",
+              "미니멀 집중 통계 뷰"
+            ],
+            "solo_mvp_and_effort_ko": "Android 알람 매니저 및 포그라운드 서비스와 뷰 커스텀으로 구현, 난이도 낮음.",
+            "strengths_limits_ko": "즉시 사용 가능하고 직관적이나 기존 타이머 앱들과의 기능적 차별점이 부족할 수 있음."
+          },
+          {
+            "title_ko": "다이얼 리더",
+            "core_idea_ko": "무한 스크롤에서 벗어나 회전 휠을 한 틱씩 돌려 북마크한 텍스트 기사를 읽는 미니멀 리더 앱.",
+            "what_to_keep_ko": "틱별 회전 휠 스크롤 감각, 한 손 제어 환경, 광고 및 추적 없는 독립형 구조.",
+            "what_to_change_ko": "음악/오디오 대신 RSS 및 저장된 아티클 텍스트 목록 탐색에 최적화.",
+            "mobile_use_or_play_ko": "저장된 기사 목록에서 휠을 돌려 제목을 선택하고 클릭하여 몰입형 텍스트 뷰어로 진입하여 독서.",
+            "key_features_ko": [
+              "RSS 및 로컬 기사 저장소",
+              "휠 스크롤 연동 타이틀 리스트 뷰",
+              "가독성 중심의 미니멀 리더 뷰"
+            ],
+            "solo_mvp_and_effort_ko": "네트워크 RSS 파싱과 로컬 DB, 커스텀 휠 뷰 구현으로 난이도 보통.",
+            "strengths_limits_ko": "차분한 독서 환경 제공이 강점이나 멀티미디어 중심의 현대 웹 환경에서는 활용 범주가 제한됨."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어 모두 회전 휠과 햅틱을 통한 아날로그 UX 시뮬레이션 및 프라이빗 설계를 공유하되, 음성 기록, 타이머, 텍스트 독서로 목적을 다변화하여 디지털 피로도를 해소하는 방향성을 가집니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "음악 스트리밍 앱과 달리 외부 API 종속성이 낮고, 음성 타임라인 스크러빙에 회전 휠 제스처가 직관적으로 결합되어 원본의 감성과 유용성을 가장 독창적으로 확장할 수 있습니다.",
+        "next_questions_ko": [
+          "로컬 오디오 파일 암호화 및 저장 용량 관리 방안",
+          "다양한 안드로이드 기기 간 햅틱 피드백 일관성 확보 방법"
+        ]
+      },
+      "brief_at": "2026-12-21T04:54:09+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1827,
+        "candidatesTokenCount": 1506,
+        "totalTokenCount": 6942,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1827
+          }
+        ],
+        "thoughtsTokenCount": 3609,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6845293451",
+        "product_kind": "app",
+        "selected_concept_title_ko": "다이얼 보이스",
+        "project_goal_and_audience_ko": "디지털 피로도에서 벗어나 아날로그 감성으로 일상의 기록을 남기고 싶은 스마트폰 사용자들을 위한 프라이빗 음성 메모 및 일기 앱입니다. 서버 저장 없이 기기 내부에 안전하게 보관되며, 휠 제스처와 정밀한 햅틱 피드백을 통해 직관적이고 감성적인 기록 탐색 경험을 제공하여 일상 속 가벼운 생각과 감정을 부담 없이 남길 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본 Pod Duo의 핵심 경험인 회전 휠 인터페이스, 정밀한 햅틱 피드백, 클릭 사운드, 그리고 철저한 로컬 프라이빗 구조를 그대로 계승합니다. 차별점으로는 음악 스트리밍 제어 대신 음성 녹음 파일의 타임라인 탐색, 날짜별 휠 스크롤 관리, 그리고 제스처 기반의 녹음 및 재생 제어를 결합하여 생산적이면서도 감성적인 음성 기록 도구로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하면 화면 하단의 아날로그 스타일 회전 휠을 손가락으로 드래그하거나 돌려 과거에 녹음된 음성 일기 및 메모 리스트를 탐색합니다. 휠을 돌릴 때마다 미세한 햅틱 진동과 '틱-틱' 클릭 소리가 나며 물리 기기를 만지는 듯한 감각을 줍니다. 원하는 날짜나 파일에서 중앙 버튼을 누르면 재생이 시작되고, 버튼을 길게 누르면 즉시 새로운 음성 녹음 모드로 전환되어 직관적인 기록과 청취가 가능합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "휠 기반 타임라인 오디오 스크러빙 및 탐색",
+            "user_action_and_behavior_ko": "사용자가 회전 휠을 스와이프하면 리스트와 타임라인이 연동되어 날짜별 음성 메모가 빠르게 스크롤되며, 선택된 항목의 메타데이터(날짜, 시간, 길이)가 상단 디스플레이에 표시됩니다. 아날로그 조작의 직관성을 통해 방대한 음성 기록을 피로감 없이 빠르게 훑어볼 수 있습니다.",
+            "practical_implementation_ko": "Android Custom View 또는 Jetpack Compose의 Canvas를 활용해 원형 회전 제스처(pointerInput)를 구현하고 각도 변화량을 계산합니다. 각도 임계값 도달 시 진동 API(VibrationEffect)와 로우 레벨 사운드 풀을 통해 햅틱과 클릭음을 동기화합니다."
+          },
+          {
+            "feature_ko": "로컬 암호화 음성 녹음 및 재생 관리",
+            "user_action_and_behavior_ko": "중앙 버튼을 탭하거나 롱프레스하여 음성을 녹음하고, 저장된 파일을 내부 저장소에 안전하게 보관합니다. 외부 서버를 거치지 않으므로 개인 프라이버시가 완벽히 보호되며, 오디오 재생 컴포넌트를 통해 고음질의 음성 메모를 청취할 수 있습니다.",
+            "practical_implementation_ko": "Android MediaRecorder 및 MediaPlayer를 사용하여 로컬 파일 경로(.m4a)에 음성을 녹음하고 재생합니다. 파일 보안을 위해 안드로이드 내부 전용 디렉토리에 파일을 저장하고 앱 라이프사이클에 맞춰 관리합니다."
+          },
+          {
+            "feature_ko": "아날로그 커스텀 스킨 및 피드백 설정",
+            "user_action_and_behavior_ko": "사용자는 휠의 재질 스타일, 백라이트 색상, 햅틱 강도 등을 취향에 맞게 커스텀하여 자신만의 감성적인 플레이어 환경을 구축할 수 있습니다. 개인화된 설정은 로컬에 즉시 반영됩니다.",
+            "practical_implementation_ko": "Jetpack DataStore를 이용해 테마 색상 및 옵션 상태를 영구 저장하고, UI 컴포넌트 리렌더링 시 실시간으로 반영합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 다이얼 플레이어 화면",
+            "contents_and_actions_ko": "상단에 현재 선택된 음성 메모의 날짜 및 재생 상태 표시, 중앙에 아날로그 디스플레이, 하단에 회전 휠과 4방향 보조 키(목록, 이전, 다음, 재생/녹음). 휠을 돌려 탐색하고 버튼으로 제어."
+          },
+          {
+            "screen_ko": "설정 및 테마 커스텀 화면",
+            "contents_and_actions_ko": "휠 스타일, 백라이트 컬러, 햅틱 ON/OFF 설정 토글. 변경 시 즉시 메인 화면에 반영."
+          }
+        ],
+        "implementation_approach_ko": "Android 플랫폼 표준에 맞추어 Kotlin과 Jetpack Compose 기반으로 구현합니다. 커스텀 휠 컴포넌트의 부드러운 회전 제스처 처리와 햅틱 동기화가 성능의 핵심이므로, UI 스레드 부하를 줄이기 위해 제스처 계산 로직은 최적화하고 오디오 처리는 별도 백그라운드 스레드에서 수행합니다. 대안으로는 크로스플랫폼 프레임워크를 고려할 수 있으나 정밀한 네이티브 햅틱 및 오디오 제어를 위해 순수 네이티브 Kotlin 개발을 채택합니다.",
+        "data_and_storage_ko": [
+          "VoiceMemoEntity: id(Long), filePath(String), duration(Long), createdAt(Long), title(String). 내부 Room DB를 통해 메타데이터 관리.",
+          "Audio File Storage: 앱 내부 전용 저장소(context.filesDir)에 m4a 형식으로 실제 오디오 파일 저장.",
+          "UserSettings: 테마, 햅틱 강도, 백라이트 색상 설정을 위한 DataStore 연동."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP 버전에서는 서버 연동 및 복잡한 클라우드 백업을 배제하고, 오직 로컬 음성 녹음/재생 기능과 회전 휠 기반의 리스트 스크롤, 기본 햅틱 피드백만 구현합니다. 이 범위만으로도 아날로그 감성의 음성 기록이라는 핵심 가치를 완벽히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 휠 UI 및 햅틱 구현",
+            "deliverable_and_check_ko": "커스텀 휠 뷰 컴포넌트 제작 및 터치 각도 계산 로직 구현. 휠 회전 시 진동 API와 사운드가 정확하게 매칭되는지 시뮬레이터 및 실기기에서 확인."
+          },
+          {
+            "stage_ko": "2단계: 오디오 녹음 및 로컬 DB 연동",
+            "deliverable_and_check_ko": "MediaRecorder를 통한 음성 녹음 및 내부 저장소 저장, Room DB를 통한 파일 메타데이터 관리 구현. 녹음 후 리스트에 정상 반영되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 재생 및 통합 UX 완성",
+            "deliverable_and_check_ko": "MediaPlayer를 통한 오디오 재생 제어, 휠 스크러빙과 재생 타임라인 연동, 설정 화면 추가 후 전체 사용자 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "음성 파일의 텍스트 자동 변환(STT) 기능, 태그별 컬러 분류, 외부 오디오 파일 가져오기 기능 등은 핵심 경험을 안정화한 후 후속 확장 아이디어로 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "기기별 햅틱 모터의 성능 차이에 따라 햅틱 피드백의 질감이 다를 수 있어, 강도 조절 옵션을 제공하여 보완할 예정입니다.",
+          "휠 회전 제스처의 감도와 스크롤 가속도 알고리즘은 실제 사용자 테스트를 통해 최적의 임계값으로 조정해야 하는 미확정 과제입니다."
+        ],
+        "draft_status_ko": "본 문서는 원본의 감성을 현대적 음성 기록 앱으로 확장하기 위한 1인 개발 설계 초안이며, 실제 구현 및 사용자 테스트 과정에서 세부 사양은 변경될 수 있습니다."
+      },
+      "plan_at": "2026-12-21T04:54:26+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2352,
+        "candidatesTokenCount": 2000,
+        "totalTokenCount": 7156,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2352
+          }
+        ],
+        "thoughtsTokenCount": 2804,
+        "serviceTier": "standard"
+      }
     }
   }
 }

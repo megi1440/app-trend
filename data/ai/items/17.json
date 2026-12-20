@@ -20150,6 +20150,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:org.stclementepress.pewmissal": {
+      "app_key": "google:org.stclementepress.pewmissal",
+      "name": "Divine Worship Pew Missal",
+      "developer": "St Clement ePress.",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=org.stclementepress.pewmissal&hl=en&gl=US",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:31:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The Divine Worship Pew Missal is a companion for the faithful of the Personal Ordinariate of the Chair of Saint Peter. Follow Divine Worship from the pew, at home, or at adoration. The missal gathers: - The Order of Mass - Prayers before and after Mass and Communion - Preparation for Confession - The Great Litany - Adoration and Benediction - The Angelus and the Regina Coeli Timed reminders call you to the prayers of the Daily Office through the day, including Terce, Sext and None. Prayers for the Church sit in simple menus, with the Prayer Intentions of the Ordinariate and a search to find the prayer you want. Links open the Cathedral of Our Lady of Walsingham, the three Personal Ordinariates, the National Shrine, and Vatican News. Those links need an internet connection. The missal itself does not. No advertisements and no subscriptions. A one-time purchase. Also available for iPhone and iPad. This app is not the official printed liturgical book, and it is not an official publication of the Ordinariate. Permission to use the source texts was given to St Clement ePress. St Clement ePress is solely responsible for the app and its content. It is offered in memory of Ms. Susan Thurber, and in support of the liturgy and mission of the Ordinariate. Please pray for the mission of the Ordinariate of the Chair of Saint Peter. St Clement ePress, Traditional Catholic Apps since 2012.",
+      "analysis": {
+        "app_key": "google:org.stclementepress.pewmissal",
+        "summary_ko": "Divine Worship Pew Missal은 가톨릭 신자들을 위한 미사 안내 및 기도서 앱입니다. 미사 순서, 기도문, 고해성사 준비 등 신앙생활에 필요한 자료를 제공하며, 일과 기도 시간을 알려주는 알림 기능을 포함합니다. 인터넷 연결 없이도 사용할 수 있는 오프라인 중심의 앱입니다.",
+        "features_ko": [
+          "미사 순서와 미사 전후 기도문을 제공합니다.",
+          "고해성사 준비를 위한 가이드를 포함합니다.",
+          "일과 기도(Terce, Sext, None 등) 시간을 알려주는 알림 기능을 지원합니다.",
+          "기도 의향 검색 및 관련 기관 링크를 제공합니다.",
+          "인터넷 연결 없이 모든 콘텐츠를 오프라인에서 열람할 수 있습니다."
+        ],
+        "noteworthy_ko": "종교적 목적을 위해 오프라인 환경에서의 안정적인 정보 제공에 집중한 점이 흥미롭습니다. 광고나 구독 모델 없이 일회성 구매로 제공되는 점은 사용자의 신뢰를 얻기 위한 전략으로 보입니다.",
+        "development_ko": "방대한 텍스트 데이터를 효율적으로 관리하고 검색하는 데이터베이스 설계가 핵심입니다. 시간 기반 알림 시스템의 정확한 구현이 중요하며, 다양한 기기에서 가독성을 보장하는 UI 디자인이 필요합니다. 콘텐츠의 정확성이 최우선이므로 검수 과정이 제작 부담의 큰 부분을 차지합니다.",
+        "idea_ko": "사용자의 기도 제목을 입력하고 매일 정해진 시간에 알림을 보내주는 개인 기도 관리 앱 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "오프라인 중심의 안정적인 콘텐츠 제공.",
+          "일과 기도 시간을 관리하는 알림 시스템."
+        ],
+        "systems_ko": [
+          "텍스트 데이터베이스 및 검색 엔진",
+          "시간 기반 알림 스케줄러",
+          "오프라인 데이터 관리 시스템",
+          "사용자 설정 및 환경 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "복잡한 그래픽이나 서버 연동 없이 텍스트 중심의 정보를 제공하므로 구현 난이도는 낮습니다. 다만, 데이터의 정확성과 UI 가독성이 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기도문 텍스트 뷰어",
+            "카테고리별 메뉴 구성",
+            "검색 기능"
+          ],
+          "defer": [
+            "외부 링크 연동",
+            "사용자 데이터 동기화"
+          ],
+          "risks": [
+            "텍스트 데이터의 오타 및 정확성 문제",
+            "다양한 화면 크기에 따른 가독성 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "나만의 기도 노트",
+            "concept": "사용자가 직접 기도 제목을 작성하고, 응답받은 내용을 기록하여 나중에 돌아볼 수 있는 앱입니다.",
+            "first_step": "기도 제목 입력 및 저장 기능 구현."
+          },
+          {
+            "title": "오늘의 성경 구절",
+            "concept": "매일 아침 무작위로 성경 구절을 보여주고, 사용자가 그 구절에 대한 짧은 묵상을 적을 수 있는 앱입니다.",
+            "first_step": "성경 구절 데이터베이스 구축 및 랜덤 출력 로직 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 중심의 앱을 설계하고 관리하는 기초를 배우기에 좋습니다. 특정 분야의 정보를 체계적으로 정리하여 사용자에게 제공하는 경험을 쌓을 수 있습니다.",
+        "source_limitations_ko": "소개문에는 데이터베이스의 구조나 알림 시스템의 기술적 구현 방식이 명시되어 있지 않습니다. 실제 콘텐츠의 저작권 확보 과정이나 검수 절차는 외부 확인이 필요합니다.",
+        "name": "Divine Worship Pew Missal",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=org.stclementepress.pewmissal&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 195,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 15,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
+    },
+    "google:com.moonactive.jellybusters": {
+      "app_key": "google:com.moonactive.jellybusters",
+      "name": "젤리 버스터즈: 퍼즐 게임",
+      "developer": "Moon Active",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.moonactive.jellybusters&hl=en&gl=US",
+      "data_date": "2026-12-20",
+      "analysed_at": "2026-12-21T04:33:59+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drop into the smoothest skatepark in town with the Jelly Busters crew, a squad of bouncy jellies who live to skate, color shoot, and bust their way through walls of cubes. Every run starts with a simple push on your board, a quick aim, and a clean shot as you send your jelly flying into a glowing, colorful puzzle blast of cubes hiding a secret picture and image below. Jelly Busters adds a fun, skate-infused twist packed with ASMR pleasure and arcade-style thrills. With every tap, you shoot into stacks of colors, bust the cubes, and slowly keep busting the image underneath until the whole board is clear. The sound and feel are tuned for maximum satisfying chill. Cubes crumble with soft pops, jellies bounce just right, and the whole game wraps you in a relaxing mood that still demands fast reaction and strategic thinking. It’s the perfect combination: a cube shooter that’s as soothing as it is intense, always very satisfying to clear the image at the end of a run. But the park has tricks of its own. From the very first levels, you’ll see that this isn’t just mindless tapping. The game develops and gets more challenging and harder as you play, with clever layouts and sneaky blockers that force you to plan ahead. Each new level adds a fresh twist - more cubes, tougher patterns, and smarter obstacles that you’ll have to avoid if you want to keep your blast streak going. To keep things interesting, you’ll unlock powerful level boosters that turn tight spots into epic comebacks. Trigger a massive blast, shatter whole sections at once, or set off chain reactions that leave nothing behind. As you progress, you’ll constantly win rewards and win prizes, giving your jelly crew more ways to dominate the skatepark and tackle the trickiest levels. Get ready to compete with players everywhere, pushing your skills to the limit as you advance in leaderboards. When you finally join the leaderboard of top busters, every clean run and every perfectly cleared board will feel even sweeter. Jelly Busters is your new go-to for relaxing ASMR cube action: a wildly exciting and deeply satisfying skatepark adventure filled with jellies, cubes, vibrant colors, puzzle challenges, explosive blast moments, and endless chances to win rewards and prizes while riding along with the coolest jelly crew around. In Jelly Busters, every shot is a chance to burst through, and every completed picture feels like a tiny victory. So grab your (skate) board, team up with the jellies, and start busting cubes to enjoy a relaxing yet satisfying yet totally exciting image puzzle blast. Download Jelly Busters today and unleash the sweet, strategic chaos of this awesome jelly adventure. Terms of Service: https://static.moonactive.net/legal/terms.html?lang=en Privacy Notice: https://static.moonactive.net/legal/privacy.html?lang=en",
+      "analysis": {
+        "app_key": "google:com.moonactive.jellybusters",
+        "summary_ko": "젤리 캐릭터들이 스케이트보드를 타고 큐브 벽을 부수는 퍼즐 게임입니다. 큐브를 쏘아 맞추고 숨겨진 그림을 찾아내는 방식으로 진행되며, ASMR 요소와 아케이드 스타일의 재미를 결합했습니다. 전략적인 큐브 사격과 빠른 반응 속도가 요구되는 퍼즐 게임입니다.",
+        "features_ko": [
+          "큐브를 쏘아 맞추어 제거하고 숨겨진 그림을 드러냅니다.",
+          "다양한 레벨과 장애물을 통해 전략적인 플레이를 유도합니다.",
+          "레벨 부스터를 사용하여 한 번에 많은 큐브를 제거합니다.",
+          "큐브가 부서질 때의 소리와 느낌을 강조한 ASMR 경험을 제공합니다.",
+          "리더보드를 통해 전 세계 플레이어와 경쟁합니다."
+        ],
+        "noteworthy_ko": "단순한 슈팅 퍼즐에 스케이트보드 테마와 ASMR 요소를 결합하여 감각적인 만족감을 극대화한 점이 흥미롭습니다. 레벨이 진행됨에 따라 장애물을 추가하여 전략적 깊이를 더한 점이 개발 관점에서 주목할 만합니다.",
+        "development_ko": "물리 기반의 슈팅 메커니즘과 큐브 파괴 효과 구현이 핵심입니다. 다양한 레벨 디자인과 장애물 배치에 따른 밸런스 조정이 콘텐츠 제작의 주요 부담입니다. 1인 개발 시 최적화된 물리 엔진 사용과 시각적 피드백 구현이 중요합니다.",
+        "idea_ko": "플레이어가 직접 큐브를 배치하여 자신만의 퍼즐 스테이지를 만들고 공유하는 모드를 추가하는 것이 적합합니다.",
+        "highlights_ko": [
+          "ASMR 요소를 활용한 만족스러운 퍼즐 파괴 경험을 제공합니다.",
+          "전략적 사격과 빠른 반응이 결합된 아케이드 퍼즐입니다."
+        ],
+        "systems_ko": [
+          "물리 기반 슈팅 및 충돌 판정 시스템",
+          "큐브 파괴 및 시각적 효과 시스템",
+          "레벨 디자인 및 데이터 관리 시스템",
+          "점수 및 리더보드 시스템",
+          "UI 및 사운드 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 슈팅 메커니즘 구현이 필요하지만, 기본적인 퍼즐 규칙이 명확하여 1인 개발로 구현 가능한 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "슈팅 메커니즘 및 큐브 제거 기능",
+            "기본 레벨 디자인",
+            "시각적 파괴 효과"
+          ],
+          "defer": [
+            "리더보드 및 온라인 경쟁",
+            "복잡한 레벨 부스터 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "단조로운 레벨 디자인"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중력 변화 퍼즐",
+            "concept": "레벨 중간에 중력 방향이 바뀌어 큐브의 궤적이 달라지는 퍼즐 모드입니다.",
+            "first_step": "물리 엔진의 중력 벡터를 변경하는 로직 구현."
+          },
+          {
+            "title": "젤리 커스터마이징",
+            "concept": "게임을 통해 얻은 보상으로 젤리 캐릭터의 외형을 꾸미는 수집 요소입니다.",
+            "first_step": "캐릭터 스킨 변경 및 데이터 저장 기능 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 개발과 시각적/청각적 피드백을 통한 게임성 강화 방법을 배우기에 좋습니다. 아케이드 게임 개발을 희망하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 물리 엔진 설정, 레벨 생성 알고리즘, 외부 광고 연동 여부가 명시되어 있지 않습니다. 실제 게임의 물리적 정확도는 확인이 불가능합니다.",
+        "name": "젤리 버스터즈: 퍼즐 게임",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.moonactive.jellybusters&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "KR",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

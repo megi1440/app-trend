@@ -19308,6 +19308,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:com.drink.ocean.water.simulation.mobilegame": {
+      "app_key": "google:com.drink.ocean.water.simulation.mobilegame",
+      "name": "Drink The Sea: Mobile Game",
+      "developer": "The Ocean Games",
+      "source": "google",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.drink.ocean.water.simulation.mobilegame&hl=en&gl=US",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Dive into a fast-paced water-draining arcade adventure in Drink The Sea: Mobile Game Step onto the shore with a basic straw, sip away rising tides one drop at a time, turn seawater into salt, and unlock wild upgrades as the waterline drops. Drain shallow coves and wide bays, uncover hidden sea loot along the seabed, and grow your capacity to clear bigger waters. ADDICTIVE WATER-DRAINING GAMEPLAY Jump into quick sessions where every gulp lowers the tide. Drink seawater, convert your haul into salt, and keep your upgrades rolling in brisk arcade loops. Fill up at the shoreline, process your salt, and push into deeper waters as the sea level falls. UNLOCK POWERFUL SIPPING UPGRADES Grow from a simple straw to serious draining gear across lively upgrade tiers. Expand your capacity, add extra straws, and unlock high-powered tools to boost your speed. Try out wild gear like a mouth vacuum and pocket whirlpool to pull in larger bursts of water with every run. UNCOVER HIDDEN SEA TREASURE Lower the tide to reveal sights buried beneath the waves. Dropping water levels expose shipwrecks, whale bones, sunken ruins, and hidden treasure along the ocean floor. How much can you uncover as the waters pull back? SATISFYING 3D ARCADE ACTION Enjoy a 3D game built around simple controls, steady upgrades, and clear visual progress as the water drops. Sip, convert salt, visit the shop, and chase new milestones whether you play casual arcade games, upgrade games, or quick mobile sessions. WHY PLAY DRINK THE SEA: MOBILE GAME • Fast water-draining action and steady upgrades • Find hidden treasure and convert salt for shop gear • Bigger capacity, extra straws, and wild tools • Gear upgrades like a mouth vacuum and pocket whirlpool • Uncover sunken wrecks and seabed finds as tides drop • Easy controls made for smooth mobile play • Fun progression focused on draining seas and upgrading gear DRAIN THE RISING TIDES Ready to grab your straw, collect salt, and empty every cove in your path? Unlock new gear, explore beneath the waves, and push the waterline down. Download Drink The Sea: Mobile Game and start your water-draining adventure today!",
+      "analysis": {
+        "app_key": "google:com.drink.ocean.water.simulation.mobilegame",
+        "summary_ko": "바닷물을 빨대로 마셔 수위를 낮추는 아케이드 게임입니다. 마신 바닷물을 소금으로 변환하여 장비를 업그레이드하고 더 깊은 바다로 나아갑니다. 수위가 낮아짐에 따라 숨겨진 보물과 난파선을 발견하는 탐험 요소가 포함되어 있습니다.",
+        "features_ko": [
+          "빨대를 사용하여 바닷물을 마시고 수위를 낮추는 조작을 수행합니다.",
+          "수집한 바닷물을 소금으로 변환하여 게임 내 재화로 활용합니다.",
+          "빨대 용량 확대 및 진공 청소기 등 특수 장비를 구매하여 효율을 높입니다.",
+          "수위가 낮아지면 바닥에 숨겨진 보물이나 유물을 발견할 수 있습니다."
+        ],
+        "noteworthy_ko": "수위 하강이라는 환경 변화를 통해 시각적 보상을 제공하는 점이 흥미롭습니다. 단순한 클릭커 게임에 물리적 탐험 요소를 결합하여 반복적인 작업에 동기를 부여하는 구조로 추정됩니다.",
+        "development_ko": "3D 환경에서 수위가 점진적으로 낮아지는 셰이더나 메쉬 조작 기술이 핵심입니다. 장비 업그레이드에 따른 수치 밸런스 설계와 보물 배치 등 콘텐츠 제작 부담이 존재합니다. 테스트 시 수위 하강 속도와 보상 획득 간의 적절한 루프를 맞추는 것이 중요합니다.",
+        "idea_ko": "수위가 낮아질 때마다 드러나는 지형을 활용한 퍼즐 요소를 추가하는 것이 가장 적합합니다.",
+        "highlights_ko": [
+          "수위가 낮아지며 드러나는 3D 환경의 시각적 변화가 핵심입니다.",
+          "빨대부터 특수 장비까지 이어지는 점진적인 업그레이드 시스템을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "수위 조절 및 지형 렌더링 시스템",
+          "재화(소금) 변환 및 상점 시스템",
+          "장비 업그레이드 및 능력치 관리",
+          "보물 및 오브젝트 배치 데이터 관리",
+          "터치 입력 및 드래그 조작 판정"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "3D 환경에서 수위가 낮아지는 연출과 업그레이드 시스템을 구현해야 합니다. 단순한 클릭커보다 물리적 상호작용과 데이터 관리가 필요하여 중급 수준의 개발 난이도가 예상됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "바닷물 마시기 기본 조작",
+            "수위 하강 연출",
+            "소금 변환 및 기본 상점"
+          ],
+          "defer": [
+            "복잡한 3D 보물 모델링",
+            "다양한 특수 장비 효과"
+          ],
+          "risks": [
+            "수위 하강 연출의 최적화 문제",
+            "반복적인 게임 루프의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "수중 생태계 복원",
+            "concept": "수위를 낮춰 바닥을 드러내는 대신, 특정 수위에서만 자라는 산호를 심어 바다를 정화하는 게임입니다.",
+            "first_step": "특정 수위에서 오브젝트를 배치할 수 있는 배치 시스템 구현."
+          },
+          {
+            "title": "심해 탐사 레이싱",
+            "concept": "수위가 낮아진 바닥을 따라 이동하며 제한 시간 내에 보물을 수집하는 타임 어택 모드입니다.",
+            "first_step": "캐릭터 이동 및 보물 충돌 판정 구현."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘을 시각적 변화와 결합하여 재미를 만드는 방법을 배우기에 좋습니다. 반복적인 게임 루프를 지루하지 않게 만드는 밸런스 설계 연습에 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 물리 엔진 사용 여부나 보물 데이터의 저장 방식이 명시되어 있지 않습니다. 외부 결제나 광고 연동 여부는 확인되지 않았습니다.",
+        "name": "Drink The Sea: Mobile Game",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.drink.ocean.water.simulation.mobilegame&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

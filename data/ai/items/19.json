@@ -18356,6 +18356,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:com.moveira.cinema": {
+      "app_key": "google:com.moveira.cinema",
+      "name": "Moveira",
+      "developer": "Villasoft Solution",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.moveira.cinema&hl=en&gl=US",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:40+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Turn clips from your phone into a single video with Moveira. Select them in playback order, then drag the handles on the filmstrip to choose where each shot starts and ends. Slow a moment down to half speed or play it at up to three times the original speed. Try Amber for warmer colors, Glacier for cooler tones, or Mono for black and white. Preview the sequence, save it as a 720p MP4, and share the video from the app.",
+      "analysis": {
+        "app_key": "google:com.moveira.cinema",
+        "summary_ko": "Moveira는 스마트폰에 저장된 영상 클립을 편집하여 하나의 영상으로 만드는 간편한 영상 편집 앱입니다. 사용자는 클립의 재생 순서를 정하고, 필름 스트립의 핸들을 조절하여 영상의 시작과 끝 지점을 설정할 수 있습니다. 또한 영상의 속도를 조절하거나 다양한 색감 필터를 적용하여 결과물을 완성할 수 있습니다.",
+        "features_ko": [
+          "클립의 재생 순서를 사용자가 직접 지정할 수 있습니다.",
+          "필름 스트립 인터페이스를 통해 영상의 시작과 끝 지점을 정밀하게 조절합니다.",
+          "영상의 재생 속도를 0.5배속에서 최대 3배속까지 변경할 수 있습니다.",
+          "Amber, Glacier, Mono 등 다양한 색감 필터를 제공합니다.",
+          "편집된 영상을 720p MP4 형식으로 저장하고 공유할 수 있습니다."
+        ],
+        "noteworthy_ko": "필름 스트립 기반의 직관적인 UI를 통해 복잡한 타임라인 없이도 영상 편집이 가능하다는 점이 흥미롭습니다. 1인 개발 시 영상 처리 엔진의 성능과 메모리 관리 최적화가 핵심적인 기술적 도전이 될 것으로 추정됩니다.",
+        "development_ko": "영상 편집 앱은 FFmpeg와 같은 라이브러리를 활용한 영상 인코딩 기술이 핵심입니다. 콘텐츠 제작 부담은 낮으나, 다양한 기기에서의 영상 포맷 호환성 및 렌더링 성능 테스트가 매우 중요합니다. UI/UX 측면에서는 직관적인 드래그 앤 드롭 인터페이스 구현이 개발의 주된 난관이 될 것입니다.",
+        "idea_ko": "특정 상황(예: 여행, 운동)에 맞는 템플릿을 자동으로 제안하는 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "필름 스트립을 활용한 직관적인 컷 편집 인터페이스를 제공합니다.",
+          "속도 조절과 필터 적용을 통해 짧은 시간 내에 감각적인 영상 제작이 가능합니다."
+        ],
+        "systems_ko": [
+          "영상 파일 로딩 및 메타데이터 추출 시스템",
+          "타임라인 데이터 관리 및 편집 상태 저장 시스템",
+          "영상 렌더링 및 인코딩 엔진",
+          "사용자 인터페이스(UI) 및 제스처 입력 처리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "영상 처리 라이브러리의 연동과 다양한 기기에서의 인코딩 안정성을 확보하는 것이 개인 개발자에게는 높은 기술적 장벽입니다. 특히 실시간 미리보기와 고품질 내보내기 사이의 성능 균형을 맞추는 작업이 까다롭습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "영상 클립 불러오기",
+            "시작/끝 지점 트리밍 기능",
+            "영상 내보내기(MP4)"
+          ],
+          "defer": [
+            "다양한 필터 효과",
+            "속도 조절 기능",
+            "소셜 미디어 직접 공유"
+          ],
+          "risks": [
+            "기기별 영상 코덱 호환성 문제",
+            "대용량 영상 처리 시 메모리 부족 현상"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자동 컷 편집기",
+            "concept": "영상의 소리 크기나 움직임을 분석하여 자동으로 컷을 나누어주는 도구입니다. 편집 시간을 획기적으로 줄여줍니다.",
+            "first_step": "오디오 파형 데이터를 분석하여 특정 데시벨 이상의 구간을 추출하는 로직 구현."
+          },
+          {
+            "title": "타임랩스 메이커",
+            "concept": "긴 영상을 짧은 타임랩스 형태로 압축하여 보여주는 기능입니다. 특정 간격으로 프레임을 추출하여 결합합니다.",
+            "first_step": "영상에서 N 프레임마다 한 장씩 이미지를 추출하여 영상으로 재조합하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "영상 처리 라이브러리의 활용법과 모바일 환경에서의 성능 최적화를 배우기에 좋은 주제입니다. 다만, 복잡한 기능보다는 특정 편집 기능 하나에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 영상 편집 엔진의 구체적인 구현 방식이나 지원하는 코덱 정보가 명시되어 있지 않습니다. 또한 클라우드 저장소 연동이나 외부 API 사용 여부는 확인되지 않습니다.",
+        "name": "Moveira",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.moveira.cinema&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 74,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

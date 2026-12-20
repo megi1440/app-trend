@@ -18936,6 +18936,277 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "apple:6844396039": {
+      "app_key": "apple:6844396039",
+      "name": "mote - 사진으로 그리는 그림일기",
+      "developer": "TEAMDAY1",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/kr/app/mote-%EC%82%AC%EC%A7%84%EC%9C%BC%EB%A1%9C-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0/id6844396039?uo=2",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:31:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "사진 한 장을 고르면 mote가 손으로 그린 듯한 스티커 그림으로 바꿔 줘요. 하루에 한 장씩 모으면 나만의 그림일기가 됩니다. · 사진만 올리면 그림 완성 · 한 줄 메모와 함께 하루를 기록 · 1년을 한 장에 모아 보기 · 초대한 친구와 서로의 일기 보기 · 홈 화면 위젯으로 오늘의 그림과 이번 달 달력 · 내 그림으로 달력, 포스터, 폰 배경화면 만들기 · 그림을 저장해 다이어리와 스토리 꾸미기 첫 그림은 무료예요. 이후에는 mote Plus 구독으로 매일 3장까지 그릴 수 있어요. 구독 안내 · 월간, 연간 구독 중 선택할 수 있어요. · 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신돼요. · 결제는 Apple 계정으로 청구되고, 설정 → 구독에서 언제든 해지할 수 있어요. 개인정보 처리방침: https://mote-diary.pages.dev/privacy 이용약관: https://mote-diary.pages.dev/terms",
+      "analysis": {
+        "app_key": "apple:6844396039",
+        "summary_ko": "mote는 사진을 손으로 그린 듯한 스티커 그림으로 변환하여 일기를 기록하는 앱입니다. 하루 한 장의 그림과 메모를 통해 일기를 작성하고, 친구와 공유하거나 위젯으로 확인할 수 있습니다. 작성된 그림은 달력이나 배경화면 등 다양한 형태로 활용 가능합니다.",
+        "features_ko": [
+          "업로드한 사진을 손으로 그린 느낌의 스티커 그림으로 자동 변환합니다.",
+          "그림과 함께 한 줄 메모를 작성하여 일기를 기록할 수 있습니다.",
+          "1년 치 일기를 한눈에 모아보는 달력 뷰를 제공합니다.",
+          "초대한 친구와 서로의 일기를 공유하는 소셜 기능을 지원합니다.",
+          "홈 화면 위젯을 통해 오늘의 그림과 달력을 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "사진을 단순히 필터링하는 것을 넘어 '스티커 그림'이라는 특정 화풍으로 변환하여 일기라는 맥락에 맞게 재해석한 점이 흥미롭습니다. 기록의 부담을 줄이면서도 시각적 만족도를 높이는 전략이 돋보입니다.",
+        "development_ko": "사진을 스타일화하는 이미지 처리 알고리즘(AI 모델) 연동이 핵심입니다. 사용자 간 데이터 공유를 위한 백엔드 서버와 일기 데이터의 안정적인 저장 및 달력 UI 구현이 필요하며, 구독 모델을 위한 인앱 결제 연동이 필수적입니다.",
+        "idea_ko": "그림 일기를 바탕으로 매달 나만의 종이 다이어리 속지를 자동 생성해주는 서비스 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "사진을 스티커 화풍으로 변환하는 시각적 차별화.",
+          "친구와 함께 기록을 공유하는 소셜 일기장."
+        ],
+        "systems_ko": [
+          "이미지 스타일 변환 AI 엔진",
+          "일기 데이터베이스 및 관리",
+          "사용자 간 소셜 네트워크 시스템",
+          "인앱 결제 및 구독 관리",
+          "달력 및 위젯 UI 렌더링"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "고품질의 이미지 스타일 변환 모델을 직접 구현하거나 최적화하는 과정이 어렵고, 서버 비용과 데이터 보안 관리가 필수적이기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사진 업로드 및 스타일 변환 기능",
+            "일기 작성 및 저장",
+            "달력 뷰"
+          ],
+          "defer": [
+            "친구 공유 기능",
+            "굿즈 제작용 고해상도 내보내기"
+          ],
+          "risks": [
+            "이미지 변환 서버 비용 증가",
+            "사용자 개인정보 보호 및 데이터 보안"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "그림 일기 엽서 제작",
+            "concept": "작성한 그림 일기를 실제 엽서로 제작하여 지인에게 배송해주는 서비스입니다.",
+            "first_step": "작성된 일기 이미지를 고해상도로 저장하는 기능 구현."
+          },
+          {
+            "title": "감정 색상 달력",
+            "concept": "일기 속 그림의 주요 색상을 추출하여 한 달의 감정 흐름을 색상표로 보여주는 달력입니다.",
+            "first_step": "이미지에서 주요 색상을 추출하는 알고리즘 적용."
+          }
+        ],
+        "recommendation_ko": "이미지 처리 기술과 사용자 경험 디자인을 결합하는 과정을 배우기에 좋습니다. 개인 개발 시에는 AI 모델을 직접 만들기보다 API를 활용하여 MVP를 빠르게 구축하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 이미지 변환에 사용된 기술(AI 모델 종류 등)이나 서버 인프라에 대한 정보가 없습니다. 구독 결제 처리의 구체적인 로직이나 데이터 보안 정책은 외부 문서 확인이 필요합니다.",
+        "name": "mote - 사진으로 그리는 그림일기",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/mote-%EC%82%AC%EC%A7%84%EC%9C%BC%EB%A1%9C-%EA%B7%B8%EB%A6%AC%EB%8A%94-%EA%B7%B8%EB%A6%BC%EC%9D%BC%EA%B8%B0/id6844396039?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 195,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 15,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
+    },
+    "apple:1459520638": {
+      "app_key": "apple:1459520638",
+      "name": "Wingspan: The Board Game",
+      "developer": "Monster Couch",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/wingspan-the-board-game/id1459520638?uo=2",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:32:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Wingspan is a relaxing, award-winning strategy card game about birds for 1 to 5 players. Each bird you play extends a chain of powerful combinations in one of your three habitats. Your goal is to discover and attract the best birds to your network of wildlife preserves. You are bird enthusiasts—researchers, bird watchers, ornithologists, and collectors—seeking to discover and attract the best birds to your network of wildlife preserves. Each bird extends a chain of powerful combinations in one of your habitats. Each habitat focuses on a key aspect of the growth of your preserves. In Wingspan up to 5 players compete to build up their nature preserves in a limited number of turns. Each beautiful bird that you add to your preserve makes you better at laying eggs, drawing cards, or gathering food. Many of the 170 unique birds have powers that echo real life: your hawks will hunt, your pelicans will fish, and your geese will form a flock. Features - Relaxing strategy card game where your goal is to discover and attract the best birds. - Single player and multiplayer modes for up to five players. - Based on award winning, competitive, card-driven, engine-building board game. - Hundreds of unique, animated birds with their real life sound recordings. - Multiple ways to accumulate points with birds, bonus cards and end-of-round goals.",
+      "analysis": {
+        "app_key": "apple:1459520638",
+        "summary_ko": "새를 수집하고 서식지를 관리하는 전략 카드 게임입니다. 1~5명의 플레이어가 각자의 서식지에 새를 배치하여 강력한 콤보를 만드는 것이 목표입니다. 실제 새의 생태를 반영한 능력과 소리를 포함하고 있습니다.",
+        "features_ko": [
+          "자신의 서식지에 새 카드를 배치하여 엔진 빌딩을 수행합니다.",
+          "새마다 고유한 능력과 생태적 특성이 반영되어 있습니다.",
+          "알 낳기, 카드 뽑기, 먹이 모으기 등 다양한 방식으로 점수를 획득합니다.",
+          "싱글 플레이 및 최대 5인 멀티플레이 모드를 지원합니다.",
+          "170종 이상의 새 카드와 실제 새소리 녹음본이 포함되어 있습니다."
+        ],
+        "noteworthy_ko": "보드게임의 엔진 빌딩 메커니즘을 디지털로 완벽하게 이식한 사례입니다. 새의 생태적 특성을 게임 능력치로 치환한 점이 매우 창의적이며, 교육적 가치와 게임성을 동시에 잡았습니다.",
+        "development_ko": "복잡한 카드 간 상호작용 로직 구현이 핵심입니다. 170종의 카드 데이터 관리와 멀티플레이를 위한 네트워크 동기화가 큰 부담입니다. 보드게임의 규칙을 디지털 환경에서 직관적인 UI로 풀어내는 것이 중요합니다.",
+        "idea_ko": "특정 지역의 새를 모두 모으면 생태계가 변화하는 '환경 변화' 시스템을 제안합니다.",
+        "highlights_ko": [
+          "실제 생태를 반영한 카드 능력으로 높은 몰입감을 제공합니다.",
+          "아름다운 일러스트와 실제 새소리를 활용한 감각적인 구성입니다."
+        ],
+        "systems_ko": [
+          "카드 엔진 빌딩 로직",
+          "서식지 관리 및 자원 시스템",
+          "턴제 게임 상태 관리",
+          "멀티플레이 네트워크 동기화",
+          "데이터 기반 카드 능력 처리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "카드 간의 복잡한 상호작용과 밸런스 조정, 멀티플레이 구현은 1인 개발자가 다루기에 매우 높은 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카드 배치 및 자원 획득 로직",
+            "기본 카드 20종",
+            "싱글 플레이 모드"
+          ],
+          "defer": [
+            "멀티플레이 모드",
+            "170종 전체 카드 구현"
+          ],
+          "risks": [
+            "카드 간 밸런스 불균형",
+            "복잡한 로직으로 인한 버그 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "생태계 변화 시스템",
+            "concept": "특정 새를 배치하면 서식지의 환경이 변하고, 그에 따라 배치 가능한 새의 종류가 달라지는 방식입니다.",
+            "first_step": "환경 상태 변수와 카드 배치 조건 로직을 연결합니다."
+          },
+          {
+            "title": "새소리 도감",
+            "concept": "수집한 새의 소리를 듣고 맞히는 퀴즈 모드를 추가합니다.",
+            "first_step": "오디오 리소스 재생 및 정답 판정 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "복잡한 규칙을 가진 보드게임을 디지털화하는 과정을 배우기에 최적입니다. 데이터 중심의 게임 설계와 UI/UX의 중요성을 깨닫기에 좋습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 카드 밸런싱 수치나 네트워크 통신 프로토콜이 명시되지 않았습니다. 실제 보드게임 규칙의 전체 구현 여부는 검증이 필요합니다.",
+        "name": "Wingspan: The Board Game",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/wingspan-the-board-game/id1459520638?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
+    },
+    "google:com.solbri.guild24": {
+      "app_key": "google:com.solbri.guild24",
+      "name": "마왕 잡는 편의점 길드24",
+      "developer": "솔브리 스튜디오",
+      "source": "google",
+      "country": "KR",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.solbri.guild24&hl=ko&gl=KR",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:33:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "이번 점포가 망해도 끝이 아닙니다. 번 돈은 남고, 다음 점포는 더 강하게 시작합니다. ■ 광고 없이, 오프라인 플레이까지 가능 편의점을 꾸미고 직업을 키워 다음 판을 더 유리하게 플레이해 보세요. 첫 클리어 뒤에는 더 어려운 난이도가 기다립니다. ■ 키울수록 정드는 단골 키운 단골을 지켜 30일째 마왕을 쓰러뜨리세요. 함께한 모험가는 명예의 전당에 남습니다. ■ 바가지냐, 할인이냐 비싸게 받으면 돈이 남고, 싸게 주면 단골이 늘어납니다. 매번 고민입니다. ■ 유통기한 지나면 폐기 욕심내서 잔뜩 채우는 편의점 경영은 그대로 손해입니다. 무엇을 얼마나 들여놓을지 매일 따져봐야 합니다. ■ 던전은 매일 바뀝니다 아침에 위험을 보고 필요한 물건부터 발주합니다. ---- 개발자 연락처 : 고근석 관악로30길 12 106동 1509호 관악구, 서울특별시 08735 South Korea 229-06-66037 2026-서울관악-2079 서울특별시 관악구청",
+      "analysis": {
+        "app_key": "google:com.solbri.guild24",
+        "summary_ko": "마왕 잡는 편의점 길드24는 편의점을 경영하며 모험가를 육성해 마왕을 물리치는 경영 시뮬레이션 게임입니다. 매일 바뀌는 던전 상황에 맞춰 물건을 발주하고, 가격을 조절하여 단골을 확보해야 합니다. 경영 실패 시에도 자산이 계승되어 다음 회차를 더 유리하게 시작할 수 있는 로그라이트 요소를 갖추고 있습니다.",
+        "features_ko": [
+          "편의점 상품 발주 및 가격 책정을 통해 수익을 관리합니다.",
+          "유통기한이 지난 상품은 폐기해야 하며, 재고 관리가 경영의 핵심입니다.",
+          "단골 모험가를 육성하여 30일째에 마왕을 쓰러뜨리는 목표를 가집니다.",
+          "매일 던전 상황이 변하며, 이에 따라 필요한 물건을 전략적으로 발주해야 합니다.",
+          "첫 클리어 이후 더 높은 난이도에 도전할 수 있는 다회차 플레이를 지원합니다."
+        ],
+        "noteworthy_ko": "경영 시뮬레이션과 RPG 육성 요소를 결합하여 독특한 게임 루프를 형성했습니다. 경영 실패를 게임의 끝이 아닌 성장의 발판으로 삼는 로그라이트 구조는 플레이어에게 지속적인 동기를 부여하는 흥미로운 설계입니다.",
+        "development_ko": "재고 관리 및 경제 시스템의 밸런스 조정이 가장 중요하며, 매일 변하는 던전 이벤트 로직 구현이 필요합니다. 데이터 저장 및 계승 시스템을 안정적으로 구축해야 하며, 경영 결과가 전투에 미치는 영향을 수치화하는 작업이 핵심입니다.",
+        "idea_ko": "편의점 경영뿐만 아니라 모험가들이 던전에서 가져온 전리품을 편의점에서 판매하는 순환 경제 시스템을 강화하는 아이디어입니다.",
+        "highlights_ko": [
+          "경영 시뮬레이션과 RPG를 결합하여 독특한 게임 경험을 제공합니다.",
+          "실패를 자산으로 삼는 로그라이트 구조로 다회차 플레이의 재미를 높였습니다."
+        ],
+        "systems_ko": [
+          "경제 및 재고 관리 시스템",
+          "랜덤 이벤트 생성기",
+          "캐릭터 육성 및 데이터 관리",
+          "게임 상태 저장 및 계승 시스템",
+          "UI/UX 경영 대시보드"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "복잡한 그래픽보다는 시스템과 수치 밸런스가 중요한 게임으로, 1인 개발자가 로직 구현에 집중하기에 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "상품 발주 및 판매 로직",
+            "재고 및 유통기한 관리 시스템",
+            "기본적인 캐릭터 능력치 시스템"
+          ],
+          "defer": [
+            "복잡한 던전 전투 연출",
+            "다양한 코스튬 및 꾸미기 요소",
+            "온라인 랭킹 시스템"
+          ],
+          "risks": [
+            "경제 밸런스 붕괴로 인한 게임 재미 저하",
+            "데이터 계승 로직의 버그 발생 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "던전 편의점 배달",
+            "concept": "편의점을 운영하며 던전 깊숙한 곳에 있는 모험가들에게 실시간으로 물건을 배달하는 경영 게임입니다.",
+            "first_step": "배달 요청 이벤트와 물건 전달 로직을 구현합니다."
+          },
+          {
+            "title": "마왕의 편의점",
+            "concept": "마왕이 되어 용사들에게 물건을 팔아 돈을 벌고, 그 돈으로 던전을 강화하는 역발상 경영 게임입니다.",
+            "first_step": "용사들의 구매 패턴을 정의하고 던전 강화 수치를 관리하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "경영 게임의 경제 시스템 설계와 로그라이트 게임의 구조를 배우기에 매우 좋습니다. 시스템 중심의 게임 개발을 선호하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 경제 수치나 던전 이벤트의 종류가 명시되어 있지 않습니다. 또한, 광고 제거 및 오프라인 플레이 구현을 위한 기술적 상세 정보는 확인되지 않습니다.",
+        "name": "마왕 잡는 편의점 길드24",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.solbri.guild24&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

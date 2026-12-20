@@ -20113,6 +20113,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "apple:6845293451": {
+      "app_key": "apple:6845293451",
+      "name": "Pod Duo",
+      "developer": "Tyronne Leon-Fernandez",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/pod-duo/id6845293451",
+      "data_date": "2026-12-21",
+      "analysed_at": "2026-12-21T04:32:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Designed for iPhone Duo: the two-screen features need the unfolded inner display. On other iPhones you get the full player on one screen. Pod Duo is a classic-style music player with a rotary wheel, built from scratch for iPhone and made to shine on iPhone Duo. Turn the wheel and the list scrolls, tick by tick, with haptic feedback and an optional clicker sound. Press the centre to select, tap the keys to go back, skip or pause. It is the small, direct, one-thumb way to play music that you remember, rebuilt for today. YOUR MUSIC, YOUR WAY • Plays your own library and Apple Music, through your existing Apple Music subscription • Browse by Playlists, Artists, Albums, Songs and Genres • Shuffle Songs straight from the main menu • Search the Apple Music catalogue, save to your library or add to a playlist • Now Playing screen with title, artist, album, track count, elapsed and remaining time • Keeps playing with the screen locked and in the background • Podcast support: listen to your favorite podcasts anywhere • Enter PD Tunes to be able to create playlists and enjoy more of your music on the go. A WHEEL THAT FEELS REAL • Two wheel styles: a mechanical wheel that turns under your finger and coasts, and a touch wheel you slide around • Four-key layouts for menu, previous, next and play/pause • Haptic ticks for every step, with a heavier feel on key presses • Optional synthesised clicker sound • Everything is drawn and animated in the app MAKE IT YOURS • Choose the model style, case finish and backlight colour • Backlight timer, or switch the lamp off • Landscape mode: the screen turns on its side and you swipe to scroll • Pick your own photo and colour for the backdrop MADE FOR IPHONE DUO • Outer display: the player fills the folded phone edge to edge, and follows gravity if you flip it over • Inner display: open the phone for a 3D album carousel next to the player. Pick an album, fold the phone shut, and it starts playing • Lays out correctly in every pose: open, book, laptop and tent • Also works on every other supported iPhone PRIVATE BY DESIGN • No account, no sign-in, no ads • No analytics, no tracking and no third-party code • Nothing is sent to the developer. Your preferences stay on your device • Photos you pick for the backdrop are chosen with the system photo picker and never leave your phone Pod Duo needs an Apple Music subscription to play streaming catalogue music, and permission to read your music library. Songs you own play without a subscription. Pod Duo is an independent app. It is not made by, affiliated with or endorsed by any music device maker.",
+      "analysis": {
+        "app_key": "apple:6845293451",
+        "summary_ko": "Pod Duo는 클래식 음악 플레이어의 감성을 현대적인 아이폰 환경에 재현한 앱입니다. 회전 휠 인터페이스와 햅틱 피드백을 통해 직관적인 조작 경험을 제공합니다. 사용자의 음악 라이브러리 및 Apple Music 구독과 연동하여 음악을 재생합니다.",
+        "features_ko": [
+          "회전 휠 인터페이스를 통해 리스트를 스크롤하고 음악을 선택할 수 있습니다.",
+          "햅틱 피드백과 클릭 사운드를 통해 물리적인 조작감을 시뮬레이션합니다.",
+          "Apple Music 구독 및 로컬 음악 라이브러리와 연동하여 음악을 재생합니다.",
+          "기기 상태에 따라 인터페이스가 자동으로 조정되는 반응형 디자인을 지원합니다.",
+          "개인 정보 보호를 위해 계정 로그인이나 데이터 추적을 하지 않습니다."
+        ],
+        "noteworthy_ko": "물리적 인터페이스의 경험을 소프트웨어로 완벽하게 모사하려는 시도가 돋보입니다. 특히 햅틱과 사운드를 결합하여 사용자에게 향수를 불러일으키는 UX 설계가 매우 정교합니다.",
+        "development_ko": "커스텀 UI 컴포넌트인 회전 휠의 물리 엔진 구현이 핵심입니다. 햅틱 엔진과 오디오 시스템의 정밀한 동기화가 필요하며, Apple Music API 연동을 위한 권한 관리가 중요합니다. 광고나 추적 코드 없이 순수하게 기능에 집중한 깔끔한 코드 구조가 요구됩니다.",
+        "idea_ko": "물리적 조작감을 강조한 레트로 스타일의 생산성 도구.",
+        "highlights_ko": [
+          "회전 휠과 햅틱 피드백을 활용한 독특한 사용자 경험을 제공합니다.",
+          "사용자 프라이버시를 최우선으로 하여 외부 추적 코드를 배제했습니다."
+        ],
+        "systems_ko": [
+          "커스텀 회전 휠 UI 컴포넌트",
+          "햅틱 피드백 제어 시스템",
+          "Apple Music API 연동 및 재생 관리",
+          "오디오 재생 및 백그라운드 처리",
+          "반응형 레이아웃 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "Apple Music API 연동은 표준화되어 있어 구현이 가능하며, UI의 물리적 느낌을 구현하는 것은 수학적 계산과 애니메이션 처리가 필요하지만 개인 개발자가 충분히 도전할 수 있는 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "음악 라이브러리 접근 권한",
+            "기본 재생/일시정지/건너뛰기 기능",
+            "회전 휠 UI 구현"
+          ],
+          "defer": [
+            "다양한 스킨 및 테마 변경",
+            "팟캐스트 지원",
+            "고급 분석 기능"
+          ],
+          "risks": [
+            "Apple Music API 정책 변경에 따른 유지보수",
+            "햅틱 피드백의 기기별 성능 차이"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "레트로 다이얼 타이머",
+            "concept": "회전 휠을 돌려 시간을 설정하는 타이머 앱입니다. 아날로그 시계의 느낌을 살려 집중력을 높이는 데 도움을 줍니다.",
+            "first_step": "회전 휠 UI를 구현하고 설정된 시간만큼 카운트다운하는 로직 작성."
+          },
+          {
+            "title": "아날로그 감성 할 일 관리자",
+            "concept": "회전 휠로 할 일을 선택하고 체크하는 방식의 할 일 관리 앱입니다. 디지털 환경에서 아날로그적인 조작의 즐거움을 제공합니다.",
+            "first_step": "회전 휠로 리스트를 스크롤하고 항목을 선택하는 인터페이스 구현."
+          }
+        ],
+        "recommendation_ko": "사용자 경험(UX)을 극대화하기 위해 하드웨어의 특성을 소프트웨어로 어떻게 녹여낼지 배우기에 최적의 앱입니다. 디자인과 기능의 조화를 중시하는 개발자에게 강력히 추천합니다.",
+        "source_limitations_ko": "소개문에는 Apple Music API의 구체적인 호출 방식이나 햅틱 엔진의 세부 설정값은 명시되어 있지 않습니다. 또한 기기별 레이아웃 대응을 위한 내부 로직은 확인이 필요합니다.",
+        "name": "Pod Duo",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/pod-duo/id6845293451",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-21"
     }
   }
 }

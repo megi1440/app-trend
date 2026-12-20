@@ -35562,6 +35562,529 @@
         "thoughtsTokenCount": 2748,
         "serviceTier": "standard"
       }
+    },
+    "apple:468580673": {
+      "app_key": "apple:468580673",
+      "name": "WordMasking",
+      "developer": "Akira Takahashi",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/wordmasking/id468580673",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:468580673",
+        "product_kind": "app",
+        "original_experience_ko": "이미지, PDF, 텍스트 파일의 특정 영역을 선이나 마스킹으로 가리고, 이를 다시 떠올려 맞히는 능동적 인출(Active Recall) 중심의 암기 학습 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 정보에 따르면 이미지, PDF, 텍스트 파일의 파일 임포트, 드로잉 선 마스킹, 자동 정렬 보조, 일괄 마스킹, 정답 입력 기능 및 정답률에 따른 마스킹 선 색상 변화 기능을 제공합니다.",
+          "기기 간 iCloud 동기화는 지원되지 않으며 Dropbox를 통한 백업 복원만 지원한다는 한계가 명시되어 있습니다.",
+          "정답률 산출 알고리즘의 세부 계산 방식이나 대용량 PDF 렌더링 성능에 대한 기술적 세부 사항은 스토어 설명만으로 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "수동으로 정보를 가리거나 지문을 숨겨 능동적 암기를 유도하는 마스킹 인터랙션 메커니즘",
+          "정답률과 학습 결과를 시각적으로 누적 관리하여 개인화된 학습 상태를 피드백하는 구조",
+          "다양한 포맷의 문서를 앱 내로 불러와 학습 자료로 곧바로 가공할 수 있는 유연성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "AIFlash Mask (AI 자동 오답 노트 & 지문 마스킹 스터디)",
+            "core_idea_ko": "교재 사진이나 문서를 촬영하면 온디바이스 AI가 핵심 키워드와 문장을 자동으로 인식해 마스킹 카드로 변환해주고, 오답 중심으로 복습을 유도하는 스마트 암기 앱.",
+            "what_to_keep_ko": "문서 내 핵심 정보를 가리고 빈칸을 채우며 암기하는 마스킹(Active Recall) 학습 방식을 그대로 계승합니다.",
+            "what_to_change_ko": "사용자가 직접 선을 긋거나 일일이 검색해 마스킹하던 번거로운 과정을 제거하고, AI가 텍스트 구조를 분석해 자동으로 핵심 단어를 빈칸 처리하도록 변경합니다.",
+            "mobile_use_or_play_ko": "교재 페이지 촬영 -> AI가 자동으로 주요 단어 마스킹 생성 -> 사용자가 마스킹 영역을 탭해 정답 확인 및 음성 낭독 테스트 -> 틀린 항목은 오답 노트에 자동 누적.",
+            "key_features_ko": [
+              "온디바이스 AI 텍스트/이미지 키워드 자동 추출 및 마스킹",
+              "마스킹 영역 터치 인터랙션을 통한 즉시 정답 확인 및 음성 재생",
+              "정답률 기반 자동 오답 분류 및 주기적 리마인드 알림"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 OCR 라이브러리 또는 기본 비전 API를 연동하여 텍스트를 추출하고, 터치 이벤트로 토글되는 마스킹 레이어를 구현하는 수준으로 1인 개발 가능.",
+            "strengths_limits_ko": "수동 작업의 피로도를 대폭 낮추어 사용자 편의성이 높으나, AI가 핵심이 아닌 단어를 마스킹할 경우 수정해야 하는 번거로움이 존재함."
+          },
+          {
+            "title_ko": "TapBlank Arena (숏폼 암기 챌린지  플랫폼)",
+            "core_idea_ko": "개인이 만든 마스킹 노트를 공유하고, 타인과 타임어택 방식으로 빈칸을 빠르게 채우며 경쟁하는 게이미피케이션 암기 플랫폼.",
+            "what_to_keep_ko": "텍스트나 이미지의 특정 부분을 가려 기억을 테스트하는 빈칸 채우기(마스킹) 코어 메커니즘을 유지합니다.",
+            "what_to_change_ko": "혼자 공부하는 정적인 유틸리티 앱에서 벗어나, 다른 사용자와 퀴즈를 공유하고 속도와 정확도를 경쟁하는 소셜 및 실시간 랭킹 시스템으로 확장합니다.",
+            "mobile_use_or_play_ko": "마스킹 퀴즈 노트 제작 후 퍼블릭 공유 -> 다른 사용자가 타임어택 모드로 진입해 빈칸을 스와이프/입력으로 해제 -> 정답 속도에 따른 랭킹 산정.",
+            "key_features_ko": [
+              "마스킹 노트 소셜 공유 및 다운로드 마켓",
+              "제한 시간 내 다수의 마스킹을 해제하는 타임어택 퀴즈 모드",
+              "정확도와 속도를 반영한 리더보드 및 경쟁 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 기반의 마스킹 퀴즈 생성 기능에 간단한 클라우드 데이터베이스(예: 파이어베이스)를 연동해 공유 기능을 구현하는 난이도.",
+            "strengths_limits_ko": "학습에 재미와 동기부여를 더할 수 있으나, 교재 내용 공유에 따른 저작권 문제와 사용자 생성 콘텐츠(UGC)의 품질 관리 과제가 있음."
+          },
+          {
+            "title_ko": "Pocket ClipMemo (출퇴근 1분 지문 스크랩 & 위젯 마스킹)",
+            "core_idea_ko": "모바일 웹이나 문서에서 필요한 문장만 발췌해 스크랩하고, 홈/잠금화면 위젯에서 마스킹된 문장이 순환 노출되어 자투리 시간에 무의식적 암기를 돕는 유틸리티 앱.",
+            "what_to_keep_ko": "문서와 텍스트 기반의 핵심 문장 마스킹 및 기억 확인 프로세스를 그대로 활용합니다.",
+            "what_to_change_ko": "별도의 학습 세션을 열어야 하는 기존 방식과 달리, 모바일 셰어 시트와 위젯을 통해 일상 속에서 자연스럽게 노출되도록 마이크로 인터랙션 중심으로 변경합니다.",
+            "mobile_use_or_play_ko": "웹서핑 중 공유 버튼으로 문장 스크랩 -> 앱이 자동으로 빈칸 생성 -> 잠금화면 위젯에서 빈칸을 터치해 정답 확인.",
+            "key_features_ko": [
+              "모바일 공유 셰어 익스텐션을 통한 원클릭 문장 스크랩 및 마스킹",
+              "홈 및 잠금화면 인터랙티브 위젯을 통한 마스킹 카드 순환 노출",
+              "푸시 알림 기반 맞춤형 키워드 리마인드"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드/iOS 공유 셰어 확장 기능과 기본 홈 위젯 렌더링, 로컬 저장소 연동으로 1인이 단기간에 구현 가능.",
+            "strengths_limits_ko": "진입장벽이 낮고 일상적 사용 빈도가 매우 높으나, 깊이 있는 학습이나 대형 문서 분석에는 한계가 있음."
+          }
+        ],
+        "concept_comparison_ko": "1안(AIFlash Mask)은 AI를 통한 자동화로 학습 준비의 진입장벽을 낮추는 데 집중하고, 2안(TapBlank Arena)은 소셜과 경쟁 요소를 결합해 재미를 추구하며, 3안(Pocket ClipMemo)은 위젯과 공유 기능을 활용해 일상 속 접근성을 극대화합니다. 1안은 정확도와 편의성, 2안은 콘텐츠 확장성, 3안은 가벼운 사용성에 강점이 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "마스킹 앱의 가장 큰 진입장벽은 '학습할 문서를 직접 가공하고 선을 긋는 수고로움'에 있습니다. 1안은 AI 자동 마스킹을 통해 원본의 핵심 가치인 능동적 암기 경험을 가장 쾌적하게 발전시켰으며, 모바일 환경에서 1인 개발자가 구현하기에 기술적 도전 과제와 실효성의 균형이 가장 좋습니다.",
+        "next_questions_ko": [
+          "온디바이스 AI 또는 가벼운 비전 API를 활용할 때 한 페이지당 처리 속도와 정확도가 모바일 환경에서 실용적인 수준인가?",
+          "자동 마스킹된 결과물을 사용자가 직관적으로 수정하고 커스텀할 수 있는 UI가 얼마나 간단하게 설계될 수 있는가?",
+          "텍스트 파일 외에 복잡한 레이아웃을 가진 PDF나 이미지에서 키워드 추출 정확도를 어떻게 보장할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:41:38+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1460,
+        "candidatesTokenCount": 2042,
+        "totalTokenCount": 5801,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1460
+          }
+        ],
+        "thoughtsTokenCount": 2299,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:468580673",
+        "product_kind": "app",
+        "selected_concept_title_ko": "AIFlash Mask (AI 자동 오답 노트 & 지문 마스킹 스터디)",
+        "project_goal_and_audience_ko": "이 앱은 수험생, 어학 학습자, 자격증 준비생을 목표 사용자로 하며, 교재나 문서를 일일이 수동으로 가리며 암기하던 번거로움을 해소합니다. 온디바이스 AI가 문서 내 핵심 키워드를 자동으로 추출하여 마스킹 카드로 변환해주고, 오답 중심의 효율적인 능동적 학습(Active Recall) 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 문서 내 핵심 정보를 가리고 빈칸을 채우며 암기하는 마스킹 기반 능동적 학습 방식을 그대로 계승합니다. 새로운 개선 요소: 사용자가 직접 선을 긋거나 일일이 검색해 마스킹하던 수동 가공 과정을 제거하고, AI가 텍스트 구조를 분석해 자동으로 핵심 단어를 빈칸 처리하고 오답 노트를 자동 누적하도록 개선했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 카메라로 교재 페이지를 촬영하거나 이미지를 가져오면, 시스템은 온디바이스 OCR과 텍스트 분석을 거쳐 핵심 명사나 구문을 자동으로 회색 마스킹 레이어로 가려줍니다. 사용자는 가려진 영역을 탭하여 즉시 정답을 확인하고 TTS 음성으로 발음을 들으며 암기 여부를 판단하며, 틀린 항목은 자동으로 오답 노트에 누적되어 반복 학습됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AI 자동 키워드 마스킹",
+            "user_action_and_behavior_ko": "사용자가 이미지나 문서를 선택하면 앱이 텍스트를 인식하고 중요 단어를 선정해 자동으로 빈칸 마스킹 처리를 완료하여 수동 작업 시간을 대폭 단축시킵니다.",
+            "practical_implementation_ko": "모바일 온디바이스 OCR 라이브러리(예: ML Kit Vision API)를 활용해 텍스트 바운딩 박스를 추출하고, 형태소 분석이나 키워드 중요도 규칙을 적용하여 마스킹 레이어 좌표를 계산합니다."
+          },
+          {
+            "feature_ko": "인터랙티브 마스킹 카드 및 TTS 암기",
+            "user_action_and_behavior_ko": "마스킹된 영역을 탭하면 정답이 노출되고 오답/정답 여부를 선택할 수 있으며, 필요 시 TTS로 원문 음성을 청취하여 학습 효과를 높입니다.",
+            "practical_implementation_ko": "커스텀 캔버스 또는 이미지 뷰 위에 투명 터치 영역 레이어를 오버레이하여 탭 이벤트 발생 시 상태(Hidden/Revealed)를 토글하고 플랫폼 기본 TTS API를 호출합니다."
+          },
+          {
+            "feature_ko": "스마트 오답 노트 및 리마인드",
+            "user_action_and_behavior_ko": "학습 중 오답으로 처리된 카드들을 별도의 오답 노트 세션으로 모아주어 취약한 지문만 집중적으로 재학습할 수 있습니다.",
+            "practical_implementation_ko": "로컬 SQLite 데이터베이스에 카드별 학습 이력(정답 횟수, 오답 횟수, 최근 학습일)을 기록하고 오답률이 높은 항목을 필터링하는 쿼리 로직을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "문서 가져오기 및 촬영 화면",
+            "contents_and_actions_ko": "갤러리 사진 선택 또는 카메라 촬영 버튼 제공. 선택된 이미지가 앱 내부로 로드되면서 AI 자동 마스킹 분석 프로세스가 시작됨."
+          },
+          {
+            "screen_ko": "AI 마스킹 스터디 플레이 화면",
+            "contents_and_actions_ko": "이미지 위에 핵심 단어가 마스킹 박스로 가려져 표시됨. 마스킹 영역 탭 시 정답 노출, 하단의 정/오답 버튼으로 학습 결과 기록 및 다음 카드로 이동."
+          },
+          {
+            "screen_ko": "오답 노트 및 학습 대시보드 화면",
+            "contents_and_actions_ko": "전체 학습 진도율과 오답률이 높은 카드 목록을 리스트 형태로 제공. 오답 집중 모드 진입 및 북마크 관리 기능 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크(Flutter)를 사용하여 iOS와 Android 동시 지원 및 UI/UX 일관성을 확보합니다. 로컬 처리 중심의 ML Kit OCR과 SQLite(sqflite)를 활용해 네트워크 연결 없이도 빠르고 프라이버시가 보장되는 환경을 구축하며, 대안으로는 React Native와 네이티브 비전 프레임워크를 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "Document 객체: id, title, image_path, created_at - 사용자가 등록한 원본 문서 메타데이터 저장 및 로컬 파일 경로 관리",
+          "MaskingCard 객체: id, document_id, original_text, masked_text, bbox_coordinates, status - AI가 추출한 개별 빈칸 정보 및 위치 좌표",
+          "StudyLog 객체: card_id, correct_count, wrong_count, last_studied_at - 사용자의 정오답 이력을 기록하여 오답 노트 필터링에 활용"
+        ],
+        "mvp_scope_ko": "카메라/갤러리를 통한 단일 이미지 가져오기, 기본 OCR을 통한 텍스트 추출 및 단순 키워드 자동 마스킹 생성, 터치로 정답을 확인하고 정/오답을 기록하여 로컬 DB에 저장하는 기본 학습 루프 구현에 집중합니다. 고급 PDF 레이아웃 편집이나 클라우드 동기화는 MVP 단계에서 제외합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 UI 뼈대 구축",
+            "deliverable_and_check_ko": "프로젝트 생성, 이미지 선택/촬영 기능 구현, 마스킹 카드 리스트 및 기본 뷰어 화면 레이아웃 작성. 시뮬레이터에서 이미지가 정상 로드되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 온디바이스 OCR 및 자동 마스킹 로직 구현",
+            "deliverable_and_check_ko": "ML Kit 연동을 통한 텍스트 인식 테스트, 인식된 텍스트 중 키워드 기반 마스킹 좌표 계산 및 이미지 오버레이 렌더링 구현."
+          },
+          {
+            "stage_ko": "3단계: 학습 상호작용 및 오답 노트 로컬 저장소 연결",
+            "deliverable_and_check_ko": "마스킹 영역 탭 토글 인터랙션 구현, 정/오답 버튼 입력 시 로컬 DB에 학습 로그 저장 및 오답 노트 화면 연동 확인."
+          }
+        ],
+        "possible_extensions_ko": "사용자가 AI가 지정한 마스킹 외에 직접 영역을 추가·수정할 수 있는 수동 편집 툴 추가, 클라우드 스토리지 연동을 통한 백업 및 기기 간 동기화, PDF 다중 페이지 지원.",
+        "risks_and_open_decisions_ko": [
+          "사진 촬영 각도나 조명에 따라 OCR 인식률이 저하될 수 있으며, 전처리(이미지 보정) 필터 추가 여부를 결정 과제로 남겨둠.",
+          "AI가 중요하지 않은 단어를 마스킹할 경우 학습 효율이 떨어질 수 있으므로, 사용자가 마스킹을 쉽게 해제하거나 추가하는 간편 수정 UI의 직관성 검증 필요.",
+          "온디바이스 처리 성능이 저사양 기기에서 지연을 유발할 수 있으므로 텍스트 추출 최적화 방안 검증 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 기기 테스트, 성능 측정이 완료되지 않은 AIFlash Mask 앱의 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-21T04:41:56+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2141,
+        "candidatesTokenCount": 1915,
+        "totalTokenCount": 7341,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2141
+          }
+        ],
+        "thoughtsTokenCount": 3285,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.google.android.apps.docs.editors.slides": {
+      "app_key": "google:com.google.android.apps.docs.editors.slides",
+      "name": "Google Slides",
+      "developer": "Google LLC",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.slides&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.google.android.apps.docs.editors.slides",
+        "product_kind": "app",
+        "original_experience_ko": "원본 Google Slides는 모바일 기기에서 프레젠테이션을 생성, 편집, 공동 작업 및 발표할 수 있는 생산성 앱입니다. 스토어 소개문에서 확인된 사실은 오프라인 작업, 자동 저장, 파워포인트 파일 호환, 템플릿 지원이며, AI 해석을 통해 추정된 핵심 경험은 실시간 동기화와 모바일 최적화 편집 UI 시스템입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 오프라인 모드, 자동 저장, 템플릿 활용, 파워포인트 파일 열기 및 저장 기능이 공식 제공됩니다.",
+          "한계 및 미확인 사항: 실시간 공동 편집 시 충돌을 해결하는 구체적인 동기화 알고리즘이나 백엔드 서버 아키텍처는 문서에 명시되지 않아 직접 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "모바일 기기에서 언제 어디서나 빠르게 슬라이드를 확인하고 발표할 수 있는 접근성.",
+          "템플릿과 스마트 제안을 통해 디자인 고민을 줄이고 빠르게 콘텐츠를 구성하는 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "음성 기반 퀵 피치 메이커",
+            "core_idea_ko": "사용자가 음성으로 핵심 아이디어를 말하면 AI가 텍스트와 레이아웃을 자동 배치해 모바일에서 3장 이내의 미니 피치 덱을 즉시 완성하는 앱.",
+            "what_to_keep_ko": "프레젠테이션의 핵심인 시각적 구조화와 모바일 발표 기능을 계승하여 복잡한 편집 부담을 줄임.",
+            "what_to_change_ko": "수동 타이핑 및 도형 배치 위주의 복잡한 편집 인터페이스를 음성 인식 및 원클릭 레이아웃 선택으로 대체.",
+            "mobile_use_or_play_ko": "사용자가 마이크 버튼을 눌러 아이디어를 말함 -> AI가 핵심 키워드 추출 및 슬라이드 3장 생성 -> 사용자가 템플릿 스타일 선택 후 모바일 화면으로 바로 발표.",
+            "key_features_ko": [
+              "음성 투 텍스트 기반 슬라이드 자동 생성",
+              "원클릭 미니멀 템플릿 스타일링",
+              "모바일 화면 최적화 세로형 프레젠테이션 뷰어"
+            ],
+            "solo_mvp_and_effort_ko": "음성 인식 API와 기본 템플릿 렌더링을 활용해 1인 개발 가능. 복잡한 실시간 멀티플레이어 동기화 대신 로컬 저장과 단일 사용자 제작에 집중.",
+            "strengths_limits_ko": "장점은 극도로 빠른 제작 속도이나, 약점은 세밀한 레이아웃 커스텀이 불가능하다는 점임."
+          },
+          {
+            "title_ko": "팀 플래시 브리프 카드",
+            "core_idea_ko": "전통적인 슬라이드 형식에서 벗어나 비동기 팀 소통에 특화된 5장 이하의 세로형 카드 뉴스 형태 브리핑 작성 및 공유 앱.",
+            "what_to_keep_ko": "다수가 참여하는 팀 공유와 템플릿 기반 구조화된 정보 전달 목적을 계승.",
+            "what_to_change_ko": "가로형 대형 슬라이드 및 무거운 실시간 동기화 대신, 비동기 카드 기반 피드백 및 타임라인 형태의 진행 상황 공유로 변경.",
+            "mobile_use_or_play_ko": "팀원이 각각 카드 형태로 금주 업무 요약 작성 -> 앱이 이를 타임라인 피드로 병합 -> 리더가 모바일에서 스와이프하며 확인하고 댓글 작성.",
+            "key_features_ko": [
+              "비동기 카드형 브리프 작성",
+              "스와이프 기반 모바일 피드 탐색",
+              "카드별 음성/텍스트 인라인 코멘트"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase 등의 BaaS를 활용해 비동기 데이터 저장 및 푸시 알림을 구현하므로 1인 개발 난이도가 낮음.",
+            "strengths_limits_ko": "장점은 현대적 업무 스타일에 적합하다는 점이지만, 기존 대형 PPT 파일을 완벽히 대체하기엔 표현력이 부족할 수 있음."
+          },
+          {
+            "title_ko": "인터랙티브 퀴즈 슬라이드 모바일",
+            "core_idea_ko": "발표자와 청중이 모바일로 실시간 상호작용하는 퀴즈 및 설문 중심의 마이크로 프레젠테이션 도구.",
+            "what_to_keep_ko": "모바일 기기에서 직접 프레젠테이션을 진행하고 슬라이드를 넘기는 핵심 흐름 계승.",
+            "what_to_change_ko": "단순 텍스트/이미지 나열식 슬라이드에 투표, 실시간 퀴즈, Q&A 위젯을 기본 내장하여 일방향 발표를 양방향 소통으로 전환.",
+            "mobile_use_or_play_ko": "발표자가 모바일로 퀴즈 슬라이드를 띄움 -> 청중이 각자 스마트폰으로 정답 선택 -> 실시간 결과가 슬라이드 위에 그래프로 즉시 반영.",
+            "key_features_ko": [
+              "실시간 인터랙티브 투표 및 퀴즈 위젯",
+              "모바일 리모컨 및 발표자 노트 연동",
+              "참여도 실시간 시각화 엔진"
+            ],
+            "solo_mvp_and_effort_ko": "웹소켓 통신을 활용한 소규모 실시간 데이터 교환이 필요하여 1인 개발 시 네트워크 동기화 구현에 공수가 소요됨.",
+            "strengths_limits_ko": "장점은 높은 참여도와 차별화된 경험이지만, 다수 접속자 동시 처리 시 서버 안정성 검증이 과제임."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 음성 AI를 통한 초고속 제작으로 개인 사용자에게 강력한 편의성을 제공하며, 두 번째 아이디어는 비동기 카드 형식을 통해 무거운 실시간 동기화 부담을 피하면서 팀 협업 가치를 살립니다. 세 번째 아이디어는 실시간 상호작용에 집중하나 네트워크 동기화 구현 난이도가 높습니다. 첫 번째와 두 번째가 1인 개발 현실성에 더 부합합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "팀 플래시 브리프 카드는 복잡한 다중 사용자 실시간 동기화 아키텍처의 부담을 덜어내면서도, 원본의 팀 공유 및 구조화된 정보 전달이라는 가치를 현대적이고 가벼운 모바일 비동기 형태로 훌륭하게 계승합니다. Firebase 등의 BaaS로 1인 개발이 충분히 가능하며 명확한 타겟을 가집니다.",
+        "next_questions_ko": [
+          "비동기 카드 브리프에서 사용자가 가장 선호하는 카드 분량과 레이아웃 형식은 무엇인가?",
+          "기존 PPT 파일과의 호환성 기능이 초기 MVP 단계에서 반드시 필요한가?"
+        ]
+      },
+      "brief_at": "2026-12-21T04:49:40+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1664,
+        "candidatesTokenCount": 1747,
+        "totalTokenCount": 6390,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1664
+          }
+        ],
+        "thoughtsTokenCount": 2979,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.google.android.apps.docs.editors.slides",
+        "product_kind": "app",
+        "selected_concept_title_ko": "팀 플래시 브리프 카드",
+        "project_goal_and_audience_ko": "바쁜 스타트업 및 프로젝트 팀원들이 복잡한 PPT 대신 모바일에서 5장 이하의 세로형 카드 뉴스로 주간 업무나 프로젝트 브리핑을 빠르고 비동기적으로 공유하고 피드백을 주고받을 수 있는 모바일 생산성 앱입니다.",
+        "source_relation_and_difference_ko": "원본의 '팀 공유 및 구조화된 정보 전달'이라는 핵심 가치를 계승하면서도, 무겁고 복잡한 실시간 동기화와 가로형 대형 슬라이드 편집 방식 대신 모바일 친화적인 5장 이하 세로형 카드 및 비동기 타임라인 피드백 구조로 대폭 간소화하여 1인 개발 실효성을 높였습니다.",
+        "core_user_experience_ko": "사용자는 팀 브리프 작성 화면에서 정해진 템플릿 카드(최대 5장)에 이번 주 성과와 다음 주 계획을 텍스트와 이미지로 입력합니다. 발행하면 팀 타임라인 피드에 비동기 등록되고, 팀 리더 및 동료들은 모바일 화면에서 카드를 좌우로 스와이프하며 내용을 직관적으로 확인하고 특정 카드에 인라인 텍스트나 음성 댓글을 남길 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "카드형 브리프 템플릿 편집기",
+            "user_action_and_behavior_ko": "사용자가 최대 5장의 세로형 카드에 텍스트와 이미지를 배치하고 '발행하기'를 누르면, 데이터가 구조화되어 저장되고 팀 피드에 즉시 반영됩니다. 모바일 환경에서 디자인 고민 없이 빠르게 문서를 작성하는 가치를 제공합니다.",
+            "practical_implementation_ko": "Flutter 프레임워크를 활용해 카드 단위 PageView UI를 구성하고, 로컬 상태 관리(Provider 또는 Riverpod)로 입력 중 데이터 유실을 방지합니다. 이미지 첨부는 압축 라이브러리를 거쳐 BaaS 스토리지에 업로드합니다."
+          },
+          {
+            "feature_ko": "스와이프 기반 타임라인 피드 탐색",
+            "user_action_and_behavior_ko": "팀원들이 올린 브리프들이 최신순 타임라인으로 정렬되며, 터치 시 카드가 전체 화면으로 펼쳐져 좌우 스와이프로 빠르게 슬라이드 넘기듯 조회할 수 있습니다. 이동 중에도 직관적인 정보 확인이 가능합니다.",
+            "practical_implementation_ko": "BaaS(Firestore)의 쿼리를 이용해 팀별 브리프 목록을 페이징 처리하여 불러오고, 플러터의 PageView와 커스텀 애니메이션을 결합하여 부드러운 스와이프 화면 전환을 구현합니다."
+          },
+          {
+            "feature_ko": "카드별 인라인 피드백 및 알림",
+            "user_action_and_behavior_ko": "조회 중인 특정 카드 하단에 텍스트 댓글을 입력하거나 간단한 피드백을 남기면, 작성자에게 푸시 알림이 전송되어 비동기 상태에서도 원활한 피드백 루프가 형성됩니다.",
+            "practical_implementation_ko": "브리프 문서 하위 컬렉션으로 댓글 데이터를 설계하고, Firebase Cloud Messaging(FCM) 트리거를 연동하여 댓글 작성 시 작성자 기기로 푸시 알림이 발송되도록 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "로그인 및 팀 스페이스 선택 화면",
+            "contents_and_actions_ko": "이메일 로그인 후 소속 팀 채널 선택 또는 신규 팀 생성, 메인 피드로 이동."
+          },
+          {
+            "screen_ko": "브리프 작성/편집 화면",
+            "contents_and_actions_ko": "최대 5장의 카드 슬롯, 카드별 텍스트/이미지 입력, '발행하기' 버튼으로 팀 피드 전송."
+          },
+          {
+            "screen_ko": "팀 타임라인 피드 및 상세 카드 뷰 화면",
+            "contents_and_actions_ko": "팀원들의 브리프 리스트 확인, 선택 시 카드 스와이프 뷰 전환, 하단 댓글 피드백 입력."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 iOS와 Android 동시 개발을 목표로 합니다. 백엔드는 서버 구축 부담을 줄이기 위해 Firebase(Firestore, Authentication, Cloud Messaging, Cloud Storage)를 활용하여 1인 개발 환경에 최적화합니다. 대안으로는 Supabase 기반의 오픈소스 BaaS 활용을 검토할 수 있습니다.",
+        "data_and_storage_ko": [
+          "User: uid, name, email, team_id - 앱 실행 시 인증 정보 로컬 Secure Storage 캐시 및 Firestore 동기화.",
+          "Brief: brief_id, author_id, team_id, created_at, cards (Array of Card objects: card_index, text, image_url) - 브리프 발행 시 Firestore에 문서로 저장 및 피드 쿼리.",
+          "Comment: comment_id, brief_id, card_index, author_id, content, created_at - 카드별 인라인 댓글 데이터를 하위 컬렉션으로 관리하고 실시간 또는 페이징으로 읽기."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 복잡한 권한 관리나 실시간 공동 편집을 제외하고, 1) 이메일 로그인, 2) 5장 제한 카드형 브리프 작성 및 발행, 3) 팀 피드 스와이프 조회, 4) 텍스트 댓글 작성 및 FCM 푸시 알림 기능만 포함합니다. 이 범위만으로도 비동기 업무 브리핑이라는 핵심 가치를 완벽히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 초기화 및 인증 구현",
+            "deliverable_and_check_ko": "Flutter 기본 구조 설정 및 Firebase Auth 연동 로그인 화면 구현. 에뮬레이터에서 로그인 성공 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 카드 작성 및 에디터 구현",
+            "deliverable_and_check_ko": "최대 5장 카드 스와이프/탭 편집 UI 구현. 로컬 상태 관리로 입력 내용 손실 방지 확인."
+          },
+          {
+            "stage_ko": "3단계: BaaS 연동 및 피드/댓글 시스템 구축",
+            "deliverable_and_check_ko": "Firestore 저장/조회 연동 및 팀 피드 뷰 구현. 댓글 작성 및 FCM 알림 작동 확인."
+          }
+        ],
+        "possible_extensions_ko": "핵심 경험인 비동기 브리핑을 해치지 않는 선에서, 1) 주간 업무 요약 AI 자동 생성 기능(LLM API 연동), 2) 카드 템플릿 다양화(디자인 테마 추가), 3) 업무 완료 체크리스트 위젯 추가 등을 향후 확장 아이디어로 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "팀원들이 정기적으로 브리프를 작성하도록 유도하는 리텐션 장치(리마인드 알림 등)의 효과성은 실제 테스트를 통해 검증해야 합니다.",
+          "이미지 업로드 용량 및 BaaS 무료 티어 제한에 따른 비용 발생 가능성에 대한 최적화 방안(이미지 압축 등) 결정이 필요합니다.",
+          "기존 PPT 파일과의 직접 호환 기능은 복잡성 증가로 MVP에서 제외하였으나, 향후 텍스트 추출 방식의 연동 필요성 여부를 검토해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 '팀 플래시 브리프 카드' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 사용자 테스트 및 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-21T04:49:57+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2207,
+        "candidatesTokenCount": 1918,
+        "totalTokenCount": 6221,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2207
+          }
+        ],
+        "thoughtsTokenCount": 2096,
+        "serviceTier": "standard"
+      }
+    },
+    "google:phonecall.log.manager.contacts": {
+      "app_key": "google:phonecall.log.manager.contacts",
+      "name": "Phone Call",
+      "developer": "Call Log Manager",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=phonecall.log.manager.contacts&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:phonecall.log.manager.contacts",
+        "product_kind": "app",
+        "original_experience_ko": "안드로이드 시스템의 통화 기록과 연락처를 조회하고, 통화 종료 직후(After-Call Screen)에 즉각적인 메모, 차단, 메시지 전송 등의 액션을 수행하는 유틸리티 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 부재중, 수신, 발신 통화 이력 조회, 연락처 검색, 즐겨찾기, 번호 차단 및 통화 후 화면(After-Call Screen) 기능을 제공합니다.",
+          "READ_CALL_LOG 등 민감한 안드로이드 시스템 권한을 사용하며 구글 플레이 정책 준수가 강조되어 있으나, 실제 데이터 처리 방식이나 서버 연동 여부는 소개문만으로 명확히 확인하기 어렵습니다."
+        ],
+        "valuable_elements_ko": [
+          "통화 종료 직후 사용자의 다음 행동(메시지, 메모, 저장 등)을 지연 없이 연결해주는 'After-Call Screen'의 직관적인 흐름",
+          "복잡한 기본 다이얼러를 대체하는 가볍고 빠른 통화 이력 중심의 탐색 및 관리 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "클라이언트 노트: 업무 통화 후속 조치 매니저",
+            "core_idea_ko": "비즈니스 및 프리랜서 통화에 특화되어, 통화 종료 즉시 간편한 업무 메모, 회의록 태그, 후속 일정 등록을 유도하는 생산성 도구 앱.",
+            "what_to_keep_ko": "통화 종료 후 즉시 화면을 띄워 사용자 액션을 유도하는 'After-Call Screen' 구조를 계승합니다.",
+            "what_to_change_ko": "단순 통화 기록 조회를 넘어 통화별 맞춤 태그, 음성 메모 요약, 캘린더 및 할 일 연동을 통한 비즈니스 후속 관리 기능으로 고도화합니다.",
+            "mobile_use_or_play_ko": "거래처와 통화 종료 후 화면에 자동 팝업된 노트 창에 핵심 내용 입력 및 다음 주 재연락 태그 설정 후 캘린더 자동 등록.",
+            "key_features_ko": [
+              "통화 종료 직후 5초 만에 작성하는 비즈니스 태그 및 노트",
+              "통화 이력과 연동된 캘린더 및 할 일(Reminder) 자동 동기화",
+              "중요 거래처 즐겨찾기 및 최근 통화 기반 리포트"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 통화 로그 API 연동 및 기본 안드로이드 Activity/Overlay 구현. 1인 개발 시 외부 서버 없이 로컬 DB(Room) 위주로 구현하여 정책 부담 최소화.",
+            "strengths_limits_ko": "업무 효율성이 높아 프리랜서에게 매력적이나, 민감한 비즈니스 데이터 보안 및 구글의 엄격한 통화 로그 권한 심사 통과가 주요 과제입니다."
+          },
+          {
+            "title_ko": "패밀리 케어: 부모님 안부 통화 및 건강 리포트",
+            "core_idea_ko": "바쁜 현대인이 부모님이나 원거리에 있는 가족과의 통화 주기를 관리하고, 통화 후 간단한 건강 및 안부 상태를 기록하여 가족 전체가 공유하는 관계 유지 앱.",
+            "what_to_keep_ko": "특정 연락처 필터링, 즐겨찾기, 통화 후 즉각적인 피드백 입력 흐름을 계승합니다.",
+            "what_to_change_ko": "개인용 텔레콤 로그 관리를 가족 관계 케어로 전환하여, 통화 텀 알림, 안부 메모 기록, 소소한 건강 체크리스트 연동을 추가합니다.",
+            "mobile_use_or_play_ko": "부모님과의 통화 종료 후 오늘 컨디션 및 병원 예약일 체크, 통화 주기 카운트 리셋 및 다음 알림 자동 설정.",
+            "key_features_ko": [
+              "가족 연락처 지정 및 통화 주간/월간 빈도 자동 추적",
+              "통화 후 1탭 건강 및 안부 상태 간편 기록",
+              "일정 기간 통화가 없을 시 부드러운 안부 리마인더 알림"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 통화 로그 조회 권한과 간단한 로컬 DB 스토리지 활용. 복잡한 서버 통신 없이 단말 내 저장으로 MVP 구축 가능.",
+            "strengths_limits_ko": "감성적 효용과 명확한 타겟층이 장점이나, 사용자가 주기적으로 앱을 열어 가족 그룹을 세팅해야 하는 초기 진입 장벽이 존재합니다."
+          },
+          {
+            "title_ko": "네트워크 다이어리: 인맥 관리 통화 아카이브",
+            "core_idea_ko": "영업, 네트워킹, 인맥 관리가 중요한 사용자를 위해 통화 상대방의 취향, 생일, 지난 대화 주제 등을 기록하고 관계를 관리하는 인맥 다이어리 앱.",
+            "what_to_keep_ko": "전체 통화 이력 조회, 빠른 검색, 번호별 메모 기능을 계승합니다.",
+            "what_to_change_ko": "통화 로그에 인맥 프로필(태그, 관심사, 기념일) 데이터베이스를 결합하여 단순 기록을 관계 자산화로 확장합니다.",
+            "mobile_use_or_play_ko": "지인과 통화 종료 후 자녀 이름, 취향 등 핵심 인맥 정보 추가 입력 및 다음 기념일 자동 알림 설정.",
+            "key_features_ko": [
+              "통화 상대방별 커스텀 프로필 및 대화 히스토리 누적",
+              "인맥 그룹별(동료, 동문, 고객) 필터링 및 검색",
+              "주요 기념일 및 미접촉 기간 알림 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "통화 로그 리스너와 로컬 관계형 DB(Room) 설계. UI는 심플한 리스트 및 상세 프로필 뷰 위주로 개발.",
+            "strengths_limits_ko": "인맥 관리라는 확실한 니즈를 충족하지만 수동 입력 부담이 크므로, 타이핑을 줄일 수 있는 UX 보완책이 필수적입니다."
+          }
+        ],
+        "concept_comparison_ko": "클라이언트 노트는 비즈니스 생산성을, 패밀리 케어는 관계 유지와 감성을, 네트워크 다이어리는 인맥 자산화를 목표로 합니다. 세 아이디어 모두 원본의 통화 종료 후 액션과 이력 관리라는 핵심 장점을 공유하지만 타겟과 목적이 명확히 다릅니다. 제작 부담 측면에서는 세 가지 모두 로컬 DB와 시스템 권한을 활용하므로 비슷하나, 업무용인 클라이언트 노트가 실용성 면에서 가장 명확한 가치를 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "클라이언트 노트는 원본 앱이 가진 통화 후 빠른 조치라는 강점을 비즈니스 환경에 가장 직접적이고 실용적으로 적용할 수 있는 기획입니다. 프리랜서나 소상공인처럼 통화 관리가 곧 업무 성과와 직결되는 사용자층에게 명확한 효용을 줄 수 있으며, 로컬 데이터 중심의 MVP 구현이 상대적으로 용이합니다. 다만 안드로이드 통화 로그 권한 정책 검토는 필수적입니다.",
+        "next_questions_ko": [
+          "구글 플레이의 최근 통화 로그 권한(READ_CALL_LOG) 허용 범위를 어디까지 확보할 수 있는가?",
+          "통화 종료 후 오버레이 UI가 최신 안드로이드 버전에서 안정적으로 구동되는가?",
+          "외부 서버 연동 없이 로컬 데이터베이스만으로 충분한 사용자 가치를 제공할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-21T05:02:21+09:00",
+      "brief_quota_day": "2026-12-21",
+      "brief_usage": {
+        "promptTokenCount": 1689,
+        "candidatesTokenCount": 1886,
+        "totalTokenCount": 6684,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1689
+          }
+        ],
+        "thoughtsTokenCount": 3109,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:phonecall.log.manager.contacts",
+        "product_kind": "app",
+        "selected_concept_title_ko": "클라이언트 노트: 업무 통화 후속 조치 매니저",
+        "project_goal_and_audience_ko": "프리랜서, 소상공인, 영업 담당자 등 업무상 통화가 잦은 사용자를 위해, 통화 종료 직후 5초 만에 업무 메모와 후속 일정을 기록할 수 있도록 돕는 생산성 모바일 앱입니다. 통화 내용 망각을 방지하고 고객과의 약속을 체계적으로 관리하여 업무 효율을 높이는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 경험인 '통화 종료 직후 화면(After-Call Screen)을 통한 즉각적인 액션 유도' 구조를 그대로 계승합니다. 단순한 부재중 확인이나 차단 기능을 넘어 비즈니스 맥락에 맞춘 통화별 맞춤 태그, 업무 노트, 캘린더 및 할 일 자동 연동 기능을 추가하여 생산성 도구로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자가 거래처와 통화를 마치면 화면에 자동으로 '클라이언트 노트' 오버레이/팝업 창이 뜹니다. 사용자는 간단히 '계약 논의', '견적 발송' 등의 비즈니스 태그를 선택하고, 핵심 메모를 남긴 뒤 '다음 주 수요일 오전 재연락' 같은 알림을 설정합니다. 시스템은 이를 로컬 DB에 저장하고 업무 일정으로 연결합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "통화 종료 직후 업무 노트 팝업 (After-Call Quick Memo)",
+            "user_action_and_behavior_ko": "통화 종료 상태를 감지하여 화면 위에 팝업 창을 띄움. 사용자가 5초 이내에 태그 선택 및 메모 입력을 완료하고 저장하면, 즉시 로컬 DB에 기록되고 팝업이 닫힘. 빠르고 끊김 없는 후속 조치 가치 제공.",
+            "practical_implementation_ko": "Android PhoneStateListener 또는 TelecomManager를 활용해 통화 종료 이벤트를 감지하고, Activity 또는 오버레이 윈도우를 통해 후속 화면을 최상단에 띄움."
+          },
+          {
+            "feature_ko": "통화 이력 및 비즈니스 태그 스마트 검색",
+            "user_action_and_behavior_ko": "특정 거래처와의 통화 기록과 그동안 쌓인 비즈니스 노트들을 타임라인 형태로 조회하고, 태그별로 필터링하여 고객 관리 이력을 손쉽게 추적.",
+            "practical_implementation_ko": "Room DB를 이용해 CallLog와 업무 노트(Note) 테이블을 1:N 관계로 조인하여 효율적인 검색 및 필터링 쿼리 작성."
+          },
+          {
+            "feature_ko": "할 일(Reminder) 및 캘린더 자동 연동",
+            "user_action_and_behavior_ko": "노트 작성 시 설정한 후속 조치 일정을 스마트폰 기본 캘린더 앱에 자동으로 일정으로 등록하거나 인앱 리마인더 알림을 생성.",
+            "practical_implementation_ko": "Android CalendarContract API를 활용해 캘린더 이벤트를 삽입하거나, WorkManager를 이용해 로컬 푸시 알림 예약."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 / 통화 이력 및 노트 목록",
+            "contents_and_actions_ko": "최근 통화 목록, 각 통화에 연결된 업무 노트 요약 뱃지, 검색 바, 즐겨찾기 탭. 리스트 터치 시 상세 노트 화면으로 이동."
+          },
+          {
+            "screen_ko": "통화 종료 후 팝업(After-Call Screen) 화면",
+            "contents_and_actions_ko": "상대방 이름/번호, 통화 시간, 빠른 비즈니스 태그 선택 버튼, 텍스트 메모 입력창, 후속 일정 설정 버튼, 저장 후 닫기 버튼."
+          },
+          {
+            "screen_ko": "통화 상세 및 노트 편집 화면",
+            "contents_and_actions_ko": "해당 번호와의 전체 통화 이력 타임라인, 과거 작성된 모든 노트 리스트, 노트 내용 수정 및 삭제 기능."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin) 환경과 Jetpack Compose를 사용하여 가볍고 반응성 높은 UI를 구현합니다. 로컬 데이터 저장은 Room DB를 채택하여 외부 서버 구축 없이 프라이버시를 완벽히 보호하고 개발 복잡도를 낮춥니다. 대안으로 크로스플랫폼 프레임워크를 고려할 수 있으나, 시스템 통화 상태 감지 및 백그라운드 오버레이 제어는 네이티브 코드가 가장 안정적입니다.",
+        "data_and_storage_ko": [
+          "CallLogEntity: 통화 고유 ID, 전화번호, 통화 유형(발신/수신/부재중), 통화 시각, 통화 지속 시간. 로컬 시스템 통화 로그에서 읽어와 캐싱.",
+          "ClientNoteEntity: 노트 ID, 전화번호(Foreign Key), 태그 목록, 메모 내용(Text), 후속 일정 시간(Timestamp). Room DB를 통해 로컬 저장.",
+          "UserPreference: 앱 설정(알림 여부, 자동 팝업 활성화 등)은 DataStore를 활용해 영구 저장."
+        ],
+        "mvp_scope_ko": "안드로이드 통화 종료 감지, 기본 통화 이력 조회, 통화 종료 직후 텍스트 메모를 입력받아 Room DB에 저장하는 기능까지만 MVP 범위로 설정합니다. 캘린더 자동 연동이나 복잡한 태그 통계, 클라우드 백업 등은 초기 버전에 제외하여 구글 정책 검토 리스크를 줄이고 핵심 노트 기능의 안정성에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 처리 및 통화 상태 감지 모듈 구현",
+            "deliverable_and_check_ko": "READ_CALL_LOG 권한 요청 및 PhoneStateListener 구현. 실제 통화 종료 시 로그가 콘솔에 정상 출력되는지 디버거로 확인."
+          },
+          {
+            "stage_ko": "2단계: After-Call UI 팝업 및 Room DB 연동",
+            "deliverable_and_check_ko": "통화 종료 시 최상단에 뜨는 팝업 액티비티 제작, 텍스트 입력 후 Room DB에 정상 저장되는지 단위 테스트 및 로컬 에뮬레이터 테스트 확인."
+          },
+          {
+            "stage_ko": "3단계: 메인 대시보드 및 노트 이력 조회 화면 개발",
+            "deliverable_and_check_ko": "Jetpack Compose 기반의 메인 통화 및 노트 리스트 화면 구현. 검색 및 상세 보기 기능 동작 여부 확인."
+          }
+        ],
+        "possible_extensions_ko": "음성 메모 자동 텍스트 변환(STT) 기능, PC 웹 버전과의 데이터 연동, 문자 발송 연동 템플릿 기능, 구글 캘린더 API 직접 연동 등.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 최신 버전의 백그라운드 통화 상태 감지 및 오버레이 권한 정책 변경에 따른 기술적 제약 위험.",
+          "구글 플레이 스토어의 민감한 권한(READ_CALL_LOG) 심사 기준 강화로 인한 앱 게시 승인 불확실성.",
+          "로컬 DB만 사용할 경우 기기 변경 시 데이터 백업 및 복원 방안에 대한 미확정 과제."
+        ],
+        "draft_status_ko": "본 문서는 '클라이언트 노트' 앱의 실무적 구현을 위한 개발 설계 초안이며, 실제 코딩, 플레이테스트 및 구글 플레이 스토어 권한 정책 최종 승인 검증이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-21T05:02:38+09:00",
+      "plan_quota_day": "2026-12-21",
+      "plan_usage": {
+        "promptTokenCount": 2338,
+        "candidatesTokenCount": 1885,
+        "totalTokenCount": 6524,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2338
+          }
+        ],
+        "thoughtsTokenCount": 2301,
+        "serviceTier": "standard"
+      }
     }
   }
 }
