@@ -19777,6 +19777,186 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "apple:6504755426": {
+      "app_key": "apple:6504755426",
+      "name": "HeadOn - Body Cam Shooter Game",
+      "developer": "INSTA Games",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:48:02+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Step into the HeadOn: Bodycam Shooter – An Unmatched Realism on Mobile! Prepare to be immersed in the most realistic first-person shooter experience ever created for mobile. This groundbreaking bodycam simulator brings hyper-realistic visuals and unparalleled gameplay that redefines mobile combat. Key Features: - Real-Time 12-Player Battles: Jump into intense 6v6 matches across classic game modes like Deathmatch, Domination, and Free-For-All. - Solo Practice Mode: Hone your skills offline with AI opponents before facing real players. - Massive Arsenal: Choose from a wide variety of upgradable weapons, each with its own unique skins and attachments to suit your combat style. - Tactical Gear & Explosives: Equip yourself with flashbangs, frag grenades, stun grenades, and high-tech devices like night vision goggles and spotter scopes. - Realistic Weapon Handling: Experience free-flowing gun mechanics where hand and weapon movements are not locked to the camera, giving you an ultra-authentic feel. - Dynamic Bodycam Effects: Watch your bodycam crack under fire, and replace it in real-time to stay in the action. - Customize Your Look: Stand out with hundreds of skins for both your weapons and characters, adding a personal touch to your loadout. - Immersive Audio: Hear every gunshot, distant echo, and environmental noise with studio-recorded sound effects that bring the battlefield to life. This is not just a shooter – it’s the future of mobile warfare. Optimized for iPhones 8 and up, delivering an exceptional experience on every device. Gear up. Get tactical. Dominate the battlefield. Terms of use: https://instamarketing.shop/terms.html Privacy Policy: https://instamarketing.shop/privacy.html",
+      "analysis": {
+        "app_key": "apple:6504755426",
+        "summary_ko": "HeadOn은 바디캠 시점의 사실적인 그래픽을 강조한 모바일 1인칭 슈팅 게임입니다. 6대6 팀 전투와 개인 연습 모드를 지원하며 다양한 무기와 전술 장비를 활용할 수 있습니다. 실제와 같은 무기 조작감과 파손 가능한 바디캠 효과를 통해 몰입감 있는 전투를 제공합니다.",
+        "features_ko": [
+          "6대6 팀 전투를 포함한 다양한 게임 모드를 지원합니다.",
+          "AI 상대의 오프라인 연습 모드를 통해 기술을 연마할 수 있습니다.",
+          "무기 스킨과 부착물을 사용하여 자신만의 무기를 커스터마이징합니다.",
+          "플래시뱅, 수류탄 등 다양한 전술 장비를 활용한 전투가 가능합니다.",
+          "카메라와 독립적으로 움직이는 무기 조작으로 사실적인 느낌을 구현합니다."
+        ],
+        "noteworthy_ko": "바디캠 특유의 흔들림과 시각 효과를 모바일 환경에서 구현하여 차별화를 꾀한 점이 흥미롭습니다. 무기 조작을 카메라와 분리한 설계는 모바일 FPS에서 높은 수준의 조작감을 제공하려는 시도로 보입니다.",
+        "development_ko": "핵심 기술은 고품질 그래픽 렌더링과 네트워크 동기화입니다. 콘텐츠 제작 부담은 무기 모델링과 전장 환경 구성에 큽니다. 테스트 시에는 네트워크 지연에 따른 조작 반응성과 물리 엔진의 안정성을 집중적으로 검증해야 합니다.",
+        "idea_ko": "바디캠 시점을 활용하여 특정 상황에서만 시야가 제한되는 전술적 환경 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "바디캠 시점의 극사실적 그래픽과 몰입감.",
+          "무기 조작과 카메라 움직임의 독립적 설계."
+        ],
+        "systems_ko": [
+          "네트워크 멀티플레이어 시스템",
+          "FPS 조작 및 물리 엔진",
+          "무기 커스터마이징 데이터 관리",
+          "AI 적 행동 로직",
+          "오디오 및 환경 효과 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "멀티플레이어 네트워크 동기화와 고품질 그래픽 구현은 1인 개발자에게 매우 높은 난이도입니다. 물리 엔진과 조작감의 세밀한 튜닝이 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 1인칭 슈팅 조작",
+            "AI 적과의 간단한 전투",
+            "무기 발사 및 재장전 로직"
+          ],
+          "defer": [
+            "멀티플레이어 서버 구축",
+            "다양한 무기 스킨 및 커스터마이징"
+          ],
+          "risks": [
+            "모바일 기기 성능 최적화 문제",
+            "네트워크 지연으로 인한 조작감 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "바디캠 기록 분석 모드",
+            "concept": "전투 후 자신의 플레이를 바디캠 시점으로 다시 보며 전술을 분석하는 기능입니다. 적의 위치와 자신의 움직임을 되짚어볼 수 있습니다.",
+            "first_step": "플레이어의 위치와 시점 데이터를 기록하고 재생하는 리플레이 시스템을 구현합니다."
+          },
+          {
+            "title": "전술적 시야 제한 모드",
+            "concept": "바디캠이 파손되거나 특정 환경 조건에서 시야가 왜곡되는 모드입니다. 제한된 정보를 바탕으로 소리에 의존하여 전투해야 합니다.",
+            "first_step": "화면에 왜곡 셰이더를 적용하여 시야를 제한하는 기능을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "고품질 FPS 게임의 조작감과 시각 효과 구현 방식을 배우기에 좋습니다. 다만, 네트워크 멀티플레이어 구현은 매우 복잡하므로 충분한 학습 후 도전하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 '실시간 12인 전투'의 서버 구조나 보안 기능에 대한 상세 정보는 없습니다. 외부 결제 및 개인정보 처리 방침 링크는 제공되었으나 실제 기능은 검증되지 않았습니다.",
+        "name": "HeadOn - Body Cam Shooter Game",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "google:kr.co.hotseller.phonbok": {
+      "app_key": "google:kr.co.hotseller.phonbok",
+      "name": "폰만보기 - 앱테크, 리워드앱, 방치형, 만보기",
+      "developer": "(주) 핫셀러",
+      "source": "google",
+      "country": "KR",
+      "category": "app_lifestyle",
+      "detail_url": "https://play.google.com/store/apps/details?id=kr.co.hotseller.phonbok&hl=ko&gl=KR",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:50:02+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "폰만보기는 평소처럼 휴대폰을 쓰기만 해도 쓴 시간만큼 포인트가 쌓이는 앱테크 앱이에요. 잠금화면 광고 없이, 앱을 켜 두지 않아도 자동으로 쌓여요. ━━━━━━━━━━━━ 3단계면 끝! ━━━━━━━━━━━━ STEP 1. 평소처럼 폰을 써요 영상을 보든, 메신저를 하든 폰을 쓴 시간만큼 포인트가 자동으로 쌓여요. 앱을 열고 '받기'만 누르면 한 번에 받아요. 쌓아 둘 수 있는 양과 하루에 받을 수 있는 양에는 한도가 있어요. STEP 2. 응모하고 뽑아요 모은 포인트로 상품권 경품에 응모하고, 꽝 없는 즉석 뽑기도 즐겨요. STEP 3. 기프티콘으로 바꿔요 걷기·출석·미션으로 모은 보상은 편의점, 카페 등 원하는 기프티콘으로 교환해요. ━━━━━━━━━━━━ 이런 혜택이 있어요 ━━━━━━━━━━━━ 🎁 상품권·현금 경품 응모 응모가 모일 때마다 추첨이 열려요. 많이 응모할수록 당첨 확률이 올라가고, 응모 현황과 당첨자를 투명하게 공개해요. 🏆 현금 경품까지! 가장 큰 경품에 도전 폰만보기에서 가장 큰 경품이 걸린 특별 응모에도 참여할 수 있어요. 🎟️ 꽝 없는 즉석 뽑기 종이를 골라 뜯으면 결과가 바로! 꽝 없이 매번 보상을 받아요. 👟 걷기만 해도 보상 걸음 수를 채울 때마다 보상을 받아요. 그날 받지 않은 보상은 자정에 사라져요. 📅 매일 출석 · 🎯 매일·매주 미션 매일 출석 보상을 받고, 미션을 채우면 보상 상자를 열어요. 🎮 게임하고 보상 받기 추천 게임을 즐기고 조건을 채우면 보상을 받아요. 👥 친구 초대 친구는 가입하면 바로 보상을 받고, 내 초대코드를 넣은 친구가 정해진 시간 안에 조건을 채우면 나도 보상을 받아요. ━━━━━━━━━━━━ 폰만보기가 다른 점 ━━━━━━━━━━━━ ✔ 잠금화면 광고나 적립 창이 없어 다른 앱을 쓰는 동안 방해하지 않아요. ✔ 앱을 켜 둘 필요 없이, 폰을 쓰는 동안 알아서 쌓여요. ✔ 폰 사용 시간은 화면이 켜지고 잠금이 풀린 시간만 세요. ━━━━━━━━━━━━ 이런 분께 추천해요 ━━━━━━━━━━━━ ✅ 하루에도 몇 시간씩 쓰는 폰, 그 시간을 혜택으로 바꾸고 싶은 분 ✅ 잠금화면 광고 없는 앱테크를 찾는 분 ✅ 걷기와 소소한 뽑기·응모 재미를 함께 즐기고 싶은 분 ━━━━━━━━━━━━ 자주 묻는 질문 ━━━━━━━━━━━━ Q. 앱을 꺼 둬도 쌓이나요? A. 네. 다른 앱을 쓰는 동안에도 쌓이고, 나중에 앱을 열어 '받기'만 누르면 돼요. Q. 광고는 언제 나오나요? A. 뽑기·응모에 참여하거나 보상을 받을 때 나오고, 일부 화면에는 배너 광고가 있어요. Q. 어떻게 가입하나요? A. 카카오 로그인과 휴대폰 번호 확인으로 간편하게 가입해요. (만 14세 이상) ━━━━━━━━━━━━ 믿고 쓸 수 있는 운영사 ━━━━━━━━━━━━ 폰만보기는 2023년부터 앱테크 서비스를 운영해 온 ㈜핫셀러가 만들었어요. ㈜핫셀러는 SNS 빅데이터 솔루션 부문에서도 성과를 인정받았어요. 🏅 5년 연속 BPI 올해의 브랜드파워 1위 (2022~2026) 🏅 2024 벤처확인기업 🏅 2024 기업부설연구소 인정 앱테크 서비스를 안정적으로 운영해 온 경험으로, 폰만보기도 믿고 쓸 수 있게 만들었어요. 어차피 쓰는 폰, 이제 폰만보기로 보상까지 챙기세요! ━━━━━━━━━━━━ 접근권한 안내 ━━━━━━━━━━━━ [필수] 사용정보 접근: 폰을 쓴 시간(화면이 켜지고 잠금이 풀린 시간)을 계산해요. [선택] 신체 활동: 만보기 걸음 수를 세요. [선택] 알림: 앱 알림을 받는 데 써요. 광고성 알림은 수신에 동의한 분께만 보내요. ※ 선택 권한은 허용하지 않아도 앱을 쓸 수 있고, 설정에서 언제든 바꿀 수 있어요. 문의: 앱 > MY > 문의하기 · phonbok@hotseller.co.kr ---- 개발자 연락처 : (주)핫셀러 대한민국 서울특별시 동대문구 동대문구 장한로 6, 6층 605호(장안동,장안빌딩) 02645 1228801442 2022-서울동대문-0159 서울특별시 동대문구청",
+      "analysis": {
+        "app_key": "google:kr.co.hotseller.phonbok",
+        "summary_ko": "휴대폰 사용 시간과 걷기 등 일상적인 활동을 통해 포인트를 적립하는 앱테크 서비스입니다. 잠금화면 광고 없이 백그라운드에서 자동으로 사용 시간을 측정하여 포인트를 쌓아줍니다. 적립된 포인트는 기프티콘이나 경품 응모에 사용할 수 있습니다.",
+        "features_ko": [
+          "휴대폰 사용 시간을 자동으로 측정하여 포인트를 적립합니다.",
+          "걷기 활동을 통해 추가 보상을 받을 수 있습니다.",
+          "모은 포인트로 상품권 경품 응모 및 즉석 뽑기에 참여합니다.",
+          "출석 체크 및 미션 수행을 통해 추가 포인트를 획득합니다.",
+          "친구 초대 기능을 통해 보상을 공유할 수 있습니다."
+        ],
+        "noteworthy_ko": "잠금화면 광고를 배제하여 사용자 경험을 개선한 점이 특징입니다. 안드로이드의 사용 정보 접근 권한을 활용하여 앱 실행 없이도 데이터를 수집하는 방식이 개발적으로 핵심입니다.",
+        "development_ko": "안드로이드의 사용 통계 API를 활용한 백그라운드 서비스 구현이 핵심 기술입니다. 사용자 데이터의 정확한 측정과 서버 동기화가 중요하며, 보안을 위해 포인트 부정 적립 방지 로직이 필수적입니다. 다양한 외부 기프티콘 API 연동과 경품 추첨의 투명성을 확보하는 운영 시스템 구축이 필요합니다.",
+        "idea_ko": "사용자의 앱 사용 패턴을 분석하여 건강한 디지털 라이프를 위한 리포트를 제공하는 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "잠금화면 광고 없이 사용자의 일상적인 폰 사용만으로 보상을 제공합니다.",
+          "걷기, 출석, 미션 등 다양한 보상 경로를 제공하여 사용자 참여를 유도합니다."
+        ],
+        "systems_ko": [
+          "사용 시간 측정 백그라운드 서비스",
+          "포인트 적립 및 데이터베이스 관리",
+          "외부 기프티콘 API 연동",
+          "사용자 인증 및 보안 시스템",
+          "푸시 알림 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "사용 시간 측정은 OS 정책에 따라 구현이 까다롭고, 포인트 관리와 경품 응모 시스템은 높은 수준의 보안과 서버 안정성이 요구되기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사용 시간 측정 및 포인트 적립 로직",
+            "포인트 조회 및 기프티콘 교환 UI",
+            "사용자 로그인 시스템"
+          ],
+          "defer": [
+            "경품 응모 및 추첨 시스템",
+            "친구 초대 및 미션 관리 시스템"
+          ],
+          "risks": [
+            "OS의 백그라운드 프로세스 강제 종료로 인한 측정 오류",
+            "포인트 어뷰징 및 보안 취약점"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "디지털 디톡스 챌린지",
+            "concept": "폰 사용 시간을 줄이면 추가 포인트를 주는 역발상 챌린지입니다. 사용자가 스스로 폰 사용을 절제하도록 유도합니다.",
+            "first_step": "일일 폰 사용 목표 설정 및 달성 여부 체크 로직 구현."
+          },
+          {
+            "title": "앱 사용 패턴 리포트",
+            "concept": "사용자가 어떤 앱을 가장 많이 쓰는지 분석하여 시각화해 줍니다. 자신의 생활 습관을 돌아볼 수 있는 통계 정보를 제공합니다.",
+            "first_step": "앱별 사용 시간 데이터 수집 및 차트 라이브러리 연동."
+          }
+        ],
+        "recommendation_ko": "데이터 수집과 서버 연동, 보안이 중요한 앱테크 서비스의 구조를 이해하는 데 도움이 됩니다. 다만, 운영과 보안 부담이 크므로 초보자에게는 비추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 '사용정보 접근' 권한 외의 구체적인 서버 아키텍처나 포인트 부정 방지 알고리즘은 확인할 수 없습니다. 결제 및 금융 보안 관련 상세 구현은 외부 서비스 연동이 필수적입니다.",
+        "name": "폰만보기 - 앱테크, 리워드앱, 방치형, 만보기",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=kr.co.hotseller.phonbok&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }

@@ -21051,6 +21051,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "apple:1583884012": {
+      "app_key": "apple:1583884012",
+      "name": "Swipewipe: Photo Cleaner",
+      "developer": "MWM",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=2",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:49:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Your camera roll is a mess. Let's fix it. Reclaim your storage and rediscover your best memories with Swipewipe. We make cleaning up thousands of photos not just easy, but genuinely fun. It's the photo declutter tool you'll actually want to use. Finally, a simple way to manage your memories. Go month-by-month to tackle your library, relive golden moments with our \"On This Day\" feature, and explore your travels on a beautiful, interactive photo map. This isn't a chore-it's a trip back in time. Decide what to keep and what to delete with a simple swipe. Why you'll be obsessed with Swipewipe: - The Famous Swipe: Swipe right to keep, left to delete. Cleaning your photo organizer has never been so addictive. - Relive Your Best Days: The \"On This Day\" feature and home screen widget serve up daily doses of nostalgia, complete with streaks to keep you motivated. - Your Adventures, Mapped: See all the places you've been and the memories you've made on a stunning world map. - AI-Powered Enhancement: Magically improve old, blurry, or low-quality photos. Turn forgotten pictures into crisp, clear keepsakes. - Find the Clutter Fast: Easily spot and remove similar photos, blurry shots, and old screenshots that are eating up your storage. - Decide Later: Not sure about a photo? Bookmark it and come back to it anytime. No pressure. Your camera roll should be a highlight reel, not a source of stress. Free up gigabytes of space, find your favorite photos again, and finally take control of your digital memories. Ready to fall in love with your camera roll again? Download Swipewipe and start your most satisfying cleanup yet! Apple Terms of Use Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+      "analysis": {
+        "app_key": "apple:1583884012",
+        "summary_ko": "카메라 롤의 사진을 스와이프 방식으로 쉽게 정리하고 삭제할 수 있는 사진 관리 앱입니다. 비슷한 사진이나 흐릿한 사진을 찾아내어 저장 공간을 확보하고, 과거의 추억을 되새길 수 있는 기능을 제공합니다. AI를 활용한 사진 화질 개선 기능도 포함되어 있습니다.",
+        "features_ko": [
+          "스와이프 동작으로 사진을 유지하거나 삭제하는 직관적인 정리 방식을 제공합니다.",
+          "과거의 오늘 사진을 보여주는 기능으로 추억을 되새기게 합니다.",
+          "지도상에 사진 촬영 위치를 표시하여 여행 기록을 관리합니다.",
+          "AI를 활용하여 흐릿하거나 저화질인 사진을 개선합니다.",
+          "비슷한 사진, 스크린샷 등을 자동으로 찾아내어 삭제를 돕습니다."
+        ],
+        "noteworthy_ko": "사진 정리라는 지루한 작업을 게임처럼 스와이프 인터페이스로 풀어낸 점이 매우 창의적입니다. AI 기술을 활용한 화질 개선은 유틸리티 앱의 가치를 높이는 핵심 차별화 요소입니다.",
+        "development_ko": "사진 라이브러리 접근 권한 및 데이터 처리 기술이 필수적입니다. AI 화질 개선은 외부 API를 활용하거나 경량화된 모델을 탑재해야 하며, 사진 분석 알고리즘의 정확도가 앱의 성능을 결정합니다.",
+        "idea_ko": "정리된 사진들을 자동으로 테마별 앨범으로 구성해주는 '자동 큐레이션 시스템'을 도입하여 사용자 편의성을 높이는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "스와이프 인터페이스를 활용한 사진 정리의 게임화.",
+          "AI 기반의 사진 화질 개선 및 자동 분류 기능."
+        ],
+        "systems_ko": [
+          "사진 라이브러리 접근 및 데이터 관리",
+          "스와이프 제스처 입력 판정",
+          "이미지 분석 및 유사도 판별 알고리즘",
+          "AI 화질 개선 모델 연동",
+          "위치 기반 지도 데이터 시각화"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "사진 라이브러리 접근 권한 관리, 이미지 분석 알고리즘, AI 모델 연동 등 기술적 난이도가 높고 개인정보 보호와 관련된 보안 이슈가 중요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 사진 불러오기 및 스와이프 삭제 로직",
+            "사진 삭제 및 라이브러리 동기화"
+          ],
+          "defer": [
+            "AI 화질 개선 기능",
+            "지도 기반 위치 관리",
+            "복잡한 자동 분류 알고리즘"
+          ],
+          "risks": [
+            "사진 데이터 삭제 시 발생할 수 있는 사용자 데이터 손실",
+            "OS별 사진 접근 권한 정책 변화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자동 큐레이션",
+            "concept": "정리된 사진들을 날짜, 장소, 인물별로 자동 분류하여 앨범을 생성해주는 기능입니다.",
+            "first_step": "사진의 메타데이터(EXIF)를 읽어 날짜별로 그룹화하는 로직을 구현합니다."
+          },
+          {
+            "title": "추억 공유 챌린지",
+            "concept": "정리된 사진 중 베스트 샷을 골라 소셜 미디어에 공유하기 쉽게 만드는 템플릿 기능입니다.",
+            "first_step": "사진에 필터나 텍스트를 입히는 간단한 이미지 편집 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "유틸리티 앱의 사용자 경험(UX) 설계와 데이터 처리 기술을 배우기에 좋습니다. 다만, 사진 데이터 관리의 민감성을 고려하여 보안에 각별히 신경 써야 합니다.",
+        "source_limitations_ko": "AI 화질 개선 모델의 구체적인 구현 방식, 사진 데이터 분석 알고리즘의 정확도, 개인정보 처리의 상세 보안 로직은 소개문에서 확인할 수 없습니다.",
+        "name": "Swipewipe: Photo Cleaner",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/swipewipe-photo-cleaner/id1583884012?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "google:com.hmbl.perfect.makeover.cleaning.asmr": {
+      "app_key": "google:com.hmbl.perfect.makeover.cleaning.asmr",
+      "name": "Perfect Makeover Cleaning ASMR",
+      "developer": "Game District LLC",
+      "source": "google",
+      "country": "JP",
+      "category": "game_casual",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.hmbl.perfect.makeover.cleaning.asmr&hl=ja&gl=JP",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:50:02+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "リラックスして掃除をし、散らかった物を ASMR サウンドで蘇らせましょう！ 「Perfect Makeover: Cleaning ASMR」は、究極の不思議な満足感をもたらすゲームです。ミッションはシンプル。汚れた物を洗って、拭いて、ピカピカに。タップやスワイプするたびに、心地よい ASMR サウンドが響き渡ります。 錆びた道具から埃まみれの物まで、こするたびに喜びが湧き上がります。史上最高に満足できる掃除ゲームの一つで、汚れ​​が消え、物が再び輝きを取り戻すのを見届けましょう。 🧼 満足感あふれる掃除ゲームプレイ 散らかった物を洗って、拭いて、こすり、磨いて。 古い道具や装飾品を完璧な状態に蘇らせましょう。 リアルな掃除効果で、究極の満足感を。 スプレー、スワイプ、タップするたびに ASMR サウンドが響き渡ります。 🎧 リラックス＆ストレス解消 心地よい水しぶき、ソフトなこすり洗い、磨き上げの音。 忙しい一日の終わりに、ストレス解消、リラックス、そして心を落ち着かせるのに最適です。 自分のペースでプレイしましょう。 今すぐ「Perfect Makeover Cleaning ASMR」をダウンロードして、究極の満足感を得られるお掃除ゲームで、散らかった部屋を完璧に変身させましょう！",
+      "analysis": {
+        "app_key": "google:com.hmbl.perfect.makeover.cleaning.asmr",
+        "summary_ko": "다양한 물건을 세척하고 닦아내어 새것처럼 복구하는 시뮬레이션 게임입니다. 탭과 스와이프 동작을 통해 청소 과정을 수행하며, 각 단계에서 발생하는 ASMR 사운드를 통해 심리적 만족감을 제공합니다. 복잡한 규칙 없이 누구나 쉽게 즐길 수 있는 힐링 중심의 게임입니다.",
+        "features_ko": [
+          "오염된 물건을 세척, 닦기, 문지르기, 광내기 과정을 통해 복구합니다.",
+          "터치 및 스와이프 조작 시 실감 나는 ASMR 사운드가 재생됩니다.",
+          "낡은 도구나 장식품을 원래의 깨끗한 상태로 되돌리는 미션을 수행합니다.",
+          "사용자 자신의 속도에 맞춰 여유롭게 플레이할 수 있습니다."
+        ],
+        "noteworthy_ko": "청소라는 반복적인 행위를 ASMR과 결합하여 시각적·청각적 만족감을 극대화한 점이 흥미롭습니다. 개발 관점에서는 다양한 물건의 오염 상태와 복구 상태를 구분하는 셰이더나 텍스처 교체 로직이 핵심일 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 물건의 표면 상태를 변화시키는 텍스처 마스킹과 실시간 사운드 트리거링입니다. 콘텐츠 제작 시 다양한 물건의 모델링과 오염 텍스처를 다수 확보해야 하므로 리소스 제작 부담이 큽니다. 밸런스 측면에서는 청소의 난이도가 너무 높지 않도록 조절하여 만족감을 유지하는 것이 중요합니다.",
+        "idea_ko": "청소한 물건을 전시하고 수집하는 '청소 박물관' 모드를 추가하여 성취감을 강화하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "청소 과정에서 발생하는 물소리, 문지르는 소리 등 청각적 피드백을 강조한 구성입니다.",
+          "오염된 물건이 깨끗해지는 시각적 변화를 통해 즉각적인 보상을 제공합니다."
+        ],
+        "systems_ko": [
+          "오염도 관리 시스템",
+          "터치 입력 및 스와이프 제스처 인식",
+          "ASMR 사운드 재생 관리",
+          "물건 복구 상태 데이터 관리",
+          "UI 및 메뉴 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물건의 모델링과 청소 효과를 구현하는 기술적 난이도는 낮으나, 만족스러운 ASMR 경험을 위해 사운드와 시각 효과의 정밀한 동기화가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "물건 세척 및 닦기 기본 메커니즘",
+            "청소 효과음 재생 시스템",
+            "오염 제거 시각 효과"
+          ],
+          "defer": [
+            "다양한 물건 수집 시스템",
+            "상점 및 커스터마이징 기능"
+          ],
+          "risks": [
+            "반복적인 플레이로 인한 지루함 발생",
+            "사운드와 조작 간의 반응 속도 불일치"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "청소 박물관",
+            "concept": "복구한 물건들을 전시하고 방문객에게 보여주는 수집형 모드입니다. 청소한 물건의 희귀도에 따라 박물관의 가치가 상승합니다.",
+            "first_step": "복구된 물건을 저장하고 리스트로 보여주는 UI 구현."
+          },
+          {
+            "title": "시간 제한 청소 챌린지",
+            "concept": "제한 시간 내에 얼마나 많은 오염을 제거할 수 있는지 겨루는 모드입니다. 콤보 시스템을 도입하여 빠르게 청소할수록 높은 점수를 얻습니다.",
+            "first_step": "타이머 시스템과 점수 계산 로직 추가."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘을 시각적·청각적 효과로 어떻게 매력적으로 포장하는지 배우기 좋습니다. 힐링 게임 장르를 지망하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 결제 시스템이나 광고 연동에 대한 구체적인 정보가 없습니다. 실제 게임 내의 물리 엔진 구현 방식이나 구체적인 사운드 라이브러리 정보는 확인되지 않습니다.",
+        "name": "Perfect Makeover Cleaning ASMR",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.hmbl.perfect.makeover.cleaning.asmr&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }

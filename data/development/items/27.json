@@ -39822,6 +39822,356 @@
         "thoughtsTokenCount": 3137,
         "serviceTier": "standard"
       }
+    },
+    "apple:6504755426": {
+      "app_key": "apple:6504755426",
+      "name": "HeadOn - Body Cam Shooter Game",
+      "developer": "INSTA Games",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/us/app/headon-body-cam-shooter-game/id6504755426?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6504755426",
+        "product_kind": "game",
+        "original_experience_ko": "바디캠(Bodycam) 시점의 극사실주의 비주얼과 독립적 무기 조작감을 내세운 1인칭 슈팅(FPS) 게임으로, 6대6 멀티플레이어 대전과 전술 장비 활용을 핵심으로 함.",
+        "source_facts_and_limitations_ko": [
+          "스토어 상에서 6대6 멀티플레이어(데스매치, 도미네이션 등), 오프라인 AI 연습 모드, 무기 커스터마이징, 전술 장비(야간투시경, 섬광탄 등)를 제공한다고 명시됨.",
+          "카메라와 독립된 자유로운 총기 움직임 및 파손/교체 가능한 바디캠 효과가 특징으로 소개됨.",
+          "개발사 신뢰성을 시사하는 외부 링크가 의심스러운 도메인으로 연결되어 있어 실제 마케팅 내용과 구현 수준에 대한 한계와 검증 필요성이 존재함."
+        ],
+        "valuable_elements_ko": [
+          "광각 어안렌즈와 바디 흔들림을 활용한 극적인 바디캠 시점 연출로 일반 FPS와 차별화된 몰입감 제공.",
+          "카메라 시야와 총기 조준이 별도로 움직이는 자유도 높은 핸들링 구조로 리얼리티 극대화.",
+          "섬광탄, 야간투시경 등 단발성 전술 장비의 즉각적인 활용을 통한 전술적 긴장감 조성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "Tactical Breach: 단독 침투 작전",
+            "core_idea_ko": "복잡한 네트워크 멀티플레이어 대신 오프라인 단독 플레이와 비동기 PvE에 집중하여, 바디캠 시점으로 어두운 건물을 정밀 소탕하는 싱글 전술 침투 게임.",
+            "what_to_keep_ko": "바디캠 고유의 시각적 긴장감과 카메라와 분리된 자유로운 총기 조작감, 전술 장비 활용 요소를 그대로 계승.",
+            "what_to_change_ko": "불안정한 12인 멀티플레이어 서버 구조를 배제하고, 철저히 싱글 플레이 기반의 스테이지 소탕형 PvE 규칙으로 전환.",
+            "mobile_use_or_play_ko": "플레이어가 야간투시경을 켜고 어두운 건물 입구로 진입 -> 섬광탄을 투척해 적을 제압 -> 방마다 수색하며 리얼한 반동으로 사격 -> 안전하게 탈출.",
+            "key_features_ko": [
+              "절차적 혹은 수제작 방식의 밀폐형 실내 맵",
+              "AI의 시청각 인지에 기반한 전술적 교전 시스템",
+              "바디캠 영상 로그 형식의 플레이 리플레이 기능"
+            ],
+            "solo_mvp_and_effort_ko": "Unity/Unreal 엔진을 활용해 오프라인 단독 실행 가능한 싱글 스테이지 1개와 기본 NavMesh AI를 구현하여 서버 구축 비용과 동기화 난이도를 완전히 제거.",
+            "strengths_limits_ko": "1인 개발 현실에 맞게 멀티플레이 부담을 없애고 몰입감에 집중할 수 있으나, 단조로운 AI 패턴을 극복할 레벨 디자인 역량이 필수적임."
+          },
+          {
+            "title_ko": "Bodycam Drop: 지하 미궁 익스트랙션",
+            "core_idea_ko": "단판 승부의 PvP 대신 절차적으로 생성되는 지하 구역에서 자원을 파밍하고 탈출하는 1인칭 바디캠 익스트랙션 서바이벌 게임.",
+            "what_to_keep_ko": "극사실주의 바디캠 비주얼, 탄약 및 장비 관리의 긴장감, 총기 핸들링의 손맛 계승.",
+            "what_to_change_ko": "경쟁 대전 모드를 제거하고 로그라이크 파밍 및 제한 시간 내 탈출이라는 싱글 생존 구조로 목적을 재설정.",
+            "mobile_use_or_play_ko": "로비에서 장비를 세팅하고 지하 구역에 낙하 -> 어둠 속에서 플래시와 잔탄을 관리하며 아이템 수집 -> 탈출 지점으로 이동 중 적과 조우해 교전 후 생환.",
+            "key_features_ko": [
+              "무작위 지하 구역 생성 및 아이템 파밍",
+              "배터리 및 탄약 제한이 걸린 생존 경제 시스템",
+              "기지 업그레이드를 통한 영구적 성장 요소"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 세이브 기반의 싱글 플레이 루프와 기본 인벤토리 UI, 단순화된 적 스폰 로직을 우선 구현하여 개발 공수 최소화.",
+            "strengths_limits_ko": "높은 리플레이성과 중독성을 제공하지만, 아이템 경제 밸런스와 파밍 재미를 혼자서 검증하고 다듬는 데 상당한 시간이 소요됨."
+          },
+          {
+            "title_ko": "Bodycam Replay: 타임라인 브리치",
+            "core_idea_ko": "실시간 조작의 부담을 줄이고, 여러 번의 타임라인 루프를 겹쳐서 완벽한 돌파 작전을 완성하는 전술 퍼즐 슈팅 게임.",
+            "what_to_keep_ko": "바디캠 시점 특유의 시각적 몰입감과 전술 장비 조합의 재미 유지.",
+            "what_to_change_ko": "실시간 에임 대결 규칙을 제거하고, 플레이어의 과거 행동 기록과 동기화하여 다중 요원이 동시에 방을 소탕하는 퍼즐 구조로 변경.",
+            "mobile_use_or_play_ko": "1차 시도에서 진입 경로를 정하고 사망 -> 2차 시도에서 이전 분신과 동시 진입하여 교전 분산 -> 바디캠 영상 재생 방식으로 작전 성공 여부 확인.",
+            "key_features_ko": [
+              "플레이어 행동 기록 및 타임라인 동기화 시스템",
+              "단계별 브리핑 및 퍼즐형 방 소탕 구조",
+              "다중 시점 바디캠 편집 전환 기능"
+            ],
+            "solo_mvp_and_effort_ko": "네트워크 대신 결정론적 로컬 상태 기록 방식을 사용하여 디버깅과 구현 난이도를 낮춤.",
+            "strengths_limits_ko": "참신한 퍼즐 경험을 줄 수 있으나, 액션 슈팅을 기대한 유저에게는 다소 정적인 플레이로 느껴질 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "기획 1('Tactical Breach')은 원본의 몰입감을 싱글 PvE로 옮겨 개발 안정성을 높였고, 기획 2('Bodycam Drop')는 파밍과 생존의 재미를 더해 리플레이성을 강화했으며, 기획 3('Bodycam Replay')은 실시간 슈팅 대신 퍼즐 요소를 결합해 독창성을 확보했습니다. 세 기획 모두 복잡한 12인 멀티플레이어 네트워크 서버 구조를 회피하여 1인 개발 현실성에 맞추었습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 기획('Tactical Breach')은 원본의 핵심인 바디캠 시점과 자유로운 총기 조작감, 전술적 긴장감을 가장 온전하게 살리면서도, 1인 개발의 가장 큰 걸림돌인 실시간 12인 멀티플레이 네트워크 동기화 문제를 싱글 PvE 구조로 깔끔하게 우회했기 때문입니다. 오프라인에서도 완성도 높은 전술 경험을 제공할 수 있어 현실적인 MVP 제작에 가장 적합합니다.",
+        "next_questions_ko": [
+          "모바일 터치스크린 환경에서 카메라와 분리된 자유로운 총기 조작을 얼마나 직관적이고 피로감 없이 구현할 수 있는가?",
+          "모바일 기기 성능에서 바디캠 특유의 왜곡 효과와 조명/그림자 연출이 원활하게 최적화되는가?",
+          "싱글 PvE 환경에서 단조로운 AI 행동 패턴을 보완할 수 있는 최소한의 전술적 변수는 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-22T08:10:21+09:00",
+      "brief_quota_day": "2026-12-22",
+      "brief_usage": {
+        "promptTokenCount": 1658,
+        "candidatesTokenCount": 1768,
+        "totalTokenCount": 9102,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1658
+          }
+        ],
+        "thoughtsTokenCount": 5676,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6504755426",
+        "product_kind": "game",
+        "selected_concept_title_ko": "Tactical Breach: 단독 침투 작전",
+        "project_goal_and_audience_ko": "밀리터리 슈팅 게임의 긴장감과 전술적 플레이를 선호하지만 복잡한 멀티플레이어 매칭이나 서버 지연에 피로감을 느끼는 모바일 게이머를 위한 오프라인 싱글 전술 침투 게임입니다. 플레이어는 고립된 건물의 단독 작전 요원이 되어, 극사실적인 바디캠 시점과 치밀한 사운드 및 시야 제한 속에서 적을 소탕하는 몰입형 생존의 재미를 느낄 수 있습니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 광각 어안렌즈 바디캠 시각 효과, 카메라와 독립적으로 흔들리는 자유로운 총기 핸들링, 섬광탄 및 야간투시경 등의 전술 장비 활용 경험은 그대로 계승합니다. 반면, 1인 개발 시 구현이 매우 까다롭고 서버 유지 비용이 발생하는 12인 실시간 멀티플레이어 시스템은 전면 배제하고, 철저히 오프라인 단독 플레이가 가능한 밀폐형 실내 스테이지 소탕 PvE 구조로 전환하여 개발 안정성과 몰입감을 극대화했습니다.",
+        "core_user_experience_ko": "플레이어는 모바일 화면 하단의 가상 조이스틱과 제스처 패드를 통해 이동 및 시점을 조작합니다. 어둡고 좁은 실내 복도에 진입하면 카메라가 신체 움직임에 따라 자연스럽게 흔들리고, 총구 방향은 시점 중심과 미세하게 분리되어 정밀한 조준과 반동 제어에 집중하게 됩니다. 적의 발소리나 시야를 단서로 삼아 섬광탄을 창문이나 문틈으로 투입하고, 시야가 제한된 상태에서 사격해 제압하는 1인칭 전술 작전의 흐름을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "바디캠 시점 및 독립형 총기 핸들링",
+            "user_action_and_behavior_ko": "이동 및 시점 회전 시 카메라가 어안렌즈 왜곡과 함께 물리적으로 흔들리며, 총기 뷰포트가 시선 중앙에서 약간 벗어나 자유롭게 유격 운동을 합니다. 플레이어는 정밀 사격 시 총구의 정렬 상태를 눈으로 확인하며 반동을 제어해야 합니다.",
+            "practical_implementation_ko": "Unity/Unreal의 스프링 암과 카메라 셰이크 머신을 조합하여 신체 움직임에 따른 절차적 흔들림을 구현하고, 총기 오브젝트를 카메라와 별도의 로컬 트랜스폼으로 분리하여 터치 입력과 독립된 관성 회전을 적용합니다."
+          },
+          {
+            "feature_ko": "시청각 인지 기반 전술 AI 및 교전 시스템",
+            "user_action_and_behavior_ko": "적 AI는 플레이어의 발소리, 총소리, 시야 노출 여부를 감지하여 경계, 수색, 공격 상태로 전환됩니다. 플레이어는 엄폐물을 활용하거나 소음을 최소화하여 적의 배후를 급습할 수 있습니다.",
+            "practical_implementation_ko": "엔진 내장 NavMesh 인공지능 네비게이션 시스템을 활용하고, AI의 시야각과 청각 레이어 감지 로직을 코드로 구현하여 소음 반경 내 플레이어의 행동을 판정합니다."
+          },
+          {
+            "feature_ko": "전술 장비(섬광탄·야간투시경) 상호작용",
+            "user_action_and_behavior_ko": "플레이어는 진입 전 섬광탄을 투입해 적을 일시적으로 무력화하거나, 조명이 차단된 구역에서 야간투시경 토글 스위치를 켜 시야를 확보합니다. 장비 사용 직후 즉각적인 전술적 우위를 점하게 됩니다.",
+            "practical_implementation_ko": "투사체 궤적 계산 물리 모듈과 폭발 범위 내 적 오브젝트의 시각/청각 상태 리셋벤트를 연동하고, 야간투시경은 화면 후처리 효과와 조명 레이어 필터링을 통해 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "작전 준비 로비 화면",
+            "contents_and_actions_ko": "스테이지 선택, 장착 무기 및 전술 장비 커스터마이징, 작전 시작 버튼 터치 시 게임 플레이 씬으로 전환."
+          },
+          {
+            "screen_ko": "실내 침투 작전 플레이 화면",
+            "contents_and_actions_ko": "최소화된 HUD, 바디캠 오버레이 및 장비 상태 표시. 가상 패드로 이동, 조준, 사격, 장비 투척 조작 수행."
+          },
+          {
+            "screen_ko": "작전 결과 및 리플레이 화면",
+            "contents_and_actions_ko": "스테이지 클리어 및 실패 여부, 생존 시간, 적 제압 수 표시. 바디캠 영상 스타일의 하이라이트 로그 재생 기능 제공."
+          }
+        ],
+        "implementation_approach_ko": "모바일 실시간 3D 슈팅 게임 개발에 검증된 Unity 엔진의 URP 파이프라인을 선택합니다. URP의 라이팅 및 포스트 프로세싱 기능을 활용해 극사실적인 어두운 실내 분위기와 바디캠 특유의 왜곡 및 노이즈 효과를 가볍게 구현할 수 있습니다. 멀티플레이어 서버 구축 대신 단독 싱글플레이어 구조이므로 네트워크 동기화 코드가 불필요하여 클라이언트 측 물리 연산과 AI 최적화에만 집중할 수 있습니다.",
+        "data_and_storage_ko": [
+          "PlayerLoadout 객체: 장착한 주무기 ID, 보조무기 ID, 전술 장비 종류 및 잔여 수량을 JSON 형태로 로컬 기기에 저장하고 앱 재시작 시 불러옴.",
+          "StageData 객체: 각 스테이지별 맵 프리팹 리소스 경로, 적 스폰 포인트 좌표 목록, 목표 클리어 조건 데이터를 정적 구조체로 관리.",
+          "PlayerProgress 객체: 클리어한 스테이지 목록과 해금된 무기 스킨 정보를 로컬 DB에 암호화하여 저장."
+        ],
+        "mvp_scope_ko": "첫 번째 프로토타입은 어두운 실내 복도와 방 3개로 구성된 단독 스테이지 1개, 기본 돌격소총 1종, 섬광탄 1종, 그리고 단순한 순찰 및 추적 패턴을 가진 AI 적 3명을 포함하는 범위로 한정합니다. 멀티플레이어 요소를 완전히 배제하고 오프라인 조작감과 바디캠 시점의 시각적 몰입감이 정상적으로 작동하는지 검증하기에 이 범위로 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 조작 및 바디캠 카메라 구현",
+            "deliverable_and_check_ko": "이동 패드와 시점 회전 패드, 카메라 어안렌즈 포스트 프로세싱 및 총기 유격 흔들림 모듈 제작. 터치 조작 시 시각적 몰입감이 자연스러운지 프로토타입 실행을 통해 확인."
+          },
+          {
+            "stage_ko": "2단계: AI 적 배치 및 전술 교전 구현",
+            "deliverable_and_check_ko": "NavMesh 기반 실내 이동, 플레이어 감지 시각/청각 레이캐스트 및 피격 판정 구현. 적을 사격해 제압하는 전투 루프가 성립하는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 전술 장비 및 스테이지 루프 완성",
+            "deliverable_and_check_ko": "섬광탄 투척 효과와 로비-플레이-결과 화면 간의 씬 전환 흐름 구축. 스테이지 시작부터 클리어까지의 전체 플레이 사이클이 끊김 없이 동작하는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "MVP 검증 이후, 야간 투시경을 사용하는 암흑 스테이지 추가, 무기 부착물 개조 시스템, 절차적 룸 제너레이션을 통한 무작위 실내 구조 생성 기능을 순차적으로 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 가상 패드만으로 카메라 시점과 독립된 총기 핸들링을 정밀하게 조작하기 어려울 수 있으므로 자이로스코프 보조 옵션 도입 여부를 추후 테스트에서 결정해야 함.",
+          "복잡한 실내 NavMesh 상에서 AI가 장애물에 끼거나 비정상적인 경로로 이동하는 문제를 최적화하기 위한 별도의 파라미터 튜닝이 필요함.",
+          "어두운 바디캠 비주얼 스타일이 저가형 모바일 기기에서 렌더링 부하를 유발할 수 있으므로 그래픽 품질 옵션 적용 범위를 결정 과제로 둠."
+        ],
+        "draft_status_ko": "본 문서는 'Tactical Breach: 단독 침투 작전' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안으로, 실제 코드 구현이나 디바이스별 성능 테스트, 유저 플레이테스트가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-22T08:10:42+09:00",
+      "plan_quota_day": "2026-12-22",
+      "plan_usage": {
+        "promptTokenCount": 2346,
+        "candidatesTokenCount": 2234,
+        "totalTokenCount": 8202,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2346
+          }
+        ],
+        "thoughtsTokenCount": 3622,
+        "serviceTier": "standard"
+      }
+    },
+    "google:kr.co.hotseller.phonbok": {
+      "app_key": "google:kr.co.hotseller.phonbok",
+      "name": "폰만보기 - 앱테크, 리워드앱, 방치형, 만보기",
+      "developer": "(주) 핫셀러",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=kr.co.hotseller.phonbok&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:kr.co.hotseller.phonbok",
+        "product_kind": "app",
+        "original_experience_ko": "휴대폰 사용 시간과 걷기 운동 등 일상적인 생활 패턴을 백그라운드에서 자동으로 측정하고, 잠금화면 광고 없이 간편하게 포인트를 모아 기프티콘 및 경품으로 교환하는 리워드 앱테크 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 명시 사실: 안드로이드 '사용정보 접근' 및 '신체 활동' 권한을 활용하여 화면 켜짐 시간과 걸음 수를 측정하며, 출석체크, 미션, 즉석 뽑기 및 경품 응모 기능을 제공합니다.",
+          "해석의 한계: 백그라운드 시간 측정 시 부정 적립(매크로, 가상기기 등)을 방지하는 구체적인 보안 알고리즘이나 서버 아키텍처는 스토어 정보만으로는 확인 불가합니다."
+        ],
+        "valuable_elements_ko": [
+          "잠금화면 광고를 배제하여 사용자 피로도를 낮추고 일상적인 스마트폰 사용 행태를 방해하지 않는 점",
+          "별도로 앱을 켜두거나 조작할 필요 없이 백그라운드에서 자연스럽게 시간이 누적되는 편리한 수집 구조",
+          "단순 포인트 적립을 넘어 즉석 뽑기, 경품 응모 등 소소한 재미 요소를 결합하여 리텐션을 높인 점"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포커스 타임뱅크: 집중 시간 리워드",
+            "core_idea_ko": "단순히 스마트폰을 켜둔 시간을 측정하는 것을 넘어, 학습이나 업무 등 '생산적 앱' 사용 시간이나 '폰을 멀리하고 집중한 시간'을 측정하여 보상을 제공하는 디지털 웰빙형 앱테크.",
+            "what_to_keep_ko": "안드로이드 UsageStatsManager를 활용한 백그라운드 시간 측정 방식과 포인트 적립·기프티콘 교환 흐름 계승.",
+            "what_to_change_ko": "무분별한 스마트폰 소비 시간을 보상하는 대신, 생산성 앱 분류 및 '방해금지 타임'을 유도하여 건전한 습관 형성과 결합.",
+            "mobile_use_or_play_ko": "사용자가 집중 모드 진입 -> 스마트폰 사용 없이 공부/업무 수행 -> 집중 시간 종료 후 백그라운드 데이터 집계 및 포인트 자동 지급.",
+            "key_features_ko": [
+              "생산성/학습 앱 화이트리스트 필터링 시스템",
+              "방해금지 미사용 시간 마일리지 적립",
+              "집중 달성도에 따른 보상 멀티플라이어"
+            ],
+            "solo_mvp_and_effort_ko": "Android 기본 API 활용으로 서버 부담이 적으며, 로컬 DB와 간단한 보상 동기화만 구현하면 되므로 1인 개발 완주 가능성이 높음.",
+            "strengths_limits_ko": "디지털 웰빙이라는 명분과 차별성을 확보할 수 있으나, 수동적인 방치형에 비해 사용자의 능동적 실천이 필요해 초기 진입장벽이 존재함."
+          },
+          {
+            "title_ko": "크루 타임테크: 함께 쌓는 리워드",
+            "core_idea_ko": "개인별 스마트폰 사용 시간이나 걸음 수를 소그룹(크루) 단위로 합산하여 공동 목표를 달성하고 보너스 포인트를 획득하는 소셜 협동형 앱테크.",
+            "what_to_keep_ko": "시간 측정 및 걸음 수 기반의 기본 리워드 데이터 수집 메커니즘과 응모/추첨 요소.",
+            "what_to_change_ko": "개인 중심의 단절된 보상 구조를 탈피해, 그룹원 전체의 총 사용 시간과 활동량을 결합한 협동 미션 및 버프 시스템 도입.",
+            "mobile_use_or_play_ko": "크루 생성 및 친구 초대 -> 멤버들의 일일 사용 시간/걸음 수 실시간 동기화 및 합산 -> 공동 목표 달성 시 보상 상자 오픈.",
+            "key_features_ko": [
+              "크루 실시간 지표 대시보드 및 채팅",
+              "협동 미션 달성 시 추가 보상 버프",
+              "그룹 단위 기프티콘 공동 응모"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase 실시간 데이터베이스를 활용한 그룹 데이터 동기화 구현 필요. 소셜 기능 추가로 서버 트래픽 관리 및 예외 처리 공수 증가.",
+            "strengths_limits_ko": "높은 바이럴 효과와 리텐션을 기대할 수 있으나, 초기 유저 풀이 부족할 경우 활성화하기 어려운 구조적 한계가 있음."
+          },
+          {
+            "title_ko": "스팟 타임로드: 위치와 시간의 복합 리워드",
+            "core_idea_ko": "스마트폰 사용 시간뿐만 아니라, 도서관, 카페, 산책로 등 특정 제휴 장소에 체류한 시간을 결합하여 차등화된 포인트를 지급하는 오프라인 연계형 앱테크.",
+            "what_to_keep_ko": "시간 측정 기반의 포인트 적립 및 기프티콘 환전 시스템.",
+            "what_to_change_ko": "위치(GPS) 정보를 시간 측정과 결합하여 특정 오프라인 공간에서의 체류 가치를 높이고 마케팅 모델로 확장.",
+            "mobile_use_or_play_ko": "제휴 스팟 방문 -> GPS 기반 위치 인증 및 체류 시간 백그라운드 측정 -> 스팟 전용 특전 포인트 획득.",
+            "key_features_ko": [
+              "Geofencing 기반 위치 및 체류 시간 감지",
+              "장소 카테고리별 차등 보상 멀티플라이어",
+              "오프라인 가맹점 교환 쿠폰 직접 연동"
+            ],
+            "solo_mvp_and_effort_ko": "위치 권한 처리 및 배터리 소모 최적화 필수. 1인 개발 시 오프라인 제휴처 확보 및 위치 위변조 방지 구현에 높은 개발 부담 소요.",
+            "strengths_limits_ko": "오프라인 수익 모델(B2B 제휴)과 연계성이 높아 확장성이 크지만, 위치 기반 기술 검증과 영업적 리스크가 큼."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(포커스 타임뱅크)는 디지털 웰빙이라는 트렌드와 결합해 차별성을 확보하면서도 1인 개발 범위 내에서 안정적인 구현이 가능합니다. 두 번째(크루 타임테크)는 바이럴 유도에 유리하나 초기 유저 부족 시 매력이 떨어지며, 세 번째(스팟 타임로드)는 오프라인 확장성이 좋으나 기술적·영업적 난이도가 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'포커스 타임뱅크'는 원본 앱의 핵심인 백그라운드 시간 측정 기술을 가장 자연스럽게 계승하면서도, 단순한 폰 사용 시간 방치를 '생산적 집중'으로 전환하여 기존 앱테크의 피로감을 해소합니다. 과도한 서버 인프라나 오프라인 제휴 없이 안드로이드 API 활용만으로 MVP 검증이 가능해 1인 개발자에게 가장 현실적이고 매력적인 대안입니다.",
+        "next_questions_ko": [
+          "생산성 앱 화이트리스트 목록을 사용자가 직접 커스텀하게 할 것인가, 시스템이 일괄 분류할 것인가?",
+          "사용자가 앱을 강제 종료하거나 백그라운드 프로세스를 차단할 때의 예외 처리를 어떻게 안정화할 것인가?",
+          "지속 가능한 포인트 지급을 위한 자체 수익 모델(광고, 제휴 등)의 초기 구조를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-22T08:42:44+09:00",
+      "brief_quota_day": "2026-12-22",
+      "brief_usage": {
+        "promptTokenCount": 2357,
+        "candidatesTokenCount": 1907,
+        "totalTokenCount": 6787,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2357
+          }
+        ],
+        "thoughtsTokenCount": 2523,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:kr.co.hotseller.phonbok",
+        "product_kind": "app",
+        "selected_concept_title_ko": "포커스 타임뱅크: 집중 시간 리워드",
+        "project_goal_and_audience_ko": "스마트폰 과몰입에 지치고 자기계발이나 업무 집중을 원하는 2030 직장인 및 대학생을 대상으로, 스마트폰을 멀리하거나 생산적 앱을 사용하는 시간을 측정해 보상하는 디지털 웰빙 앱테크 앱입니다.",
+        "source_relation_and_difference_ko": "원본의 안드로이드 UsageStatsManager 기반 백그라운드 시간 측정 방식과 포인트 적립 및 기프티콘 교환 흐름을 계승하되, 무분별한 스마트폰 소비 대신 '생산적 집중' 또는 '폰 멀리하기'를 유도하여 건강한 습관 형성과 결합한 점이 차별점입니다.",
+        "core_user_experience_ko": "사용자가 앱에서 '집중 모드'를 시작하고 스마트폰을 내려놓으면, 백그라운드에서 사용 시간과 화면 미사용 시간을 추적합니다. 목표 시간이 지나면 사용자가 앱을 열어 '포인트 받기'를 누르고, 누적된 포인트로 기프티콘 교환이나 경품 응모에 참여합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "생산성 및 집중 시간 측정 시스템",
+            "user_action_and_behavior_ko": "사용자가 지정한 학습/업무용 앱만 허용하거나 스마트폰 화면을 끄고 집중한 시간을 측정하여 누적 리워드로 전환합니다.",
+            "practical_implementation_ko": "Android UsageStatsManager API 및 PackageManager를 활용해 전면 앱 사용 내역을 조회하고 백그라운드 Foreground Service로 시간 집계."
+          },
+          {
+            "feature_ko": "집중 달성 보상 및 멀티플라이어",
+            "user_action_and_behavior_ko": "연속 집중 시간에 따라 배율이 적용되어 더 많은 포인트를 획득하고, 상단 UI에서 실시간 적립 상태를 확인합니다.",
+            "practical_implementation_ko": "로컬 Room DB에 세션별 집중 시간을 기록하고 보상 배율 계산 로직을 구현."
+          },
+          {
+            "feature_ko": "리워드 교환 및 룰렛 경품 응모",
+            "user_action_and_behavior_ko": "모은 포인트로 즉석 뽑기나 기프티콘 상점에 진입해 보상을 소비합니다.",
+            "practical_implementation_ko": "간단한 로컬 룰렛 애니메이션 및 외부 기프티콘 연동을 위한 데이터 구조 설계."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 집중 모드 시작 화면",
+            "contents_and_actions_ko": "현재 적립된 포인트, 오늘 집중한 시간 표시, '집중 모드 시작' 버튼 제공."
+          },
+          {
+            "screen_ko": "집중 측정 중 화면",
+            "contents_and_actions_ko": "방해금지 안내, 경과 시간 카운터, 집중 포기 및 완료 버튼."
+          },
+          {
+            "screen_ko": "리워드 상점 및 마이페이지",
+            "contents_and_actions_ko": "적립 포인트 확인, 기프티콘 교환 목록, 문의하기 및 설정."
+          }
+        ],
+        "implementation_approach_ko": "Kotlin을 사용한 네이티브 Android 앱 개발. UsageStatsManager 권한 제어와 백그라운드 서비스 안정성을 위해 Jetpack Compose UI와 Foreground Service 결합. 서버는 초기 MVP 단계에서는 Firebase Realtime Database 또는 로컬 우선 저장소로 최소화하고 추후 확장.",
+        "data_and_storage_ko": [
+          "사용자 프로필 및 보유 포인트 정보: Local Room DB 및 Firebase Auth 연동",
+          "집중 세션 로그: 시작 시간, 종료 시간, 획득 포인트, 세션 유형을 저장하는 Room 엔티티",
+          "기프티콘 교환 내역 및 응모 기록: 사용자별 교환 상태 관리 객체"
+        ],
+        "mvp_scope_ko": "안드로이드 UsageStatsManager를 이용한 기본 집중 시간 측정, 로컬 포인트 적립, 그리고 간단한 기프티콘 교환 UI까지만 구현합니다. 서버 연동 경품 응모나 복잡한 소셜 기능은 후속 버전으로 미룹니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 및 측정 프로토타입 구현",
+            "deliverable_and_check_ko": "UsageStatsManager 권한 요청 흐름 및 백그라운드 시간 측정 로그가 정상 출력되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 집중 모드 UI 및 포인트 적립 로직",
+            "deliverable_and_check_ko": "집중 시작/종료 타이머 작동 및 로컬 Room DB에 포인트가 올바르게 누적되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 리워드 상점 및 화면 연동",
+            "deliverable_and_check_ko": "포인트 차감 및 기프티콘 교환 화면의 사용자 흐름 완결성 점검."
+          }
+        ],
+        "possible_extensions_ko": "친구와 함께 집중하는 랭킹 시스템, 스터디 그룹 기능, 다양한 테마의 집중 배경음악(White Noise) 제공.",
+        "risks_and_open_decisions_ko": [
+          "Android OS의 백그라운드 프로세스 제한(Doze 모드 등)으로 인한 시간 측정 오차 발생 가능성 (Foreground Service 활용 및 권한 안내로 완화 검토)",
+          "사용자가 앱을 강제 종료하거나 백그라운드 권한을 거부할 경우의 예외 처리 방안 수립 필요"
+        ],
+        "draft_status_ko": "본 문서는 포커스 타임뱅크 앱의 실현 가능성을 검토하기 위해 작성된 1인 개발 설계 초안이며, 실제 구현 및 성능 테스트는 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-22T08:43:05+09:00",
+      "plan_quota_day": "2026-12-22",
+      "plan_usage": {
+        "promptTokenCount": 3021,
+        "candidatesTokenCount": 1452,
+        "totalTokenCount": 6640,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3021
+          }
+        ],
+        "thoughtsTokenCount": 2167,
+        "serviceTier": "standard"
+      }
     }
   }
 }

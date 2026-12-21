@@ -17659,6 +17659,363 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "apple:6846743047": {
+      "app_key": "apple:6846743047",
+      "name": "高杉チェッカー",
+      "developer": "takuya sashihara",
+      "source": "apple",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/jp/app/%E9%AB%98%E6%9D%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC/id6846743047",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:47:39+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "SUUMOで中古マンションの物件ページを開くと、その売り出し価格が「相場より高杉か」を、高杉くんがページの右下で教えてくれるSafariの拡張機能です。 検索の一覧やマンションのページでは、部屋ごとに高杉度の札が出て、ボタンひとつで「お買い得かも順」に並べかえられます。 ・国土交通省が公開している、実際に売れた価格（取引価格）とくらべます ・同じマンションかもしれない取引、同じ駅・同じ町の取引から、広さと築年をそろえて目安を出します ・「高杉度」は0〜100%。危険・注意・ふつう・お買い得かも の4段階 ・一覧では部屋ごとに札が出て、お買い得かも順に並べかえられます ・SUUMOのアプリで見ているときは、共有 → 高杉チェッカー でその場でチェック ・アプリの中では、物件のURLやスクショからのチェックと、高杉ランキングも見られます ・「くわしく見る」で、AIの見立て・毎月の費用・耐震の区分・ハザードまで見られます 【使い方】 設定 → アプリ → Safari → 機能拡張 → 高杉チェッカー をオンにして、suumo.jp を「許可」にするだけ。あとはいつもどおりSUUMOで探してください。 【送る情報について】 SUUMOのページに書いてある、マンション名・価格・専有面積・築年・所在地・最寄り駅だけを、相場とくらべるためにマドリセカンドに送ります。あなたの名前・パスワード・ほかに見たページは読みません・送りません。 ※高杉度は目安です。部屋の向き・階・リフォームの有無で価格は変わります。",
+      "analysis": {
+        "app_key": "apple:6846743047",
+        "summary_ko": "고스기 체커는 SUUMO 부동산 사이트에서 매물 가격이 적정한지 분석해주는 Safari 확장 프로그램입니다. 국토교통부의 실제 거래 데이터를 바탕으로 매물의 '고스기도(비싼 정도)'를 4단계로 평가합니다. 사용자는 브라우저에서 바로 가격 정보를 확인하고 가성비 순으로 정렬할 수 있습니다.",
+        "features_ko": [
+          "SUUMO 매물 페이지에서 가격 적정성을 자동으로 분석합니다.",
+          "국토교통부 거래 데이터를 기반으로 고스기도를 4단계로 표시합니다.",
+          "매물을 '어쩌면 득템' 순으로 정렬할 수 있습니다.",
+          "상세 보기에서 월 비용, 내진 등급, 해저드 정보를 제공합니다."
+        ],
+        "noteworthy_ko": "기존 웹 서비스의 데이터를 활용하여 사용자에게 가치를 제공하는 브라우저 확장 기능의 좋은 예시입니다. 공공 데이터를 활용한 분석 로직이 앱의 핵심 경쟁력입니다.",
+        "development_ko": "웹 페이지 파싱 기술과 공공 데이터 API 연동이 핵심입니다. 브라우저 확장 프로그램 개발 환경에 대한 이해가 필요하며, 데이터 분석 로직의 정확도가 중요합니다.",
+        "idea_ko": "특정 쇼핑몰의 가격 변동을 추적하여 최저가 알림을 주는 확장 기능으로 응용할 수 있습니다.",
+        "highlights_ko": [
+          "공공 데이터를 활용한 부동산 가격 분석.",
+          "브라우저 확장 기능을 통한 즉각적인 정보 제공."
+        ],
+        "systems_ko": [
+          "웹 페이지 파싱(DOM 탐색)",
+          "공공 데이터 API 연동",
+          "가격 분석 알고리즘",
+          "브라우저 확장 프로그램 UI",
+          "데이터 정렬 및 필터링"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "웹 파싱은 대상 사이트의 구조 변경에 취약하며, 공공 데이터와 매물 정보를 매칭하는 알고리즘의 정확도를 높이는 것이 매우 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "웹 페이지 가격 정보 추출",
+            "기본적인 가격 비교 로직",
+            "결과 표시 UI"
+          ],
+          "defer": [
+            "해저드 정보 연동",
+            "고급 정렬 기능",
+            "사용자 순위 시스템"
+          ],
+          "risks": [
+            "대상 사이트 구조 변경 시 기능 중단",
+            "데이터 매칭 정확도 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중고 거래 가격 비교기",
+            "concept": "중고 거래 사이트에서 특정 물건의 평균 시세를 보여주는 확장 기능입니다. 현재 매물이 평균보다 비싼지 알려줍니다.",
+            "first_step": "중고 거래 사이트에서 가격 데이터를 추출하는 파서를 만듭니다."
+          },
+          {
+            "title": "도서 최저가 체커",
+            "concept": "도서 상세 페이지에서 여러 서점의 가격을 비교하여 가장 저렴한 곳을 추천합니다.",
+            "first_step": "여러 서점의 가격 정보를 가져오는 API를 연동합니다."
+          }
+        ],
+        "recommendation_ko": "웹 기술을 활용한 실용적인 도구를 만들고 싶은 개발자에게 추천합니다. 데이터 파싱과 API 연동의 기초를 다지기에 좋습니다.",
+        "source_limitations_ko": "데이터 분석 알고리즘의 구체적인 로직이나 국토교통부 데이터와의 매칭 방식은 알 수 없습니다. 개인정보 보호 정책에 따른 데이터 처리 방식은 추가 확인이 필요합니다.",
+        "name": "高杉チェッカー",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E9%AB%98%E6%9D%89%E3%83%81%E3%82%A7%E3%83%83%E3%82%AB%E3%83%BC/id6846743047",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 213,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "apple:6759721531": {
+      "app_key": "apple:6759721531",
+      "name": "Vita - Core Station",
+      "developer": "PRABHU DOO",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/vita-core-station/id6759721531?uo=2",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:48:20+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Vita - Core Station is a unified environment designed to host and organize your interactive digital library. Enjoy a curated selection of built-in titles or seamlessly integrate your own collection into a high-performance hub. Premium Features (available with an active subscription - $2.99/week or $39.99/year) - Unlimited gameplay across 11 titles - Custom skins & controls - XP, streaks & progression - Your built-in gaming companion Subscription can be managed and canceled at any time through your Apple ID account settings. Other Features: - Custom Imports: Easily add and categorize your own collection with era-based filters (80s, 90s, 00s). - Evolution System: Track your journey with XP, daily streaks, and a global leaderboard. - Interactive Byte: Engage with a built-in virtual companion for trivia, facts, and personalized tips. - Visual Customization: Toggle classic scanline filters and high-fidelity haptics for a tailored experience. ! Data Transparency (Guideline 5.1.2i): To power the \"Byte\" virtual companion, user prompts are securely processed via third-party cloud AI services. No personal data is shared beyond the necessary input for generating responses. You can manage your consent for this feature in the app settings at any time. Privacy Policy: https://www.termsfeed.com/live/ee2e5d37-6a28-44ac-b53d-d41d2d271c96",
+      "analysis": {
+        "app_key": "apple:6759721531",
+        "summary_ko": "사용자의 디지털 라이브러리를 관리하고 게임을 즐길 수 있는 통합 환경 앱입니다. 내장된 게임 타이틀과 사용자가 직접 추가한 컬렉션을 관리하며, 가상 동반자와 상호작용할 수 있습니다. XP와 리더보드 등 게이미피케이션 요소를 포함합니다.",
+        "features_ko": [
+          "사용자만의 게임 컬렉션을 추가하고 시대별로 분류합니다.",
+          "가상 동반자 'Byte'와 대화하며 팁과 정보를 얻습니다.",
+          "XP, 연속 기록, 리더보드를 통해 진행 상황을 추적합니다.",
+          "스캔라인 필터와 햅틱 피드백으로 고전적인 게임 경험을 제공합니다."
+        ],
+        "noteworthy_ko": "단순한 라이브러리를 넘어 AI 동반자를 결합하여 사용자 경험을 개인화한 점이 흥미롭습니다. 고전 게임의 느낌을 살리는 시각적 필터와 햅틱 활용은 몰입감을 높이는 좋은 시도입니다.",
+        "development_ko": "게임 라이브러리 관리 시스템과 AI 연동 인터페이스 구현이 핵심입니다. 사용자 데이터의 안전한 처리와 클라우드 동기화가 중요합니다. UI/UX는 고전적인 감성을 현대적으로 재해석하는 것이 관건입니다.",
+        "idea_ko": "사용자가 추가한 게임의 메타데이터를 자동으로 검색하여 표지나 정보를 채워주는 자동화 기능을 추가하면 편리할 것입니다.",
+        "highlights_ko": [
+          "AI 가상 동반자를 통한 개인화된 상호작용.",
+          "고전 게임 경험을 재현하는 시각 및 촉각 효과."
+        ],
+        "systems_ko": [
+          "파일 관리 및 메타데이터 파싱",
+          "AI 대화 인터페이스(API 연동)",
+          "사용자 진행도 및 통계 시스템",
+          "시각 필터 및 햅틱 제어 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "라이브러리 관리와 데이터 추적은 표준적인 개발 작업입니다. AI 연동은 API를 활용하므로 구현 자체는 어렵지 않으나, 데이터 보안과 사용자 경험 최적화에 주의가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "게임 라이브러리 추가 및 분류 기능",
+            "진행도 추적 시스템",
+            "기본 UI 구성"
+          ],
+          "defer": [
+            "AI 가상 동반자",
+            "고급 시각 필터"
+          ],
+          "risks": [
+            "사용자 데이터 관리의 보안 문제",
+            "AI 응답 지연으로 인한 사용자 경험 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "게임 플레이 일기",
+            "concept": "게임 플레이 후 짧은 소감을 기록하고 공유하는 기능입니다.",
+            "first_step": "텍스트 입력 및 날짜별 저장 기능 구현."
+          },
+          {
+            "title": "레트로 챌린지",
+            "concept": "특정 게임에서 도전 과제를 달성하면 배지를 획득하는 시스템입니다.",
+            "first_step": "도전 과제 리스트 정의 및 달성 여부 체크 로직 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 관리 앱과 AI 연동을 학습하기에 좋습니다. 사용자 경험을 중시하는 앱 개발을 목표로 한다면 좋은 참고 사례가 될 것입니다.",
+        "source_limitations_ko": "소개문에는 AI 동반자의 구체적인 구현 방식이나 사용되는 클라우드 서비스의 종류가 명시되지 않았으며, 데이터 처리의 상세 보안 규정은 검증이 필요합니다.",
+        "name": "Vita - Core Station",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/vita-core-station/id6759721531?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "google:com.broccolihk.azureoath": {
+      "app_key": "google:com.broccolihk.azureoath",
+      "name": "아주르 오스",
+      "developer": "BROCCOLI LIMITED",
+      "source": "google",
+      "country": "KR",
+      "category": "game_rpg",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.broccolihk.azureoath&hl=ko&gl=KR",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:49:18+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "용과 신화를 중심으로 한 판타지 세계관의 MMORPG 고대 세계와 대륙에 정체불명의 어둠이 드리우고, 삼계는 혼란과 갈등에 휩싸입니다. 플레이어는 마승의 안내에 따라 고대 세계로 들어가 용의 구슬을 모으고, 잠들어 있던 용신의 힘을 깨워 나갑니다. 마침내 '신룡대제'의 모습으로 거듭나 용신의 힘을 바탕으로 사악한 세력에 맞서고, 혼란에 빠진 세계의 평화를 되찾기 위한 여정을 시작합니다.",
+      "analysis": {
+        "app_key": "google:com.broccolihk.azureoath",
+        "summary_ko": "아주르 오스는 용과 신화를 테마로 한 판타지 세계관의 MMORPG입니다. 플레이어는 고대 세계에서 용의 구슬을 모으고 용신의 힘을 깨워 신룡대제로 거듭나는 여정을 경험합니다. 사악한 세력에 맞서 세계의 평화를 되찾는 것이 게임의 주요 목표입니다.",
+        "features_ko": [
+          "용과 신화를 기반으로 한 판타지 세계관을 탐험합니다.",
+          "용의 구슬을 수집하여 용신의 힘을 강화합니다.",
+          "신룡대제로 변신하여 강력한 적과 전투를 벌입니다."
+        ],
+        "noteworthy_ko": "신화적 서사를 바탕으로 한 성장 시스템이 게임의 핵심 동기부여 요소로 보입니다. MMORPG 장르 특성상 방대한 세계관 구축이 중요합니다.",
+        "development_ko": "MMORPG는 서버-클라이언트 통신, 실시간 전투 시스템, 대규모 데이터 관리가 필수적입니다. 콘텐츠 제작 부담이 매우 크며, 밸런스 조정이 게임의 성패를 좌우합니다.",
+        "idea_ko": "용의 구슬을 수집하는 과정에서 플레이어 간의 협동이나 경쟁을 유도하는 시스템이 필요합니다.",
+        "highlights_ko": [
+          "신룡대제라는 독특한 변신 시스템을 통해 강력한 성취감을 제공합니다.",
+          "판타지 세계관을 관통하는 명확한 서사 구조를 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "실시간 멀티플레이어 네트워크 시스템",
+          "캐릭터 성장 및 스킬 트리 시스템",
+          "아이템 수집 및 인벤토리 관리",
+          "퀘스트 및 이벤트 관리 시스템",
+          "전투 판정 및 밸런스 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "MMORPG는 개인 개발자가 구현하기에 시스템 규모가 너무 방대합니다. 서버 인프라, 네트워크 동기화, 방대한 콘텐츠 제작 등 고려할 요소가 매우 많습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 기본 공격",
+            "아이템 수집 시스템",
+            "기본 퀘스트 흐름"
+          ],
+          "defer": [
+            "멀티플레이어 네트워크",
+            "대규모 월드 맵",
+            "복잡한 변신 시스템"
+          ],
+          "risks": [
+            "콘텐츠 제작량 과다로 인한 개발 지연",
+            "서버 비용 및 운영 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "용의 조각 수집가",
+            "concept": "용의 구슬을 모으는 과정을 퍼즐 요소로 풀어낸 싱글 플레이어 RPG입니다.",
+            "first_step": "간단한 맵에서 아이템을 획득하고 캐릭터 능력치가 변하는 시스템을 만듭니다."
+          },
+          {
+            "title": "신룡대제 방치형 키우기",
+            "concept": "전투를 자동으로 진행하고 수집한 재화로 신룡대제로 진화시키는 방치형 게임입니다.",
+            "first_step": "자동 전투 로직과 재화 획득 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "MMORPG의 구조를 이해하기엔 좋으나, 개인 개발로는 규모를 대폭 축소해야 합니다. 시스템 설계의 복잡성을 배우는 데 유용합니다.",
+        "source_limitations_ko": "게임의 구체적인 전투 방식, 멀티플레이어 지원 여부, 수익 모델 등은 소개문만으로는 확인이 불가능합니다.",
+        "name": "아주르 오스",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.broccolihk.azureoath&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "google:jp.go.jra.JRA_officialApp_android": {
+      "app_key": "google:jp.go.jra.JRA_officialApp_android",
+      "name": "JRA公式 - 競馬 馬券の購入や競馬予想できる競馬アプリ",
+      "developer": "Japan Racing Association",
+      "source": "google",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.go.jra.JRA_officialApp_android&hl=ja&gl=JP",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:50:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "競馬の予想/ネット投票はJRA公式アプリ一択！ 中央競馬の全レースをライブ配信、最新情報も無料でサクッとチェック。予想が一気に簡単に。 ◆◆JRAアプリの機能がパワーアップ◆◆ レースライブ動画にパドック映像が登場！専門家によるパドック解説にもぜひご注目ください。 さらに、馬券メモリアルがパワーアップ！ 「的中」スタンプや、応援馬券でおなじみの「がんばれ！」文字を表示できるようになりました。思い出の一枚をもっと華やかに彩りましょう！ 【JRAアプリの注目ポイント】 直感的な操作で、馬券購入時に知りたい情報にすぐにたどり着けるので予想がしやすい！ ネット投票ページへも簡単にログインでき、馬券購入までがアプリを通してスムーズに行えます。 ◆ポイント1：見やすい出馬表 シンプル出馬表で素早くチェック！ さらに多彩な情報が確認できる詳細出馬表にもワンタップで切り替え！ ◆ポイント2：レースライブ動画がさらに便利に！ 出馬表やオッズ画面から、ワンタップでレースライブへ。 今回、新たにパドック映像の配信もスタートしました！ 専門家によるリアルタイムなパドック解説を、勝ち馬予想の決定打にぜひご活用ください。 ◆ポイント3：ネット投票・UMACAスマートと連携 即PAT、A-PAT、JRAダイレクト、UMACAスマートとの投票連携が可能。 出馬表やオッズの確認から馬券購入までがスムーズに。 ◆ポイント4：馬券保存がもっと楽しく！カスタマイズ機能が充実(馬券メモリアル) 競馬場・ウインズ、ネット投票、UAMCAで購入した思い出の馬券をデジタル保存できる「馬券メモリアル」が進化！ 新たにWIN5の馬券イメージを作成できるようになった他、「装飾」機能が加わり、お好みの背景パターンで馬券をドレスアップできるようになりました。 さらに、的中馬券には「的中」のマークを、単勝・複勝には応援馬券でおなじみの「がんばれ！」マークを添えることも可能に。 自分だけの特別な一枚にカスタマイズしてSNSでシェアしましょう！ ◆ポイント5：通知機能 出走取消・馬場状態変更・GⅠレース枠順確定などの開催情報や、推しウマ・推し騎手・推し厩舎の出走情報をプッシュ通知で配信！ ◆その他にも機能が満載 必要な情報・機能をアプリに集約。初心者の方も上級者の方も便利にご利用いただけます。 ・オッズ/払戻金/レース結果/レースライブ ・競走馬/騎手/調教師などの競馬情報 ・競馬場やウインズへのアクセス＆施設情報 ・調教動画/過去レース動画などを掲載したYouTube「JRA公式チャンネル」との連携 ・馬券の種類や買い方などビギナー向けのページ 【こんな方へおすすめ】 ・競走馬や騎手などの競馬情報を見て競馬予想ができる、無料のJRAアプリが欲しい ・競馬予想のためにJRA公式の出馬表やオッズを見て予想したい ・競馬予想や馬券購入に必要な情報がわかる競馬アプリで予想したい ・JRAのネット投票（即PAT・A-PAT・JRAダイレクト）と連携して馬券を購入したい ・UMACAとも連携してWIN5や海外競馬が購入できるJRAの無料競馬アプリを利用したい ・GⅠレース枠順確定等をいち早く知り、競馬予想に役立てたい ・日本ダービー等、競馬レースを競馬場で観られない時にライブ中継を見たい ・購入馬券のレース動画を競馬場以外でも観たい ・レース動画を競馬予想に役立てたい ・地方でもライブ中継が見られる競馬アプリを探している ・中央競馬の予想や投票が趣味 ・普段、地方競馬の競馬予想も楽しんでいる ・地方競馬場のイベントに行くのも好き ・競馬収支を分かりやすく把握したい ・各地方のオッズと収支が知りたい ・地方ごとのレース結果と収支を後から確認したい ・地方競馬と中央競馬の収支をつけている ・ネット競馬で地方からでも予想したい ・競馬予想や投票するなら収支も大事派 ・出馬表で競走馬やオッズをチェック＆競馬予想、馬券購入、収支計算したい ・「あのレースのオッズはいくら？収支は？」を知りたい ・競馬収支やオッズにこだわって予想したい ・日本ダービー等の競馬予想に使える競馬情報を探している ・GⅠレースも地方競馬も予想したい ・地方競馬の他にGⅠレースもWIN5も予想したい ・競馬場でも家でも、馬券購入の前はオッズを確認して予想したい ・競馬場で購入した馬券データを思い出に残したい ・競馬予想＆馬券購入に役立つ競馬アプリを使いたい ・無料の競馬アプリから競馬予想をしてみたい ・競馬の予想をネット競馬で楽しみたい ▼▼ご意見・ご質問などはアプリお問い合わせフォームまで▼▼ https://app.jra.jp/WEB/faq/faq_mail.html 【規約・ポリシー】 ◆利用規約 https://sp.jra.jp/app/terms.html ◆プライバシーポリシー https://sp.jra.jp/app/privacy.html ◆よくあるお問い合わせ https://sp.jra.jp/app/faq.html ◆対象OS Android 11～16 【関連情報】 ◆JRA公式サイト https://sp.jra.jp/ https://jra.jp/ ◆JRA公式X(旧Twitter) https://x.com/JRA_Special ◆JRA公式Instagram https://www.instagram.com/jra.official/ ◆JRA公式Facebook https://www.facebook.com/jra ※馬券は20歳になってから ほどよく楽しむ大人の遊び ※アプリや実施中のキャンペーンの詳細は公式サイトもしくは公式SNSをご確認ください。 ※アプリの内容は今後予告なく変更となる場合があります。",
+      "analysis": {
+        "app_key": "google:jp.go.jra.JRA_officialApp_android",
+        "summary_ko": "JRA 공식 앱은 중앙 경마의 실시간 레이스 중계, 출마표 확인, 마권 구매 연동 기능을 제공하는 종합 경마 앱입니다. 사용자는 전문가의 패독 해설을 포함한 레이스 영상을 시청하고, 자신의 마권 구매 기록을 디지털로 저장 및 꾸밀 수 있습니다. 경마 초보자부터 숙련자까지 필요한 정보를 한곳에서 확인할 수 있습니다.",
+        "features_ko": [
+          "중앙 경마 전 레이스의 실시간 라이브 영상과 패독 영상을 제공합니다.",
+          "전문가의 패독 해설을 통해 경마 예상에 필요한 정보를 얻을 수 있습니다.",
+          "출마표와 오ッズ 정보를 직관적으로 확인하고 마권 구매 페이지로 이동합니다.",
+          "구매한 마권을 디지털로 저장하고 스탬프나 배경으로 꾸밀 수 있는 기능을 제공합니다.",
+          "출주 취소, 배당률 변경 등 주요 정보를 푸시 알림으로 전달합니다."
+        ],
+        "noteworthy_ko": "단순 정보 제공을 넘어 마권 구매라는 금융/엔터테인먼트 행위를 앱 내에서 매끄럽게 연결한 점이 특징입니다. 특히 '마권 메모리얼'과 같은 디지털 굿즈 기능을 통해 사용자의 구매 경험을 추억으로 전환하는 전략이 돋보입니다.",
+        "development_ko": "핵심 기술은 실시간 영상 스트리밍 최적화와 대규모 데이터(오ッズ, 출마표)의 실시간 동기화입니다. 금융 거래와 연동되므로 높은 수준의 보안과 안정성이 요구됩니다. 사용자 맞춤형 알림 시스템과 방대한 데이터를 효율적으로 보여주는 UI/UX 설계가 개발의 핵심입니다.",
+        "idea_ko": "사용자의 과거 구매 데이터를 분석하여 승률이 높은 유형을 알려주는 '경마 리포트' 기능을 추가하면 사용자 만족도가 높아질 것입니다.",
+        "highlights_ko": [
+          "실시간 레이스 중계와 패독 해설을 결합하여 경마 예상의 정확도를 높입니다.",
+          "디지털 마권 꾸미기 기능을 통해 경마를 하나의 취미 활동으로 즐길 수 있게 합니다."
+        ],
+        "systems_ko": [
+          "실시간 영상 스트리밍 시스템",
+          "실시간 데이터 동기화 API",
+          "마권 구매 연동 시스템",
+          "사용자 데이터 저장 및 관리 시스템",
+          "푸시 알림 및 이벤트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 거래와 연동되는 앱은 보안 요구사항이 매우 엄격하며, 실시간 데이터 처리와 영상 스트리밍은 고도의 기술력을 요합니다. 개인 개발자가 전체 기능을 구현하는 것은 사실상 불가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "출마표 및 오ッズ 정보 조회",
+            "레이스 결과 확인",
+            "마권 저장 기능"
+          ],
+          "defer": [
+            "실시간 영상 스트리밍",
+            "직접적인 마권 구매 연동"
+          ],
+          "risks": [
+            "금융 관련 법적 규제 및 보안 이슈",
+            "실시간 데이터 서버 운영 비용"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가상 경마 시뮬레이터",
+            "concept": "실제 경마 데이터를 기반으로 가상의 레이스를 시뮬레이션하여 결과를 예측해보는 연습용 게임입니다.",
+            "first_step": "과거 경마 데이터를 가져와 승률을 계산하는 간단한 알고리즘을 구현합니다."
+          },
+          {
+            "title": "경마 기록 관리자",
+            "concept": "자신이 구매한 마권의 수익률을 자동으로 계산하고 그래프로 보여주는 개인 자산 관리 앱입니다.",
+            "first_step": "구매 금액과 환급 금액을 입력받아 수익률을 계산하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "대규모 데이터를 효율적으로 다루는 앱 구조와 사용자 경험을 설계하는 방법을 배우기에 좋습니다. 다만, 금융/보안 관련 기능은 실제 서비스 시 매우 높은 수준의 검증이 필요합니다.",
+        "source_limitations_ko": "소개문에는 서버 인프라나 보안 프로토콜에 대한 구체적인 정보가 없습니다. 실제 마권 구매 시스템과의 연동 방식은 외부 API 규격에 따라 달라지므로 검증이 필요합니다.",
+        "name": "JRA公式 - 競馬 馬券の購入や競馬予想できる競馬アプリ",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=jp.go.jra.JRA_officialApp_android&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 94,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }

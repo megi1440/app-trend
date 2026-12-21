@@ -17407,6 +17407,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-20"
+    },
+    "google:com.aryantech.rock": {
+      "app_key": "google:com.aryantech.rock",
+      "name": "Just One Rock",
+      "developer": "Ade-Amaner",
+      "source": "google",
+      "country": "US",
+      "category": "game_casual",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.aryantech.rock&hl=en&gl=US",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:49:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Pull back the slingshot and send a rock rolling. In Just One Rock, every run is a chance to find a better line, smash more obstacles, and see how far one rock can go. How to play Drag back to aim and release to launch. Swipe left or right to steer as you roll. Crash through fences, rocks, and trees to earn coins as you roll. Smash enough obstacles in a run and watch your rock grow. Make every run count Use your coins to upgrade your slingshot, rock, and income. Launch farther, unlock new rock looks, and take on daily tasks for extra rewards. Follow the trail from grassy hills to snowy slopes, sandy oases, and volcanic terrain. Try a different route, build up your upgrades, and chase your next distance record.",
+      "analysis": {
+        "app_key": "google:com.aryantech.rock",
+        "summary_ko": "슬링샷을 당겨 돌을 발사하고, 장애물을 부수며 최대한 멀리 나아가는 캐주얼 게임입니다. 발사 후 좌우로 조종하며 코인을 획득하고, 이를 통해 돌과 슬링샷을 업그레이드할 수 있습니다. 다양한 지형을 탐험하며 거리 기록을 갱신하는 것이 목표입니다.",
+        "features_ko": [
+          "슬링샷을 당겨 돌을 발사하는 직관적인 조작 방식을 제공합니다.",
+          "발사 후 좌우 스와이프로 돌의 이동 경로를 조종합니다.",
+          "장애물을 파괴하여 코인을 획득하고 돌의 크기를 키웁니다.",
+          "획득한 코인으로 슬링샷과 돌의 성능을 업그레이드합니다.",
+          "다양한 지형(초원, 설산, 화산 등)을 탐험하며 기록을 갱신합니다."
+        ],
+        "noteworthy_ko": "단순한 발사 메커니즘에 조종 요소를 더해 조작의 재미를 높였습니다. 장애물 파괴 시 돌이 커지는 성장 요소는 유저에게 즉각적인 보상감을 제공합니다.",
+        "development_ko": "물리 엔진을 활용한 발사 및 충돌 판정 구현이 핵심입니다. 다양한 지형에 따른 물리 환경 변화와 업그레이드 수치에 따른 거리 계산 로직이 필요합니다.",
+        "idea_ko": "돌의 재질에 따라 장애물 파괴 방식이 달라지는 '재질 변환 시스템'을 도입하여 전략적 선택을 유도하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "직관적인 슬링샷 발사 및 조종 메커니즘.",
+          "장애물 파괴를 통한 즉각적인 성장과 보상."
+        ],
+        "systems_ko": [
+          "물리 기반 발사 및 이동 시스템",
+          "충돌 판정 및 장애물 파괴 로직",
+          "업그레이드 및 재화 관리 시스템",
+          "지형별 물리 환경 데이터 관리",
+          "기록 저장 및 UI 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하고 물리 엔진을 활용하면 구현이 용이하여 1인 개발자가 시도하기에 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "슬링샷 발사 로직",
+            "기본 이동 및 충돌 판정",
+            "기본 업그레이드 시스템"
+          ],
+          "defer": [
+            "다양한 지형 및 환경 변화",
+            "복잡한 돌 외형 커스터마이징"
+          ],
+          "risks": [
+            "조작감의 미세한 차이로 인한 재미 반감",
+            "물리 엔진의 불안정성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "재질 변환 시스템",
+            "concept": "돌의 재질을 얼음, 불, 금속 등으로 바꾸어 장애물과의 상호작용을 다르게 만드는 시스템입니다.",
+            "first_step": "재질별로 충돌 시 발생하는 물리 효과(튕김, 파괴 등)를 다르게 설정하는 로직을 구현합니다."
+          },
+          {
+            "title": "콤보 장애물 파괴",
+            "concept": "연속으로 장애물을 파괴하면 속도가 빨라지는 콤보 시스템을 도입합니다.",
+            "first_step": "장애물 파괴 시 카운트를 세고 특정 수치 도달 시 속도 배율을 적용하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 기반 게임의 기초를 배우기에 매우 좋습니다. 조작감과 물리 효과를 다듬는 연습을 하기에 최적의 프로젝트입니다.",
+        "source_limitations_ko": "물리 엔진의 구체적인 설정값이나 조작감 최적화 방식, 일일 과제 시스템의 구현 로직은 소개문에서 확인할 수 없습니다.",
+        "name": "Just One Rock",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.aryantech.rock&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }

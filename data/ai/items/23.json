@@ -19421,6 +19421,364 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-21"
+    },
+    "google:com.u1.prank.park": {
+      "app_key": "google:com.u1.prank.park",
+      "name": "Prank Park: Crazy World",
+      "developer": "Unicorn Studio Official",
+      "source": "google",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.u1.prank.park&hl=en&gl=US",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:48:02+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Welcome to Prank Park: Crazy World Get ready for a wild amusement park full of crazy pranks, unexpected surprises, and hilarious chaos! Explore a fun-filled world where every corner hides a funny trick and every moment can turn into a ridiculous adventure. Pull Off Crazy Pranks Set up hilarious tricks, surprise unsuspecting visitors, and watch funny reactions unfold. Think creatively and turn ordinary park moments into unforgettable prank scenes! Explore a Crazy Amusement Park Discover exciting attractions, strange situations, and playful surprises throughout a colorful park packed with fun. Create Hilarious Chaos Trigger unexpected events, experiment with different prank ideas, and see what happens when everything goes completely crazy! Easy and Fun Gameplay Enjoy simple controls and entertaining challenges that make every prank easy to try and fun to replay. Why You'll Love Prank Park: Crazy World Funny pranks and unexpected surprises A crazy amusement park to explore Hilarious situations and reactions Fun challenges and playful gameplay A colorful world full of mischief Are you ready to become the ultimate prankster? Jump into Prank Park: Crazy World and let the hilarious chaos begin",
+      "analysis": {
+        "app_key": "google:com.u1.prank.park",
+        "summary_ko": "Prank Park: Crazy World는 놀이공원을 배경으로 다양한 장난을 치며 혼란을 일으키는 시뮬레이션 게임입니다. 사용자는 공원 곳곳에서 예상치 못한 상황을 연출하고 방문객들의 반응을 관찰하며 즐길 수 있습니다. 단순한 조작을 통해 누구나 쉽게 장난을 설계하고 실행하는 재미를 경험하게 됩니다.",
+        "features_ko": [
+          "방문객을 놀라게 할 다양한 장난을 설정하고 실행할 수 있습니다.",
+          "놀이공원 내의 여러 구역을 탐험하며 장난 요소를 발견합니다.",
+          "장난을 통해 발생하는 방문객들의 코믹한 반응을 관찰합니다.",
+          "간단한 터치 조작으로 누구나 쉽게 게임을 즐길 수 있습니다."
+        ],
+        "noteworthy_ko": "사용자의 창의적인 장난 설계가 게임의 핵심 재미 요소로 작용합니다. 장난의 결과로 발생하는 예측 불가능한 상황들이 게임의 몰입감을 높이는 구조로 보입니다.",
+        "development_ko": "핵심 기술로는 장난 트리거 시스템과 NPC의 반응을 제어하는 상태 머신이 필요합니다. 콘텐츠 제작 측면에서는 다양한 장난 기믹과 공원 환경 에셋을 만드는 데 많은 리소스가 소요될 것입니다. 테스트 시에는 장난이 의도치 않은 물리적 충돌을 일으키지 않도록 밸런스를 잡는 것이 중요합니다.",
+        "idea_ko": "특정 장난을 성공시켜 얻은 포인트로 공원 시설을 업그레이드하는 경영 시뮬레이션 요소를 결합하는 것이 좋습니다.",
+        "highlights_ko": [
+          "장난을 통한 코믹한 상황 연출과 방문객의 반응 중심 구성.",
+          "다양한 장난 기믹을 활용한 자유로운 놀이공원 탐험."
+        ],
+        "systems_ko": [
+          "장난 트리거 및 이벤트 시스템",
+          "NPC AI 및 반응 제어 시스템",
+          "오브젝트 상호작용 물리 엔진",
+          "UI 및 장난 선택 메뉴",
+          "게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "장난 기믹과 NPC 반응을 연결하는 로직 구현이 필요합니다. 물리 엔진을 활용한 상호작용의 안정성을 확보하는 과정이 다소 까다로울 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 캐릭터 이동 및 조작",
+            "장난 기믹 배치 시스템",
+            "NPC 반응 애니메이션"
+          ],
+          "defer": [
+            "복잡한 공원 경영 요소",
+            "다양한 캐릭터 커스터마이징"
+          ],
+          "risks": [
+            "장난 기믹 간의 물리적 충돌 오류",
+            "NPC 반응의 단조로움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "장난 콤보 시스템",
+            "concept": "여러 장난을 연속으로 배치하여 연쇄 반응을 일으키는 시스템입니다. 콤보가 길어질수록 더 큰 혼란과 높은 점수를 얻습니다.",
+            "first_step": "두 개의 장난 기믹이 서로 영향을 주고받는 연쇄 트리거를 구현합니다."
+          },
+          {
+            "title": "장난 방어 모드",
+            "concept": "사용자가 장난꾼이 아닌 공원 관리자가 되어 장난을 막아내는 디펜스 게임입니다. 장난을 시도하는 NPC를 미리 포착하여 제지해야 합니다.",
+            "first_step": "NPC가 장난을 시도하는 경로를 예측하고 이를 클릭하여 차단하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "상호작용 중심의 게임에서 NPC의 반응을 어떻게 설계하는지 배울 수 있습니다. 간단한 기믹을 조합해 큰 재미를 만드는 레벨 디자인 연습에 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 장난 기믹의 종류나 NPC의 AI 수준에 대한 상세 정보가 없습니다. 외부 서비스 연동이나 결제 기능에 대한 언급은 없습니다.",
+        "name": "Prank Park: Crazy World",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.u1.prank.park&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 204,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 12,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "google:com.craysdean.goldenroutes": {
+      "app_key": "google:com.craysdean.goldenroutes",
+      "name": "황금항로: 상회 무역 대전",
+      "developer": "온웰드",
+      "source": "google",
+      "country": "KR",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.craysdean.goldenroutes&hl=ko&gl=KR",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:48:20+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "1600년, 큰 바다가 열렸습니다. 당신은 작은 배 한 척으로 시작하는 상회의 주인입니다. 황금항로는 지구본 위에서 여러 상회가 무역으로 겨루는 실시간 전략 게임입니다. 특산물을 싸게 사서 비싸게 팔고, 항구를 세워 영역을 넓히고, 라이벌 상회의 주식까지 사들이세요. 한 판은 최대 30분, 판이 끝날 때 총자산 1위가 이깁니다. ■ 지구본 전체가 무역판 - 실제 세계의 큰 항구 83곳과 교역품 25종 - 지역 바다 8곳, 대양 3곳, 세계 지도까지 12개 지도 - 실제 바람띠와 계절풍, 해역마다 다른 태풍 ■ 항로를 짜고 항구를 세우기 - 무역선의 항로와 교역품을 고르면 배가 알아서 사고팝니다 - 해안에 항구를 지어 영역을 넓히고, 남의 항구를 인수하기도 합니다 - 시대가 지날수록 더 크고 빠른 배가 열립니다 ■ 해적, 군함, 협정 - 해적기지를 세워 지나가는 남의 배를 노리거나 - 군함으로 내 배를 지키고, 협정으로 서로 약탈하지 않기로 합니다 - 배는 태풍과 해적기지를 피해 갈지 스스로 판단합니다 ■ 주식과 시대 카드 - 상회마다 주식이 있어 총자산이 클수록 주가가 오르고 배당을 받습니다 - 시대가 바뀔 때마다 인물과 계약해 우리 상회만의 강점을 만듭니다 ■ 한 판 30분, 끝까지 겨루는 대전 - 나를 포함해 최대 10개 상회가 한 바다에서 겨룹니다 - 상대 실력은 쉬움, 보통, 어려움 세 가지 - 처음이라면 '첫 항해'로 차근차근 배울 수 있습니다 앱 안 결제와 광고가 없습니다. 인터넷 없이도 즐길 수 있습니다. ---- 개발자 연락처 : 온웰드 광이로 95, 105동 204호(광명동, 트리우스 광명) 광명시, 경기도 14208 South Korea 133-26-09994 제2026-경기광명-0893호 경기도 광명시",
+      "analysis": {
+        "app_key": "google:com.craysdean.goldenroutes",
+        "summary_ko": "1600년대를 배경으로 한 실시간 무역 전략 게임입니다. 플레이어는 상회의 주인이 되어 무역로를 개척하고 항구를 건설하며 라이벌과 경쟁합니다. 주식 투자와 시대 카드 등 다양한 전략 요소를 활용하여 총자산 1위를 목표로 합니다.",
+        "features_ko": [
+          "지구본을 기반으로 한 83개 항구와 다양한 교역품을 활용합니다.",
+          "항로 설정 및 항구 건설을 통해 영역을 확장합니다.",
+          "해적, 군함, 협정 등 다양한 상호작용이 가능합니다.",
+          "상회 주식 시스템을 통해 자산을 운용하고 배당을 받습니다."
+        ],
+        "noteworthy_ko": "실시간 전략 게임에 주식과 무역이라는 경제 시스템을 결합한 점이 매우 흥미롭습니다. 실제 기상 조건과 지리적 요소를 게임에 반영하여 전략적 깊이를 더한 구조입니다.",
+        "development_ko": "복잡한 경제 시스템과 실시간 AI 상회들의 행동 로직 구현이 핵심입니다. 지도 데이터와 무역 경로 계산을 위한 알고리즘 설계가 필요합니다. 밸런스 조절을 위해 많은 시뮬레이션 테스트가 필수적입니다.",
+        "idea_ko": "특정 항구의 경제 상황이 실시간으로 변동하는 이벤트를 추가하여 플레이어의 즉각적인 대응을 유도하는 시스템을 제안합니다.",
+        "highlights_ko": [
+          "경제 시스템과 전략적 무역의 결합.",
+          "지리적 요소와 기상 조건을 반영한 현실적인 게임 환경."
+        ],
+        "systems_ko": [
+          "경제 시뮬레이션 및 주식 시스템",
+          "경로 탐색 및 무역 자동화 알고리즘",
+          "실시간 AI 상회 행동 로직",
+          "지도 데이터 및 이벤트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "경제 시스템과 실시간 전략 요소의 밸런스를 맞추는 것은 매우 어렵습니다. 다수의 AI 상회가 동시에 움직이는 환경을 최적화하고 복잡한 게임 규칙을 구현하는 데 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 무역 및 항구 시스템",
+            "상회 자산 관리 로직",
+            "간단한 AI 경쟁자"
+          ],
+          "defer": [
+            "주식 시스템",
+            "복잡한 기상 및 해적 이벤트"
+          ],
+          "risks": [
+            "경제 밸런스 붕괴",
+            "AI의 비효율적인 행동 패턴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "항로 탐험가",
+            "concept": "미지의 바다를 탐험하여 새로운 항로를 발견하고 보상을 받는 모험 요소입니다.",
+            "first_step": "지도상에 안개(Fog of War)를 구현하고 탐험 시 해제하는 기능 구현."
+          },
+          {
+            "title": "상회 연합",
+            "concept": "다른 플레이어와 연합하여 거대 상회를 구성하고 공동 목표를 달성하는 시스템입니다.",
+            "first_step": "상회 간 협정 체결 및 자원 공유 UI 구현."
+          }
+        ],
+        "recommendation_ko": "전략 게임의 경제 시스템과 AI 구현을 배우기에 최적입니다. 복잡한 시스템을 단계적으로 구축하는 경험을 쌓고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 경제 밸런스를 맞추기 위한 구체적인 수식이나 AI의 의사결정 알고리즘은 명시되지 않았으며, 오프라인 플레이 시의 데이터 처리 방식은 확인이 필요합니다.",
+        "name": "황금항로: 상회 무역 대전",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.craysdean.goldenroutes&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "apple:6785734978": {
+      "app_key": "apple:6785734978",
+      "name": "QRScanner App - Scan & Create",
+      "developer": "Fuzhou Nengge Technology Co.,Ltd.",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/jp/app/qrscanner-app-scan-create/id6785734978?uo=2",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:48:41+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "QRScanner Appは、日常のあらゆるシーンで活躍する、シンプルで実用的なQRコードツールです。リンクを開く、バーコードを読み取る、連絡先カードを作成する、WiFiアクセスを共有する、過去のスキャン結果を確認するなど、QRScanner Appがあれば、これらすべてを1箇所で素早く処理できます。 高速コードスキャン カメラを使ってQRコードやバーコードを瞬時にスキャンできます。また、写真ライブラリから画像をインポートして、スクリーンショット、ポスター、ラベル、書類、保存された写真の中にあるコードを読み取ることも可能です。 QRScanner Appは、リンク、テキスト、連絡先、メール、SMS、WiFi、位置情報など、一般的なQRコードおよびバーコードのコンテンツタイプを幅広くサポートしています。 日常のニーズに応じたQRコード作成 役立つ情報をわずか数秒でスキャン可能なQRコードに変換します。 以下のコンテンツのQRコードを作成できます： · ウェブサイトのURL · プレーンテキスト · 連絡先カード（名刺） · 電話番号 · メールテンプレート · SMSメッセージ · WiFiネットワーク接続 · 位置情報 · SNSプロフィールのリンク 文字を何度もタイピングしたり、コピー＆ペーストしたりする手間を省き、スマートに情報を共有できます。 連絡先やSNSプロフィールの共有 個人の連絡先、ビジネス情報、またはSNSプロフィールのQRコードを作成できます。相手があなたのコードをスキャンするだけで、プロフィールを開いたり、連絡先情報を保存したりできるため、より効率的につながることができます。 個人名刺、ビジネス名刺、オンラインプロフィール、ソーシャルリンク、迅速な連絡先共有などのユックスケースに対応しています。 開く前のリンクプレビュー スキャンしたQRコードにウェブサイトのリンクが含まれている場合、QRScanner Appは実際に開く前に遷移先のURLを表示します。 外部のウェブサイトにアクセスする前に、コードがどこにつながっているかを一目で確認できるため安心です。 素早いアクセスのためのスキャン履歴 スキャン結果は履歴に保存されるため、必要な時にいつでも過去の記録に戻ることができます。 同じコードを何度もスキャンし直すことなく、過去の結果を確認、コピー、展開、または管理できます。 QRScanner Appは、QRコードのスキャンと作成をどこまでもシンプルに行えるよう設計されています。複雑なステップや不要な邪魔要素は一切ありません。スピーディーなスキャン、簡単な生成、そして効率的な共有に必要なツールだけを、すっきりとお届けします。",
+      "analysis": {
+        "app_key": "apple:6785734978",
+        "summary_ko": "QR 코드와 바코드를 빠르게 스캔하고 생성할 수 있는 실용적인 도구 앱입니다. 웹 링크, 연락처, WiFi 정보 등 다양한 콘텐츠 유형을 지원하며 스캔 기록을 관리할 수 있습니다. 사용자가 정보를 공유하거나 접근할 때 필요한 핵심 기능만을 간결하게 제공합니다.",
+        "features_ko": [
+          "카메라를 통해 QR 코드와 바코드를 즉시 스캔합니다.",
+          "사진 라이브러리의 이미지를 불러와 코드 정보를 읽어옵니다.",
+          "웹사이트, 연락처, WiFi 등 다양한 유형의 QR 코드를 생성합니다.",
+          "스캔한 링크를 열기 전 목적지 URL을 미리 보여줍니다.",
+          "과거 스캔 기록을 저장하여 필요할 때 다시 확인할 수 있습니다."
+        ],
+        "noteworthy_ko": "스캔 전 링크 미리보기 기능을 통해 보안 우려를 해소한 점이 사용자 경험 측면에서 매우 훌륭합니다. 불필요한 기능을 배제하고 스캔과 생성이라는 본질에 집중하여 앱의 가벼움을 유지한 점이 흥미롭습니다.",
+        "development_ko": "카메라 접근 권한과 이미지 처리 라이브러리(Vision 프레임워크 등) 활용이 핵심입니다. 다양한 데이터 포맷을 파싱하는 로직이 필요하며, UI는 직관적인 스캔 화면 구성이 중요합니다. 성능 최적화를 통해 스캔 속도를 높이는 것이 사용자 만족도를 결정합니다.",
+        "idea_ko": "스캔한 QR 코드의 위치 정보를 지도에 표시하거나, 특정 시간대에 스캔한 코드를 자동으로 분류하는 기능을 추가하면 차별화될 것입니다.",
+        "highlights_ko": [
+          "스캔부터 생성까지의 과정을 단순화하여 누구나 쉽게 사용할 수 있습니다.",
+          "링크 미리보기 기능을 통해 외부 사이트 접속에 대한 불안감을 줄였습니다."
+        ],
+        "systems_ko": [
+          "카메라 및 이미지 처리 엔진",
+          "QR/바코드 데이터 파서",
+          "로컬 스캔 기록 데이터베이스",
+          "QR 코드 생성기"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "QR 코드 스캔과 생성은 표준 라이브러리를 통해 비교적 쉽게 구현할 수 있습니다. 복잡한 서버 연동이 필요 없으며, UI 구성도 단순하여 개인 개발자가 시도하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카메라 스캔 기능",
+            "QR 코드 생성 기능",
+            "스캔 결과 화면"
+          ],
+          "defer": [
+            "사진 라이브러리 이미지 스캔",
+            "스캔 기록 관리",
+            "링크 미리보기"
+          ],
+          "risks": [
+            "카메라 권한 거부 시 대응 미흡",
+            "다양한 바코드 포맷 지원 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "스캔 기록 태그 분류",
+            "concept": "스캔한 기록에 '업무', '개인', '쇼핑' 등의 태그를 붙여 나중에 쉽게 찾을 수 있게 합니다.",
+            "first_step": "기록 저장 시 태그 필드를 추가하고 필터링 기능을 구현합니다."
+          },
+          {
+            "title": "QR 코드 디자인 커스텀",
+            "concept": "생성하는 QR 코드의 색상이나 중앙 로고를 변경하여 개성 있는 코드를 만들 수 있게 합니다.",
+            "first_step": "QR 코드 생성 라이브러리의 옵션을 활용해 색상 변경 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "카메라 활용과 데이터 처리를 배우고 싶은 초보 개발자에게 강력 추천합니다. 작고 완성도 높은 앱을 만들어 배포하는 경험을 쌓기에 최적입니다.",
+        "source_limitations_ko": "소개문에는 특정 바코드 포맷(예: EAN, UPC 등)에 대한 구체적인 지원 범위가 명시되어 있지 않습니다. 오프라인 환경에서의 동작 여부는 확인이 필요합니다.",
+        "name": "QRScanner App - Scan & Create",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/qrscanner-app-scan-create/id6785734978?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
+    },
+    "apple:6791563102": {
+      "app_key": "apple:6791563102",
+      "name": "Wallux : Wallpapers & Widgets",
+      "developer": "荣 王",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/wallux-wallpapers-widgets/id6791563102?uo=2",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T07:49:18+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "FramePop | Personalized Desktop Makeover for Young Users Focus on trendy, anime, niche and ins-style desktop materials. Massive no-watermark HD wallpapers and personalized themes for unique non-repetitive iPhone desktop. Core Features - Daily Trendy Updates: New anime, cyber and niche aesthetic wallpapers daily - Unique Desktop Themes: High recognition theme packages for personalized style - Viral Widget Collocation: One-click to copy popular internet-famous desktop layout - Favorite Management: Collect and batch manage your favorite wallpapers Simple interface and lightweight installation, compatible with all iPhone devices. Notice: Follow the built-in tutorial to finish icon setup via iOS official Shortcuts. -Payment will be charged to iTunes Account at confirmation of purchase. -Subscriptions automatically renew unless auto-renew is turned off at least 24-hours before the end of the current period. -Account will be charged for renewal within 24-hours prior to the end of the current period, and identify the cost of the renewal. Privacy Policy: https://monemiaa.com/wallpaper02/privacy Terms of User: https://monemiaa.com/wallpaper02/terms",
+      "analysis": {
+        "app_key": "apple:6791563102",
+        "summary_ko": "Wallux는 아이폰 사용자를 위한 고품질 배경화면과 위젯 테마를 제공하는 개인화 앱입니다. 트렌디한 애니메이션, 사이버펑크 등 다양한 스타일의 배경화면을 매일 업데이트합니다. iOS 단축어를 활용한 아이콘 설정 가이드를 통해 데스크탑을 꾸밀 수 있습니다.",
+        "features_ko": [
+          "애니메이션 및 사이버펑크 등 다양한 스타일의 배경화면을 매일 업데이트합니다.",
+          "통일감 있는 데스크탑 테마 패키지를 제공합니다.",
+          "인기 있는 위젯 레이아웃을 한 번의 클릭으로 복사할 수 있습니다.",
+          "즐겨찾기 기능을 통해 선호하는 배경화면을 관리할 수 있습니다.",
+          "iOS 단축어를 활용한 아이콘 설정 가이드를 제공합니다."
+        ],
+        "noteworthy_ko": "단순한 이미지 제공을 넘어 위젯과 아이콘을 포함한 전체적인 데스크탑 테마를 제안하는 점이 흥미롭습니다. iOS의 단축어 기능을 활용하여 시스템 제한을 우회하는 방식이 인상적입니다.",
+        "development_ko": "이미지 서버 구축 및 효율적인 이미지 로딩 시스템이 필요합니다. 사용자 즐겨찾기 데이터 관리와 결제 시스템 연동이 핵심이며, iOS 가이드라인 준수가 중요합니다.",
+        "idea_ko": "사용자가 직접 배경화면과 위젯을 조합하여 공유할 수 있는 커뮤니티 기능을 추가하면 좋습니다.",
+        "highlights_ko": [
+          "매일 업데이트되는 트렌디한 디자인 콘텐츠.",
+          "위젯과 아이콘을 포함한 통합적인 데스크탑 테마 제공."
+        ],
+        "systems_ko": [
+          "이미지 CDN 및 서버 연동 시스템",
+          "사용자 즐겨찾기 및 데이터 관리",
+          "인앱 결제 및 구독 관리 시스템",
+          "iOS 단축어 연동 가이드 UI",
+          "콘텐츠 업데이트 푸시 알림 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "이미지 서버 연동과 UI 구성은 표준적인 앱 개발 수준입니다. 다만, 결제 시스템과 콘텐츠 업데이트 관리가 필요하며, iOS 정책을 준수해야 합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "이미지 갤러리 및 미리보기 기능",
+            "배경화면 다운로드 기능",
+            "즐겨찾기 관리"
+          ],
+          "defer": [
+            "위젯 레이아웃 자동 적용",
+            "사용자 커뮤니티 기능",
+            "인앱 결제"
+          ],
+          "risks": [
+            "이미지 저작권 문제",
+            "서버 트래픽 비용 증가"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "AI 배경화면 생성기",
+            "concept": "사용자가 원하는 키워드를 입력하면 AI가 배경화면을 생성해 주는 기능입니다.",
+            "first_step": "이미지 생성 API를 연동하여 결과물을 보여주는 화면을 만듭니다."
+          },
+          {
+            "title": "색상 기반 테마 추천",
+            "concept": "사용자의 사진 라이브러리 색상을 분석하여 어울리는 배경화면을 추천합니다.",
+            "first_step": "이미지에서 주요 색상을 추출하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "콘텐츠 기반 앱의 서버 연동과 사용자 경험 설계 방식을 배우기에 좋습니다. 디자인 리소스 관리와 앱 개인화 기능을 구현해 볼 수 있습니다.",
+        "source_limitations_ko": "구체적인 이미지 수급 방식, 결제 금액, 위젯 레이아웃의 기술적 구현 상세는 소개문만으로는 확인이 불가능합니다.",
+        "name": "Wallux : Wallpapers & Widgets",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/wallux-wallpapers-widgets/id6791563102?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }
