@@ -18912,6 +18912,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-22"
+    },
+    "itch:f21328295b2c44254d6a": {
+      "app_key": "itch:f21328295b2c44254d6a",
+      "name": "Drain The Lake with a Spoon [0% Off] [$1.99] [Simulation] [Windows] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://barhe.itch.io/drain-the-lake-with-a-spoon",
+      "data_date": "2026-12-22",
+      "analysed_at": "2026-12-22T10:02:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "72 million litres. One teaspoon. Empty Bottomless Lake and find what's down there.",
+      "analysis": {
+        "app_key": "itch:f21328295b2c44254d6a",
+        "summary_ko": "이 게임은 7,200만 리터의 물이 담긴 끝없는 호수를 작은 숟가락 하나로 퍼내는 시뮬레이션 게임입니다. 플레이어는 반복적인 클릭이나 동작을 통해 호수의 물을 줄여나가며 바닥에 무엇이 있는지 확인하는 것을 목표로 합니다. 방치형 게임의 요소를 담고 있으며 단순한 반복 작업에서 오는 성취감을 강조합니다.",
+        "features_ko": [
+          "숟가락을 이용해 호수의 물을 퍼내는 반복적인 상호작용을 제공합니다.",
+          "7,200만 리터라는 방대한 양의 물을 줄여나가는 수치적 변화를 시각화합니다.",
+          "호수의 바닥에 숨겨진 비밀이나 아이템을 발견하는 탐색 요소를 포함합니다."
+        ],
+        "noteworthy_ko": "매우 단순한 단일 메커니즘을 극단적인 수치와 결합하여 게임화한 점이 흥미롭습니다. 개발 관점에서 볼 때, 플레이어의 지루함을 어떻게 보상 체계로 극복할 것인지에 대한 설계가 핵심일 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 클릭 이벤트 처리와 수치 감소 로직이 필요합니다. 콘텐츠 제작 부담은 낮으나, 반복적인 동작에 대한 피드백을 강화하는 연출 작업이 중요합니다. 밸런스 측면에서는 물의 양이 줄어드는 속도와 보상 간의 적절한 간격을 설정하는 것이 관건입니다.",
+        "idea_ko": "숟가락의 종류를 업그레이드하여 퍼내는 양을 늘리고, 특정 깊이마다 다른 환경 요소를 배치하는 방식이 가장 적합합니다.",
+        "highlights_ko": [
+          "7,200만 리터라는 비현실적인 수치를 설정하여 플레이어에게 도전 과제를 제시합니다.",
+          "도구는 오직 숟가락 하나로 제한하여 단순함에서 오는 몰입감을 유도합니다."
+        ],
+        "systems_ko": [
+          "클릭 및 입력 판정 시스템",
+          "데이터 저장 및 상태 관리",
+          "수치 연산 및 UI 업데이트",
+          "보상 및 아이템 발견 로직"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 매우 단순하여 프로토타입 구현이 용이합니다. 복잡한 물리 엔진이나 멀티플레이어 요소가 필요하지 않아 1인 개발에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "물 수치 감소 로직",
+            "클릭 상호작용",
+            "현재 수치 표시 UI"
+          ],
+          "defer": [
+            "다양한 숟가락 스킨",
+            "자동 퍼내기 기능",
+            "복잡한 스토리 컷신"
+          ],
+          "risks": [
+            "반복 작업으로 인한 플레이어의 빠른 피로감",
+            "단순한 메커니즘으로 인한 콘텐츠 부족 현상"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "숟가락 강화 시스템",
+            "concept": "퍼낸 물의 양에 따라 더 큰 숟가락이나 펌프를 구매하여 효율을 높입니다. 점진적인 효율 증가를 통해 플레이어의 성취감을 자극합니다.",
+            "first_step": "클릭당 감소하는 물의 양을 변수로 설정하고 버튼 클릭 시 수치가 줄어들게 구현합니다."
+          },
+          {
+            "title": "심해 탐사 로그",
+            "concept": "호수의 깊이에 따라 발견되는 유물을 도감 형태로 수집합니다. 특정 깊이 도달 시 짧은 텍스트나 이미지를 보여주어 동기를 부여합니다.",
+            "first_step": "특정 수치 도달 시 메시지 박스를 띄우는 이벤트를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘을 어떻게 확장하고 보상 체계를 설계하는지 배우기에 좋습니다. 방치형 게임의 기초적인 루프를 연습하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 실제 게임 내 보상 체계, 업그레이드 요소, 발견되는 아이템의 종류 등 구체적인 게임 규칙은 확인되지 않습니다. 외부 연동이나 결제 기능 여부는 알 수 없습니다.",
+        "name": "Drain The Lake with a Spoon [0% Off] [$1.99] [Simulation] [Windows] [Android]",
+        "source": "itch",
+        "detail_url": "https://barhe.itch.io/drain-the-lake-with-a-spoon",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 284,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 32,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-22"
     }
   }
 }

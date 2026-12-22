@@ -37693,6 +37693,180 @@
         "thoughtsTokenCount": 4241,
         "serviceTier": "standard"
       }
+    },
+    "itch:f21328295b2c44254d6a": {
+      "app_key": "itch:f21328295b2c44254d6a",
+      "name": "Drain The Lake with a Spoon [0% Off] [$1.99] [Simulation] [Windows] [Android]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://barhe.itch.io/drain-the-lake-with-a-spoon",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:f21328295b2c44254d6a",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 데이터에 따르면 7,200만 리터의 물을 작은 숟가락 하나로 퍼내어 호수 바닥의 무언가를 찾는 시뮬레이션 및 방치형 게임입니다. AI 해석에 따르면 극단적인 반복 작업과 수치 변화를 통한 성취감이 핵심 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 7,200만 리터의 물, 하나의 숟가락, 끝없는 호수 바닥 탐색을 목표로 하는 시뮬레이션 게임이다.",
+          "한계: 구체적인 업그레이드 수단, 보상 체계, 인터페이스 구조 및 결제 기능 여부는 스토어 텍스트에서 확인되지 않는다."
+        ],
+        "valuable_elements_ko": [
+          "거대한 목표(7,200만 리터)와 미약한 도구(숟가락)의 대비에서 오는 유머와 몰입감.",
+          "단순한 반복 작용을 수치 감소로 즉각 시각화하여 성취감을 유도하는 방치형 및 클리커 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "우주 쓰레기 핀셋 수집가",
+            "core_idea_ko": "지구 궤도를 뒤덮은 억 단위의 우주 파편을 초소형 핀셋과 수동 탭으로 하나씩 집어내어 지구를 정화하고 대기권 바닥에 숨겨진 인류의 타임캡슐을 찾는 방치 및 클리커 게임.",
+            "what_to_keep_ko": "무력한 도구로 거대한 양을 처리하는 부조리함과 누적 성취감.",
+            "what_to_change_ko": "단순 물 퍼내기를 넘어 파편 종류별 수집 확률, 궤도 정렬 퍼즐, 자동 수집 드론 배치 시스템 도입.",
+            "mobile_use_or_play_ko": "화면을 탭하여 핀셋으로 파편을 짚어내면 파편 수치 감소 및 자원 획득, 자원으로 자동 수집 로봇 업그레이드.",
+            "key_features_ko": [
+              "파편 탭 수집 메커니즘",
+              "궤도 정화 단계별 시각화",
+              "타임캡슐 조각 발굴 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 캔버스 기반 탭 감지, 수치 계산 및 저장 로직 구현. 1인 개발에 용이.",
+            "strengths_limits_ko": "SF 테마로 대중성 확보 가능하나, 반복 플레이의 지루함 해소를 위한 콘텐츠 주기가 과제."
+          },
+          {
+            "title_ko": "한 방울 눈물의 바다 채우기",
+            "core_idea_ko": "텅 빈 가뭄의 바다를 단 한 방울의 눈물(스포이트)로 채워 생태계를 복원하고 바다 밑바닥의 고대 유물을 찾는 역발상 시뮬레이션 게임.",
+            "what_to_keep_ko": "미약한 도구와 방대한 목표의 대비, 끝까지 탐색하는 재미.",
+            "what_to_change_ko": "물을 '줄이는' 것에서 '채우는' 것으로 규칙을 뒤집고, 수위가 높아질수록 새로운 해양 생물이 등장하는 생태계 시뮬레이션 결합.",
+            "mobile_use_or_play_ko": "스포이트 아이콘을 터치해 물방울을 떨어뜨리면 수위가 상승하고 생물 종류가 해금됨.",
+            "key_features_ko": [
+              "스포이트 터치 수위 상승 루프",
+              "수위별 생태계 해금 시스템",
+              "바닥 유물 수집 도감"
+            ],
+            "solo_mvp_and_effort_ko": "단순 UI 수치 증가 및 단계별 백그라운드 이미지 전환 구조로 MVP 구축.",
+            "strengths_limits_ko": "감성적인 테마로 차별화되나 초기 자극성이 기존 클리커보다 약할 수 있음."
+          },
+          {
+            "title_ko": "숟가락 지질학자의 맨틀 굴착기",
+            "core_idea_ko": "밥숟가락을 개조한 허술한 드릴로 지구 맨틀을 뚫고 내핵까지 파고들어 지구 내부의 미지의 광물을 채굴하는 방치형 굴착 게임.",
+            "what_to_keep_ko": "일상적인 도구의 비현실적 스케일 확장과 바닥에 숨겨진 비밀을 찾는 기대감.",
+            "what_to_change_ko": "수직 스크롤 형태의 지층 탐색 뷰와 지층별 채굴 속도 변화, 장비 조합 커스텀 요소 추가.",
+            "mobile_use_or_play_ko": "화면 하단 스와이프 및 탭으로 굴착 속도 증가, 일정 깊이 도달 시 보상 획득 및 장비 강화.",
+            "key_features_ko": [
+              "지층별 깊이 스크롤 렌더링",
+              "숟가락 커스텀 강화 트리",
+              "랜덤 지질 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "단일 수직 뷰 그래픽과 리소스 수집 및 업그레이드 수치 연산 구현.",
+            "strengths_limits_ko": "시각적 타격감이 직관적이나 지층 그래픽 리소스 제작 부담이 약간 존재함."
+          }
+        ],
+        "concept_comparison_ko": "1안은 SF 테마로 대중성과 수집욕을 자극하며, 2안은 채우기라는 역발상으로 감성적 접근을, 3안은 전통적인 굴착 방치형의 직관적 재미를 제공합니다. 세 안 모두 원작의 미약한 도구와 거대한 스케일이라는 핵심 경험을 다양한 맥락으로 발전시켰습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 거대한 양과 무력한 도구의 부조리한 재미를 SF 우주 쓰레기 테마로 확장하여 대중적 매력을 높였으며, 1인 개발 환경에서 UI 및 수치 연산 중심으로 빠르게 MVP를 구현할 수 있습니다.",
+        "next_questions_ko": [
+          "탭 반복 행위 외에 유저가 장기적으로 몰입할 수 있는 스토리 조각이나 랜덤 이벤트의 최소 주기 설정 방안은 무엇인가?",
+          "자동 수집 요소 도입 시 게임의 방치형 밸런스를 어떻게 설정할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-22T10:03:17+09:00",
+      "brief_quota_day": "2026-12-22",
+      "brief_usage": {
+        "promptTokenCount": 1302,
+        "candidatesTokenCount": 1636,
+        "totalTokenCount": 7333,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1302
+          }
+        ],
+        "thoughtsTokenCount": 4395,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:f21328295b2c44254d6a",
+        "product_kind": "game",
+        "selected_concept_title_ko": "우주 쓰레기 핀셋 수집가",
+        "project_goal_and_audience_ko": "방치형 및 클리커 게임을 선호하는 모바일 유저를 대상으로 하며, 초소형 핀셋이라는 미약한 도구로 억 단위의 거대한 우주 쓰레기를 하나씩 제거해 나가는 부조리함과 누적 성취감을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 '거대한 목표와 미약한 도구의 대비' 및 '단순 반복 작용을 통한 수치 감소와 성취감'이라는 핵심 경험을 충실히 유지했습니다. 차별점으로는 SF 우주 쓰레기 테마를 적용하고, 단순 수동 탭을 넘어 파편 종류별 수집 확률, 자동 수집 드론 시스템, 타임캡슐 발굴 요소를 결합하여 반복 플레이의 단조로움을 보완했습니다.",
+        "core_user_experience_ko": "플레이어는 모바일 화면에 나타나는 지구 궤도의 우주 파편을 손가락으로 탭하여 초소형 핀셋으로 집어내는 조작을 수행합니다. 탭할 때마다 파편 수치가 즉각적으로 감소하고 자원(스크랩)이 획득되며, 일정량의 자원이 모이면 자동 수집 드론을 고용하거나 핀셋 성능을 업그레이드하여 더 빠르고 효율적으로 궤도를 정화할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "파편 탭 수집 메커니즘",
+            "user_action_and_behavior_ko": "사용자가 화면의 파편을 터치하면 탭 이벤트가 발생하여 남은 우주 쓰레기 수치가 차감되고 시각적 타격감(파티클 및 사운드)과 함께 자원이 지급됩니다.",
+            "practical_implementation_ko": "2D 스프라이트 렌더러와 기본 터치/클릭 레이캐스트를 활용하여 구현하며, 초당 탭 횟수 제한(안티 치트 또는 디바운스)을 고려하여 수치 연산 모듈과 연동합니다."
+          },
+          {
+            "feature_ko": "궤도 정화 단계별 시각화",
+            "user_action_and_behavior_ko": "남은 우주 쓰레기 비율에 따라 지구 주변의 궤도 배경과 파편 밀도가 단계적으로 줄어들어 유저에게 시각적인 정화 성취감을 제공합니다.",
+            "practical_implementation_ko": "전체 수치 대비 잔여 비율(%)을 계산하여 백그라운드 이미지 레이어의 알파값이나 파편 입자 수(Particle System max particles)를 동적으로 조절합니다."
+          },
+          {
+            "feature_ko": "타임캡슐 조각 발굴 시스템",
+            "user_action_and_behavior_ko": "쓰레기를 일정 수준 이상 제거하거나 특정 확률을 통해 인류의 타임캡슐 파편을 획득하고, 이를 조합하여 과거의 기록을 해금합니다.",
+            "practical_implementation_ko": "확률 기반 드랍 테이블(Loot Table)을 정의하고, 획득한 조각 상태를 로컬 저장소에 비트맵 또는 리스트 형태로 관리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 궤도 정화 화면",
+            "contents_and_actions_ko": "지구와 우주 쓰레기 밀집 뷰, 현재 잔여 쓰레기 수치 바, 핀셋 터치 영역, 하단 내비게이션 바(상점, 업그레이드, 도감 이동)."
+          },
+          {
+            "screen_ko": "업그레이드 및 드론 상점 화면",
+            "contents_and_actions_ko": "핀셋 크기/정밀도 업그레이드 목록, 자동 수집 드론 고용 및 레벨업 버튼, 현재 보유 자원 표시."
+          },
+          {
+            "screen_ko": "타임캡슐 도감 화면",
+            "contents_and_actions_ko": "발견한 타임캡슐 조각 목록 및 해금된 스토리/이미지 확인 뷰."
+          }
+        ],
+        "implementation_approach_ko": "1인 개발 환경에 적합한 유니티(Unity) 2D 또는 고도 엔진(Godot Engine)을 활용합니다. 가벼운 2D UI와 단순 수치 연산 중심이므로 크로스플랫폼 퍼포먼스 확보가 용이하며, 대안으로는 웹 기반(Flutter/React Native) 캔버스 구현도 가능합니다.",
+        "data_and_storage_ko": [
+          "PlayerStats 객체: 총 제거한 쓰레기 수, 잔여 쓰레기 수(대형 정수형), 보유 자원(스크랩), 핀셋 레벨.",
+          "DroneData 객체: 해금된 드론 종류, 각 드론의 초당 수집 효율 및 레벨.",
+          "ArchiveData 객체: 획득한 타임캡슐 조각 ID 리스트.",
+          "저장 방식: 앱 종료 시점 및 일정 주기(예: 30초)마다 JSON 직렬화 후 SharedPreferences 또는 로컬 파일(Application.persistentDataPath)에 저장하고 실행 시 복구."
+        ],
+        "mvp_scope_ko": "메인 화면에서의 수동 탭 쓰레기 감소 기능, 기본 자원 획득, 수동 핀셋 업그레이드 버튼 1개, 그리고 로컬 데이터 저장/로드 기능을 포함한 첫 번째 플레이 가능한 빌드입니다. 복잡한 드론 애니메이션이나 대규모 도감 시스템은 초기 MVP에서 제외하여 개발 공수를 줄입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 핵심 탭 루프 및 수치 연산 구현",
+            "deliverable_and_check_ko": "화면 탭 시 잔여 쓰레기 수치가 감소하고 자원이 증가하는 기본 씬 제작. 탭 반응 속도와 수치 갱신 정상 작동 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 상점 및 업그레이드 UI 연결",
+            "deliverable_and_check_ko": "자원을 소모해 핀셋 성능을 올리고 탭당 수집량이 증가하는 로직 구현. UI 버튼과 데이터 연동 검증."
+          },
+          {
+            "stage_ko": "3단계: 로컬 저장소 및 자동 수집(방치형) 루프 추가",
+            "deliverable_and_check_ko": "앱 종료 후 재실행 시 오프라인 보상 계산 및 저장/로드 데이터 무결성 검증."
+          }
+        ],
+        "possible_extensions_ko": "특수 메테오 이벤트(일시적 보너스 파편 등장), 궤도 구역 확장(지구 궤도 외 화성 궤도로 확장), 다양한 커스텀 핀셋 스킨 및 코스메틱 요소.",
+        "risks_and_open_decisions_ko": [
+          "단순 탭 반복으로 인한 피로감 발생 위험: 자동 수집 드론의 해금 시기와 효율 밸런스 조정 필요.",
+          "억 단위 수치 표현 시 오버플로우 문제: BigInteger 또는 지수 표기법(Scientific Notation) 라이브러리 도입 검토.",
+          "오프라인 방치 보상 계산 시 서버 시간 부재로 인한 기기 시간 조작 취약성 대응 방안 결정 필요."
+        ],
+        "draft_status_ko": "본 문서는 '우주 쓰레기 핀셋 수집가' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 최적화가 완료되지 않은 계획 단계의 자료입니다."
+      },
+      "plan_at": "2026-12-22T10:03:36+09:00",
+      "plan_quota_day": "2026-12-22",
+      "plan_usage": {
+        "promptTokenCount": 1852,
+        "candidatesTokenCount": 1868,
+        "totalTokenCount": 6765,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1852
+          }
+        ],
+        "thoughtsTokenCount": 3045,
+        "serviceTier": "standard"
+      }
     }
   }
 }
