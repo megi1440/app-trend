@@ -20681,6 +20681,357 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-22"
+    },
+    "itch:f5a5937e792c7b4a018d": {
+      "app_key": "itch:f5a5937e792c7b4a018d",
+      "name": "PURRMAFROST (ZX Spectrum 48K/128K) [$3.00] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://purrmafrost.itch.io/purrmafrost",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:03:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A cat on ice cannot stop. Slide it to every fish, then home. 60 rooms, no clock. The first 8 are free.",
+      "analysis": {
+        "app_key": "itch:f5a5937e792c7b4a018d",
+        "summary_ko": "얼음 위를 미끄러지는 고양이를 조작하여 모든 물고기를 획득하고 집으로 돌아가는 퍼즐 게임입니다. 관성을 이용한 이동 방식이 특징이며 총 60개의 방으로 구성되어 있습니다. 처음 8개 레벨은 무료로 체험할 수 있습니다.",
+        "features_ko": [
+          "고양이는 얼음 위에서 멈추지 않고 벽에 부딪힐 때까지 미끄러집니다.",
+          "맵에 배치된 모든 물고기를 획득해야 합니다.",
+          "물고기를 모두 모은 후 지정된 집으로 이동하면 스테이지가 완료됩니다.",
+          "총 60개의 레벨이 제공됩니다."
+        ],
+        "noteworthy_ko": "관성을 이용한 퍼즐은 구현이 간단하면서도 레벨 디자인에 따라 난이도를 크게 높일 수 있어 흥미롭습니다. 제한 시간 없이 퍼즐 해결에 집중할 수 있는 구조가 사용자 경험 측면에서 강점입니다.",
+        "development_ko": "미끄러지는 이동 로직과 벽 충돌 처리가 핵심 기술입니다. 60개의 레벨을 제작해야 하므로 레벨 디자인의 효율적인 관리 도구가 필요하며, 퍼즐의 난이도 곡선을 검증하기 위한 반복 테스트가 중요합니다.",
+        "idea_ko": "얼음 외에 미끄러짐을 멈추게 하는 특수 타일이나 장애물을 추가하여 퍼즐의 깊이를 더할 수 있습니다.",
+        "highlights_ko": [
+          "관성을 활용한 독특한 이동 메커니즘.",
+          "제한 시간 없는 차분한 퍼즐 해결 경험."
+        ],
+        "systems_ko": [
+          "그리드 기반 이동 및 관성 로직",
+          "충돌 판정 및 벽 감지",
+          "레벨 데이터 관리 시스템",
+          "물고기 획득 및 상태 체크",
+          "UI 및 레벨 선택 화면"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하여 구현 난이도는 낮으나, 60개의 레벨을 모두 재미있게 설계하는 것은 별도의 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "미끄러지는 이동 로직",
+            "벽 충돌 처리",
+            "물고기 획득 로직"
+          ],
+          "defer": [
+            "60개 레벨 전체",
+            "복잡한 그래픽 효과"
+          ],
+          "risks": [
+            "레벨 디자인의 반복성",
+            "퍼즐 난이도 조절 실패"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "얼음 깨기 퍼즐",
+            "concept": "특정 타일은 한 번 밟으면 깨져서 다시 지나갈 수 없습니다. 경로를 신중하게 선택해야 하는 제약 조건을 추가합니다.",
+            "first_step": "밟은 타일이 사라지는 로직을 기존 이동 시스템에 추가."
+          },
+          {
+            "title": "동료 고양이 협동",
+            "concept": "두 마리의 고양이를 동시에 조작하여 서로의 이동을 막아주는 벽 역할을 수행하게 합니다. 두 마리를 모두 집으로 보내야 성공합니다.",
+            "first_step": "두 개의 캐릭터를 번갈아 조작하는 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 핵심인 '규칙의 단순함과 응용'을 배우기에 최적입니다. 레벨 디자인의 중요성을 체감하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "ZX Spectrum 플랫폼에 대한 기술적 제약이나 구체적인 레벨 디자인 방식은 소개문에서 확인할 수 없습니다.",
+        "name": "PURRMAFROST (ZX Spectrum 48K/128K) [$3.00] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://purrmafrost.itch.io/purrmafrost",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 365,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 5,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "itch:1e719f23eb2b8ba0e521": {
+      "app_key": "itch:1e719f23eb2b8ba0e521",
+      "name": "Core Defender [Free] [Strategy]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://isolatedinventor.itch.io/core-defender",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:03:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Tap, upgrade and build mini towers around a Core that changes shape with how you play.",
+      "analysis": {
+        "app_key": "itch:1e719f23eb2b8ba0e521",
+        "summary_ko": "중앙의 코어를 보호하며 타워를 건설하고 업그레이드하는 전략 게임입니다. 플레이 방식에 따라 코어의 형태가 변화하는 독특한 시스템을 갖추고 있습니다. 탭을 통해 간편하게 조작할 수 있습니다.",
+        "features_ko": [
+          "중앙의 코어를 중심으로 미니 타워를 건설합니다.",
+          "타워를 업그레이드하여 방어력을 강화합니다.",
+          "플레이 방식에 따라 코어의 형태가 실시간으로 변화합니다."
+        ],
+        "noteworthy_ko": "플레이어의 행동이 게임의 핵심 오브젝트인 코어의 형태에 영향을 준다는 점이 매우 흥미롭습니다. 이는 단순한 방어 게임을 넘어 플레이어의 성향이 게임 환경에 반영되는 동적인 시스템을 보여줍니다.",
+        "development_ko": "코어의 형태 변화를 시각화하는 시스템과 타워 건설/업그레이드 로직이 핵심입니다. 적의 웨이브와 타워 간의 밸런스를 맞추는 작업이 중요하며, 코어 변화에 따른 능력치 보정 등 데이터 연동이 복잡할 수 있습니다.",
+        "idea_ko": "코어의 형태에 따라 건설 가능한 타워의 종류가 달라지는 시스템을 도입하면 전략성이 더욱 강화될 것입니다.",
+        "highlights_ko": [
+          "플레이 방식에 따라 변하는 코어 시스템.",
+          "탭 기반의 직관적인 타워 디펜스 조작."
+        ],
+        "systems_ko": [
+          "타워 건설 및 업그레이드 로직",
+          "코어 형태 변화 데이터 관리",
+          "적 생성 및 웨이브 시스템",
+          "UI 및 자원 관리",
+          "충돌 및 공격 판정"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "타워 디펜스의 기본 구조는 구현 가능하나, 코어의 형태 변화와 그에 따른 게임 플레이 영향력을 유기적으로 연결하는 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "타워 건설 기능",
+            "코어 형태 변화 시각화",
+            "적 웨이브 시스템"
+          ],
+          "defer": [
+            "다양한 타워 종류",
+            "복잡한 업그레이드 트리"
+          ],
+          "risks": [
+            "코어 변화가 게임 플레이에 미치는 영향이 미미할 가능성",
+            "밸런스 조절의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "코어 속성 변환",
+            "concept": "코어의 형태가 변할 때마다 속성(불, 얼음, 전기 등)이 바뀌어 특정 타워의 공격력을 증폭시킵니다. 플레이어는 코어의 형태를 의도적으로 유도해야 합니다.",
+            "first_step": "코어 형태에 따라 타워 공격력에 보너스를 주는 로직 구현."
+          },
+          {
+            "title": "코어 방어막 확장",
+            "concept": "코어의 형태가 커질수록 방어막 범위가 넓어지지만, 적의 공격을 받는 면적도 늘어납니다. 위험과 보상을 선택하는 전략이 필요합니다.",
+            "first_step": "코어 크기에 따른 방어막 범위와 피격 판정 범위 연동."
+          }
+        ],
+        "recommendation_ko": "디펜스 게임의 기본 구조와 플레이어의 행동이 게임 환경에 미치는 영향을 설계하는 법을 배우기에 좋습니다. 시스템 간의 상호작용을 고민하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "코어의 형태 변화가 구체적으로 어떤 메커니즘으로 작동하는지, 게임의 승패 조건은 무엇인지에 대한 정보가 부족합니다.",
+        "name": "Core Defender [Free] [Strategy]",
+        "source": "itch",
+        "detail_url": "https://isolatedinventor.itch.io/core-defender",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 362,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 6,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "google:com.manpusko.pink": {
+      "app_key": "google:com.manpusko.pink",
+      "name": "CastSnap",
+      "developer": "Tenic Pro",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.manpusko.pink&hl=en&gl=US",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:07:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Capture your moments, your way. Our CastSnap is your private space to record daily thoughts, feelings, and memories. Whether you want to reflect, relax, or simply capture your day, this diary helps you turn every entry into a beautiful experience. Start journaling today and make your diary truly yours!",
+      "analysis": {
+        "app_key": "google:com.manpusko.pink",
+        "summary_ko": "일상의 생각과 감정을 기록하는 개인용 다이어리 앱입니다. 사용자가 자신의 순간을 자유롭게 기록하고 추억을 남길 수 있는 공간을 제공합니다.",
+        "features_ko": [
+          "일기나 생각을 기록할 수 있는 텍스트 입력 기능을 제공합니다.",
+          "개인적인 기록을 안전하게 보관하는 공간을 지원합니다."
+        ],
+        "noteworthy_ko": "기록의 본질에 집중한 미니멀리즘 앱입니다. 사용자의 감정 기록을 어떻게 시각화하거나 분류할지에 대한 UX 설계가 개발의 핵심이 될 것으로 추정됩니다.",
+        "development_ko": "데이터 저장(로컬 또는 클라우드)과 텍스트 편집기 구현이 핵심입니다. 사용자가 기록을 쉽게 찾을 수 있도록 날짜별 정렬이나 검색 기능을 구현하는 것이 중요합니다.",
+        "idea_ko": "감정 상태를 아이콘으로 선택하여 기록하고, 이를 바탕으로 감정 변화 그래프를 보여주는 다이어리가 적합합니다.",
+        "highlights_ko": [
+          "사용자의 프라이버시를 존중하는 개인적인 기록 공간.",
+          "간결한 인터페이스로 기록에 집중할 수 있는 환경."
+        ],
+        "systems_ko": [
+          "텍스트 데이터 입력 및 저장 시스템",
+          "날짜별 데이터 정렬 및 조회 시스템",
+          "사용자 설정 및 데이터 보안 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "기본적인 CRUD(생성, 읽기, 수정, 삭제) 기능을 구현하는 수준이므로 난이도가 낮습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "일기 작성 및 저장 기능",
+            "작성된 일기 목록 보기"
+          ],
+          "defer": [
+            "클라우드 동기화",
+            "이미지 첨부 기능",
+            "비밀번호 잠금"
+          ],
+          "risks": [
+            "데이터 손실 방지를 위한 백업 체계 부재",
+            "사용자 지속성 확보의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "감정 날씨 다이어리",
+            "concept": "그날의 기분을 날씨 아이콘으로 선택하여 기록하고, 한 달간의 기분 변화를 날씨 지도로 보여줍니다.",
+            "first_step": "날씨 아이콘 선택 기능과 텍스트 저장 기능 구현."
+          },
+          {
+            "title": "3줄 요약 일기",
+            "concept": "하루를 반드시 3줄로만 요약해서 기록하게 하여 부담을 줄인 일기 앱입니다.",
+            "first_step": "3개의 입력 필드만 존재하는 간단한 UI 구현."
+          }
+        ],
+        "recommendation_ko": "데이터베이스 관리와 사용자 인터페이스 설계의 기초를 다지기에 좋습니다. 개인 개발자가 가장 접근하기 쉬운 앱 유형 중 하나입니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 기능(이미지 첨부, 보안, 동기화 등)의 유무를 확인할 수 없습니다.",
+        "name": "CastSnap",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.manpusko.pink&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "apple:899929551": {
+      "app_key": "apple:899929551",
+      "name": "스마트 공지시스템 e알리미",
+      "developer": "(c) E-WUT",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EA%B3%B5%EC%A7%80%EC%8B%9C%EC%8A%A4%ED%85%9C-e%EC%95%8C%EB%A6%AC%EB%AF%B8/id899929551",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:07:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "e알리미는 학교, 아파트, 관공서, 기업, 단체에서 사용할 수 있는 스마트공지 앱입니다. 아래 경로를 통해 사용신청 후 이용하실 수 있습니다. 새로운 공지, 더 편리한 공지를 체험해보세요. https://www.ealimi.com/promotion e알리미 앱 권한 안내 [선택]푸시 - 공지알림, 새글 알림을 위해 필요합니다. - 선택 접근권한은 동의하지 않아도 서비스 이용이 가능하나, 실시간 알림 기능은 제공이 제한 될 수 있습니다. [선택] 마이크 - 콜(음성 통화) 기능 이용을 위해 필요합니다. - 선택 접근권한은 동의하지 않아도 서비스 이용이 가능하나, 해당 권한이 필요한 콜 기능은 제공이 제한될 수 있습니다. [선택] 카메라, 사진 라이브러리 - 사진 촬영 후 업로드를 위해 필요합니다. - 선택 접근권한은 동의하지 않아도 서비스 이용이 가능하나, 해당 권한이 필요한 촬영 업로드 기능은 제공이 제한될 수 있습니다.",
+      "analysis": {
+        "app_key": "apple:899929551",
+        "summary_ko": "학교, 아파트, 기업 등 단체에서 공지사항을 스마트폰으로 전달하는 알림 서비스입니다. 푸시 알림을 통해 실시간으로 정보를 확인할 수 있으며, 사진 업로드 및 음성 통화 기능을 지원합니다.",
+        "features_ko": [
+          "단체별 공지사항을 스마트폰 푸시 알림으로 실시간 수신합니다.",
+          "사진 촬영 및 업로드 기능을 통해 공지 관련 자료를 공유합니다.",
+          "앱 내 콜(음성 통화) 기능을 통해 필요한 경우 소통할 수 있습니다.",
+          "선택적 접근 권한을 통해 사용자 편의에 맞게 기능을 제어합니다."
+        ],
+        "noteworthy_ko": "단체 커뮤니케이션 도구로서 푸시 알림과 멀티미디어 공유가 핵심입니다. 서버와 클라이언트 간의 안정적인 데이터 동기화가 가장 중요한 개발 요소로 추정됩니다.",
+        "development_ko": "푸시 알림 서버 연동과 실시간 데이터베이스 관리가 핵심입니다. 단체별 권한 관리와 보안이 중요하며, 다양한 기기에서의 안정적인 알림 수신 테스트가 필수적입니다.",
+        "idea_ko": "특정 소모임이나 동아리만을 위한 '간편 공지 게시판' 앱이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "단체 공지사항 전달에 최적화된 푸시 알림 시스템.",
+          "사진 및 음성 등 다양한 매체 지원."
+        ],
+        "systems_ko": [
+          "푸시 알림 서버 연동 시스템",
+          "사용자 권한 및 그룹 관리 시스템",
+          "게시물 및 미디어 업로드 시스템",
+          "실시간 데이터 동기화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "서버 인프라 구축, 푸시 알림 서비스 연동, 보안 및 권한 관리가 포함되어 있어 1인 개발자가 전체를 구현하기에는 복잡도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "공지사항 게시 및 푸시 알림",
+            "간단한 게시판 UI"
+          ],
+          "defer": [
+            "음성 통화 기능",
+            "복잡한 그룹 권한 관리"
+          ],
+          "risks": [
+            "서버 비용 및 유지보수 부담",
+            "개인정보 보호 및 보안 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우리 동네 알림장",
+            "concept": "동네 이웃들끼리만 사용하는 간단한 공지 게시판 앱입니다.",
+            "first_step": "게시글 작성 및 목록 보기 기능 구현."
+          },
+          {
+            "title": "가족 공지사항",
+            "concept": "가족 구성원 간의 일정이나 공지사항을 공유하는 폐쇄형 알림 앱입니다.",
+            "first_step": "로그인 기능과 게시글 작성 기능 구현."
+          }
+        ],
+        "recommendation_ko": "네트워크 통신과 서버-클라이언트 구조를 배우기에 좋습니다. 다만, 보안이 중요한 서비스이므로 학습용으로 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 외부 서비스 연동 방식이나 서버 아키텍처는 알 수 없습니다. 실제 서비스 운영을 위해서는 보안 인증 및 서버 인프라 검증이 필수입니다.",
+        "name": "스마트 공지시스템 e알리미",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%8A%A4%EB%A7%88%ED%8A%B8-%EA%B3%B5%EC%A7%80%EC%8B%9C%EC%8A%A4%ED%85%9C-e%EC%95%8C%EB%A6%AC%EB%AF%B8/id899929551",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 54,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
     }
   }
 }

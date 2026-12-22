@@ -20658,6 +20658,366 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-22"
+    },
+    "apple:6825611661": {
+      "app_key": "apple:6825611661",
+      "name": "Google Antigravity",
+      "developer": "Google",
+      "source": "apple",
+      "country": "US",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/kr/app/google-antigravity/id6825611661?uo=2",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:02:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "EVERY TASK, IN SIGHT • Track your agents' active, waiting, and pinned work across all your projects in one unified dashboard. • Filter by status so you can quickly find what needs your input and keep your agents moving. WATCH LIVE PROGRESS & GUIDE AGENTS • Follow step-by-step updates as your agents work through every task. • Send mid-task follow-ups or guide direction in real time without waiting for a turn to finish. • Review your agents' work and approve or deny key actions on the go so you're in control. WORK FROM ANYWHERE • Use remote control to pair with the Antigravity desktop app or CLI on macOS, Windows, or Linux. Steer your local workspaces over an encrypted connection. • Use remote agents with no laptop required. Kick off tasks in isolated, Google-managed environments and keep building even with your laptop closed. • Tasks keep moving while your device is locked, with push notifications the moment an agent finishes or needs your approval. BUILT FOR DEVELOPERS • Inspect clean, syntax-highlighted line-by-line code diffs, file edits, and test results on your device. • Approve or deny terminal commands on the go across both desktop and remote sessions. • Connect your GitHub repositories to remote agents to kick off coding tasks and keep builds moving across your existing projects. Notes • Sign in with a personal Google Account (@gmail.com) and eligible workspace accounts. • Remote control works with the Antigravity desktop app (2.11.0+) or CLI (1.1.18+). • Learn more at antigravity.google/docs.",
+      "analysis": {
+        "app_key": "apple:6825611661",
+        "summary_ko": "Google Antigravity는 개발자를 위한 작업 관리 및 원격 제어 도구입니다. 에이전트의 작업 상태를 대시보드에서 확인하고 실시간으로 가이드하거나 승인할 수 있습니다. 데스크톱 앱이나 CLI와 연동하여 원격으로 코딩 작업을 관리할 수 있는 기능을 제공합니다.",
+        "features_ko": [
+          "모든 프로젝트의 작업 상태를 통합 대시보드에서 실시간으로 추적합니다.",
+          "에이전트의 작업 진행 상황을 확인하고 실시간으로 피드백을 제공합니다.",
+          "원격 제어 기능을 통해 데스크톱 앱이나 CLI와 연동하여 로컬 워크스페이스를 관리합니다.",
+          "GitHub 저장소를 연결하여 코딩 작업을 시작하고 빌드 상태를 모니터링합니다.",
+          "코드 변경 사항을 모바일 기기에서 검토하고 터미널 명령을 승인하거나 거부할 수 있습니다."
+        ],
+        "noteworthy_ko": "개발자 생산성을 위해 모바일 기기를 원격 제어 인터페이스로 활용한다는 점이 흥미롭습니다. 특히 보안이 중요한 터미널 명령 승인 과정을 모바일로 옮겨온 설계는 원격 근무 환경에서 유용할 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 암호화된 원격 연결 프로토콜과 실시간 데이터 동기화입니다. GitHub API 연동 및 코드 diff 시각화 구현이 필요하며, 보안을 위해 모든 통신은 암호화되어야 합니다. 테스트 시에는 다양한 네트워크 환경에서의 연결 안정성과 지연 시간 최소화가 중요합니다.",
+        "idea_ko": "특정 작업 완료 시 모바일로 푸시 알림을 보내고 즉시 승인하는 워크플로우 자동화 도구가 적합합니다.",
+        "highlights_ko": [
+          "모바일 기기를 통한 개발 작업의 실시간 원격 제어.",
+          "GitHub 및 터미널 명령 승인 등 개발자 중심의 기능 구성."
+        ],
+        "systems_ko": [
+          "원격 서버 통신 및 암호화 시스템",
+          "실시간 작업 상태 동기화 시스템",
+          "GitHub API 연동 및 데이터 처리 시스템",
+          "코드 diff 시각화 및 터미널 명령 승인 UI",
+          "푸시 알림 및 이벤트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "보안이 중요한 원격 제어 시스템과 실시간 동기화는 매우 높은 수준의 백엔드 및 네트워크 지식이 필요합니다. 1인 개발자가 보안 취약점 없이 안정적인 서비스를 구축하는 것은 매우 도전적인 과제입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "작업 상태 대시보드 UI",
+            "GitHub 저장소 연동 및 상태 조회",
+            "기본적인 푸시 알림 시스템"
+          ],
+          "defer": [
+            "실시간 터미널 명령 원격 제어",
+            "코드 diff 시각화 및 상세 편집 기능"
+          ],
+          "risks": [
+            "보안 취약점으로 인한 코드 유출 위험",
+            "원격 연결의 불안정성 및 지연 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "빌드 상태 모니터링 알리미",
+            "concept": "GitHub Actions의 빌드 성공/실패 여부를 모바일로 즉시 알리고 로그를 요약해 보여줍니다.",
+            "first_step": "GitHub Webhook을 사용하여 빌드 이벤트를 수신하고 모바일 푸시 알림을 보내는 서버 구현."
+          },
+          {
+            "title": "간편 작업 승인기",
+            "concept": "특정 작업 요청이 들어오면 모바일에서 승인 버튼을 눌러 작업을 진행시키는 도구입니다.",
+            "first_step": "간단한 API 서버를 구축하여 모바일 앱에서 상태 값을 변경하고 이를 반영하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "원격 제어와 API 연동을 통한 생산성 도구 개발을 배우기에 좋습니다. 다만, 보안이 핵심인 서비스이므로 보안 관련 지식을 충분히 학습한 후 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 통신 프로토콜이나 보안 인증 방식이 명시되지 않았습니다. 또한 Google 계정 연동 외의 다른 인증 방식이나 데이터 저장소에 대한 정보가 부족하여 검증이 필요합니다.",
+        "name": "Google Antigravity",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/google-antigravity/id6825611661?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 378,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 4,
+        "countries": [
+          "JP",
+          "KR",
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "itch:c3c3c1eabd507b56414a": {
+      "app_key": "itch:c3c3c1eabd507b56414a",
+      "name": "Driftline · Flight Automation [Free] [Simulation] [Windows] [Linux]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://downbeat-interactive.itch.io/driftline",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:04:16+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Fly a spaceship through hostile space with Python-like code.",
+      "analysis": {
+        "app_key": "itch:c3c3c1eabd507b56414a",
+        "summary_ko": "Python과 유사한 코드를 사용하여 우주선을 조종하고 적대적인 우주 공간을 비행하는 시뮬레이션 게임입니다. 코딩을 통해 우주선의 움직임을 자동화하는 것이 특징입니다.",
+        "features_ko": [
+          "Python과 유사한 스크립트 언어로 우주선을 제어합니다.",
+          "적대적인 우주 환경에서 비행하며 생존하는 시뮬레이션입니다.",
+          "자동화 코드를 작성하여 우주선의 비행 경로를 최적화합니다."
+        ],
+        "noteworthy_ko": "코딩과 게임 플레이를 결합한 점이 매우 흥미롭습니다. 사용자가 작성한 코드를 게임 내 물리 엔진과 어떻게 안전하게 연결했는지가 기술적 핵심으로 추정됩니다.",
+        "development_ko": "사용자 코드를 해석하고 실행하는 인터프리터 또는 스크립트 엔진 구현이 가장 큰 기술적 도전입니다. 우주선의 물리 제어와 적대적 환경의 난이도 밸런스를 코딩으로 해결하도록 설계해야 합니다.",
+        "idea_ko": "사용자가 작성한 코드를 공유하고 다른 사용자의 코드와 대결하는 '코드 배틀' 모드를 추가하여 커뮤니티 활성화를 유도하는 방식이 적합합니다.",
+        "highlights_ko": [
+          "코딩을 통한 우주선 자동화 제어.",
+          "적대적인 우주 환경에서의 시뮬레이션."
+        ],
+        "systems_ko": [
+          "코드 인터프리터/스크립트 엔진",
+          "우주선 물리 및 제어 시스템",
+          "우주 환경 및 장애물 생성",
+          "코드 편집기 UI"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "게임 내에서 코드를 실행하는 환경을 구축하는 것은 고도의 프로그래밍 지식이 필요하며, 1인 개발자가 안정적인 스크립트 엔진을 구현하기에는 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 우주선 물리",
+            "간단한 명령 실행기(예: 앞으로, 회전)",
+            "장애물 회피 환경"
+          ],
+          "defer": [
+            "복잡한 Python 문법 지원",
+            "온라인 코드 공유"
+          ],
+          "risks": [
+            "스크립트 엔진의 보안 및 안정성",
+            "사용자 학습 곡선 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "코드 시각화 디버거",
+            "concept": "우주선이 코드를 실행하는 과정을 실시간으로 시각화하여 어떤 줄의 코드가 어떤 움직임을 만드는지 보여줍니다. 코딩 초보자도 쉽게 이해할 수 있습니다.",
+            "first_step": "코드 실행 시 현재 실행 중인 줄을 하이라이트하고 우주선의 움직임과 매칭하는 UI를 구현합니다."
+          },
+          {
+            "title": "자동화 미션 챌린지",
+            "concept": "특정 지점까지 최단 시간 내에 도달하거나 장애물을 피하는 미션을 제공합니다. 효율적인 코드를 작성하는 것이 목표입니다.",
+            "first_step": "특정 좌표로 이동하는 간단한 미션과 성공 판정 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "프로그래밍과 게임 개발을 결합한 독특한 장르를 시도하고 싶은 개발자에게 추천합니다. 스크립트 엔진 구현에 대한 깊은 이해를 얻을 수 있습니다.",
+        "source_limitations_ko": "지원하는 언어 사양, 우주선의 물리 모델, 적대적 환경의 구체적인 요소 등은 설명문에서 확인되지 않습니다.",
+        "name": "Driftline · Flight Automation [Free] [Simulation] [Windows] [Linux]",
+        "source": "itch",
+        "detail_url": "https://downbeat-interactive.itch.io/driftline",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 284,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 32,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "apple:949490225": {
+      "app_key": "apple:949490225",
+      "name": "Print to Size",
+      "developer": "Clafou Ltd",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/print-to-size/id949490225",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:06:05+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Print images exactly how you want them on the page. Resize and crop in inches or centimeters. Print multiple photos on one sheet. No more surprises or waste. REAL SIZES Size and crop your images in inches or centimeters. Each printed image will match exactly the size displayed on screen. HIGH QUALITY Will it look pixelated? The PPI (DPI) display tells you. For best results avoid stretching photos below 200-300 PPI. Each image is sent to the printer at full resolution to guarantee optimal quality. SAVE PAPER Place multiple images anywhere on the page. Fill the empty spaces on your sheet and use less paper. SAVE INK Choose the most economical print mode (photo or general quality, color or grayscale). Crop to print only what you need and waste no ink. Intuitive and quick to use with familiar touch gestures: • Select your paper size • Add images • Size and crop them to exact dimensions anywhere inside the page • Align, rotate, flip and duplicate • Choose your mode (photo or general quality, color or grayscale) then print. Requires an AirPrint compatible printer. If you don't have one, you can still use this app to create a PDF or JPEG file that you can then print via other methods. Perfect for all kinds of printing projects: • Picture frames • Greeting cards • Scrapbooking • Arts and crafts • Collages • Door signs • Labels • Badges Printer manufacturers have ink and photo paper to sell, so their apps aren’t designed to help avoid waste. This app is different. It is designed to let you get it right the first time. DOWNLOAD NOW and make the best use of your ink and paper!",
+      "analysis": {
+        "app_key": "apple:949490225",
+        "summary_ko": "이미지를 원하는 크기로 정확하게 조절하여 인쇄할 수 있도록 돕는 유틸리티 앱입니다. 인치나 센티미터 단위로 크기를 설정하고 자르기 기능을 제공합니다. 여러 사진을 한 페이지에 배치하여 종이와 잉크 낭비를 줄일 수 있습니다.",
+        "features_ko": [
+          "이미지를 인치 또는 센티미터 단위로 정확하게 크기 조절 및 자르기가 가능합니다.",
+          "한 페이지에 여러 이미지를 배치하여 효율적인 인쇄 레이아웃을 구성합니다.",
+          "PPI/DPI 디스플레이를 통해 인쇄 품질을 미리 확인할 수 있습니다.",
+          "사진 또는 일반 품질, 컬러 또는 흑백 등 인쇄 모드를 선택할 수 있습니다.",
+          "AirPrint 호환 프린터로 직접 인쇄하거나 PDF/JPEG 파일로 저장할 수 있습니다."
+        ],
+        "noteworthy_ko": "사용자가 인쇄 시 겪는 낭비 문제를 해결하는 실용적인 도구입니다. 프린터 제조사의 앱이 의도적으로 낭비를 유도한다는 점을 역이용하여 사용자 친화적인 기능을 강조한 점이 흥미롭습니다.",
+        "development_ko": "이미지 처리 라이브러리를 활용한 크기 조절 및 레이아웃 배치 기능이 핵심입니다. AirPrint 연동 및 PDF 변환 기술이 필요하며, 다양한 이미지 포맷을 지원해야 합니다. 사용자 인터페이스는 직관적인 터치 제스처를 지원하도록 설계해야 합니다.",
+        "idea_ko": "사용자가 자주 사용하는 인쇄 규격(명함, 사진 인화 등)을 프리셋으로 저장하고 불러오는 기능을 추가하면 사용자 편의성이 크게 향상될 것입니다.",
+        "highlights_ko": [
+          "정확한 물리적 치수 기반의 인쇄 설정을 지원하여 결과물의 예측 가능성을 높였습니다.",
+          "여러 이미지를 한 페이지에 배치하여 잉크와 종이 자원을 절약하는 경제적인 기능을 제공합니다."
+        ],
+        "systems_ko": [
+          "이미지 로딩 및 처리 엔진",
+          "물리 단위(cm/inch) 변환 및 레이아웃 엔진",
+          "인쇄 미리보기 및 설정 UI",
+          "PDF/JPEG 파일 변환 시스템",
+          "AirPrint 연동 모듈"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "이미지 처리 기술과 프린터 연동 API, 그리고 다양한 기기에서의 레이아웃 정확성을 보장하는 것은 높은 수준의 기술적 이해도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "이미지 불러오기 및 크기 조절 기능",
+            "페이지 레이아웃 배치 기능",
+            "인쇄 및 PDF 저장 기능"
+          ],
+          "defer": [
+            "고급 이미지 필터링",
+            "자동 레이아웃 최적화 알고리즘"
+          ],
+          "risks": [
+            "다양한 프린터 기기와의 호환성 문제",
+            "이미지 해상도에 따른 인쇄 품질 저하 이슈"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "인쇄 규격 프리셋",
+            "concept": "명함, 증명사진, 엽서 등 자주 쓰이는 규격을 미리 설정해두어 클릭 한 번으로 레이아웃을 구성합니다. 사용자가 매번 치수를 입력하는 번거로움을 줄여줍니다.",
+            "first_step": "자주 사용하는 규격 데이터를 JSON 형태로 저장하고 불러오는 기능을 구현합니다."
+          },
+          {
+            "title": "스마트 여백 최적화",
+            "concept": "이미지를 배치할 때 자동으로 여백을 계산하여 가장 적은 종이를 사용하는 최적의 배치를 제안합니다. 낭비를 최소화하려는 앱의 목적을 더욱 강화합니다.",
+            "first_step": "이미지 크기와 페이지 크기를 비교하여 최적의 위치를 계산하는 간단한 알고리즘을 작성합니다."
+          }
+        ],
+        "recommendation_ko": "이미지 처리와 파일 시스템 연동, 그리고 하드웨어(프린터) 연동 기술을 배우기에 매우 좋은 프로젝트입니다. 실용적인 도구 앱을 개발하고 싶은 개발자에게 강력히 추천합니다.",
+        "source_limitations_ko": "AirPrint 연동을 위한 구체적인 라이브러리 사용 여부나 이미지 처리 엔진의 상세 구현 내용은 알 수 없습니다. 보안 기능이나 클라우드 저장 연동 여부는 명시되지 않았습니다.",
+        "name": "Print to Size",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/print-to-size/id949490225",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 171,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 23,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "google:com.minigames.antistress.relaxinggames.toys": {
+      "app_key": "google:com.minigames.antistress.relaxinggames.toys",
+      "name": "Antistress Relaxing Mini Games",
+      "developer": "CAT Studio",
+      "source": "google",
+      "country": "US",
+      "category": "game_casual",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.minigames.antistress.relaxinggames.toys&hl=en&gl=US",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:06:25+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "🌿 Antistress Relaxing Mini Games gives you peaceful moments with calming toys, satisfying interactions and stress relief mini games. Whether you’re bored, anxious or simply need a short break, this game is a perfect choice. 💆 Relieve stress through soothing interactions: pop bubbles, slice sand, play with slime, spin fidget toys and explore dozens of antistress mini games. Each game is designed to be simple, satisfying and calming - ideal for relaxing anytime, anywhere. ⭐ Key Antistress Relaxing Mini Games Explore more than 15 satisfying and antistress game, including: - Pop it fidget - Bubble up - Fidget spinner - ASMR cutting - Slime & Clay - On/off switch - Keyboard typing - Sand slice - Balloon popping - Potter making - Dalgona cookie - Tap tap shots … and many more relaxing puzzle games & toys! 🎮 Why You’ll Love This Game ✔ Peaceful & satisfying antistress gameplay ✔ 15+ mini relaxing games & fidget toys ✔ Stress relief, anxiety calming & focus boosting ✔ Simple, easy to play, no pressure Enjoy the ultimate collection of antistress relaxing mini games and find your moment of calm. 👉 Play now and Relax your mind!",
+      "analysis": {
+        "app_key": "google:com.minigames.antistress.relaxinggames.toys",
+        "summary_ko": "다양한 미니 게임을 통해 스트레스를 해소하고 심리적 안정을 찾을 수 있는 캐주얼 게임 모음집입니다. 슬라임, 피젯 스피너, ASMR 커팅 등 만족감을 주는 상호작용 위주의 콘텐츠로 구성되어 있습니다. 언제 어디서나 짧은 휴식을 취하고 싶은 사용자에게 적합합니다.",
+        "features_ko": [
+          "15개 이상의 스트레스 해소용 미니 게임과 장난감을 제공합니다.",
+          "슬라임, 버블 팝, ASMR 커팅 등 만족스러운 촉각적 상호작용을 구현합니다.",
+          "간단한 조작으로 누구나 쉽게 플레이할 수 있는 환경을 제공합니다.",
+          "집중력 향상과 불안 완화를 돕는 정적인 게임 플레이를 지원합니다."
+        ],
+        "noteworthy_ko": "단일 게임이 아닌 미니 게임 모음집 형태로 다양한 사용자 취향을 공략하는 전략이 돋보입니다. 각 게임이 독립적인 메커니즘을 가지므로 모듈형 개발 구조를 학습하기에 좋습니다.",
+        "development_ko": "핵심 기술은 각 미니 게임별 물리 엔진 적용과 만족스러운 피드백(햅틱, 사운드) 구현입니다. 콘텐츠 제작 부담은 각 미니 게임의 개별 에셋 제작에 있으며, 테스트는 각 게임의 조작감 최적화에 집중해야 합니다.",
+        "idea_ko": "사용자가 직접 자신만의 스트레스 해소 도구를 커스터마이징하고 조합하는 샌드박스형 미니 게임 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "다양한 종류의 미니 게임을 한곳에서 즐길 수 있는 높은 편의성.",
+          "시각적, 청각적 만족감을 극대화한 상호작용 중심의 게임 디자인."
+        ],
+        "systems_ko": [
+          "미니 게임 선택 및 로딩 시스템",
+          "물리 엔진 기반 상호작용 로직",
+          "사운드 및 햅틱 피드백 관리",
+          "게임 상태 저장 및 초기화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "각 미니 게임은 독립적이고 단순하여 구현 난이도가 낮습니다. 다만 다양한 게임을 관리하는 시스템 구조를 설계하는 데 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "메인 메뉴 및 게임 선택 UI",
+            "3~5개의 핵심 미니 게임 구현",
+            "기본 사운드 효과"
+          ],
+          "defer": [
+            "15개 이상의 모든 미니 게임 구현",
+            "온라인 랭킹 시스템",
+            "복잡한 커스터마이징 기능"
+          ],
+          "risks": [
+            "게임 간의 조작감 불일치",
+            "콘텐츠의 단순함으로 인한 빠른 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가상 데스크테리어",
+            "concept": "가상의 책상 위에 스트레스 해소용 장난감들을 배치하고 자유롭게 가지고 노는 샌드박스 모드입니다. 자신만의 휴식 공간을 꾸미는 재미를 더합니다.",
+            "first_step": "장난감 오브젝트를 배치하고 드래그로 이동시키는 기본 기능을 구현합니다."
+          },
+          {
+            "title": "ASMR 사운드 믹서",
+            "concept": "다양한 ASMR 소리(빗소리, 연필 소리 등)를 조합하여 자신만의 휴식 사운드를 만드는 미니 게임입니다. 소리의 강약을 조절하여 몰입감을 높입니다.",
+            "first_step": "여러 오디오 소스를 동시에 재생하고 볼륨을 조절하는 UI를 만듭니다."
+          }
+        ],
+        "recommendation_ko": "다양한 메커니즘을 실험해보고 싶은 개발자에게 추천합니다. 모듈형 게임 개발 방식을 익히고 사용자 피드백을 구현하는 연습에 좋습니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 종류나 구체적인 사운드 구현 방식이 명시되지 않았습니다. 각 미니 게임의 상세한 로직은 확인되지 않습니다.",
+        "name": "Antistress Relaxing Mini Games",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.minigames.antistress.relaxinggames.toys&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
     }
   }
 }

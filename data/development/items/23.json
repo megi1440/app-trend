@@ -39529,6 +39529,185 @@
         "thoughtsTokenCount": 2847,
         "serviceTier": "standard"
       }
+    },
+    "apple:6785734978": {
+      "app_key": "apple:6785734978",
+      "name": "QRScanner App - Scan & Create",
+      "developer": "Fuzhou Nengge Technology Co.,Ltd.",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/qrscanner-app-scan-create/id6785734978?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6785734978",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰 카메라를 활용해 QR 코드와 바코드를 빠르고 간편하게 스캔하고, 웹 링크·연락처·Wi-Fi 등 다양한 유형의 정보를 QR 코드로 생성하는 실용적인 유틸리티 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 카메라 및 사진 라이브러리 이미지 기반의 고속 스캔, 웹·연락처·Wi-Fi 등 다양한 콘텐츠 유형의 QR 코드 생성 기능이 확인됨.",
+          "스캔 전 링크 미리보기 기능과 로컬 스캔 기록 저장 기능이 기본 제공됨.",
+          "구체적인 바코드 포맷(EAN, UPC 등)의 지원 범위나 오프라인 동작 상세 규격은 스토어 텍스트만으로는 확인에 한계가 있음."
+        ],
+        "valuable_elements_ko": [
+          "불필요한 요소를 배제하고 스캔과 생성이라는 본질적 기능에 집중해 앱이 가볍고 직관적임.",
+          "스캔한 URL을 열기 전에 미리 보여주어 피싱이나 악성 링크 접근을 방지하는 보안적 배려.",
+          "텍스트 입력 외에 Wi-Fi, vCard 등 일상에서 자주 쓰이는 규격화된 데이터 형식을 쉽게 생성하는 편의성."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스마트 명함 및 인맥 관리 QR (포켓 네트워킹 북)",
+            "core_idea_ko": "단순히 연락처 QR 코드를 생성하고 읽는 것을 넘어, 스캔한 인맥 정보를 로컬 데이터베이스에 체계적으로 기록하고 메모·태그를 관리할 수 있는 모바일 인맥 관리 도구 앱.",
+            "what_to_keep_ko": "연락처 및 프로필 정보를 QR 코드로 빠르게 생성하고 카메라로 상대방 코드를 즉시 인식하는 핵심 유틸리티 흐름을 계승.",
+            "what_to_change_ko": "일회성 스캔 결과 표시에서 벗어나, 스캔 직후 메모 작성, 태그 분류, 만난 장소 기록 기능을 결합하여 단순 스캐너를 미니 CRM 도구로 발전시킴.",
+            "mobile_use_or_play_ko": "사용자가 앱을 켜고 카메라로 지인의 명함 QR을 스캔하면 즉시 연락처가 파싱되어 뜨고, 이어지는 입력창에 세미나에서 만남 같은 메모와 태그를 추가하여 로컬 저장함.",
+            "key_features_ko": [
+              "명함 및 프로필 커스텀 QR 코드 생성기",
+              "스캔 즉시 작동하는 연락처 자동 파싱 및 주소록 연동",
+              "만난 날짜, 장소, 메모, 태그를 포함한 로컬 인맥 기록함"
+            ],
+            "solo_mvp_and_effort_ko": "Android 표준 CameraX API와 ZXing 라이브러리를 활용해 QR 스캔/생성 기능을 구현하고, Room DB를 이용해 로컬 인맥 저장 및 검색 기능을 붙이는 수준으로 1인 개발자가 2~3주 내에 MVP 완성 가능.",
+            "strengths_limits_ko": "장점은 일상적 명함 교환의 불편함을 해소하고 단순 스캐너 이상의 실용적 가치를 제공한다는 점이며, 약점은 연락처 권한 획득에 대한 사용자 허들이 존재하고 클라우드 동기화 부재 시 데이터 유실 위험이 있다는 점임."
+          },
+          {
+            "title_ko": "홈 인벤토리 및 물품 관리 QR 스캐너",
+            "core_idea_ko": "가정이나 소규모 사무실의 물건, 서류 상자, 의류 등에 고유 QR/바코드를 부착하고 이를 스캔해 보관 위치와 상태를 관리하는 자산 관리 도구 앱.",
+            "what_to_keep_ko": "카메라와 이미지 라이브러리를 통한 고속 코드 스캔, 그리고 필요한 정보를 담은 커스텀 QR 생성 기능을 유지.",
+            "what_to_change_ko": "웹 링크나 연락처 중심의 생성에서 벗어나 물품 이름, 보관 위치, 유통기한, 사진을 담은 로컬 데이터베이스 연동형 QR 생성 및 관리 체계로 전환.",
+            "mobile_use_or_play_ko": "사용자가 정리 박스에 붙인 커스텀 QR 코드를 앱으로 스캔하면 해당 박스 안에 들어있는 물품 리스트와 위치 정보가 화면에 즉시 나타나 물건을 쉽게 찾을 수 있음.",
+            "key_features_ko": [
+              "물품 정보 및 위치가 담긴 커스텀 자산 QR 코드 출력용 생성 기능",
+              "스캔 시 해당 물품의 상세 메타데이터(위치, 메모)를 보여주는 대시보드",
+              "카테고리별/위치별 물품 검색 및 히스토리 관리"
+            ],
+            "solo_mvp_and_effort_ko": "ZXing 라이브러리 기반 스캐너 모듈과 SQLite/Room DB를 결합하여 로컬 기반 인벤토리 구조를 구축하며, 1인 개발자가 한 달 이내에 구현할 수 있는 난이도.",
+            "strengths_limits_ko": "장점은 일상 정리 정돈에 실질적인 유용성을 제공한다는 점이며, 약점은 사용자가 직접 코드를 인쇄해서 물건에 부착해야 하는 물리적 번거로움이 존재한다는 점임."
+          },
+          {
+            "title_ko": "안심 Wi-Fi 및 게스트 패스포트 관리기",
+            "core_idea_ko": "자신의 Wi-Fi 접속 정보나 민감한 공유 데이터를 안전하게 암호화된 QR 코드로 만들고, 방문객에게 제한된 시간 동안만 접근을 허용하거나 안전한 연결 상태를 미리 검증해 주는 보안 중심 유틸리티 앱.",
+            "what_to_keep_ko": "Wi-Fi 네트워크 연결 정보 QR 코드 생성 기능과 외부 링크/네트워크 접속 전 안전성을 체크하는 미리보기 메커니즘을 계승.",
+            "what_to_change_ko": "단순한 텍스트 변환형 Wi-Fi QR 생성을 넘어, 비밀번호 노출 최소화를 위한 일회성 게스트 패스 생성, 연결 전 보안 상태 진단 기능과 결합.",
+            "mobile_use_or_play_ko": "집에 방문한 손님이 거실에 부착된 패스포트 QR을 스캔하면 앱이 암호화된 Wi-Fi 설정을 안전하게 파싱하여 연결을 시도하고, 위험 네트워크 여부를 사전에 경고함.",
+            "key_features_ko": [
+              "암호화된 Wi-Fi 및 보안 공유용 커스텀 QR 생성",
+              "연결 전 네트워크 안전성 진단 및 도메인 미리보기",
+              "방문 기록 및 공유 내역 로컬 로그 관리"
+            ],
+            "solo_mvp_and_effort_ko": "네트워크 제어 및 QR 파싱 라이브러리를 활용하여 구현하며, Wi-Fi 설정 제어 권한 관련 안드로이드 시스템 API 연동 테스트가 필요하지만 1인 개발로 충분히 도전 가능.",
+            "strengths_limits_ko": "장점은 보안과 실용성을 동시에 잡는 명확한 차별점이 있다는 점이며, 약점은 안드로이드 OS 버전에 따라 Wi-Fi 자동 연결 제어 권한 제약이 까다로울 수 있다는 점임."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(스마트 명함 인맥 관리)는 비즈니스 및 일상 네트워킹 상황에서 범용성이 높아 대중적 접근이 가능하나 연락처 권한 이슈가 있고, 두 번째 아이디어(홈 인벤토리)는 정리 정돈이라는 명확한 목적성이 있으나 물리적 라벨링 노력이 필요합니다. 세 번째 아이디어(안심 Wi-Fi 및 게스트 패스포트)는 보안과 편의성을 결합해 차별성이 높지만 OS 권한 제약 검증이 필수적입니다. 세 안 모두 가볍고 빠른 QR 스캔/생성이라는 원본의 장점을 기반으로 각기 다른 실생활 도구 영역으로 확장했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "스마트 명함 및 인맥 관리 QR 앱은 원본이 가진 연락처 QR 생성 및 스캔 기능을 가장 자연스럽게 확장하면서도, 현대인들의 인맥 관리라는 강력한 일상적 니즈를 충족합니다. 복잡한 서버 인프라 없이 로컬 DB만으로도 기능적인 완성도 높은 MVP를 1인 개발자가 빠르게 구현할 수 있어 성공 확률이 높습니다.",
+        "next_questions_ko": [
+          "연락처 권한 거부 시 대체할 수 있는 수동 입력 및 클립보드 복사 UX의 완성도 점검",
+          "Android 14 이상 환경에서 카메라 및 주소록 연동 시 발생할 수 있는 보안 정책 제약 사항 확인",
+          "로컬 DB에 저장된 인맥 데이터를 사용자가 쉽게 백업하고 복원할 수 있는 파일 내보내기/가져오기 기능의 구현 범위 설정"
+        ]
+      },
+      "brief_at": "2026-12-23T06:11:26+09:00",
+      "brief_quota_day": "2026-12-23",
+      "brief_usage": {
+        "promptTokenCount": 1756,
+        "candidatesTokenCount": 2145,
+        "totalTokenCount": 7449,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1756
+          }
+        ],
+        "thoughtsTokenCount": 3548,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6785734978",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스마트 명함 및 인맥 관리 QR (포켓 네트워킹 북)",
+        "project_goal_and_audience_ko": "비즈니스 미팅, 세미나, 네트워킹 행사에서 만난 사람들의 명함을 체계적으로 관리하고 싶은 직업인, 프리랜서, 영업 담당자를 위한 모바일 인맥 관리 도구 앱입니다. 일회성으로 스캔하고 사라지는 기존 QR 스캐너의 한계를 극복하고, 스캔 직후 메모와 태그를 붙여 '나만의 포켓 네트워킹 북'을 완성하는 실질적인 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 '카메라를 통한 빠른 QR 스캔'과 'vCard 규격 연락처 QR 생성' 기능은 그대로 계승합니다. 차별점으로는, 단순 스캔 결과 표시나 외부 링크 열기에서 멈추지 않고 스캔 즉시 주소록 파싱과 함께 메모, 태그, 만난 장소 등의 세부 맥락을 로컬 DB에 기록하여 소규모 인맥 CRM 형태로 발전시켰다는 점입니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하여 하단의 '스캔' 탭을 누르고 상대방의 명함 QR코드를 카메라에 비춥니다. 시스템은 즉시 vCard 데이터를 파싱하여 화면에 연락처 미리보기를 띄웁니다. 사용자가 '저장'을 누르면 만난 장소와 메모, 태그를 입력할 수 있는 입력폼이 나타나고, 이를 작성해 로컬 저장하면 '인맥 목록' 탭에서 언제든지 검색하고 확인할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "디지털 명함 및 vCard QR 생성",
+            "user_action_and_behavior_ko": "사용자가 이름, 전화번호, 이메일, 회사명, SNS 링크를 입력하면 시스템이 표준 vCard 형식의 문자열을 생성하고 이를 QR 코드 이미지로 실시간 렌더링합니다. 상대방이 이를 스캔하여 즉시 연락처에 추가할 수 있습니다.",
+            "practical_implementation_ko": "ZXing(Zebra Crossing) 라이브러리의 QRCodeWriter를 활용하여 입력된 텍스트 문자열을 Bitmap으로 변환하고 Jetpack Compose의 Image 컴포저블을 통해 화면에 출력합니다."
+          },
+          {
+            "feature_ko": "카메라 기반 인맥 QR 스캔 및 연락처 파싱",
+            "user_action_and_behavior_ko": "카메라 프리뷰 화면에서 실시간으로 QR 코드를 탐색하여 인식합니다. 인식된 데이터가 vCard 또는 연락처 포맷일 경우, 이름, 전화번호, 이메일 등의 필드를 자동으로 추출하여 사용자에게 미리 보여줍니다.",
+            "practical_implementation_ko": "Android CameraX API를 이용해 안정적인 카메라 프리뷰를 구현하고, ZXing BarcodeReader 또는 ML Kit을 연동하여 프레임 내 QR 코드를 디코딩 및 파싱합니다."
+          },
+          {
+            "feature_ko": "로컬 인맥 CRM 기록 및 태그 관리",
+            "user_action_and_behavior_ko": "스캔된 연락처 정보에 사용자가 직접 태그, 만난 날짜, 상세 메모를 추가하여 저장합니다. 저장된 인맥은 목록에서 태그나 이름으로 검색할 수 있습니다.",
+            "practical_implementation_ko": "Room Persistence Library를 사용하여 SQLite 기반의 로컬 데이터베이스를 구축하고, Contact Entity와 Tag 필드를 정의하여 쿼리 기반 검색 및 필터링을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "인맥 홈 / 대시보드 화면",
+            "contents_and_actions_ko": "최근 저장된 인맥 리스트 표시, 상단 검색바 및 태그별 필터 칩, 하단 네비게이션(홈, 스캔, 내 명함 생성)."
+          },
+          {
+            "screen_ko": "카메라 QR 스캔 화면",
+            "contents_and_actions_ko": "전체 화면 카메라 프리뷰, 스캔 가이드라인 오버레이, 인식 성공 시 파싱된 연락처 요약 카드 및 '저장 및 메모 작성' 버튼."
+          },
+          {
+            "screen_ko": "인맥 상세 및 메모 편집 화면",
+            "contents_and_actions_ko": "파싱된 연락처 정보 확인, 만난 장소 및 날짜 입력 폼, 태그 입력/선택 영역, 자유 메모 텍스트박스, 스마트폰 주소록 저장 버튼."
+          },
+          {
+            "screen_ko": "내 명함 생성 화면",
+            "contents_and_actions_ko": "프로필 정보 입력 폼, 실시간 렌더링되는 QR 코드 이미지, '이미지 저장' 및 '공유' 버튼."
+          }
+        ],
+        "implementation_approach_ko": "기술 스택은 Android Native(Kotlin)와 선언형 UI인 Jetpack Compose를 채택합니다. 카메라 제어에는 비동기 처리가 안정적인 CameraX를 사용하고, QR 코드 디코딩 및 생성에는 경량화된 ZXing 라이브러리를 활용합니다. 데이터 저장소는 가볍고 오프라인 동작에 최적화된 Room DB를 선택합니다. 크로스플랫폼도 대안이 될 수 있으나, 네이티브 카메라 하드웨어 제어 안정성과 빠른 프로토타이핑을 위해 안드로이드 네이티브 단독 개발 방식을 우선합니다.",
+        "data_and_storage_ko": [
+          "ContactEntity: id(Long, PK), name(String), phone(String), email(String), company(String), memo(String), tags(String), meetDate(Long), createdAt(Long). Room DB를 통해 로컬에 영구 저장.",
+          "데이터 백업/복구: JSON 포맷으로 전체 인맥 데이터를 변환하여 외부 파일로 내보내기/가져오기 기능 제공 (초기 단계에서는 로컬 Room DB 유지에 집중)."
+        ],
+        "mvp_scope_ko": "1인 개발 MVP 범위는 1) 내 명함 QR 생성 기능, 2) 카메라를 통한 vCard QR 스캔 및 파싱, 3) Room DB를 이용한 기본 인맥 정보(이름, 연락처, 메모, 태그) 저장 및 목록 조회 기능까지로 한정합니다. 클라우드 서버 연동, 백업, 고급 명함 디자인 템플릿 등은 제외하며, 오프라인 환경에서도 완벽히 동작하는 로컬 네트워킹 북의 핵심 가치를 증명하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 셋업 및 카메라/QR 기본 기능 구현",
+            "deliverable_and_check_ko": "CameraX 연동을 통한 카메라 프리뷰 출력 및 ZXing을 활용한 QR 코드 인식 및 생성 프로토타입 확인. (실기기 테스트)"
+          },
+          {
+            "stage_ko": "데이터베이스 설계 및 vCard 파서 구현",
+            "deliverable_and_check_ko": "Room DB 엔티티 및 DAO 작성, vCard 포맷 문자열을 파싱하여 객체로 변환하는 로직 구현 및 단위 테스트 검증."
+          },
+          {
+            "stage_ko": "UI 화면 구성 및 통합",
+            "deliverable_and_check_ko": "Jetpack Compose 기반의 홈, 스캔, 상세 입력 화면 구현 및 각 모듈 간 데이터 흐름 연결. 앱 실행 시 인맥 저장 및 검색 정상 동작 확인."
+          }
+        ],
+        "possible_extensions_ko": "안드로이드 연락처(ContactsProvider) 직접 동기화 기능, JSON 파일 기반 데이터 백업 및 복원, NFC를 활용한 단말기 간 다이렉트 명함 교환, 명함 이미지 OCR 인식 기능 추가.",
+        "risks_and_open_decisions_ko": [
+          "카메라 권한 거부 시 예외 처리 및 사용자 안내 플로우 설계 필요.",
+          "비정형 vCard 포맷이나 국내 특화된 명함 QR 규격의 다양성으로 인한 파싱 오류 리스크 (정규표현식 및 예외 처리 보완 필요).",
+          "로컬 DB 단독 저장 방식이므로 기기 변경이나 앱 삭제 시 데이터 유실 위험에 대한 사용자 안내(내보내기 기능 안내) 대책 필요."
+        ],
+        "draft_status_ko": "본 문서는 기획 방향에 따른 1인 모바일 개발 설계 초안이며, 실제 구현, 기기별 카메라 최적화 및 필드 테스트는 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-23T06:11:46+09:00",
+      "plan_quota_day": "2026-12-23",
+      "plan_usage": {
+        "promptTokenCount": 2473,
+        "candidatesTokenCount": 2017,
+        "totalTokenCount": 7594,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2473
+          }
+        ],
+        "thoughtsTokenCount": 3104,
+        "serviceTier": "standard"
+      }
     }
   }
 }

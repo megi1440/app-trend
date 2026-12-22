@@ -41410,6 +41410,187 @@
         "thoughtsTokenCount": 2353,
         "serviceTier": "standard"
       }
+    },
+    "google:com.manpusko.pink": {
+      "app_key": "google:com.manpusko.pink",
+      "name": "CastSnap",
+      "developer": "Tenic Pro",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.manpusko.pink&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.manpusko.pink",
+        "product_kind": "app",
+        "original_experience_ko": "일상의 생각, 감정, 추억을 개인적인 공간에 기록하고 반추하는 미니멀 다이어리 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 일상의 생각, 감정, 추억을 기록하는 프라이빗 다이어리 앱임을 확인했습니다.",
+          "매우 짧은 텍스트 설명으로 인해 이미지 첨부, 보안 암호화, 클라우드 동기화 등의 세부 기능 유무는 확인되지 않았습니다."
+        ],
+        "valuable_elements_ko": [
+          "기록의 본질인 개인의 생각과 감정 포착에 집중하는 미니멀한 접근 방식",
+          "외부 시선 없이 편안하게 기록할 수 있는 프라이빗한 공간 감성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "감정 기상청: 날씨 다이어리",
+            "core_idea_ko": "사용자의 일일 감정과 생각을 기상 상태 심볼과 짧은 메모로 기록하여 한 달간의 감정 기후 맵을 완성하는 시각적 다이어리 앱입니다.",
+            "what_to_keep_ko": "매일 자신의 감정과 생각을 짧게 기록하는 프라이빗 다이어리의 핵심 사용 흐름을 계승합니다.",
+            "what_to_change_ko": "단순 텍스트 나열에서 벗어나 감정을 날씨 아이콘으로 구조화하고 월간 지도 형태로 시각적 패턴을 제공합니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 오늘의 기분 날씨 아이콘(맑음, 흐림 등)을 선택하고 한 줄 메모를 입력하면, 월간 캘린더에 기후 아이콘 형태로 즉시 반영됩니다.",
+            "key_features_ko": [
+              "감정 상태를 직관적인 날씨 심볼로 매핑하는 입력 시스템",
+              "한 달간의 감정 흐름을 한눈에 보는 월간 기후 맵 시각화",
+              "간단한 키워드 기반의 일일 감정 태그 기능"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 저장소와 커스텀 아이콘 리소스, 그리드 뷰 UI만으로 구현 가능하여 1인 개발 MVP 범위로 적합하며 난이도가 낮습니다.",
+            "strengths_limits_ko": "직관적인 시각적 피드백이 장점이지만, 장문 일기를 선호하는 사용자에게는 표현의 깊이가 제한적일 수 있습니다."
+          },
+          {
+            "title_ko": "타임캡슐 메신저: 미래의 나에게",
+            "core_idea_ko": "현재의 생각과 고민을 기록하고 미래의 특정 날짜에만 열어볼 수 있도록 잠금 처리하는 타임캡슐형 프라이빗 기록 앱입니다.",
+            "what_to_keep_ko": "현재의 감정과 기억을 안전하게 보관하는 프라이빗한 공간의 가치를 유지합니다.",
+            "what_to_change_ko": "즉시 읽고 수정하는 일반 다이어리와 달리, 지정된 미래 날짜까지 열람을 차단하여 기록에 대한 기대감과 반추의 재미를 더합니다.",
+            "mobile_use_or_play_ko": "기록 작성 후 오픈할 미래 날짜를 설정하고 캡슐을 봉인하면 목록에서 숨겨지며, 해당 날짜에 도달하면 알림과 함께 봉인이 해제됩니다.",
+            "key_features_ko": [
+              "미래 날짜 지정 및 열람 잠금(Time-lock) 로직",
+              "봉인된 타임캡슐 목록 및 D-day 카운트다운",
+              "잠금 해제 시점의 푸시 알림 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "날짜 비교 필터링 로직과 로컬 알림 연동이 필요하며, 중간 난이도의 1인 개발 프로젝트입니다.",
+            "strengths_limits_ko": "기록에 대한 독특한 동기부여와 감동을 주지만, 장기 미사용 시 이탈률이 높아질 수 있는 약점이 있습니다."
+          },
+          {
+            "title_ko": "오디오 모멘트: 10초 음성 일기",
+            "core_idea_ko": "글을 쓰기 귀찮은 순간에 10초 분량의 음성으로 일상을 녹음하여 날짜별로 보관하고 재생하는 오디오 중심 다이어리 앱입니다.",
+            "what_to_keep_ko": "매일 자신의 순간과 생각을 놓치지 않고 간편하게 기록하는 흐름을 계승합니다.",
+            "what_to_change_ko": "텍스트 입력 방식을 과감히 배제하고 음성 녹음 위주로 전환하여 입력 마찰을 극단적으로 줄이고 목소리로 감정을 회상하게 합니다.",
+            "mobile_use_or_play_ko": "앱을 켜고 마이크 버튼을 길게 눌러 10초간 생각을 말하면 오디오 파일로 저장되며, 캘린더에서 날짜를 눌러 당시의 목소리를 다시 듣습니다.",
+            "key_features_ko": [
+              "안드로이드 오디오 레코더를 활용한 원터치 음성 녹음",
+              "날짜별 오디오 파일 인덱싱 및 플레이어 관리",
+              "음성 파일 로컬 암호화 및 프라이버시 보호"
+            ],
+            "solo_mvp_and_effort_ko": "오디오 파일 권한 및 저장소 관리 처리가 필요하며, UI가 단순하여 1인 개발로 구현하기 무난합니다.",
+            "strengths_limits_ko": "기록의 진입장벽이 매우 낮다는 장점이 있으나, 공공장소에서의 사용 제약 및 키워드 검색이 어렵다는 한계가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 감정 시각화로 직관적 패턴을 제공하고, 두 번째 아이디어는 시간적 잠금 장치로 기대감을 극대화하며, 세 번째 아이디어는 음성 녹음으로 입력 장벽을 낮춥니다. 세 가지 모두 원본의 사적인 기록 속성을 공유하면서 서로 다른 사용 맥락을 타겟팅하며, 모두 로컬 중심의 1인 개발 MVP로 실현 가능합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "감정 기상청 앱은 원본의 일상 기록 본질을 가장 직관적으로 확장한 형태이며, 월간 기후 맵이라는 명확한 시각적 성과물을 통해 사용자가 지속적으로 앱을 찾게 만드는 동기를 부여합니다. 복잡한 서버나 오디오 스트리밍 없이 로컬 데이터베이스와 UI 컴포넌트만으로 탄탄한 MVP를 구축할 수 있어 개발 안정성이 높습니다.",
+        "next_questions_ko": [
+          "날씨 심볼 이외에 사용자가 직접 감정 키워드를 추가할 수 있는 자유도를 어느 수준까지 허용할 것인가?",
+          "월간 기후 맵 화면이 스마트폰 소형 화면에서 복잡해지지 않고 깔끔하게 렌더링되는가?"
+        ]
+      },
+      "brief_at": "2026-12-23T06:12:11+09:00",
+      "brief_quota_day": "2026-12-23",
+      "brief_usage": {
+        "promptTokenCount": 1161,
+        "candidatesTokenCount": 1713,
+        "totalTokenCount": 6805,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1161
+          }
+        ],
+        "thoughtsTokenCount": 3931,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.manpusko.pink",
+        "product_kind": "app",
+        "selected_concept_title_ko": "감정 기상청: 날씨 다이어리",
+        "project_goal_and_audience_ko": "감정을 긴 글로 남기기 부담스러워하거나 자신의 감정 패턴을 객관적으로 파악하고 싶은 현대인들을 위한 모바일 다이어리 앱입니다. 매일의 감정을 직관적인 날씨 심볼과 짧은 메모로 기록하여 한 달간의 감정 기후 맵을 완성하는 시각적 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 'CastSnap'의 핵심 경험인 외부 시선 없는 프라이빗한 개인 공간에서의 일상 생각·감정 기록 흐름을 그대로 계승합니다. 차별점은 단순 텍스트 나열 방식에서 벗어나, 감정을 날씨 아이콘과 해시태그 기반으로 구조화하여 월간 지도 형태로 시각적 패턴을 제공한다는 점입니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하면 오늘의 기분 날씨 아이콘(맑음, 흐림, 비, 번개 등) 중 하나를 선택하고 한 줄 메모를 입력해 저장합니다. 시스템은 이를 월간 캘린더 그리드에 즉시 반영하여, 한 달 동안 자신의 감정 변화 흐름이 마치 기상도처럼 한눈에 조망되도록 시각적 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "직관적 감정 날씨 입력 시스템",
+            "user_action_and_behavior_ko": "사용자가 홈 화면에서 날씨 아이콘을 터치하고, 간단한 메모와 태그를 작성한 뒤 저장하면 로컬 데이터베이스에 즉시 반영되며 월간 뷰가 갱신되어 기록의 성취감을 줍니다.",
+            "practical_implementation_ko": "Flutter 또는 React Native를 활용해 커스텀 아이콘 버튼 그리드를 구성하고, 폼 상태 관리를 통해 간결하게 구현합니다."
+          },
+          {
+            "feature_ko": "월간 감정 기후 맵 시각화",
+            "user_action_and_behavior_ko": "캘린더 뷰 형태로 한 달간의 날씨 아이콘들이 배치되어 사용자가 자신의 감정 주기와 흐름을 직관적으로 파악할 수 있으며, 특정 날짜를 터치해 상세 메모를 확인할 수 있습니다.",
+            "practical_implementation_ko": "오픈소스 캘린더 패키지를 커스텀하거나 그리드 뷰를 직접 제작하여, 날짜별 매핑된 날씨 아이콘 데이터를 효율적으로 렌더링합니다."
+          },
+          {
+            "feature_ko": "프라이빗 로컬 데이터 보안 및 백업",
+            "user_action_and_behavior_ko": "모든 감정 데이터가 외부 서버 전송 없이 디바이스 내부에 안전하게 암호화되어 저장되며, 앱 실행 시 생체 인증(지문/Face ID)을 거쳐 프라이버시를 보호합니다.",
+            "practical_implementation_ko": "로컬 SQLite(또는 Hive)와 암호화 라이브러리(SQLCipher)를 적용하고, 로컬 파일 형태의 JSON 백업 및 복원 기능을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스플래시 및 생체 인증 화면",
+            "contents_and_actions_ko": "앱 실행 시 로컬 보안 잠금 해제, 인증 성공 시 메인 월간 캘린더 화면으로 이동."
+          },
+          {
+            "screen_ko": "월간 기후 맵 (메인) 화면",
+            "contents_and_actions_ko": "월별 캘린더 그리드에 날씨 아이콘 표시, 우측 하단 기록 추가 버튼, 상단에 월간 감정 요약 통계(예: 맑음 20일, 흐림 10일) 제공."
+          },
+          {
+            "screen_ko": "감정 날씨 기록/수정 화면",
+            "contents_and_actions_ko": "날씨 아이콘 선택 바, 한 줄 메모 텍스트 입력 필드, 감정 태그 선택 칩, 저장 및 삭제 버튼."
+          },
+          {
+            "screen_ko": "설정 및 백업 화면",
+            "contents_and_actions_ko": "다크 모드 설정, 로컬 데이터 백업 및 복원, 앱 정보 및 개인정보 처리방침 안내."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 선택하여 안드로이드 환경에서 부드러운 UI 렌더링과 단일 코드베이스의 개발 효율성을 확보합니다. 외부 서버 통신 없이 오프라인에서 완벽히 동작하는 로컬 DB 구조를 채택하며, 1인 개발 시 신속한 프로토타이핑이 가능합니다.",
+        "data_and_storage_ko": [
+          "DailyRecord 객체: id(PK, auto-increment), date(YYYY-MM-DD), weather_code(int), memo(string), tags(string array), created_at(timestamp). 매일 자정 혹은 기록 생성/수정 시점에 로컬 DB에 쓰기 작업 수행.",
+          "UserSettings 객체: lock_enabled(boolean), theme_mode(string). 앱 설정 변경 시 로컬 저장소에 즉시 반영.",
+          "데이터베이스 암호화 적용 및 로컬 파일 내보내기/가져오기 기능 제공."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 클라우드 연동이나 복잡한 통계 차트를 제외하고, 로컬 저장소 기반의 '날씨 아이콘 선택 및 한 줄 메모 입력', '월간 캘린더 시각화', '기본 생체 보안 잠금' 기능만 포함합니다. 이 범위만으로도 사용자가 매일 감정을 기록하고 기후 맵을 확인하는 핵심 가치를 완벽히 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 UI 레이아웃 설계",
+            "deliverable_and_check_ko": "Flutter 프로젝트 생성, 기본 네비게이션 설정, 월간 캘린더 그리드 UI 컴포넌트 렌더링 확인."
+          },
+          {
+            "stage_ko": "2단계: 로컬 DB 및 기록/수정 기능 구현",
+            "deliverable_and_check_ko": "로컬 DB 연동, 날씨 아이콘 선택 및 메모 입력/저장 로직 구현, 캘린더 셀 데이터 바인딩 검증."
+          },
+          {
+            "stage_ko": "3단계: 보안 잠금 및 백업 기능 추가",
+            "deliverable_and_check_ko": "로컬 생체 인증 패키지 연동, 데이터 백업 및 복원 파일 처리 로직 테스트."
+          },
+          {
+            "stage_ko": "4단계: UI 다듬기 및 안드로이드 에뮬레이터 테스트",
+            "deliverable_and_check_ko": "안드로이드 에뮬레이터에서 전체 사용자 흐름(기록-저장-조회-수정)이 오류 없이 작동하는지 수동 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 확장 기능으로는 주간/월간 감정 변화 추이 라인 차트, 감정 유발 원인 분석 통계, 커스텀 날씨 아이콘팩 추가, 구글 드라이브 연동 클라우드 백업 등이 있으며, 초기 MVP 단계에서는 배제합니다.",
+        "risks_and_open_decisions_ko": [
+          "로컬 데이터 유실 위험: 사용자가 앱을 삭제하거나 기기를 변경할 때 데이터가 소실될 수 있으므로, 향후 수동 백업/복원 기능의 UX를 직관적으로 구성할지 결정 과제로 남김.",
+          "단순한 날씨 표현의 한계: 일부 사용자는 감정의 미묘함을 표현하기에 날씨 아이콘이 너무 단순하다고 느낄 수 있어, 태그 기능을 통한 보완이 충분한지 실제 테스트를 통해 검증 필요.",
+          "본 설계는 실제 구현 및 플레이테스트가 완료되지 않은 개발 설계 초안임."
+        ],
+        "draft_status_ko": "본 문서는 원본 'CastSnap'의 프라이빗 기록 경험을 바탕으로 발전시킨 '감정 기상청: 날씨 다이어리'의 1인 모바일 개발을 위한 설계 초안이며, 실제 코드 구현, 사용자 테스트 및 성능 측정은 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-23T06:12:31+09:00",
+      "plan_quota_day": "2026-12-23",
+      "plan_usage": {
+        "promptTokenCount": 1746,
+        "candidatesTokenCount": 1999,
+        "totalTokenCount": 6420,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1746
+          }
+        ],
+        "thoughtsTokenCount": 2675,
+        "serviceTier": "standard"
+      }
     }
   }
 }

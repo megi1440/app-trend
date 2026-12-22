@@ -21161,6 +21161,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-22"
+    },
+    "itch:8640da09ad5f469a3534": {
+      "app_key": "itch:8640da09ad5f469a3534",
+      "name": "Pixel Worlds Showcase [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://raccoonzinho.itch.io/pixel-worlds-showcase",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:03:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A free top-down action game. Pick a hero, enter nine realms and beat their bosses.",
+      "analysis": {
+        "app_key": "itch:8640da09ad5f469a3534",
+        "summary_ko": "탑다운 시점의 액션 게임으로, 플레이어는 영웅을 선택하여 9개의 영역을 탐험합니다. 각 영역의 끝에 있는 보스를 처치하는 것이 목표입니다. 단순하고 직관적인 액션 경험을 제공합니다.",
+        "features_ko": [
+          "탑다운 시점에서 캐릭터를 조작하여 이동하고 공격합니다.",
+          "9개의 서로 다른 영역으로 구성된 스테이지를 탐험합니다.",
+          "각 영역의 마지막에 등장하는 보스와 전투를 벌입니다."
+        ],
+        "noteworthy_ko": "9개의 영역이라는 명확한 콘텐츠 구조를 가지고 있어, 스테이지 기반의 레벨 디자인을 학습하기에 적합합니다. 보스전 중심의 액션 게임으로서 보스의 패턴 설계가 핵심적인 흥미 요소가 될 것으로 추정됩니다.",
+        "development_ko": "캐릭터 이동 및 공격 판정 시스템이 핵심이며, 보스 몬스터의 AI 패턴 구현이 제작 부담의 큰 비중을 차지할 것입니다. 9개 영역의 난이도 곡선을 맞추는 밸런스 작업이 필요하며, 단순한 구조인 만큼 테스트는 보스 패턴의 공정성에 집중해야 합니다.",
+        "idea_ko": "보스 처치 후 얻는 전리품으로 영웅의 능력을 강화하는 로그라이트 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "9개의 영역으로 구분된 명확한 스테이지 구성.",
+          "보스전 중심의 간결한 액션 게임 플레이."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 공격 입력 처리",
+          "보스 AI 상태 머신",
+          "스테이지 전환 및 데이터 관리",
+          "UI 및 HUD 시스템",
+          "충돌 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 액션 메커니즘 구현은 어렵지 않으나, 9개의 보스 패턴을 각각 다르게 설계하고 밸런스를 잡는 과정에서 상당한 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 공격",
+            "보스 몬스터 AI",
+            "스테이지 전환 로직"
+          ],
+          "defer": [
+            "다양한 영웅 선택지",
+            "복잡한 아이템 시스템"
+          ],
+          "risks": [
+            "보스 패턴의 단조로움",
+            "스테이지 간의 난이도 불균형"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "보스 패턴 카드 시스템",
+            "concept": "보스를 처치할 때마다 해당 보스의 공격 패턴 중 하나를 자신의 기술로 습득합니다. 이를 통해 플레이어는 자신만의 공격 조합을 구성할 수 있습니다.",
+            "first_step": "기본 공격 외에 보스 패턴을 하나 습득하여 발동하는 프로토타입 제작."
+          },
+          {
+            "title": "영역별 환경 효과",
+            "concept": "각 영역마다 플레이어의 이동 속도나 공격력에 영향을 주는 환경 요소를 추가합니다. 환경에 따라 전략을 바꾸는 재미를 제공합니다.",
+            "first_step": "특정 영역에서 이동 속도가 느려지는 환경 효과 구현."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 기본인 이동, 공격, 보스전의 흐름을 익히기에 좋습니다. 단순한 구조에서 시작해 콘텐츠를 확장하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 게임의 구체적인 조작 방식, 보스 패턴의 종류, 영웅 간의 차이점 등은 확인되지 않습니다.",
+        "name": "Pixel Worlds Showcase [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://raccoonzinho.itch.io/pixel-worlds-showcase",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 368,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 4,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
+    },
+    "itch:6eb49bee8e64bf13d859": {
+      "app_key": "itch:6eb49bee8e64bf13d859",
+      "name": "Mine Saf Shooter [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://safwaan7751.itch.io/mine-saf-shooter",
+      "data_date": "2026-12-23",
+      "analysed_at": "2026-12-23T06:03:28+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Intense block-style FPS with weapon shop, multiple maps, zombie(Sombie), and explosive creepers(Blast Walker).",
+      "analysis": {
+        "app_key": "itch:6eb49bee8e64bf13d859",
+        "summary_ko": "블록 스타일의 그래픽을 가진 강렬한 1인칭 슈팅 게임(FPS)입니다. 다양한 맵에서 좀비와 폭발하는 크리퍼를 상대하며 무기 상점을 이용할 수 있습니다. 빠른 템포의 액션과 생존 요소를 강조합니다.",
+        "features_ko": [
+          "블록 스타일의 그래픽을 적용한 1인칭 슈팅 환경을 제공합니다.",
+          "플레이어가 무기를 구매하고 업그레이드할 수 있는 상점 시스템이 있습니다.",
+          "다양한 맵을 선택하여 플레이할 수 있는 환경을 지원합니다.",
+          "좀비와 폭발하는 크리퍼 등 다양한 적 캐릭터가 등장합니다."
+        ],
+        "noteworthy_ko": "블록 스타일 FPS는 구현 난이도가 상대적으로 낮으면서도 액션성을 극대화하기 좋습니다. 무기 상점과 맵 선택 시스템은 게임의 반복 플레이 가치를 높이는 중요한 요소로 보입니다.",
+        "development_ko": "핵심 구현 기술로는 3D FPS 컨트롤러와 적 AI의 경로 탐색 시스템이 필요합니다. 콘텐츠 제작은 블록 기반의 맵 에셋과 무기 모델링에 집중됩니다. 밸런스 측면에서는 적의 체력과 무기 데미지 간의 균형을 맞추는 것이 중요합니다.",
+        "idea_ko": "무기 상점 시스템을 활용하여, 특정 맵에서만 획득 가능한 재료로만 제작할 수 있는 특수 무기 시스템을 제안합니다.",
+        "highlights_ko": [
+          "블록 스타일의 시각적 특징과 FPS 장르의 결합.",
+          "무기 상점과 다양한 맵을 통한 확장성."
+        ],
+        "systems_ko": [
+          "FPS 캐릭터 컨트롤러",
+          "적 AI 및 경로 탐색",
+          "무기 상점 및 인벤토리 시스템",
+          "맵 로딩 및 관리 시스템",
+          "충돌 판정 및 데미지 계산"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "FPS의 기본 구조는 엔진에서 제공하는 기능을 활용할 수 있으나, 다수의 적 AI와 상점 시스템을 유기적으로 연결하는 작업이 필요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 FPS 이동 및 사격",
+            "적 AI 생성 및 공격 로직",
+            "무기 구매 상점 UI"
+          ],
+          "defer": [
+            "다양한 맵 추가",
+            "복잡한 무기 커스터마이징"
+          ],
+          "risks": [
+            "다수의 적 등장 시 성능 저하",
+            "사격 판정의 정확성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "블록 디펜스 슈터",
+            "concept": "적을 처치하고 얻은 블록으로 실시간으로 방어벽을 쌓아 기지를 방어하는 슈팅 게임입니다.",
+            "first_step": "사격 시 블록을 생성하는 간단한 메커니즘 구현."
+          },
+          {
+            "title": "무기 제작 챌린지",
+            "concept": "맵 곳곳에 흩어진 부품을 모아 무기를 즉석에서 조립하여 사용하는 시스템입니다.",
+            "first_step": "부품 수집 및 무기 조합 UI 구현."
+          }
+        ],
+        "recommendation_ko": "FPS 장르의 기본기를 다지고 싶은 개발자에게 추천합니다. 적 AI와 상점 시스템을 통해 게임 루프를 구성하는 법을 배울 수 있습니다.",
+        "source_limitations_ko": "무기 상점의 구체적인 경제 시스템이나 맵의 규모, 적 AI의 행동 패턴에 대한 상세 정보는 확인되지 않습니다.",
+        "name": "Mine Saf Shooter [Free] [Action]",
+        "source": "itch",
+        "detail_url": "https://safwaan7751.itch.io/mine-saf-shooter",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 338,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 14,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-23"
     }
   }
 }

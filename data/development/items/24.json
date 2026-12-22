@@ -36457,6 +36457,83 @@
         ],
         "thoughtsTokenCount": 3767,
         "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.dayoneapp.dayone",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스페이셜 메모리 맵 아카이브",
+        "project_goal_and_audience_ko": "일상의 기억을 시간순 타임라인이 아닌 물리적 공간과 지도 위에 묶어두고 싶은 여행자, 산책 애호가, 감성 기록자를 위한 모바일 앱입니다. 사용자는 특정 장소를 재방문할 때 과거의 기억이 해제되는 탐험적 재미를 느끼며, 자신만의 프라이빗한 공간 기반 아카이브를 구축하는 효용을 얻습니다.",
+        "source_relation_and_difference_ko": "원본 Day One의 '지도 뷰' 및 '위치 자동 기록' 기능과 '엔드투엔드 프라이버시 보호'라는 핵심 가치를 계승합니다. 차이점으로는 단순한 수동적 위치 조회 기능에서 벗어나, 특정 장소에 기억을 타임캡슐처럼 봉인하고 재방문 시 지오펜싱을 통해 해제하는 공간 중심의 탐색형 내러티브로 완전히 재구성했습니다.",
+        "core_user_experience_ko": "사용자는 산책이나 이동 중 특정 장소에서 사진, 텍스트, 음성을 포함한 '타임캡슐'을 현재 위치 좌표에 생성하고 잠급니다. 시스템은 로컬 DB에 해당 데이터를 안전하게 암호화하여 저장하고 백그라운드 위치를 모니터링합니다. 추후 사용자가 해당 장소의 반경 내로 다시 진입하면 지오펜싱 트리거가 작동하여 푸시 알림을 보내고, 잠금 해제된 추억을 열람할 수 있게 반응합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "지오펜싱 기반 타임캡슐 생성 및 잠금",
+            "user_action_and_behavior_ko": "사용자가 지도에서 장소를 지정하고 메모를 작성하면, 지정된 반경(예: 50m)과 함께 로컬 DB에 저장됩니다. 사용자가 그 장소를 벗어나면 캡슐이 잠금 상태가 되어 열람할 수 없게 되며, 물리적 공간에 기억을 숨기는 재미를 줍니다.",
+            "practical_implementation_ko": "Android Location Services 및 Geofencing API를 활용하며, 1인 개발자는 Room DB와 SharedPreferences를 조합하여 위경도 좌표 및 반경 데이터를 관리할 수 있습니다."
+          },
+          {
+            "feature_ko": "프라이빗 스페이셜 맵 뷰 및 해제 시스템",
+            "user_action_and_behavior_ko": "지도 화면에서 잠긴 타임캡슐은 흐린 마커로, 방문하여 해제된 캡슐은 선명한 마커로 시각화됩니다. 사용자는 마커를 터치해 과거의 기록을 몰입감 있게 회상할 수 있습니다.",
+            "practical_implementation_ko": "Google Maps SDK 또는 Mapbox SDK를 연동하고, 현재 GPS 좌표와 각 캡슐의 좌표 간 거리를 계산하여 마커의 상태(잠김/열림)를 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 지도 화면",
+            "contents_and_actions_ko": "사용자의 현재 위치를 중심으로 지도와 타임캡슐 마커들이 표시되며, 마커 터치 시 요약 정보 확인 및 새 캡슐 작성 버튼으로 이동합니다."
+          },
+          {
+            "screen_ko": "타임캡슐 작성 화면",
+            "contents_and_actions_ko": "텍스트 입력 필드, 사진 첨부 버튼, 위치 반경 설정 슬라이더가 제공되며, 저장 버튼을 누르면 로컬 DB에 암호화 저장 후 지도 화면으로 복귀합니다."
+          },
+          {
+            "screen_ko": "타임캡슐 열람 화면",
+            "contents_and_actions_ko": "지오펜싱 해제 알림을 통해 진입하거나 해제된 마커를 터치했을 때 활성화되며, 저장된 멀티미디어와 텍스트 내용을 전체 화면으로 보여줍니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 안드로이드 단말 최적화와 빠른 UI 개발을 도모합니다. 로컬 우선(Local-first) 아키텍처를 채택하여 클라이언트 사이드에서 모든 데이터와 미디어를 암호화 관리하고, 위치 기반 로직은 네이티브 위치 패키지와 백그라운드 서비스로 안정성을 확보합니다.",
+        "data_and_storage_ko": [
+          "MemoryCapsule 엔티티: id(UUID), latitude(Double), longitude(Double), radius(Float), title(String), content(String), media_paths(List<String>), is_unlocked(Boolean), created_at(DateTime)",
+          "로컬 저장 방식: Room DB(SQLite)를 통한 구조화된 데이터 관리 및 앱 내부 고유 파일 디렉토리를 통한 이미지/오디오 바이너리 저장",
+          "보안: AES 암호화를 적용하여 로컬 DB 파일 보호"
+        ],
+        "mvp_scope_ko": "클라우드 동기화와 AI 분석 기능은 완전히 제외하고, 현재 GPS 위치 기반의 캡슐 생성, 로컬 SQLite 저장, 기본 지도 마커 표시, 그리고 단일 기기 내 지오펜싱 알림 기능만 포함한 안드로이드 앱으로 한정합니다. 1인 개발자가 핵심 공간 아카이브 경험을 가장 빠르게 검증하기에 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 DB 및 기본 UI 쉘 구축",
+            "deliverable_and_check_ko": "Flutter 프로젝트 설정, Room DB 스키마 정의, 텍스트 및 사진을 입력하여 로컬에 저장하고 목록으로 확인하는 프로토타입 구현 여부 점검."
+          },
+          {
+            "stage_ko": "2단계: 지도 SDK 연동 및 마커 배치",
+            "deliverable_and_check_ko": "지도 화면 레이아웃 구성, 임의의 좌표에 핀을 꽂고 데이터와 연동하여 마커로 표시되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 지오펜싱 및 알림 연동",
+            "deliverable_and_check_ko": "백그라운드 위치 권한 획득 처리, 지정된 반경 진입 시 로컬 푸시 알림 발생 및 캡슐 잠금 해제 상태 전환 로직 검증."
+          }
+        ],
+        "possible_extensions_ko": "친구들과 특정 장소의 타임캡슐을 공유하는 소셜 기능, AR(증강현실) 카메라를 통해 현실 화면 속에서 캡슐을 찾는 시각적 확장 기능",
+        "risks_and_open_decisions_ko": [
+          "백그라운드 위치 추적 시 발생하는 배터리 소모 및 안드로이드 OS의 백그라운드 프로세스 제한 문제",
+          "사용자가 직접 방문하지 않고 가짜 GPS 위치를 사용할 때의 검증 방안",
+          "로컬 데이터 손실 방지를 위한 사용자 수동 백업/복원 기능의 구체적 설계 여부"
+        ],
+        "draft_status_ko": "본 문서는 '스페이셜 메모리 맵 아카이브' 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현 및 필드 플레이테스트, 배터리 성능 최적화 측정은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-23T06:07:47+09:00",
+      "plan_quota_day": "2026-12-23",
+      "plan_usage": {
+        "promptTokenCount": 2723,
+        "candidatesTokenCount": 1754,
+        "totalTokenCount": 6922,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2723
+          }
+        ],
+        "thoughtsTokenCount": 2445,
+        "serviceTier": "standard"
       }
     }
   }
