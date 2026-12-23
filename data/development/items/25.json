@@ -42563,6 +42563,1237 @@
         "thoughtsTokenCount": 3224,
         "serviceTier": "standard"
       }
+    },
+    "itch:424c6ba0dbcad6161795": {
+      "app_key": "itch:424c6ba0dbcad6161795",
+      "name": "Smash Your 2027 [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://illuulgnay.itch.io/smash-your-2027",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:424c6ba0dbcad6161795",
+        "product_kind": "game",
+        "original_experience_ko": "황금 알을 깨서 2027년 운세 단어를 얻는 매우 단순한 클릭 기반 시뮬레이션 게임입니다. 공개된 스토어 설명과 해석에 따르면 클릭 상호작용과 무작위 텍스트 출력이라는 가벼운 즉각적 보상 구조를 가집니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에는 'Smash the golden egg, reveal your 2027 luck word!'라는 문구와 황금 알 테마만 명시되어 있습니다.",
+          "실제 알의 깨짐 애니메이션이나 사운드, 누적 기록 기능 등의 구체적인 구현 방식은 스토어 정보만으로는 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "짧은 시간 안에 결과를 확인할 수 있는 극도로 단순한 직관적 인터랙션 구조입니다.",
+          "랜덤 운세나 키워드를 도출해 가벼운 재미와 공유 요소를 유발하는 방식입니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "파쇄의 연대기: 한 해의 키워드",
+            "core_idea_ko": "단순히 알을 깨는 것을 넘어, 유저가 한 해 동안 달성하고 싶은 목표나 버리고 싶은 나쁜 습관을 오브젝트에 투영해 물리적·시각적 타격감과 함께 새로운 한 해의 행동 지침 키워드를 수집하는 방치형 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "클릭 혹은 터치를 통한 직관적인 파괴 상호작용과 무작위 키워드/운세 도출이라는 핵심 보상 루프를 계승합니다.",
+            "what_to_change_ko": "단순 일회성 텍스트 출력을 넘어, 유저가 직접 입력한 고민이나 목표를 오브젝트에 반영하고, 파괴 후 얻은 키워드를 수집 도감 형태로 관리하도록 규칙을 확장합니다.",
+            "mobile_use_or_play_ko": "유저가 앱을 켜고 터치하여 화면 중앙의 오브젝트를 연타하면 균열이 가고, 최종 타격 시 화려한 이펙트와 함께 한 해를 관통하는 조언 키워드와 성취 카드가 생성되어 갤러리에 저장됩니다.",
+            "key_features_ko": [
+              "커스텀 텍스트 투영 시스템 (자신의 다짐을 오브젝트에 부여)",
+              "단계별 타격감 및 균열 시각화 애니메이션",
+              "획득한 키워드 카드 도감 및 공유 기능"
+            ],
+            "solo_mvp_and_effort_ko": "Unity 또는 Godot을 활용해 기본 2D 스프라이트 애니메이션, 터치 이벤트, 로컬 데이터베이스(SQLite) 기반 도감 시스템을 구축하는 1~2주 규모의 1인 개발 범위입니다.",
+            "strengths_limits_ko": "장점은 단순한 터치에 감성적 의미를 부여하여 몰입도를 높인 점이며, 약점은 콘텐츠 수명이 짧을 수 있어 지속적인 키워드 업데이트가 필요하다는 점입니다."
+          },
+          {
+            "title_ko": "알케미스트의 일일 연금술",
+            "core_idea_ko": "재료 오브젝트를 조합하고 터치로 깨뜨려 매일 무작위 연금술 포뮬러나 제작 레시피를 얻는 타이쿤·운세 결합형 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "행동 한 번으로 예상치 못한 결과물(운세 단어)을 얻는 불확실성의 재미와 간편한 터치 조작 방식을 계승합니다.",
+            "what_to_change_ko": "단일 클릭의 단순함을 탈피하고, 매일 주어지는 재료를 조합하여 깨뜨리는 방식을 도입해 소소한 전략적 선택지와 제작 요소를 가미합니다.",
+            "mobile_use_or_play_ko": "접속 시 오늘의 재료 두 가지를 선택해 도가니에 넣고 터치하여 연성하면, 애니메이션과 함께 오늘의 행운 아이템 레시피와 스탯 버프 효과가 출력됩니다.",
+            "key_features_ko": [
+              "재료 조합 및 연성 확률 판정 시스템",
+              "일일 타이머 기반 보상 리셋 로직",
+              "획득한 레시피 리스트 관리 UI"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 2D UI와 조합 테이블 데이터 관리, 타이머 기능을 중심으로 구현하며 약 2주 내외의 개발 공수가 소요됩니다.",
+            "strengths_limits_ko": "장점은 매일 접속할 명분을 부여하는 타이머와 조합 요소를 제공한다는 점이며, 약점은 원본의 즉각적인 단순함에 비해 학습 곡선이 살짝 높아질 수 있습니다."
+          },
+          {
+            "title_ko": "포춘 크래커: 미니 클리커 파티",
+            "core_idea_ko": "친구들과 함께 거대한 포춘 크래커 오브젝트를 공동 타격하여 서버 전체 또는 그룹의 운세와 버프를 해제하는 소셜 지향형 클리커 게임입니다.",
+            "what_to_keep_ko": "오브젝트를 부수어 내부의 숨겨진 행운 메시지를 발견하는 핵심 경험과 가벼운 터치 플레이를 계승합니다.",
+            "what_to_change_ko": "개인 단독 플레이에서 벗어나 여러 유저의 터치 기여도를 합산하여 거대한 오브젝트를 파괴하는 협동 요소와 소셜 공유 구조를 도입합니다.",
+            "mobile_use_or_play_ko": "메인 화면의 거대한 크래커를 터치할 때마다 HP가 깎이며, 크래커가 깨지는 순간 참여한 모든 유저에게 특별한 등급의 운세 타이틀과 보상이 주어집니다.",
+            "key_features_ko": [
+              "실시간 또는 준실시간 오브젝트 HP 동기화 시스템",
+              "기여도 기반 차등 보상 분배 로직",
+              "소셜 채널 연동 운세 카드 공유 기능"
+            ],
+            "solo_mvp_and_effort_ko": "백엔드 서버(Firebase 등)를 연동한 간단한 글로벌 카운터 및 동기화 구현이 필요하며, 난이도는 중급으로 약 3~4주의 개발 공수가 예상됩니다.",
+            "strengths_limits_ko": "장점은 바이럴과 소셜 확산성이 높다는 점이며, 약점은 초기 유저 풀이 부족할 경우 협동 플레이의 재미가 반감된다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 기획은 개인의 감성적 몰입과 도감 수집에 집중하고, 두 번째 기획은 조합과 타이머를 통한 리텐션 강화에 초점을 맞추며, 세 번째 기획은 소셜 협동과 확산에 무게를 둡니다. 1인 개발 현실성을 고려할 때 첫 번째 기획이 오프라인 단독 구동이 가능하면서도 원본의 장점을 가장 깊이 있게 확장합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'파쇄의 연대기: 한 해의 키워드'는 원본의 가벼운 클릭과 무작위 텍스트 출력이라는 본질을 유지하면서도, 유저의 목표 의식을 결합해 단순 일회성 장난감을 의미 있는 일상 도구 및 게임으로 발전시켰습니다. 복잡한 서버 통신 없이 1인 개발로 완성도 높은 MVP를 만들 수 있는 최적의 구조를 갖추고 있습니다.",
+        "next_questions_ko": [
+          "유저가 직접 입력하는 텍스트가 게임 내 알고리즘에 실질적인 영향을 주어야 하는가, 아니면 단순 시각적 연출에 그쳐야 하는가?",
+          "수집한 키워드 도감이 유저에게 게임 내적인 동기부여(예: 추가 보상)로 작용할 수 있는 최소한의 규칙이 필요한가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:03:38+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1129,
+        "candidatesTokenCount": 1938,
+        "totalTokenCount": 3067,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1129
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:424c6ba0dbcad6161795",
+        "product_kind": "game",
+        "selected_concept_title_ko": "파쇄의 연대기: 한 해의 키워드",
+        "project_goal_and_audience_ko": "새해를 맞아 자신의 다짐을 되새기고 일상 속 스트레스를 가볍게 해소하고 싶은 모바일 유저를 위한 감성 방치형 시뮬레이션 게임입니다. 유저가 직접 입력한 목표나 고민을 오브젝트에 투영하고, 터치로 이를 깨뜨리며 얻는 타격감과 무작위 키워드 보상을 통해 시각적·심리적 만족감을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 '알을 깨고 무작위 키워드를 얻는' 직관적인 인터랙션과 보상 루프를 그대로 계승했습니다. 차별점으로는 단순 무작위 출력에서 벗어나 유저가 직접 텍스트를 입력해 의미를 부여하고, 다단계 균열 애니메이션과 수집 가능한 도감 시스템을 결합하여 몰입감과 지속성을 대폭 강화했습니다.",
+        "core_user_experience_ko": "유저는 앱을 실행해 올해 이루고 싶은 목표나 버리고 싶은 습관을 텍스트로 입력합니다. 화면 중앙에 생성된 오브젝트를 터치할 때마다 타격음과 함께 균열이 점진적으로 확대되며, 마지막 타격 시 화려한 파티클 이펙트와 함께 한 해의 행동 지침이 담긴 '키워드 카드'가 도감에 등록됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "커스텀 텍스트 투영 시스템",
+            "user_action_and_behavior_ko": "유저가 텍스트 입력창에 목표를 작성하면 오브젝트의 메타데이터로 반영되어 몰입감을 높이고, 결과 카드의 배경 데이터로 활용됩니다.",
+            "practical_implementation_ko": "UGUI InputField를 활용해 텍스트를 받아오고, 문자열 데이터를 내부 오브젝트 스크립트에 전달해 상태 값으로 저장합니다."
+          },
+          {
+            "feature_ko": "다단계 타격 및 균열 시각화 시스템",
+            "user_action_and_behavior_ko": "화면을 터치할 때마다 카운트가 감소하며 오브젝트 스프라이트가 정상 상태에서 미세 균열, 심각한 균열, 파쇄 폭발 상태로 단계별로 변화합니다.",
+            "practical_implementation_ko": "터치 이벤트 리스너를 통해 탭 카운트를 누적하고, 2D 스프라이트 배열을 이용해 균열 단계를 시각화합니다."
+          },
+          {
+            "feature_ko": "키워드 카드 도감 및 공유 시스템",
+            "user_action_and_behavior_ko": "파괴 완료 시 생성된 키워드 카드가 로컬 도감에 저장되며, 유저는 언제든지 갤러리에서 과거의 다짐과 키워드를 다시 확인하거나 이미지로 내보내어 공유할 수 있습니다.",
+            "practical_implementation_ko": "JSON 파일 기반의 로컬 저장소를 활용해 획득한 카드 목록을 관리하고, 소셜 공유 플러그인을 통해 카드 이미지를 공유합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 입력 화면",
+            "contents_and_actions_ko": "새해 목표나 버릴 습관을 입력하는 텍스트 필드와 파괴 대상 오브젝트를 선택하는 UI 제공. 입력 후 시작 버튼을 누르면 파쇄 인터랙션 화면으로 전환."
+          },
+          {
+            "screen_ko": "파쇄 인터랙션 화면",
+            "contents_and_actions_ko": "화면 중앙에 배치된 오브젝트를 연타하여 균열을 발생시킴. 타격 시 시각/청각 피드백 제공. 게이지가 0이 되면 파쇄 연출 발생."
+          },
+          {
+            "screen_ko": "결과 및 도감 화면",
+            "contents_and_actions_ko": "파쇄 직후 팝업으로 새로운 키워드 카드와 조언이 노출되며, 메인 메뉴의 도감 버튼을 통해 지금까지 모은 카드 목록을 카드 형태로 열람 가능."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 스프라이트 애니메이션과 로컬 데이터 처리에 최적화된 Unity 엔진을 선택했습니다. 터치 입력 반응 속도가 빠르고, 파티클 시스템과 UGUI를 활용해 타격감과 UI를 직관적으로 구현할 수 있습니다. 대안으로는 가벼운 2D 모바일에 적합한 Godot 엔진을 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "UserGoal: id, input_text, created_at - 유저가 입력한 다짐 데이터",
+          "KeywordCard: card_id, keyword_name, description, unlocked_date - 획득한 키워드 정보 및 도감 해금 상태",
+          "로컬 저장 방식: Application.persistentDataPath 경로에 JSON 형태로 직렬화하여 저장 및 로드"
+        ],
+        "mvp_scope_ko": "텍스트 입력, 단순 터치 카운트에 따른 3단계 스프라이트 변경, 무작위 키워드 카드 생성 및 기본 텍스트 형태의 도감 목록 출력까지만 포함합니다. 클라우드 연동, 복잡한 3D 그래픽 등은 MVP 범위에서 제외하여 1~2주 내 구현 가능하도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 입력 프로토타입",
+            "deliverable_and_check_ko": "Unity 프로젝트 생성, 텍스트 입력 UI와 터치 시 카운트가 감소하는 기본 스크립트 구현 확인."
+          },
+          {
+            "stage_ko": "2단계: 시각적 피드백 및 파쇄 연출 구현",
+            "deliverable_and_check_ko": "터치 횟수에 따른 2D 스프라이트 교체(균열 단계)와 파티클 효과, 간단한 사운드 재생 확인."
+          },
+          {
+            "stage_ko": "3단계: 키워드 데이터 및 도감 시스템 연동",
+            "deliverable_and_check_ko": "파괴 완료 시 무작위 키워드 풀에서 항목을 추첨하고, 로컬 JSON에 저장된 도감 화면에 카드가 정상 등록되는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "다양한 테마의 오브젝트 스킨 추가, 시즌별 특별 키워드 풀 확장, 일일 다짐 알림 푸시, 홈 화면 위젯 연동 기능.",
+        "risks_and_open_decisions_ko": [
+          "단순 연타 플레이가 지루해질 수 있으므로 타격감(사운드, 화면 흔들림)의 최적화가 중요함.",
+          "로컬 저장소 데이터 유실 방지를 위한 백업 대책은 추후 검토 과제로 남김.",
+          "키워드 풀의 다양성이 부족할 경우 리플레이성이 떨어질 수 있어 초기 키워드 데이터의 볼륨 확보가 필요함."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-24T06:03:55+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 1811,
+        "candidatesTokenCount": 1738,
+        "totalTokenCount": 6703,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1811
+          }
+        ],
+        "thoughtsTokenCount": 3154,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:094d7fd575c29a88f42d": {
+      "app_key": "itch:094d7fd575c29a88f42d",
+      "name": "Overcast Apex (C64) [Free] [Racing]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ditherfox.itch.io/overcast-apex",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:094d7fd575c29a88f42d",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개문에 따르면 본 제품은 코모도어 64(Commodore 64) 플랫폼을 타깃으로 개발된 탑다운(Top-Down) 시점의 아케이드 랠리 레이싱 게임입니다. AI 분석 및 고전 하드웨어 특성을 고려할 때, 제한된 시야와 리소스 속에서 트랙을 완주하고 미끄러지는 차량을 제어하는 고전 아케이드 레이싱의 핵심 경험을 제공하는 것으로 추정됩니다.",
+        "source_facts_and_limitations_ko": [
+          "팩트: 스토어 소개문을 통해 C64 플랫폼용 탑다운 아케이드 랠리 레이싱 게임임이 확인됨.",
+          "한계점: 소개문이 단 한 줄로 매우 짧아 구체적인 조작 방식, 차량 물리 엔진의 세부 사항, 트랙 종류, 스테이지 구성 등에 대한 정보가 전혀 없음."
+        ],
+        "valuable_elements_ko": [
+          "탑다운 시점의 전체 트랙 가시성: 코스의 커브와 주행 라인을 한눈에 파악하며 전략적인 주행을 유도하는 시야 구조.",
+          "아케이드 랠리 감성: 복잡한 시뮬레이션 요소보다 직관적인 가속, 제동, 드리프트 슬라이딩을 통한 빠른 템포의 주행 재미."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "포켓 슬라이드 랠리 (Pocket Slide Rally)",
+            "core_idea_ko": "모바일 세로 화면 환경에 최적화된 원터치 탑다운 슬라이드 랠리 게임으로, 화면 터치와 릴리즈 타이밍을 조절해 코너를 드리프트로 돌파하는 아케이드 레이싱.",
+            "what_to_keep_ko": "탑다운 뷰에서의 직관적인 코스 가시성과 랠리 특유의 미끄러지는(Drift) 주행 감각을 계승합니다.",
+            "what_to_change_ko": "복잡한 패드 조작을 모바일 한 손 터치 및 스와이프 기반의 간결하고 속도감 있는 조작 체계로 개편합니다.",
+            "mobile_use_or_play_ko": "사용자가 화면을 누르면 차량이 가속하고, 코너 진입 시 터치를 떼어 드리프트 방향을 조절한 뒤 다시 눌러 탈출하며 30초 내에 트랙을 완주합니다.",
+            "key_features_ko": [
+              "원터치 드리프트 타이밍 제어 시스템",
+              "30초~1분 분량의 초단기 타임어택 스테이지",
+              "노면 상태(눈, 진흙, 아스팔트)에 따른 미끄러움 변화 규칙"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑다운 물리 엔진을 활용해 기본 차량 이동과 5개의 짧은 트랙을 구축하는 것을 MVP 범위로 설정하며, 그래픽은 미니멀한 로우 폴리곤 스타일로 제작하여 1인 개발 부담을 줄임.",
+            "strengths_limits_ko": "장점은 모바일에 적합한 직관적 조작감이며, 약점은 단조로워질 수 있는 플레이 루프를 트랙 디자인 다양성으로 극복해야 하는 과제가 있음."
+          },
+          {
+            "title_ko": "라인 오브 랠리: 고스트 타임어택 (Line of Rally)",
+            "core_idea_ko": "실시간 운전 대신 주행 라인을 사전에 그리고 차량이 그 궤적을 따라 주행하게 만드는 퍼즐형 릴레이 레이싱 게임.",
+            "what_to_keep_ko": "탑다운 뷰에서 트랙 전체를 조망하며 최적의 코너 공략 경로를 찾아내야 하는 랠리의 전략적 완주 경험을 계승합니다.",
+            "what_to_change_ko": "실시간 아케이드 조작 방식을 경로 드로잉(Path Drawing) 퍼즐 방식으로 전환하여 순발력보다 루트 최적화에 집중하게 합니다.",
+            "mobile_use_or_play_ko": "손가락으로 화면 위에 주행 선을 그린 뒤 재생 버튼을 누르면 차량이 선을 따라 이동하며, 장애물을 피해 제한 시간 내 골인 지점에 도달하는지 확인합니다.",
+            "key_features_ko": [
+              "베지어 곡선 기반 주행 경로 드로잉 시스템",
+              "기록 갱신을 위한 고스트 차량 시각화",
+              "제한된 라인 길이 자원 안에서의 루트 최적화 퍼즐"
+            ],
+            "solo_mvp_and_effort_ko": "커브 경로 생성과 간단한 충돌 판정 알고리즘만으로 MVP 구현이 가능하여 물리 연산 구현 부담이 적고 1인 개발에 용이함.",
+            "strengths_limits_ko": "장점은 손쉬운 조작과 높은 퍼즐성이나, 액션 레이싱 고유의 즉각적인 속도감이 희석될 수 있어 시각적 속도 연출이 필요함."
+          },
+          {
+            "title_ko": "스톰 랠리: 익스트림 배달부 (Storm Rally Express)",
+            "core_idea_ko": "악천후 속에서 탑다운 차량을 몰아 화물을 안전하게 목적지까지 수송하는 아케이드 미션 랠리 레이싱.",
+            "what_to_keep_ko": "탑다운 랠리 트랙 주행과 기후 환경에 따른 차량 제어의 까다로움이라는 도전적 요소를 계승합니다.",
+            "what_to_change_ko": "순수한 순위 경쟁에서 벗어나 화물 파손도 관리, 날씨 변화 대응, 로그라이트식 차량 업그레이드 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "좌우 가상 버튼으로 차량을 조종해 폭우와 눈보라 속 트랙을 완주하고, 화물 상태에 따라 획득한 보상으로 부품을 강화합니다.",
+            "key_features_ko": [
+              "동적 날씨 시스템에 따른 타이어 접지력 가변 물리",
+              "화물 적재량에 따른 무게 중심 및 핸들링 변화",
+              "세션 종료 후 진행되는 로그라이트 업그레이드"
+            ],
+            "solo_mvp_and_effort_ko": "기본 탑다운 레이싱 틀에 화물 변수와 상점 UI만 추가하여 MVP 구성. 2D 타일맵과 기본 UI 위주로 구축하여 개발 공수 최소화.",
+            "strengths_limits_ko": "장점은 반복 플레이 동기가 뚜렷하다는 점이며, 약점은 밸런스 조정 요소가 많아 반복 테스트와 QA에 시간이 소요됨."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 원작의 아케이드 스피드와 직관적인 조작감을 모바일 터치 환경에 가장 직접적으로 이식하며, 두 번째 아이디어는 조작을 퍼즐화하여 진입 장벽을 대폭 낮추고, 세 번째 아이디어는 배달 및 로그라이트 요소를 가미해 콘텐츠 수명을 확장합니다. 세 가지 모두 탑다운 시점과 랠리 주행이라는 뼈대를 공유하되 모바일 UX와 트렌드에 맞춰 서로 다른 재미를 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 '포켓 슬라이드 랠리'는 원작이 가진 아케이드 랠리의 직관적인 쾌감과 속도감을 모바일 터치 플랫폼에 가장 군더더기 없이 구현할 수 있습니다. 1인 개발 관점에서도 가벼운 물리 엔진과 짧은 트랙 리소스만으로 핵심 재미를 빠르게 검증할 수 있는 최적의 MVP 범위를 제공합니다.",
+        "next_questions_ko": [
+          "세로 화면 기준 한 손 조작만으로 드리프트의 깊이감과 타격감을 충분히 전달할 수 있는가?",
+          "탑다운 시점일 때 차량 크기와 트랙 폭의 비율이 모바일 작은 화면에서 시인성에 무리를 주지 않는가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:14:46+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1263,
+        "candidatesTokenCount": 1947,
+        "totalTokenCount": 6132,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1263
+          }
+        ],
+        "thoughtsTokenCount": 2922,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:094d7fd575c29a88f42d",
+        "product_kind": "game",
+        "selected_concept_title_ko": "포켓 슬라이드 랠리 (Pocket Slide Rally)",
+        "project_goal_and_audience_ko": "스마트폰 세로 화면 환경에서 한 손으로 가볍게 즐길 수 있는 원터치 아케이드 랠리 레이싱 게임입니다. 출퇴근길이나 짧은 쉬는 시간에 속도감 있는 코너링과 타임어택의 쾌감을 느끼고 싶은 캐주얼 게이머와 레이싱 팬을 타겟으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 탑다운 뷰를 통한 직관적인 트랙 가시성과 랠리 특유의 슬라이딩 주행 감각이라는 핵심 경험을 그대로 계승합니다. 반면, 복잡한 패드 조작을 모바일에 최적화된 '원터치 앤 릴리즈' 조작 체계로 전면 개편하고, 30초~1분 분량의 초단기 스테이지 구조를 도입하여 모바일 환경에 맞는 속도감을 극대화했습니다.",
+        "core_user_experience_ko": "사용자는 세로 화면 하단의 가속 영역을 누르고 있으면 차량이 전진하며 속도를 얻습니다. 코너 구간에 진입할 때 손가락을 떼면 차량이 관성에 의해 미끄러지며 드리프트 상태로 방향이 전환되고, 코너 탈출 시점에 다시 터치하면 재가속하여 코스를 빠져나갑니다. 노면 상태(아스팔트, 눈, 진흙)에 따라 미끄러지는 정도가 달라져 타이밍 조절의 재미를 줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "원터치 드리프트 타이밍 제어 시스템",
+            "user_action_and_behavior_ko": "화면 터치 시 가속, 릴리즈 시 드리프트 슬라이딩 진입, 재터치 시 탈출 가속이 작동하여 직관적인 조작으로 화려한 코너링을 수행합니다.",
+            "practical_implementation_ko": "2D 물리 엔진의 선형 속도와 각속도를 조작하여 터치 상태에 따라 마찰력 계수를 동적으로 변경하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "노면별 물리 변화 규칙",
+            "user_action_and_behavior_ko": "아스팔트, 눈, 진흙 등 트랙 표면 속성에 따라 차량의 접지력과 미끄러짐 정도가 달라져 플레이어에게 색다른 조작 난이도를 제공합니다.",
+            "practical_implementation_ko": "타일맵의 속성 데이터를 읽어와 차량이 위치한 좌표의 노면 ID를 파악하고, 이에 맞춰 물리 엔진의 마찰력과 반발력 파라미터를 실시간으로 교체합니다."
+          },
+          {
+            "feature_ko": "초단기 타임어택 및 기록 경쟁 시스템",
+            "user_action_and_behavior_ko": "30초~1분 내외의 트랙을 완주하면 클리어 시간이 기록되며, 최고 기록 갱신 시 시각적 피드백과 함께 다음 스테이지가 해제됩니다.",
+            "practical_implementation_ko": "스테이지 시작 시 타이머를 작동하고 골인 지점 통과 시 시간을 측정하여 로컬 스토리지에 저장, 기존 기록과 비교하여 신기록 여부를 판정합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "해제된 스테이지 목록과 각 스테이지별 최고 기록을 표시하며, 스테이지 선택 시 게임 플레이 화면으로 이동합니다."
+          },
+          {
+            "screen_ko": "게임 플레이 화면 (세로 레이싱 뷰)",
+            "contents_and_actions_ko": "탑다운 시점으로 전체 트랙의 일부와 차량을 보여주며, 현재 주행 시간과 터치 조작 반응에 따른 차량 슬라이딩 상태를 실시간 렌더링합니다."
+          },
+          {
+            "screen_ko": "결과 정산 화면",
+            "contents_and_actions_ko": "완주 시간, 신기록 달성 여부, 베스트 랩 기록을 표시하고 재시작 또는 스테이지 선택 화면으로 돌아가는 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 모바일 게임 개발에 최적화된 크로스플랫폼 게임 엔진을 채택합니다. 가벼운 빌드 용량과 빠른 물리 연산 반응 속도가 필수적이므로 내장된 2D 물리 엔진과 타일맵 시스템을 활용합니다. 대안으로는 웹 기반의 가벼운 프로토타입 제작을 위해 HTML5 Canvas와 순수 JS 물리 연산을 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 사용자 설정 정보(사운드 볼륨 등), 로컬 저장소에 저장.",
+          "StageRecordData: 각 스테이지별 최고 클리어 시간 및 별점/클리어 여부, 앱 종료 시에도 유지.",
+          "TrackData: 트랙 구조, 체크포인트 좌표, 노면 타입 속성을 담은 JSON 설정 파일 형태로 관리."
+        ],
+        "mvp_scope_ko": "세로 화면 고정 레이아웃, 원터치 드리프트 물리 연산 시스템, 그리고 서로 다른 노면 특성을 가진 3개의 짧은 타임어택 트랙 구축을 MVP 범위로 설정합니다. 화려한 그래픽이나 멀티플레이, 커스터마이징 기능은 제외하고 핵심 주행 조작감과 기록 경신 루프의 재미를 검증하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 물리 및 조작 프로토타입",
+            "deliverable_and_check_ko": "차량 스프라이트가 탑다운 시점에서 터치 시 전진하고 뗄 때 미끄러지는 기본 이동 물리 구현. 조작감이 직관적인지 에뮬레이터에서 터치 테스트로 확인."
+          },
+          {
+            "stage_ko": "2단계: 트랙 및 노면 시스템 구현",
+            "deliverable_and_check_ko": "타일맵 기반의 트랙과 아스팔트/눈 노면 속성 적용. 차량이 노면에 따라 미끄러지는 정도가 달라지는지 확인."
+          },
+          {
+            "stage_ko": "3단계: UI 및 타임어택 루프 완성",
+            "deliverable_and_check_ko": "타이머, 골인 판정, 결과 화면, 스테이지 선택 메뉴 연결. 게임 오버/클리어 루프가 매끄럽게 작동하는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "멀티플레이어 고스트 레이싱(다른 유저의 주행 기록과 경쟁), 차량 스킨 및 성능 업그레이드 파츠 수집, 날씨 및 주야간 변화 시스템 추가.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 한 손 조작만으로 드리프트의 깊이와 탈출 타이밍을 정확히 제어할 수 있는지 사용자 테스트를 통한 검증이 필요합니다.",
+          "트랙 크기가 너무 작으면 속도감이 떨어지고, 너무 크면 세로 화면에서 전방 시야 확보가 어려워지는 문제에 대한 최적의 카메라 줌/팔로우 규칙 결정이 필요합니다.",
+          "본 문서는 실제 구현 및 플레이테스트가 완료되지 않은 개발 설계 초안입니다."
+        ],
+        "draft_status_ko": "본 문서는 원작의 핵심 가치를 모바일 환경에 맞춰 재해석하여 작성한 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-24T06:15:20+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 1938,
+        "candidatesTokenCount": 1846,
+        "totalTokenCount": 6750,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1938
+          }
+        ],
+        "thoughtsTokenCount": 2966,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.famunitylink.onesea": {
+      "app_key": "google:com.famunitylink.onesea",
+      "name": "One Sea（ワンシー）",
+      "developer": "Famunity Link inc.",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.famunitylink.onesea&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.famunitylink.onesea",
+        "product_kind": "app",
+        "original_experience_ko": "특정 가치관과 라이프스타일을 공유하는 폐쇄형 회원(와라와~ 회원)들을 위한 통합 커뮤니티 및 포털 앱. 마스터마인드 멤버십, 자연 친화적 삶, 메신저, 일정 관리, 지도, 신사 도감 등 다양한 분산된 웹 서비스를 단일 앱 인터페이스에서 매끄럽게 접근할 수 있도록 연결하는 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: One Sea 회원을 위한 전용 앱이며, MMM, 세카이무라, TalK, 수첩, NATURA, 신사정 등 다양한 서비스를 하나의 앱에서 하단 메뉴를 통해 접근할 수 있음. 이메일 및 Google 로그인 지원, 앱 내 가입/결제 미지원.",
+          "확인되지 않은 한계: 개별 서비스(MMM, TalK 등)의 내부 구현 방식, 웹뷰 연동 수준, 백엔드 서버 아키텍처, 실제 활성 사용자 규모 등은 스토어 설명만으로 파악 불가."
+        ],
+        "valuable_elements_ko": [
+          "분산된 서브 서비스(메신저, 커뮤니티, 로컬 지도, 일정 등)를 하나의 허브로 통합하여 회원 접근성을 극대화한 구조",
+          "자연 친화적 삶, 로컬 라이프, 집단지성 등 명확한 공통 관심사를 기반으로 한 높은 결속력의 커뮤니티 지향성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "에코서클 로컬 (EcoCircle Local)",
+            "core_idea_ko": "원본의 세카이무라와 NATURA가 가진 자연 친화적 가치 및 로컬 상점 공유 기능을 발전시켜, 사용자들이 동네 단위로 텃밭 가꾸기, 친환경 상점 방문 등의 미션을 수행하고 위치 기반으로 인증 및 소통하는 로컬 에코 액션 플랫폼.",
+            "what_to_keep_ko": "자연 친화적인 라이프스타일 지향성과 회원 간 연대감을 형성하는 커뮤니티 피드 및 지도 공유 경험을 계승.",
+            "what_to_change_ko": "단순 웹 링크 집합체인 포털 형태에서 탈피하여, GPS 위치 기반 에코 미션 인증, 로컬 지도와 커뮤니티 피드가 유기적으로 결합된 인터랙티브 모바일 서비스로 개편.",
+            "mobile_use_or_play_ko": "앱 실행 후 주변의 친환경 상점이나 로컬 텃밭 미션 확인 -> 현장 방문 후 사진 및 기록 인증 -> 그룹 멤버들과 피드백을 나누고 일정을 공유.",
+            "key_features_ko": [
+              "위치 기반 에코 미션 및 로컬 장소 지도",
+              "소그룹 단위 활동 인증 피드 및 실시간 공유",
+              "로컬 공동체 일정 관리를 위한 공유 캘린더"
+            ],
+            "solo_mvp_and_effort_ko": "Flutter 기반 크로스플랫폼 클라이언트 구현, Firebase Auth 및 Firestore를 활용한 위치 기반 게시글/프로필 저장, 지도 API 연동. 1인 개발 시 약 3~4개월 소요.",
+            "strengths_limits_ko": "명확한 목적성과 게이미피케이션 요소로 사용자 참여를 이끌어내기 좋으나, 초기 로컬 콘텐츠 데이터 및 활성 유저 확보가 과제."
+          },
+          {
+            "title_ko": "매스터마인드 랩 (Mastermind Lab)",
+            "core_idea_ko": "집단지성을 뜻하는 MMM과 TalK, 일정 관리 기능을 결합하여, 프로젝트별 아이디어 브레인스토밍, 실시간 투표, 일정 조율을 원스톱으로 처리하는 지식 협업형 커뮤니티 앱.",
+            "what_to_keep_ko": "MMM의 집단지성 공유 개념과 TalK, 수첩(일정) 기능의 유기적 연동 경험을 계승.",
+            "what_to_change_ko": "느슨한 웹 포털 연결 구조 대신, 프로젝트 단위 칸반 보드, 투표 시스템, 회의 요약 등 실질적인 생산성 도구와 커뮤니티 채팅을 강하게 밀착시킴.",
+            "mobile_use_or_play_ko": "프로젝트 룸 입장 -> 브레인스토밍 아이디어 등록 및 실시간 투표 진행 -> 확정된 실행 일정을 개인 캘린더에 동기화하고 단톡방에서 세부 논의.",
+            "key_features_ko": [
+              "아이디어 집단 브레인스토밍 및 실시간 투표",
+              "프로젝트 연동형 일정 캘린더 및 알림",
+              "주제별 그룹 토크 및 핵심 기록 아카이브"
+            ],
+            "solo_mvp_and_effort_ko": "React Native 기반 프론트엔드, 소규모 웹소켓 기반 실시간 채팅 및 투표 기능 구현. 1인 개발 시 약 4개월 소요.",
+            "strengths_limits_ko": "목적 지향적 사용자에게 높은 실용성을 제공하지만, 기존 범용 협업 툴(Slack, Notion 등)과의 차별화된 가치 입증이 필수적."
+          },
+          {
+            "title_ko": "고토즈테 아카이브 (Kotodzute Archive)",
+            "core_idea_ko": "지역 전통 문화와 순례 기록(신사정, 고토즈테)을 디지털 도감 형태로 수집하고, 회원 간 로컬 스토리와 구술 기록을 기록·공유하는 로컬 아카이빙 커뮤니티 앱.",
+            "what_to_keep_ko": "신사정의 도감형 수집 재미와 고토즈테(메시지/기록 전달)의 기록 아카이브적 가치를 계승.",
+            "what_to_change_ko": "단순 웹 링크 연결을 넘어 GPS 기반 자동 도감 해제, 디지털 스탬프 수집, 스토리텔링형 로컬 아카이브 피드로 재구성.",
+            "mobile_use_or_play_ko": "특정 명소 방문 시 GPS 인식으로 디지털 스탬프/카드 획득 -> 도감에 자동 등록 -> 해당 장소에 얽힌 이야기를 기록으로 남겨 멤버들과 공유.",
+            "key_features_ko": [
+              "GPS 연동 디지털 스탬프 및 카드 도감 시스템",
+              "로컬 스토리 및 구술 기록 아카이브 피드",
+              "회원 간 일대일 및 그룹 기록 공유"
+            ],
+            "solo_mvp_and_effort_ko": "Native Android (Kotlin + Jetpack Compose), Room DB를 활용한 오프라인 우선 도감 데이터 저장, 기본 이미지 업로드 기능. 1인 개발 시 약 3개월 소요.",
+            "strengths_limits_ko": "수집욕을 자극하는 명확한 재미와 고유한 콘셉트가 강점이나, 콘텐츠 소모 속도가 빠르고 지역 확장 시 데이터 관리 부담이 큼."
+          }
+        ],
+        "concept_comparison_ko": "1안(에코서클 로컬)은 일상적인 친환경 행동과 로컬 커뮤니티를 결합해 실천성과 참여도가 높으며, 2안(매스터마인드 랩)은 집단지성이라는 개념을 생산성 협업 툴로 발전시켰으나 범용 툴과 경쟁해야 하는 부담이 있습니다. 3안(고토즈테 아카이브)은 수집과 아카이브라는 뚜렷한 재미 요소가 있으나 콘텐츠 확장성에 한계가 있습니다. 원본의 자연 친화적 가치를 가장 잘 확장한 것은 1안입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본이 가진 '세카이무라'와 'NATURA'의 로컬 에코 지향성을 단순 웹 링크 집합이 아닌, 위치 기반 미션과 커뮤니티 인증이라는 구체적인 모바일 상호작용으로 발전시켰습니다. 1인 개발 관점에서 지도 API와 게시판 형태의 MVP 구현이 가장 현실적이며, 사용자 참여를 유도하는 피드백 루프를 명확히 설계할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "초기 로컬 에코 미션 및 상점 데이터를 확보할 수 있는 최소한의 콘텐츠 소스는 무엇인가?",
+          "폐쇄형 멤버십 인증 구조를 유지하면서 외부 사용자를 일부 유입시킬 수 있는 오픈 기능을 어떻게 설계할 것인가?",
+          "모바일 환경에서 웹뷰 의존도를 낮추고 네이티브 UI로 전환했을 때의 유지보수 부담을 어떻게 관리할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:18:23+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1471,
+        "candidatesTokenCount": 2044,
+        "totalTokenCount": 6188,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1471
+          }
+        ],
+        "thoughtsTokenCount": 2673,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.famunitylink.onesea",
+        "product_kind": "app",
+        "selected_concept_title_ko": "에코서클 로컬 (EcoCircle Local)",
+        "project_goal_and_audience_ko": "일상 속에서 친환경 실천과 로컬 커뮤니티 활동에 관심이 많은 동네 주민 및 에코 프렌들리 사용자들을 위한 모바일 앱입니다. 단순한 정보 소비를 넘어 동네 단위로 텃밭 가꾸기, 친환경 상점 방문 등의 미션을 수행하고 위치 기반으로 인증 및 소통하며 지속 가능한 라이프스타일의 즐거움과 소속감을 느낄 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본 'One Sea'의 세카이무라(친환경 마을 살기)와 NATURA(자연파 상점 지도)가 가진 가치와 커뮤니티 허브 구조를 계승했습니다. 차이점은 단순히 웹 링크를 모아둔 포털 형태에서 벗어나, GPS 위치 기반의 실질적인 미션 인증, 로컬 지도와 커뮤니티 피드가 유기적으로 결합된 인터랙티브 모바일 네이티브 서비스로 발전시켰다는 점입니다.",
+        "core_user_experience_ko": "사용자는 앱 실행 후 메인 지도 화면에서 주변의 친환경 상점이나 텃밭 미션 위치를 확인합니다. 특정 장소를 방문해 GPS 인증과 함께 현장 사진 및 실천 내용을 기록하여 피드에 업로드합니다. 시스템은 이를 기록으로 저장하고 그룹 멤버들과 공유하며, 상호작용을 통해 동네 이웃 간의 연대감을 형성합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "위치 기반 에코 미션 및 로컬 맵",
+            "user_action_and_behavior_ko": "사용자가 지도 화면에서 주변의 친환경 가게나 로컬 텃밭 위치를 조회하고 미션 정보를 확인합니다. 현장 도착 시 GPS 반경 내 인증을 통해 미션 완료 처리 및 핀 상태가 갱신되어 성취감을 얻습니다.",
+            "practical_implementation_ko": "Flutter 기반 클라이언트에서 open_street_map 또는 google_maps_flutter 패키지를 활용하고, 위치 권한 요청 및 Geodesy 라이브러리로 반경 내 위치 검증 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "로컬 에코 인증 피드 및 소셜 공유",
+            "user_action_and_behavior_ko": "미션 수행 결과나 일상을 사진과 텍스트로 작성해 그룹 피드에 업로드합니다. 다른 사용자들의 게시글에 좋아요, 댓글을 남기며 소통합니다.",
+            "practical_implementation_ko": "Firebase Firestore를 활용하여 게시글 데이터(위치, 이미지 URL, 작성자 ID, 타임스탬프)를 저장하고, Firebase Storage에 이미지를 압축 업로드하는 모듈을 연동합니다."
+          },
+          {
+            "feature_ko": "공유 캘린더 및 일정 관리",
+            "user_action_and_behavior_ko": "지역 모임이나 텃밭 공동 작업 일정을 캘린더에서 확인하고 참여 여부를 표시합니다. 일정 참여를 통해 오프라인 활동으로 연결됩니다.",
+            "practical_implementation_ko": "Flutter 패키지(table_calendar)를 활용한 월간/주간 캘린더 UI를 구현하고, Firestore의 이벤트 컬렉션과 실시간 동기화합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스플래시 및 로그인 화면",
+            "contents_and_actions_ko": "앱 실행 시 로고 노출 후, 이메일 또는 소셜 계정으로 간편 로그인하여 메인 홈으로 진입합니다."
+          },
+          {
+            "screen_ko": "로컬 맵 및 미션 홈 화면",
+            "contents_and_actions_ko": "주변 에코 숍 및 미션 위치가 표시되는 지도 인터페이스, 하단 시트를 통한 미션 요약 리스트를 제공합니다. 핀 선택 시 상세 모달이 열립니다."
+          },
+          {
+            "screen_ko": "미션 인증 및 글작성 화면",
+            "contents_and_actions_ko": "현장 사진 촬영/선택, 소감 입력 후 GPS 검증을 거쳐 피드에 등록하는 입력 폼을 제공합니다."
+          },
+          {
+            "screen_ko": "그룹 피드 및 소통 화면",
+            "contents_and_actions_ko": "이웃들의 인증 글 리스트, 댓글 창, 좋아요 버튼 등 소셜 상호작용 기능을 제공합니다."
+          },
+          {
+            "screen_ko": "공유 캘린더 화면",
+            "contents_and_actions_ko": "월간 캘린더 형태의 모임 일정 확인 및 참여 버튼을 제공합니다."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발과 빠른 백엔드 연동을 위해 Flutter 프레임워크와 Firebase(Auth, Firestore, Storage) 백엔드 스택을 채택합니다. 단일 코드베이스로 안드로이드 앱을 빠르게 빌드할 수 있으며, 실시간 데이터 동기화와 위치 기반 커뮤니티 기능 구현에 최적화되어 있습니다.",
+        "data_and_storage_ko": [
+          "User 객체: uid, nickname, email, joined_groups, saved_missions 필드. 로컬 SharedPreferences에 세션 캐싱 및 Firestore 실시간 동기화.",
+          "Mission 객체: id, title, lat, lng, category, description, created_at 필드. Firestore를 통한 읽기 전용 데이터.",
+          "Post 객체: id, user_id, image_url, content, location, likes_count, timestamp 필드. 피드 화면 진입 시 페이지네이션 방식으로 읽기.",
+          "Event 객체: id, title, date, location, participants 배열 필드. 공유 캘린더 연동을 위해 사용."
+        ],
+        "mvp_scope_ko": "GPS 기반 미션 장소 조회, 사진 및 텍스트를 포함한 간단한 피드 인증 기능, 기본 그룹 피드 조회의 최소 기능으로 구성합니다. 실시간 1:1 채팅이나 복잡한 푸시 알림 서버 구축은 초기 MVP에서 제외하여 개발 공수를 줄이고, 핵심 가치인 '로컬 에코 활동 인증' 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 인증",
+            "deliverable_and_check_ko": "Flutter 프로젝트 세팅, Firebase 연동, 로그인 화면 구현 및 세션 유지 상태 확인."
+          },
+          {
+            "stage_ko": "2단계: 로컬 맵 및 미션 기능 구현",
+            "deliverable_and_check_ko": "지도 API 연동, 마커 표시, GPS 위치 확인 및 미션 상세 팝업 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: 피드 및 인증 기능 연동",
+            "deliverable_and_check_ko": "카메라/갤러리 접근, 사진 업로드, Firestore 게시글 작성 및 피드 리스트 렌더링 확인."
+          },
+          {
+            "stage_ko": "4단계: 공유 캘린더 및 통합 테스트",
+            "deliverable_and_check_ko": "캘린더 UI 연동, 전체 사용자 흐름 점검 및 디바이스 빌드 테스트 수행."
+          }
+        ],
+        "possible_extensions_ko": "회원 간 1:1 및 그룹 실시간 메신저 기능 추가, 활동에 따른 리워드 포인트 및 로컬 상점 할인 쿠폰 교환 시스템, 오프라인 모임 참가비 결제 연동.",
+        "risks_and_open_decisions_ko": [
+          "실제 GPS 위치 인증의 정확도 및 가짜 GPS(Mock Location) 우회 대응 방안에 대한 기술적 검토 필요.",
+          "초기 로컬 에코 상점 및 텃밭 데이터의 수동 수집 한계와 사용자 UGC(사용자 생성 콘텐츠) 유도 전략의 실효성 검증 필요.",
+          "개인정보(위치 정보 및 사진) 처리에 따른 보안 가이드라인 및 이용 약관 정비 필요."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 필드 테스트, 서버 부하 검증이 완료되지 않은 개념 검증 단계의 모바일 앱 기획 문서입니다."
+      },
+      "plan_at": "2026-12-24T06:18:50+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 2139,
+        "candidatesTokenCount": 1977,
+        "totalTokenCount": 6823,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2139
+          }
+        ],
+        "thoughtsTokenCount": 2707,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.flyersoft.moonreaderp": {
+      "app_key": "google:com.flyersoft.moonreaderp",
+      "name": "Moon+ Reader Pro",
+      "developer": "Moon+",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flyersoft.moonreaderp&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.flyersoft.moonreaderp",
+        "product_kind": "app",
+        "original_experience_ko": "원본 Moon+ Reader Pro는 EPUB, PDF 등 다양한 전자책 포맷을 폭넓게 지원하고, 상세한 화면 커스터마이징 및 클라우드 동기화 기능을 제공하는 다목적 전자책 리더 앱입니다. 스토어 공표 사실을 통해 100만 이상 다운로드, 다양한 포맷 지원, 파일 관리 도구 탑재가 확인되며, AI 해석을 통해 고도화된 파싱/렌더링 엔진과 사용자 정의 설정 아키텍처가 핵심 경쟁력으로 추정됩니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 100만 이상 다운로드, EPUB·PDF·TXT 등 다양한 포맷 지원, Dropbox 읽기 위치 동기화, TTS 및 하이라이트 기능 제공, 모든 파일 액세스 권한 기반의 파일 관리 기능 포함.",
+          "한계 사항: 앱 내부의 커스텀 렌더링 엔진 구조나 PDF 파싱 알고리즘의 세부 구현 방식, 외부 클라우드와의 통신 보안 처리는 스토어 정보만으로는 검증할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "다양한 포맷(EPUB, PDF 등)을 단일 앱에서 매끄럽게 수용하는 범용적인 파일 처리 아키텍처",
+          "글꼴, 테마, 제스처, 자동 스크롤 등 사용자의 독서 성향에 맞춘 극대화된 커스터마이징 옵션",
+          "텍스트 하이라이트, 주석, 파일 관리 기능이 통합된 완결된 로컬 독서 워크플로우"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "테크독 스튜디오 (TechDoc Studio)",
+            "core_idea_ko": "개발자 및 기술 문서 독자를 위해 Markdown, API 명세서(YAML/JSON), PDF 기술 문서를 최적화하여 읽고, 문서 내에서 코드 스니펫 실행과 아키텍처 다이어그램 줌인/아웃을 지원하는 테크니컬 문서 워크스페이스 앱.",
+            "what_to_keep_ko": "다양한 문서 포맷 파싱 능력, 하이라이트 및 주석 기능, 개인화된 뷰어 레이아웃 설정.",
+            "what_to_change_ko": "일반 소설/서적 중심의 독서에서 벗어나, 코드 블록 신택스 하이라이팅, 샌드박스 기반 코드 스니펫 테스트, API 명세 구조화 뷰로 기능 전면 개편.",
+            "mobile_use_or_play_ko": "사용자가 OpenAPI 규격의 JSON 파일을 앱에 임포트 -> 특정 API 엔드포인트 설명 하이라이트 -> 내장된 가벼운 코드 러너로 파라미터 테스트 후 주석으로 기록.",
+            "key_features_ko": [
+              "코드 블록 신택스 하이라이팅 및 미니 샌드박스 러너",
+              "API 명세서 및 Markdown 전용 구조화 목차 뷰",
+              "기술 문서 맞춤형 하이라이트 및 코드 스니펫 주석 관리",
+              "개발자 클라우드(GitHub/GitLab) 연동 동기화"
+            ],
+            "solo_mvp_and_effort_ko": "오픈소스 마크다운/PDF 파서와 기본 코드 에디터 컴포넌트를 결합하여 로컬 파일 뷰어 및 하이라이트 저장 기능을 구현하는 1인 개발 MVP. 중간 난이도.",
+            "strengths_limits_ko": "개발자 틈새시장에서 강력한 유용성을 가지나, 모바일 환경에서 복잡한 코드 실행 및 대형 API 명세 파싱 시 성능 최적화가 과제임."
+          },
+          {
+            "title_ko": "바이스에코 북랩 (VoiceEcho Book Lab)",
+            "core_idea_ko": "텍스트 중심의 수동적 읽기를 넘어, AI 캐릭터와의 대화 및 챕터별 팟캐스트 생성을 통해 책 내용을 입체적으로 탐색하고 학습하는 대화형 독서 앱.",
+            "what_to_keep_ko": "전자책 라이브러리 구조, 독서 위치 추적 및 동기화, 기본 TTS 재생 인프라.",
+            "what_to_change_ko": "단순 음성 낭독(TTS)에 머무르지 않고, AI 페르소나와 등장인물 관점에서 책 내용에 대해 질의응답을 나누고 요약 팟캐스트를 자동 생성하는 인터랙티브 상호작용 추가.",
+            "mobile_use_or_play_ko": "사용자가 고전문학 EPUB을 업로드 -> 특정 챕터 선택 후 '이 장의 인물에게 질문하기' 실행 -> AI가 책 내용 기반으로 인물의 어조로 답변 생성 및 오디오 재생.",
+            "key_features_ko": [
+              "텍스트 기반 AI 캐릭터 인터뷰 및 질의응답",
+              "챕터별 요약 오디오(팟캐스트) 자동 생성",
+              "음성 명령 기반 핸즈프리 독서 및 북마크 제어",
+              "독서 습관 및 AI 대화 통계 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "기존 EPUB 텍스트 추출 로직에 상용 LLM API와 TTS API를 연동하여 대화 기능을 구현. API 비용 관리와 응답 속도 최적화가 핵심.",
+            "strengths_limits_ko": "몰입감 높은 현대적 독서 경험을 제공하나, 외부 AI API 호출 비용과 실시간 응답 지연 문제가 한계가 될 수 있음."
+          },
+          {
+            "title_ko": "스칼라싱크 독 워크스페이스 (ScholarSync Doc Workspace)",
+            "core_idea_ko": "학술 논문 및 장기 연구 문서를 다루는 학생과 연구자를 위해, 문서 읽기와 동시 다발적인 하이라이트 기반 마인드맵 생성, 팀 협업 주석을 결합한 연구용 문서 리더.",
+            "what_to_keep_ko": "강력한 PDF/문서 뷰어 엔진, 정밀한 하이라이트 및 주석 기능, 로컬/클라우드 파일 관리 시스템.",
+            "what_to_change_ko": "개인 감상용 독서에서 다중 사용자 연구 협업으로 확장하여, 하이라이트 추출 시 자동 마인드맵 노드 생성, 레퍼런스 인용구 정리 및 팀 공유 워크스페이스 제공.",
+            "mobile_use_or_play_ko": "연구원이 PDF 논문을 읽으며 핵심 문장 하이라이트 -> 앱이 자동으로 해당 내용을 마인드맵 노드로 변환하여 시각화 -> 팀원들과 클라우드로 주석 실시간 공유.",
+            "key_features_ko": [
+              "하이라이트 기반 실시간 마인드맵 자동 생성",
+              "학술 인용구(Citation) 추출 및 레퍼런스 정리",
+              "연구원 간 실시간 주석 및 토론 공유",
+              "논문 폴더 구조화 및 태그 기반 아카이빙"
+            ],
+            "solo_mvp_and_effort_ko": "PDF 텍스트 추출 및 오프라인 마인드맵 렌더링 라이브러리를 활용한 1인 개발 MVP. UI 복잡도가 높으나 모바일 화면 최적화에 집중하면 구현 가능.",
+            "strengths_limits_ko": "학생과 연구자 타겟의 명확한 실무적 가치를 제공하나, 스마트폰 작은 화면에서 마인드맵 편집 및 복잡한 PDF 레이아웃을 다루는 UX적 제약 극복이 필요함."
+          }
+        ],
+        "concept_comparison_ko": "테크독 스튜디오는 개발자를 위한 코드/마크다운 특화 리더로 실용성이 높지만 파싱 복잡도가 있고, 바이스에코 북랩은 AI 기반 대화형 경험으로 흥미롭지만 API 비용과 지연 리스크가 있습니다. 스칼라싱크 독 워크스페이스는 연구/학업이라는 명확한 목적을 가진 문서 협업 및 마인드맵 연동으로 생산성을 극대화합니다. 세 기획 모두 원본의 문서 관리 및 뷰어 유산을 계승하면서 타겟 사용자의 전문적 니즈에 맞추어 기능을 특화했습니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "스칼라싱크 독 워크스페이스는 원본의 강력한 PDF/문서 리더 및 주석 관리 강점을 가장 생산적으로 발전시킨 모델입니다. 개인 독서를 넘어 연구 및 학업이라는 뚜렷한 유용성을 제공하며, 마인드맵 자동 생성이라는 신선한 기능 결합으로 모바일 환경에서도 차별화된 가치를 창출할 수 있습니다. 1인 개발 시 로컬 파일 처리와 가벼운 그래프 뷰어를 조합하여 단계적 MVP 구현이 가능합니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 PDF 내 복잡한 수식이나 표를 파싱할 때 렌더링 부하를 어떻게 최소화할 것인가?",
+          "하이라이트를 마인드맵 노드로 자동 변환하는 알고리즘의 정확도를 모바일 기기 성능 범위 내에서 어떻게 보장할 것인가?",
+          "로컬 파일 저장소와 클라우드 동기화 간의 충돌 해결 시나리오를 얼마나 단순화할 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:22:52+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 2262,
+        "candidatesTokenCount": 2214,
+        "totalTokenCount": 8551,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2262
+          }
+        ],
+        "thoughtsTokenCount": 4075,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.flyersoft.moonreaderp",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스칼라싱크 독 워크스페이스 (ScholarSync Doc Workspace)",
+        "project_goal_and_audience_ko": "학술 논문, 리포트, 장기 연구 문서를 다루는 대학생, 대학원생, 연구원을 위한 모바일 연구용 문서 리더 및 워크스페이스 앱입니다. 문서 읽기와 동시 다발적인 하이라이트 기반 마인드맵 생성, 팀 협업 주석 기능을 결합하여 연구 생산성을 극대화합니다.",
+        "source_relation_and_difference_ko": "원본의 강력한 PDF 및 문서 뷰어 엔진, 정밀한 텍스트 하이라이트 및 주석 관리 기능, 로컬/클라우드 파일 관리 체계를 그대로 계승합니다. 차별점으로는 개인 감상 중심의 독서에서 다중 사용자 연구 협업으로 확장하고, 하이라이트 추출 시 실시간 마인드맵 노드 자동 생성 및 레퍼런스 인용구 정리 기능을 추가했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰이나 태블릿에서 PDF 논문 파일을 열어 읽으며 핵심 문장을 드래그하여 하이라이트 처리합니다. 시스템은 즉시 해당 텍스트를 파싱하여 연관된 마인드맵의 하위 노드로 자동 배치하고 시각화하며, 원격 팀원들과 클라우드를 통해 실시간 주석과 토론 내용을 동기화하여 보여줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "하이라이트 기반 실시간 마인드맵 자동 생성",
+            "user_action_and_behavior_ko": "사용자가 논문 본문에서 문장을 드래그해 하이라이트를 지정하면, 앱이 텍스트를 추출해 키워드를 분석하고 마인드맵 그래프의 새로운 노드로 자동 추가합니다.",
+            "practical_implementation_ko": "PDF 텍스트 레이어에서 선택된 좌표와 문자열을 추출하고, 가벼운 그래프 뷰 라이브러리 또는 커스텀 Canvas 렌더링과 연동하여 노드 간 연결선을 동적으로 계산합니다."
+          },
+          {
+            "feature_ko": "학술 인용구(Citation) 추출 및 레퍼런스 관리",
+            "user_action_and_behavior_ko": "특정 문단이나 출처 표기를 선택하여 인용구 포맷으로 자동 변환하고 별도의 레퍼런스 북마크 목록에 저장합니다.",
+            "practical_implementation_ko": "정규식을 활용해 출판 연도, 저자명, 논문 제목 패턴을 감지하고, 클립보드 복사 또는 로컬 JSON 리포지토리에 구조화된 데이터로 저장합니다."
+          },
+          {
+            "feature_ko": "실시간 클라우드 주석 및 팀 협업 워크스페이스",
+            "user_action_and_behavior_ko": "연구 그룹 멤버들이 동일한 문서에 남긴 주석과 토론 스레드를 실시간으로 확인하고 답변을 작성할 수 있습니다.",
+            "practical_implementation_ko": "Firebase Realtime Database 또는 Supabase를 활용하여 문서 ID별 주석 객체 동기화 구현, WebSocket 기반 가벼운 변경 감지 적용."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "문서 라이브러리 및 프로젝트 폴더 화면",
+            "contents_and_actions_ko": "로컬 및 클라우드 연구 문서 목록 표시, 태그 및 폴더별 분류, 새 문서 추가 및 워크스페이스 생성 진입."
+          },
+          {
+            "screen_ko": "PDF 문서 리더 및 하이라이트 화면",
+            "contents_and_actions_ko": "PDF 페이지 렌더링, 텍스트 선택 및 하이라이트/주석 팝업 호출, 스크롤 및 제스처 조작."
+          },
+          {
+            "screen_ko": "마인드맵 & 인용구 워크스페이스 탭",
+            "contents_and_actions_ko": "하이라이트된 노드들의 네트워크 그래프 시각화, 노드 터치 시 원본 문서 위치로 점프, 인용구 리스트 관리."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 선택하여 Android 및 태블릿 환경에서의 유연한 UI 배치와 PDF 뷰어 플러그인 활용을 극대화합니다. 로컬 데이터는 SQLite 기반 로컬 DB로 관리하며, 마인드맵 시각화는 캔버스 기반 커스텀 렌더링을 통해 성능을 확보합니다.",
+        "data_and_storage_ko": [
+          "Document 객체: doc_id, file_path, title, author, category, last_read_page",
+          "HighlightNode 객체: node_id, doc_id, selected_text, page_number, parent_node_id, coordinate_rect, created_at",
+          "WorkspaceComment 객체: comment_id, doc_id, user_id, content, target_text, timestamp",
+          "로컬 저장소는 앱 내부 캐시 폴더에 PDF 파일 보관 및 SQLite를 통한 메타데이터 동기화, 원격 동기화는 클라우드 DB 연결."
+        ],
+        "mvp_scope_ko": "PDF 문서 로컬 불러오기, 텍스트 선택 및 하이라이트 저장, 하이라이트 내용을 기반으로 한 단순 트리 형태의 마인드맵 자동 노드 생성 기능까지를 MVP 범위로 설정합니다. 클라우드 실시간 협업과 고급 인용구 포맷 변환은 초기 복잡도를 낮추기 위해 MVP에서 제외하고 로컬 단독 연구 환경 중심로 구축합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: PDF 뷰어 및 기본 파일 관리 구현",
+            "deliverable_and_check_ko": "로컬 PDF 파일을 불러오고 스크롤 및 페이지 이동이 정상 작동하는지 프로토타입 실행을 통해 확인."
+          },
+          {
+            "stage_ko": "2단계: 텍스트 하이라이트 및 로컬 데이터베이스 연동",
+            "deliverable_and_check_ko": "PDF 텍스트 선택 시 하이라이트가 시각적으로 유지되고 앱 재시작 후에도 데이터가 유지되는지 검증."
+          },
+          {
+            "stage_ko": "3단계: 마인드맵 자동 노드 생성 및 그래프 뷰 구현",
+            "deliverable_and_check_ko": "하이라이트 생성 시 마인드맵 캔버스에 노드가 자동으로 추가되고 터치 시 원본 문서 위치로 이동하는지 확인."
+          }
+        ],
+        "possible_extensions_ko": "AI 기반 논문 초록 요약 기능, PDF 수식 OCR 인식 및 LaTeX 변환, 음성 메모 주석 기능, 외부 학술 레퍼런스 관리 툴과의 양방향 연동.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기의 작은 화면에서 복잡한 마인드맵과 PDF 뷰어를 동시에 표시할 때 발생하는 UX 저하 문제 (탭 전환 UI로 보완 검토)",
+          "대용량 스캔 PDF 파일의 텍스트 레이어 추출 시 성능 저하 가능성 (가상화 렌더링 도입 여부 미확정)",
+          "1인 개발 환경에서 실시간 클라우드 동기화 서버 유지 비용 및 구현 공수 (MVP 단계에서는 로컬 우선 저장으로 리스크 최소화)"
+        ],
+        "draft_status_ko": "본 문서는 스칼라싱크 독 워크스페이스의 모바일 앱 개발을 위한 설계 초안이며, 실제 구현 및 사용자 테스트, 성능 최적화가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-24T06:23:18+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 2987,
+        "candidatesTokenCount": 1826,
+        "totalTokenCount": 7495,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2987
+          }
+        ],
+        "thoughtsTokenCount": 2682,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.toolboxpro.cleaner.storage.ai": {
+      "app_key": "google:com.toolboxpro.cleaner.storage.ai",
+      "name": "인공지능 클리너: 저장공간 정리",
+      "developer": "Toolbox Pro",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.toolboxpro.cleaner.storage.ai&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.toolboxpro.cleaner.storage.ai",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰 저장공간 관리와 중복 사진, 동영상 등 미디어 파일 정리를 AI로 보조하고, 스와이프 제스처를 통해 직관적인 삭제 및 유지 결정을 내리는 유틸리티 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 AI 기반으로 중복 사진, 유사 이미지, 불필요한 동영상 및 스크린샷을 찾아 정리할 수 있습니다.",
+          "왼쪽/오른쪽 스와이프를 통한 직관적인 파일 삭제 및 유지 제스처 인터페이스를 제공합니다.",
+          "기기 내 로컬 처리 방식으로 개인정보를 보호하며, 연락처 및 캘린더 정리 기능도 포함되어 있습니다.",
+          "정확히 어떤 AI 모델이나 압축 알고리즘을 사용했는지는 스토어 정보만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "지루하고 복잡할 수 있는 파일 정리를 스와이프 제스처를 통해 빠르고 직관적인 인터페이스로 바꾼 점",
+          "서로 유사한 이미지나 중복 미디어를 자동으로 선별해 주는 AI 분류 접근법",
+          "클라우드가 아닌 기기 내(On-Device) 처리로 개인정보와 보안 부담을 낮춘 실용성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "추억 큐레이터: AI 타임캡슐 앨범 정리",
+            "core_idea_ko": "단순 삭제 위주의 클리너에서 벗어나, AI가 사용자의 사진을 감정·이벤트·시기별로 자동 묶어주어 '추억을 되돌아보며 정리'하는 갤러리 큐레이션 앱.",
+            "what_to_keep_ko": "AI를 활용한 유사 미디어 탐지 기능과 직관적인 스와이프 제스처 조작 방식을 계승하여 사용자 피로도를 낮춤.",
+            "what_to_change_ko": "'버릴 것 찾기'에서 '간직할 추억 선별 및 아카이빙'으로 목적을 전환하고, 감성적 타임라인 요약 및 안전한 로컬 보관함 이동 기능을 추가.",
+            "mobile_use_or_play_ko": "앱 실행 시 AI가 지난 주/월의 사진을 이벤트별로 묶어 보여주고, 사용자는 스와이프로 '타임캡슐에 영구 보관' 또는 '정리(삭제)'를 선택해 갤러리를 가볍게 만듦.",
+            "key_features_ko": [
+              "이벤트/감정 기반 AI 미디어 그룹화",
+              "스와이프 기반 타임캡슐 아카이빙 및 삭제",
+              "로컬 암호화 비밀 앨범 분리 기능"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaStore API와 기본 코사인 유사도 기반 이미지 비교 라이브러리를 활용해 구현하며, UI는 커스텀 스와이프 카드 레이아웃에 집중하여 1인 개발 가능.",
+            "strengths_limits_ko": "단순 삭제의 죄책감이나 피로를 줄여주는 장점이 있으나, 감성적 분류의 정확도가 떨어질 경우 사용자 만족도가 낮아질 수 있음."
+          },
+          {
+            "title_ko": "에코 스토리지: 디지털 탄소발자국 클리너",
+            "core_idea_ko": "스마트폰 정리 행위를 환경 보호 개념과 결합하여, 삭제한 불필요한 데이터 용량을 탄소 절감량으로 환산해 시각화하고 지속적인 정리를 유도하는 유틸리티 앱.",
+            "what_to_keep_ko": "대용량 미디어 및 중복 파일 스캔, 스와이프 제스처를 통한 빠르고 단순한 파일 정리 흐름.",
+            "what_to_change_ko": "단순 GB 확보 표기를 넘어 '디지털 탄소발자국' 및 에너지 절감 수치로 변환하고, 주간 챌린지 및 뱃지 시스템을 도입해 게이미피케이션 요소 추가.",
+            "mobile_use_or_play_ko": "저장공간 스캔 후 발견된 정크 파일을 스와이프하여 비우면, 즉시 절감된 탄소 배출량과 에코 포인트가 적립되는 피드백을 제공함.",
+            "key_features_ko": [
+              "디지털 탄소발자국 및 에너지 절감 환산 엔진",
+              "스와이프 에코 리사이클 인터페이스",
+              "주간 디지털 제로 챌린지 및 성취 뱃지"
+            ],
+            "solo_mvp_and_effort_ko": "파일 스캔 로직과 수치 계산 모델은 단순 산술식으로 구현 가능하며, 친환경 컨셉의 UI 디자인 리소스 확보가 개발 난이도의 주요 변수임.",
+            "strengths_limits_ko": "명확한 동기부여와 재미를 줄 수 있으나, 유틸리티 본연의 빠른 기능 수행보다 부가 요소가 번거롭게 느껴질 위험이 있음."
+          },
+          {
+            "title_ko": "숏폼 크루: 모바일 크리에이터 미디어 정리함",
+            "core_idea_ko": "릴스, 숏츠, 틱톡 등 모바일로 영상을 자주 제작하는 크리에이터를 타겟으로, 불필요한 날것의 컷(Raw Take), 유사한 클립, 캐시 파일을 분리하고 프로젝트별로 정리해주는 앱.",
+            "what_to_keep_ko": "대용량 동영상 및 화면 녹화 파일 분석 능력, 그리고 미디어를 빠르게 검토하고 정리하는 스와이프 제스처 방식.",
+            "what_to_change_ko": "일반 사진/연락처 정리가 아닌 영상 제작에 특화하여, 흔들린 컷, 오디오 없는 클립, 미완성 편집본 캐시를 감지하고 프로젝트별 아카이브 기능 제공.",
+            "mobile_use_or_play_ko": "크리에이터가 촬영 후 앱을 실행하면 AI가 비슷한 테이크의 영상들을 묶어 보여주고, 스와이프로 버릴 테이크와 살릴 메인 컷을 빠르게 분류하여 용량을 확보함.",
+            "key_features_ko": [
+              "영상 흔들림 및 숏테이크 자동 감지",
+              "프로젝트/날짜별 미디어 자동 분류",
+              "클라우드 백업 전 임시 압축 및 보관함"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaStore 및 기본 영상 메타데이터(해상도, 길이) 분석 기능을 중심으로 구현하며, 복잡한 영상 편집 기능은 배제하고 정리 용도에만 집중하여 1인 개발 가능.",
+            "strengths_limits_ko": "타겟층이 명확하여 실용성이 높지만, 일반 대중을 대상으로 한 광범위한 확장성보다는 니치 시장에 국한될 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 감성적 큐레이션과 추억 정리에 초점을 맞추어 사용자의 삭제 거부감을 낮추고, 두 번째 아이디어는 탄소발자국이라는 게이미피케이션으로 동기부여를 강화하며, 세 번째 아이디어는 숏폼 크리에이터라는 명확한 타겟층을 위해 영상 특화 정리를 제공합니다. 세 가지 모두 스와이프와 AI 분석이라는 원본의 뼈대를 유지하면서 전혀 다른 사용자 가치(감성, 환경, 생산성)를 제공합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 아이디어는 단순한 공간 확보라는 기능적 가치를 넘어, 사용자의 갤러리 경험 자체를 긍정적으로 재구성한다는 점에서 원본 클리너 앱의 한계인 단순 삭제의 지루함을 가장 우아하게 해결합니다. Android 로컬 환경에서 구현하기 적절하며, 1인 개발자가 차별화된 UX를 선보이기 가장 유리합니다.",
+        "next_questions_ko": [
+          "Android Scoped Storage 정책 제약 하에서 대량의 미디어를 백그라운드 없이 빠르고 안전하게 스캔할 수 있는 최적화 방안은 무엇인가?",
+          "감성적 그룹화(이벤트/시기별)를 로컬 AI 모델 없이 메타데이터(날짜, 위치)와 단순 클러스터링으로 충분히 구현 가능한가?",
+          "사용자가 스와이프 실수로 중요한 추억 파일을 삭제했을 때를 대비한 안전망 구조를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-24T07:00:15+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1836,
+        "candidatesTokenCount": 2031,
+        "totalTokenCount": 6952,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1836
+          }
+        ],
+        "thoughtsTokenCount": 3085,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.toolboxpro.cleaner.storage.ai",
+        "product_kind": "app",
+        "selected_concept_title_ko": "추억 큐레이터: AI 타임캡슐 앨범 정리",
+        "project_goal_and_audience_ko": "스마트폰 갤러리에 쌓인 수많은 사진과 동영상을 단순 삭제의 대상이 아닌, 감성적인 추억의 기록으로 재발견하고 정리하고 싶은 스마트폰 사용자를 위한 모바일 앱입니다. 기기 내 AI를 통해 사진을 이벤트 및 감정별로 묶어 제공함으로써, 사용자는 추억을 회상하며 불필요한 파일을 쉽게 걸러내고 소중한 순간을 안전하게 보관하는 효용을 느낄 수 있습니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 경험인 기기 내(On-Device) 안전한 미디어 처리 방식, 유사 미디어 자동 탐색 기술, 그리고 직관적인 스와이프 제스처 조작 방식을 그대로 계승했습니다. 차별화된 요소로는 단순 저장공간 확보 목적을 감성적 추억 큐레이션 및 타임캡슐 아카이빙으로 전환하여, 파일을 버리는 죄책감 대신 추억을 선별하는 즐거움을 제공합니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하면 AI가 로컬 갤러리의 사진을 분석해 특정 시기나 이벤트 단위로 묶은 '추억 묶음 카드'를 생성합니다. 사용자는 카드를 넘겨보며 사진을 확인하고, 오른쪽 스와이프를 통해 '타임캡슐(영구 보관)'로 지정하거나 왼쪽 스와이프를 통해 '정리(휴지통/삭제 후보)'로 분류합니다. 시스템은 실시간으로 스와이프 방향에 따른 애니메이션과 상태 변경 피드백을 제공하며, 작업 완료 후 확보된 용량과 정리된 추억 리포트를 요약해 보여줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "이벤트 및 감정 기반 AI 미디어 그룹화",
+            "user_action_and_behavior_ko": "사용자가 별도의 조작 없이 앱에 진입하면, 기기 내 미디어를 시간대와 촬영 장소, 유사 시각 패턴을 기준으로 자동으로 묶어 '이번 주 추억 캡슐' 형태의 카드로 화면에 표시합니다. 사용자는 갤러리를 일일이 뒤지지 않고도 의미 있는 단위로 사진을 확인할 수 있습니다.",
+            "practical_implementation_ko": "Android MediaStore API를 통해 로컬 사진의 메타데이터(촬영 날짜, 위치)를 읽어오고, 가벼운 오픈소스 이미지 임베딩/유사도 모델을 온디바이스로 구동하여 의미 있는 클러스터링을 구현합니다."
+          },
+          {
+            "feature_ko": "스와이프 기반 타임캡슐 아카이빙 및 정리",
+            "user_action_and_behavior_ko": "그룹화된 미디어 카드를 좌우로 스와이프하여 직관적으로 처리합니다. 오른쪽으로 스와이프하면 안전한 '타임캡슐 앨범'으로 이동하고, 왼쪽으로 스와이프하면 '삭제 후보'로 분류됩니다. 빠르고 손쉬운 조작으로 정리 피로도를 대폭 낮춥니다.",
+            "practical_implementation_ko": "Jetpack Compose의 Modifier.pointerInput 또는 커스텀 Swipeable 카드 컴포넌트를 활용해 부드러운 제스처 인터랙션을 구현하고, 상태 변경 시 로컬 데이터베이스의 플래그를 즉시 업데이트합니다."
+          },
+          {
+            "feature_ko": "로컬 암호화 비밀 앨범 분리",
+            "user_action_and_behavior_ko": "타임캡슐로 지정된 소중한 사진들은 일반 갤러리 앱에서 쉽게 노출되지 않도록 별도의 암호화된 보관함에 안전하게 격리됩니다. 사용자는 생체 인식이나 비밀번호를 통해 안전하게 접근할 수 있습니다.",
+            "practical_implementation_ko": "내부 파일 시스템의 암호화된 디렉토리를 활용하여 미디어 파일의 바이트를 암호화 저장하고, Android BiometricPrompt API를 연동하여 보안 접근을 제어합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 (추억 캡슐 피드)",
+            "contents_and_actions_ko": "AI가 생성한 이벤트별 추억 카드 목록 표시. 사용자는 카드를 선택하여 상세 스와이프 정리 모드로 진입하거나 전체 용량 요약을 확인."
+          },
+          {
+            "screen_ko": "스와이프 큐레이션 화면",
+            "contents_and_actions_ko": "선택된 캡슐 내의 사진들이 카드 형태로 표시됨. 왼쪽 스와이프(정리/삭제), 오른쪽 스와이프(타임캡슐 보관) 조작 수행. 실시간 진행률 피드백 제공."
+          },
+          {
+            "screen_ko": "타임캡슐 및 정리 완료 요약 화면",
+            "contents_and_actions_ko": "정리가 완료된 후 확보된 저장공간 크기와 보관된 타임캡슐 개수를 시각적으로 요약해 주고, 최종 삭제 전 최종 확인 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android Native(Kotlin 및 Jetpack Compose)를 사용하여 UI의 반응성과 부드러운 제스처 애니메이션을 확보합니다. 로컬 미디어 스캔과 AI 분석은 Kotlin Coroutines와 WorkManager를 활용해 백그라운드 스레드에서 비동기로 처리하여 메인 UI의 멈춤 현상을 방지합니다. 외부 서버와의 통신 없이 100% 온디바이스에서 작동하도록 설계하여 보안성과 프라이버시를 극대화합니다.",
+        "data_and_storage_ko": [
+          "MediaItem 엔티티: 미디어 고유 ID, 파일 경로, 촬영 일시, 위치 정보, AI 클러스터 ID, 보관 상태(일반/타임캡슐/삭제후보)를 포함하며 Room DB에 저장.",
+          "TimeCapsule 엔티티: 캡슐 ID, 생성일, 타이틀, 대표 이미지 경로, 감성 태그 정보를 관리하여 대시보드 피드 구성에 활용.",
+          "로컬 저장소 및 캐시: 원본 미디어 파일은 Android MediaStore 경로를 참조하되, 타임캡슐 항목은 앱 전용 내부 암호화 스토리지로 복사/이동하여 보안 유지."
+        ],
+        "mvp_scope_ko": "MVP 범위는 기기 내 사진을 날짜/위치 메타데이터 기반으로 간단히 그룹화하고, Jetpack Compose 기반의 스와이프 카드를 통해 타임캡슐 보관 및 삭제 후보 분류를 수행하는 핵심 루프 구현에 집중합니다. 정교한 딥러닝 기반 감정 분류나 클라우드 백업 같은 부가 기능은 초기 버전에서 제외하여 1인 개발의 실현 가능성을 높입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 미디어 권한 및 로컬 스캔 모듈 구현",
+            "deliverable_and_check_ko": "MediaStore API를 통해 기기 내 사진 목록을 안전하게 읽어오고 날짜별로 정렬하는 프로토타입 작성. 권한 거부 시 예외 처리 흐름 점검."
+          },
+          {
+            "stage_ko": "2단계: 스와이프 큐레이션 UI 및 인터랙션 구현",
+            "deliverable_and_check_ko": "Jetpack Compose를 이용한 카드 스와이프 제스처 UI 제작. 좌우 스와이프에 따른 상태 변경과 시각적 애니메이션 피드백 정상 작동 확인."
+          },
+          {
+            "stage_ko": "3단계: 타임캡슐 로컬 보관함 및 최종 정리 연동",
+            "deliverable_and_check_ko": "선택된 파일의 상태에 따라 삭제 처리 또는 암호화 보관함 이동 로직 결합. 전체 정리 완료 후 용량 확보 리포트 화면 출력 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자의 선호 패턴을 학습하는 온디바이스 개인화 AI 모델 고도화, 타임캡슐 앨범을 이미지 카드 형태의 웹 링크로 공유하는 기능, 기념일 자동 알림 캘린더 연동 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "기술 위험: 대량의 미디어를 스캔하고 클러스터링할 때 발생하는 메모리 부족 문제와 배터리 소모. Coroutines 페이징과 배치 처리를 통해 최적화 검증 필요.",
+          "기획 불확실성: 사용자가 감성적 큐레이션보다 단순한 빠른 삭제를 더 선호할 가능성 존재. 초기 프로토타입 테스트를 통해 스와이프 조작의 직관성과 만족도 검증 필요.",
+          "원작 정보 한계: 원본 클리너 앱의 내부 AI 분류 알고리즘 세부 사양을 알 수 없으므로, 메타데이터와 간단한 유사도 알고리즘을 결합한 자체 로직으로 대체함."
+        ],
+        "draft_status_ko": "본 문서는 기획 방향과 구조를 정의한 개발 설계 초안이며, 실제 기기에서의 성능 최적화, 대규모 미디어 테스트, 사용자 피드백 반영 과정은 아직 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-24T07:00:37+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 2496,
+        "candidatesTokenCount": 2206,
+        "totalTokenCount": 7806,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2496
+          }
+        ],
+        "thoughtsTokenCount": 3104,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:8ee75175d7f2a848810c": {
+      "app_key": "itch:8ee75175d7f2a848810c",
+      "name": "SHORT CHANGED [Free] [Platformer]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://merdodevs.itch.io/short-changed",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:8ee75175d7f2a848810c",
+        "product_kind": "game",
+        "original_experience_ko": "플레이어의 고정관념과 조작 기대를 의도적으로 배반하며 허를 찌르는 짧은 3D 플랫폼 게임 경험. 스토어 설명에 근거한 사실은 3D 플랫폼 장르이자 플레이어를 혼란스럽게 만든다는 점이며, 구체적인 조작 방식이나 메커니즘은 알려지지 않은 해석의 영역입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에서 3D 플랫폼 장르이며 플레이어를 혼란스럽게 만드는(messes with you) 특성이 있음을 확인함.",
+          "실제 레벨 구성, 조작 체계, 플레이어 허를 찌르는 구체적 연출 방식은 문서화된 정보가 없어 확인 불가함."
+        ],
+        "valuable_elements_ko": [
+          "짧은 플레이 타임 속에서도 유저의 뒤통수를 치는 반전 요소는 모바일 환경의 짧은 몰입 세션에 적합함.",
+          "기존 플랫폼 게임의 물리 법칙이나 레벨 공식을 비틀어 신선한 긴장감을 유발하는 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "방향치 메타 미로",
+            "core_idea_ko": "스테이지 내 특정 트리거를 밟을 때마다 조작 키의 방향이나 중력의 방향이 실시간으로 반전되어 플레이어의 공간 감각을 뒤흔드는 3D 퍼즐 플랫폼 게임.",
+            "what_to_keep_ko": "3D 공간 속에서 플랫폼을 이동하며 플레이어의 예상을 깨는 메타적 심리 흔들기 경험을 계승함.",
+            "what_to_change_ko": "단순한 기습 연출을 탈피하고, 입력 반전과 중력 변화라는 명확한 규칙을 퍼즐 요소와 결합하여 실질적인 플레이 변주를 줌.",
+            "mobile_use_or_play_ko": "모바일 화면 좌측 가상 패드로 이동 중 보석을 획득하자마자 상하 좌우 이동 방향이 180도 반전되어 벽을 타고 거꾸로 걸어가며 탈출구를 찾아야 함.",
+            "key_features_ko": [
+              "실시간 입력 반전 트리거 시스템",
+              "동적 중력 전환 구역",
+              "habit-breaker 퍼즐 레벨 디자인"
+            ],
+            "solo_mvp_and_effort_ko": "유니티 엔진 기반으로 단일 캡슐 캐릭터 컨트롤러와 스크립트 기반 입력 매핑 변환 로직만 구현하여 프로토타입 제작. 상태 관리 구현 난이도가 보통 수준임.",
+            "strengths_limits_ko": "장점은 명확한 규칙 안에서 신선한 혼란을 준다는 점이며, 약점은 모바일 터치 조작 환경에서 방향 반전이 과도한 피로감이나 멀미를 유발할 수 있음."
+          },
+          {
+            "title_ko": "크로노스 리플레이 탈출",
+            "core_idea_ko": "과거 자신의 행동 기록과 협력하거나 이를 방해 요소로 맞닥뜨리며 진행하는 3D 타임루프 플랫폼 게임.",
+            "what_to_keep_ko": "짧고 강렬한 스테이지 구조와 일반적이지 않은 진행 방식을 통해 플레이어의 기억을 역이용하는 재미.",
+            "what_to_change_ko": "임의의 트릭 대신 '시간'과 '분신'이라는 확정적 시스템을 도입하여 공간 기억력을 시험하는 퍼즐 플랫폼으로 발전시킴.",
+            "mobile_use_or_play_ko": "캐릭터를 조작해 첫 번째 루트로 발판을 건넌 뒤 루프가 리셋되면, 과거의 내 잔상이 움직이는 동안 새로운 타이밍에 맞춰 점프하여 협력 통로를 열어야 함.",
+            "key_features_ko": [
+              "위치 및 입력 데이터 프레임 단위 기록/재생",
+              "타임라인 글리치 이벤트 생성기",
+              "공간 기억력 기반 트랩 배치"
+            ],
+            "solo_mvp_and_effort_ko": "트랜스폼 데이터를 배열에 저장하고 재생하는 간단한 리플레이 매니저 구현. 다중 객체 동기화로 인해 개발 공수가 비교적 높음.",
+            "strengths_limits_ko": "장점은 깊이 있는 퍼즐 플레이가 가능하다는 것이며, 약점은 모바일 기기에서 다수의 잔상 오브젝트 렌더링 시 성능 최적화 이슈가 발생할 수 있음."
+          },
+          {
+            "title_ko": "인터페이스 브레이커",
+            "core_idea_ko": "게임 화면 속 UI 요소(가상 버튼, 체력바, 일시정지 메뉴)가 3D 공간 속 물리 객체로 변하여 이를 활용해야만 클리어할 수 있는 메타 액션 플랫폼 게임.",
+            "what_to_keep_ko": "플레이어의 고정관념을 무너뜨리는 메타픽션적 파격과 신선함.",
+            "what_to_change_ko": "배경 세계관 중심의 왜곡에서 벗어나 화면 UI와 3D 월드 간의 경계를 허무는 독창적인 모바일 상호작용 규칙으로 전환.",
+            "mobile_use_or_play_ko": "점프 버튼이 부족해 절벽을 건너지 못할 때, 화면 하단의 가상 점프 버튼을 드래그하여 공중에 발판으로 배치한 뒤 그 위를 밟고 지나감.",
+            "key_features_ko": [
+              "UI 투-월드(UI-to-World) 오브젝트 변환",
+              "인터랙티브 HUD 물리 충돌 처리",
+              "화면 경계 파괴형 메타 퍼즐"
+            ],
+            "solo_mvp_and_effort_ko": "UI Canvas 레이캐스트와 3D 월드 콜라이더를 연동하는 커스텀 UI 상호작용 스크립트 작성. UI/UX 구현 공수가 높음.",
+            "strengths_limits_ko": "장점은 모바일 환경에 특화된 극도로 독창적인 메타 경험을 준다는 점이며, 약점은 직관적인 UX 설계가 실패하면 유저가 조작법을 이해하기 어려움."
+          }
+        ],
+        "concept_comparison_ko": "1안 '방향치 메타 미로'는 입력과 중력 조작을 통해 가장 직관적이면서도 강렬한 혼란을 주어 1인 개발에 적합합니다. 2안 '크로노스 리플레이 탈출'은 깊이 있는 퍼즐성을 제공하나 구현 리소스가 큽니다. 3안 '인터페이스 브레이커'는 모바일 특화 메타성이 돋보이나 UX 설계 난이도가 매우 높습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1안은 원작이 가진 '플레이어를 혼란스럽게 하는' 핵심 경험을 가장 직관적이고 효율적으로 모바일 환경에 구현할 수 있습니다. 단일 컨트롤러 입력값 변환과 간단한 퍼즐 구조만으로도 1인 개발자가 MVP를 검증하기에 가장 리스크가 낮고 개발 타당성이 높습니다.",
+        "next_questions_ko": [
+          "모바일 터치 패드 환경에서 입력 반전이 발생했을 때 플레이어의 조작 스트레스가 재미의 범위를 넘어설지 여부를 테스트할 필요가 있음.",
+          "스테이지 클리어 주기를 어느 정도로 짧게 가져가야 유저가 피로감 없이 메타 변칙을 즐길 수 있을지 검증해야 함."
+        ]
+      },
+      "brief_at": "2026-12-24T07:02:59+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1138,
+        "candidatesTokenCount": 1824,
+        "totalTokenCount": 4692,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1138
+          }
+        ],
+        "thoughtsTokenCount": 1730,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:8ee75175d7f2a848810c",
+        "product_kind": "game",
+        "selected_concept_title_ko": "방향치 메타 미로",
+        "project_goal_and_audience_ko": "스마트폰 환경에서 짧은 호흡으로 즐길 수 있는 3D 퍼즐 플랫폼 게임으로, 고정관념을 깨는 독특한 퍼즐 요소를 선호하는 캐주얼 게이머를 대상으로 합니다. 플레이어는 실시간으로 변하는 조작 체계와 중력에 적응하며 미로를 탈출하는 지적 쾌감과 신선한 재미를 느낍니다.",
+        "source_relation_and_difference_ko": "원작의 '플레이어를 혼란스럽게 만드는 메타적 3D 플랫폼 경험'을 계승하되, 원작의 무작위적 연출에서 벗어나 '입력 반전'과 '중력 변화'라는 명확하고 일관된 규칙을 도입하여 퍼즐성과 플레이 가독성을 높였습니다.",
+        "core_user_experience_ko": "사용자는 화면 좌측의 가상 조이스틱을 드래그하여 캐릭터를 3D 공간상에서 이동시킵니다. 특정 보석 아이템을 획득하거나 트리거 타일에 도달하는 순간, 시스템은 입력 매핑 방향을 반전시키거나 중력 벡터를 회전시킵니다. 플레이어는 급변한 조작법에 당황하면서도 반대 방향으로 조작을 보정하며 탈출구를 향해 나아갑니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 입력 반전 트리거 시스템",
+            "user_action_and_behavior_ko": "플레이어가 특정 트리거 영역에 진입하면 입력 매핑 테이블이 즉시 반전되어 좌우/상하 조작이 역전되고 화면 상단에 경고 효과와 아이콘이 표시됨. 유저는 조작 적응을 강제당하며 색다른 퍼즐 해법을 모색하게 됨.",
+            "practical_implementation_ko": "유니티 C# 스크립트로 Input 모듈의 축 값을 가져올 때 계수(-1)를 곱해주는 래퍼 클래스를 구현하여 입력 값을 실시간 제어."
+          },
+          {
+            "feature_ko": "동적 중력 변환 구역",
+            "user_action_and_behavior_ko": "중력 전환 구역에 진입하면 캐릭터가 벽이나 천장으로 떨어지며 카메라가 부드럽게 회전함. 새로운 시점에서 플랫폼을 탐색해야 함.",
+            "practical_implementation_ko": "Rigidbody 기반 물리 제어를 적용하거나 사용자 정의 중력 벡터 변수를 적용하여 수직 및 수평 이동을 처리."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스테이지 선택 화면",
+            "contents_and_actions_ko": "해금된 스테이지 목록 표시, 터치 시 해당 스테이지로 진입."
+          },
+          {
+            "screen_ko": "인게임 플레이 화면",
+            "contents_and_actions_ko": "3D 미로 뷰, 좌측 가상 조이스틱, 우측 점프/특수 액션 버튼, 상태 변화 알림 UI. 일시정지 및 재시작 기능 제공."
+          },
+          {
+            "screen_ko": "결과 및 클리어 화면",
+            "contents_and_actions_ko": "클리어 시간 및 획득 점수 표시, 다음 스테이지 이동 또는 메인 복귀 버튼."
+          }
+        ],
+        "implementation_approach_ko": "유니티 엔진과 C#을 선택했습니다. 모바일 3D 플랫폼 게임 구현에 있어 풍부한 물리 엔진과 멀티플랫폼 빌드 지원이 강력하기 때문입니다. 핵심 로직은 입력 값을 관리하는 'InputController'와 상태를 변경하는 'MetaRuleManager' 모듈로 분리하여 결합도를 낮추고 유지보수를 용이하게 합니다.",
+        "data_and_storage_ko": [
+          "플레이어 진행 데이터: 스테이지별 클리어 여부, 최고 기록 시간 (PlayerPrefs 또는 로컬 JSON 파일로 앱 내 저장)",
+          "레벨 데이터: 스테이지별 3D 오브젝트 배치 좌표, 트리거 영역 설정값 (ScriptableObject 또는 JSON 직렬화 활용)",
+          "별도의 서버 데이터베이스는 MVP 단계에서 불필요하며 로컬 저장소만 활용함."
+        ],
+        "mvp_scope_ko": "총 3개의 스테이지로 구성된 미로 탈출 프로토타입. 기본 이동, 단일 입력 반전 트리거, 그리고 간단한 보석 획득 메커니즘만 포함합니다. 화려한 그래픽이나 사운드는 배제하고 기본 셰이더와 도형 프리팹을 사용하여 코어 규칙의 재미와 조작감 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 3D 이동",
+            "deliverable_and_check_ko": "유니티 기본 프로젝트 설정, 캡슐 캐릭터와 가상 조이스틱을 통한 3D 이동 확인. 에디터 플레이 테스트로 조작 반응성 검증."
+          },
+          {
+            "stage_ko": "2단계: 입력 반전 및 트리거 로직 구현",
+            "deliverable_and_check_ko": "특정 구역 진입 시 입력 값이 반전되는 스크립트 작성 및 적용. 반전 상태에서 캐릭터 이동 방향이 정확히 역전되는지 시각적으로 확인."
+          },
+          {
+            "stage_ko": "3단계: 레벨 디자인 및 UI 결합",
+            "deliverable_and_check_ko": "3개의 샘플 스테이지 제작, UI(시작/일시정지/클리어) 연동 후 빌드 및 모바일 단말기 구동 테스트."
+          }
+        ],
+        "possible_extensions_ko": "다양한 형태의 반전 규칙(예: 좌우만 반전, 상하만 반전, 시간 제한 반전 등) 추가, 캐릭터 스킨 커스텀, 유저가 직접 만드는 레벨 에디터 기능.",
+        "risks_and_open_decisions_ko": [
+          "모바일 터치 조작 시 입력 반전이 과도한 멀미나 플레이어의 극심한 스트레스를 유발할 수 있으므로, 반전 지속 시간과 시각적 피드백의 강도를 프로토타입 테스트를 통해 조정해야 함.",
+          "원작의 구체적인 메커니즘을 알 수 없으므로, 자체 설계한 규칙이 모바일 환경에서 직관적으로 다가가는지 실제 유저 테스트를 통해 검증이 필요함."
+        ],
+        "draft_status_ko": "본 문서는 '방향치 메타 미로' 기획을 바탕으로 작성된 모바일 개발 설계 초안이며, 실제 구현·플레이테스트 및 성능 측정이 완료되지 않은 제안 상태입니다."
+      },
+      "plan_at": "2026-12-24T07:03:21+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 1738,
+        "candidatesTokenCount": 1634,
+        "totalTokenCount": 6151,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1738
+          }
+        ],
+        "thoughtsTokenCount": 2779,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:90c85a7cc23b088a7953": {
+      "app_key": "itch:90c85a7cc23b088a7953",
+      "name": "Ganimet [Free] [Action]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ceangames.itch.io/ganimet",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:90c85a7cc23b088a7953",
+        "product_kind": "game",
+        "original_experience_ko": "스토어 소개와 AI 해석에 따르면, 웹 브라우저 기반으로 끝없이 이어지는 던전을 탐험하며 대시와 슬래시 액션으로 적을 처치하고 전리품을 파밍하는 고속 던전 크롤러 게임입니다. 빠른 속도감의 대시 이동과 반복 플레이가 핵심 경험으로 추정되나, 상세한 전투 규칙이나 시스템은 미확정 상태입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 'Dash, slash and loot your way down an endless dungeon. Free, right in your browser.' 문구로 대시, 슬래시, 전리품 획득, 끝없는 던전 탐험 요소가 확인됨.",
+          "한계점: 웹 브라우저 환경 외에 구체적인 게임 엔진, 입력 방식, 적의 종류, 아이템 효과, 성장 및 저장 시스템에 대한 정보가 전혀 없음."
+        ],
+        "valuable_elements_ko": [
+          "짧은 호흡으로 즐기는 '대시와 슬래시' 중심의 직관적이고 빠른 액션 루프.",
+          "끝없는 던전 구조를 통한 반복 도전과 보상 획득의 몰입감."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "섀도우 대시: 로그 런",
+            "core_idea_ko": "세로 화면 터치 및 스와이프 조작으로 캐릭터가 자동으로 전진하며 대시와 슬래시로 적을 베고 보상을 얻는 모바일 최적화 하이브리드 액션 로그라이크 게임입니다.",
+            "what_to_keep_ko": "끝없는 던전 돌파와 대시 및 슬래시를 통한 고속 액션의 쾌감을 그대로 계승합니다.",
+            "what_to_change_ko": "복잡한 키보드 조작 대신 스와이프 방향 지정 대시 및 자동 슬래시 시스템을 도입하여 모바일 터치 피로도를 낮추고 직관성을 높입니다.",
+            "mobile_use_or_play_ko": "화면을 좌우로 스와이프하여 적의 공격을 회피하고 대시로 적을 관통해 처치한 뒤, 드랍된 전리품을 회수하며 다음 층으로 내려가는 흐름입니다.",
+            "key_features_ko": [
+              "스와이프 방향 지정 대시 및 슬래시 시스템",
+              "무한 층수 하향식 던전 루프 구조",
+              "적 처치 및 전리품 기반 즉시 장비 강화"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑뷰 단일 화면에서 그리드 기반 적 배치와 충돌 판정을 구현하며, 미니멀한 픽셀 아트를 사용하여 리소스 제작 부담을 최소화합니다.",
+            "strengths_limits_ko": "모바일 환경에 최적화된 직관적인 조작감을 제공하나, 원작의 자유로운 이동 액션에 비해 조작의 자율성이 다소 제한될 수 있습니다."
+          },
+          {
+            "title_ko": "타임 투 대시: 리듬 슬래시",
+            "core_idea_ko": "던전 탐험과 리듬 게임 요소를 결합하여, 배경 음악의 박자에 맞춰 대시와 슬래시를 입력해야만 적을 처치하고 깊은 층으로 진행할 수 있는 독창적 액션 게임입니다.",
+            "what_to_keep_ko": "던전 돌파 과정에서의 끊임없는 적 처치와 전리품 획득이라는 핵심 재미를 유지합니다.",
+            "what_to_change_ko": "단순한 실시간 액션에서 벗어나 비트 매칭 시스템을 도입하여 타이밍 맞추기의 손맛과 전략성을 대폭 강화합니다.",
+            "mobile_use_or_play_ko": "배경 음악의 비트에 맞춰 화면을 탭하여 대시 공격을 수행하고, 정확한 타이밍에 슬래시 판정이 성공하면 보상 배율이 증가하는 플레이 흐름입니다.",
+            "key_features_ko": [
+              "비트 싱크 기반 대시 및 공격 판정",
+              "리듬 성공 시 드랍 아이템 품질 상승",
+              "음악 장르별 던전 테마 변화"
+            ],
+            "solo_mvp_and_effort_ko": "사운드 매니저와 타이밍 판정 로직이 핵심이며, 시각적 연출은 최소화하고 사운드 피드백 중심의 프로토타입을 1인이 빠르게 구현 가능합니다.",
+            "strengths_limits_ko": "일반적인 액션 게임과 차별화되는 강한 몰입감을 주나, 리듬 게임에 피로감을 느끼는 사용자층에게는 진입 장벽이 될 수 있습니다."
+          },
+          {
+            "title_ko": "로비 앤 런: 패스파인더 던전",
+            "core_idea_ko": "대시와 슬래시 액션에 카드 및 스킬 조합 요소를 결합하여, 던전 진행 중에 스킬 카드를 선택해 자신만의 대시 콤보를 완성하는 전략 액션 게임입니다.",
+            "what_to_keep_ko": "끝없는 던전을 내려가며 적을 물리치고 전리품으로 강해지는 루프 구조를 계승합니다.",
+            "what_to_change_ko": "순수 컨트롤 위주의 액션에서 탈피해, 대시 횟수와 슬래시 범위, 전리품 드랍률을 변화시키는 스킬 덱 빌딩 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "던전 방에 진입할 때마다 주어지는 3개의 스킬 카드 중 하나를 선택해 대시 능력을 강화하고, 강화된 대시로 다수의 적을 일격에 소탕하는 흐름입니다.",
+            "key_features_ko": [
+              "랜덤 스킬 카드 선택을 통한 대시 콤보 빌드",
+              "전리품을 재화로 변환하는 상점 시스템",
+              "끝없는 던전 층수별 난이도 스케일링"
+            ],
+            "solo_mvp_and_effort_ko": "UI와 카드 시스템 데이터 구조 설계가 핵심이며, 액션 로직은 단순하게 유지하고 카드 조합의 시너지 검증에 개발을 집중합니다.",
+            "strengths_limits_ko": "리플레이성이 높고 깊이 있는 성취감을 제공하나, 액션과 카드 시스템 간의 밸런스 조정에 상당한 테스트 시간이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 모바일 최적화 조작감에 집중한 직관적인 터치 액션이며, 두 번째는 리듬 타이밍을 결합해 독창성을 높였고, 세 번째는 카드 빌딩 요소를 더해 전략적 깊이를 확장했습니다. 첫 번째는 대중성과 개발 용이성 면에서 유리하나 평범할 수 있고, 두 번째와 세 번째는 개성이 뚜렷하나 타겟 유저층이 좁아지거나 밸런스 작업이 가중될 위험이 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 '대시와 슬래시'라는 빠르고 직관적인 액션 경험을 모바일 터치 환경에 가장 자연스럽고 무리 없이 이식할 수 있기 때문입니다. 스와이프 기반 조작은 1인 개발 시 구현 난이도가 낮고, 핵심 루프의 재미를 빠르게 검증할 수 있는 MVP 제작에 가장 적합합니다. 다만 단조로움을 피하기 위해 적 패턴의 다양화라는 과제가 남습니다.",
+        "next_questions_ko": [
+          "스와이프 조작 시 플레이어가 느끼는 조작 지연(Input Latency)을 최소화할 수 있는가?",
+          "모바일 화면에서 1분 미만의 짧은 플레이 타임 동안 충분한 타격감을 줄 수 있는 시각/청각적 피드백 요소는 무엇인가?",
+          "절차적 던전 생성 시 방과 방 사이의 이동 구조가 모바일 세로 화면에서 시각적으로 답답하지 않은가?"
+        ]
+      },
+      "brief_at": "2026-12-24T07:07:17+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1266,
+        "candidatesTokenCount": 1932,
+        "totalTokenCount": 6077,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1266
+          }
+        ],
+        "thoughtsTokenCount": 2879,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:90c85a7cc23b088a7953",
+        "product_kind": "game",
+        "selected_concept_title_ko": "섀도우 대시: 로그 런",
+        "project_goal_and_audience_ko": "출퇴근 시간이나 짧은 휴식 시간에 한 손으로 몰입감 있는 액션을 즐기고 싶은 모바일 게이머를 위한 하이브리드 액션 로그라이크 게임입니다. 복잡한 가상 패드 조작의 피로감을 없애고, 직관적인 스와이프 조작만으로 고속 대시와 전투의 쾌감을 제공하여 짧은 플레이 타임 속에서도 높은 몰입감과 성취감을 느낄 수 있도록 합니다.",
+        "source_relation_and_difference_ko": "원작의 '끝없는 던전 탐험'과 '대시 및 슬래시를 통한 고속 액션의 쾌감'이라는 핵심 경험을 충실히 계승했습니다. 차별점으로는 PC 웹 브라우저의 키보드 조작 방식을 모바일 터치 환경에 맞춰 과감히 배제하고, 스와이프 방향 지정 대시와 자동 슬래시 메커니즘을 도입하여 모바일 특유의 조작 편의성을 극대화한 점입니다.",
+        "core_user_experience_ko": "사용자가 세로 화면의 임의의 지점을 터치 후 원하는 방향으로 스와이프하면 캐릭터가 해당 방향으로 순간 대시하며 경로 상의 적을 자동으로 베어냅니다. 적이 처치되면서 드랍되는 전리품은 캐릭터가 지나갈 때 자동으로 회수되며, 층 하단에 도달하거나 모든 적을 소탕하면 다음 층의 던전으로 자동 진입합니다. 타격감 있는 사운드와 시각적 이펙트가 즉각적인 피드백으로 제공됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "스와이프 방향 지정 대시 및 자동 슬래시",
+            "user_action_and_behavior_ko": "사용자가 화면을 특정 방향으로 스와이프하면 캐릭터가 대시 상태로 이동하며 적 충돌 시 자동 슬래시 데미지를 입힙니다. 회피와 공격이 동시에 이루어져 플레이어의 생존력과 속도감이 높아집니다.",
+            "practical_implementation_ko": "터치 시작 좌표와 종료 좌표의 벡터를 계산하여 4방향 또는 8방향 벡터 중 가장 가까운 축을 판정하고, 캐릭터의 이동 컴포넌트에 힘(Velocity)을 가해 대시 상태를 구현합니다."
+          },
+          {
+            "feature_ko": "무한 층수 하향식 던전 루프",
+            "user_action_and_behavior_ko": "플레이어가 아래로 내려갈수록 난이도가 상승하는 절차적 생성 던전 구조로, 매 판마다 새로운 방 배치와 적 배치를 경험하여 반복 플레이의 재미를 줍니다.",
+            "practical_implementation_ko": "사전 제작된 방(Room) 모듈 템플릿을 무작위로 조합하여 층을 생성하고, 방 내부에 적 스폰 포인트를 지정하여 런타임에 동적으로 적 오브젝트를 배치합니다."
+          },
+          {
+            "feature_ko": "즉시 장비 및 스탯 강화 시스템",
+            "user_action_and_behavior_ko": "적 처치 시 획득하는 골드나 재화로 던전 내 상점이나 클리어 보상 창에서 즉시 공격력, 이동 속도, 대시 쿨타임 등을 강화할 수 있습니다.",
+            "practical_implementation_ko": "플레이어 상태 관리 클래스(PlayerStats)를 두어 재화 증감에 따라 스탯 배율을 즉시 반영하고, UI 팝업을 통해 직관적인 선택지를 제공합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 화면",
+            "contents_and_actions_ko": "게임 시작 버튼, 누적 재화 확인, 캐릭터 기본 스탯 확인 및 간단한 영구 강화 메뉴 접근."
+          },
+          {
+            "screen_ko": "던전 플레이 화면",
+            "contents_and_actions_ko": "세로 탑뷰 시점의 던전 내부, 플레이어 및 적 표시, 현재 층수 및 체력 UI, 스와이프 입력 영역."
+          },
+          {
+            "screen_ko": "층 클리어 / 보상 선택 화면",
+            "contents_and_actions_ko": "층 클리어 시 무작위 3가지 버프/아이템 중 하나를 선택하여 다음 층으로 진행."
+          },
+          {
+            "screen_ko": "결과 화면",
+            "contents_and_actions_ko": "사망 시 도달한 층수, 획득 재화 요약, 로비로 돌아가기 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "2D 모바일 게임 제작에 최적화된 Unity 엔진과 C# 스크립트를 활용합니다. 가벼운 픽셀 아트를 사용하여 렌더링 부하를 줄이고, 오브젝트 풀링(Object Pooling) 기법을 적용하여 적과 대시 이펙트 생성 시 프레임 드랍을 방지합니다. 크로스 플랫폼 빌드가 용이하며 모바일 터치 이벤트 처리가 직관적입니다.",
+        "data_and_storage_ko": [
+          "플레이어 데이터(최고 층수, 보유 재화, 영구 패시브 레벨): PlayerPrefs 또는 JSON 파일 형태로 로컬 저장소에 안전하게 기록 및 로드합니다.",
+          "던전 템플릿 데이터: JSON 또는 ScriptableObject를 활용하여 방의 구조와 적 스폰 확률 정보를 관리합니다."
+        ],
+        "mvp_scope_ko": "단일 층 무한 반복 형태의 기본 액션 루프 구현, 3종의 기본 적 패턴, 스와이프 대시 및 자동 슬래시 판정, 간단한 재화 획득과 스탯 강화 기능까지만 포함합니다. 사운드와 복잡한 보스전은 MVP 단계에서 제외하여 핵심 조작감과 루프 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 터치 조작 구현",
+            "deliverable_and_check_ko": "Unity 2D 프로젝트 세팅, 화면 터치 및 스와이프 입력 감지 스크립트 작성. 에디터 및 모바일 디바이스에서 스와이프 방향에 따른 캐릭터 이동 및 대시 반응 확인."
+          },
+          {
+            "stage_ko": "2단계: 전투 및 충돌 판정 구현",
+            "deliverable_and_check_ko": "대시 중 적과의 충돌 판정 및 자동 슬래시 데미지 처리, 적의 기본 공격 패턴 구현. 대시와 타격의 연계가 원활한지 확인."
+          },
+          {
+            "stage_ko": "3단계: 던전 루프 및 보상 시스템 연결",
+            "deliverable_and_check_ko": "적 전멸 시 다음 층 이동 및 절차적 방 생성 로직 적용, 재화 드랍 및 즉시 강화 UI 연동. 게임 오버 및 재시작 흐름 완성."
+          }
+        ],
+        "possible_extensions_ko": "다양한 속성을 지닌 특수 보스 몬스터 추가, 대시 횟수를 늘려주는 특수 아티팩트 시스템, 코스튬 및 스킨 수집 요소, 일일 던전 모드 확장.",
+        "risks_and_open_decisions_ko": [
+          "위험 요소: 스와이프 조작이 너무 민감하거나 둔감할 경우 플레이어가 의도하지 않은 방향으로 대시하여 피로도가 증가할 수 있음. 확인 방법: 프로토타입 단계에서 다양한 터치 감도 테스트 진행.",
+          "미확정 규칙: 자동 슬래시가 플레이어에게 너무 수동적으로 느껴질 수 있어 수동 공격 버튼을 추가할지 여부는 플레이테스트 후 결정 과제로 남김."
+        ],
+        "draft_status_ko": "본 문서는 '섀도우 대시: 로그 런' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-24T07:07:38+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 1880,
+        "candidatesTokenCount": 1948,
+        "totalTokenCount": 7069,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1880
+          }
+        ],
+        "thoughtsTokenCount": 3241,
+        "serviceTier": "standard"
+      }
     }
   }
 }

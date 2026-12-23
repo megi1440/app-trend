@@ -19957,6 +19957,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-22"
+    },
+    "apple:6751324795": {
+      "app_key": "apple:6751324795",
+      "name": "The Traitors: Interactive Game",
+      "developer": "Fusebox Games",
+      "source": "apple",
+      "country": "US",
+      "category": "game_rpg",
+      "detail_url": "https://apps.apple.com/us/app/the-traitors-interactive-game/id6751324795?uo=2",
+      "data_date": "2026-12-24",
+      "analysed_at": "2026-12-24T05:56:46+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Welcome to The Traitors: Interactive Game. Enter the castle for a game of trust, deception and strategy, where everyone has something to hide. Form theories, alliances, and rivalries as you fight to reach the End Game. But choose carefully who you trust. Traitors are hiding among you, and every decision could bring you closer to the truth, or make you their next target. TAKE ON THE MISSIONS Each day brings a new action-packed mission designed to test your composure, cunning and ability to work with the players around you. Succeed together to add more gold to the prize pot. BUILD ALLIANCES AND MAKE ENEMIES Get to know the other players, decide who you can trust and form relationships that could help you survive. Share suspicions, gather information and navigate rivalries as the pressure inside the castle grows. FACE THE ROUND TABLE When evening falls, host Vivienne will summon you to The Round Table. Debate the evidence, defend yourself from accusations and decide who you believe should be banished from the game. Will you expose a Traitor, or send an innocent Faithful home? TRUST YOUR INSTINCTS Watch closely. Question everything. The choices you make can shape your relationships, your reputation and your path through the game. Can you conquer The Round Table, survive each night and make it to the End Game?",
+      "analysis": {
+        "app_key": "apple:6751324795",
+        "summary_ko": "The Traitors는 성 안에서 벌어지는 신뢰와 배신, 전략을 다루는 인터랙티브 게임입니다. 플레이어는 매일 미션을 수행하며 동료들과 협력하거나 배신자를 찾아내야 합니다. 라운드 테이블에서의 토론을 통해 배신자를 추방하고 최종 생존을 목표로 합니다.",
+        "features_ko": [
+          "매일 새로운 미션을 통해 협력하고 보상을 획득합니다.",
+          "다른 플레이어와 동맹을 맺거나 의심하며 관계를 형성합니다.",
+          "라운드 테이블에서 토론을 통해 배신자를 추방합니다.",
+          "플레이어의 선택이 관계와 게임 진행에 영향을 미칩니다."
+        ],
+        "noteworthy_ko": "사회적 추리 게임(마피아류)을 인터랙티브 스토리 형식으로 구현한 점이 흥미롭습니다. 플레이어의 선택에 따라 서사가 달라지는 구조는 몰입감을 높이는 데 효과적입니다.",
+        "development_ko": "분기형 스토리 시스템과 플레이어 간의 관계 데이터 관리 시스템이 핵심입니다. 미션 콘텐츠 제작 부담이 크며, 토론 로직의 밸런스를 맞추는 것이 중요합니다. 테스트 시 다양한 선택지에 따른 시나리오 분기 검증이 필요합니다.",
+        "idea_ko": "플레이어의 성향을 분석하여 게임 내에서 자동으로 어울리는 동맹을 추천해주는 시스템을 도입하는 것이 적합합니다.",
+        "highlights_ko": [
+          "신뢰와 배신을 테마로 한 심리 추리 게임입니다.",
+          "플레이어의 선택이 게임의 결말과 관계에 영향을 미칩니다."
+        ],
+        "systems_ko": [
+          "분기형 스토리 관리 시스템",
+          "플레이어 관계 및 신뢰도 데이터 관리",
+          "투표 및 추방 로직",
+          "미션 진행 및 보상 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "복잡한 시나리오 분기 설계와 플레이어 간의 상호작용 로직을 구현하는 것은 개인 개발자에게 매우 높은 난도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 스토리 분기 시스템",
+            "투표 및 추방 로직"
+          ],
+          "defer": [
+            "멀티플레이어 연동",
+            "복잡한 미션 시스템"
+          ],
+          "risks": [
+            "스토리 분기 설계의 복잡성",
+            "플레이어의 선택에 따른 논리적 오류 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "심리 분석 노트",
+            "concept": "플레이어가 다른 캐릭터와 대화한 내용을 기록하고, 배신자일 확률을 추론해주는 노트 기능입니다.",
+            "first_step": "대화 키워드를 저장하고 확률을 계산하는 간단한 데이터베이스를 구현합니다."
+          },
+          {
+            "title": "비밀 메시지 시스템",
+            "concept": "특정 캐릭터에게만 비밀 메시지를 보내 동맹을 제안하거나 정보를 교환하는 기능입니다.",
+            "first_step": "메시지 전송 및 수신 UI를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "인터랙티브 스토리텔링과 게임 내 논리 구조를 설계하는 법을 배우기에 좋습니다. 다만, 방대한 시나리오 작성이 필요하므로 짧은 단편부터 시작하는 것을 추천합니다.",
+        "source_limitations_ko": "멀티플레이어 지원 여부나 AI 캐릭터의 행동 로직 등 구체적인 시스템 사양은 확인되지 않습니다.",
+        "name": "The Traitors: Interactive Game",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/the-traitors-interactive-game/id6751324795?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-24"
+    },
+    "google:com.tripledot.blockflow": {
+      "app_key": "google:com.tripledot.blockflow",
+      "name": "Smash Party! - 3D Puzzle",
+      "developer": "Tripledot Studios Limited",
+      "source": "google",
+      "country": "JP",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.tripledot.blockflow&hl=ja&gl=JP",
+      "data_date": "2026-12-24",
+      "analysed_at": "2026-12-24T05:58:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "さあ、最高に楽しいスマッシュパーティーへようこそ！ 大砲を構え、完璧なショットを狙って、色とりどりの積み木を、空飛ぶ缶、転がる干し草の山、粉々に砕けるジャム瓶が飛び交う、まさに祝祭の場へと変えましょう。一撃ごとに爽快な連鎖反応が起こり、積み木全体が崩れ落ちるかもしれません。 各レベルは、遊び心あふれる 3D 物理パズルです。弱点を見つけ、ターゲットを選び、パーティーボールを積み木に撃ち込みましょう。一撃で壮大な崩壊が始まり、難易度の高いレベルでは、慎重な狙いと巧みなパズル解決が求められます。 ビッグボールやマシンガンなど、様々な大砲モードでパーティーを盛り上げましょう。巧妙に作られた構造物を破壊し、物が跳ねたり転がったりする様子を眺め、物理法則に基づいた連鎖反応の驚きを楽しみましょう。 風船、ガーランド、プレゼント、そして楽しいパーティーカラーで彩られた、明るい裏庭のパーティーに飛び込みましょう。シンプルなエイム＆シュート操作と短いレベル構成で、『スマッシュパーティー！』は誰でも簡単にプレイでき、マスターすればするほど爽快なショットが楽しめます。 ゲームの特徴 - カラフルな大砲で狙いを定めて、撃って、ぶち壊そう！ - 爽快な物理演算に基づいた破壊と連鎖反応 - 巧妙な 3D パズルレベルと積み重ねられた障害物を倒そう！ - 缶、ジャム瓶、干し草の束など、破壊できる障害物がたくさん！ - ビッグボールとマシンガンの大砲モード - 風船やガーランドで彩られた、明るいパーティーシーン - シンプルな操作で、精密射撃の爽快感を味わえる！ - 楽しいアニメーションとカラフルな 3D グラフィック - いつでも気軽に楽しめるクイックレベル 大砲に弾を装填し、ターゲットを積み上げ、パーティーの準備は万端！ さあ、狙いを定めて、スマッシュパーティーで楽しい時間を過ごそう！",
+      "analysis": {
+        "app_key": "google:com.tripledot.blockflow",
+        "summary_ko": "대포를 조준하여 다양한 3D 물체들을 쏘고 연쇄 반응을 통해 구조물을 파괴하는 물리 퍼즐 게임입니다. 플레이어는 정교한 사격으로 장애물을 무너뜨리며 쾌감을 느낄 수 있습니다. 짧은 레벨 구성으로 누구나 쉽게 즐길 수 있는 캐주얼한 경험을 제공합니다.",
+        "features_ko": [
+          "대포를 조준하고 발사하여 3D 구조물을 파괴합니다.",
+          "물리 엔진을 기반으로 한 연쇄 반응과 파괴 효과를 구현합니다.",
+          "다양한 3D 모델로 구성된 퍼즐 레벨을 해결합니다.",
+          "빅볼과 머신건 등 특수 대포 모드를 제공합니다.",
+          "간단한 조작으로 정밀 사격의 재미를 극대화합니다."
+        ],
+        "noteworthy_ko": "물리 기반의 파괴 연쇄 반응이 핵심 재미 요소로, 오브젝트 간의 충돌 판정과 물리 시뮬레이션의 최적화가 중요합니다. 1인 개발 시 물리 엔진의 설정을 조정하여 파괴의 쾌감을 극대화하는 것이 흥미로운 도전 과제가 될 것입니다.",
+        "development_ko": "물리 엔진(Unity PhysX 등)을 활용한 오브젝트 충돌 및 파괴 구현이 핵심입니다. 콘텐츠 제작 측면에서는 다양한 3D 모델링과 레벨 디자인이 필요하며, 물리 연산 부하를 고려한 최적화가 중요합니다. 밸런스 테스트를 통해 사격의 난이도와 파괴의 만족도를 조정해야 합니다.",
+        "idea_ko": "파괴된 파편을 수집하여 새로운 대포를 제작하는 파밍 요소를 결합한 물리 퍼즐 게임.",
+        "highlights_ko": [
+          "물리 법칙에 따른 시각적 쾌감이 강조된 3D 파괴 퍼즐.",
+          "다양한 대포 모드와 장애물로 레벨마다 새로운 전략 요구."
+        ],
+        "systems_ko": [
+          "물리 엔진 기반 충돌 및 파괴 시스템",
+          "대포 조준 및 발사 제어 시스템",
+          "레벨 데이터 관리 및 스테이지 로딩 시스템",
+          "UI 및 게임 상태 관리 시스템",
+          "오브젝트 풀링을 통한 성능 최적화 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 기본적인 파괴 구현은 가능하나, 다양한 오브젝트가 얽힌 레벨 디자인과 물리 연산의 안정성을 확보하는 데 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "대포 발사 및 조준 메커니즘",
+            "기본 물리 파괴 환경",
+            "레벨 클리어 판정 시스템"
+          ],
+          "defer": [
+            "다양한 특수 대포 모드",
+            "복잡한 파티클 효과"
+          ],
+          "risks": [
+            "물리 연산으로 인한 성능 저하",
+            "의도치 않은 물리 버그 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "파편 수집가",
+            "concept": "파괴된 오브젝트의 파편을 모아 대포를 업그레이드하는 시스템입니다. 파괴의 결과물이 다음 성장의 자원이 됩니다.",
+            "first_step": "파괴 시 파편 오브젝트가 생성되고 이를 수집하는 로직 구현."
+          },
+          {
+            "title": "중력 반전 퍼즐",
+            "concept": "특정 구역에서 중력이 반전되어 물체가 위로 솟구치는 기믹을 추가합니다. 일반적인 물리 퍼즐에 공간적 변수를 더합니다.",
+            "first_step": "특정 영역 진입 시 오브젝트의 중력 방향을 변경하는 트리거 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임의 기초를 다지기에 적합합니다. 오브젝트 간의 상호작용을 통해 재미를 만드는 방법을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 물리 엔진 종류나 레벨 생성 방식이 명시되지 않았습니다. 외부 서비스 연동이나 인앱 결제 기능에 대한 정보는 없습니다.",
+        "name": "Smash Party! - 3D Puzzle",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.tripledot.blockflow&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 87,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-24"
     }
   }
 }

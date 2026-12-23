@@ -38989,6 +38989,373 @@
         "thoughtsTokenCount": 4204,
         "serviceTier": "standard"
       }
+    },
+    "apple:1538761576": {
+      "app_key": "apple:1538761576",
+      "name": "OTP",
+      "developer": "2Stable",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/otp/id1538761576?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1538761576",
+        "product_kind": "app",
+        "original_experience_ko": "온라인 계정 보호를 위한 2단계 인증(2FA) 코드 생성 및 오프라인 보안 저장, 위젯 기반 빠른 접근 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 iCloud 암호화 백업, 오프라인 코드 생성, 계정 그룹화 및 공유, 위젯 지원, 멀티 임포트 기능이 확인됨.",
+          "구체적인 암호화 알고리즘의 명칭이나 데이터 임포트 시의 세부 보안 검증 방식 등은 스토어 설명만으로 확인 불가함."
+        ],
+        "valuable_elements_ko": [
+          "네트워크가 없는 오프라인 환경에서도 안정적으로 2단계 인증 코드를 생성하는 핵심 기능",
+          "홈 화면 위젯을 통해 앱을 직접 열지 않고 빠르게 코드를 확인하는 편의성",
+          "다양한 플랫폼의 계정을 일목요연하게 분류하고 관리하는 그룹화 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "팀세이프 패스 (TeamSafe 2FA)",
+            "core_idea_ko": "소규모 팀이나 가족이 공유하는 공용 서비스 계정의 2FA 코드를 안전하게 공유하고 권한을 관리할 수 있는 협업형 인증 앱.",
+            "what_to_keep_ko": "오프라인 기반의 TOTP 코드 생성 및 홈 화면 위젯을 통한 즉시 접근 편의성을 그대로 계승함.",
+            "what_to_change_ko": "개인 단독 저장 방식에서 벗어나, 암호화된 키 기반의 선택적 그룹 공유 및 접근 권한 승인 플로우를 추가함.",
+            "mobile_use_or_play_ko": "사용자가 앱 실행 후 공유 그룹을 선택하고, 팀원의 인증 요청에 대해 관리자가 생체 인식을 통해 권한을 승인하면 대상 코드가 즉시 동기화됨.",
+            "key_features_ko": [
+              "그룹별 암호화 키 교환 및 E2EE 보안 공유",
+              "관리자 승인 기반의 접근 권한 제어",
+              "실시간 위젯 연동 및 오프라인 캐시",
+              "타 인증 앱 일괄 임포트 기능"
+            ],
+            "solo_mvp_and_effort_ko": "개인용 토트피 생성 로직에 로컬 암호화 저장소를 결합하고, P2P 혹은 경량화된 중계 서버를 통한 암호화 키 전달 구조를 구현하는 수준으로 1인 개발 가능.",
+            "strengths_limits_ko": "소규모 협업 환경에서 큰 효용을 제공하지만, 키 공유 과정에서의 보안 신뢰성 확보와 서버 관리 부담이 존재함."
+          },
+          {
+            "title_ko": "콘텍스트 시큐어 (Context 2FA)",
+            "core_idea_ko": "사용자의 위치, Wi-Fi 네트워크 등 주변 환경 컨텍스트를 인식하여 안전한 장소에서는 인증을 간소화하고 위험 지역에서는 추가 보안을 요구하는 스마트 인증 앱.",
+            "what_to_keep_ko": "강력한 로컬 암호화 및 다중 계정 지원, 빠른 접근 흐름을 유지함.",
+            "what_to_change_ko": "단순한 수동 코드 확인에서 벗어나, 기기의 위치 및 네트워크 상태에 따라 보안 규칙이 동적으로 변하는 자동화 규칙을 결합함.",
+            "mobile_use_or_play_ko": "사용자가 특정 안전 Wi-Fi에 접속 중일 때는 위젯이 자동 인증 상태를 표시하고, 미지의 네트워크 진입 시 생체 인증을 재요구함.",
+            "key_features_ko": [
+              "위치 및 Wi-Fi 기반 보안 컨텍스트 필터링",
+              "상황별 자동 인증 규칙 설정",
+              "오프라인 비상 해제 모드",
+              "강화된 생체 보안 잠금"
+            ],
+            "solo_mvp_and_effort_ko": "Android 위치 및 네트워크 권한을 활용한 조건 분기 로직과 기존 TOTP 생성기를 결합하며, OS 권한 처리의 예외 상황 대응에 집중하여 개발 가능.",
+            "strengths_limits_ko": "사용자 편의성이 극대화되나, OS의 백그라운드 위치 권한 정책 및 프라이버시 우려를 해소해야 하는 과제가 있음."
+          },
+          {
+            "title_ko": "세이프리듬 (SafeRhythm 2FA)",
+            "core_idea_ko": "계정 보안 상태를 시각적 리포트와 주간 점검 챌린지 형태로 제공하여 사용자가 자연스럽게 보안 습관을 기를 수 있도록 돕는 유틸리티 앱.",
+            "what_to_keep_ko": "다양한 플랫폼 계정 연동, 대량 임포트, 직관적인 계정 관리 기능을 계승함.",
+            "what_to_change_ko": "단순 목록 나열형 UI에서 벗어나 보안 점수 대시보드, 정기 비밀번호 변경 리마인더, 보안 체크리스트 요소를 결합함.",
+            "mobile_use_or_play_ko": "앱을 실행하면 전체 계정의 보안 건강도가 점수로 표시되며, 취약한 계정 발견 시 즉시 개선 가이드와 리마인더를 설정할 수 있음.",
+            "key_features_ko": [
+              "계정별 보안 등급 시각화 대시보드",
+              "정기 보안 점검 알림 및 리마인더",
+              "보안 퀴즈 및 체크리스트 가이드",
+              "직관적인 백업 및 복원 관리"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 데이터베이스에 보안 메타데이터를 추가하고 UI 대시보드와 알림 스케줄러를 구현하는 난이도 낮은 구조로 1인 개발에 최적화됨.",
+            "strengths_limits_ko": "접근성이 높고 구현이 안정적이지만, 핵심 기능인 2FA 본질 외의 부가 요소가 본질을 흐리지 않도록 균형을 잡아야 함."
+          }
+        ],
+        "concept_comparison_ko": "1안은 팀 협업 및 공유 기능으로 확장성이 높으나 보안 아키텍처 설계가 복잡하고, 2안은 컨텍스트 기반 자동화로 편리하지만 권한 이슈가 크며, 3안은 시각적 보안 관리와 습관 형성에 초점을 맞춰 구현 안정성과 실용성이 높음.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본 스토어의 그룹 관리 및 공유 언급에서 착안하여, 단순 개인용 도구를 넘어 소규모 팀과 가족의 실질적 협업 보안 니즈를 충족하는 방향이 원본의 장점을 가장 확장성 있게 계승하기 때문이며, 로컬 암호화와 선택적 공유 구조로 1인 개발 MVP 구현이 가능함.",
+        "next_questions_ko": [
+          "그룹 간 암호화 키 공유 시 사용자가 직관적으로 이해할 수 있는 보안 검증 UX는 무엇인가?",
+          "서버 인프라 비용을 최소화하면서 안전한 동기화를 유지할 수 있는 최소한의 아키텍처는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:24:33+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 1704,
+        "candidatesTokenCount": 1498,
+        "totalTokenCount": 7094,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1704
+          }
+        ],
+        "thoughtsTokenCount": 3892,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1538761576",
+        "product_kind": "app",
+        "selected_concept_title_ko": "팀세이프 패스 (TeamSafe 2FA)",
+        "project_goal_and_audience_ko": "소규모 팀, 스타트업, 또는 공용 가전 및 OTT 계정을 함께 사용하는 가족 구성원을 위한 협업형 2단계 인증(2FA) 앱입니다. 여러 사람이 공유하는 서비스에 로그인할 때 매번 담당자에게 연락해 인증 코드를 물어보거나 마스터 키를 통째로 공유하는 보안 위험을 해결하고, 안전하고 투명한 권한 기반 코드 접근 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 강력한 장점인 오프라인 기반 TOTP 코드 생성 알고리즘과 홈 화면 위젯을 통한 즉시 접근성은 그대로 계승합니다. 차별점으로는 기존의 '개인 단독 저장' 모델에서 탈피하여, 소규모 그룹 간에 암호화된 키를 안전하게 분배하고 관리자의 승인 플로우를 거쳐 코드를 조회할 수 있는 협업 메커니즘을 결합한 점입니다.",
+        "core_user_experience_ko": "사용자는 앱을 실행하여 자신이 속한 그룹의 계정 목록을 확인합니다. 특정 서비스 로그인 시 2FA 코드가 필요할 때, 권한이 있는 사용자는 즉시 코드를 조회하거나 관리자에게 일회성 접근 요청을 보낼 수 있습니다. 관리자는 푸시 알림을 통해 생체 인식을 거쳐 이를 승인하고, 승인 즉시 대상 코드가 표시됩니다. 홈 화면 위젯을 통해 자주 쓰는 그룹의 코드를 빠르게 확인할 수도 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "그룹별 암호화 키 교환 및 E2EE 보안",
+            "user_action_and_behavior_ko": "그룹 생성 시 대칭/비대칭 암호화 키 쌍이 생성되며, 공유된 멤버들 사이에서만 복호화 가능한 구조로 계정 시크릿이 동기화됩니다. 서버에는 암호화된 블롭만 저장됩니다.",
+            "practical_implementation_ko": "AES-256 및 RSA 암호화 라이브러리를 활용하고, 기기 내 로컬 저장소에는 암호화된 상태로 안전하게 보관합니다."
+          },
+          {
+            "feature_ko": "관리자 승인 기반 접근 제어",
+            "user_action_and_behavior_ko": "일반 팀원이 코드 조회를 요청하면 관리자에게 실시간 알림이 전송되고, 관리자가 생체 인증으로 승인해야만 일정 시간 동안 코드가 노출됩니다.",
+            "practical_implementation_ko": "경량 푸시 알림 및 로컬 상태 플래그를 연동하여 요청-승인 흐름을 구현합니다."
+          },
+          {
+            "feature_ko": "오프라인 캐시 및 TOTP 생성",
+            "user_action_and_behavior_ko": "인터넷이 연결되지 않은 환경에서도 기기 내부에 안전하게 캐시된 시크릿을 기반으로 30초마다 갱신되는 TOTP 코드를 독립적으로 생성합니다.",
+            "practical_implementation_ko": "표준 RFC 6238 TOTP 알고리즘을 구현한 로컬 모듈을 탑재하여 오프라인 상황에서도 원활하게 동작하도록 합니다."
+          },
+          {
+            "feature_ko": "타 인증 앱 데이터 일괄 임포트",
+            "user_action_and_behavior_ko": "기존에 사용하던 인증 앱의 마이그레이션 QR 코드나 백업 파일을 스캔하여 팀 계정으로 손쉽게 일괄 가져오기 할 수 있습니다.",
+            "practical_implementation_ko": "카메라 모듈을 통한 QR 코드 스캔 및 otpauth:// URI 파싱 로직을 구현하여 기존 계정 정보를 이관합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "마스터 보안 및 온보딩 화면",
+            "contents_and_actions_ko": "앱 최초 실행 시 비밀번호 및 생체 인증 등록, 마스터 키 백업 구문 생성 및 보안 안내 제공."
+          },
+          {
+            "screen_ko": "그룹 및 계정 대시보드 화면",
+            "contents_and_actions_ko": "사용자가 속한 그룹 탭, 각 그룹 내 서비스 계정 카드 리스트, 남은 유효 시간 프로그레스 바 표시."
+          },
+          {
+            "screen_ko": "권한 요청 및 관리자 승인 화면",
+            "contents_and_actions_ko": "코드 조회 요청 시 발생하는 모달 대화상자, 관리자의 수신함에서 생체 인증 후 승인 처리."
+          },
+          {
+            "screen_ko": "계정 추가 및 임포트 화면",
+            "contents_and_actions_ko": "수동 입력, QR 코드 스캔, 타사 앱 일괄 가져오기 인터페이스 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 iOS와 Android를 동시에 타겟팅합니다. 로컬 보안 저장소로는 iOS Keychain 및 Android EncryptedSharedPreferences를 활용하며, 동기화 및 승인 처리를 위해 가벼운 Node.js WebSocket 중계 서버를 연동합니다. 구현 대안으로는 완전 P2P QR 코드 전송 방식이 있으나, 원격 팀 협업 편의성을 위해 중계 서버 모델을 채택합니다.",
+        "data_and_storage_ko": [
+          "Account Object: id, group_id, service_name, issuer, secret_key (Encrypted), updated_at. 로컬 Keychain 및 서버에 암호화된 형태로 저장.",
+          "Group Object: id, name, admin_user_id, members_list. 그룹 소속 정보 관리용 데이터 구조.",
+          "AccessLog Object: id, account_id, user_id, requested_at, status. 권한 승인 이력 추적용 데이터."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 오프라인 로컬 TOTP 생성 기능, 단일 사용자용 그룹 폴더 분류, 로컬 암호화 저장, 그리고 QR 코드 기반의 계정 임포트로 한정합니다. 실시간 서버 연동과 관리자 승인 플로우는 2단계로 분리하여, 초기 버전에서는 로컬 보안 공유에 집중하여 코어 안정성을 먼저 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 TOTP 엔진 및 UI 구축",
+            "deliverable_and_check_ko": "RFC 6238 기반 TOTP 코드 생성 로직 구현 및 기본 계정 추가/삭제 화면 프로토타입 작성. 단위 테스트로 30초 주기 코드 갱신 정확도 확인."
+          },
+          {
+            "stage_ko": "2단계: 보안 저장소 및 임포트 기능 연동",
+            "deliverable_and_check_ko": "Keychain 및 EncryptedSharedPreferences 연동을 통한 데이터 암호화 저장 및 QR 코드 스캔 임포트 기능 구현. 기기 재부팅 후 데이터 복호화 확인."
+          },
+          {
+            "stage_ko": "3단계: 그룹화 및 키 공유/승인 프로토타입",
+            "deliverable_and_check_ko": "그룹별 분류 UI와 암호화 키 분배 메커니즘 구현. 가상의 승인 요청 플로우 시뮬레이션 테스트 진행."
+          }
+        ],
+        "possible_extensions_ko": "조회 이력 감사 로그 대시보드, 다중 관리자 승인 체계, 기업용 SSO(SAML) 연동, Apple Watch 및 Android Wear 동반 앱 지원.",
+        "risks_and_open_decisions_ko": [
+          "중계 서버를 거치는 키 공유 구조에서 서버 해킹 시 암호화 블롭의 안전성 보장 수준 검토 필요",
+          "오프라인 상태에서의 그룹 권한 만료 시 처리 규칙에 대한 사용자 경험 최적화 방안",
+          "타사 인증 앱 임포트 시 규격 호환성 문제에 대한 예외 처리 정책 결정"
+        ],
+        "draft_status_ko": "본 문서는 팀세이프 패스(TeamSafe 2FA) 앱의 1인 모바일 개발을 위한 개념 설계 초안이며, 실제 구현, 보안 감사, 필드 테스트 및 성능 측정은 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-24T06:24:51+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 2288,
+        "candidatesTokenCount": 1961,
+        "totalTokenCount": 7335,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2288
+          }
+        ],
+        "thoughtsTokenCount": 3086,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6759596467": {
+      "app_key": "apple:6759596467",
+      "name": "올어바웃성경",
+      "developer": "Gilju Lee",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%98%AC%EC%96%B4%EB%B0%94%EC%9B%83%EC%84%B1%EA%B2%BD/id6759596467",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6759596467",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 소개에 따르면 '올어바웃성경'은 성경 읽기, 다역본 대조, 묵상 노트 필기, 원어 연구, 역사적 배경 자료, 찬송가 악보 및 콘티 관리, 말씀 암송 게임 등 성경 연구와 예배 준비에 필요한 다양한 기능을 통합한 종합 성경 플랫폼 앱입니다. AI 해석에 따르면, 이 앱은 단편적인 성경 읽기를 넘어 깊이 있는 신학적 연구와 목회적 기록 관리를 한 곳에서 수행하려는 전문적 요구를 타겟으로 합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 개역개정, 새번역, 공동역본 등 5개 성경 역본 제공 및 멀티 화면 대조 기능 지원.",
+          "스토어 사실: 펜슬 모드 필기, PDF 주석 연동, 복음서 대조 및 초기 기독교 문헌 제공.",
+          "스토어 사실: 찬송가 악보 콘티 편집, 내 찬송가집 제작 및 14가지 말씀 암송 게임 기능 포함.",
+          "한계: 소개문만으로는 내부 검색 엔진의 성능, 클라우드 동기화의 구체적 기술 스택, 악보 렌더링 방식 등의 실무적 구현 디테일을 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "다양한 역본과 원어 사전(스트롱 번호, BDB 등)을 한 화면에 연계하여 깊이 있는 본문 탐구가 가능하게 한 다각도 대조 구조.",
+          "단순한 텍스트 독서를 넘어 펜슬 필기, PDF 주석, 설교 비주얼라이징, 찬송가 콘티 제작까지 예배와 연구의 전 과정을 잇는 확장성.",
+          "지루할 수 있는 말씀 암송을 14가지 게임 요소를 통해 흥미롭게 학습하도록 유도한 몰입형 기능."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "쉐어링 바이블: 소그룹 공동 묵상 및 콘티 협업 플랫폼",
+            "core_idea_ko": "개인 연구 중심의 방대한 성경 자료 앱에서 탈피하여, 소그룹(구역, 셀, 스터디 모임) 멤버들이 실시간으로 본문 하이라이트와 묵상 메모를 공유하고, 주간 찬양 콘티를 함께 편집하며 소통하는 협업 중심 성경 묵상 앱.",
+            "what_to_keep_ko": "다역본 대조, 묵상 필기, 찬송가/콘티 편집, 말씀 암송 게임 등 핵심 연구 및 예배 준비 요소를 계승.",
+            "what_to_change_ko": "개인 단독 저장 구조에서 벗어나 실시간 소켓 통신 기반의 그룹 공유 공간(실시간 하이라이트 동기화, 공동 콘티 편집)으로 확장.",
+            "mobile_use_or_play_ko": "사용자가 앱을 실행해 이번 주 소그룹 나눔 본문을 열고, 멤버들이 남긴 형광펜 밑줄과 묵상 코멘트를 실시간으로 확인한 뒤 자신의 생각을 더하고, 다음 주 찬양 콘티에 곡을 추가해 그룹 채팅방에 공유함.",
+            "key_features_ko": [
+              "실시간 멀티유저 하이라이트 및 묵상 나눔 패널",
+              "소그룹 공동 찬양 콘티 실시간 드래그 편집",
+              "구절 기반 그룹 암송 배틀 및 퀴즈 챌린지"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite와 실시간 백엔드(Supabase/Firebase)를 연동하여 방(Room) 단위 본문 공유 및 메모 동기화 기능을 구현. 1인 개발 시 동기화 충돌 방지 및 UI 복잡도 관리에서 공수 소요.",
+            "strengths_limits_ko": "소모임 활성화라는 명확한 커뮤니티 소구력이 있으나, 원어 사전이나 교부 문헌 등 헤비한 개인 연구 기능의 깊이가 다소 희석될 수 있음."
+          },
+          {
+            "title_ko": "크로니클 바이블 스튜디오: 역사·지리 연대기 아카이브",
+            "core_idea_ko": "수많은 텍스트 주석과 사전을 일일이 찾아보는 방식 대신, 성경의 역사적 연대기, 왕조사, 지리 정보, 인물 족보를 인터랙티브 타임라인 및 시각적 다이어그램으로 구조화하여 입체적으로 탐색하는 스토리텔링형 성경 아카이브 앱.",
+            "what_to_keep_ko": "연대기, 신구약 중간기, 예수님 족보, 시편 분류, 초기 기독교 문헌 등의 방대한 역사적 배경지식 데이터 계승.",
+            "what_to_change_ko": "정적인 텍스트 백과사전 형태에서 벗어나, 연도별 타임라인 슬라이더와 지리/인물 관계망이 유기적으로 연동되는 인터랙티브 시각화 인터페이스로 전면 개편.",
+            "mobile_use_or_play_ko": "다윗 왕의 생애 연대기를 선택하면 상단 타임라인이 움직이고, 하단 화면에는 당시 왕조 역사와 관련 시편이 이스라엘 지도 내 지리적 위치와 함께 시각적으로 매핑되어 묵상 흐름을 따라감.",
+            "key_features_ko": [
+              "인터랙티브 역사/왕조 타임라인 슬라이더",
+              "성경 지리(GIS) 기반 입체 본문 및 사건 연동",
+              "인물 관계망 및 다중 족보 시각화 다이어그램"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 3D 엔진 대신 가벼운 2D 벡터 그래픽 및 웹뷰 기반 타임라인 라이브러리를 활용해 연대기 데이터와 본문을 링크하는 MVP 구현. 대규모 역사 데이터 구조화에 상당한 기획 공수 필요.",
+            "strengths_limits_ko": "성경의 역사적 맥락과 배경을 압도적인 몰입감으로 이해할 수 있으나, 초기 데이터 가공 및 시각화 UI 구현 난이도가 높음."
+          },
+          {
+            "title_ko": "소울 노트 AI: 지능형 묵상 및 설교 어시스턴트",
+            "core_idea_ko": "방대한 성경 역본과 주석, 원어 사전, 교부 자료를 학습한 대화형 AI 어시스턴트와 음성 및 채팅으로 대화하며 본문을 깊이 있게 묵상하고, 개인 묵상 기록과 설교/나눔 노트를 자동으로 구조화해 주는 지능형 성경 연구 파트너 앱.",
+            "what_to_keep_ko": "5개 역본 텍스트, 원어 연구(스트롱 번호/사전), 설교 비주얼라이징 및 노트 기록, 다역본 대조 기능 계승.",
+            "what_to_change_ko": "사용자가 직접 수많은 주석과 원어 사전을 수동으로 검색하는 방식에서, AI 챗봇과 음성(STT) 대화를 통해 문맥에 맞는 원어 의미와 역본별 뉘앙스 차이를 즉시 도출하고 묵상 노트에 자동 요약하는 방식으로 혁신.",
+            "mobile_use_or_play_ko": "본문을 읽다가 궁금한 구절에 대해 음성으로 질문을 던지면, AI가 원어와 교부 자료를 바탕으로 즉시 해설을 제공하고, 사용자는 이를 원터치로 요약하여 자신의 묵상 노트나 설교 콘티에 반영함.",
+            "key_features_ko": [
+              "AI 기반 다역본 및 원어 심층 해설 챗봇",
+              "음성(STT) 기반 구절 묵상 및 음성 노트 자동 요약",
+              "개인 묵상 패턴 및 설교 본문 통계 자동 리포트"
+            ],
+            "solo_mvp_and_effort_ko": "클라이언트 앱의 노트 관리 및 UI에 집중하고, 백엔드는 검증된 LLM API(OpenAI 등)를 연동하여 성경 연구용 프롬프트 엔지니어링으로 MVP 구축. 서버 API 비용 및 신학적 답변 정확도 튜닝 과제 존재.",
+            "strengths_limits_ko": "현대 모바일 사용자에게 가장 직관적이고 압도적인 연구 효율을 제공하지만, AI 할루시네이션 및 API 유지 비용, 신학적 해석의 민감성 문제가 리스크로 존재함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(쉐어링 바이블)는 소그룹 커뮤니티 협업에 초점을 맞춰 실시간 소통과 공동 콘티 편집의 매력을 제공하나 헤비한 연구 기능이 약화될 수 있습니다. 두 번째 아이디어(크로니클 바이블 스튜디오)는 역사·지리 시각화로 압도적인 몰입감을 주지만 초기 데이터 구축 공수가 매우 큽니다. 세 번째 아이디어(소울 노트 AI)는 AI 음성 대화와 자동 요약으로 연구 효율성을 극대화하지만 LLM API 비용과 신학적 검증 리스크가 존재합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "소울 노트 AI(3번)는 기존 '올어바웃성경'의 방대한 텍스트 연구 및 기록 관리 장점을 가장 스마트하게 계승하면서도, 수동 검색의 피로감을 대화형 AI와 음성 인터페이스로 혁신적으로 해소합니다. 1인 개발 관점에서 자체 검색 엔진이나 거대한 데이터베이스를 처음부터 구축하는 부담을 LLM API 연동과 노트 UI 집중으로 크게 낮출 수 있으며, 모바일 환경에서 가장 직관적이고 차별화된 사용자 경험을 제공합니다.",
+        "next_questions_ko": [
+          "LLM API를 활용할 때 성경 본문 및 주석 데이터의 저작권 및 토큰 비용 최적화 방안은 무엇인가?",
+          "AI가 생성하는 신학적 해설의 정확성 및 신뢰성을 검증하기 위한 필터링 또는 레퍼런스 링크 구조를 어떻게 설계할 것인가?",
+          "모바일 음성(STT) 입력 시 성경 전문 용어 및 인명/지명 인식을 높이기 위한 커스텀 사전 적용이 가능한가?"
+        ]
+      },
+      "brief_at": "2026-12-24T06:53:24+09:00",
+      "brief_quota_day": "2026-12-24",
+      "brief_usage": {
+        "promptTokenCount": 3074,
+        "candidatesTokenCount": 2454,
+        "totalTokenCount": 10503,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3074
+          }
+        ],
+        "thoughtsTokenCount": 4975,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6759596467",
+        "product_kind": "app",
+        "selected_concept_title_ko": "소울 노트 AI: 지능형 묵상 및 설교 어시스턴트",
+        "project_goal_and_audience_ko": "신학생, 목회자, 그리고 깊이 있는 성경 묵상을 원하는 현대 기독교인들을 위한 모바일 앱입니다. 방대한 성경 역본과 원어 자료를 수동으로 뒤져야 했던 기존의 불편함을 해소하고, 대화형 AI와 음성 인터페이스를 통해 직관적이고 효율적인 말씀 연구 및 설교 노트 작성 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 '올어바웃성경'의 핵심 자산인 다국어 성경 역본 데이터, 원어 연구 자료, 설교 노트 구조화 기능을 계승합니다. 차이점은 사용자가 직접 수많은 주석과 사전을 검색하는 아날로그적 방식을 탈피하여, LLM 기반 AI 챗봇이 문맥에 맞는 원어 의미와 역본별 차이를 즉시 도출하고 묵상 노트를 자동 요약·관리해 준다는 점입니다.",
+        "core_user_experience_ko": "사용자는 성경 본문을 읽는 도중 마음에 와닿는 구절이나 궁금한 문맥에 대해 음성 또는 텍스트로 질문을 입력합니다. 시스템은 내장된 성경 데이터베이스와 클라우드 LLM API를 결합하여 해당 구절의 원어적 의미와 역본별 뉘앙스 차이를 실시간으로 해설하여 화면에 띄워줍니다. 사용자는 해설 중 마음에 드는 내용을 원터치로 자신의 묵상 노트에 추가하고 편집할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AI 기반 다역본 및 원어 심층 해설 챗봇",
+            "user_action_and_behavior_ko": "성경 본문 특정 구절을 선택하고 AI에게 질문을 전송하면, 시스템이 역본 대조 및 원어 데이터를 프롬프트에 반영해 입체적인 해설을 생성하여 말풍선 형태로 제공합니다.",
+            "practical_implementation_ko": "프론트엔드는 채팅 UI 컴포넌트를 구현하고, 백엔드 프록시 서버를 통해 OpenAI API 등을 호출하되 성경 연구용 전문 프롬프트를 시스템 메시지로 고정하여 할루시네이션을 최소화합니다."
+          },
+          {
+            "feature_ko": "음성(STT) 구절 묵상 및 노트 자동 요약",
+            "user_action_and_behavior_ko": "마이크 버튼을 누르고 묵상한 내용을 말하면, 음성이 실시간으로 텍스트로 변환되고 AI가 이를 핵심 요약 형태로 자동 구조화하여 저장합니다.",
+            "practical_implementation_ko": "기기 기본 음성 인식 API를 활용해 텍스트를 확보한 뒤, LLM 요약 템플릿에 통과시켜 정돈된 노트 데이터 객체로 변환합니다."
+          },
+          {
+            "feature_ko": "개인 묵상 패턴 및 설교 본문 통계 리포트",
+            "user_action_and_behavior_ko": "사용자가 작성한 노트와 묵상 기록을 바탕으로 자주 다룬 본문, 신구약 분포, 묵상 주기 등을 시각적인 그래프로 제공하여 균형 잡힌 성경 연구를 돕습니다.",
+            "practical_implementation_ko": "로컬 SQLite에 저장된 노트 메타데이터를 집계하여 가벼운 차트 라이브러리로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "성경 읽기 및 대조 뷰어",
+            "contents_and_actions_ko": "선택된 역본의 본문 출력, 스크롤 연동 대조, 구절 선택 시 하단 AI 퀵 액션 바(질문하기, 노트에 추가) 표시."
+          },
+          {
+            "screen_ko": "AI 묵상 대화 및 해설 패널",
+            "contents_and_actions_ko": "사용자 질문과 AI의 원어/주석 해설이 대화 형태로 출력되며, 해설 카드를 터치하여 묵상 노트로 즉시 내보내기 가능."
+          },
+          {
+            "screen_ko": "묵상 및 설교 노트함",
+            "contents_and_actions_ko": "자동 요약된 노트 목록 확인, 태그별 검색, 월별 묵상 통계 그래프 열람."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 개발에 유리하고 풍부한 UI 위젯을 제공하는 Flutter를 채택합니다. 오프라인에서도 기본 성경 텍스트 조회가 가능하도록 로컬 SQLite를 사용하고, AI 해설 기능은 외부 LLM API와 안전하게 통신하는 구조를 취합니다.",
+        "data_and_storage_ko": [
+          "BibleText 객체: book_id, chapter, verse, version, text 필드. SQLite에 미리 탑재하여 오프라인 검색 지원.",
+          "NoteItem 객체: id, reference_text, ai_summary, user_memo, created_at 필드. 로컬 SQLite에 저장.",
+          "AiLog 객체: query_id, prompt, response, timestamp 필드. 대화 이력 유지 및 캐싱을 위한 데이터 구조."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 2개 주요 성경 역본의 오프라인 뷰어, 외부 LLM API 연동형 AI 질문/해설 챗봇, 그리고 로컬 묵상 노트 저장 및 요약 기능에 집중합니다. 찬송가 콘티 제작이나 암송 게임 등 부가 기능은 초기 MVP 범위에서 제외합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 UI 및 성경 텍스트 데이터베이스 구축",
+            "deliverable_and_check_ko": "Flutter 기반 기본 레이아웃 구성 및 SQLite에 성경 텍스트 적재. 앱 실행 시 본문이 정상 출력되는지 시뮬레이터로 확인."
+          },
+          {
+            "stage_ko": "2단계: AI 챗봇 API 연동 및 해설 패널 구현",
+            "deliverable_and_check_ko": "구절 선택 후 AI 질문 전송 및 해설 말풍선 출력 기능 구현. API 응답 속도 및 프롬프트 결과 품질 점검."
+          },
+          {
+            "stage_ko": "3단계: 음성 입력(STT) 및 묵상 노트 자동 요약 기능 추가",
+            "deliverable_and_check_ko": "음성 녹음 및 텍스트 변환 기능 연결, 변환된 텍스트가 AI 요약 과정을 거쳐 노트함에 저장되는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 노트 목록 관리 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "노트 검색, 수정, 통계 그래프 화면 구현 및 전체 사용자 흐름 점검."
+          }
+        ],
+        "possible_extensions_ko": "향후 확장 기능으로는 구글 클라우드 동기화, 사용자 정의 주석 PDF 파일 추가 기능, 찬송가 악보 콘티 관리 기능, 그리고 성경 암송 퀴즈 미니게임 등이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "AI가 신학적으로 편향되거나 잘못된 해석을 생성할 수 있는 할루시네이션 리스크 (프롬프트 튜닝 및 신뢰할 수 있는 역본 레퍼런스 고정으로 검증 필요).",
+          "LLM API 호출 비용 및 토큰 관리 방안에 대한 비즈니스적 결정 필요.",
+          "성경 본문 데이터베이스의 라이선스 및 저작권 확인 과제."
+        ],
+        "draft_status_ko": "본문 설계 초안은 실제 구현, 플레이테스트, 성능 측정이 완료되지 않은 개발 설계 가이드입니다."
+      },
+      "plan_at": "2026-12-24T06:53:43+09:00",
+      "plan_quota_day": "2026-12-24",
+      "plan_usage": {
+        "promptTokenCount": 3905,
+        "candidatesTokenCount": 1884,
+        "totalTokenCount": 9506,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3905
+          }
+        ],
+        "thoughtsTokenCount": 3717,
+        "serviceTier": "standard"
+      }
     }
   }
 }
