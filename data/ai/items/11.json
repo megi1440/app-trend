@@ -20002,6 +20002,359 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-24"
+    },
+    "apple:6847555527": {
+      "app_key": "apple:6847555527",
+      "name": "Open Me Later",
+      "developer": "Quiet Lark LLC",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/kr/app/open-me-later/id6847555527?uo=2",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:50:00+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "誕生日の朝、大切な人たちからの手紙がガラスびんいっぱいに届いていたら、ちょっとうれしい。 Open Me Later では、友だちから届いた手紙を、決めた日まで大切にとっておけます。 好きな形を選んで、リンクをシェアするだけ。友だちはアプリを入れなくても、アカウントを作らなくても、ブラウザから手紙を書けます。名前を添えても、内緒にしても大丈夫。 たとえば、こんな楽しみ方があります。 ・お正月に開けるタイムカプセル。手紙が届くたびに、かわいいステッカーが増えていきます。 ・誕生日のお祝いを集めるガラスびん。スマホを傾けると、中の飾りがころころ動きます。 ・卒業の日に受け取る花束。一通届くごとに、花が一輪ずつ増えていきます。 ・クリスマスツリーをみんなで飾りましょう。手紙が届くたびに、枝にオーナメントがひとつ増えます。 届いた手紙の数は見えても、中身はまだ秘密。約束の日の午前0時になったら、受信箱で一通ずつ開けてみてください。お気に入りの手紙は、あとから何度でも読み返せます。 ウェブで作ったタイムカプセルも、ログイン画面からアクセスコードを入力すると、アプリで開けます。 友だちからコードが届いたら、アプリに入力してみましょう。花やステッカーを選んで、あなたからも手紙を送れます。 通常の手紙は無料です。Proではすべてのデザインが使え、写真や動画、ボイスメッセージも受け取れます。一部の飾りは別売りです。 Proは月額または年額で自動更新されます。無料体験がある場合は、終了後に表示金額が請求されます。更新しない場合は、期間終了の24時間前までにApple Accountで解約してください。 利用規約 https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ プライバシーポリシー https://openmelater.com/ja/app/privacy",
+      "analysis": {
+        "app_key": "apple:6847555527",
+        "summary_ko": "Open Me Later는 소중한 사람들에게 받은 편지를 특정 날짜까지 보관했다가 열어볼 수 있는 디지털 타임캡슐 서비스입니다. 앱 설치나 계정 생성 없이 브라우저를 통해 편지를 보낼 수 있어 접근성이 높습니다. 편지가 도착할 때마다 시각적인 장식 요소가 추가되어 기다림의 즐거움을 더합니다.",
+        "features_ko": [
+          "지정된 날짜까지 편지를 보관하고 해당 날짜가 되면 내용을 확인할 수 있습니다.",
+          "링크 공유를 통해 앱 설치나 계정 없이도 브라우저에서 편지를 작성할 수 있습니다.",
+          "편지가 도착할 때마다 타임캡슐, 꽃다발, 크리스마스 트리 등 테마에 맞는 장식이 추가됩니다.",
+          "스마트폰의 자이로 센서를 활용해 화면 속 장식물이 움직이는 효과를 제공합니다.",
+          "Pro 구독을 통해 사진, 영상, 음성 메시지 등 멀티미디어 편지를 주고받을 수 있습니다."
+        ],
+        "noteworthy_ko": "편지라는 정적인 콘텐츠에 시각적 보상과 시간 제한이라는 게임적 요소를 결합한 점이 흥미롭습니다. 특히 수신자가 편지 내용을 알지 못한 채 장식물이 늘어나는 것만으로 기대감을 조성하는 UX 설계가 돋보입니다.",
+        "development_ko": "핵심 기술은 웹 기반의 편지 작성 인터페이스와 앱 내 데이터 동기화입니다. 시각적 장식 요소의 애니메이션 구현과 자이로 센서 연동이 필요하며, 편지 데이터의 보안 및 정시 공개 로직이 중요합니다. 콘텐츠 제작은 다양한 테마 디자인에 집중해야 하며, 테스트 시 날짜별 공개 로직의 정확성을 검증해야 합니다.",
+        "idea_ko": "특정 장소에 도달했을 때만 열리는 위치 기반 타임캡슐 아이디어가 개인 개발에 가장 적합합니다.",
+        "highlights_ko": [
+          "앱 설치 없이 웹 브라우저만으로 편지를 작성할 수 있는 높은 접근성.",
+          "편지 수신이라는 이벤트를 시각적 장식물 증가로 시각화한 사용자 경험."
+        ],
+        "systems_ko": [
+          "웹-앱 데이터 동기화 시스템",
+          "날짜 기반 편지 공개 스케줄러",
+          "자이로 센서 연동 애니메이션 엔진",
+          "사용자 인증 및 접근 코드 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "웹과 앱을 연동하는 데이터 처리와 날짜별 공개 로직의 정확성이 중요합니다. 복잡한 게임 엔진보다는 데이터베이스와 UI/UX 설계 능력이 더 요구되는 프로젝트입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "편지 작성 및 보관 기능",
+            "지정 날짜 공개 로직",
+            "웹 브라우저 편지 작성 페이지"
+          ],
+          "defer": [
+            "멀티미디어(사진/영상) 첨부",
+            "다양한 테마별 장식 애니메이션"
+          ],
+          "risks": [
+            "웹과 앱 간의 데이터 동기화 오류",
+            "서버 비용 증가 및 데이터 보안 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "위치 기반 타임캡슐",
+            "concept": "특정 장소에 방문해야만 편지를 열 수 있는 서비스입니다. GPS 좌표를 활용해 추억이 담긴 장소에서만 편지를 확인하게 합니다.",
+            "first_step": "특정 GPS 반경 내에서만 버튼이 활성화되는 간단한 프로토타입 구현."
+          },
+          {
+            "title": "공동 작업 타임캡슐",
+            "concept": "여러 사람이 하나의 타임캡슐에 편지를 모으고, 특정 인원이 모여야만 개봉되는 협동형 타임캡슐입니다.",
+            "first_step": "참여 인원 카운트 및 조건 충족 시 개봉되는 로직 설계."
+          }
+        ],
+        "recommendation_ko": "사용자 경험을 극대화하는 UI/UX 설계와 웹-앱 연동 기술을 배우기에 매우 좋습니다. 단순한 기능이지만 감성적인 가치를 전달하는 앱을 기획하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 서버 아키텍처, 데이터베이스 구조, 결제 시스템의 구체적인 구현 방식이 명시되어 있지 않습니다. 또한 오프라인 모드 지원 여부나 데이터 백업 정책에 대한 정보가 부족합니다.",
+        "name": "Open Me Later",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/open-me-later/id6847555527?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 430,
+        "reasons": [
+          "multi_country",
+          "newly_seen",
+          "overseas_interest"
+        ],
+        "best_rank": 1,
+        "countries": [
+          "JP",
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
+    },
+    "itch:c022256a45a1a0362eb2": {
+      "app_key": "itch:c022256a45a1a0362eb2",
+      "name": "grass trimmer simulator mobile [Free] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://sqay.itch.io/grass-trimmer-simulator-mobile",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:50:00+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Grass Trimmer Simulator is a game where you cut grass",
+      "analysis": {
+        "app_key": "itch:c022256a45a1a0362eb2",
+        "summary_ko": "Grass Trimmer Simulator는 잔디를 깎는 단순한 시뮬레이션 게임입니다. 플레이어는 잔디 깎는 기계를 조작하여 정해진 구역의 잔디를 정리합니다.",
+        "features_ko": [
+          "잔디 깎는 기계를 조작하여 잔디를 제거하는 시뮬레이션 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "단순 반복 작업에서 오는 카타르시스를 극대화하는 것이 핵심입니다. 조작감과 잔디가 깎이는 시각적 피드백이 게임의 재미를 결정합니다.",
+        "development_ko": "잔디 깎기 로직과 물리 엔진 연동이 핵심입니다. 반복적인 작업이 지루하지 않도록 시각적, 청각적 피드백을 세밀하게 조정해야 합니다.",
+        "idea_ko": "잔디 깎기 결과를 예술 작품으로 만드는 디자인 모드 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "단순하고 직관적인 게임 플레이.",
+          "잔디 깎기라는 일상적인 소재의 게임화."
+        ],
+        "systems_ko": [
+          "잔디 깎기 물리 엔진",
+          "조작 시스템",
+          "진행도 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "핵심 메커니즘이 단순하여 1인 개발자가 빠르게 프로토타입을 만들고 완성하기에 매우 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 잔디 깎기 로직",
+            "잔디 제거 시각 효과"
+          ],
+          "defer": [
+            "다양한 기계 업그레이드",
+            "복잡한 맵 디자인"
+          ],
+          "risks": [
+            "단순 반복으로 인한 지루함",
+            "물리 연산 최적화 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "잔디 아트 디자인",
+            "concept": "잔디를 깎아 특정 모양이나 그림을 만드는 디자인 모드입니다.",
+            "first_step": "잔디 깎기 영역을 텍스처로 저장하는 기능 구현."
+          },
+          {
+            "title": "시간 제한 챌린지",
+            "concept": "제한 시간 내에 최대한 많은 잔디를 깎는 스피드런 모드입니다.",
+            "first_step": "타이머 및 잔디 깎기 점수 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진과 조작감을 익히고 싶은 초보 개발자에게 추천합니다. 작은 규모로 시작해 완성의 기쁨을 느끼기에 좋습니다.",
+        "source_limitations_ko": "게임의 구체적인 조작 방식, 맵의 종류, 업그레이드 요소 등에 대한 정보가 부족합니다.",
+        "name": "grass trimmer simulator mobile [Free] [Android]",
+        "source": "itch",
+        "detail_url": "https://sqay.itch.io/grass-trimmer-simulator-mobile",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 368,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 4,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
+    },
+    "itch:e9bbde57a65ea7af99de": {
+      "app_key": "itch:e9bbde57a65ea7af99de",
+      "name": "Small Shop, Big Fight [Free] [Adventure]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://originearthstudio.itch.io/small-shop-big-fight",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:50:17+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Someone stole every OPEN sign in town. Explore, hire weird creatures, and fight for them. Free!",
+      "analysis": {
+        "app_key": "itch:e9bbde57a65ea7af99de",
+        "summary_ko": "마을의 모든 '영업 중' 간판이 사라진 사건을 해결하기 위해 탐험하는 어드벤처 게임입니다. 플레이어는 기묘한 생명체들을 고용하고 그들을 대신해 전투를 수행합니다. 무료로 플레이할 수 있는 인디 게임입니다.",
+        "features_ko": [
+          "마을 곳곳을 탐험하며 사라진 간판과 관련된 단서를 찾습니다.",
+          "독특한 외형의 생명체를 고용하여 동료로 삼을 수 있습니다.",
+          "고용한 생명체를 대신하여 적들과 전투를 벌입니다."
+        ],
+        "noteworthy_ko": "간판 도난이라는 일상적인 소재를 어드벤처와 전투로 연결한 점이 흥미롭습니다. 생명체를 직접 조종하는 대신 그들을 위해 싸운다는 설정이 독특한 서사적 재미를 줄 것으로 추정됩니다.",
+        "development_ko": "탐험을 위한 맵 이동 시스템과 생명체 고용을 위한 데이터 구조가 핵심입니다. 전투 시스템은 턴제 혹은 실시간 액션 중 선택이 필요하며, 생명체별 능력치 밸런싱이 중요합니다. 1인 개발 시에는 맵의 규모를 최소화하여 제작 부담을 줄이는 것이 좋습니다.",
+        "idea_ko": "생명체마다 고유한 전투 스타일을 부여하고, 플레이어가 그들의 특성에 맞춰 전략적으로 고용하는 시스템을 제안합니다.",
+        "highlights_ko": [
+          "간판 도난이라는 엉뚱하고 유머러스한 게임 설정.",
+          "기묘한 생명체들을 수집하고 고용하는 수집형 요소."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 상호작용 시스템",
+          "생명체 고용 및 관리 데이터베이스",
+          "전투 판정 및 상태 관리 시스템",
+          "퀘스트 진행 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "탐험과 전투라는 두 가지 핵심 메커니즘을 구현해야 하며, 생명체별 데이터 관리와 전투 밸런싱 작업이 필요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 상호작용",
+            "생명체 고용 로직",
+            "간단한 전투 시스템"
+          ],
+          "defer": [
+            "복잡한 퀘스트 트리",
+            "다양한 애니메이션 효과"
+          ],
+          "risks": [
+            "전투 시스템의 밸런스 붕괴",
+            "탐험 콘텐츠의 반복성으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "간판 수집가",
+            "concept": "간판을 훔쳐간 범인을 추적하며 간판의 종류에 따라 마을의 분위기가 변하는 시스템입니다.",
+            "first_step": "간판 아이템을 획득하고 특정 장소에 배치하는 기능을 구현합니다."
+          },
+          {
+            "title": "생명체 대리전",
+            "concept": "고용한 생명체의 사기를 관리하고, 그들이 전투를 잘 수행하도록 보조하는 전략 게임입니다.",
+            "first_step": "생명체의 체력과 사기 수치를 표시하는 UI를 제작합니다."
+          }
+        ],
+        "recommendation_ko": "어드벤처와 전투를 결합하는 구조를 배우기에 적합합니다. 다만, 게임의 구체적인 전투 방식이 명시되지 않았으므로 기획 단계에서 명확한 규칙 수립이 필요합니다.",
+        "source_limitations_ko": "전투의 구체적인 방식(턴제, 실시간 등)과 생명체 고용 시스템의 상세 규칙은 설명문에 나타나 있지 않아 추가적인 기획이 필요합니다.",
+        "name": "Small Shop, Big Fight [Free] [Adventure]",
+        "source": "itch",
+        "detail_url": "https://originearthstudio.itch.io/small-shop-big-fight",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 356,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 8,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
+    },
+    "apple:1504496868": {
+      "app_key": "apple:1504496868",
+      "name": "tonies",
+      "developer": "tonies GmbH",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/tonies/id1504496868",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:54:08+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "We are pleased that you are using our tonies app. Our App-Tonies are always hard at work for you. In this update, they have once again worked on improvements. If your mobile phone memory is full during a recording, you can now save your recording until then. We have also optimised some steps in the setup process of the Toniebox: The request for access rights has been corrected. WLAN names (SSIDs) can now also be entered manually. Occasionally, it can happen that the set up process was successful despite the code word \"hedgehog\". This is now displayed. Do you have questions or feedback? The Tonie customer service is there for you in your profile. Note The use of the Content for text and data mining of (generative) AI systems is expressly reserved in the context specified in clause 13.4 of the Terms of Use and is therefore prohibited.",
+      "analysis": {
+        "app_key": "apple:1504496868",
+        "summary_ko": "tonies 앱은 Toniebox 기기를 관리하고 설정하기 위한 보조 애플리케이션입니다. 사용자는 이 앱을 통해 기기 설정 과정을 진행하고, 오디오 녹음 기능을 활용하며, 기기 연결 상태를 관리할 수 있습니다. 기기 설정 최적화 및 녹음 데이터 저장 기능 등 사용자 편의를 위한 업데이트를 지속적으로 제공합니다.",
+        "features_ko": [
+          "Toniebox 기기의 초기 설정 과정을 안내하고 최적화된 단계를 제공합니다.",
+          "사용자가 직접 녹음한 오디오 데이터를 관리하고 저장할 수 있습니다.",
+          "WLAN(Wi-Fi) 네트워크의 SSID를 수동으로 입력하여 기기를 연결할 수 있습니다.",
+          "기기 설정 과정에서 발생하는 오류나 상태 메시지를 사용자에게 명확히 표시합니다.",
+          "앱 내 프로필 메뉴를 통해 고객 서비스에 직접 문의할 수 있습니다."
+        ],
+        "noteworthy_ko": "하드웨어 기기인 Toniebox와 모바일 앱을 연동하는 IoT 관리형 앱이라는 점이 흥미롭습니다. 기기 설정 과정의 오류를 세밀하게 추적하고 사용자에게 피드백을 제공하는 방식은 하드웨어 연동 앱 개발 시 참고할 만한 요소입니다.",
+        "development_ko": "핵심 구현 기술로는 모바일 기기와 하드웨어 간의 로컬 네트워크 통신 및 데이터 동기화 기술이 필요합니다. 콘텐츠 제작 부담은 낮으나, 다양한 네트워크 환경에서의 기기 연결 안정성을 확보하는 테스트 부담이 큽니다. 사용자 경험을 위해 설정 과정의 단계별 예외 처리를 꼼꼼하게 설계해야 합니다.",
+        "idea_ko": "사용자가 직접 녹음한 오디오를 기기로 전송하는 기능을 핵심으로 하여, 특정 상황에 맞춰 오디오가 재생되는 개인화된 알림 시스템을 구축하는 것이 적합합니다.",
+        "highlights_ko": [
+          "하드웨어 기기인 Toniebox의 설정 및 관리를 지원하는 전용 앱입니다.",
+          "네트워크 연결 오류 및 녹음 데이터 저장 등 사용자 편의성을 고려한 기능 업데이트를 포함합니다."
+        ],
+        "systems_ko": [
+          "로컬 네트워크 기기 검색 및 연결 시스템",
+          "오디오 녹음 및 파일 저장 관리 시스템",
+          "기기 설정 상태 모니터링 및 오류 처리 시스템",
+          "사용자 프로필 및 고객 지원 연동 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "단순한 앱 기능 구현은 어렵지 않으나, 실제 하드웨어 기기와의 통신 프로토콜을 안정적으로 구현하고 다양한 네트워크 환경을 대응하는 과정에서 기술적 난이도가 발생합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기기 연결을 위한 Wi-Fi 설정 인터페이스",
+            "오디오 녹음 및 로컬 저장 기능",
+            "고객 지원 문의 폼"
+          ],
+          "defer": [
+            "클라우드 기반의 복잡한 데이터 동기화",
+            "실시간 기기 원격 제어 기능"
+          ],
+          "risks": [
+            "다양한 스마트폰 기종 및 OS 버전에서의 네트워크 연결 호환성 문제",
+            "하드웨어 펌웨어와의 통신 오류 발생 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 맞춤형 오디오 메시지함",
+            "concept": "사용자가 녹음한 메시지를 특정 시간에 맞춰 재생하거나 특정 조건에서 트리거되는 오디오 알림 서비스입니다. 가족 간의 소통이나 개인적인 알림 용도로 활용할 수 있습니다.",
+            "first_step": "녹음 파일을 저장하고 특정 시간에 재생하는 간단한 타이머 기능을 구현합니다."
+          },
+          {
+            "title": "네트워크 환경 진단 도구",
+            "concept": "IoT 기기 연결 시 발생하는 네트워크 문제를 사용자가 쉽게 파악할 수 있도록 돕는 진단 앱입니다. 연결 실패 시 원인을 분석하여 해결책을 제시합니다.",
+            "first_step": "현재 연결된 Wi-Fi의 신호 강도와 SSID를 읽어오는 기능을 개발합니다."
+          }
+        ],
+        "recommendation_ko": "IoT 기기와 모바일 앱을 연동하는 구조를 배우고 싶은 개발자에게 추천합니다. 하드웨어와 소프트웨어 간의 통신 안정성을 확보하는 경험을 쌓을 수 있습니다.",
+        "source_limitations_ko": "소개문에는 Toniebox 기기의 구체적인 통신 프로토콜, 오디오 데이터의 처리 방식, 보안 인증 절차에 대한 정보가 없습니다. 또한 외부 서버 연동 여부나 결제 기능의 유무는 확인되지 않았으므로 이를 전제로 한 기능 구현은 불가능합니다.",
+        "name": "tonies",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/tonies/id1504496868",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 99,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
     }
   }
 }

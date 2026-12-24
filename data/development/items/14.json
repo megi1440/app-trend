@@ -42317,6 +42317,88 @@
         ],
         "thoughtsTokenCount": 3388,
         "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6817076945",
+        "product_kind": "app",
+        "selected_concept_title_ko": "리프레시 아카이브",
+        "project_goal_and_audience_ko": "웹서핑 중 마주치는 수많은 광고와 불필요한 방해 요소에 지친 지식 노동자와 현대인을 위해, 공유된 URL을 광고 없는 깔끔한 마크다운 및 클린 텍스트로 변환하고 일정 시간이 지나면 자동으로 정리해 주는 프라이버시 중심 오프라인 독서 아카이브 앱.",
+        "source_relation_and_difference_ko": "원본 브라우저의 '읽기 모드', '방치된 탭의 자동 보관', '스페이스별 폴더 관리'라는 핵심 경험을 충실히 계승합니다. 차이점으로는 복잡하고 유지보수가 어려운 풀 브라우저 엔진 개발 대신, 외부 공유 기능(Share Intent)을 통한 URL 수집 및 텍스트 파싱에 집중하여 1인 개발자가 가볍고 안정적으로 운영할 수 있는 리더 앱으로 재구성했습니다.",
+        "core_user_experience_ko": "사용자가 모바일 브라우저나 SNS 앱에서 읽고 싶은 기사 링크를 '공유'하여 '리프레시 아카이브' 앱으로 전송합니다. 시스템은 백그라운드에서 웹페이지의 HTML을 가져와 광고, 배너, 트래커 코드를 제거한 순수 텍스트와 핵심 이미지만 추출하여 로컬 데이터베이스에 저장합니다. 사용자는 앱 내 미니멀한 독서 뷰를 통해 글을 읽으며, 24시간 이상 열람하지 않은 글은 아카이브 폴더로 자동 이동되어 메인 화면이 항상 깔끔하게 유지됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "클린 텍스트 URL 파서",
+            "user_action_and_behavior_ko": "사용자가 공유한 URL을 받아 광고와 트래커를 제거하고 본문만 추출하여 가독성 높은 텍스트로 변환. 독서에만 집중할 수 있는 환경 제공.",
+            "practical_implementation_ko": "Android Intent Filter를 이용해 다른 앱의 공유 인텐트를 수신하고, Jsoup 등 오픈소스 HTML 파서 라이브러리를 활용해 본문 태그 영역을 추출."
+          },
+          {
+            "feature_ko": "기간 경과 자동 아카이브 시스템",
+            "user_action_and_behavior_ko": "마지막 읽은 시점부터 일정 시간이 지난 항목을 메인 스페이스에서 보관함(Archive)으로 자동으로 이동시켜 화면 혼잡도 감소.",
+            "practical_implementation_ko": "로컬 SQLite/Room DB에 타임스탬프 필드를 두고, 앱 실행 시 백그라운드에서 조건에 맞는 데이터를 쿼리하여 상태 플래그를 업데이트."
+          },
+          {
+            "feature_ko": "스페이스별 북마크 관리",
+            "user_action_and_behavior_ko": "업무, 취미 등 주제별로 아티클을 폴더(스페이스)로 분류하고 스와이프 제스처로 빠르게 전환.",
+            "practical_implementation_ko": "Room DB의 관계형 매핑(Space-Article 1:N 구조)을 설계하고 UI에 Jetpack Compose LazyColumn 및 탭 네비게이션 구현."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 스페이스 피드 화면",
+            "contents_and_actions_ko": "현재 수집된 아티클 리스트 카드 표시, 스페이스 탭 전환, 우측 상단 수동 추가 및 설정 진입. 카드 터치 시 독서 화면으로 이동."
+          },
+          {
+            "screen_ko": "클린 독서 화면",
+            "contents_and_actions_ko": "광고가 제거된 텍스트 본문 출력, 글자 크기/배경색 변경 버튼, 하단 공유 및 아카이브 수동 이동 버튼 제공."
+          },
+          {
+            "screen_ko": "아카이브 및 설정 화면",
+            "contents_and_actions_ko": "자동 보관된 오래된 글 목록 확인, 스페이스 관리, 다크모드 및 개인정보(로컬 데이터 삭제) 설정."
+          }
+        ],
+        "implementation_approach_ko": "Android Native (Kotlin, Jetpack Compose) 환경을 선택합니다. 풀 브라우저 엔진 구축에 따른 복잡성과 보안 위험을 차단하고, 가벼운 로컬 처리 속도와 UI 반응성을 극대화하기 위해서입니다. 핵심 로직은 Intent 수신 모듈, HTML 파싱 및 변환 모듈, Room 기반 로컬 스토리지 모듈로 구성합니다. 대안으로 크로스플랫폼 프레임워크를 고려할 수 있으나, 네이티브 공유 인텐트 처리의 안정성과 경량화 측면에서 네이티브 Kotlin이 더 유리합니다.",
+        "data_and_storage_ko": [
+          "Article 객체: id(Long, PK), title(String), originalUrl(String), contentText(String), spaceId(Long), createdAt(Long), lastReadAt(Long), isArchived(Boolean). Room DB에 로컬 저장.",
+          "Space 객체: id(Long, PK), name(String), orderIndex(Int). 사용자가 커스텀 폴더를 생성할 때마다 Room DB에 저장.",
+          "읽고 바꾸고 저장하는 시점: 아티클 공유 시 파싱 완료 즉시 DB Insert. 독서 화면 진입 시 lastReadAt 갱신. 앱 구동 시 타임스탬프를 체크하여 24시간 경과 데이터를 isArchived true로 Update."
+        ],
+        "mvp_scope_ko": "외부 URL 공유를 통한 텍스트 파싱 및 저장, 기본 스페이스 1개 제공, 24시간 자동 아카이브, 그리고 미니멀 독서 뷰만 구현합니다. 클라우드 동기화, 복잡한 커스텀 마크다운 편집, 다중 스페이스 관리 등 부가 기능은 MVP 단계에서 제외하여 개발 기간을 단축하고 핵심 가치인 방해 없는 독서와 자동 정리가 원활히 작동하는지 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 DB 설계",
+            "deliverable_and_check_ko": "Android 프로젝트 생성, Room DB 스키마 작성, 기본 메인 UI 뼈대 구현. DB에 더미 데이터를 넣고 리스트가 정상 출력되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: URL 공유 인텐트 및 파서 모듈 구현",
+            "deliverable_and_check_ko": "Intent Filter 설정으로 외부에서 URL 수신 테스트, Jsoup을 이용한 웹페이지 본문 추출 로직 구현. 실제 기사 링크 공유 시 텍스트가 정상 파싱되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 독서 뷰 및 자동 아카이브 로직 결합",
+            "deliverable_and_check_ko": "클린 독서 화면 구현, 타이머/타임스탬프 기반 자동 아카이브 전환 로직 적용. 프로토타입 실행 후 24시간 경과 시뮬레이션으로 아카이브 이동 동작 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자의 선택에 따라 로컬 데이터를 활용한 개인 iCloud 또는 WebDAV 백업 기능, 요약 텍스트 생성 기능, 그리고 웹 기사를 깔끔한 Markdown 파일로 일괄 내보내기 기능을 확장할 수 있습니다. 단, 이러한 기능은 초기 MVP의 가벼운 정체성을 해치지 않는 선에서 옵션으로 제공합니다.",
+        "risks_and_open_decisions_ko": [
+          "일부 웹사이트의 구조가 특이하여 Jsoup 파서가 본문을 정확하게 추출하지 못하고 광고나 네비게이션 바를 포함할 위험이 있음. 주요 뉴스/블로그 URL 샘플 테스트로 파싱 성공률 측정 필요.",
+          "사용자가 앱을 장기간 실행하지 않을 경우 백그라운드 자동 아카이브 타이머가 실시간으로 동작하지 않을 수 있어 앱 실행 시점 일괄 체크 방식으로 보완해야 함.",
+          "서버를 두지 않고 100% 로컬 저장소만 사용하므로 기기 변경 시 데이터 마이그레이션 방안에 대한 정책 결정이 필요함."
+        ],
+        "draft_status_ko": "본 문서는 '리프레시 아카이브' 앱의 1인 모바일 개발 방향을 수립하기 위한 개발 설계 초안이며, 실제 코드 구현, 기기별 UI 테스트 및 파싱 성공률 성능 측정은 아직 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-25T05:55:16+09:00",
+      "plan_quota_day": "2026-12-25",
+      "plan_usage": {
+        "promptTokenCount": 2856,
+        "candidatesTokenCount": 2016,
+        "totalTokenCount": 7643,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2856
+          }
+        ],
+        "thoughtsTokenCount": 2771,
+        "serviceTier": "standard"
       }
     },
     "apple:6822626337": {
@@ -42678,6 +42760,374 @@
           }
         ],
         "thoughtsTokenCount": 3512,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:1179744119": {
+      "app_key": "apple:1179744119",
+      "name": "Frameo",
+      "developer": "Frameo A/S",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/frameo/id1179744119",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1179744119",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰의 사진과 영상을 와이파이 디지털 액자라는 물리적 기기로 즉시 전송하여, 멀리 떨어진 가족이 일상과 일정을 실시간으로 공유하는 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 전 세계 수천만 명 다운로드, 사진/영상 전송, 캘린더 동기화, 캡션 및 앨범 기능이 무료로 제공됨을 확인함.",
+          "Frameo+ 및 프리미엄 구독을 통해 대용량 전송, 클라우드 백업, TV 캐스팅, 카운트다운 등의 확장 기능이 제공됨을 확인함.",
+          "실제 하드웨어 액자의 제조사 사양이나 서버 통신 구조, 엔드투엔드 암호화의 구체적인 구현 방식은 스토어 설명만으로 확인 한계가 있음."
+        ],
+        "valuable_elements_ko": [
+          "코드를 통한 간편한 연결 방식으로 비기술적 사용자(고령층 등)도 쉽게 접근할 수 있는 점",
+          "사진이라는 감성적 요소와 캘린더(일정)라는 실용적 요소를 하나의 화면 허브로 결합한 점",
+          "광고 없는 기본 무료 정책과 명확한 구독 유도 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "위젯캔버스: 홈 화면 실시간 가족 공유",
+            "core_idea_ko": "별도의 고가 하드웨어 액자 없이 사용자의 스마트폰 홈 화면과 잠금 화면 위젯을 활용해, 가족이 보낸 사진과 일정이 실시간으로 반영되는 소프트웨어 중심의 소셜 캔버스 앱입니다.",
+            "what_to_keep_ko": "코드를 통한 그룹 초대, 즉시 전송되는 사진/영상 푸시 시스템, 그리고 사진과 일정이 어우러지는 허브 경험을 계승합니다.",
+            "what_to_change_ko": "물리적 와이파이 액자 종속성을 제거하고 모바일 네이티브 위젯 기술을 활용하여 접근성을 높이고 하드웨어 구매 비용 문제를 해결합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 사진을 선택해 전송하면, 상대방의 스마트폰 홈 화면 위젯에 실시간으로 이미지가 갱신되고 터치 시 코멘트나 좋아요를 보낼 수 있습니다.",
+            "key_features_ko": [
+              "홈/잠금 화면 실시간 위젯 동기화",
+              "코드 기반 간편 가족 그룹 생성",
+              "사진과 연동되는 미니 캘린더 스케줄러",
+              "간편 이모지 및 하트 피드백"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드/iOS 위젯 API 연동, Firebase를 활용한 실시간 이미지 푸시 및 저장소 구현. 1인 개발 시 UI 디자인과 위젯 백그라운드 동기화 안정화에 집중.",
+            "strengths_limits_ko": "장점은 하드웨어 없이 즉시 사용 가능한 진입 장벽 제로화이며, 약점은 스마트폰 화면 점유 경쟁에서 오는 알림 피로도 및 배터리 소모 이슈입니다."
+          },
+          {
+            "title_ko": "실버리프: 안 쓰는 태블릿을 위한 시니어 맞춤형 디지털 액자",
+            "core_idea_ko": "집에 방치된 구형 태블릿을 활용해 멀리 사는 자녀들의 소식을 큰 글씨와 음성 안내로 보여주는 고령층 특화 디지털 액자 및 소통 앱입니다.",
+            "what_to_keep_ko": "가족 간의 지속적인 사진/일정 공유 흐름과 상시 켜져 있는 홈 뷰어 형태의 사용자 경험을 계승합니다.",
+            "what_to_change_ko": "시니어 사용자를 위해 복잡한 조작을 배제하고, 음성 안내, 큰 글씨 일정, 원터치 음성 답장 기능을 더해 접근성을 혁신합니다.",
+            "mobile_use_or_play_ko": "자녀가 스마트폰에서 보낸 사진과 일정이 태블릿 화면에 자막 및 음성 안내와 함께 표시되고, 할머니가 화면의 큰 버튼을 눌러 음성 메시지로 답장을 보냅니다.",
+            "key_features_ko": [
+              "구형 안드로이드 태블릿 최적화 키오스크 모드",
+              "사진 설명 음성 자동 읽기(TTS)",
+              "원터치 음성 녹음 답장 전송",
+              "가족 일정 알림 음성 브리핑"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 태블릿 전용 UI 레이아웃 구성, TTS 및 음성 녹음 기능 구현. 기기 호환성 테스트에 다소 시간 소요.",
+            "strengths_limits_ko": "장점은 자원 재활용과 명확한 타겟층 공략이며, 약점은 안드로이드 구형 기기별 파편화 대응의 어려움입니다."
+          },
+          {
+            "title_ko": "베베로그: 양가 조부모를 위한 우리 아이 성장 릴레이",
+            "core_idea_ko": "육아 가정과 양가 부모님을 타겟으로, 아이의 성장 사진, 예방접종 및 육아 일정을 타임라인 형태로 공유하고 스마트 액자나 태블릿으로 자동 슬라이드 재생하는 앱입니다.",
+            "what_to_keep_ko": "여러 가족 구성원이 참여하는 초대 시스템, 사진 앨범 자동 그룹화, 캘린더 일정 공유 기능을 계승합니다.",
+            "what_to_change_ko": "일반적인 풍경/일상 공유에서 육아 특화 데이터(개월 수 계산, 예방접종 캘린더, 성장 기록 태그) 중심으로 기능을 특화합니다.",
+            "mobile_use_or_play_ko": "부모가 아이의 오늘 사진과 예방접종 D-day를 업로드하면, 연결된 양가 부모님의 기기에서 자동으로 슬라이드쇼가 재생되고 일정이 동기화됩니다.",
+            "key_features_ko": [
+              "아이 개월 수 자동 계산 및 성장 태그",
+              "육아 전용 캘린더(예방접종·행사 공유)",
+              "자동 슬라이드쇼 및 클라우드 앨범 분류",
+              "가족 간 응원 메시지 피드"
+            ],
+            "solo_mvp_and_effort_ko": "이미지 그리드/슬라이더 구현, 캘린더 라이브러리 연동, 푸시 알림 기본 구성. 1인 개발 시 미디어 저장 용량 관리와 서버 비용 최적화 필요.",
+            "strengths_limits_ko": "장점은 명확한 타겟층의 높은 충성도이며, 약점은 유사 육아 앱과의 차별성 확보 및 지속적인 콘텐츠 공급의 부담입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(위젯캔버스)는 하드웨어 제약을 없애고 모바일 접근성을 극대화한 범용 소셜 위젯 앱이며, 두 번째 아이디어(실버리프)는 방치된 태블릿을 활용해 시니어 계층에 특화된 접근성과 음성 기능을 제공합니다. 세 번째 아이디어(베베로그)는 육아라는 구체적인 도메인에 초점을 맞춰 성장 기록과 일정을 결합합니다. 제작 부담 측면에서는 위젯 API와 푸시가 핵심인 첫 번째가 가장 가볍고, 태블릿 파편화를 다루는 두 번째와 미디어 용량이 큰 세 번째는 서버 관리에 추가 노력이 필요합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "위젯캔버스(1번)는 원본이 가진 '물리적 액자 연동'이라는 높은 진입 장벽과 하드웨어 종속성을 완전히 해소하면서도, 스마트폰 홈 화면이라는 상시 노출 공간을 활용해 '일상의 순간 공유'라는 핵심 경험을 가장 가볍고 빠르게 구현할 수 있습니다. 1인 개발자가 MVP를 검증하기에 API 제약이 적고 범용성이 높아 적합합니다. 단, 위젯 업데이트 주기나 배터리 최적화 문제에 대한 기술적 검토는 지속되어야 합니다.",
+        "next_questions_ko": [
+          "안드로이드와 iOS의 홈 화면 위젯 백그라운드 업데이트 주기에 따른 실시간성 확보 방안은 무엇인가?",
+          "사진과 동영상 저장을 위한 클라우드 스토리지 비용을 1인 개발 단계에서 어떻게 효율적으로 관리할 것인가?",
+          "구독 모델 도입 전, 무료 사용자의 기본 저장 용량 제한을 어느 정도로 설정해야 수익 전환율을 높일 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-25T06:00:36+09:00",
+      "brief_quota_day": "2026-12-25",
+      "brief_usage": {
+        "promptTokenCount": 1844,
+        "candidatesTokenCount": 2071,
+        "totalTokenCount": 7275,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1844
+          }
+        ],
+        "thoughtsTokenCount": 3360,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1179744119",
+        "product_kind": "app",
+        "selected_concept_title_ko": "위젯캔버스: 홈 화면 실시간 가족 공유",
+        "project_goal_and_audience_ko": "스마트폰을 사용하는 가족 구성원(특히 부모님과 자녀)을 위한 소프트웨어 중심의 홈/잠금 화면 공유 앱입니다. 고가의 물리적 와이파이 액자를 구매할 필요 없이, 스마트폰 홈 화면 위젯을 통해 일상의 사진과 일정을 실시간으로 공유받고 교류하는 재미와 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 Frameo의 '코드 기반 간편 그룹 초대', '사진 즉시 푸시 전송', '사진과 일정이 어우러지는 허브 경험'은 그대로 계승합니다. 반면, 물리적 하드웨어 액자 종속성을 완전히 제거하고 모바일 네이티브 위젯 기술을 도입하여 진입 장벽을 낮추고 접근성을 극대화한 것이 핵심 개선점입니다.",
+        "core_user_experience_ko": "사용자는 앱 내에서 갤러리 사진을 선택하고 간단한 캡션을 입력해 전송합니다. 시스템은 Firebase와 클라우드 스토리지를 통해 연결된 가족의 스마트폰 위젯에 실시간으로 이미지를 푸시하고 갱신합니다. 가족 구성원은 홈 화면의 위젯을 탭하여 사진을 전체화면으로 보거나 하트 좋아요를 누를 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "홈/잠금 화면 실시간 위젯 동기화",
+            "user_action_and_behavior_ko": "사용자가 사진을 보내면 백그라운드 동기화를 통해 상대방 스마트폰 위젯 화면이 즉시 갱신됩니다. 사용자는 앱을 켜지 않고도 홈 화면에서 바로 가족의 소식을 확인합니다.",
+            "practical_implementation_ko": "Android AppWidgetProvider 및 Jetpack Glance를 활용하여 위젯 레이아웃을 구성하고, WorkManager와 FCM 백그라운드 수신기를 연동하여 이미지 캐싱 및 갱신을 처리합니다."
+          },
+          {
+            "feature_ko": "코드 기반 간편 가족 그룹 생성",
+            "user_action_and_behavior_ko": "방장이 그룹을 생성하고 발급된 6자리 초대 코드를 공유하면, 다른 가족 구성원이 코드를 입력해 즉시 그룹에 합류합니다.",
+            "practical_implementation_ko": "Firestore 문서 ID와 고유 해시 코드를 활용하여 그룹 데이터 구조를 설계하고, 초대 코드 조회 쿼리를 통해 간단한 가입 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "사진 및 미니 캘린더 허브",
+            "user_action_and_behavior_ko": "사진 전송뿐만 아니라 다가오는 가족 행사(생일, 여행 등)를 등록하면 위젯 하단이나 전환 뷰를 통해 일정이 함께 표시됩니다.",
+            "practical_implementation_ko": "로컬 SQLite/Room DB와 원격 데이터베이스를 동기화하여 날짜별 이벤트 데이터를 관리하고 위젯 뷰에 렌더링합니다."
+          },
+          {
+            "feature_ko": "간편 이모지 및 하트 피드백",
+            "user_action_and_behavior_ko": "위젯을 터치해 앱으로 진입하거나 위젯 내 인터랙티브 버튼을 눌러 보낸 사진에 즉시 좋아요나 하트를 남깁니다.",
+            "practical_implementation_ko": "딥링크(Deep Link) 처리를 통해 위젯 터치 시 앱의 해당 사진 상세 화면으로 바로 이동하고 실시간 반응 데이터를 서버에 반영합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 그룹 연결 화면",
+            "contents_and_actions_ko": "앱 최초 실행 시 새 그룹 만들기 또는 코드로 참여하기 선택. 코드를 입력하면 즉시 메인 피드로 진입."
+          },
+          {
+            "screen_ko": "메인 피드 및 사진 전송 화면",
+            "contents_and_actions_ko": "공유된 사진 타임라인 확인, 사진 보내기 버튼을 통한 갤러리 접근, 캡션 입력 후 전송 완료."
+          },
+          {
+            "screen_ko": "일정 관리 화면",
+            "contents_and_actions_ko": "가족 주요 일정 등록, 날짜 선택, 일정 제목 및 D-day 설정 후 저장."
+          },
+          {
+            "screen_ko": "홈 화면 위젯 (Android AppWidget)",
+            "contents_and_actions_ko": "최신 사진 표시 영역, 캘린더 일정 요약, 좋아요 버튼 및 앱 바로가기 영역 제공."
+          }
+        ],
+        "implementation_approach_ko": "1인 개발 환경에 최적화된 Flutter 또는 안드로이드 Native(Kotlin + Jetpack Compose)를 고려합니다. 실시간 데이터 동기화와 푸시 알림 구현이 용이하도록 백엔드는 Firebase(Firestore, Cloud Storage, FCM) BaaS를 활용합니다. 대안으로는 Supabase를 활용한 PostgreSQL 기반 관계형 데이터 관리 방식이 있습니다.",
+        "data_and_storage_ko": [
+          "User 모델: userId, name, profileImageUrl, groupId",
+          "Group 모델: groupId, inviteCode, createdAt, members",
+          "Post 모델: postId, groupId, senderId, imageUrl, caption, likesCount, createdAt",
+          "Event 모델: eventId, groupId, title, eventDate, description",
+          "저장 및 동기화: Firestore 실시간 스냅샷 리스너를 활용해 데이터 변경 시 로컬 캐시 갱신 및 위젯 업데이트 트리거 발동."
+        ],
+        "mvp_scope_ko": "MVP 단계에서는 하드웨어 연동, 복잡한 구독 결제 시스템, 다중 앨범 분류 기능은 과감히 제외합니다. 오직 코드 기반 그룹 생성, 사진 1장 즉시 전송 및 홈 화면 위젯 실시간 반영, 간단한 좋아요 반응 기능만 구현하여 핵심 가치인 실시간 공유 경험을 빠르게 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 인증/그룹 연결 로직 구현",
+            "deliverable_and_check_ko": "Firebase 연동 및 6자리 초대 코드를 통한 그룹 생성/참여 기능 구현. 프로토타입에서 두 명의 가상 사용자가 그룹에 연결되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 사진 전송 및 클라우드 스토리지 연동",
+            "deliverable_and_check_ko": "갤러리 사진 선택 및 압축 업로드, Firestore 메타데이터 저장 기능 구현. 사진이 피드에 정상 노출되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 안드로이드 홈 화면 위젯 연동",
+            "deliverable_and_check_ko": "위젯 레이아웃 구성 및 백그라운드 이미지 렌더링 로직 구현. 사진 전송 시 위젯이 갱신되는지 테스트."
+          },
+          {
+            "stage_ko": "4단계: 피드백 및 일정 기능 보완",
+            "deliverable_and_check_ko": "좋아요 버튼 및 간단한 캘린더 일정 추가 기능 구현 후 전체적인 사용자 흐름 검토."
+          }
+        ],
+        "possible_extensions_ko": "추후 다중 앨범 분류, 15초 미만 숏폼 영상 공유, 구글 캘린더 연동, 프리미엄 커스텀 위젯 테마 및 무제한 일정 동기화 구독 모델 도입.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 위젯 업데이트 주기 제한으로 인한 실시간성 지연 가능성 및 WorkManager 주기 최적화 필요",
+          "고용량 사진 전송 시 모바일 데이터 소모 및 클라우드 스토리지 비용 증가 문제에 대한 자동 압축 정책 미확정",
+          "배경화면과 위젯 가독성을 높이기 위한 다양한 UI 테마 제공 여부 및 UX 검증 과제"
+        ],
+        "draft_status_ko": "본 문서는 하드웨어 액자 앱 Frameo의 핵심 경험을 스마트폰 위젯 환경으로 재해석하여 1인 개발을 수행하기 위해 작성된 개발 설계 초안이며, 실제 구현, 위젯 성능 최적화 및 필드 테스트는 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-25T06:00:56+09:00",
+      "plan_quota_day": "2026-12-25",
+      "plan_usage": {
+        "promptTokenCount": 2527,
+        "candidatesTokenCount": 1977,
+        "totalTokenCount": 7377,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2527
+          }
+        ],
+        "thoughtsTokenCount": 2873,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:1197354394": {
+      "app_key": "apple:1197354394",
+      "name": "Daily Themed Crossword Puzzles",
+      "developer": "PlaySimple Games Pte Ltd",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/us/app/daily-themed-crossword-puzzles/id1197354394?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1197354394",
+        "product_kind": "game",
+        "original_experience_ko": "원본은 매일 영화, 스포츠, 기술 등 다양한 테마를 바탕으로 십자말풀이(Crossword)를 풀며 상식과 어휘력을 단련하는 두뇌 퍼즐 게임이다. 공개된 사실로는 365일 매일 새로운 테마 제공, 힌트 및 보상 체계, VIP 구독 모델이 있으며, 이를 통해 유저의 지속적인 접속을 유도하는 데일리 콘텐츠 구조를 갖추고 있다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 365일 매일 새로운 테마의 십자말풀이 제공, 영화·스포츠·기술 등 다양한 주제 분류, 힌트 및 보상 시스템, 광고 제거 및 아카이브 기능을 포함한 VIP 구독 운영.",
+          "한계: 십자말풀이 격자를 자동 생성하는 알고리즘의 유무, 단어 사전의 출처 및 데이터베이스 구축 방식, 인앱 결제 연동의 세부 기술 스택은 스토어 설명만으로는 확인 불가."
+        ],
+        "valuable_elements_ko": [
+          "매일 갱신되는 테마형 데일리 콘텐츠 구조: 단순 무작위 퍼즐과 달리 유저가 매일 앱에 접속해야 하는 명분을 부여하여 리텐션을 높이는 데 유리함.",
+          "관심사별 세분화된 주제 선택지: 광범위하고 지루한 일반 상식 퍼즐에서 벗어나 유저가 선호하는 특정 분야(영화, 스포츠 등)를 골라 즐길 수 있어 진입 장벽을 낮춤."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "테마 릴레이: 연쇄 십자말풀이",
+            "core_idea_ko": "매일 고립된 단일 퍼즐을 푸는 방식에서 벗어나, 한 주 동안 특정 역사적 사건이나 시나리오를 따라가며 연결된 십자말풀이 블록들을 순차적으로 완성해 나가는 스토리형 테마 퍼즐 게임.",
+            "what_to_keep_ko": "매일 새로운 테마를 제공하여 유저의 데일리 접속 습관을 형성하는 주기적 콘텐츠 공급 방식을 유지한다.",
+            "what_to_change_ko": "단절된 1회성 퍼즐 구조를 탈피하고, 요일별 퍼즐 블록들이 모여 하나의 거대한 대주제를 완성하는 주간 연쇄(Chain) 스토리 구조로 확장한다.",
+            "mobile_use_or_play_ko": "앱을 실행하여 오늘의 연쇄 퍼즐 칸을 터치하고, 가로·세로 힌트를 읽고 모바일 키보드로 글자를 입력해 정답 칸을 채운 뒤, 완성된 블록이 다음 연쇄 스테이지의 잠금을 해제하는 연출을 확인한다.",
+            "key_features_ko": [
+              "주간 연쇄 블록 시스템",
+              "시나리오 기반 키워드 테마",
+              "진행도 시각화 지도"
+            ],
+            "solo_mvp_and_effort_ko": "1인 개발 시 기본 격자 입력 및 단어 매칭 로직은 정적 JSON 파일로 관리하고, 주간 7개 스테이지 연동 구조만 구현하여 서버 부담과 개발 공수를 최소화한다.",
+            "strengths_limits_ko": "단조로운 일일 퍼즐에 몰입형 스토리텔링을 더해 차별화되나, 매주 시나리오와 퍼즐을 직접 기획해야 하므로 콘텐츠 제작 공수가 지속적으로 발생한다."
+          },
+          {
+            "title_ko": "낱말 협업소: 실시간 키워드 레이스",
+            "core_idea_ko": "혼자 푸는 십자말풀이의 한계를 벗어나, 무작위 매칭된 다른 유저와 협력하거나 경쟁하여 제한 시간 내에 대형 격자 판의 빈칸을 함께 채워나가는 멀티플레이 퍼즐 게임.",
+            "what_to_keep_ko": "어휘력과 상식을 활용해 격자 빈칸을 채워가는 핵심 두뇌 퍼즐 풀이 경험을 그대로 계승한다.",
+            "what_to_change_ko": "1인용 솔로 플레이 중심에서 실시간 협동 및 경쟁 모드로 전환하여 유저 간 상호작용성을 강화한다.",
+            "mobile_use_or_play_ko": "매칭 시작 버튼을 눌러 2인 1조로 대형 격자 판에 진입하고, 실시간으로 상대방이 풀고 있는 빈칸을 확인하며 남은 빈칸을 빠르게 입력해 제한 시간 내 완수를 목표로 한다.",
+            "key_features_ko": [
+              "실시간 멀티플레이 격자 공유",
+              "역할 분담형 힌트 교환",
+              "타임어택 경쟁 보상"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase Realtime Database 등을 활용해 2인 동기화 기반의 가벼운 실시간 매칭 MVP를 구현하며, 서버 부하 관리를 위해 비동기 턴제 방식으로 축소 타협할 수 있다.",
+            "strengths_limits_ko": "기존 퍼즐의 지루함을 해소하고 소셜 요소를 더하지만, 실시간 네트워크 동기화 구현 난이도와 초기 유저 부족 시 매칭 성사 리스크가 존재한다."
+          },
+          {
+            "title_ko": "데일리 키워드 뉴스 크로스워드",
+            "core_idea_ko": "시사, 경제, 트렌드 이슈에 등장하는 핵심 전문 용어와 고유명사만을 활용하여 오늘의 뉴스 키워드를 퍼즐로 풀며 세상 돌아가는 상식을 쌓는 시사 밀착형 퍼즐 앱.",
+            "what_to_keep_ko": "매일 새로운 테마와 퍼즐을 통한 지식 습득 및 두뇌 단련이라는 교육적·유희적 가치를 계승한다.",
+            "what_to_change_ko": "일반적인 고전 단어나 폭넓은 역사 대신, 최신 시사 및 트렌드 키워드 위주로 출제 범위를 좁히고 실제 뉴스 요약 해설과 연계한다.",
+            "mobile_use_or_play_ko": "출퇴근 시간에 앱을 켜서 당일 발행된 '오늘의 시사 십자말풀이'를 선택하고, 뉴스 기사 한 줄 요약이 담긴 힌트를 바탕으로 시사 용어를 채워 넣은 뒤 정답 해설 기사를 읽는다.",
+            "key_features_ko": [
+              "실시간 시사 트렌드 퀴즈 연동",
+              "뉴스 요약 힌트 카드",
+              "상식 지수 누적 통계 리포트"
+            ],
+            "solo_mvp_and_effort_ko": "자동 뉴스 API 연동 대신 주 단위로 트렌드 키워드 팩을 수동 업데이트하는 방식을 채택하여 백엔드 구축 비용을 아끼고 프론트엔드 완성도에 집중한다.",
+            "strengths_limits_ko": "시의성과 실용성이 높아 직장인 타겟층의 소구력이 높으나, 트렌드 변화 속도에 맞춰 지속적으로 콘텐츠를 갱신해야 하는 운영 부담이 있다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(테마 릴레이)는 스토리텔링과 주간 연쇄 구조로 몰입감을 높이고 1인 개발에 적합한 반면, 두 번째 아이디어(낱말 협업소)는 멀티플레이로 재미를 극대화하지만 네트워크 구현 부담이 크다. 세 번째 아이디어(데일리 키워드 뉴스)는 시사성과 실용성을 강조하여 타겟 명확성이 높으나 지속적인 콘텐츠 업데이트가 필수적이다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'테마 릴레이: 연쇄 십자말풀이'는 복잡한 실시간 서버 인프라 없이 1인 개발자가 JSON 기반 데이터 구조만으로 몰입도 높은 콘텐츠를 제공할 수 있어 현실적이다. 매일 단발성으로 끝나는 원작의 한계를 주간 연쇄 구조로 보완하여 신선한 재미와 리텐션을 동시에 확보할 수 있다.",
+        "next_questions_ko": [
+          "십자말풀이 격자 데이터를 1인 개발자가 수동으로 기획·검증하는 데 드는 제작 시간은 얼마나 되는가?",
+          "모바일 가상 키보드 입력 시 격자 이동 UX가 직관적으로 작동하는지 프로토타입 테스트가 가능한가?",
+          "주간 연쇄 스테이지 구조가 유저의 이탈률을 낮추고 재접속을 유도하는지 검증할 수 있는 핵심 지표는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-25T06:06:59+09:00",
+      "brief_quota_day": "2026-12-25",
+      "brief_usage": {
+        "promptTokenCount": 1880,
+        "candidatesTokenCount": 2056,
+        "totalTokenCount": 6553,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1880
+          }
+        ],
+        "thoughtsTokenCount": 2617,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1197354394",
+        "product_kind": "game",
+        "selected_concept_title_ko": "테마 릴레이: 연쇄 십자말풀이",
+        "project_goal_and_audience_ko": "두뇌 단련과 어휘력 향상을 목적으로 하되, 단순 단발성 퍼즐에서 지루함을 느끼는 모바일 퍼즐 게이머를 대상으로 합니다. 매일 요일별로 연결된 역사·시나리오 기반의 연쇄 십자말풀이를 풀며 완결의 성취감을 느끼게 합니다.",
+        "source_relation_and_difference_ko": "원본의 강점인 매일 갱신되는 데일리 테마 콘텐츠 루프를 계승하여 지속적인 접속 유도를 유지하되, 단절된 개별 퍼즐 구조를 탈피하고 7일간의 퍼즐이 유기적으로 연결되어 거대한 주제를 완성하는 주간 연쇄 스토리 구조를 도입한 점이 차별점입니다.",
+        "core_user_experience_ko": "유저는 앱을 실행해 주간 연쇄 지도에서 오늘의 퍼즐 블록을 선택합니다. 가로·세로 힌트를 읽고 모바일 가상 키보드로 격자에 글자를 입력하며, 단어가 완성되면 격자 색상이 변하며 피드백을 줍니다. 최종적으로 오늘의 퍼즐이 완료되면 다음 요일의 연쇄 블록 잠금이 해제되는 연출을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "주간 연쇄 블록 시스템",
+            "user_action_and_behavior_ko": "유저가 월요일부터 일요일까지 이어진 7개의 스테이지를 순차적으로 진행하며, 이전 스테이지를 클리어해야 다음 스테이지가 해제되는 잠금 구조와 상태 변화를 경험합니다.",
+            "practical_implementation_ko": "클라이언트 내부에 JSON 형태로 7일간의 스테이지 상태를 저장하고 관리하는 로컬 상태 관리 모듈을 구현합니다."
+          },
+          {
+            "feature_ko": "시나리오 기반 키워드 테마",
+            "user_action_and_behavior_ko": "단순 무작위 상식 문제에서 벗어나, 특정 역사적 사건이나 탐험 시나리오에 얽힌 연관 단어들을 가로세로 격자 형태로 풀어가며 서사적 몰입감을 얻습니다.",
+            "practical_implementation_ko": "퍼즐 격자 데이터를 정적 JSON 파일로 미리 패키징하여 빌드에 포함시키고 런타임에 파싱하여 사용합니다."
+          },
+          {
+            "feature_ko": "진행도 시각화 지도",
+            "user_action_and_behavior_ko": "한 주 동안의 퍼즐 진행 상황을 지도 형태의 UI로 한눈에 파악하며, 자신이 시나리오의 어디쯤 진행하고 있는지 시각적 성취감을 느낍니다.",
+            "practical_implementation_ko": "UI 스크롤 뷰와 노드 기반 커스텀 뷰 컴포넌트를 활용하여 각 요일별 노드 상태에 따라 아이콘을 다르게 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "주간 연쇄 지도 화면",
+            "contents_and_actions_ko": "이번 주의 대주제 타이틀, 7개의 요일별 퍼즐 노드와 연결선, 현재 활성화된 노드 선택 및 터치 시 게임 화면으로 이동."
+          },
+          {
+            "screen_ko": "십자말풀이 플레이 화면",
+            "contents_and_actions_ko": "선택된 요일의 가로·세로 격자판, 현재 선택된 칸의 힌트 텍스트 표시, 하단 가상 키보드 입력, 정답 일치 시 시각적 피드백 제공."
+          },
+          {
+            "screen_ko": "스테이지 클리어 연출 화면",
+            "contents_and_actions_ko": "모든 격자가 채워졌을 때 축하 애니메이션과 함께 다음 요일 노드의 잠금이 해제되는 연출, 지도 화면으로 복귀."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 안드로이드 모바일 환경에 최적화합니다. 단어 매칭 및 격자 이동 로직은 순수 비즈니스 로직 클래스로 분리하여 유지보수성을 높이고, 별도의 실시간 서버 없이 로컬 저장소와 정적 JSON 데이터 패키지를 활용해 1인 개발의 인프라 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "WeeklyThemeData: 주간 ID, 대주제 제목, 7개의 DayPuzzle 객체 리스트를 포함하며 앱 패키지 내 정적 JSON 파일로 읽기 전용으로 관리합니다.",
+          "DayPuzzleData: 요일 번호, 격자 크기, 정답 매트릭스, 힌트 리스트를 포함하며 정적 데이터로 정의됩니다.",
+          "UserProgressData: 유저가 클리어한 스테이지 ID 목록과 현재 진행 중인 스테이지의 격자 입력 상태를 로컬 저장소(SharedPreferences)에 읽고 쓰고 저장합니다."
+        ],
+        "mvp_scope_ko": "단 1개의 주간 시나리오(7일치 퍼즐)와 기본 격자 입력, 로컬 진행도 저장 기능만 포함합니다. 다국어 지원, 유료 구독 결제 시스템 등은 MVP에서 제외하여 핵심 퍼즐 플레이와 연쇄 시스템의 재미를 최단 시간에 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터 구조 및 격자 UI 프로토타입",
+            "deliverable_and_check_ko": "정적 JSON에서 십자말풀이 격자 데이터를 읽어와 화면에 그리고 가상 키보드로 글자를 입력하는 기본 UI 및 입력 로직 구현을 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 주간 연쇄 지도 및 상태 연동",
+            "deliverable_and_check_ko": "7일치 퍼즐 노드가 표시되는 주간 지도 화면을 만들고 퍼즐 완료 시 로컬 저장소에 상태가 업데이트되며 다음 노드가 해제되는 흐름을 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 완성도 보완 및 폴리싱",
+            "deliverable_and_check_ko": "정답 판정 시 시각적 효과, 힌트 보기 기능, 앱 재실행 시 저장된 진행 복구 테스트를 진행합니다."
+          }
+        ],
+        "possible_extensions_ko": "향후 유저가 직접 테마 퍼즐을 제작하여 공유하는 커뮤니티 에디터 기능, 주말 특별 보너스 퍼즐, 친구와 클리어 시간을 경쟁하는 랭킹 시스템 등을 핵심 경험을 해치지 않는 선에서 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "원작 앱의 방대한 힌트 및 단어 사전 구축 노하우는 직접 확인할 수 없으므로, MVP 단계에서는 수작업으로 검증된 1개 주간 시나리오의 데이터만 탑재합니다.",
+          "모바일 화면 크기에 따른 가로세로 격자 레이아웃의 가독성 저하 위험이 있으며, 이는 반응형 격자 줌인/줌아웃 기능의 필요성 여부를 향후 테스트에서 결정해야 합니다.",
+          "연쇄 퍼즐의 난이도가 적절한지 여부는 플레이테스트를 통해 지속적으로 조정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-25T06:07:22+09:00",
+      "plan_quota_day": "2026-12-25",
+      "plan_usage": {
+        "promptTokenCount": 2562,
+        "candidatesTokenCount": 1811,
+        "totalTokenCount": 9595,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2562
+          }
+        ],
+        "thoughtsTokenCount": 5222,
         "serviceTier": "standard"
       }
     }

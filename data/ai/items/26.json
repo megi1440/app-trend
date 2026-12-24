@@ -19360,6 +19360,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-24"
+    },
+    "apple:6838219144": {
+      "app_key": "apple:6838219144",
+      "name": "30 Days Glow Up",
+      "developer": "Thao Phan",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/30-days-glow-up/id6838219144?uo=2",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:51:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Dale has 30 days until his high school reunion. He hasn't left his room since the servers went down in 2021. His teeth are yellow. His sheets are alive. Then his phone buzzes: it's Mia, the girl who sat next to him in chemistry. 30 Days Glow Up is a funny story game about one guy, one month and one very overdue makeover. Every day you pick what Dale fixes, spend his tiny budget, and play a quick minigame to see how badly (or how well) it goes. FIX EVERYTHING, ONE DAY AT A TIME • Brush, floss, shower, wash the sheets, clip the toenails • Shave the beard, pluck the unibrow, zap the zits, fix the hair • Hit the gym, go for a run, fix your posture, learn to dance • Find glasses, a suit and a smell that isn't \"gamer room\" 20+ QUICK MINIGAMES Swipe, tap and time your way through short challenges. Lift the bar, pop the zits, memorize the haircut, balance books on your head, and pull off a combo on the dance floor. Every result sticks: skip the shower and everyone will notice. SHOP ON A BUDGET Coupon barber or designer? Tap water or energy sludge? Each item has its own illustration and its own consequences. Short on cash? Pick up an extra shift collecting cans or packing orders. TEXT MIA (AND TRY NOT TO BE WEIRD) Chat with Mia, the class group and your old gaming squad on Dale's phone. Type the truth, delete it, type it again. What you say changes how the reunion ends. 10 ENDINGS Become the main character, stay the same old Dale, get ghosted, skip the reunion for the gaming finals, or something nobody saw coming. Can you find all 10? MADE FOR SHORT SESSIONS • Plays fully offline • Continue from the start of your latest day • Practice mode: replay every minigame on Easy or Challenge • Assist mode with slower, wider targets • Rewatch shift scenes and unlocked endings • Separate music and sound effects volume 30 days. One reunion. Zero excuses. Start Dale's glow up now. The game is free to play with ads. Optional in-app purchases remove banner and interstitial ads or add in-game cash. term of use: https://docs.google.com/document/d/1mbZywvjOTe47TdgxuMgVphU2YHuACfOksj6o6GyAujY",
+      "analysis": {
+        "app_key": "apple:6838219144",
+        "summary_ko": "고등학교 동창회까지 30일 동안 주인공 데일의 외모와 생활을 개선하는 스토리 중심의 시뮬레이션 게임입니다. 매일 주어지는 예산 안에서 위생, 운동, 패션 등을 관리하며 미니게임을 수행합니다. 선택에 따라 10가지의 다양한 엔딩을 경험할 수 있습니다.",
+        "features_ko": [
+          "30일간의 일정을 관리하며 데일의 외모와 생활 습관을 개선합니다.",
+          "20개 이상의 미니게임을 통해 캐릭터의 행동 결과를 결정합니다.",
+          "제한된 예산 내에서 아이템을 구매하고 생활 방식을 선택합니다.",
+          "문자 메시지를 통해 주변 인물들과 소통하며 관계를 변화시킵니다.",
+          "선택에 따라 10가지의 서로 다른 엔딩이 제공됩니다."
+        ],
+        "noteworthy_ko": "일상적인 소재를 미니게임과 스토리텔링으로 풀어낸 점이 흥미롭습니다. 선택지가 엔딩에 미치는 영향력을 구조화하는 방식이 개발 관점에서 배울 점이 많습니다.",
+        "development_ko": "스토리 분기점과 엔딩 시스템을 관리하는 데이터 구조 설계가 핵심입니다. 다양한 미니게임의 조작 방식과 난이도를 일관성 있게 구현해야 합니다. 테스트 시에는 모든 선택지와 엔딩이 정상적으로 작동하는지 확인하는 것이 중요합니다.",
+        "idea_ko": "주인공의 상태에 따라 주변 인물들의 반응이 실시간으로 변하는 감정 시스템을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "30일이라는 제한된 시간 내에 목표를 달성하는 긴박한 구성입니다.",
+          "다양한 미니게임과 스토리 선택지가 결합된 높은 몰입감을 제공합니다."
+        ],
+        "systems_ko": [
+          "스토리 분기 및 엔딩 관리 시스템",
+          "일정 및 예산 관리 시스템",
+          "미니게임 엔진",
+          "문자 메시지 대화 시스템",
+          "캐릭터 상태 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "미니게임과 스토리 시스템을 결합하는 것은 구현 난이도가 적당합니다. 다만, 10가지 엔딩을 위한 시나리오 작성과 분기 처리가 다소 복잡할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 스토리 진행 로직",
+            "예산 관리 시스템",
+            "3~5개의 핵심 미니게임"
+          ],
+          "defer": [
+            "모든 엔딩 구현",
+            "복잡한 문자 메시지 시스템"
+          ],
+          "risks": [
+            "스토리 분기 설계의 복잡성",
+            "미니게임의 반복으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "인생 역전 챌린지",
+            "concept": "단순 외모 개선을 넘어, 직업이나 사회적 지위를 바꾸는 도전적인 시뮬레이션입니다. 매일의 선택이 사회적 평판에 큰 영향을 미칩니다.",
+            "first_step": "사회적 평판 수치와 직업 변화 로직 구현."
+          },
+          {
+            "title": "관계 중심의 30일",
+            "concept": "특정 인물과의 관계 개선에 집중하는 스토리 게임입니다. 대화 선택지가 관계도에 직접적인 영향을 미치며, 그에 따라 엔딩이 결정됩니다.",
+            "first_step": "관계도 수치와 대화 선택지 시스템 구현."
+          }
+        ],
+        "recommendation_ko": "스토리텔링과 게임 메커니즘을 결합하는 방법을 배우기에 아주 좋은 사례입니다. 개인 개발자가 시나리오 중심의 게임을 만들 때 참고하기 좋습니다.",
+        "source_limitations_ko": "소개문에 명시된 광고 및 인앱 결제 기능의 구체적인 구현 방식은 알 수 없습니다. 외부 서비스 연동에 대한 정보는 없습니다.",
+        "name": "30 Days Glow Up",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/30-days-glow-up/id6838219144?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 183,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 19,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
     }
   }
 }

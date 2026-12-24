@@ -19283,6 +19283,185 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-24"
+    },
+    "google:file.recovery.filerecovery": {
+      "app_key": "google:file.recovery.filerecovery",
+      "name": "Photo Recovery - File Recovery",
+      "developer": "Sky Craft Technology",
+      "source": "google",
+      "country": "KR",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=file.recovery.filerecovery&hl=ko&gl=KR",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:52:38+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "사진 복구 - 파일 복구는 실수로 잃어버린 사진, 동영상, 중요한 파일을 간편하게 복구할 수 있는 최고의 솔루션입니다. ♻️ 다른 앱보다 사진 복구 - 파일 복구를 선택해야 하는 이유: ♻️ 간편한 복구: 사진, 동영상, 문서, 오디오 파일 등 휴대폰에서 손실된 모든 파일을 복구할 수 있습니다. ♻️ 사진 복구: 사진 분실은 모바일 사용자에게 큰 고민거리입니다. 소중한 추억을 빠르고 쉽게 복원하세요. ♻️ 동영상 복구: 삭제된 동영상을 손쉽게 복구하세요. 중요한 녹화 영상이나 소중한 순간들을 다시는 잃어버리지 마세요. ♻️ 심층 스캐너: 고급 심층 스캐너로 손실된 모든 데이터를 복구합니다. ♻️ 유사 파일 검사: 기기에서 중복된 사진을 찾습니다. ♻️ 이미지 향상: 복구된 사진을 고화질로 향상시킵니다. ♻️ 오디오 복구: 삭제된 음악, 음성 녹음 및 기타 오디오 파일을 몇 초 만에 복원하세요. ♻️ 문서 복구: 손실된 PDF, Word 파일, Excel 시트 등을 완벽하게 복구하여 다시 사용할 수 있도록 하세요. ♻️ 복원 전 미리보기: 복구하기 전에 사진, 비디오 및 파일을 미리 확인하여 올바른 파일을 선택했는지 확인하세요. ♻️ 간편하고 사용자 친화적: 깔끔하고 직관적인 인터페이스를 갖춘 File Recovery - Photo Recovery는 기술적인 지식 없이도 간편하게 데이터를 복원할 수 있도록 해줍니다! 지금 Photo Recovery - File Recovery를 다운로드하고 소중한 데이터를 평생 안전하게 보호하세요!",
+      "analysis": {
+        "app_key": "google:file.recovery.filerecovery",
+        "summary_ko": "사진 복구 - 파일 복구는 모바일 기기에서 실수로 삭제된 사진, 동영상, 문서 및 오디오 파일을 복구하도록 돕는 도구 앱입니다. 심층 스캔 기능을 통해 손실된 데이터를 탐색하며, 복구 전 미리보기 기능을 제공합니다. 또한 중복 파일 검사 및 이미지 화질 향상 기능을 포함하여 사용자 편의성을 높였습니다.",
+        "features_ko": [
+          "기기 내 삭제된 사진, 동영상, 문서, 오디오 파일을 스캔하여 복구합니다.",
+          "심층 스캐너를 사용하여 손실된 데이터를 정밀하게 탐색합니다.",
+          "복구 전 파일을 미리 확인하여 필요한 항목만 선택할 수 있습니다.",
+          "기기 내 중복된 사진을 찾아 정리하는 기능을 제공합니다.",
+          "복구된 이미지의 화질을 향상시키는 기능을 포함합니다."
+        ],
+        "noteworthy_ko": "데이터 복구는 파일 시스템의 메타데이터 접근 권한이 핵심이며, 안드로이드의 파일 시스템 구조에 대한 깊은 이해가 필요합니다. 단순 삭제된 파일의 인덱스를 복구하는 것인지, 실제 데이터 블록을 스캔하는 것인지에 따라 기술적 난이도가 크게 달라질 것으로 추정됩니다.",
+        "development_ko": "파일 시스템 접근을 위한 안드로이드 저장소 권한 관리와 파일 헤더 분석 기술이 핵심입니다. 이미지 향상 기능은 외부 라이브러리나 API 연동이 필요할 수 있으며, 스캔 과정에서 발생하는 기기 부하를 최적화하는 것이 중요합니다. 데이터 복구의 성공률은 기기 환경에 따라 달라지므로 사용자에게 기대치를 명확히 전달하는 UI 설계가 필요합니다.",
+        "idea_ko": "특정 파일 형식만 전문적으로 복구하거나, 복구된 파일을 클라우드에 즉시 백업하는 기능을 추가하여 전문성을 높이는 방향이 적합합니다.",
+        "highlights_ko": [
+          "다양한 파일 형식(사진, 동영상, 문서 등)을 포괄적으로 지원합니다.",
+          "복구 전 미리보기 기능을 통해 사용자의 불필요한 복구 작업을 방지합니다."
+        ],
+        "systems_ko": [
+          "파일 시스템 스캔 엔진",
+          "파일 형식별 데이터 파서",
+          "미리보기 렌더링 시스템",
+          "중복 파일 비교 알고리즘",
+          "사용자 인터페이스 및 권한 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "파일 시스템의 저수준 접근과 삭제된 데이터의 복구 알고리즘은 매우 복잡하며, 기기 제조사별 보안 정책에 따라 구현 제약이 많습니다. 단순한 파일 탐색기가 아닌 실제 복구 기능을 안정적으로 구현하는 것은 높은 기술적 숙련도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "저장소 접근 권한 관리",
+            "파일 스캔 및 리스트업 기능",
+            "파일 미리보기 기능"
+          ],
+          "defer": [
+            "이미지 화질 향상 기능",
+            "클라우드 연동"
+          ],
+          "risks": [
+            "안드로이드 버전별 저장소 정책 제한",
+            "데이터 복구 성공률에 대한 사용자 불만"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "특정 앱 전용 복구기",
+            "concept": "메신저 앱 등 특정 앱에서 삭제된 미디어 파일만 타겟팅하여 복구 효율을 높입니다.",
+            "first_step": "특정 앱의 캐시 폴더 경로를 지정하여 파일 스캔을 시도합니다."
+          },
+          {
+            "title": "복구 가능성 진단 도구",
+            "concept": "파일이 삭제된 후 덮어쓰기 여부를 분석하여 복구 가능성을 미리 알려줍니다.",
+            "first_step": "파일 시스템의 할당 상태를 확인하는 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "파일 시스템과 안드로이드 저장소 구조를 학습하기에 좋은 주제입니다. 다만, 실제 데이터 복구는 기술적 한계가 명확하므로 학습용 프로젝트로 접근하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 실제 복구 알고리즘의 방식(루팅 필요 여부 등)이 명시되어 있지 않으며, 이미지 향상 기능의 구체적인 구현 방식도 확인되지 않습니다.",
+        "name": "Photo Recovery - File Recovery",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=file.recovery.filerecovery&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 168,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
+    },
+    "apple:1181633163": {
+      "app_key": "apple:1181633163",
+      "name": "NORAD Tracks Santa Claus",
+      "developer": "NORAD",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/norad-tracks-santa-claus/id1181633163",
+      "data_date": "2026-12-25",
+      "analysed_at": "2026-12-25T05:53:38+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The NORAD Santa App is the official app of the NORAD Tracks Santa program. Watch the days countdown to the start of Santa’s Yuletide journey around the world! You can also play games, read stories and more!",
+      "analysis": {
+        "app_key": "apple:1181633163",
+        "summary_ko": "NORAD Tracks Santa Claus는 산타클로스의 세계 일주 여정을 추적하는 공식 앱입니다. 크리스마스까지의 카운트다운을 제공하며, 사용자가 즐길 수 있는 다양한 게임과 이야기를 포함하고 있습니다.",
+        "features_ko": [
+          "산타클로스의 이동 경로를 추적하는 카운트다운 기능을 제공합니다.",
+          "사용자가 즐길 수 있는 다양한 미니 게임을 포함합니다.",
+          "크리스마스와 관련된 이야기를 읽을 수 있는 콘텐츠를 제공합니다."
+        ],
+        "noteworthy_ko": "특정 시즌에 집중된 이벤트성 앱으로, 사용자에게 명확한 목적과 즐거움을 제공합니다. 브랜드 인지도를 활용하여 시즌별 트래픽을 극대화하는 전략이 돋보입니다.",
+        "development_ko": "시즌성 콘텐츠를 효율적으로 관리하기 위한 콘텐츠 업데이트 시스템이 중요합니다. 미니 게임 구현을 위한 게임 엔진 활용과 사용자 인터페이스의 직관적인 설계가 필요합니다. 특정 기간에 집중되는 트래픽을 견딜 수 있는 서버 안정성 확보가 제작의 핵심입니다.",
+        "idea_ko": "사용자가 직접 산타의 경로를 예측하거나 관련 퀴즈를 푸는 참여형 콘텐츠 추가가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "산타클로스 여정 추적이라는 명확한 테마를 가지고 있습니다.",
+          "게임과 이야기 등 다양한 엔터테인먼트 요소를 결합했습니다."
+        ],
+        "systems_ko": [
+          "카운트다운 타이머",
+          "콘텐츠 관리 시스템",
+          "미니 게임 엔진",
+          "사용자 인터페이스",
+          "데이터 업데이트 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 기능 구현은 어렵지 않으나, 다양한 미니 게임을 포함할 경우 개발 범위가 넓어집니다. 시즌성 앱 특성상 정해진 기간 내에 안정적인 서비스를 제공해야 하는 운영 부담이 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카운트다운 타이머",
+            "기본적인 이야기 콘텐츠",
+            "간단한 미니 게임 1종"
+          ],
+          "defer": [
+            "복잡한 실시간 위치 추적 시스템",
+            "다양한 멀티미디어 콘텐츠",
+            "사용자 간 커뮤니티 기능"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 짧은 사용 시간",
+            "시즌 종료 후 앱의 활용도 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "산타 경로 예측 퀴즈",
+            "concept": "산타가 다음으로 방문할 국가를 예측하는 퀴즈 게임을 추가합니다.",
+            "first_step": "국가별 시간대 데이터를 기반으로 간단한 퀴즈 로직을 구현합니다."
+          },
+          {
+            "title": "크리스마스 소원 기록장",
+            "concept": "사용자가 크리스마스 소원을 적고 저장할 수 있는 개인 공간을 제공합니다.",
+            "first_step": "텍스트 입력 및 로컬 저장 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "시즌성 앱의 기획과 콘텐츠 구성 방식을 배우기에 좋습니다. 특정 테마를 중심으로 사용자 경험을 설계하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 산타 위치 추적의 기술적 구현 방식이나 데이터 소스에 대한 정보가 없습니다. 또한 앱 내 게임의 종류나 상세 기능에 대한 설명이 부족합니다.",
+        "name": "NORAD Tracks Santa Claus",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/norad-tracks-santa-claus/id1181633163",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 78,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-25"
     }
   }
 }
