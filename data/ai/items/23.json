@@ -20491,6 +20491,268 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-25"
+    },
+    "apple:6463652126": {
+      "app_key": "apple:6463652126",
+      "name": "Benchmark Golf",
+      "developer": "GolfDaddy",
+      "source": "apple",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://apps.apple.com/us/app/benchmark-golf/id6463652126?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:51:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "PRACTICE & PLAY GOLF AT HOME Practice and play simulated golf at home and hit more pure shots. The Benchmark Golf app uses patented AI swing tracking, with accuracy comparable to simulators that cost thousands of dollars. ANYWHERE, ANYTIME - Hit the range or play 18 holes on a course - Swing real clubs on the Benchmark Golf mat. No ball needed. - Compact setup that stows away in seconds GET BETTER AT GOLF - Instant feedback on every swing so you can groove a repeatable move - Build muscle memory you can take to the course - Play through bad weather or booked-out tee times DOWNLOAD NOW AND PLAY GOLF AT HOME ------ Requirements: You'll need an official Golf At Home by Benchmark Golf, Golf Daddy Simulator Mat, or Divot Daddy PRO, plus a phone stand (Benchmark Golf or unbranded) to record your swing, and your own golf clubs. Support: Reach us at https://benchmarkgolf.com/pages/contact or through the in-app support portal. Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Covered by U.S. Patent No. 12,752,158",
+      "analysis": {
+        "app_key": "apple:6463652126",
+        "summary_ko": "Benchmark Golf는 AI 스윙 추적 기술을 활용하여 집에서 골프 연습을 할 수 있게 돕는 시뮬레이션 앱입니다. 실제 골프 클럽을 사용하여 스윙을 기록하고 즉각적인 피드백을 받을 수 있습니다.",
+        "features_ko": [
+          "AI 스윙 추적 기술을 통해 스윙 동작을 분석합니다.",
+          "실제 골프 클럽을 사용하여 연습할 수 있습니다.",
+          "스윙에 대한 즉각적인 피드백을 제공하여 자세를 교정합니다.",
+          "연습장 모드와 18홀 코스 플레이 모드를 지원합니다."
+        ],
+        "noteworthy_ko": "컴퓨터 비전을 활용한 스윙 분석이 핵심입니다. 고가의 시뮬레이터 기능을 스마트폰 카메라로 구현하려는 시도가 매우 흥미롭습니다.",
+        "development_ko": "실시간 영상 처리 및 AI 기반 자세 추정 기술이 핵심입니다. 카메라 각도와 조명 환경에 따른 오차를 줄이는 것이 중요합니다. 하드웨어(매트)와의 연동성도 고려해야 합니다.",
+        "idea_ko": "카메라를 활용한 다른 스포츠 자세 교정 앱이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "고가의 장비 없이 스마트폰만으로 스윙 분석이 가능합니다.",
+          "즉각적인 피드백을 통해 반복적인 연습을 지원합니다."
+        ],
+        "systems_ko": [
+          "카메라 영상 캡처 및 처리",
+          "AI 자세 추정 모델 연동",
+          "스윙 데이터 분석 및 피드백 엔진",
+          "사용자 프로필 및 연습 기록 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실시간 영상 처리와 AI 자세 추정은 매우 높은 난이도의 기술입니다. 정확한 분석을 위한 모델 학습과 최적화 과정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카메라 영상 녹화 및 재생",
+            "스윙 동작의 특정 구간 캡처"
+          ],
+          "defer": [
+            "실시간 AI 분석 피드백",
+            "가상 코스 시뮬레이션"
+          ],
+          "risks": [
+            "영상 처리 성능 최적화 문제",
+            "다양한 환경에서의 인식 정확도 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "홈 트레이닝 자세 교정기",
+            "concept": "스쿼트나 런지 등 홈 트레이닝 동작을 카메라로 촬영하여 올바른 자세인지 확인해 주는 앱입니다.",
+            "first_step": "MediaPipe 등을 활용하여 특정 관절의 움직임을 추적하는 기능 구현."
+          },
+          {
+            "title": "골프 스윙 비교기",
+            "concept": "자신의 스윙 영상과 프로의 스윙 영상을 나란히 놓고 비교할 수 있는 앱입니다. AI 분석 대신 시각적 비교에 집중합니다.",
+            "first_step": "두 영상을 동시에 재생하고 속도를 조절하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "컴퓨터 비전과 AI 모델 활용을 배우기에 최적입니다. 다만 정확도 확보가 어려우므로 단순 비교 도구부터 시작하는 것을 추천합니다.",
+        "source_limitations_ko": "AI 스윙 추적의 구체적인 알고리즘, 하드웨어 매트와의 연동 방식, 특허 기술의 세부 사항이 확인되지 않았습니다.",
+        "name": "Benchmark Golf",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/benchmark-golf/id6463652126?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 204,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 12,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
+    },
+    "apple:1271409097": {
+      "app_key": "apple:1271409097",
+      "name": "SharkClean",
+      "developer": "SHARKNINJA OPERATING LLC",
+      "source": "apple",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/us/app/sharkclean/id1271409097?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:55:22+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Meet Your Ultimate Cleaning Companion Use the SharkClean® to schedule cleans, customize maps, set no-go zones, monitor performance, and more. Whether you're at home, at work, or on vacation, your floors will stay effortlessly clean. Key features: UV Stain Detect™: Illuminates invisible stuck-on messes to see what you can't and cleans what other robots don't. After each run, the robot automatically revisits each detect spot to make sure nothing was left behind. (PowerDetect UV Reveal only) Proof of a deeper clean: View a detailed report showing where stains were found and targeted. (PowerDetect UV Reveal only) Spot cleaning: Don't need a whole-home clean? Send your robot to directly target a specific mess. Custom power and water flows: You can choose the power and water flow levels that work best for your home. Live robot tracking: See exactly where your robot is cleaning whenever you want. Schedule cleans by room: You pick when and where, then the robot handles the rest. Smart home linking: Easily connect to Alexa or Google Home and start cleaning with voice commands. Requirements: • Shark® Wi-Fi-Connected Robotic Vacuum • Models Supported: 700, 800, 900, 1000, 2000, 2100 (Navigator), 2300 (Matrix), 2400 (Matrix 2-in-1), 2500 (AI Ultra), 2600 (Matrix Plus 2-in-1), 2700 (Stratos), 2800 (PowerDetect, PowerDetect 2-in-1), 2900 (PowerDetect ThermaCharged), 3000 (UV Reveal PowerDetect). • Shark® Wi-Fi-Connected Robotic Vacuum • Wi-Fi with 2.4GHz band support. Supported OS: iOS 14, 15, 16, 17, 18, and 26 For U.S. support, visit sharkninja.com for additional information. For E.U. support, visit sharkclean.eu for additional information. *Google is a trademark of Google LLC. ** Alexa is a trademark of Amazon LLC.",
+      "analysis": {
+        "app_key": "apple:1271409097",
+        "summary_ko": "SharkClean은 Shark 로봇 청소기를 제어하고 관리하는 전용 앱입니다. 사용자는 청소 일정을 예약하고, 구역을 설정하며, 실시간으로 청소 상태를 모니터링할 수 있습니다. 또한 스마트 홈 기기와 연동하여 음성 명령으로 청소를 시작하는 등 편리한 생활 환경을 제공합니다.",
+        "features_ko": [
+          "청소 일정을 방별로 상세하게 예약하고 관리할 수 있습니다.",
+          "청소 금지 구역을 설정하여 로봇이 특정 장소에 접근하지 못하게 합니다.",
+          "실시간 로봇 추적 기능을 통해 현재 청소 위치를 확인할 수 있습니다.",
+          "스마트 홈 플랫폼과 연동하여 음성 명령으로 기기를 제어합니다.",
+          "특정 구역을 지정하여 집중적으로 청소하는 스팟 청소 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "하드웨어와 연동된 실시간 상태 모니터링 및 구역 제어 로직이 핵심입니다. 로봇 청소기의 센서 데이터와 앱의 지도 인터페이스를 동기화하는 기술적 구현이 흥미롭습니다.",
+        "development_ko": "기기와의 BLE 또는 Wi-Fi 통신 프로토콜 구현이 필수적입니다. 지도 데이터 시각화 및 사용자 인터페이스 구성에 많은 노력이 필요하며, 다양한 기기 모델별 호환성 테스트가 중요합니다.",
+        "idea_ko": "사용자가 직접 청소 경로를 그리는 '경로 커스텀' 기능을 통해 로봇의 이동 효율을 최적화하는 아이디어가 유망합니다.",
+        "highlights_ko": [
+          "기기 상태와 연동된 실시간 지도 추적 기능.",
+          "음성 명령을 통한 스마트 홈 통합 제어."
+        ],
+        "systems_ko": [
+          "기기 통신 모듈",
+          "지도 시각화 UI",
+          "일정 관리 스케줄러",
+          "상태 모니터링 대시보드"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "실제 하드웨어와의 안정적인 통신 및 데이터 동기화는 개인 개발자가 구현하기에 매우 복잡합니다. 또한 다양한 기기 모델에 대응하는 펌웨어 호환성 확보가 어렵습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기기 연결 및 상태 확인",
+            "청소 시작/정지 제어"
+          ],
+          "defer": [
+            "지도 편집 기능",
+            "스마트 홈 연동"
+          ],
+          "risks": [
+            "하드웨어 통신 프로토콜 비공개",
+            "기기 연결 안정성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "청소 경로 시뮬레이터",
+            "concept": "가상의 방 구조를 입력하면 로봇의 예상 청소 경로를 시뮬레이션하여 효율을 분석합니다.",
+            "first_step": "2D 그리드 맵에서 로봇의 이동 경로를 그리는 프로토타입 제작."
+          },
+          {
+            "title": "청소 기록 일기",
+            "concept": "청소한 구역과 시간을 기록하여 청소 습관을 분석하고 리포트를 제공합니다.",
+            "first_step": "청소 시작/종료 시간을 저장하고 간단한 통계 그래프를 출력하는 앱 구현."
+          }
+        ],
+        "recommendation_ko": "IoT 기기 제어 앱의 구조를 배우기에 적합합니다. 다만 실제 하드웨어 없이 앱만 개발하는 것은 기능 검증에 한계가 있습니다.",
+        "source_limitations_ko": "소개문에는 기기와의 구체적인 통신 방식이나 데이터 전송 프로토콜이 명시되어 있지 않습니다. 또한 결제나 보안 관련 기능은 확인되지 않습니다.",
+        "name": "SharkClean",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/sharkclean/id1271409097?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
+    },
+    "apple:1588782312": {
+      "app_key": "apple:1588782312",
+      "name": "ChessUp",
+      "developer": "Bryght Labs Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "game_board",
+      "detail_url": "https://apps.apple.com/us/app/chessup/id1588782312?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:55:22+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ChessUp is a companion app for the ChessUp smart chessboard. The app provides chess game archives and analysis. The app can link with the chessboard over BLE to provide live Ai assistance. The app can also provide an internet connection for the board in order to play remote chess opponents on various chess platforms.",
+      "analysis": {
+        "app_key": "apple:1588782312",
+        "summary_ko": "ChessUp은 스마트 체스판과 연동되는 컴패니언 앱입니다. 체스 게임 아카이브와 분석 기능을 제공하며, BLE를 통해 체스판과 연결되어 실시간 AI 도움을 받을 수 있습니다. 또한 인터넷 연결을 통해 다양한 체스 플랫폼에서 원격 대국을 즐길 수 있도록 지원합니다.",
+        "features_ko": [
+          "스마트 체스판과 BLE로 연결하여 실시간 AI 도움을 제공합니다.",
+          "체스 게임 기록을 저장하고 분석하는 기능을 제공합니다.",
+          "인터넷을 통해 원격 상대와 대국할 수 있는 환경을 지원합니다.",
+          "다양한 체스 플랫폼과 연동하여 대국을 진행합니다."
+        ],
+        "noteworthy_ko": "물리적인 체스판과 디지털 앱을 결합하여 오프라인 대국 경험을 디지털로 확장한 점이 흥미롭습니다. 실시간 AI 분석을 물리적 기기에 투영하는 기술적 구현이 핵심입니다.",
+        "development_ko": "BLE 통신을 통한 실시간 데이터 전송과 체스 엔진(AI) 연동이 중요합니다. 원격 대국을 위한 서버 통신 및 체스 기보 데이터 처리 기술이 필요합니다.",
+        "idea_ko": "체스판의 움직임을 카메라로 인식하여 앱에 기록하는 '비전 기반 체스 기록' 기능을 추가하면 스마트 체스판 없이도 유사한 경험을 제공할 수 있습니다.",
+        "highlights_ko": [
+          "물리적 체스판과 앱의 실시간 동기화.",
+          "AI 기반 대국 분석 및 도움 기능."
+        ],
+        "systems_ko": [
+          "BLE 통신 모듈",
+          "체스 엔진 연동",
+          "기보 데이터베이스",
+          "원격 대국 서버"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "물리 기기와의 실시간 통신 및 체스 엔진 연동은 높은 기술적 난이도를 요구합니다. 또한 원격 대국을 위한 서버 인프라 구축도 개인 개발자에게는 부담이 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기보 기록 및 저장",
+            "체스 엔진 분석"
+          ],
+          "defer": [
+            "스마트 체스판 연동",
+            "원격 대국 서버"
+          ],
+          "risks": [
+            "BLE 연결 안정성",
+            "체스 엔진의 성능 최적화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "체스 퍼즐 생성기",
+            "concept": "사용자의 대국 기록을 분석하여 실수한 부분을 바탕으로 맞춤형 퍼즐을 생성합니다.",
+            "first_step": "기보 데이터를 분석하여 특정 상황에서 최선의 수를 찾는 로직 구현."
+          },
+          {
+            "title": "음성 체스 기록",
+            "concept": "음성으로 수를 말하면 자동으로 기보를 기록하는 기능입니다.",
+            "first_step": "음성 인식 API를 사용하여 체스 표기법을 텍스트로 변환하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "하드웨어와 소프트웨어의 결합을 배우고 싶은 개발자에게 추천합니다. 체스 엔진 라이브러리를 활용한 앱 개발 경험을 쌓기에 좋습니다.",
+        "source_limitations_ko": "사용하는 체스 엔진의 종류나 원격 대국 플랫폼과의 구체적인 연동 사양은 명시되어 있지 않습니다.",
+        "name": "ChessUp",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/chessup/id1588782312?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
     }
   }
 }

@@ -19185,6 +19185,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-25"
+    },
+    "apple:6752603126": {
+      "app_key": "apple:6752603126",
+      "name": "Wanmine",
+      "developer": "Shenzhen Hexinzhilian Technology Development Co.,Ltd.",
+      "source": "apple",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/us/app/wanmine/id6752603126?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:55:04+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Wanmine– The Shared Family Hub: Calendar, Chores & Rewards, turn household chaos into a game the whole family wins! Wanmine is your all-in-one digital command center. Inspired by the heart of the home—the family fridge—we’ve combined a powerful shared calendar with a fun, interactive task-and-reward system. It’s the smartest way to sync schedules, manage home inventory, and motivate kids to build great habits. ________________________________________ Key Features Your Family Will Love: 1. Task & Reward System (Gamify Your Chores!) Say goodbye to constant nagging! Turn daily responsibilities into exciting challenges. 1) Earn Points: Kids earn \"Diamonds Points\" for completing tasks like making the bed, practicing piano, or feeding the dog. 2) Redeem Rewards: Parents set a custom \"Reward Store.\" Whether it’s 30 minutes of screen time, a trip to the zoo, or a small toy, kids stay motivated to reach their goals. 3) Build Independence: Help your children develop a sense of responsibility and time management through visual progress tracking. 2. Unified Shared Calendar Bring everyone’s schedule into one view. Seamlessly sync Google, iCloud, and Outlook. Color-code family members and set smart reminders so no one ever misses a soccer game or a doctor’s appointment again. 3. Digital Message Board Keep the \"fridge door\" spirit alive. Post digital sticky notes to share the daily Wi-Fi password, leave a sweet \"I love you\" for your partner, or give a quick shout-out for a job well done. 4. Stress-Free Meal Planner Organize your weekly menu and end the \"What’s for dinner?\" debate. Link recipes directly to your plan and auto-generate organized grocery lists to save time at the store. 5. Smart Home Inventory & Lists Digitalize your storage! Track exactly what’s in your garage, attic, or pantry. Search your lists to find your holiday decorations or spare tools in seconds. 6. Private Family Photo Stream A secure, private space to share life’s little moments. Post the funny thing the toddler did or a photo of a high-scoring test for the whole family to celebrate instantly. ________________________________________ Why Choose Wanmine? 1. Real-Time Sync: Everyone stays updated instantly across all devices. 2. Kid-Friendly Design: Simple, colorful icons that even young children can navigate. 3. Privacy First: Your family's data and photos are encrypted and 100% private. 4. Less Stress, More Connection: Spend less time managing your life and more time enjoying it. Join thousands of families building a more organized, happy home. Download Wanmine today and see the difference!",
+      "analysis": {
+        "app_key": "apple:6752603126",
+        "summary_ko": "가족 구성원의 일정, 집안일, 보상 시스템을 통합 관리하는 가족용 허브 앱입니다. 공유 캘린더, 할 일 관리, 식단 계획, 가계 재고 관리 기능을 제공하여 가정 내 업무를 게임처럼 즐겁게 처리하도록 돕습니다. 가족 간의 소통과 협력을 강화하는 데 중점을 둡니다.",
+        "features_ko": [
+          "가족 구성원이 공유하는 캘린더를 통해 일정을 동기화하고 알림을 설정합니다.",
+          "집안일 수행 시 포인트를 얻고 보상을 받는 게임화된 할 일 관리 시스템을 제공합니다.",
+          "디지털 게시판을 통해 가족 간의 메시지나 메모를 공유합니다.",
+          "주간 식단 계획을 세우고 레시피와 연동된 식료품 목록을 생성합니다.",
+          "가정 내 물품의 위치를 추적하는 재고 관리 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "가족이라는 특정 타겟을 위해 '냉장고 문'이라는 메타포를 디지털로 구현한 점이 매우 창의적입니다. 할 일 관리에 보상 시스템을 결합하여 동기를 부여하는 방식은 생산성 앱의 좋은 사례입니다.",
+        "development_ko": "실시간 데이터 동기화가 가장 중요하며, Firebase와 같은 실시간 데이터베이스 활용이 필수적입니다. 가족 그룹 관리 및 권한 설정 로직이 복잡하며, 사용자 친화적인 UI/UX 디자인이 성공의 핵심입니다.",
+        "idea_ko": "가족 구성원별로 성취도를 시각화하는 대시보드를 제공하여 누가 가장 많은 집안일을 도왔는지 확인하는 기능을 추가하면 재미있을 것입니다.",
+        "highlights_ko": [
+          "가족 구성원 모두가 쉽게 사용할 수 있는 직관적이고 다채로운 인터페이스를 제공합니다.",
+          "일정, 할 일, 식단 등 가정 내 모든 정보를 한곳에서 관리하는 통합 허브입니다."
+        ],
+        "systems_ko": [
+          "실시간 데이터 동기화 시스템",
+          "사용자 그룹 및 권한 관리",
+          "포인트 및 보상 로직",
+          "캘린더 API 연동(Google, iCloud)",
+          "푸시 알림 및 메시지 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 기능(캘린더, 할 일, 식단, 재고)이 유기적으로 연결되어야 하며, 실시간 동기화와 그룹 관리 로직이 복잡하여 개발 부담이 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "가족 그룹 생성 및 초대",
+            "공유 할 일 리스트",
+            "포인트 적립 기능"
+          ],
+          "defer": [
+            "외부 캘린더 연동",
+            "식단 계획 및 재고 관리",
+            "사진 공유 스트림"
+          ],
+          "risks": [
+            "가족 구성원 모두가 앱을 설치하고 사용하게 만드는 초기 진입 장벽",
+            "데이터 동기화 충돌 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가족 칭찬 카드",
+            "concept": "가족 구성원에게 고마운 점을 적어 카드를 보내고, 이를 모아 한 달에 한 번 '가족 어워드'를 진행합니다.",
+            "first_step": "메시지 입력 폼과 카드 디자인 템플릿을 구현합니다."
+          },
+          {
+            "title": "가족 공동 목표 달성",
+            "concept": "개인별 포인트가 아닌 가족 전체가 목표 포인트를 달성하면 외식이나 여행 같은 큰 보상을 설정합니다.",
+            "first_step": "가족 전체 포인트 합산 로직과 목표 설정 UI를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "여러 기능을 통합하는 복합 앱 개발 경험을 쌓기에 좋습니다. 특히 실시간 데이터 처리와 사용자 간 상호작용 로직을 구현하는 데 큰 도움이 될 것입니다.",
+        "source_limitations_ko": "소개문에 언급된 데이터 암호화 방식, 외부 캘린더 연동의 구체적인 기술적 구현 방법, 서버 인프라에 대한 정보가 부족하여 검증이 필요합니다.",
+        "name": "Wanmine",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/wanmine/id6752603126?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
     }
   }
 }

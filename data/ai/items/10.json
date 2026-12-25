@@ -21517,6 +21517,280 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-25"
+    },
+    "google:com.stormlibs.anywhere.tracker": {
+      "app_key": "google:com.stormlibs.anywhere.tracker",
+      "name": "AnyWhere Tracker: GPS & Family",
+      "developer": "Storm Libs Limited",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.stormlibs.anywhere.tracker&hl=en&gl=US",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:53:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Ensure the safety of your loved ones with AnyWhere Tracker, your comprehensive family locator and phone tracker solution. Whether you need to locate friends, track a lost device, or keep a close eye on your children, our app uses advanced real-time locator technology to provide accurate live status updates. AnyWhere Tracker is a robust tracking app built to help modern families stay connected through precise location systems. Our cutting-edge GPS tracker algorithms enable you to monitor daily movements and find family members instantly. Rely on our family locator service to provide dependable mobile tracker solutions that prioritize both safety and privacy. Key Features of AnyWhere Tracker: Accurate Real-Time Tracking: Experience precise positioning with our real-time locator, ensuring you always know where your loved ones are on the map. Complete Family Safety: Effortlessly check on friends and family members. Our app serves as a total family tracker with seamless family sharing options. Use the family link to stay in sync and share your live status during emergencies via our secure location sharing network. Location History & Logs: Access detailed phone location history and past routes with our phone tracking system, giving you peace of mind regarding where your family has been. Smart Zone Alerts: Create custom safe zones (Geo-fences). Get instant notifications when a family member enters or exits designated areas like school, home, or work using our reliable GPS family tracker. Locate by Phone Number: Our mobile tracker app simplifies the connection process. Use the phone number invitation feature to connect with and locate registered devices easily. Lost Device Recovery: Use the phone locator feature to quickly find your device. It acts as an efficient phone finder if your mobile is misplaced or stolen. SOS Emergency Function: One-tap SOS button allows you to send an immediate alert with your current live status to your trusted contacts via the family locator. Accessibility for Everyone: We offer a powerful phone tracker experience suitable for every household. Enjoy an easy-to-use location tracker designed for families. How to Use AnyWhere Tracker: Download the AnyWhere Tracker app on your device. Register and add family members to your private circle using the phone number invitation system. Start Tracking to immediately locate friends, family, or check your device location. Stay Connected by enabling background permissions for consistent location sharing and family sharing updates. Download AnyWhere Tracker today! Enjoy the peace of mind that comes with a reliable GPS tracker and keep your family safe with our intelligent real-time locator. Disclaimer: Privacy First: At AnyWhere Tracker, we value your privacy above all. Our family tracker services operate with complete transparency. The phone tracker and location tracker features function only with the explicit consent of all parties involved. We are committed to building a family locator based on trust and safety. Secure Data: All location data is strictly encrypted. Our tracking app never keeps or shares personal data without permission. Users have full control over their share location settings and family sharing preferences. We strongly advise using AnyWhere Tracker solely for family safety and parental monitoring. Misuse of location apps for unauthorized spying is strictly prohibited under our terms of service and privacy laws.",
+      "analysis": {
+        "app_key": "google:com.stormlibs.anywhere.tracker",
+        "summary_ko": "AnyWhere Tracker는 가족 및 친구의 위치를 실시간으로 확인하고 안전을 관리하는 위치 추적 솔루션입니다. GPS 기술을 활용하여 실시간 위치 업데이트, 위치 기록 확인, 안전 구역 설정 기능을 제공합니다. 긴급 상황 시 SOS 버튼을 통해 신속하게 위치를 공유할 수 있습니다.",
+        "features_ko": [
+          "실시간 GPS 위치 추적을 통해 가족과 친구의 현재 위치를 지도에서 확인합니다.",
+          "과거 이동 경로와 위치 기록을 조회하여 안전을 확인합니다.",
+          "특정 장소를 안전 구역으로 설정하고 진입/이탈 시 알림을 받습니다.",
+          "전화번호 초대를 통해 간편하게 가족 그룹을 구성합니다.",
+          "긴급 상황 시 한 번의 터치로 현재 위치를 공유하는 SOS 기능을 제공합니다.",
+          "분실된 기기를 찾기 위한 위치 추적 기능을 지원합니다."
+        ],
+        "noteworthy_ko": "위치 기반 서비스(LBS)를 활용하여 가족 안전이라는 명확한 가치를 제공하는 점이 흥미롭습니다. 특히 지오펜싱(Geo-fencing) 기술을 활용한 안전 구역 알림은 실용적인 기능입니다.",
+        "development_ko": "핵심 기술은 GPS 데이터의 정확도 확보와 배터리 소모를 최소화하는 백그라운드 위치 추적입니다. 콘텐츠 제작보다는 지도 API 연동과 서버의 실시간 데이터 처리 능력이 중요합니다. 테스트 시 다양한 환경에서의 위치 정확도와 개인정보 보호를 위한 데이터 암호화 검증이 필수적입니다.",
+        "idea_ko": "안전 구역을 벗어났을 때 최적의 경로를 안내하거나 주변 안전 시설을 알려주는 기능을 제안합니다.",
+        "highlights_ko": [
+          "실시간 위치 추적 및 과거 이동 경로 기록 기능.",
+          "지오펜싱 기반의 안전 구역 알림 및 SOS 긴급 호출."
+        ],
+        "systems_ko": [
+          "GPS 위치 수집 및 전송 시스템",
+          "지도 API 연동 및 시각화 시스템",
+          "지오펜싱 알림 로직",
+          "사용자 그룹 관리 및 권한 시스템",
+          "데이터 암호화 및 보안 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "백그라운드 위치 추적은 OS의 배터리 정책과 충돌하기 쉬우며, 정확한 위치 데이터 처리와 서버 동기화는 높은 기술적 난이도를 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "실시간 위치 공유",
+            "사용자 그룹 초대 및 관리"
+          ],
+          "defer": [
+            "과거 이동 경로 기록",
+            "지오펜싱 알림"
+          ],
+          "risks": [
+            "개인정보 보호법 위반 가능성",
+            "배터리 소모로 인한 사용자 불만"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "안전 귀가 동행 서비스",
+            "concept": "사용자가 귀가할 때 실시간으로 경로를 공유하고, 정해진 시간 내에 도착하지 않으면 보호자에게 알림을 보내는 기능입니다. 심리적 안정감을 제공합니다.",
+            "first_step": "도착 예정 시간 설정 및 타이머 로직 구현."
+          },
+          {
+            "title": "가족 위치 기반 체크인",
+            "concept": "가족이 특정 장소에 도착했을 때 자동으로 체크인 메시지를 보내는 기능입니다. 불필요한 연락 없이 서로의 위치를 확인합니다.",
+            "first_step": "특정 좌표 도달 시 푸시 알림 발송 기능 구현."
+          }
+        ],
+        "recommendation_ko": "위치 기반 서비스의 기본 구조와 실시간 데이터 처리를 배우기에 적합합니다. 다만 개인정보 보호와 관련된 법적 이슈가 많으므로 관련 규정을 충분히 숙지해야 합니다.",
+        "source_limitations_ko": "데이터 암호화 방식이나 서버 인프라에 대한 구체적인 정보는 없습니다. 외부 지도 API 사용 여부나 비용 구조는 확인되지 않습니다.",
+        "name": "AnyWhere Tracker: GPS & Family",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.stormlibs.anywhere.tracker&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 192,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 16,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
+    },
+    "apple:6834430150": {
+      "app_key": "apple:6834430150",
+      "name": "Winterstead",
+      "developer": "David Steinbrede",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/winterstead/id6834430150?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:56:01+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "One valley. One cart. Winter is coming. A handful of families reach an empty mountain valley with everything they own on a single cart. Three seasons from now the snow will come. Whether anyone is alive to see the spring depends on what you build before then. BUILD A VILLAGE THAT LASTS Fell trees, break stone, lay paths and arched bridges. Plan fields, orchards and vineyards, fishing jetties and hunting lodges. Keep sheep, goats, geese, hens, pigs and cows. Grow from log cabins to brick houses, manors, a busy market square and a stone church. MAKE THE VALLEY YOURS Plant pine and birch where you want them, and shape the ground: raise, lower, level and smooth it, or dig out the riverbank. Choose the look of your homes and the roofs of your workshops, then set out hedges, garden walls, paving, ponds, fountains, pavilions and lantern posts to make the streets cozy. EVERY BUILDING HAS ITS WORK Grapes become wine, hides become leather and boots, clay becomes pots and bricks, grain becomes flour and bread, wool becomes cloth and coats, planks become furniture. More than seventy kinds of building and nearly fifty goods, each with its place in the chain. TRADE ON THE RIVER In spring and autumn a barge comes up the river. Sell what your workshops make for silver, and buy goods, seed and animals for the months ahead. EVERY WINTER COUNTS Each home burns firewood when it is cold. Food spoils, tools wear out, coats tear. Blizzards, fevers and wolf packs test you. Tap the date to see whether your stores will last the lean months. PEOPLE WHO LIVE AND AGE Every villager is born, grows up, goes to school, works, marries and grows old. Homes decide how fast the village grows. MADE FOR IPHONE, IPHONE DUO AND IPAD A living 3D valley with seasons, rain, snow and ice on the river. Turn and zoom with two fingers. Four graphics levels, from Low for older devices to Ultra for the newest. Save a copy of your village to iCloud Drive and carry on on another device. EASY TO START A short tutorial walks you through your first steps, and a hint card always suggests what to do next. Choose a small, medium or large map. BOUGHT ONCE No adverts, no tracking, no in-app purchases, no account. Plays fully offline. In English, German, French, Spanish, Italian, Portuguese, Dutch, Swedish, Polish, Russian, Ukrainian, Turkish, Japanese, Korean and Chinese (Traditional and Simplified).",
+      "analysis": {
+        "app_key": "apple:6834430150",
+        "summary_ko": "겨울이 오기 전까지 마을을 건설하고 생존하는 3D 건설 시뮬레이션 게임입니다. 자원을 채집하고 건물을 지으며, 계절 변화에 따라 식량과 연료를 관리해야 합니다. 주민들은 태어나고 성장하며 늙어가는 생애 주기를 가집니다.",
+        "features_ko": [
+          "나무, 돌 등 자원을 채집하여 다양한 건물을 건설합니다.",
+          "농장, 어장, 목축 등 식량 생산 체인을 구축합니다.",
+          "계절 변화에 따라 난방과 식량 비축을 관리해야 합니다.",
+          "주민들은 출생, 성장, 결혼, 노화의 생애 주기를 가집니다.",
+          "강을 통해 외부와 자원을 거래할 수 있습니다.",
+          "지형을 수정하고 마을을 자유롭게 꾸밀 수 있습니다."
+        ],
+        "noteworthy_ko": "자원 생산 체인과 주민의 생애 주기를 결합한 복합적인 시뮬레이션입니다. 겨울이라는 명확한 데드라인을 통해 긴장감을 조성하는 게임 디자인이 매우 흥미롭습니다.",
+        "development_ko": "복잡한 자원 관리 시스템과 주민 AI 로직 구현이 핵심입니다. 3D 지형 편집과 건물 배치 시스템은 높은 수준의 UI/UX 설계가 필요합니다. 다양한 생산 체인 간의 밸런스 조정이 게임의 재미를 결정짓는 가장 큰 부담 요소입니다.",
+        "idea_ko": "특정 자원 하나에 집중하여 생산 효율을 극대화하는 '미니 마을 경영' 시뮬레이션이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "겨울이라는 시간 제한을 통한 생존 긴장감.",
+          "주민의 생애 주기와 연동된 마을 성장 시스템."
+        ],
+        "systems_ko": [
+          "자원 관리 및 생산 체인",
+          "주민 AI 및 생애 주기 시스템",
+          "건물 배치 및 지형 편집",
+          "계절 및 날씨 시스템",
+          "데이터 저장 및 로드"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다양한 생산 체인과 주민 AI, 계절 시스템 등 구현해야 할 요소가 매우 많습니다. 시스템 간의 상호작용을 설계하고 밸런스를 맞추는 것은 1인 개발자에게 큰 도전입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "자원 채집 및 건물 건설",
+            "기본 자원 생산 체인",
+            "계절 변화 로직"
+          ],
+          "defer": [
+            "주민의 생애 주기 시스템",
+            "지형 편집 기능",
+            "복잡한 거래 시스템"
+          ],
+          "risks": [
+            "시스템 간 밸런스 붕괴",
+            "복잡한 로직으로 인한 버그 발생"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "겨울 생존 일지",
+            "concept": "마을 전체가 아닌 한 가족의 생존에 집중합니다. 하루 단위로 자원을 배분하고 겨울을 버티는 로그라이크형 생존 게임입니다.",
+            "first_step": "자원 수치와 시간 흐름에 따른 자원 감소 로직을 구현합니다."
+          },
+          {
+            "title": "자원 생산 타이쿤",
+            "concept": "건설보다는 생산 체인 최적화에 집중합니다. 제한된 공간 내에서 효율적으로 건물을 배치하여 생산량을 극대화하는 퍼즐형 게임입니다.",
+            "first_step": "건물 배치에 따른 생산량 변화를 계산하는 시스템을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "복잡한 시스템 설계와 데이터 관리 능력을 기르고 싶은 개발자에게 추천합니다. 시뮬레이션 게임의 뼈대를 만드는 좋은 연습이 됩니다.",
+        "source_limitations_ko": "70종 이상의 건물과 50종 이상의 상품 간의 구체적인 상호작용 로직은 확인되지 않으며, 주민 AI의 상세 행동 패턴도 알 수 없습니다.",
+        "name": "Winterstead",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/winterstead/id6834430150?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
+    },
+    "google:com.deepstash": {
+      "app_key": "google:com.deepstash",
+      "name": "Deepstash: Smarter Every Day!",
+      "developer": "Smartheads",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.deepstash&hl=en&gl=US",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:57:46+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Learn something new in just 5 minutes a day with book summaries and carefully curated ideas from the world's most popular books, presented through beautiful art and a delightfully focused reading experience. Stop Doom Scrolling -> Download Deepstash -> Use it for 5 min/day -> Become the smartest in the room. Join 11 Million+ people discovering powerful insights from books like Atomic Habits, The Psychology of Money, Think and Grow Rich, and hundreds more, all distilled into bite-sized ideas you can read at a glance. ------ WHAT MAKES DEEPSTASH DIFFERENT Microlearning in Deepstash comes as beautifully designed idea cards: short, visual notes that condense profound thoughts from bestselling books into simple, memorable insights. Each idea is paired with stunning artwork that makes learning feel less like work and more like inspiration. No clutter. No distractions. Just focused, delightful content that helps you grow smarter every day. ------ GENERAL KNOWLEDGE AND PERSONAL GROWTH Ideas are fundamental to your wellbeing, your personal growth, and your career. Reading powerful ideas daily can make you: - Smarter (you'll know more valuable concepts) - More Creative (you can connect more dots) - Happier (better habits, less anxiety) Fuel your curiosity and get smarter daily. ------ PERSONALIZED CONTENT & FEEDS Choose topics you care about: productivity, leadership, psychology, philosophy, general knowledge, marketing, and more. As you read and save ideas, we learn what resonates with you and surface the best content from our curated library of insights from top books. You don't even have to work for it. We refresh your recommendations multiple times a day so you never run out of fresh ideas. ------ FREE & PRO: WHAT'S THE DIFFERENCE? - Start Free Access 200,000+ powerful ideas from top books, articles, podcasts, and videos Create and share your own ideas - Upgrade to Deepstash Pro No Ads - Read without interruptions Listen & Grow - Audio playback for all ideas Download Your Ideas - Access your library offline Unlimited History - Go back to everything you've read, organized by day ------ BUILD YOUR PERSONAL KNOWLEDGE LIBRARY Save the summaries and ideas that matter to you and organize them into collections. Create stashes for work projects, personal growth goals, or topics you're passionate about. Search and filter your saved ideas anytime, they're always at hand when you need them. ------ SHARE YOUR DISCOVERIES Found an idea worth spreading? Share it with friends on WhatsApp, Facebook, Twitter, Instagram, TikTok, LinkedIn, or Quora. The Deepstash bite-sized format is perfect for sparking conversations. ------ WHY OUR USERS LOVE DEEPSTASH: \"It helped me get off social media. So excellent to learn something, and I feel like the time I spent was valuable. I also spend about 10 minutes every morning picking a topic and enjoying it. Great app, well-done Kudos\" - Ron Ronald \"Even five minutes a day will improve your thinking. I've come across new ideas and learnt to improve existing ways to become more motivated, confident and happier.\" - Ghazala Begum ------ WHAT THE MEDIA IS BUZZING ABOUT US: \"Learn good habits, health practices, and more on your time. Makes personal growth manageable\" - Mashable \"More than 200,000 game-changing ideas at your fingertips\" - MacWorld \"Deepstash is perfect for entrepreneurs who want to stay updated but are short on time.\" - Entrepreneur.com ------ Good for your career. Great for your life. Give it a shot! Read more about our terms and conditions here: Terms of service: https://deepstash.com/terms-of-service Privacy policy: https://deepstash.com/privacy-policy",
+      "analysis": {
+        "app_key": "google:com.deepstash",
+        "summary_ko": "Deepstash는 책, 기사, 팟캐스트 등에서 핵심 아이디어를 추출하여 5분 내외로 학습할 수 있게 도와주는 마이크로러닝 앱입니다. 사용자는 시각적으로 디자인된 카드 형태의 요약을 통해 지식을 습득하고, 자신만의 지식 라이브러리를 구축할 수 있습니다. 생산성, 심리학, 리더십 등 다양한 주제를 다루며 매일 새로운 통찰을 제공합니다.",
+        "features_ko": [
+          "책과 기사의 핵심 내용을 짧고 시각적인 카드 형태로 요약하여 제공합니다.",
+          "사용자가 관심 있는 주제를 선택하여 개인화된 콘텐츠 피드를 구성합니다.",
+          "학습한 아이디어를 수집하여 자신만의 지식 라이브러리를 구축합니다.",
+          "오프라인 읽기 및 오디오 재생 기능을 통해 언제 어디서나 학습할 수 있습니다.",
+          "학습한 아이디어를 소셜 미디어를 통해 쉽게 공유할 수 있습니다."
+        ],
+        "noteworthy_ko": "방대한 지식을 '마이크로러닝'이라는 형식으로 압축하여 바쁜 현대인들에게 효율적인 학습 경험을 제공하는 점이 흥미롭습니다. 디자인된 카드 형태의 콘텐츠는 학습을 지루하지 않게 만들며, 지식의 파편화를 방지하는 라이브러리 기능이 사용자 유지율을 높이는 핵심 요소로 보입니다.",
+        "development_ko": "핵심 기술은 콘텐츠 큐레이션 알고리즘과 사용자 맞춤형 추천 시스템입니다. 콘텐츠 제작 부담은 매우 높으며, 지속적으로 양질의 요약본을 생산할 수 있는 시스템이 필요합니다. 테스트 시 콘텐츠의 가독성, 추천 알고리즘의 정확도, 그리고 사용자 라이브러리 관리의 편의성을 검증하는 것이 중요합니다.",
+        "idea_ko": "특정 전문 분야(예: 개발, 디자인)에 특화된 마이크로러닝 플랫폼이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "지식을 시각적인 카드 형태로 요약하여 학습 효율을 극대화했습니다.",
+          "개인화된 피드와 라이브러리 기능을 통해 지식의 체계적인 관리를 지원합니다."
+        ],
+        "systems_ko": [
+          "콘텐츠 관리 및 요약 데이터베이스 시스템",
+          "사용자 맞춤형 추천 알고리즘",
+          "지식 라이브러리 및 컬렉션 관리 시스템",
+          "오디오 재생 및 오프라인 저장 시스템",
+          "소셜 공유 및 커뮤니티 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "콘텐츠를 요약하고 관리하는 시스템은 비교적 구현이 용이하지만, 사용자에게 적합한 콘텐츠를 추천하는 알고리즘과 지속적인 콘텐츠 공급 체계를 구축하는 것이 운영상 큰 도전 과제이기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "콘텐츠 카드 뷰어",
+            "사용자 관심사 설정 및 피드 구성",
+            "아이디어 저장 및 라이브러리 기능"
+          ],
+          "defer": [
+            "오디오 재생 기능",
+            "고급 추천 알고리즘",
+            "오프라인 읽기 모드"
+          ],
+          "risks": [
+            "양질의 콘텐츠 확보 및 유지 비용",
+            "사용자 참여를 유도하는 콘텐츠 업데이트 주기",
+            "저작권 문제 해결"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개발자 지식 큐레이터",
+            "concept": "매일 새로운 프로그래밍 팁이나 기술 블로그 요약을 카드 형태로 제공하여 개발자의 학습을 돕는 앱입니다.",
+            "first_step": "기술 블로그의 핵심 내용을 요약하여 카드 형태로 보여주는 웹 페이지를 제작합니다."
+          },
+          {
+            "title": "디자인 영감 저장소",
+            "concept": "디자인 트렌드나 좋은 UI 사례를 짧은 카드 형태로 요약하여 디자이너에게 영감을 주는 앱입니다.",
+            "first_step": "디자인 사례를 수집하고 태그별로 분류하는 간단한 데이터베이스 앱을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "콘텐츠 기반 서비스의 사용자 경험 설계와 개인화 추천 시스템의 기초를 배우기에 좋은 사례입니다. 다만, 콘텐츠의 품질이 서비스의 성패를 결정하므로 콘텐츠 운영 역량이 필수적입니다.",
+        "source_limitations_ko": "소개문에는 콘텐츠 요약 알고리즘의 구체적인 방식이나 추천 시스템의 로직이 명시되어 있지 않습니다. 또한 저작권 관련 계약이나 콘텐츠 생산 프로세스에 대한 정보는 확인되지 않습니다.",
+        "name": "Deepstash: Smarter Every Day!",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.deepstash&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 97,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
     }
   }
 }

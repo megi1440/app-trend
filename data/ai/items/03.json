@@ -21368,6 +21368,183 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-25"
+    },
+    "apple:1450500729": {
+      "app_key": "apple:1450500729",
+      "name": "SmartHealth",
+      "developer": "Shenzhen Yucheng Innovation Technology Co., Ltd.",
+      "source": "apple",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/us/app/smarthealth/id1450500729?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:55:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "SmartHealth provides you with accurate sports records, detailed sleep and sports health analysis, so that you can enjoy a positive and healthy lifestyle, and more exciting experiences. [accurate steps] -Record the number of exercise steps every day, and calculate the calories, distance and time consumed every day. -The intelligent motion timeline will tell you the amount of motion in each motion period. -Statistics of your daily and monthly data, historical data at a glance. [detailed sleep] -The daily sleep was recorded, and the length of deep sleep and light sleep were calculated. -Score according to your sleep condition and data. -Statistics of your daily and monthly data, historical data at a glance. [trajectory] -GPS map positioning, record your movement route, and master your own movement track at any time. Support the [apple health] app, which can synchronize the steps, calories and distance of the bracelet to the [apple health] app, so that you can have a more comprehensive understanding of the health status. Note: prolonged use of GPS in the background may significantly reduce battery life More functions, waiting for your use.",
+      "analysis": {
+        "app_key": "apple:1450500729",
+        "summary_ko": "SmartHealth는 사용자의 운동 기록과 수면 상태를 분석하여 건강한 생활 습관을 돕는 앱입니다. 일일 걸음 수, 칼로리 소모량, 이동 경로를 추적하며 수면의 질을 분석합니다. Apple 건강 앱과 연동하여 통합적인 건강 데이터를 관리할 수 있습니다.",
+        "features_ko": [
+          "매일의 걸음 수, 칼로리, 이동 거리를 기록합니다.",
+          "운동 기간별 활동량을 타임라인으로 시각화합니다.",
+          "수면 시간을 기록하고 깊은 수면과 얕은 수면을 분석합니다.",
+          "GPS를 사용하여 운동 경로를 지도에 기록합니다.",
+          "Apple 건강 앱과 데이터를 동기화합니다."
+        ],
+        "noteworthy_ko": "사용자의 활동 데이터를 수집하고 이를 시각화하여 동기를 부여하는 전형적인 헬스케어 앱입니다. GPS를 활용한 경로 기록은 야외 활동 사용자에게 유용한 기능이나, 배터리 소모 관리가 개발 시 중요한 고려 사항입니다.",
+        "development_ko": "기기 센서 데이터(가속도계, GPS)를 정확하게 수집하고 처리하는 것이 핵심입니다. Apple 건강 앱과의 데이터 연동(HealthKit) 구현이 필수적입니다. 데이터 시각화를 위한 차트 라이브러리 활용과 백그라운드 위치 추적 시 배터리 최적화가 중요합니다.",
+        "idea_ko": "운동 기록을 바탕으로 친구들과 순위를 경쟁하거나 함께 목표를 달성하는 소셜 챌린지 기능이 적합합니다.",
+        "highlights_ko": [
+          "운동과 수면 데이터를 통합적으로 관리하는 건강 추적 도구입니다.",
+          "Apple 건강 앱과의 연동을 통해 데이터 활용도를 높였습니다."
+        ],
+        "systems_ko": [
+          "센서 데이터 수집 모듈",
+          "GPS 위치 추적 시스템",
+          "데이터 시각화 엔진",
+          "HealthKit 연동 모듈",
+          "데이터베이스 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 센서 데이터 수집과 HealthKit 연동은 표준 라이브러리를 통해 구현 가능하지만, 데이터의 정확도와 배터리 최적화는 추가적인 노력이 필요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "걸음 수 측정",
+            "기본 운동 기록 저장",
+            "Apple 건강 연동"
+          ],
+          "defer": [
+            "GPS 경로 기록",
+            "수면 분석 상세 리포트",
+            "소셜 기능"
+          ],
+          "risks": [
+            "센서 데이터의 부정확성",
+            "백그라운드 위치 추적 시 배터리 소모 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "건강 목표 식물 키우기",
+            "concept": "사용자의 운동량에 따라 가상의 식물이 자라납니다. 목표를 달성하지 못하면 식물이 시들 수 있어 꾸준한 운동을 유도합니다.",
+            "first_step": "걸음 수 데이터를 받아 식물 성장 단계로 변환하는 로직 구현."
+          },
+          {
+            "title": "운동 경로 사진첩",
+            "concept": "GPS 경로를 따라 운동 중 찍은 사진을 지도 위에 배치합니다. 나만의 운동 코스 기록을 시각적으로 남길 수 있습니다.",
+            "first_step": "지도 API와 사진 갤러리 연동을 통한 위치 기반 사진 표시 기능."
+          }
+        ],
+        "recommendation_ko": "건강 관련 데이터를 다루는 앱의 기본 구조와 외부 API 연동을 배우기에 적합합니다. 헬스케어 앱 개발의 입문용으로 추천합니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 구체적인 센서 데이터 처리 알고리즘이나 보안 정책은 확인되지 않습니다. 결제 기능이나 의료 상담 기능은 없습니다.",
+        "name": "SmartHealth",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/smarthealth/id1450500729?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
+    },
+    "apple:6443842645": {
+      "app_key": "apple:6443842645",
+      "name": "UseePlus",
+      "developer": "亮 连",
+      "source": "apple",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://apps.apple.com/us/app/useeplus/id6443842645?uo=2",
+      "data_date": "2026-12-26",
+      "analysed_at": "2026-12-26T05:56:19+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "USEEPlus is a control software for MFI devices It is connected to the mobile phone via USB You can view your phone's photo album files through the app",
+      "analysis": {
+        "app_key": "apple:6443842645",
+        "summary_ko": "UseePlus는 MFI 장치를 제어하기 위한 전용 소프트웨어입니다. USB를 통해 모바일 기기와 연결하여 장치와 상호작용합니다. 앱을 통해 연결된 장치의 사진 앨범 파일에 접근하고 확인할 수 있습니다.",
+        "features_ko": [
+          "USB 연결을 통한 모바일 기기와 MFI 장치 간의 데이터 통신을 지원합니다.",
+          "연결된 장치 내의 사진 앨범 파일을 앱 내에서 조회할 수 있습니다."
+        ],
+        "noteworthy_ko": "MFI(Made for iPhone/iPad) 인증 장치와의 하드웨어 연동을 목적으로 설계된 유틸리티입니다. 외부 하드웨어와의 통신 프로토콜 구현이 핵심이며, USB 데이터 전송 안정성이 중요할 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 iOS의 외부 액세서리 프레임워크를 활용한 USB 통신 구현입니다. 파일 시스템 접근 권한 관리와 데이터 스트리밍 처리가 주요 개발 요소입니다. 하드웨어와의 호환성 테스트가 가장 큰 부담이 될 것입니다.",
+        "idea_ko": "특정 하드웨어와 연동되는 파일 관리자 인터페이스를 개선하여 사용자 경험을 최적화하는 방향이 적합합니다.",
+        "highlights_ko": [
+          "MFI 인증 장치 전용 제어 소프트웨어입니다.",
+          "USB 연결을 통한 직관적인 파일 접근 기능을 제공합니다."
+        ],
+        "systems_ko": [
+          "USB 장치 연결 감지 시스템",
+          "파일 시스템 탐색기 UI",
+          "데이터 전송 및 동기화 모듈",
+          "장치 인증 및 보안 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "MFI 인증 하드웨어와의 통신은 표준 API 외에도 하드웨어 제조사의 프로토콜 이해가 필수적입니다. 일반적인 앱 개발보다 하드웨어 디버깅 환경 구축이 매우 까다롭습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "USB 장치 연결 인식",
+            "파일 목록 불러오기",
+            "사진 파일 미리보기"
+          ],
+          "defer": [
+            "파일 편집 기능",
+            "클라우드 백업 연동"
+          ],
+          "risks": [
+            "MFI 인증 장치와의 호환성 문제",
+            "OS 업데이트에 따른 USB 통신 정책 변화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "장치 상태 대시보드",
+            "concept": "단순 파일 확인을 넘어 연결된 장치의 배터리, 저장 공간, 온도 등을 실시간으로 모니터링하는 대시보드를 제공합니다.",
+            "first_step": "장치로부터 상태 정보를 읽어오는 기본 통신 코드 작성."
+          },
+          {
+            "title": "자동 파일 분류기",
+            "concept": "장치 내 사진을 날짜나 파일 형식별로 자동 분류하여 보여주는 갤러리 뷰를 제공합니다.",
+            "first_step": "파일 메타데이터를 추출하여 리스트를 정렬하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "하드웨어 연동 앱 개발에 관심 있는 개발자에게 추천합니다. 다만, MFI 인증 절차와 하드웨어 제어에 대한 깊은 이해가 필요하므로 입문자에게는 비추천합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 지원 장치 목록, 파일 전송 프로토콜, 보안 정책, 사용자 인터페이스의 상세 기능은 전혀 확인되지 않습니다.",
+        "name": "UseePlus",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/useeplus/id6443842645?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-26"
     }
   }
 }
