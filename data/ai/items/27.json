@@ -20931,6 +20931,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "itch:4d70c88651f6c1c95cc9": {
+      "app_key": "itch:4d70c88651f6c1c95cc9",
+      "name": "Monster Cam: Ward 13 [$4.99] [Survival] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://playall.itch.io/monster-cam-ward-13",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:37:39+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A TikTok LIVE horror game: your viewers send the patient after you. Hold still.",
+      "analysis": {
+        "app_key": "itch:4d70c88651f6c1c95cc9",
+        "summary_ko": "TikTok 라이브 방송과 연동되는 공포 게임으로, 시청자가 게임 내 환자를 조종하여 플레이어를 위협하는 방식입니다. 플레이어는 움직이지 않고 버텨야 하는 긴장감 넘치는 경험을 제공합니다.",
+        "features_ko": [
+          "TikTok 라이브 방송의 시청자 반응을 게임 내 이벤트로 변환합니다.",
+          "시청자가 게임 속 환자를 조종하여 플레이어를 공격하게 합니다.",
+          "플레이어는 움직임을 멈추고 생존해야 하는 규칙을 가집니다."
+        ],
+        "noteworthy_ko": "스트리밍 플랫폼과 게임을 실시간으로 연동하는 방식이 매우 흥미롭습니다. 시청자의 참여가 게임의 난이도를 결정하는 구조로, 방송용 콘텐츠로서의 잠재력이 높습니다.",
+        "development_ko": "핵심 기술은 TikTok 라이브 API 연동 및 실시간 데이터 처리입니다. 시청자의 입력이 게임 내 캐릭터의 움직임으로 즉각 반영되도록 하는 네트워크 최적화가 중요합니다. 테스트 시에는 실제 방송 환경과 유사한 지연 시간(Latency)을 고려해야 합니다.",
+        "idea_ko": "시청자의 채팅 키워드에 따라 게임 내 조명이나 사운드 효과가 변하는 환경 제어 시스템을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "방송자와 시청자가 상호작용하는 독특한 공포 게임 구조입니다.",
+          "움직임을 제한하는 규칙을 통해 극도의 긴장감을 유도합니다."
+        ],
+        "systems_ko": [
+          "라이브 스트리밍 API 연동 모듈",
+          "실시간 입력 이벤트 처리 시스템",
+          "캐릭터 움직임 감지 및 판정 로직",
+          "공포 분위기 조성을 위한 사운드/조명 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "외부 API 연동과 실시간 네트워크 통신 처리가 필요하며, 방송 환경에 따른 변수가 많아 구현 난이도가 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "라이브 채팅 연동 기본 기능",
+            "플레이어 움직임 감지 알고리즘",
+            "기본 공포 이벤트 트리거"
+          ],
+          "defer": [
+            "다양한 맵 환경",
+            "복잡한 캐릭터 커스터마이징",
+            "오프라인 모드"
+          ],
+          "risks": [
+            "API 정책 변경으로 인한 서비스 중단 위험",
+            "네트워크 지연으로 인한 게임 플레이 경험 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "투표형 공포 이벤트",
+            "concept": "시청자들이 투표를 통해 다음 공포 이벤트를 선택하게 하여 게임의 흐름을 결정합니다.",
+            "first_step": "채팅창 투표 집계 로직 구현."
+          },
+          {
+            "title": "소리 반응형 괴물",
+            "concept": "마이크 입력을 통해 플레이어의 실제 소음을 감지하여 괴물이 추적하는 시스템입니다.",
+            "first_step": "마이크 입력 데시벨 측정 및 게임 이벤트 연결."
+          }
+        ],
+        "recommendation_ko": "스트리밍 플랫폼 연동 기술을 배우고 싶은 개발자에게 추천합니다. 방송과 게임의 결합이라는 최신 트렌드를 경험하기 좋습니다.",
+        "source_limitations_ko": "TikTok API의 구체적인 연동 방식이나 게임 내 환자의 AI 로직, 플랫폼 정책 준수 여부는 확인되지 않습니다.",
+        "name": "Monster Cam: Ward 13 [$4.99] [Survival] [Windows]",
+        "source": "itch",
+        "detail_url": "https://playall.itch.io/monster-cam-ward-13",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 335,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 15,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
+    },
+    "google:com.diabetes.tracker.blood.app": {
+      "app_key": "google:com.diabetes.tracker.blood.app",
+      "name": "Blood Sugar & Diabetes Tracker",
+      "developer": "Vega Origin Studio",
+      "source": "google",
+      "country": "KR",
+      "category": "app_health_fitness",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.diabetes.tracker.blood.app&hl=ko&gl=KR",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:39:25+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "마지막 혈당 검사는 언제였나요? 혈압은요? 모든 수치를 기억하는 것은 어려울 수 있습니다. 특히 시간 경과에 따른 변화를 비교하고 싶을 때는 더욱 그렇습니다. 혈당 및 당뇨병 추적 앱을 사용하면 측정값을 저장하고, 스마트한 건강 기록을 관리하며, 유용한 정보를 쉽게 확인할 수 있습니다. 📝 중요한 수치부터 시작하세요 모든 측정값을 개인 건강 기록의 일부로 만드세요. 측정값을 기록하고 필요할 때 언제든지 다시 확인하세요. * 혈당 추적 및 기록: 매일 혈당 측정값을 입력하고 기록을 관리하세요. 정기적으로 결과를 기록하여 시간 경과에 따른 변화를 확인하세요. * 혈압 모니터링: 혈압 측정값을 기록하고 정리하여 쉽게 확인할 수 있습니다. * 상세 심박수 보고서 보기: 명확한 보고서 형식으로 심장 관련 기록을 검토하고 중요한 정보를 한곳에 모아 관리하세요. 📊 일일 측정값을 명확한 추세로 전환 여러 메모에 흩어져 있는 수치는 추적하기 어려울 수 있습니다. 건강 차트와 보고서를 통해 기록을 더 쉽게 이해할 수 있습니다. ✔️ 건강 차트 및 추세 – 시각적 차트를 통해 기록된 데이터를 확인하고, 일별 또는 장기간에 걸쳐 수치가 어떻게 변화하는지 살펴보세요. ✔️ 유용한 건강 정보 – 기록을 기반으로 유용한 정보를 탐색하고 건강 관리 습관에 대해 더 자세히 알아보세요. ⏰ 꾸준히 실천할 수 있는 루틴 만들기 약 복용 알림을 설정하여 정해진 시간에 맞춰 건강 관리를 더욱 쉽게 하세요. 측정값, 보고서, 약 복용 알림이 한 곳에 정리되어 있어 흩어진 메모를 뒤적이는 시간을 줄이고 기록을 최신 상태로 유지하는 데 더 많은 시간을 할애할 수 있습니다. 오늘의 측정값은 건강 이력의 일부일 뿐입니다. 정기적으로 기록하면 더 많은 정보를 바탕으로 자신의 건강 상태를 더 잘 파악할 수 있습니다. 차트, 보고서, 정리된 로그를 활용하여 건강 정보를 더 쉽게 관리하세요. ⚠️ 의료 면책 조항: 본 혈당 및 당뇨병 추적 앱은 정보 제공 목적으로만 제작되었으며, 전문적인 의료 조언, 진단 또는 치료를 대체할 수 없습니다. 건강 상태에 관해 궁금한 점이 있으면 항상 의사 또는 기타 자격을 갖춘 의료 전문가의 조언을 구하십시오.",
+      "analysis": {
+        "app_key": "google:com.diabetes.tracker.blood.app",
+        "summary_ko": "혈당 및 당뇨병 추적 앱은 사용자의 혈당, 혈압, 심박수 등 건강 수치를 기록하고 관리하는 도구입니다. 수집된 데이터를 차트와 보고서 형태로 시각화하여 건강 상태의 변화를 쉽게 파악할 수 있습니다. 또한 약 복용 알림 기능을 통해 꾸준한 건강 관리를 돕습니다.",
+        "features_ko": [
+          "매일 혈당 측정값을 입력하고 시간 경과에 따른 기록을 관리합니다.",
+          "혈압 측정값을 기록하여 체계적으로 정리할 수 있습니다.",
+          "심박수 데이터를 명확한 보고서 형식으로 검토할 수 있습니다.",
+          "시각적 차트를 통해 일별 또는 장기간의 건강 수치 변화를 확인합니다.",
+          "약 복용 알림을 설정하여 정기적인 건강 관리 루틴을 생성합니다."
+        ],
+        "noteworthy_ko": "사용자의 건강 데이터를 시각화하여 직관적인 인사이트를 제공하는 것이 핵심입니다. 데이터의 단순 기록을 넘어 추세 분석을 제공함으로써 사용자의 지속적인 앱 사용을 유도하는 구조입니다.",
+        "development_ko": "사용자 입력 데이터의 로컬 저장 및 데이터베이스 설계가 중요합니다. 차트 라이브러리를 활용한 시각화 구현과 정해진 시간에 알림을 보내는 로컬 알림 서비스 구현이 필요합니다. 의료 데이터인 만큼 데이터의 정확성과 보안 관리에 주의를 기울여야 합니다.",
+        "idea_ko": "사용자의 식단 사진을 분석하여 예상 혈당 변화를 기록하거나, 가족과 데이터를 공유하는 기능을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "흩어진 건강 수치를 한곳에 모아 체계적으로 관리할 수 있습니다.",
+          "데이터 시각화를 통해 건강 상태의 추세를 쉽게 파악할 수 있습니다."
+        ],
+        "systems_ko": [
+          "데이터 입력 및 저장 시스템",
+          "데이터 시각화 차트 엔진",
+          "알림 스케줄러",
+          "사용자 설정 및 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "데이터 관리와 시각화는 구현 가능하지만, 의료 정보와 관련된 정확한 데이터 처리와 사용자 경험 설계가 중요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "혈당 기록 입력 기능",
+            "기록 리스트 조회",
+            "기본 차트 시각화"
+          ],
+          "defer": [
+            "심박수 보고서",
+            "데이터 내보내기 기능"
+          ],
+          "risks": [
+            "데이터 입력의 번거로움으로 인한 사용자 이탈",
+            "의료 데이터 관리의 보안성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "식단 기반 혈당 예측",
+            "concept": "먹은 음식의 종류를 입력하면 예상 혈당 변화를 그래프로 보여줍니다.",
+            "first_step": "음식별 혈당 지수 데이터베이스 구축."
+          },
+          {
+            "title": "건강 리포트 공유",
+            "concept": "주간 건강 요약 보고서를 PDF로 생성하여 의사나 가족에게 전송합니다.",
+            "first_step": "기록된 데이터를 PDF로 변환하는 기능 구현."
+          }
+        ],
+        "recommendation_ko": "데이터 기반의 앱을 개발할 때 사용자에게 어떤 가치를 제공할지 고민하는 좋은 사례입니다. UI/UX를 통해 복잡한 데이터를 얼마나 쉽게 보여줄 수 있는지 학습할 수 있습니다.",
+        "source_limitations_ko": "소개문에는 데이터의 클라우드 동기화 여부, 보안 암호화 방식, 의료 기기와의 연동 가능 여부가 명시되어 있지 않습니다.",
+        "name": "Blood Sugar & Diabetes Tracker",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.diabetes.tracker.blood.app&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 177,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
     }
   }
 }

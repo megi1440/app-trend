@@ -20740,6 +20740,187 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "apple:6754066237": {
+      "app_key": "apple:6754066237",
+      "name": "PDF View: 문서 스캔·사진 변환",
+      "developer": "Ais Business Mexico S.A. de C.V.",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_productivity",
+      "detail_url": "https://apps.apple.com/kr/app/pdf-view-%EB%AC%B8%EC%84%9C-%EC%8A%A4%EC%BA%94-%EC%82%AC%EC%A7%84-%EB%B3%80%ED%99%98/id6754066237?uo=2",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:41:51+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "사진으로 PDF를 만들고, 문서를 촬영하고, PDF 파일을 한곳에서 정리하세요. \"PDF View: 문서 스캔·사진 변환\" 는 사진을 PDF로 바꾸는 일부터 일상적인 문서 정리까지 간편하게 도와줍니다. 만들기·스캔 • 사진 한 장 또는 여러 장으로 PDF 만들기 • 카메라로 문서, 영수증, 메모 촬영하기 보기·정리 • PDF 파일 열어보기 • 여러 PDF를 하나의 파일로 합치기 • 필요한 페이지만 골라 새 PDF로 저장하기 비밀번호 관리 • PDF에 비밀번호 설정하기 • 비밀번호를 알고 있는 PDF의 잠금 해제하기 업무 자료를 준비하거나, 공부할 파일을 정리하거나, 집안 서류를 보관할 때 필요한 PDF 작업을 한곳에서 처리할 수 있습니다.",
+      "analysis": {
+        "app_key": "apple:6754066237",
+        "summary_ko": "PDF View는 스마트폰 카메라를 활용해 문서를 스캔하고 PDF로 변환 및 관리하는 생산성 도구입니다. 사진을 PDF로 변환하거나 여러 파일을 하나로 합치는 기능을 제공합니다. 문서 정리와 보안을 위한 비밀번호 설정 기능을 포함하고 있습니다.",
+        "features_ko": [
+          "카메라를 사용하여 종이 문서, 영수증, 메모를 촬영하고 PDF로 변환합니다.",
+          "여러 장의 사진을 하나의 PDF 파일로 생성할 수 있습니다.",
+          "여러 개의 PDF 파일을 하나로 병합하는 기능을 제공합니다.",
+          "PDF 파일에 비밀번호를 설정하거나 기존 비밀번호를 해제할 수 있습니다.",
+          "필요한 페이지만 선택하여 새로운 PDF로 저장하는 편집 기능을 지원합니다."
+        ],
+        "noteworthy_ko": "문서 스캔과 PDF 관리라는 핵심 기능에 집중한 유틸리티 앱입니다. 1인 개발자가 구현하기에 기능적 범위가 명확하며, 사용자 편의성을 위한 UI/UX 설계가 중요합니다.",
+        "development_ko": "핵심 구현 기술로는 이미지 처리 라이브러리(OpenCV 등)를 활용한 문서 영역 검출 및 보정 기술이 필요합니다. 콘텐츠 제작 부담은 적으나, 다양한 기기에서의 카메라 호환성 테스트가 중요합니다. 보안 기능 구현 시 데이터 암호화 표준을 준수해야 합니다.",
+        "idea_ko": "스캔한 문서에서 텍스트를 추출하여 검색 가능한 PDF로 변환하는 OCR 기능을 추가하는 것이 실현 가능합니다.",
+        "highlights_ko": [
+          "문서 스캔부터 PDF 변환, 관리까지의 과정을 하나의 앱에서 처리합니다.",
+          "비밀번호 관리 기능을 통해 문서 보안을 강화했습니다."
+        ],
+        "systems_ko": [
+          "카메라 이미지 캡처 및 전처리 시스템",
+          "이미지-PDF 변환 엔진",
+          "파일 관리 및 병합 시스템",
+          "사용자 암호화 및 보안 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "이미지 처리와 PDF 생성 라이브러리를 활용하면 핵심 기능 구현은 가능합니다. 다만, 다양한 문서 형태에 대응하는 이미지 보정 알고리즘의 정밀도가 사용자 경험을 좌우합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "카메라 촬영 및 이미지 저장",
+            "이미지를 PDF로 변환하는 기능",
+            "파일 목록 관리 및 보기"
+          ],
+          "defer": [
+            "OCR(광학 문자 인식) 기능",
+            "클라우드 동기화",
+            "고급 이미지 필터링"
+          ],
+          "risks": [
+            "이미지 처리 시 메모리 부족 문제",
+            "다양한 기기별 카메라 해상도 대응"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자동 영수증 분류기",
+            "concept": "스캔한 영수증의 날짜와 금액을 자동으로 인식하여 월별로 자동 분류해주는 기능입니다. 가계부 앱과 연동할 수 있습니다.",
+            "first_step": "영수증 이미지에서 날짜와 금액 영역을 추출하는 간단한 OCR 테스트."
+          },
+          {
+            "title": "문서 공유 퀵링크",
+            "concept": "스캔한 문서를 즉시 보안 링크로 생성하여 지정된 시간 동안만 타인과 공유할 수 있는 기능입니다.",
+            "first_step": "파일 업로드 및 임시 URL 생성 서버 구현."
+          }
+        ],
+        "recommendation_ko": "유틸리티 앱의 기본기를 다지기에 적합하며, 파일 시스템과 이미지 처리 기술을 학습할 수 있습니다. 실용적인 도구를 만들고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 이미지 처리 알고리즘의 상세 내용이나 PDF 생성 라이브러리의 종류가 명시되어 있지 않습니다. 보안 기능의 구체적인 암호화 방식 또한 확인되지 않습니다.",
+        "name": "PDF View: 문서 스캔·사진 변환",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/pdf-view-%EB%AC%B8%EC%84%9C-%EC%8A%A4%EC%BA%94-%EC%82%AC%EC%A7%84-%EB%B3%80%ED%99%98/id6754066237?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
+    },
+    "google:org.pbskids.gamesapp": {
+      "app_key": "google:org.pbskids.gamesapp",
+      "name": "PBS KIDS Games",
+      "developer": "PBS KIDS",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=org.pbskids.gamesapp&hl=en&gl=US",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:42:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The PBS KIDS Games app makes learning fun and safe with educational games for kids with favorites like Daniel Tiger, Wild Kratts, Lyla in the Loop, Weather Hunters, Carl the Collector, and more! Your child can play and learn with 280+ free educational games that are kid tested and designed just for them! Play and learn with PBS KIDS in English and Spanish with favorites like Alma, Rosie, and more. Quickly play fun games for kids from the safety of your home and keep playing anywhere to keep the fun going. Your child will learn and play in a safe, kid friendly way, making preschool, kindergarten, and early elementary education fun and easy. Start your child’s learning adventure today! SAFE GAMES DESIGNED FOR KIDS * PBS KIDS Games are kid tested and provides a safe, kid friendly playing experience for your child or toddler * Play early education mini games that boost imagination and allow kids to learn with beloved PBS KIDS characters LEARNING GAMES FOR GRADE SCHOOL EDUCATION * 280+ FREE curriculum-based games for kids ages 2-8 * Encourage early learning with educational games for kids with different school subjects * Explore mazes, puzzles, play dress-up, coloring, and more * Preschool and kindergarten games * Math games * Reading games * Science games * Art games * And more! NEW GAMES ADDED WEEKLY * Kids will learn and have fun with new games added frequently * Quickly play new games with accessibility features to enhance the fun! * Build STEM skills with science and math puzzles * Play games geared to help with social concepts like kindness, mindfulness, and emotions * Games and activities for kids that can foster healthy habits by learning daily routines * Spark creativity and imagination with art games PLAY GAMES FROM PBS KIDS SHOWS * Daniel Tiger’s Neighborhood * Wild Kratts * Lyla in the Loop * Weather Hunters * Carl the Collector * Acoustic Rooster * Work It Out Wombats! * Rosie’s Rules * Alma’s Way * Donkey Hodie * Odd Squad * Pinkalicious & Peterrific * Arthur * Elinor Wonders Why * Let’s go Luna * Xavier Riddle and the Secret Museum * Scribbles and Ink * Clifford * Molly of Denali * Sesame Street * Nature Cat * And more! PLAY IN ENGLISH OR SPANISH * Bilingual kids will enjoy playing with Alma, Rosie, and more in English and Spanish * Spanish speakers can play 50+ educational games PARENT RESOURCES * Download related PBS KIDS apps to expand your child’s learning * Learn more about PBS TV shows, such as intended age and learning goals * Find your local PBS KIDS station schedule Play fun educational games and join your kids on a learning adventure alongside their favorite PBS KIDS characters with the PBS KIDS Games app! Download and play the PBS KIDS Games app to start learning and having fun today! ABOUT PBS KIDS PBS KIDS, the number one educational media brand for kids, offers all children the opportunity to explore new ideas and new worlds through television, digital platforms, and community-based programs. PBS KIDS Games is a key part of PBS KIDS’ commitment to making a positive impact on the lives of children through curriculum-based media—wherever kids are. More free PBS KIDS games are also available online at pbskids.org/games. You can support PBS KIDS by downloading other PBS KIDS apps in the Google Play Store. AWARDS * Kidscreen Best Games App (2019, 2021, 2022, 2024, 2025) * Webby Winner (2023, 2024) * Webby People’s Voice Winner (2021, 2023, 2024) PRIVACY Across all media platforms, PBS KIDS is committed to creating a safe and secure environment for children and families and being transparent about what information is collected from users. To learn more about PBS KIDS’ privacy policy, visit pbskids.org/privacy.",
+      "analysis": {
+        "app_key": "google:org.pbskids.gamesapp",
+        "summary_ko": "PBS KIDS의 인기 캐릭터들과 함께하는 어린이용 교육 게임 앱입니다. 수학, 과학, 읽기 등 다양한 교육 과정을 기반으로 한 280개 이상의 무료 게임을 제공합니다. 아이들이 안전한 환경에서 창의력과 학습 능력을 키울 수 있도록 설계되었습니다.",
+        "features_ko": [
+          "280개 이상의 교육용 미니 게임을 무료로 제공합니다.",
+          "수학, 과학, 읽기 등 연령별 교육 과정을 기반으로 게임이 구성됩니다.",
+          "다양한 PBS KIDS 캐릭터를 활용하여 아이들의 흥미를 유발합니다.",
+          "영어와 스페인어 이중 언어 지원을 통해 언어 학습을 돕습니다.",
+          "매주 새로운 게임이 추가되어 지속적인 학습 경험을 제공합니다."
+        ],
+        "noteworthy_ko": "다양한 지식재산권(IP)을 활용하여 교육적 가치와 재미를 동시에 잡은 점이 인상적입니다. 어린이 사용자를 위해 광고 없는 안전한 환경을 구축한 점이 개발 관점에서 매우 중요합니다.",
+        "development_ko": "다양한 미니 게임을 효율적으로 관리할 수 있는 모듈형 게임 엔진 구조가 필요합니다. 어린이 사용자를 고려한 직관적인 UI/UX 설계와 데이터 수집을 최소화하는 개인정보 보호 정책 구현이 핵심입니다.",
+        "idea_ko": "특정 주제(예: 환경 보호)를 다루는 미니 게임 모음집을 만들어 아이들에게 교육적 메시지를 전달하는 앱이 적합합니다.",
+        "highlights_ko": [
+          "280개 이상의 커리큘럼 기반 교육용 게임.",
+          "어린이 친화적인 안전한 게임 환경 제공."
+        ],
+        "systems_ko": [
+          "게임 관리 및 업데이트 시스템",
+          "연령별 난이도 조절 엔진",
+          "다국어 지원 시스템",
+          "어린이 보호를 위한 안전 설정",
+          "오프라인 플레이 지원"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "게임 자체의 복잡도는 낮으나, 어린이 대상 앱으로서의 엄격한 보안 기준과 안전한 콘텐츠 관리가 중요합니다. 다양한 미니 게임을 지속적으로 추가하는 운영 능력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 미니 게임 3~5종",
+            "직관적인 어린이용 UI",
+            "광고 없는 안전한 환경"
+          ],
+          "defer": [
+            "복잡한 사용자 통계 분석",
+            "소셜 공유 기능",
+            "실시간 멀티플레이어"
+          ],
+          "risks": [
+            "어린이 대상 앱의 엄격한 스토어 심사 기준",
+            "콘텐츠의 교육적 적절성 유지"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "자연 탐험 퀴즈 게임",
+            "concept": "동식물 사진을 보고 이름을 맞추며 자연 생태계를 배우는 퀴즈 게임입니다.",
+            "first_step": "동식물 이미지 데이터베이스와 퀴즈 로직 구현."
+          },
+          {
+            "title": "디지털 색칠 공부",
+            "concept": "다양한 캐릭터 도안을 색칠하며 색감과 창의력을 기르는 앱입니다.",
+            "first_step": "캔버스 그리기 기능과 색상 팔레트 구현."
+          }
+        ],
+        "recommendation_ko": "어린이 대상 앱의 UI/UX 설계와 교육용 콘텐츠 제작 방식을 배우기에 최적입니다. 안전한 앱 환경 구축에 관심 있는 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 게임 엔진의 구체적인 기술 스택이나 데이터 수집 정책의 상세 내용이 없습니다. 실제 구현 시 어린이 보호 관련 법규(COPPA 등) 준수 여부를 별도로 검증해야 합니다.",
+        "name": "PBS KIDS Games",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=org.pbskids.gamesapp&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 60,
+        "reasons": [
+          "previously_observed"
+        ],
+        "best_rank": 41,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
     }
   }
 }

@@ -19499,6 +19499,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "apple:987241690": {
+      "app_key": "apple:987241690",
+      "name": "Games for Watch",
+      "developer": "ArGames",
+      "source": "apple",
+      "country": "US",
+      "category": "game_strategy",
+      "detail_url": "https://apps.apple.com/us/app/games-for-watch/id987241690?uo=2",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:40:03+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Ultimate Games for Apple Watch Turn your Apple Watch into a pocket-sized arcade! Enjoy a growing collection of fun and easy mini-games made for quick breaks, waiting lines, or just relaxing moments during your day. Enjoy a growing collection of fun and easy mini-games made just for Apple Watch. Challenge yourself, beat your own scores, and have quick bursts of fun wherever you are. Highlights include: Tic Tac Toe Pong Tricky Circle Whack A Bug Space Defender Ground Defense Pass the Ball Fast Match Match’em Sliding Blocks Watch & Repeat …and many more! Subscription payments will be charged to your iTunes account at confirmation of your purchase and upon commencement of each renewal term. Subscription with a free trial period will automatically renew to a paid subscription. You can cancel your subscription or free trial in the iTunes settings at least 24-hours before the end of the free trial period. The cancellation will take effect the day after the last day of the current subscription period and you will be downgraded to the free service. — Please note: any unused portion of a free trial period (if offered) will be forfeited when you purchase a premium subscription during the free trial period. — Terms of Use (EULA) https://argames.in/terms.html — Privacy Policy: https://argames.in/privacy.html",
+      "analysis": {
+        "app_key": "apple:987241690",
+        "summary_ko": "Games for Watch는 Apple Watch에서 즐길 수 있는 다양한 미니게임 모음집입니다. 틱택토, 퐁, 슬라이딩 블록 등 짧은 시간에 즐길 수 있는 게임들로 구성되어 있습니다. 대기 시간이나 휴식 시간에 가볍게 플레이할 수 있도록 설계되었습니다.",
+        "features_ko": [
+          "틱택토, 퐁, 슬라이딩 블록 등 다양한 미니게임을 제공합니다.",
+          "Apple Watch의 작은 화면에 최적화된 조작 방식을 지원합니다.",
+          "개인 최고 점수를 기록하고 도전할 수 있는 시스템을 갖추고 있습니다.",
+          "지속적인 업데이트를 통해 새로운 미니게임을 추가합니다."
+        ],
+        "noteworthy_ko": "제한된 하드웨어 자원과 작은 화면을 가진 Apple Watch 환경에서 게임을 구현하는 것은 매우 도전적인 과제입니다. 단순한 규칙의 게임들을 모아 사용자에게 지속적인 재미를 제공하는 전략이 돋보입니다.",
+        "development_ko": "WatchOS의 제약 사항 내에서 성능을 최적화하는 것이 핵심입니다. 터치 및 디지털 크라운을 활용한 조작 로직 구현이 중요하며, 배터리 소모를 최소화하는 효율적인 코딩이 필요합니다. 각 게임의 UI를 작은 화면에 맞게 간결하게 구성해야 합니다.",
+        "idea_ko": "Apple Watch의 디지털 크라운을 활용한 '정밀 조작 기반의 미니게임'이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "Apple Watch 전용으로 설계된 간편한 미니게임 컬렉션.",
+          "짧은 휴식 시간에 적합한 빠른 게임 플레이 경험."
+        ],
+        "systems_ko": [
+          "WatchOS 게임 루프 시스템",
+          "디지털 크라운 입력 처리",
+          "점수 기록 및 저장 시스템",
+          "미니게임 선택 UI",
+          "배터리 최적화 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 규칙 자체가 매우 단순하여 구현 난이도가 낮습니다. WatchOS 개발 환경에 익숙해지면 충분히 1인 개발이 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "틱택토 게임 로직",
+            "메인 메뉴 UI",
+            "점수 저장 기능"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "온라인 멀티플레이",
+            "다양한 테마 설정"
+          ],
+          "risks": [
+            "WatchOS의 하드웨어 성능 제약",
+            "작은 화면으로 인한 조작 불편함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "크라운 밸런스",
+            "concept": "디지털 크라운을 돌려 화면 속 공의 균형을 맞추는 게임입니다. 시간이 지날수록 난이도가 상승합니다.",
+            "first_step": "디지털 크라운의 회전 값을 받아 화면 요소의 위치를 변경하는 기능을 구현합니다."
+          },
+          {
+            "title": "워치 탭 리듬",
+            "concept": "화면에 나타나는 아이콘을 박자에 맞춰 탭하는 간단한 리듬 게임입니다.",
+            "first_step": "화면 터치 이벤트와 타이머를 연동하여 정확도를 측정하는 로직을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "WatchOS 개발 입문자에게 추천합니다. 복잡한 그래픽보다는 로직 중심의 게임 개발을 연습하기에 좋습니다.",
+        "source_limitations_ko": "구독 결제 시스템의 상세 구현 방식은 소개문에 명시되지 않았습니다. Apple의 인앱 결제 가이드라인을 반드시 확인해야 합니다.",
+        "name": "Games for Watch",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/games-for-watch/id987241690?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 162,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 26,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
     }
   }
 }

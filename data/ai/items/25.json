@@ -22294,6 +22294,182 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "itch:594a492872ba2369f4ec": {
+      "app_key": "itch:594a492872ba2369f4ec",
+      "name": "Long Longer [Free] [Shooter] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://mecatosdev.itch.io/long-longer",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:37:22+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A silly aim simulator. You have one job: hit the thing.",
+      "analysis": {
+        "app_key": "itch:594a492872ba2369f4ec",
+        "summary_ko": "Long Longer는 사격 시뮬레이션 형식을 띤 단순한 게임입니다. 주어진 목표물을 정확히 맞히는 것이 유일한 목표입니다.",
+        "features_ko": [
+          "마우스나 키보드를 이용한 조준 및 사격 기능을 제공합니다.",
+          "목표물을 타격하는 단순한 반복 게임플레이를 지원합니다."
+        ],
+        "noteworthy_ko": "매우 단순한 메커니즘을 가진 게임으로, 조준의 정확도나 반응 속도 측정에 초점을 맞춘 것으로 추정됩니다. 개발 관점에서는 물리 엔진의 기초적인 활용을 연습하기에 적합합니다.",
+        "development_ko": "핵심 기술은 마우스 좌표와 타겟 충돌 판정입니다. 콘텐츠 제작 부담은 매우 낮으며, 타겟의 배치나 이동 패턴을 다양화하는 것이 전부입니다. 테스트는 조준의 쾌적함과 판정의 정확도에 집중해야 합니다.",
+        "idea_ko": "다양한 거리와 속도로 움직이는 타겟을 맞히는 '사격 훈련장' 모드가 개인 개발에 가장 적합합니다.",
+        "highlights_ko": [
+          "복잡한 서사 없이 즉각적인 피드백을 제공하는 단순함이 특징입니다.",
+          "목표물을 맞히는 행위 자체에 집중한 미니멀한 구성입니다."
+        ],
+        "systems_ko": [
+          "조준 및 사격 입력 시스템",
+          "충돌 판정 시스템",
+          "점수 기록 시스템",
+          "타겟 생성 및 이동 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "구현해야 할 기능이 매우 적고 복잡한 시스템이 필요하지 않아 1인 개발자가 빠르게 완성할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "사격 입력 처리",
+            "타겟 충돌 판정",
+            "점수 표시 UI"
+          ],
+          "defer": [
+            "다양한 무기 시스템",
+            "온라인 랭킹 시스템"
+          ],
+          "risks": [
+            "게임의 단순함으로 인한 낮은 리플레이 가치",
+            "조준 조작감의 미세한 차이로 인한 피로감"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "리듬 사격",
+            "concept": "배경 음악의 비트에 맞춰 타겟이 나타나고 사라집니다. 박자에 맞춰 정확히 사격할수록 높은 점수를 얻습니다.",
+            "first_step": "음악의 비트 데이터를 기반으로 타겟을 생성하는 로직을 구현합니다."
+          },
+          {
+            "title": "환경 변화 사격",
+            "concept": "바람이나 거리 변화 등 외부 요인이 조준에 영향을 줍니다. 물리적인 탄도 계산을 고려해야 합니다.",
+            "first_step": "탄도 궤적을 시각화하고 물리 힘을 적용하는 테스트를 수행합니다."
+          }
+        ],
+        "recommendation_ko": "게임 개발의 가장 기초적인 입력과 반응 루프를 배우기에 적합합니다. 단순한 게임을 어떻게 재미있게 다듬을지 고민해 볼 수 있습니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조준 방식이나 게임의 목표 달성 후의 보상 체계는 확인되지 않습니다.",
+        "name": "Long Longer [Free] [Shooter] [Windows]",
+        "source": "itch",
+        "detail_url": "https://mecatosdev.itch.io/long-longer",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 353,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 9,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
+    },
+    "google:com.TeamTerrible.BabyInYellow": {
+      "app_key": "google:com.TeamTerrible.BabyInYellow",
+      "name": "The Baby In Yellow",
+      "developer": "Team Terrible",
+      "source": "google",
+      "country": "US",
+      "category": "game_simulation",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.TeamTerrible.BabyInYellow&hl=en&gl=US",
+      "data_date": "2026-12-27",
+      "analysed_at": "2026-12-27T04:39:25+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Babysitters often have to deal with unruly children, but this one might be your last... How long will you stay in control? ★ Play through 11 chapters of the strangest babysitting job you've ever had. ★ Find hidden collectables to unlock secrets such as BIG HEAD MODE ★ Pick up the baby with fun ragdoll physics! ★ Follow instructions and solve puzzles to progress ★ Watch out for jump scares! Originally made in 48 hours for the GMTK Jam 2020",
+      "analysis": {
+        "app_key": "google:com.TeamTerrible.BabyInYellow",
+        "summary_ko": "The Baby In Yellow는 기괴한 아기를 돌보는 베이비시터가 되어 진행하는 호러 시뮬레이션 게임입니다. 11개의 챕터를 통해 아기를 돌보며 퍼즐을 해결하고, 숨겨진 비밀을 찾아야 합니다. 래그돌 물리 엔진을 활용한 아기 조작과 갑작스러운 공포 연출이 특징입니다.",
+        "features_ko": [
+          "총 11개의 챕터로 구성된 베이비시팅 미션을 수행합니다.",
+          "래그돌 물리 엔진을 사용하여 아기를 자유롭게 들고 이동할 수 있습니다.",
+          "퍼즐을 해결하고 지시사항을 따라 다음 단계로 진행합니다.",
+          "게임 곳곳에 숨겨진 수집 요소를 찾아 비밀을 해제할 수 있습니다.",
+          "갑작스러운 공포 연출(점프 스케어)이 포함되어 있습니다."
+        ],
+        "noteworthy_ko": "평범한 베이비시팅이라는 소재를 호러로 반전시킨 기획이 매우 효과적입니다. 물리 엔진을 활용한 상호작용이 게임의 몰입감을 높이며, 짧은 시간 내에 강렬한 인상을 남기는 연출 방식이 돋보입니다.",
+        "development_ko": "물리 엔진을 활용한 캐릭터 상호작용 구현이 핵심입니다. 퍼즐 요소와 호러 연출의 타이밍을 맞추는 레벨 디자인이 중요하며, 1인 개발 시에는 물리 엔진의 버그를 최소화하는 것이 관건입니다. 공포감을 극대화하기 위한 사운드 디자인과 조명 연출에 많은 노력이 필요합니다.",
+        "idea_ko": "아기가 아닌 다른 사물을 돌보는 호러 시뮬레이션으로 확장하거나, 아기의 행동 패턴을 예측하는 퍼즐 요소를 강화하는 것이 좋습니다.",
+        "highlights_ko": [
+          "물리 엔진을 활용한 독특한 상호작용이 게임의 재미를 더합니다.",
+          "일상적인 상황을 공포로 바꾸는 연출력이 뛰어납니다."
+        ],
+        "systems_ko": [
+          "물리 엔진 기반 상호작용",
+          "퍼즐 해결 및 상태 관리",
+          "호러 연출 트리거 시스템",
+          "레벨 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 조작과 호러 연출의 밸런스를 맞추는 것이 중요하지만, 챕터 기반의 구조라 구현 범위 조절이 가능하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "아기 들기 및 이동 물리 구현",
+            "기본적인 챕터 진행 로직",
+            "공포 연출 트리거"
+          ],
+          "defer": [
+            "11개 전체 챕터",
+            "수집 요소 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "공포 연출의 반복으로 인한 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고양이 돌보기 호러",
+            "concept": "아기 대신 기괴하게 변하는 고양이를 돌보는 시뮬레이션입니다.",
+            "first_step": "고양이 모델링과 물리 상호작용 구현."
+          },
+          {
+            "title": "베이비시터의 탈출",
+            "concept": "집 안의 퍼즐을 풀어 아기를 피해 집 밖으로 탈출하는 게임입니다.",
+            "first_step": "집 내부 맵 구성 및 탈출 조건 설정."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 플레이와 호러 연출의 조화를 배우기에 아주 좋은 사례입니다. 작은 규모의 프로젝트에서 강렬한 경험을 만드는 방법을 익힐 수 있습니다.",
+        "source_limitations_ko": "소개문에는 물리 엔진의 종류, 퍼즐의 구체적인 로직, 개발에 사용된 툴 등은 명시되어 있지 않습니다.",
+        "name": "The Baby In Yellow",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.TeamTerrible.BabyInYellow&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-27"
     }
   }
 }

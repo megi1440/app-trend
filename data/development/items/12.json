@@ -38969,6 +38969,180 @@
         "thoughtsTokenCount": 2763,
         "serviceTier": "standard"
       }
+    },
+    "apple:987241690": {
+      "app_key": "apple:987241690",
+      "name": "Games for Watch",
+      "developer": "ArGames",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/us/app/games-for-watch/id987241690?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:987241690",
+        "product_kind": "game",
+        "original_experience_ko": "원작 'Games for Watch'는 애플 워치 등 제한된 웨어러블 및 모바일 환경에서 짧은 대기 시간이나 휴식 시간에 가볍게 즐길 수 있는 초간단 미니게임 모음집이다. 스토어 설명에 따르면 틱택토, 퐁, 슬라이딩 블록 등 직관적인 규칙의 게임들을 제공하며, AI 해석에 따르면 작은 화면 최적화와 개인 최고 점수 갱신 루프가 핵심 경험이다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 틱택토, 퐁, 슬라이딩 블록 등 여러 미니게임을 포함한 워치용 게임 모음 앱이며 구독형 과금 모델을 사용함.",
+          "미확인 사항: 각 미니게임의 내부 세부 메커니즘, 터치 및 디지털 크라운의 정확한 입력 처리 방식, 구독 유지율이나 실제 DAU 데이터는 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "초단기 플레이 타임(마이크로 세션): 몇 초에서 1~2분 내에 한 판이 끝나 대기 시간에 적합하다는 점.",
+          "낮은 진입 장벽: 누구나 아는 익숙한 규칙(틱택토, 퐁 등)을 차용해 학습 곡선이 거의 없음.",
+          "다양성 제공: 단일 게임이 아니라 여러 미니게임을 모아 지루함을 방지하는 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "틈새 챌린지: 1분 미니버스",
+            "core_idea_ko": "스마트폰 알림이나 위젯과 연동하여 하루 중 자투리 시간에 짧게 반응하고 클리어하는 데일리 미니게임 루프",
+            "what_to_keep_ko": "짧은 플레이 타임과 직관적인 클래식 규칙의 재해석 계승",
+            "what_to_change_ko": "단순한 수동 실행 모음에서 벗어나, 사용자의 일상 패턴(출퇴근, 휴식 등)에 맞춰 게임이 푸시나 위젯으로 미션을 던져주는 능동형 마이크로 게이미피케이션 도입",
+            "mobile_use_or_play_ko": "사용자가 스마트폰 잠금을 해제할 때 위젯에 나타난 오늘의 30초 미니게임을 즉시 터치하여 플레이하고 즉시 점수를 등록함",
+            "key_features_ko": [
+              "상황별 맞춤 30초 미니게임 위젯",
+              "연속 달성 스트릭(Streak) 시스템",
+              "직관적인 원터치 컨트롤 구조"
+            ],
+            "solo_mvp_and_effort_ko": "2~3개의 핵심 미니게임과 기본 위젯 연동, 로컬 저장소 기반 MVP 구현으로 1인이 3~4주 내 개발 가능",
+            "strengths_limits_ko": "일상적 습관 형성에 유리하나, 위젯 인터랙션의 OS별 제한과 짧은 체류 시간으로 인한 리텐션 유지 방안이 과제임"
+          },
+          {
+            "title_ko": "모션 터치 퀵스텝 아케이드",
+            "core_idea_ko": "스마트폰의 자이로센서, 제스처, 화면 탭 등 다양한 하드웨어 입력 방식을 활용하는 고감각 단기 미니게임 컬렉션",
+            "what_to_keep_ko": "다양한 미니게임을 모아 제공하는 확장성과 빠르고 가벼운 플레이 경험 계승",
+            "what_to_change_ko": "화면 터치 위주의 단순 조작을 넘어 스마트폰 기울이기, 흔들기, 제스처 등 물리적 센서 반응형 조작으로 차별화",
+            "mobile_use_or_play_ko": "앱 실행 후 제시되는 랜덤 센서 미션에 맞춰 스마트폰을 가볍게 기울이거나 탭하여 제한 시간 내에 성공 여부를 판정받음",
+            "key_features_ko": [
+              "자이로센서 및 제스처 기반 입력 게임",
+              "랜덤 미니게임 연속 돌파 모드",
+              "하드웨어 피드백(진동) 연동 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "센서 라이브러리를 활용한 미니게임 3종과 점수 보존 구조 구축에 1인 개발 4주 소요",
+            "strengths_limits_ko": "독특한 조작감으로 몰입도가 높지만, 기기별 센서 오차나 멀미 유발 가능성에 대한 테스트가 필요함"
+          },
+          {
+            "title_ko": "릴레이 미니 플래닛",
+            "core_idea_ko": "짧은 미니게임들을 클리어하며 점수를 쌓고, 친구나 글로벌 유저와 비동기식으로 기록을 이어달리는 소셜 아케이드",
+            "what_to_keep_ko": "단판 승부의 쾌감과 누적 점수 도전이라는 핵심 게임 루프 계승",
+            "what_to_change_ko": "혼자서 최고 기록을 깨는 고립된 플레이에서 벗어나, 여러 미니게임을 순차적으로 클리어하는 릴레이 규칙과 비동기 경쟁/협력 요소 추가",
+            "mobile_use_or_play_ko": "3개의 미니게임을 연속으로 플레이하여 얻은 총합 점수를 서버에 전송하고, 친구의 릴레이 기록과 비교해 순위 변동을 확인",
+            "key_features_ko": [
+              "연속 미니게임 릴레이 룰",
+              "비동기 친구 도전 및 리플레이 공유",
+              "주간 테마별 미니게임 로테이션"
+            ],
+            "solo_mvp_and_effort_ko": "간단한 백엔드(Firebase 등) 연동과 릴레이 모드 구현으로 1인 개발 5주 소요",
+            "strengths_limits_ko": "소셜 요소를 통한 리텐션 확보가 가능하나, 서버 구축 및 관리 비용과 초기 유저 풀 부족 문제가 존재함"
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 일상 위젯과 습관 형성에 초점을 맞춰 진입 장벽이 낮고 모바일 환경에 최적화되어 있으나 리텐션 유지가 과제입니다. 두 번째 아이디어는 센서 활용으로 조작의 재미를 극대화하지만 기기 호환성 검증이 필요합니다. 세 번째 아이디어는 비동기 소셜로 확장성이 있으나 백엔드 구현 부담이 큽니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "스마트폰 위젯과 마이크로 세션 조합은 원작의 '틈새 시간 공략'이라는 본질을 가장 현대적인 모바일 사용 패턴(위젯/푸시)으로 발전시켰으며, 1인 개발자가 백엔드 부담 없이 프론트엔드 중심으로 빠르게 MVP를 검증할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "위젯 업데이트 주기 제한 내에서 게임 플레이를 얼마나 매끄럽게 구현할 수 있는가?",
+          "단순 반복 플레이를 넘어서는 가벼운 수집 요소가 리텐션에 얼마나 기여하는가?"
+        ]
+      },
+      "brief_at": "2026-12-27T04:44:56+09:00",
+      "brief_quota_day": "2026-12-27",
+      "brief_usage": {
+        "promptTokenCount": 1468,
+        "candidatesTokenCount": 1755,
+        "totalTokenCount": 5874,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1468
+          }
+        ],
+        "thoughtsTokenCount": 2651,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:987241690",
+        "product_kind": "game",
+        "selected_concept_title_ko": "틈새 챌린지: 1분 미니버스",
+        "project_goal_and_audience_ko": "스마트폰을 자주 확인하는 현대인과 자투리 시간에 가벼운 성취감을 얻고 싶은 캐주얼 게이머를 대상으로 합니다. 앱을 일부러 켜지 않고도 스마트폰 홈 화면 위젯과 푸시 알림을 통해 하루 1분 미니게임을 가볍게 소비하며 일상 속 소소한 재미와 습관성 접속(스트릭)을 유도하는 것이 목표입니다.",
+        "source_relation_and_difference_ko": "원작인 Games for Watch의 초단기 플레이 타임(마이크로 세션)과 익숙하고 직관적인 클래식 미니게임 규칙이라는 핵심 경험을 계승합니다. 차별점으로는 스마트폰 웨어러블 앱의 단순한 수동 실행 모음 방식에서 벗어나, 스마트폰 홈 화면 위젯과 연동하여 사용자의 일상 루틴(출퇴근, 대기 시간) 속에서 능동적으로 미션을 던져주는 마이크로 게이미피케이션 구조를 도입했습니다.",
+        "core_user_experience_ko": "사용자가 스마트폰 홈 화면을 켤 때 위젯에 노출된 오늘의 30초 미니게임 카드를 터치합니다. 앱 전체를 구동하는 로딩 없이 즉시 게임 화면이 열려 터치나 스와이프 등 원터치 조작으로 게임을 수행하고, 제한 시간 내 성공 여부에 따라 즉시 점수와 연속 달성 스트릭이 갱신되어 시각적 성취감을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "홈 화면 위젯 기반 미니게임 즉시 실행",
+            "user_action_and_behavior_ko": "사용자가 스마트폰 홈 화면의 위젯을 탭하면 앱의 메인 UI를 거치지 않고 바로 오늘의 무작위 미니게임 화면으로 진입합니다. 시스템은 오늘의 날짜를 시드값으로 활용하여 매일 새로운 미니게임 조합을 제공하고, 플레이 완료 시 위젯 상태를 '완료됨'으로 즉시 갱신합니다.",
+            "practical_implementation_ko": "Android AppWidgetProvider 및 iOS WidgetKit을 활용하며, 가벼운 데이터 교환을 위해 로컬 SharedPreferences나 App Group 저장소를 사용하여 위젯과 메인 앱 간의 상태를 동기화합니다."
+          },
+          {
+            "feature_ko": "연속 달성 스트릭(Streak) 시스템",
+            "user_action_and_behavior_ko": "매일 최소 1개의 미니게임을 클리어할 경우 연속 접속 기록(스트릭)이 1일씩 증가합니다. 접속이 끊기면 초기화되며, 사용자는 홈 화면에서 자신의 스트릭 카운트를 확인하며 지속적인 접속 동기를 얻습니다.",
+            "practical_implementation_ko": "로컬 디바이스의 날짜(YYYY-MM-DD)를 기준으로 마지막 플레이 날짜를 기록하고, 앱 실행 시점이나 위젯 갱신 시점에 날짜를 비교하여 스트릭 유지 여부를 판정하고 저장합니다."
+          },
+          {
+            "feature_ko": "직관적인 원터치 마이크로 미니게임 3종",
+            "user_action_and_behavior_ko": "터치 타이밍 맞추기, 순서대로 빠르게 누르기, 화면 슬라이드 등 30초 이내에 승패가 결정되는 초간단 규칙의 미니게임들을 조작합니다. 시스템은 즉각적인 사운드와 시각 효과로 피드백을 제공합니다.",
+            "practical_implementation_ko": "Flutter 또는 React Native 환경에서 2D 캔버스 또는 기본 UI 컴포넌트를 활용하여 가볍게 구현하며, 물리 엔진 없이 간단한 타이머와 좌표 기반 터치 판정 로직으로 개발 부담을 최소화합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 화면 및 위젯",
+            "contents_and_actions_ko": "스마트폰 바탕화면의 위젯 영역에 오늘의 미니게임 타이틀과 현재 스트릭 숫자를 표시합니다. 탭 시 게임 실행 화면으로 직행합니다."
+          },
+          {
+            "screen_ko": "미니게임 플레이 화면",
+            "contents_and_actions_ko": "상단에 30초 타이머와 남은 목표, 중앙에 간결한 게임 플레이 필드가 표시됩니다. 원터치 또는 드래그 조작을 수행하며 실패 시 즉시 재시도 버튼이 노출됩니다."
+          },
+          {
+            "screen_ko": "결과 및 스트릭 요약 화면",
+            "contents_and_actions_ko": "클리어 성공 여부, 획득 점수, 업데이트된 연속 스트릭 숫자를 애니메이션과 함께 보여주며 메인 허브 화면으로 복귀하거나 앱을 종료합니다."
+          }
+        ],
+        "implementation_approach_ko": "1인 개발 환경에서 크로스플랫폼 프레임워크인 Flutter를 선택하여 Android와 iOS 동시 출시를 도모합니다. 상태관리는 Provider 혹은 Riverpod을 사용해 가볍게 유지하며, 네이티브 위젯 연동을 위해 플랫폼 채널(Platform Channel) 또는 위젯 전용 패키지를 활용합니다. 복잡한 서버 통신 없이 로컬 저장소 위주로 동작하여 개발 및 운영 비용을 최소화합니다.",
+        "data_and_storage_ko": [
+          "UserStats: user_id, current_streak, max_streak, last_play_date (로컬 저장소에 JSON 형태로 저장하며 앱 실행 및 위젯 갱신 시 읽고 갱신)",
+          "GameRecord: game_id, high_score, total_plays, clear_count (각 미니게임별 개인 기록을 저장)",
+          "Settings: sound_enabled, notification_enabled (사용자 환경 설정 관리)"
+        ],
+        "mvp_scope_ko": "위젯 연동 기능과 2종의 핵심 마이크로 미니게임(탭 타이밍 맞추기, 순서대로 누르기), 그리고 로컬 스트릭 저장 시스템만을 포함합니다. 온라인 멀티플레이, 상점, 다양한 테마 커스텀 등 부가 기능은 제외하여 1인이 3~4주 내에 빠르게 구현하고 테스트할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 코어 게임 로직 및 UI 구현",
+            "deliverable_and_check_ko": "30초 타이머와 터치 판정이 들어간 미니게임 2종의 프로토타입을 만들어 정상적으로 승패가 갈리고 점수가 집계되는지 로컬에서 실행하여 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 로컬 데이터 및 스트릭 시스템 구축",
+            "deliverable_and_check_ko": "로컬 저장소(SharedPreferences 등)를 이용해 날짜별 플레이 기록과 연속 스트릭 카운트가 올바르게 저장되고 자정이 지났을 때 판정이 갱신되는지 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 모바일 네이티브 위젯 연동",
+            "deliverable_and_check_ko": "안드로이드/iOS 홈 화면 위젯을 구현하고 메인 앱의 로컬 데이터와 연동하여 위젯 탭 시 앱이 올바른 미니게임 화면으로 진입하는지 확인합니다."
+          }
+        ],
+        "possible_extensions_ko": "추후 사용자 피드백을 반영하여 새로운 미니게임 규칙 추가, 글로벌 리더보드 연동, 주간 챌린지 배지 수집 시스템, 커스텀 테마 및 사운드 팩 확장 등을 고려할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "OS별 홈 화면 위젯의 백그라운드 갱신 주기 제한으로 인해 실시간 데이터 동기화에 제약이 있을 수 있음",
+          "초단기 플레이 타임 특성상 사용자의 장기 리텐션을 유지하기 위한 추가적인 동기 부여 요소가 부족할 위험이 있음",
+          "위젯 인터랙션 구현 시 네이티브 브릿지 개발 공수가 예상보다 클 경우 MVP 범위를 앱 내부 바로가기로 축소할지 결정 필요"
+        ],
+        "draft_status_ko": "본 문서는 선정된 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-27T04:45:15+09:00",
+      "plan_quota_day": "2026-12-27",
+      "plan_usage": {
+        "promptTokenCount": 2067,
+        "candidatesTokenCount": 1999,
+        "totalTokenCount": 7146,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2067
+          }
+        ],
+        "thoughtsTokenCount": 3080,
+        "serviceTier": "standard"
+      }
     }
   }
 }
