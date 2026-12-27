@@ -41929,6 +41929,1049 @@
         "thoughtsTokenCount": 2032,
         "serviceTier": "standard"
       }
+    },
+    "google:com.NewFolderGames.IAmCatVacation": {
+      "app_key": "google:com.NewFolderGames.IAmCatVacation",
+      "name": "I Am Cat: Vacation",
+      "developer": "Estoty",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.NewFolderGames.IAmCatVacation&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.NewFolderGames.IAmCatVacation",
+        "product_kind": "game",
+        "original_experience_ko": "휴양지를 배경으로 고양이가 되어 주변 사물을 자유롭게 조작하고, 사람들에게 장난을 치며 엉뚱한 소동을 일으키는 3D 물리 기반 샌드박스 시뮬레이션 게임입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 해변, 수중 세계, 할머니 캐릭터, 모래성 쌓기 및 미니게임 등의 콘텐츠가 포함되어 있음을 확인했습니다.",
+          "사용된 물리 엔진의 종류, 멀티플레이어 지원 여부, 인앱 결제 구조 및 실제 조작감은 스토어 정보만으로는 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "고양이 특유의 예측 불가능하고 엉뚱한 행동을 유도하는 물리 상호작용 요소는 플레이어에게 해방감과 유머러스한 재미를 줍니다.",
+          "지상과 수중을 아우르는 다양한 환경 탐험 요소는 단순한 단일 공간 시뮬레이터보다 풍부한 플레이 경험을 제공합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "고양이의 완벽한 휴가 방해 작전",
+            "core_idea_ko": "오픈월드 전체를 구현하는 대신, 쿼터뷰 시점에서 제한된 해변 리조트 구역 내에서 연쇄 물리 반응을 일으켜 인간들의 휴가를 망치는 퍼즐 샌드박스 게임입니다.",
+            "what_to_keep_ko": "사물과 상호작용하며 장난을 치고 사람들의 당황스러운 반응을 유도하는 '고양이 소동'의 핵심 재미를 계승합니다.",
+            "what_to_change_ko": "자유 시점 3D 오픈월드의 과도한 개발 부하를 줄이기 위해 고정 쿼터뷰와 스테이지형 퍼즐 구조로 전환하여 1인 개발이 가능하도록 규칙을 변경합니다.",
+            "mobile_use_or_play_ko": "모바일 화면을 터치하여 고양이를 이동시키고 파라솔 줄을 끊거나 수박을 굴려 관광객을 놀라게 만든 뒤, 연쇄 반응으로 발생하는 소동 점수를 획득합니다.",
+            "key_features_ko": [
+              "연쇄 물리 반응을 유도하는 환경 오브젝트",
+              "관광객 AI의 실시간 당황 상태 및 반응 시스템",
+              "스테이지별 제한 시간 내 소동 목표 달성 미션"
+            ],
+            "solo_mvp_and_effort_ko": "2D/3D 하이브리드 쿼터뷰 그래픽과 경량 물리 엔진을 사용하여 스테이지 5개 분량의 프로토타입 MVP를 구현합니다.",
+            "strengths_limits_ko": "개발 난이도를 대폭 낮추면서도 원작의 코믹한 상호작용 재미를 살릴 수 있으나, 오픈월드만의 광활한 탐험 자유도가 축소되는 한계가 있습니다."
+          },
+          {
+            "title_ko": "냥피싱 파라다이스: 해변의 낚시꾼",
+            "core_idea_ko": "탐험과 소동 요소를 고양이의 낚시 및 수중 채집이라는 단일 루프에 집중시킨 캐주얼 아케이드 게임입니다.",
+            "what_to_keep_ko": "해변과 수중 세계를 오가며 물고기를 만나고 숨겨진 보물을 찾는 탐험 경험을 계승합니다.",
+            "what_to_change_ko": "복잡한 3D 사물 조작 대신, 원터치 타이밍과 물리 반동을 활용한 수중 탐험 및 낚시 액션으로 플레이 방식을 단순화합니다.",
+            "mobile_use_or_play_ko": "화면을 터치해 고양이 발을 던져 물고기를 잡고, 획득한 재화로 해변 아이템을 수집하고 업그레이드합니다.",
+            "key_features_ko": [
+              "타이밍 기반의 낚시 및 수중 채집 액션",
+              "수중 생물 도감 및 해변 상점 커스터마이징",
+              "랜덤 이벤트 수중 탐험 루프"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트 기반 그래픽으로 구현하며, 물리 연산을 최소화하여 모바일 최적화 및 1인 개발 부담을 최소화합니다.",
+            "strengths_limits_ko": "모바일 환경에 최적화된 직관적인 조작감을 제공하지만, 원작의 핵심인 '다양한 사물과의 물리 소동' 재미가 약화될 수 있습니다."
+          },
+          {
+            "title_ko": "길고양이 해변 카페: 난장판 매니지먼트",
+            "core_idea_ko": "고양이가 해변 카페의 서빙을 돕거나 혹은 고의로 방해하여 손님들의 반응을 유도하는 타이쿤 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "해변이라는 휴양지 배경과 고양이와 인간 캐릭터 간의 코믹한 상호작용 요소를 계승합니다.",
+            "what_to_change_ko": "3D 시뮬레이터에서 벗어나, 손님들을 상대로 서빙을 하거나 방해하여 웃음을 유발하는 경영 시뮬레이션 규칙을 도입합니다.",
+            "mobile_use_or_play_ko": "손님이 주문한 음료를 전달하려다 고양이의 본능대로 엎질러 버리거나 방해하여 손님을 당황시키는 방식으로 포인트를 얻습니다.",
+            "key_features_ko": [
+              "손님 방해 및 서빙 이중 플레이 루프",
+              "해변 카페 인테리어 꾸미기",
+              "랜덤 돌발 이벤트 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 유니티 캔버스 및 타일맵 기반으로 개발하며, UI 중심의 타이쿤 구조로 물리 엔진 의존도를 낮춥니다.",
+            "strengths_limits_ko": "중독성 있는 타이쿤 루프와 고양이 매력을 결합할 수 있으나, 원작의 즉각적인 3D 자유 이동의 맛은 다소 희석될 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 물리 퍼즐을 통해 원작의 소동 재미를 유지하면서 1인 개발 한계를 극복했고, 두 번째는 낚시 아케이드로 조작을 단순화했으며, 세 번째는 경영 타이쿤 요소와 결합했습니다. 첫 번째가 원작의 '난장판' 본질에 가장 가깝습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작의 핵심인 물리 상호작용과 소동의 재미를 잃지 않으면서도, 3D 오픈월드의 과도한 제작 부담을 쿼터뷰 스테이지형 퍼즐로 슬기롭게 해결했기 때문입니다. 1인 모바일 개발 환경에서 완성도 높은 MVP를 만들 수 있는 가장 균형 잡힌 기획입니다.",
+        "next_questions_ko": [
+          "쿼터뷰 시점에서 물리 연산을 활용할 때 모바일 성능 저하 없이 원활한 소동 연출이 가능한가?",
+          "스테이지 실패 조건과 성공 조건을 어떤 방식으로 직관적으로 설계할 것인가?",
+          "플레이어의 조작 피드백(사물이 부서지거나 소리가 나는 연출)이 모바일 터치 환경에서 충분히 타격감을 주는지 소형 프로토타입으로 테스트할 필요가 있습니다."
+        ]
+      },
+      "brief_at": "2026-12-28T05:07:49+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1609,
+        "candidatesTokenCount": 1818,
+        "totalTokenCount": 6024,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1609
+          }
+        ],
+        "thoughtsTokenCount": 2597,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.NewFolderGames.IAmCatVacation",
+        "product_kind": "game",
+        "selected_concept_title_ko": "고양이의 완벽한 휴가 방해 작전",
+        "project_goal_and_audience_ko": "모바일 환경에서 복잡한 3D 오픈월드 개발 부담을 대폭 줄이고, 고정 쿼터뷰 스테이지 형식으로 고양이의 엉뚱한 장난과 연쇄 물리 반응을 즐기고자 하는 캐주얼 게이머와 퍼즐 게임 팬을 위한 모바일 게임입니다.",
+        "source_relation_and_difference_ko": "원본의 핵심인 고양이가 되어 사물과 상호작용하고 주변을 소란스럽게 만드는 코믹한 경험은 유지하되, 자유 시점 3D 오픈월드 대신 고정 쿼터뷰 스테이지형 퍼즐 구조로 변경하여 1인 개발이 가능하도록 현실적으로 개선했습니다.",
+        "core_user_experience_ko": "플레이어는 고정 쿼터뷰 해변 리조트 스테이지에서 고양이를 조작합니다. 화면 터치로 이동해 파라솔 줄을 건드리거나, 음료수 캔을 밀어 떨어뜨리거나, 수박을 굴리는 등 사물과 상호작용합니다. 이 조작이 시뮬레이션된 가벼운 물리 반응을 일으켜 관광객들을 당황하게 만들고, 연쇄적인 소동 점수를 달성하는 쾌감을 느낍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "경량 물리 기반 사물 상호작용",
+            "user_action_and_behavior_ko": "플레이어가 오브젝트를 밀거나 건드리면 물리 법칙에 따라 이동하고 떨어지며, 주변 사물과 충돌하여 연쇄 반응을 일으킵니다.",
+            "practical_implementation_ko": "Unity 엔진의 2D/3D 라이트급 물리 엔진을 활용해 연산 부하를 최소화하고 간단한 충돌 판정을 구현합니다."
+          },
+          {
+            "feature_ko": "관광객 AI 당황 반응 시스템",
+            "user_action_and_behavior_ko": "주변에서 소동이 발생하면 관광객 AI가 놀라는 애니메이션을 출력하고 지정된 위치로 황급히 도망치거나 당황합니다.",
+            "practical_implementation_ko": "상태 패턴 기반의 간단한 FSM을 적용해 대기, 깜짝 놀람, 도망 상태를 전환합니다."
+          },
+          {
+            "feature_ko": "스테이지별 소동 목표 미션",
+            "user_action_and_behavior_ko": "제한 시간 내에 특정 오브젝트를 파괴하거나 관광객을 밖으로 쫓아내는 등의 미션을 달성하면 스테이지를 클리어합니다.",
+            "practical_implementation_ko": "조건 체크 매니저를 두어 트리거 영역 진입 및 오브젝트 파괴 카운트를 실시간 모니터링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "타이틀 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "해변 리조트 테마의 맵 아이콘을 표시하며, 스테이지 선택 시 게임 씬으로 진입합니다."
+          },
+          {
+            "screen_ko": "게임 플레이 씬 (쿼터뷰 해변)",
+            "contents_and_actions_ko": "가상 패드 또는 터치를 통한 고양이 이동, 오브젝트 상호작용 버튼, 상단 제한 시간 및 소동 게이지를 표시합니다."
+          },
+          {
+            "screen_ko": "결과 팝업 화면",
+            "contents_and_actions_ko": "스테이지 클리어 여부, 달성한 소동 점수, 별 획득 개수를 표시하고 다음 스테이지 이동을 지원합니다."
+          }
+        ],
+        "implementation_approach_ko": "멀티 플랫폼 지원과 가벼운 2D/3D 하이브리드 구현을 위해 Unity 엔진을 선택합니다. 3D 풀 오픈월드 대신 2.5D 쿼터뷰를 채택하여 모바일 기기에서의 발열 및 성능 저하를 방지하고 물리 연산 부하를 줄입니다.",
+        "data_and_storage_ko": [
+          "StageData: 스테이지별 목표 점수, 제한 시간, 배치된 오브젝트 초기 위치 정보 (JSON 형식)",
+          "PlayerProgress: 클리어한 스테이지 목록, 누적 별 획득 개수 (PlayerPrefs를 이용해 앱 종료 시 자동 저장)",
+          "ObjectState: 각 오브젝트의 초기 좌표 및 파괴 여부 (스테이지 진입 시 생성, 재시작 시 초기화)"
+        ],
+        "mvp_scope_ko": "3D 오픈월드와 방대한 수중 탐험을 제외하고, 해변 리조트 배경의 기본 스테이지 5개와 3종의 상호작용 오브젝트, 1종의 관광객 AI만 구현한 프로토타입 버전을 MVP로 삼습니다. 핵심 재미인 물리 소동과 스테이지 클리어 루프를 검증하기에 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "기반 구축 및 캐릭터 조작",
+            "deliverable_and_check_ko": "쿼터뷰 카메라 셋업 및 터치를 통한 고양이 이동 구현. 화면 내에서 고양이가 자유롭게 움직이는지 프로토타입에서 확인."
+          },
+          {
+            "stage_ko": "물리 상호작용 및 오브젝트 구현",
+            "deliverable_and_check_ko": "밀어낼 수 있는 오브젝트와 충돌 처리 추가. 고양이가 오브젝트를 밀었을 때 정상적으로 굴러 떨어지는지 확인."
+          },
+          {
+            "stage_ko": "AI 및 미션 시스템 통합",
+            "deliverable_and_check_ko": "관광객 AI의 당황 반응과 스테이지 클리어 조건 매니저 연결. 제한 시간 내 미션 달성 시 결과 팝업이 뜨는지 확인."
+          },
+          {
+            "stage_ko": "UI 및 스테이지 확장",
+            "deliverable_and_check_ko": "타이틀 화면, 스테이지 선택창, 사운드 효과 및 총 5개 스테이지 구성 적용 후 최종 플레이 테스트."
+          }
+        ],
+        "possible_extensions_ko": "수중 세계 탐험 스테이지 추가, 다양한 특수 능력을 가진 고양이 코스튬 도입, 할머니 및 손자 캐릭터와 연계된 서브 미션 확장.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기에서 경량 물리 엔진 연산 시 프레임 드랍이 발생할 가능성이 있으며, 오브젝트 최대 개수를 제한하여 최적화 필요.",
+          "쿼터뷰 시점에서 터치 조작의 정밀도가 떨어질 수 있어, 터치 지점 유도 가이드 도입 여부를 프로토타입 단계에서 검증해야 함.",
+          "원작의 해양 탐험 요소가 MVP에서 빠졌으므로 향후 확장 시 물리 연산과 조작 체계가 크게 달라져야 하는 기획적 리스크 존재."
+        ],
+        "draft_status_ko": "본 문서는 고양이 휴양지 시뮬레이션 게임 원작을 바탕으로 1인 모바일 개발이 가능하도록 기획을 재해석하여 작성한 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-28T05:08:06+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 2250,
+        "candidatesTokenCount": 1750,
+        "totalTokenCount": 6371,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2250
+          }
+        ],
+        "thoughtsTokenCount": 2371,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.gamovation.blockcrusher": {
+      "app_key": "google:com.gamovation.blockcrusher",
+      "name": "Block Crusher",
+      "developer": "Hypervation",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.gamovation.blockcrusher&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.gamovation.blockcrusher",
+        "product_kind": "game",
+        "original_experience_ko": "색상별 블록을 그리드 위에서 슬라이드하여 대응하는 크러셔 게이트로 이동시켜 파괴하는 슬라이딩 퍼즐 게임입니다. 올바른 순서로 장애물을 제거하고 경로를 확보하는 전략적 사고와 블록 파괴의 시각적 만족감을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 컬러 블록 스라이드 방식, 대응하는 크러셔 게이트, 잠긴 ゲート, 방향 슬라이더, 凍ったタイル, 파워업 아이템(망치, 자석, 샤프레 등), 오프라인 플레이 지원.",
+          "미확인 사항: 구체적인 레벨 생성 알고리즘, 세부 밸런스 수치, 오프라인 데이터 동기화 및 저장 방식."
+        ],
+        "valuable_elements_ko": [
+          "한정된 공간에서 순서를 고민하게 만드는 슬라이딩 경로 계획 시스템",
+          "블록이 파괴될 때 제공되는 직관적이고 시각적인 타격감과 성취감"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "에너지 파이프라인 정화 퍼즐",
+            "core_idea_ko": "그리드 위에서 유체 에너지를 가진 컬러 블록을 슬라이드하여 정화 터미널로 유도하는 파이프라인 연결 퍼즐 게임입니다.",
+            "what_to_keep_ko": "그리드 기반의 슬라이딩 이동 방식과 색상 매칭 및 순서 제어의 전략적 재미를 계승합니다.",
+            "what_to_change_ko": "단순 파괴 대신 유체의 흐름과 압력이라는 개념을 도입하여, 잘못된 순서로 배치 시 흐름이 막히거나 역류하는 동적 변수를 추가합니다.",
+            "mobile_use_or_play_ko": "화면을 스와이프하여 에너지 블록을 밀어내고, 연결 상태를 확인한 뒤 플러시 버튼을 눌러 정화 결과를 확인합니다.",
+            "key_features_ko": [
+              "유체 흐름 판정 시스템",
+              "노드 연결 및 회전 슬라이드",
+              "압력 초과 경고 메커니즘"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 레이아웃과 기본 스와이프 이동, 정답 판정 로직을 중심으로 구현하며, 가벼운 2D 그래픽 리소스로 개발 부담을 낮춥니다.",
+            "strengths_limits_ko": "직관적이고 깔끔한 테마가 장점이지만, 기존 파이프 퍼즐류와의 차별성을 시각적 연출로 증명해야 합니다."
+          },
+          {
+            "title_ko": "스마트 물류 상하차 로지스틱스",
+            "core_idea_ko": "컨테이너 박스를 그리드 위에서 밀어내어 올바른 색상의 하차장에 배치하는 물류 최적화 퍼즐 게임입니다.",
+            "what_to_keep_ko": "공간 제약 속에서 장애물을 피하며 이동 순서를 계산해야 하는 퍼즐 공식을 유지합니다.",
+            "what_to_change_ko": "배경을 창고 물류 현장으로 설정하고, 시간에 따른 컨테이너 유입이나 적재함 제한 같은 가벼운 운영 요소를 결합합니다.",
+            "mobile_use_or_play_ko": "창고 그리드에서 컨테이너를 드래그하여 이동 경로를 확보하고, 지정된 하차 도크로 밀어 넣어 물량을 처리합니다.",
+            "key_features_ko": [
+              "컨베이어 벨트 및 도크 연동",
+              "창고 적재 한도 시스템",
+              "물류 처리 타임어택 모드"
+            ],
+            "solo_mvp_and_effort_ko": "타일 기반 이동 및 충돌 감지, 단순 도크 매칭 규칙 구현으로 MVP를 완성합니다.",
+            "strengths_limits_ko": "대중적인 물류 테마로 친숙함이 높으나, 시간 압박이 들어가면 원작의 여유로운 리듬과 달라질 수 있습니다."
+          },
+          {
+            "title_ko": "아키텍트 구조물 해체 퍼즐",
+            "core_idea_ko": "무너져가는 건축 구조물 블록을 그리드 안에서 안전하게 슬라이드하여 해체용 분류 수거함으로 유도하는 퍼즐 게임입니다.",
+            "what_to_keep_ko": "정교한 공간 인식 능력을 요구하는 슬라이딩 퍼즐 구조와 시원한 해체/제거 피드백을 계승합니다.",
+            "what_to_change_ko": "구조물 간의 지지 하중과 연계된 물리적 의존성 규칙을 추가하여, 특정 블록을 먼저 빼면 다른 블록이 붕괴하는 제약을 부여합니다.",
+            "mobile_use_or_play_ko": "구조물 조각을 스와이프하여 이동시키고, 안전도 경고를 확인한 후 해체 버튼을 눌러 분해 완료를 확인합니다.",
+            "key_features_ko": [
+              "구조물 의존성 링크 시스템",
+              "멀티 레이어 그리드 깊이감",
+              "해체 파괴 연출 효과"
+            ],
+            "solo_mvp_and_effort_ko": "2D 타일맵에 의존성 데이터 구조를 얹고 기본 파괴 애니메이션을 적용하는 수준으로 구현합니다.",
+            "strengths_limits_ko": "시각적 만족감과 전략적 깊이가 높지만, 의존성 오류로 인한 난이도 급상승을 조절하는 밸런싱 작업이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 유체 흐름을 통한 부드러운 직관성을 강조하고, 두 번째는 물류창고 테마로 친숙함을 더하며, 세 번째는 건축물 해체와 의존성 규칙으로 전략적 깊이를 높입니다. 세 가지 모두 슬라이딩 퍼즐의 핵심 재미를 서로 다른 테마와 규칙으로 확장합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작의 블록 파괴와 슬라이딩 경험을 가장 입체적으로 계승하면서도, 구조물 의존성이라는 새로운 규칙을 통해 단순한 이동을 넘어선 깊이 있는 사고를 유도할 수 있기 때문입니다. 모바일 환경에서 2D 기반으로 구현하기 용이하며 시각적 타격감도 극대화할 수 있습니다.",
+        "next_questions_ko": [
+          "구조물 의존성 규칙이 너무 복잡해져 퍼즐의 피로도를 높이지 않는지 시제품 테스트가 필요한가?",
+          "모바일 화면에서 터치 스와이프 조작 시 오입력을 줄이기 위한 입력 판정 영역을 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-28T05:20:08+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1796,
+        "candidatesTokenCount": 1657,
+        "totalTokenCount": 6479,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1796
+          }
+        ],
+        "thoughtsTokenCount": 3026,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.gamovation.blockcrusher",
+        "product_kind": "game",
+        "selected_concept_title_ko": "아키텍트 구조물 해체 퍼즐",
+        "project_goal_and_audience_ko": "모바일 환경에서 직관적인 터치 조작으로 두뇌를 자극하며, 구조물을 해체할 때 오는 시원한 타격감과 성취감을 즐기고 싶은 퍼즐 게임 유저를 타겟으로 합니다. 단순한 블록 이동을 넘어 구조물 간의 지지 하중과 연계된 의존성 제약을 해결하면서 전략적 사고의 즐거움을 느낄 수 있도록 기획되었습니다.",
+        "source_relation_and_difference_ko": "원작 'Block Crusher'의 한정된 공간에서 순서를 고민하는 슬라이딩 경로 계획 시스템과 시각적 파괴 피드백이라는 핵심 경험을 그대로 계승합니다. 차별점으로는 단순 색상 매칭을 탈피하여 '구조물 의존성 링크 시스템'을 도입, 특정 블록을 무리하게 빼면 전체 구조가 불안정해지거나 연계된 블록이 막히는 제약을 추가해 퍼즐의 전략적 깊이를 한층 강화했습니다.",
+        "core_user_experience_ko": "유저는 2D 그리드 보드 상에서 건축 구조물 조각들을 터치 후 스와이프하여 빈 공간으로 이동시킵니다. 시스템은 이동 경로의 유효성과 인접 블록과의 지지 의존 관계를 실시간으로 계산하여, 하중이나 연결 고리가 맞지 않을 경우 경고 피드백을 제공합니다. 올바른 순서로 해체 게이트에 조각을 도달시키면 화려한 파괴 애니메이션과 함께 구조물이 분해되며 스테이지 클리어로 이어집니다.",
+        "features_ko": [
+          {
+            "feature_ko": "구조물 의존성 링크 시스템",
+            "user_action_and_behavior_ko": "유저가 특정 블록을 이동하려 할 때, 해당 블록에 의존하는 상단 및 인접 블록의 상태를 판정하고 무너짐 위험이 있는 경우 균열 이펙트 및 흔들림 경고를 표시합니다. 순서를 올바르게 맞추면 안전하게 슬라이딩됩니다.",
+            "practical_implementation_ko": "2D 배열(Grid) 기반으로 각 블록 객체에 'supports' 및 'supported_by' ID 리스트를 정의하고, 이동 메서드 호출 시 인접 셀의 의존성 상태를 검증하는 단방향 그래프 검증 로직을 작성합니다."
+          },
+          {
+            "feature_ko": "그리드 슬라이딩 및 충돌 검출 모듈",
+            "user_action_and_behavior_ko": "유저의 스와이프 입력 방향에 따라 블록이 벽이나 다른 블록을 만날 때까지 미끄러지며 이동합니다. 경로가 막혀 있으면 이동이 제한되며, 해체 게이트 위치에 도달하면 소멸 판정이 내려집니다.",
+            "practical_implementation_ko": "그리드 좌표계 기반의 레이캐스팅 혹은 스텝별 반복문을 통해 드래그 방향의 빈 칸을 산출하고, 트윈 애니메이션 라이브러리를 활용해 부드러운 스위핑 모션을 구현합니다."
+          },
+          {
+            "feature_ko": "해체 파괴 연출 및 피드백",
+            "user_action_and_behavior_ko": "블록이 게이트에 닿아 소멸할 때 파티클 효과와 미세한 디바이스 진동이 발생하며, 스테이지 진행도 게이지가 실시간으로 채워집니다.",
+            "practical_implementation_ko": "파티클 시스템 풀링을 적용하여 2D 파티클 프리팹을 가볍게 인스턴스화하고, 플랫폼별 진동 API를 연동하여 성능 저하 없이 타격감을 제공합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 스테이지 선택 화면",
+            "contents_and_actions_ko": "스테이지 맵 리스트 표시, 난이도별 챕터 선택, 사운드 설정 및 게임 시작 버튼 제공."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "상단에 스테이지 정보 및 남은 블록 수 표시, 중앙에 2D 그리드 구조물 배치, 하단에 되돌리기(Undo) 및 재시작 버튼 배치. 스와이프 조작 시 실시간 블록 이동 및 의존성 경고 피드백 제공."
+          },
+          {
+            "screen_ko": "스테이지 클리어 결과 화면",
+            "contents_and_actions_ko": "클리어 축하 팝업, 소요 시간 및 이동 횟수 통계 표시, 다음 레벨로 이동 또는 로비 복귀 선택 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 2D 모바일 앱 개발에 최적화된 Unity(C#) 엔진을 채택합니다. 2D 그리드 조작, 충돌 연산, 그리고 파티클 타격감 구현에 유리하며 단일 개발자가 관리하기에 생태계 자료가 풍부합니다. 게임 매니저 싱글턴 패턴을 두어 레벨 데이터 파싱, 이동 제어, 세이브 상태 관리를 모듈화하며, 대안으로는 가벼운 캔버스 기반의 웹 모바일 앱 구성을 검토할 수 있으나 시각적 만족감을 위해 Unity를 우선합니다.",
+        "data_and_storage_ko": [
+          "레벨 데이터 구조체 (LevelData): 스테이지 번호, 그리드 크기, 초기 블록 배치 배열(ID, 색상, 좌표, 의존성 리스트)을 담는 JSON 파일 포맷으로 외부 로드.",
+          "유저 프로필 및 진행 상황 (UserProfile): 클리어한 최고 스테이지 번호, 획득 재화, 옵션 설정값을 Local Storage(SQLite 또는 PlayerPrefs/JSON)에 저장 및 앱 실행 시 로드.",
+          "현재 플레이 상태 (PlayState): 현재 스테이지의 블록 위치 스냅샷을 스택(Stack) 구조로 관리하여 '되돌리기(Undo)' 기능 지원을 위한 실시간 메모리 데이터로 활용."
+        ],
+        "mvp_scope_ko": "2D 그리드 상에서 기본 블록 슬라이딩, 3~4개의 고정 의존성 규칙, 해체 게이트 도달 시 파괴 연출, 그리고 총 10개의 핸드메이드 레벨을 포함하는 범위를 MVP로 설정합니다. 화려한 상점 시스템, 복잡한 다중 파워업 아이템, 온라인 리더보드는 초기 프로토타입에서 제외하여 핵심 퍼즐 규칙의 재미와 구동 안정성을 최우선으로 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계 - 그리드 및 슬라이딩 기본 엔진 구축",
+            "deliverable_and_check_ko": "2D 그리드 보드 렌더링 및 터치 스와이프에 따른 블록 이동/충돌 처리 로직 구현. 프로토타입 실행을 통해 블록이 벽이나 다른 블록에 막혀 정확한 칸 수만큼 멈추는지 확인."
+          },
+          {
+            "stage_ko": "2단계 - 구조물 의존성 규칙 및 경고 시스템 구현",
+            "deliverable_and_check_ko": "블록 간 supports/supported_by 데이터 연결 및 무단 이동 시 경고 이펙트 출력. 유저가 하중 제약을 위반하는 블록을 움직이려 할 때 이동이 거부되는지 테스트."
+          },
+          {
+            "stage_ko": "3단계 - 파괴 연출 및 레벨 관리 시스템 통합",
+            "deliverable_and_check_ko": "해체 게이트 판정, 파티클 이펙트, 레벨 JSON 로더, 그리고 5개의 샘플 스테이지 연결. 첫 스테이지부터 클리어까지의 흐름이 끊김 없는지 점검."
+          }
+        ],
+        "possible_extensions_ko": "다층 구조(Z축 레이어)를 가진 입체 그리드 퍼즐 도입, 특정 방향으로만 밀 수 있는 방향성 슬라이더 블록, 시간 제한이 있는 타임 어택 모드, 유저가 직접 레벨을 제작하고 공유하는 에디터 기능 추가.",
+        "risks_and_open_decisions_ko": [
+          "의존성 링크 규칙이 너무 복잡해질 경우 유저가 답답함을 느낄 수 있으므로 초기 레벨 디자인에서 난이도 곡선 조절 필요.",
+          "모바일 화면 비율 변화에 따른 2D 그리드 레이아웃의 반응형 대응 방식(Canvas Scaler 설정) 검증 필요.",
+          "되돌리기(Undo) 기능 구현 시 메모리 소모량과 상태 복원의 정확성 확인 필요."
+        ],
+        "draft_status_ko": "본 문서는 '아키텍트 구조물 해체 퍼즐' 게임의 1인 모바일 개발을 위한 개념 설계 초안이며, 실제 구현·플레이테스트 및 성능 최적화 과정은 추후 개발 단계에서 검증되어야 합니다."
+      },
+      "plan_at": "2026-12-28T05:20:28+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 2329,
+        "candidatesTokenCount": 2136,
+        "totalTokenCount": 7579,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2329
+          }
+        ],
+        "thoughtsTokenCount": 3114,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.memeandsticker.textsticker": {
+      "app_key": "google:com.memeandsticker.textsticker",
+      "name": "絵文字＆スタンプ",
+      "developer": "MEME Studio",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.memeandsticker.textsticker&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.memeandsticker.textsticker",
+        "product_kind": "app",
+        "original_experience_ko": "메신저에서 사용할 수 있는 다양한 카테고리의 스티커를 탐색·다운로드하고, 사용자의 사진과 텍스트를 조합해 나만의 스티커를 직접 제작하여 외부 채팅 앱으로 공유하는 도구 앱 경험입니다. 공개된 근거로는 5만 점 이상의 스티커 제공, 카테고리 분류, 이미지 편집 및 메신저 연동 기능이 확인되며, 서버 아키텍처나 실제 메신저 API 연동의 세부 기술 규격은 미확인 상태입니다.",
+        "source_facts_and_limitations_ko": [
+          "확인된 사실: 5만 점 이상의 스티커 및 이모지 무료 제공, 일일 콘텐츠 업데이트, 카테고리별 분류 및 즐겨찾기 기능, 사진(PNG/JPG/WEBP) 기반 텍스트/이모지 조합 스티커 제작 기능, WhatsApp·Telegram·LINE 연동 지원.",
+          "한계와 미확인 사항: 상세한 이미지 처리 알고리즘, 메신저 연동의 기술적 제약 사항 및 API 규격, 서버 클라우드 운영 구조와 사용자 데이터 동기화 방식은 스토어 설명만으로 파악할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "사용자가 직접 사진으로 콘텐츠를 생산(UGC)하는 커스텀 스티커 제작 파이프라인",
+          "상황별·감정별 목적에 맞게 탐색 시간을 줄여주는 카테고리 분류 및 즐겨찾기 시스템",
+          "자체 제작한 콘텐츠를 범용 메신저로 곧바로 내보내어 활용성을 높이는 외부 확장 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "AI 페이스 & 감정 스티커 스튜디오",
+            "core_idea_ko": "사용자의 셀카나 반려동물 사진을 입력받아 온디바이스 AI가 얼굴 영역을 누절(Segmentation)하고 다양한 만화·픽셀아트 스타일로 자동 변환하여, 감정별 맞춤형 스티커 팩을 원터치로 생성해 주는 스마트 도구 앱.",
+            "what_to_keep_ko": "사진을 기반으로 커스텀 스티커를 제작하고 메신저로 내보내는 핵심 생산 흐름을 계승합니다.",
+            "what_to_change_ko": "사용자가 직접 수동으로 텍스트를 붙이고 자르는 번거로운 편집 과정을 없애고, AI 스타일 변환과 감정 자동 매칭으로 제작 마찰을 대폭 줄입니다.",
+            "mobile_use_or_play_ko": "앱 실행 -> 갤러리에서 인물/반려동물 사진 선택 -> AI 스타일(캐릭터/애니메이션) 적용 -> 감정별(기쁨, 슬픔 등) 세트 자동 생성 -> 메신저로 즉시 내보내기.",
+            "key_features_ko": [
+              "온디바이스 AI 기반 누절 및 아바타 스타일 변환",
+              "입력된 표정/포즈를 인식한 감정별 스티커 팩 자동 묶음 생성",
+              "원터치 메신저 다이렉트 익스포트 파이프라인"
+            ],
+            "solo_mvp_and_effort_ko": "경량화된 오픈소스 이미지 분할 모델과 기본 필터를 결합하여 1인 개발이 가능하나, 모바일 단말기 사양별 AI 연산 속도 최적화가 성패를 가릅니다.",
+            "strengths_limits_ko": "제작 편의성과 고품질 결과물로 유저 참여를 극대화할 수 있으나, 저사양 기기에서의 연산 부하와 AI 모델 용량 관리가 약점입니다."
+          },
+          {
+            "title_ko": "그룹 크루 밈 보드 (공동 스티커 팩)",
+            "core_idea_ko": "친구, 가족 등 특정 그룹의 멤버들이 실시간으로 함께 사진을 올리고 낙서와 자르기를 협업하여, 그들만의 사내/친목용 '공유 스티커 팩'을 완성하고 동기화하는 소셜 도구 앱.",
+            "what_to_keep_ko": "지인 및 친구 간의 소통을 재미있게 만들기 위한 커스텀 스티커 제작 및 공유 목적을 유지합니다.",
+            "what_to_change_ko": "개인 혼자서 만들고 끝내는 방식에서 벗어나, 그룹 단위의 협업 편집과 실시간 동기화 기능을 결합하여 바이럴 요소를 강화합니다.",
+            "mobile_use_or_play_ko": "그룹 생성 -> 친구에게 초대 링크 공유 -> 멤버들이 각자 사진 업로드 및 드로잉 추가 -> 그룹 전용 스티커 팩 실시간 완성 -> 채팅방 공유.",
+            "key_features_ko": [
+              "실시간 멀티 유저 이미지 편집 캔버스",
+              "그룹별 스티커 팩 클라우드 싱크 및 버전 관리",
+              "링크 기반 간편 그룹 초대 및 권한 관리"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase 등 실시간 데이터베이스를 연동하여 1인 개발이 가능하며, 동시 편집 시 데이터 충돌 방지 로직 구현이 개발 난이도를 결정합니다.",
+            "strengths_limits_ko": "관계 기반의 강력한 입소문 확산이 가능하지만, 활성 그룹이 형성되지 않으면 초기 사용 동기가 크게 떨어진다는 한계가 있습니다."
+          },
+          {
+            "title_ko": "컨텍스트 팝업 스티커 키보드 (지능형 큐레이터)",
+            "core_idea_ko": "별도의 앱을 오가지 않고, 커스텀 키보드(IME) 확장 형태로 대화의 맥락이나 타이핑 키워드를 실시간 분석하여 가장 어울리는 스티커를 자동 추천해 주는 스마트 입력 도구 앱.",
+            "what_to_keep_ko": "방대한 스티커 라이브러리와 즐겨찾기, 카테고리별 빠른 접근의 유용성을 계승합니다.",
+            "what_to_change_ko": "사용자가 직접 카테고리를 뒤지거나 앱을 전환해야 하는 불편함을 없애고, 입력 중인 텍스트 기반 자동 추천 키보드 UI로 사용 흐름을 혁신적으로 개선합니다.",
+            "mobile_use_or_play_ko": "메신저에서 키보드 활성화 -> 텍스트 입력 중 -> 키보드 상단 바에 맞춤형 스티커 실시간 노출 -> 터치 한 번으로 채팅창에 이미지 삽입.",
+            "key_features_ko": [
+              "안드로이드 커스텀 키보드(InputMethodService) 인터페이스 구현",
+              "텍스트 키워드 기반 실시간 스티커 매칭 엔진",
+              "자주 쓰는 스티커 및 맥락 패턴 로컬 학습 기능"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 표준 키보드 서비스 API와 로컬 키워드 매핑 테이블을 구축하여 1인 개발이 가능하며, OS 권한 및 키보드 UX 최적화가 필요합니다.",
+            "strengths_limits_ko": "채팅 흐름을 끊지 않고 즉시 스티커를 쓸 수 있어 편의성이 압도적이나, 안드로이드 시스템 키보드 권한 설정의 진입 장벽과 메신저 앱별 이미지 붙여넣기 제약이 리스크입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(AI 페이스 스튜디오)는 제작 자체의 마찰을 줄이는 데 집중하고, 두 번째(그룹 크루 밈 보드)는 소셜 협업을 통한 바이럴에 초점을 맞추며, 세 번째(컨텍스트 키보드)는 탐색과 사용의 불편함을 없애는 접근성 개선을 지향합니다. AI 방식은 단말 연산 부담이, 소셜 방식은 초기 유저 확보가, 키보드 방식은 OS 권한 설정 마찰이 각각 주요 과제입니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "'컨텍스트 팝업 스티커 키보드'는 원본 앱이 가진 '원하는 스티커를 찾기 번거롭고 앱을 오가야 한다'는 핵심 페인 포인트를 가장 근본적으로 해결합니다. 사용자가 메신저 앱 안에서 자연스럽게 스티커를 소비하도록 흐름을 매끄럽게 연결하며, 1인 개발자가 로컬 데이터베이스와 표준 IME 구조를 활용해 현실적으로 구현 가능한 밀도를 갖추고 있습니다.",
+        "next_questions_ko": [
+          "안드로이드 InputMethodService 환경에서 이미지 복사 및 전송을 지원하는 타겟 메신저들의 실제 호환성 범위는 어디까지인가?",
+          "복잡한 서버 연동 없이 로컬 키워드 매칭만으로도 사용자가 체감할 만큼 충분한 추천 만족도를 줄 수 있는가?",
+          "사용자가 커스텀 키보드 권한을 쉽게 허용하도록 유도하는 온보딩 UX 시나리오는 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-28T05:28:36+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1703,
+        "candidatesTokenCount": 2134,
+        "totalTokenCount": 6546,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1703
+          }
+        ],
+        "thoughtsTokenCount": 2709,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.memeandsticker.textsticker",
+        "product_kind": "app",
+        "selected_concept_title_ko": "컨텍스트 팝업 스티커 키보드 (지능형 큐레이터)",
+        "project_goal_and_audience_ko": "모바일 메신저에서 대화 중 스티커를 찾기 위해 앱을 전환하거나 복잡한 카테고리를 직접 탐색하는 번거로움 없이, 키보드 입력 맥락에 맞춰 최적의 스티커를 실시간 추천받아 빠르고 직관적으로 소통하고 싶은 메신저 유저를 위한 스마트 커스텀 키보드 앱입니다.",
+        "source_relation_and_difference_ko": "원본이 가진 방대한 스티커 라이브러리, 카테고리 분류, 즐겨찾기 시스템이라는 핵심 가치는 충실히 계승하되, 사용자가 직접 앱을 열어 스티커를 고르고 복사해 붙여넣어야 하는 단절된 사용 흐름을 전면 개선하여 타이핑 중 즉시 노출되는 키보드 통합형 추천 인터페이스로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자가 메신저 채팅창에서 텍스트를 입력하면, 커스텀 키보드 상단 툴바가 타이핑된 키워드(예: '고마워', '축하', '최고')나 감정 표현을 실시간으로 분석합니다. 분석된 맥락에 맞는 스티커 썸네일들이 키보드 영역에 즉시 팝업되며, 사용자는 이를 터치하는 것만으로 채팅 입력창에 스티커 이미지를 즉시 삽입하거나 전송할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "안드로이드 커스텀 키보드(IME) 인터페이스 구현",
+            "user_action_and_behavior_ko": "시스템 설정에서 키보드를 활성화하고 메신저 내에서 키보드를 호출하여 텍스트 및 스티커 입력 영역으로 활용, 앱 전환 없는 끊김 없는 채팅 경험 제공.",
+            "practical_implementation_ko": "Android InputMethodService를 상속받은 커스텀 서비스 구현, 키보드 뷰 레이아웃(XML) 구성 및 포커스 상태 관리."
+          },
+          {
+            "feature_ko": "텍스트 키워드 기반 실시간 스티커 매칭 엔진",
+            "user_action_and_behavior_ko": "키보드 입력창의 텍스트 변화를 감지하고 로컬 인덱스 테이블과 대조하여 연관된 스티커 목록을 실시간으로 렌더링.",
+            "practical_implementation_ko": "TextWatcher를 활용해 단어 토큰을 추출하고, Room DB에 저장된 키워드-스티커 매핑 쿼리를 비동기로 실행하여 성능 저하 방지."
+          },
+          {
+            "feature_ko": "로컬 즐겨찾기 및 커스텀 스티커 연동 모듈",
+            "user_action_and_behavior_ko": "자주 쓰는 스티커나 유저가 만든 커스텀 스티커를 키보드 상단 고정 영역에서 빠르게 선택하여 사용.",
+            "practical_implementation_ko": "SQLite/Room DB를 통해 즐겨찾기 목록을 관리하고, 앱 내에서 생성된 이미지 파일을 ContentProvider를 통해 키보드에서 안전하게 로드."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "앱 메인 관리 화면",
+            "contents_and_actions_ko": "기본 스티커 팩 브라우징, 커스텀 스티커 제작 도구 진입, 키보드 활성화 가이드 및 시스템 권한 설정 상태 확인."
+          },
+          {
+            "screen_ko": "메신저 내 커스텀 키보드 뷰",
+            "contents_and_actions_ko": "일반 텍스트 입력 기능과 상단 스티커 추천 툴바 영역 공존. 추천 스티커 탭 시 즉시 메신저 전송 또는 클립보드 삽입 작동."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브(Kotlin) 환경을 선택하여 InputMethodService 및 이미지 처리 성능을 극대화합니다. Room DB를 통한 로컬 검색 인덱스 구축으로 오프라인 환경에서도 빠른 반응 속도를 보장하며, 메신저 앱들과의 이미지 공유 호환성을 위해 FileProvider 기반의 안전한 URI 공유 방식을 채택합니다.",
+        "data_and_storage_ko": [
+          "StickerEntity: id, category_id, image_uri, keywords(JSON array), is_favorite. 로컬 DB에 저장하여 빠른 키워드 검색 수행.",
+          "UserCustomStickerEntity: id, image_path, created_at. 사용자가 직접 제작한 커스텀 스티커의 파일 경로 관리.",
+          "KeyboardPreference: 사용자 키보드 높이, 추천 민감도 등의 설정값을 SharedPreferences에 저장."
+        ],
+        "mvp_scope_ko": "커스텀 키보드 서비스 기본 동작, 정적 키워드(인사, 감정 등 주요 카테고리) 기반 스티커 추천 툴바, 즐겨찾기 스티커 탭 전송 기능까지만 포함합니다. 복잡한 머신러닝 기반 추천이나 실시간 네트워크 통신은 제외하고 로컬 데이터 기반 매칭으로 구현하여 1인 개발의 안정성과 속도를 확보합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 커스텀 키보드 기본 뼈대 구현",
+            "deliverable_and_check_ko": "InputMethodService를 이용해 시스템에 등록 가능한 기본 키보드 뷰 구현. 메모장 앱 등에서 키보드가 정상 토글되고 텍스트 입력이 되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 키워드 매칭 및 스티커 툴바 연동",
+            "deliverable_and_check_ko": "Room DB 및 기본 키워드 데이터를 구축하고, 입력어에 따라 추천 스티커 리스트가 툴바에 동적으로 렌더링되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 메신저 이미지 전송 및 설정 앱 연동",
+            "deliverable_and_check_ko": "추천된 스티커 선택 시 주요 메신저(LINE, WhatsApp 등) 입력창으로 이미지가 정상 전송 또는 붙여넣기 되는지 검증."
+          }
+        ],
+        "possible_extensions_ko": "사용자 타이핑 패턴을 학습하는 로컬 경량 텍스트 분석 알고리즘 적용, 사용자 커스텀 스티커 제작 및 키보드 즉시 연동 파이프라인 확장, 테마 및 키보드 레이아웃 커스텀 기능.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 OS의 보안 정책 및 메신저 앱별 이미지 붙여넣기 규격 차이로 인한 일부 앱 호환성 이슈 가능성.",
+          "사용자가 직접 시스템 설정에서 키보드 권한을 활성화해야 하는 초기 온보딩 진입 장벽 존재.",
+          "키보드 메모리 사용량 최적화 및 키 렌더링 지연 방지를 위한 비동기 로딩 전략의 적절성 검토 필요."
+        ],
+        "draft_status_ko": "본 문서는 실제 안드로이드 빌드, 성능 벤치마크, 메신저 호환성 전수 테스트가 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2026-12-28T05:28:51+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 2396,
+        "candidatesTokenCount": 1765,
+        "totalTokenCount": 6428,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2396
+          }
+        ],
+        "thoughtsTokenCount": 2267,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.wejoy.weplay.kr": {
+      "app_key": "google:com.wejoy.weplay.kr",
+      "name": "WePlay - 파티게임",
+      "developer": "WEJOY Pte. Ltd.",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wejoy.weplay.kr&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.wejoy.weplay.kr",
+        "product_kind": "app",
+        "original_experience_ko": "원작 앱은 실시간 음성 채팅과 우주 늑대인간, 라이어게임, 캐치마인드 같은 소셜 추론 및 캐주얼 보드게임을 결합하여 사용자들이 음성으로 소통하며 게임을 즐기는 소셜 플랫폼 경험을 제공합니다. 3D 아바타 꾸미기와 노래방 같은 부가 소셜 기능으로 체류 시간을 높입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 음성 채팅 기능과 우주 늑대인간, 라이어게임, 캐치마인드 등의 보드게임 제공 사실을 확인했습니다.",
+          "3D 아바타 꾸미기 및 노래, 선물 배틀 등의 소셜 기능이 포함되어 있음을 확인했습니다.",
+          "마이크, 사진, 위치 등 선택적 접근 권한이 명시되어 있으며 확률형 아이템이 존재합니다.",
+          "상세한 서버 아키텍처, 음성 패킷 처리 기술, 확률형 아이템의 구체적인 확률 정보는 스토어 정보만으로는 알 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "음성 채팅이라는 강력한 실시간 커뮤니케이션 수단과 가벼운 규칙의 캐주얼 게임을 결합하여 자연스러운 대화와 몰입을 유도하는 구조를 계승해야 합니다.",
+          "사용자가 자신의 개성을 표현할 수 있는 아바타 및 프로필 시스템을 통해 소속감과 체류 시간을 높이는 접근을 참고할 수 있습니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "토론 파티: 1분 톡톡",
+            "core_idea_ko": "다양한 일상적 딜레마와 가벼운 찬반 주제를 가지고 소규모 사용자들이 실시간 음성으로 토론하고 투표하는 소셜 오피니언 플랫폼입니다.",
+            "what_to_keep_ko": "실시간 음성 채팅 기능과 방 단위의 소셜 매칭 구조를 계승합니다.",
+            "what_to_change_ko": "복잡한 룰의 보드게임 대신 1분 발언 타이머와 실시간 투표 그래프 시스템을 도입하여 진입 장벽을 낮추고 대화 중심의 상호작용으로 개편합니다.",
+            "mobile_use_or_play_ko": "앱 접속 후 실시간 토론 방에 입장하여 오늘의 주제를 확인하고, 순서가 되면 음성으로 자신의 의견을 1분간 발표한 뒤 실시간 반응 투표에 참여합니다.",
+            "key_features_ko": [
+              "순차적 발언권 제어를 위한 1분 타이머 큐 시스템",
+              "발언 중 실시간 리액션 및 감정 투표 시각화 그래프",
+              "저지연 WebRTC 기반의 소규모 음성 대화 방 관리"
+            ],
+            "solo_mvp_and_effort_ko": "4~6인 동시 접속이 가능한 WebRTC 음성 방과 주제별 투표 데이터베이스를 구축하는 수준으로, 복잡한 게임 로직 개발 부담을 줄이고 커뮤니케이션 기능에 집중합니다.",
+            "strengths_limits_ko": "게임 규칙을 익힐 필요 없어 진입 장벽이 낮으나, 활발한 토론 주제 공급과 건전한 대화 유지를 위한 모니터링 체계가 필수적입니다."
+          },
+          {
+            "title_ko": "뮤직 릴레이: 함께 듣는 파티",
+            "core_idea_ko": "사용자들이 방을 만들어 음악 한 소절을 듣고 곡명을 맞히거나 서로의 플레이리스트를 공유하며 음성으로 대화하는 오디오 중심의 소셜 플랫폼입니다.",
+            "what_to_keep_ko": "음성 채팅을 기반으로 여러 사용자가 하나의 방에 모여 협력하거나 경쟁하는 소셜 플레이 흐름을 계승합니다.",
+            "what_to_change_ko": "일반 보드게임 요소 대신 음악 프리뷰 및 음성 버저 시스템을 핵심 규칙으로 채택하여 오디오 감성과 게임성을 결합합니다.",
+            "mobile_use_or_play_ko": "방에 입장해 호스트가 재생하는 음악 인트로를 듣고, 가장 먼저 마이크를 켜서 정답을 말하거나 채팅으로 입력해 점수를 획득합니다.",
+            "key_features_ko": [
+              "음악 재생 시점 동기화 및 오디오 스트리밍 연동",
+              "가장 먼저 마이크 입력 신호를 감지하는 음성 버저 시스템",
+              "사용자 간 DJ 역할을 번갈아 맡는 턴테이블 관리 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "공개된 음원 API 또는 사용자 로컬 파일 공유 방식을 활용해 퀴즈 룸을 구현하며, 실시간 음성 싱크 기술 검증이 필요합니다.",
+            "strengths_limits_ko": "음악을 매개로 빠르게 친밀감을 형성할 수 있으나, 실제 상용 서비스 시 음원 저작권 문제와 라이선스 확보가 큰 과제입니다."
+          },
+          {
+            "title_ko": "동네 뚝딱 미니미팅",
+            "core_idea_ko": "위치 기반으로 근처에 있는 사용자들이 가볍게 연결되어 3분짜리 협동 미니 퍼즐을 함께 풀며 음성으로 대화하는 로컬 아이스브레이킹 앱입니다.",
+            "what_to_keep_ko": "실시간 다인원 인터랙션과 짧은 호흡의 캐주얼 게임을 통한 친밀감 형성 경험을 계승합니다.",
+            "what_to_change_ko": "글로벌 매칭 위주의 파티게임에서 벗어나 반경 내 사용자 매칭과 짧은 협동 퍼즐에 집중하여 오프라인 연계성을 강화합니다.",
+            "mobile_use_or_play_ko": "앱을 켜고 주변 사용자 검색 후 매칭되면, 두 명이 협력하여 화면의 퍼즐 블록을 특정 시간 내에 맞추고 성공 시 음성 프로필이 해제됩니다.",
+            "key_features_ko": [
+              "위치 기반 반경 매칭 및 거리별 사용자 필터링",
+              "2인 실시간 협동 퍼즐 동기화 로직",
+              "단계별 음성 및 프로필 정보 언락 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "GPS 좌표 질의와 2인 소켓 통신을 이용한 미니 퍼즐 구현으로 서버 부하는 적으나 초기 사용자 밀도가 낮으면 매칭이 어려운 한계가 있습니다.",
+            "strengths_limits_ko": "오프라인 만남이나 지역 기반 커뮤니티로 확장성이 높지만, 서비스 초기 콜드스타트(사용자 부족) 문제를 해결해야 합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '토론 파티'는 복잡한 게임 규칙 없이 음성 대화만으로 콘텐츠를 만들어 개발 부담이 적고 확장성이 좋습니다. 두 번째 '뮤직 릴레이'는 음악 감성과 재미가 높으나 저작권 허들 존재합니다. 세 번째 '동네 미니미팅'은 로컬 소셜성이 강하나 초기 이용자 확보가 어렵습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'토론 파티: 1분 톡톡'은 원작이 가진 '음성 기반 소셜 인터랙션'의 핵심 장점을 가장 가볍고 직관적인 형태로 계승하면서, 복잡한 보드게임 개발 및 저작권·위치 기반의 제약을 우회할 수 있어 1인 모바일 개발 관점에서 실현 가능성이 가장 높습니다.",
+        "next_questions_ko": [
+          "다수의 사용자가 동시 발언할 때 발생하는 에코 및 오디오 노이즈를 WebRTC 레벨에서 어떻게 효율적으로 제어할 것인가?",
+          "토론 주제를 자동으로 공급하거나 사용자가 쉽게 생성할 수 있는 구조를 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-28T05:38:56+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1689,
+        "candidatesTokenCount": 1890,
+        "totalTokenCount": 5684,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1689
+          }
+        ],
+        "thoughtsTokenCount": 2105,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.wejoy.weplay.kr",
+        "product_kind": "app",
+        "selected_concept_title_ko": "토론 파티: 1분 톡톡",
+        "project_goal_and_audience_ko": "복잡한 게임 규칙 없이 가벼운 일상적 딜레마와 찬반 주제로 실시간 음성 토론을 즐기려는 소셜 유저를 위한 모바일 오피니언 플랫폼입니다. 짧은 발언과 실시간 투표를 통해 소통의 재미와 가벼운 몰입감을 제공합니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 실시간 음성 채팅 기반 소규모 방 매칭 구조를 그대로 유지하면서, 진입 장벽이 높은 보드게임 규칙 대신 1분 발언 타이머와 실시간 감정 투표 시스템을 도입하여 대화 중심의 직관적 참여로 개선했습니다.",
+        "core_user_experience_ko": "사용자는 메인 화면에서 관심 있는 오늘의 토론 주제 방에 입장합니다. 순서가 돌아오면 1분 타이머 동안 음성으로 자신의 의견을 발표하고, 다른 참가자는 실시간으로 리액션 버튼을 눌러 반응을 보냅니다. 시스템은 발언 종료 후 찬반 투표 결과를 실시간 그래프로 시각화하여 보여줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "1분 발언권 타이머 큐 시스템",
+            "user_action_and_behavior_ko": "발언 신청 버튼을 누르면 순서에 따라 1분간 마이크가 활성화되고 타이머가 감소하며, 시간이 다 되면 자동으로 다음 발언자에게 마이크 권한이 넘어갑니다.",
+            "practical_implementation_ko": "클라이언트 타이머와 서버 타임스탬프를 동기화하여 WebSocket을 통해 발언 순서 큐를 관리하고 마이크 상태를 제어합니다."
+          },
+          {
+            "feature_ko": "실시간 감정 투표 시각화 그래프",
+            "user_action_and_behavior_ko": "다른 사용자가 발언하는 동안 화면 하단의 리액션 이모지나 찬반 투표 버튼을 누르면 실시간으로 누적 수치가 화면에 그래프로 반영됩니다.",
+            "practical_implementation_ko": "WebSocket을 통해 실시간으로 발생하는 투표 이벤트를 수집하고, 프론트엔드 애니메이션 라이브러리를 활용해 가볍게 렌더링합니다."
+          },
+          {
+            "feature_ko": "WebRTC 소규모 음성 대화 방",
+            "user_action_and_behavior_ko": "4~6인이 입장하여 지연 없이 서로의 음성을 주고받으며 쾌적하게 토론을 진행합니다.",
+            "practical_implementation_ko": "SFU(Selective Forwarding Unit) 오픈소스 서버(Mediasoup 등)를 활용해 소규모 인원의 저지연 음성 스트리밍을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "토론 방 목록 화면",
+            "contents_and_actions_ko": "현재 개설된 주제별 토론 방 목록을 확인하고, 원하는 방을 선택해 입장하거나 새 토론 방을 생성합니다."
+          },
+          {
+            "screen_ko": "실시간 토론 음성 방 화면",
+            "contents_and_actions_ko": "참가자 아바타 배치, 현재 발언자 1분 타이머, 실시간 찬반 투표 그래프를 확인하고, 발언 신청 및 리액션 버튼을 조작합니다."
+          }
+        ],
+        "implementation_approach_ko": "Flutter를 활용해 크로스 플랫폼 클라이언트를 구축하고, Node.js와 Socket.io 및 Mediasoup 기반의 백엔드를 구성하여 실시간 음성 세션과 텍스트/이벤트 동기화를 효율적으로 처리합니다.",
+        "data_and_storage_ko": [
+          "Room 객체: roomId, title, category, hostId, currentSpeakerId, status 필드를 가지며 Redis에 임시 저장하여 방 상태를 관리합니다.",
+          "UserVote 객체: userId, roomId, voteOption, timestamp 필드를 가지며 실시간 투표 집계 및 세션 종료 후 통계 저장용으로 PostgreSQL에 기록합니다."
+        ],
+        "mvp_scope_ko": "4인 이하가 입장할 수 있는 WebRTC 음성 방, 1분 타이머 큐, 그리고 실시간 찬반 투표 기능까지만 구현합니다. 아바타 꾸미기나 복잡한 프로필 기능은 후속 단계로 미루어 개발 부담을 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기반 환경 구축",
+            "deliverable_and_check_ko": "Flutter 앱 기본 레이아웃과 Node.js 백엔드 서버 연동을 확인하고 로컬 테스트를 진행합니다."
+          },
+          {
+            "stage_ko": "2단계: WebRTC 음성 및 타이머 구현",
+            "deliverable_and_check_ko": "소규모 음성 연결 테스트 및 1분 발언 타이머 큐가 정상 작동하는지 프로토타입에서 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 실시간 투표 및 UI 완성",
+            "deliverable_and_check_ko": "실시간 감정 투표와 그래프 시각화를 결합하여 전체 토론 흐름이 매끄럽게 이어지는지 점검합니다."
+          }
+        ],
+        "possible_extensions_ko": "토론 주제 자동 추천 AI 봇 연동, 우수 토론자 랭킹 시스템, 사용자 맞춤형 프로필 아바타 꾸미기 기능.",
+        "risks_and_open_decisions_ko": [
+          "음성 트래픽 증가에 따른 SFU 서버 비용 및 네트워크 지연 리스크가 존재하며, 소규모 방 제한(4~6인)으로 이를 완화할 예정입니다.",
+          "건전한 대화 유지를 위한 필터링 및 신고 시스템의 세부 규칙은 추후 확정해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 토론 파티: 1분 톡톡의 실현 가능성을 검토하기 위한 개발 설계 초안이며 실제 플레이테스트나 성능 최적화는 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-28T05:39:10+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 2323,
+        "candidatesTokenCount": 1485,
+        "totalTokenCount": 6189,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2323
+          }
+        ],
+        "thoughtsTokenCount": 2381,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:b0c53f26b4c389056a81": {
+      "app_key": "itch:b0c53f26b4c389056a81",
+      "name": "Powder Peak [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://osmiumlabs.itch.io/powder-peak",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:b0c53f26b4c389056a81",
+        "product_kind": "game",
+        "original_experience_ko": "스키 리조트 운영을 배경으로, 개별 방문객들의 행동을 에이전트 수준에서 시뮬레이션하고 가격 설정, 직원 배치, 대기열 관리를 통해 효율적인 경영을 추구하는 시뮬레이션 게임 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 스키 리조트 운영, 개별 방문객 시뮬레이션, 가격 설정, 팀 배치, 대기열 관리 기능이 존재함을 확인했습니다.",
+          "시뮬레이션의 구체적인 규모, 방문객 AI의 복잡도, 경제 지표의 세부 산식 등은 스토어 정보만으로는 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "개별 에이전트 기반의 군중 행동 시뮬레이션 모델: 단순한 통계 수치가 아니라 개별 방문객의 동선과 요구를 추적하는 방식.",
+          "자원 및 인력 배치 최적화: 한정된 직원을 어디에 배치하느냐에 따라 병목 현상이 해소되는 전략적 재미.",
+          "경제 조율과 고객 만족도의 트레이드오프: 가격 설정이 방문객 유입과 만족도에 미치는 영향 관리."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "야시장 페스티벌 타이쿤",
+            "core_idea_ko": "개별 방문객들의 성향과 예산이 시뮬레이션되는 야시장을 운영하며, 매대 배치와 가격 정책, 알바생 배치를 통해 대기열과 병목 현상을 해결하는 경영 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "개별 방문객의 동선과 행동을 추적하는 에이전트 시뮬레이션 구조와, 대기열 관리 및 인력 배치라는 핵심 경영 루프를 계승합니다.",
+            "what_to_change_ko": "스키장이라는 계절적·공간적 한계를 벗어나, 밀집도와 날씨 변화가 즉각적으로 영향을 주는 야시장/축제 공간으로 변경하여 동선 최적화의 밀도를 높입니다.",
+            "mobile_use_or_play_ko": "플레이어가 특정 음식 매대에 알바생을 추가 배치해 조리 속도를 높이고, 인근 대기열 길이를 확인한 뒤 휴식 구역을 열어 군중을 분산시킵니다.",
+            "key_features_ko": [
+              "에이전트별 선호 음식 및 예산 데이터 모델링",
+              "실시간 동선 및 병목 시각화 히트맵",
+              "스태프 피로도 및 교대 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "2D 탑뷰 그리드 기반으로 구현하며, 에이전트는 단순 심볼로 처리하여 모바일 성능 최적화와 1인 개발 리스크를 최소화합니다.",
+            "strengths_limits_ko": "직관적인 모바일 UI 구성이 가능하지만, 에이전트 수가 급증할 때 모바일 CPU 부하 관리가 과제로 남습니다."
+          },
+          {
+            "title_ko": "환승역의 지옥철 마스터",
+            "core_idea_ko": "출퇴근 시간에 대규모 지하철 환승역에 몰려드는 승객들의 흐름을 통제하고, 에스컬레이터 속도 조절과 안내원 배치로 안전사고를 막고 혼잡도를 해소하는 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "수많은 개별 에이전트의 이동 시뮬레이션, 대기열 병목 관리, 제한된 자원(인력)의 효율적 배치 메커니즘을 유지합니다.",
+            "what_to_change_ko": "수익 창출 중심의 리조트 경영에서 벗어나 '안전 지수'와 '처리 용량'을 극대화하는 시간 제한형 퍼즐 경영 시뮬레이션으로 전환합니다.",
+            "mobile_use_or_play_ko": "아침 피크 타임에 환승 통로 혼잡 경고가 발생하면, 직원을 투입해 일방통행 구역을 설정하고 열차 배차 간격을 조정하여 대기열을 해소합니다.",
+            "key_features_ko": [
+              "시간대별 승객 러시 패턴 데이터",
+              "승객 안전도 및 인내심 게이지",
+              "실시간 시설(개찰구·에스컬레이터) 제어 패널"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 3D 그래픽 대신 2D 벡터 심볼릭 그래픽과 스크립트 기반 간단한 군집 알고리즘을 사용하여 빠르게 구현합니다.",
+            "strengths_limits_ko": "긴장감 있는 플레이가 가능하지만, 시뮬레이션의 깊이가 단순해지면 반복 플레이 유인이 떨어질 수 있습니다."
+          },
+          {
+            "title_ko": "응급실 골든타임 매니저",
+            "core_idea_ko": "시시각각 밀려드는 환자들의 중증도를 파악하고, 의사와 간호사를 배치하며, 대기실과 병상의 한계를 조율해 환자의 생존율을 높이는 긴급 의료 경영 시뮬레이션 게임입니다.",
+            "what_to_keep_ko": "개별 에이전트의 상태 변화 시뮬레이션, 한정된 인력 배치, 대기열 및 병목 관리 구조를 계승합니다.",
+            "what_to_change_ko": "여유로운 리조트 경영에서 생명과 직결되는 긴박한 의료 현장으로 배경을 바꾸어, 자원 우선순위 배분의 압박감과 몰입도를 극대화합니다.",
+            "mobile_use_or_play_ko": "다수의 환자가 동시에 응급실에 도착했을 때, 상태가 악화되는 환자를 우선순위로 지정해 의사를 즉시 배치하고 경증 환자의 대기 불만을 관리합니다.",
+            "key_features_ko": [
+              "환자 생체 신호 실시간 에이전트 시뮬레이션",
+              "의료진 전문 분야 및 스태미나 매칭 시스템",
+              "병상 및 장비 점유율 관리"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 아이콘 중심의 대시보드 UI를 결합한 미니멀리즘 시뮬레이션으로 개발하여 1인 제작 부담을 줄입니다.",
+            "strengths_limits_ko": "명확한 목표와 강한 긴장감을 제공하지만, 주제 특성상 심리적 피로도가 높을 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 '야시장 페스티벌 타이쿤'은 대중성과 캐주얼한 경영 재미를 살렸고, 두 번째 '환승역의 지옥철 마스터'는 퍼즐과 통제의 긴장감을 강조했으며, 세 번째 '응급실 골든타임 매니저'는 높은 몰입감과 자원 배분의 절박함을 제공합니다. 세 기획 모두 에이전트 시뮬레이션과 대기열 관리라는 원본의 핵심을 공유하면서도 전혀 다른 테마와 규칙으로 차별화됩니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'야시장 페스티벌 타이쿤'은 원본의 리조트 경영 시뮬레이션 경험을 가장 직관적으로 확장하면서도 모바일 환경에서 친숙한 테마를 활용합니다. 2D 그리드 기반으로 1인 개발 시 성능 최적화와 구현 난이도 타협이 가장 용이하며, 시뮬레이션의 재미와 캐주얼한 접근성을 동시에 확보할 수 있습니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 수십 명의 에이전트를 렌더링할 때 성능 저하를 막기 위해 에이전트 로직을 어느 수준까지 경량화할 것인가?",
+          "플레이어가 대기열을 조절할 때 직관적으로 체감할 수 있는 피드백 UI는 어떤 형태로 구성할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-28T05:40:45+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1207,
+        "candidatesTokenCount": 1935,
+        "totalTokenCount": 5051,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1207
+          }
+        ],
+        "thoughtsTokenCount": 1909,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:b0c53f26b4c389056a81",
+        "product_kind": "game",
+        "selected_concept_title_ko": "야시장 페스티벌 타이쿤",
+        "project_goal_and_audience_ko": "모바일 환경에서 캐주얼하면서도 깊이 있는 군중 시뮬레이션과 경영의 재미를 추구하는 시뮬레이션 게임 플레이어를 위한 타이쿤 게임입니다. 한정된 공간의 야시장에서 개별 방문객들의 동선과 대기열을 관리하며 최고의 축제를 만들어가는 경영 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 스키장 리조트의 개별 에이전트 시뮬레이션과 병목 관리 메커니즘을 유지하면서, 모바일 터치 인터페이스에 적합하고 밀집도 변화가 빠른 '야시장 축제' 테마로 변경하여 즉각적인 피드백과 동선 최적화의 재미를 극대화했습니다.",
+        "core_user_experience_ko": "플레이어는 2D 탑뷰 그리드 야시장에 매대와 휴식 공간을 설치하고 가격과 스태프를 배정합니다. 화면상에서 개별 에이전트들이 각자의 예산과 선호도에 따라 매대로 이동해 줄을 서고, 대기열이 길어지면 불만도가 올라가며 이탈하는 과정을 실시간으로 관찰하고, 알바생 재배치나 긴급 휴식 공간 개설로 병목을 해소하는 루프를 체험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "에이전트 기반 방문객 시뮬레이션",
+            "user_action_and_behavior_ko": "플레이어가 매대를 설치하면 방문객 에이전트가 입구를 통해 들어와 선호 매대로 이동합니다. 에이전트는 예산, 만족도, 인내심 스탯을 가지며 줄의 길이에 따라 행동이 변화합니다.",
+            "practical_implementation_ko": "복잡한 에이전트 AI 대신 간이 그리드 길찾기(A* Light)와 상태 패턴(Moving, Queueing, Eating, Leaving)을 적용하고 객체 풀링으로 메모리 부하를 줄입니다."
+          },
+          {
+            "feature_ko": "매대 배치 및 경제 정책 설정",
+            "user_action_and_behavior_ko": "플레이어는 터치 드래그로 매대를 배치하고, 음식 가격과 알바생 고용 인원을 조절하여 수익과 회전율을 최적화합니다.",
+            "practical_implementation_ko": "매대별 가격 승수와 알바생 수에 따른 조리 속도 공식을 정의하고, 자금 변동 내역을 실시간 UI에 반영합니다."
+          },
+          {
+            "feature_ko": "실시간 동선 히트맵 및 병목 관리",
+            "user_action_and_behavior_ko": "지나친 혼잡 구간을 시각적으로 확인하고, 간이 휴식처를 설치하거나 통로를 넓혀 군중 분산을 유도합니다.",
+            "practical_implementation_ko": "특정 그리드 좌표의 에이전트 밀집도를 주기적으로 계산하여 색상 오버레이(히트맵) 형태로 렌더링합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 야시장 대시보드",
+            "contents_and_actions_ko": "야시장 전체 2D 맵, 실시간 방문객 수, 현재 수익, 시간대 표시. 매대 터치 시 상세 정보 팝업 호출 및 스태프 배치/가격 조절 가능."
+          },
+          {
+            "screen_ko": "건설 및 배치 모드",
+            "contents_and_actions_ko": "하단 팔레트에서 매대나 휴식처를 선택하여 그리드 빈 공간에 드래그 앤 드롭으로 설치."
+          },
+          {
+            "screen_ko": "일일 정산 및 리포트 화면",
+            "contents_and_actions_ko": "영업 종료 후 총 매출, 인기 매대 순위, 고객 만족도 평균을 요약하여 보여주고 다음 날 시작 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "모바일 2D 크로스플랫폼에 적합한 Unity 또는 Godot 엔진을 사용합니다. 에이전트 연산 병목을 막기 위해 시뮬레이션 틱 주기를 프레임 단위가 아닌 0.5초 단위 코루틴/타이머로 처리하며, 데이터 저장은 로컬 JSON 직렬화를 활용합니다.",
+        "data_and_storage_ko": [
+          "VisitorData (방문객 객체): id, preference_type, budget, patience, current_state",
+          "StallData (매대 객체): id, type, level, price, staff_count, queue_list",
+          "GameSessionState (세션 상태): current_day, player_money, total_reputation",
+          "데이터 저장 및 복구: 앱 일시정지(OnApplicationPause) 시점 및 영업일 종료 시점에 SharedPreferences 및 로컬 JSON 파일로 자동 영구 저장."
+        ],
+        "mvp_scope_ko": "2D 그리드 맵 위에 3종류의 음식 매대와 1종류의 휴식 공간만 배치할 수 있으며, 최대 50명의 에이전트가 동시 시뮬레이션되는 버전입니다. 날씨나 이벤트 같은 부가 시스템은 제외하고 대기열 관리와 기본 수익 창출 루프 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 그리드 맵 및 카메라 이동",
+            "deliverable_and_check_ko": "타일맵 기반의 야시장 배경과 핀치 투 줌/드래그 카메라 구현. 터치에 반응하는지 프로토타입으로 확인."
+          },
+          {
+            "stage_ko": "2단계: 에이전트 이동 및 매대 상호작용",
+            "deliverable_and_check_ko": "입구에서 생성된 에이전트가 매대로 걸어가 줄을 서고 일정 시간 후 퇴장하는 기본 루프 확인."
+          },
+          {
+            "stage_ko": "3단계: 경제 및 인력 배치 UI 연동",
+            "deliverable_and_check_ko": "매대 가격 설정 및 알바생 고용에 따라 돈이 증감하고 조리 속도가 변하는지 확인."
+          },
+          {
+            "stage_ko": "4단계: 대시보드 및 MVP 폴리싱",
+            "deliverable_and_check_ko": "일일 정산 화면 및 병목 히트맵 적용, 전체적인 성능 프레임 드랍 여부 체크."
+          }
+        ],
+        "possible_extensions_ko": "야간 날씨 변화(돌풍, 소나기)에 따른 임시 천막 설치 메커니즘, 유명 인플루언서 방문 이벤트, 매대 커스텀 데코레이션 요소.",
+        "risks_and_open_decisions_ko": [
+          "기술적 리스크: 에이전트가 100명 이상으로 늘어날 때 모바일 CPU 부하로 인한 프레임 드랍 가능성 (오브젝트 풀링과 로직 틱 주기 조절로 대응 예정).",
+          "기획적 리스크: 대기열 병목 스트레스가 과도하면 피로감을 줄 수 있어 이탈 확률 곡선 튜닝 필요.",
+          "미확정 규칙: 에이전트의 예산 소비 속도와 만족도 하락 폭의 구체적 수치는 플레이테스트를 통해 확정할 예정(개발 설계 초안 단계)."
+        ],
+        "draft_status_ko": "본 문서는 원본 게임의 핵심 경험을 모바일 환경에 맞게 재해석하여 1인 개발로 실현하기 위한 개발 설계 초안이며, 실제 구현 및 플레이테스트를 통한 성능 및 수치 검증은 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-28T05:41:02+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 1871,
+        "candidatesTokenCount": 1884,
+        "totalTokenCount": 5999,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1871
+          }
+        ],
+        "thoughtsTokenCount": 2244,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:e6cb006be5f72f8f9a13": {
+      "app_key": "itch:e6cb006be5f72f8f9a13",
+      "name": "Emberhold:  Survival [$1.50] [Survival]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://cave-man-indie.itch.io/emberhold",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:e6cb006be5f72f8f9a13",
+        "product_kind": "game",
+        "original_experience_ko": "낮 시간 동안 자원을 수집하고 기지를 건설한 뒤, 밤이 되면 몰려오는 적의 무리로부터 방어하는 생존 디펜스 장르의 핵심 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 확인된 사실은 'Build by day. Survive the horde by night'라는 문구로 낮 건설과 밤 생존의 루프를 가졌다는 점뿐입니다.",
+          "시점(탑뷰, 사이드뷰, 3D 등), 구체적인 자원 종류, 적의 종류 등 세부 게임 플레이 방식은 전혀 확인되지 않는 한계가 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "낮과 밤이라는 명확한 시간 루프 분리를 통해 준비와 위기의 긴장감을 대비시키는 구조.",
+          "자원 수집 및 배치 행위가 이후의 방어 결과에 직접적인 영향을 미치는 인과관계 메커니즘."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "빛의 방벽: 정화의 밤",
+            "core_idea_ko": "낮 동안 한정된 자원을 사용해 빛을 반사하고 굴절시키는 크리스탈과 발전기를 그리드 위에 배치하고, 밤이 되면 몰려오는 그림자 몬스터를 빛의 경로로 정화하는 퍼즐 전략 디펜스 게임입니다.",
+            "what_to_keep_ko": "낮의 준비 페이즈와 밤의 전투 페이즈가 명확히 나뉘는 타임 루프 구조와 생존을 위한 전략적 자원 배치 경험을 계승합니다.",
+            "what_to_change_ko": "단순한 물리적 벽과 총기류 타워 건설에서 벗어나, 광선 굴절과 반사라는 광학 퍼즐 요소를 방어 메커니즘으로 결합하여 두뇌 플레이의 비중을 높입니다.",
+            "mobile_use_or_play_ko": "낮 페이즈에서 터치 드래그로 크리스탈과 거울을 그리드에 배치 -> 밤 페이즈 진입 시 중앙 코어에서 발사된 빛이 거울을 통해 반사되며 어둠 속에서 접근하는 몬스터를 격멸하는 과정을 관람 및 제어 -> 전투 종료 후 보상 획득",
+            "key_features_ko": [
+              "광선 굴절 및 반사 시뮬레이션 방어 시스템",
+              "그리드 기반의 제약된 공간 자원 배치 전략",
+              "밤 시간대의 웨이브별 적 패턴 변화 및 대응"
+            ],
+            "solo_mvp_and_effort_ko": "2D 벡터 및 그리드 기반 그래픽으로 구현하며 복잡한 물리 엔진이나 실시간 3D 패스파인딩 대신 가벼운 광선 충돌 연산만 사용해 1인 개발 시 프로그래밍 부담을 크게 줄입니다.",
+            "strengths_limits_ko": "모바일 화면에서 직관적이고 깔끔한 시각적 피드백을 주지만, 전통적인 액션 생존 게임 특유의 타격감이나 물리적 박진감이 다소 부족할 수 있습니다."
+          },
+          {
+            "title_ko": "에코 디펜스: 주파수 생존",
+            "core_idea_ko": "낮 동안 폐허에서 스크랩과 전자 부품을 수집해 사운드 제너레이터를 업그레이드하고, 밤이 되면 몰려오는 돌연변이 무리의 주파수에 맞춰 방어 주파수를 실시간으로 조율해 살아남는 오디오 생존 게임입니다.",
+            "what_to_keep_ko": "낮 시간 동안 자원을 탐색하고 밤의 위협에 대비하는 준비-위기 구조를 유지합니다.",
+            "what_to_change_ko": "건설 위주의 방어에서 벗어나 소리와 주파수를 맞추는 리듬·조율 퍼즐 요소를 도입하여 독창적인 청각적 몰입감을 제공합니다.",
+            "mobile_use_or_play_ko": "낮에 터치로 폐기물 자원을 수집하고 타워 모듈을 제작 -> 밤이 되어 적의 울음소리가 들리면 슬라이더를 조작해 적의 주파수 대역과 일치시켜 방어막을 활성화 -> 웨이브 생존",
+            "key_features_ko": [
+              "주파수 슬라이더 조작을 통한 실시간 방어 메커니즘",
+              "스크랩 수집 및 모듈 커스터마이징",
+              "오디오 단서를 활용한 적 식별 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "화려한 3D 모델링 대신 미니멀한 UI와 파형 시각화를 중심으로 구현하여 그래픽 리소스 제작 부담을 최소화하고 사운드 디자인에 집중합니다.",
+            "strengths_limits_ko": "이어폰을 활용한 높은 몰입감과 차별화된 조작감을 제공하지만, 음향 중심 플레이가 피로감을 유발할 수 있으며 대중성 검증이 필요합니다."
+          },
+          {
+            "title_ko": "타임라인 셰퍼드: 시간의 요새",
+            "core_idea_ko": "시간 포인트를 소모해 낮 동안 방어 카드와 함정 카드를 드래프트하고 요새 라인에 배치한 뒤, 밤이 되면 자동으로 진행되는 카드 시뮬레이션 전투를 통해 기지를 지키는 로그라이크 카드 디펜스 게임입니다.",
+            "what_to_keep_ko": "낮의 자원 투자 및 기지 설계와 밤의 웨이브 방어라는 흐름을 카드 드래프트와 배치 규칙으로 재해석합니다.",
+            "what_to_change_ko": "실시간 조작 및 액션 요소 대신 턴제 카드 덱빌딩과 무작위 이벤트 요소를 결합해 전략적 깊이와 반복 플레이 가치를 극대화합니다.",
+            "mobile_use_or_play_ko": "낮 페이즈에서 주어진 시간 포인트로 방어 및 유틸리티 카드를 손에 넣고 요새 라인에 배치 -> 밤 페이즈 전환 시 카드의 효과가 순차적으로 발동하며 몬스터 웨이브를 방어 -> 승리 시 카드 보상 선택",
+            "key_features_ko": [
+              "시간 포인트 기반의 카드 드래프트 및 배치 시스템",
+              "라인 디펜스와 덱빌딩 로그라이크의 결합",
+              "매 판 달라지는 무작위 이벤트와 업그레이드"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트와 UI, 2D 카드 일러스트 중심으로 제작하여 1인 개발자가 시스템 로직 구현에만 집중할 수 있어 개발 안정성이 매우 높습니다.",
+            "strengths_limits_ko": "높은 전략성과 확장성을 지니지만, 캐주얼한 액션이나 즉각적인 손맛을 선호하는 사용자층에게는 호불호가 갈릴 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 낮과 밤의 루프라는 원본의 장점을 공유하지만, 방어 방식을 각각 광선 굴절 퍼즐, 주파수 조절 액션, 카드 덱빌딩 전략으로 다변화했습니다. 1번은 시각적 명확성과 퍼즐적 재미가 강점이나 액션성이 낮고, 2번은 청각적 몰입감이 독창적이나 피로도가 높을 수 있으며, 3번은 전략적 깊이와 로그라이크 재플레이성이 우수하나 캐주얼한 손맛이 부족할 수 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "1번 '빛의 방벽: 정화의 밤'은 모바일 환경에서 터치 조작으로 광선과 크리스탈을 직관적으로 배치하고 시뮬레이션 결과를 즉각 확인할 수 있어 모바일 가독성이 뛰어납니다. 1인 개발 시 복잡한 리얼타임 AI 경로 탐색 대신 기하학적 광선 연산과 그리드 배치를 중심으로 구현 범위를 줄일 수 있어 현실적인 MVP 제작이 가능합니다.",
+        "next_questions_ko": [
+          "그리드 기반 광선 굴절 퍼즐 요소가 밤 시간의 방어 전투와 시각적으로 얼마나 박진감 있게 어우러질 수 있는지 간단한 프로토타입으로 테스트해 볼 필요가 있습니다.",
+          "낮의 배치 페이즈와 밤의 전투 페이즈 간의 시간 제한이 플레이어에게 적절한 압박감과 재미를 주는지 검증해야 합니다."
+        ]
+      },
+      "brief_at": "2026-12-28T05:48:14+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1179,
+        "candidatesTokenCount": 2029,
+        "totalTokenCount": 5866,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1179
+          }
+        ],
+        "thoughtsTokenCount": 2658,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:e6cb006be5f72f8f9a13",
+        "product_kind": "game",
+        "selected_concept_title_ko": "빛의 방벽: 정화의 밤",
+        "project_goal_and_audience_ko": "전략 퍼즐과 디펜스 게임을 선호하는 모바일 게이머를 대상으로 하며, 낮 동안 제한된 자원으로 광학 장치와 크리스탈을 배치하고 밤마다 몰려오는 그림자 몬스터를 빛의 경로로 정화하는 몰입감 있는 생존 경험을 제공합니다.",
+        "source_relation_and_difference_ko": "원본의 낮(건설·준비)과 밤(전투·생존)이라는 핵심 시간 루프 구조를 충실히 유지하면서, 단순한 물리적 벽 건축을 넘어 광선의 반사와 굴절을 이용한 광학 퍼즐 디펜스로 발전시켜 두뇌 플레이와 시각적 만족감을 강화했습니다.",
+        "core_user_experience_ko": "사용자는 낮 페이즈에서 터치와 드래그로 거울, 프리즘, 크리스탈을 그리드 위에 배치하고 에너지를 연결합니다. 밤 페이즈가 되면 중앙 코어에서 발사된 빛이 설치된 거울을 통해 반사·굴절되며 어둠 속에서 다가오는 그림자 몬스터를 정화하는 과정을 지켜보고, 제한된 시간 내에 전략이 성공했는지 피드백을 얻습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "그리드 기반 광학 장치 배치 시스템",
+            "user_action_and_behavior_ko": "사용자가 인벤토리에서 크리스탈이나 거울을 터치하여 그리드 칸에 드래그 앤 드롭으로 배치하고 각도를 조절합니다. 시스템은 배치에 따른 자원 소모를 반영하고 즉시 광선 경로를 갱신합니다.",
+            "practical_implementation_ko": "2D 그리드 좌표계 배열을 정의하고, 각 셀의 점유 상태와 장치 타입 및 회전 각도를 상태 데이터로 관리합니다."
+          },
+          {
+            "feature_ko": "광선 반사/굴절 및 적 정화 시뮬레이션",
+            "user_action_and_behavior_ko": "밤 페이즈 시작 시 중앙 코어에서 레이가 발사되어 거울과 충돌 시 반사각 계산, 몬스터 피격 시 체력 감소 및 소멸 효과를 보여주어 사용자에게 높은 시각적 타격감을 줍니다.",
+            "practical_implementation_ko": "레이캐스팅 알고리즘을 응용하여 선분과 거울/몬스터 간의 교차점을 계산하고, 재귀적으로 반사 벡터를 추적하는 가벼운 수학적 루틴을 구현합니다."
+          },
+          {
+            "feature_ko": "낮과 밤 타임 루프 및 자원 관리",
+            "user_action_and_behavior_ko": "일정 시간 또는 사용자의 '밤 준비 완료' 버튼 입력에 따라 낮에서 밤으로 페이즈가 전환되며, 웨이브 승리 시 자원을 획득해 다음 날 더 강력한 장치를 해제하거나 업그레이드합니다.",
+            "practical_implementation_ko": "페이즈 상태 머신을 구축하여 타이머 및 웨이브 카운터를 제어하고, 로컬 저장소를 통해 자원 및 해제된 장치 정보를 관리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 / 로비",
+            "contents_and_actions_ko": "현재 일차, 보유 자원 표시, '게임 시작/낮 페이즈 진입' 버튼 및 설정 메뉴 접근."
+          },
+          {
+            "screen_ko": "낮 페이즈 (배치 및 건설 화면)",
+            "contents_and_actions_ko": "그리드 맵과 하단 장치 인벤토리. 장치 터치 및 드래그 배치, 회전 슬라이더, '밤 시작' 버튼 제공."
+          },
+          {
+            "screen_ko": "밤 페이즈 (전투 및 시뮬레이션 화면)",
+            "contents_and_actions_ko": "중앙 코어 광선 발사, 그림자 몬스터 웨이브 이동, 실시간 정화 연출 관람 및 웨이브 클리어 결과 팝업 표시."
+          }
+        ],
+        "implementation_approach_ko": "모바일 크로스플랫폼과 2D 그래픽 렌더링에 유리한 Unity 또는 Godot 엔진을 활용합니다. 복잡한 물리 엔진 대신 커스텀 그리드 및 2D 벡터 계산 모듈을 사용하여 1인 개발 시 성능 최적화와 유지보수를 용이하게 합니다.",
+        "data_and_storage_ko": [
+          "PlayerStatus: 현재 일차, 보유 자원량, 해제된 장치 목록을 JSON 형태로 로컬 저장.",
+          "GridMapData: 낮 페이즈 종료 시점의 그리드별 배치된 장치 ID 및 각도 정보를 배열 형태로 저장하여 밤 페이즈 시뮬레이션에 활용.",
+          "WaveConfiguration: 일차별 등장하는 그림자 몬스터의 타입, 스폰 위치, 웨이브 수를 정의하는 정적 데이터 테이블."
+        ],
+        "mvp_scope_ko": "총 3일차까지의 웨이브와 기본 거울/크리스탈 2종, 기본 그림자 몬스터 1종으로 구성된 루프를 완성합니다. 복잡한 상점 시스템이나 다채로운 스킬 트리 등 부가 기능을 제외하고 광선 반사 시뮬레이션과 낮/밤 전환이라는 핵심 경험 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 그리드 맵 및 배치 프로토타입",
+            "deliverable_and_check_ko": "2D 그리드 UI와 터치 드래그를 통한 아이템 배치 및 회전 기능 구현. 터치 입력 시 정상적으로 그리드 셀에 오브젝트가 고정되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 광선 반사 연산 및 적 정화 로직 구현",
+            "deliverable_and_check_ko": "레이캐스팅을 이용해 거울에 빛이 반사되는 경로 시각화 및 몬스터 접촉 시 제거되는 판정 확인."
+          },
+          {
+            "stage_ko": "3단계: 낮/밤 루프 및 데이터 연동",
+            "deliverable_and_check_ko": "낮과 밤 페이즈 전환 타이머 및 웨이브 클리어 후 자원 획득, 로컬 세이브 기능 통합 테스트."
+          }
+        ],
+        "possible_extensions_ko": "특수 속성을 가진 크리스탈(빛 증폭 렌즈, 특정 색상 필터 등), 무작위 버프를 주는 유물 시스템, 다양한 지형 장애물이 존재하는 맵 확장.",
+        "risks_and_open_decisions_ko": [
+          "복잡한 다중 반사 경로 계산 시 모바일 기기에서의 프레임 저하 가능성(최대 반사 횟수 제한으로 해결 예정).",
+          "모바일 화면 크기에 따른 그리드 시인성 확보 문제(다양한 해상도 테스트 필요).",
+          "원작의 구체적 밸런스 데이터가 없으므로 자체적인 웨이브 난이도 곡선 설계 필요."
+        ],
+        "draft_status_ko": "본 문서는 기획 아이디어를 바탕으로 작성된 개발 설계 초안이며, 실제 프로토타입 구현 및 플레이테스트, 성능 최적화는 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2026-12-28T05:48:31+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 1874,
+        "candidatesTokenCount": 1779,
+        "totalTokenCount": 6524,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1874
+          }
+        ],
+        "thoughtsTokenCount": 2871,
+        "serviceTier": "standard"
+      }
     }
   }
 }

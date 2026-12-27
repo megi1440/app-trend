@@ -19905,6 +19905,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "google:classic.blockpuzzle.tetris": {
+      "app_key": "google:classic.blockpuzzle.tetris",
+      "name": "ブロックパズル（古典版）",
+      "developer": "Block Puzzle Classic - Brick Game",
+      "source": "google",
+      "country": "JP",
+      "category": "game_board",
+      "detail_url": "https://play.google.com/store/apps/details?id=classic.blockpuzzle.tetris&hl=ja&gl=JP",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:02:30+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "ブロックパズル（古典版）は、誰でも気軽に楽しめる定番パズルゲームです。リラックスしたい時や脳トレをしたい時にぴったり！パズル好きにおすすめの人気ゲームで、無料で楽しむことができます。 ﻿ ブロックパズルの目標は、ブロックを配置してクリアすることでできるだけ多くの点数を得ることです。プレイヤーは落下したレンガを回転、移動、降ろすことができる。行列がブロックで埋められ、スペースがない場合は消去され、スコアが得られます。これらのレンガはますます速く落ちてくるので、もっと気をつけてレンガを破る必要があります。レンガがフレームの上部に達するとゲームは終了します。ブロックパズルをプレイして、得点ランキングの最高得点者になります。 ﻿ ブロックパズルの特徴： ★美しいゲームインタフェース！ ★シンプルで遊びやすい定番の積み木遊びは、あらゆる年代にぴったり！ ★完全無料でWiFi不要！ ★支持ランキング。 ★古典テトリス(Tetris)。 これは最も人気のある テトリス (Tetris)の最高のゲームコレクションです。好きなクラシックゲームを見逃していませんか？せめて一度試してみて、それが素晴らしかったことを思い出してください！ ﻿ 今すぐブロックパズルをプレイして！無料ダウンロード、今すぐ遊びましょう！",
+      "analysis": {
+        "app_key": "google:classic.blockpuzzle.tetris",
+        "summary_ko": "블록을 배치하여 행을 채우고 제거하는 고전적인 퍼즐 게임입니다. 시간이 지날수록 블록이 떨어지는 속도가 빨라지며, 블록이 상단에 도달하면 게임이 종료됩니다. 간단한 조작으로 누구나 즐길 수 있으며, 높은 점수를 기록하여 랭킹에 도전할 수 있습니다.",
+        "features_ko": [
+          "블록을 회전, 이동, 하강시켜 빈 공간 없이 행을 채웁니다.",
+          "행이 가득 차면 블록이 사라지며 점수를 획득합니다.",
+          "게임 진행에 따라 블록 낙하 속도가 점진적으로 빨라집니다.",
+          "블록이 화면 상단에 닿으면 게임이 종료되는 규칙을 가집니다.",
+          "점수 랭킹 시스템을 통해 기록을 경쟁할 수 있습니다."
+        ],
+        "noteworthy_ko": "가장 기본적인 퍼즐 메커니즘을 충실히 구현한 게임입니다. 단순한 규칙 속에서 난이도를 조절하는 속도 변화가 게임의 몰입감을 결정짓는 핵심 요소로 보입니다.",
+        "development_ko": "2D 그리드 기반의 게임 로직 구현이 핵심입니다. 블록의 모양과 회전 상태를 관리하는 데이터 구조와 충돌 판정 로직이 중요합니다. 게임 루프를 통해 낙하 속도를 제어하고, 행 제거 시의 애니메이션과 점수 계산을 처리해야 합니다. 1인 개발 시에는 그래픽 리소스보다 게임의 조작감과 판정의 정확도를 최적화하는 데 집중해야 합니다.",
+        "idea_ko": "블록을 배치할 때마다 특정 색상을 맞추면 추가 점수를 얻는 '컬러 콤보' 시스템을 도입하는 것입니다.",
+        "highlights_ko": [
+          "누구나 쉽게 이해할 수 있는 직관적인 퍼즐 규칙을 제공합니다.",
+          "오프라인 환경에서도 즐길 수 있는 가벼운 게임성을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "2D 그리드 게임 상태 관리 시스템",
+          "블록 생성 및 회전/이동 입력 판정",
+          "충돌 감지 및 행 제거 로직",
+          "점수 계산 및 랭킹 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 메커니즘은 단순하지만, 블록의 회전 충돌 판정이나 행 제거 시의 데이터 처리를 정확하게 구현하는 데 세심한 주의가 필요합니다. 1인 개발로 충분히 완성도 있게 구현 가능한 수준입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 낙하 및 이동/회전 로직",
+            "행 제거 및 점수 계산",
+            "게임 오버 판정"
+          ],
+          "defer": [
+            "온라인 랭킹 서버 연동",
+            "다양한 테마 및 스킨"
+          ],
+          "risks": [
+            "회전 시 충돌 판정 오류",
+            "게임 속도 조절에 따른 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "중력 반전 모드",
+            "concept": "일정 시간마다 화면의 중력 방향이 바뀌어 블록이 위에서 아래가 아닌 옆이나 아래에서 위로 쌓이는 모드입니다.",
+            "first_step": "그리드 좌표 시스템을 수정하여 블록이 쌓이는 방향을 동적으로 변경하는 로직 구현."
+          },
+          {
+            "title": "블록 합성 퍼즐",
+            "concept": "같은 색상의 블록 3개를 합치면 더 큰 블록이 되는 규칙을 추가하여 전략성을 높입니다.",
+            "first_step": "블록 배치 시 인접한 블록의 색상을 확인하여 합치기 조건을 검사하는 알고리즘 작성."
+          }
+        ],
+        "recommendation_ko": "게임 개발의 기초인 그리드 시스템과 상태 관리를 배우기에 가장 좋은 장르입니다. 퍼즐 게임의 핵심인 '재미'를 위해 조작감과 피드백을 개선하는 연습을 추천합니다.",
+        "source_limitations_ko": "소개문에 언급된 '클래식 테트리스'라는 표현이 특정 저작권과 연관되어 있는지, 실제 구현된 알고리즘의 상세 내용은 알 수 없습니다. 온라인 랭킹 시스템의 구현 방식이나 보안은 검증이 필요합니다.",
+        "name": "ブロックパズル（古典版）",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=classic.blockpuzzle.tetris&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
+    },
+    "google:jp.ne.ibis.ibispaint.app": {
+      "app_key": "google:jp.ne.ibis.ibispaint.app",
+      "name": "ibis Paint",
+      "developer": "ibis inc.",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaint.app&hl=en&gl=US",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:03:47+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "For everyone around the world who wants to draw and animate, freely and without pressure. ibisPaint is a full-featured illustration and animation app for smartphones and tablets, with over 500 million cumulative downloads across the series. \"Drawing looks hard\" — this app is made especially for people who think that. A creative experience that doesn't compromise, an interface simple enough to use without hesitation, and a comfortable familiarity that grows the more you use it. ibisPaint keeps serving as an easy entry point for anyone to start \"drawing,\" while continually expanding what's possible — from a single illustration to frame-by-frame animation, and on to videos with background music and audio. This app is the ad-free version of ibisPaint X. Unlocking all features additionally requires purchasing Premium Membership (an in-app purchase); in that case, downloading ibisPaint X and purchasing Premium Membership there works out cheaper. With over 130,000 brushes, 30,000+ materials, 3,000+ fonts, 86 image filters, 46 screentones, 27 layer blending modes, vector tools, a reference window, radial and symmetry rulers, animated filters, and an AI Disturbance feature, ibisPaint packs in serious functionality that rivals PC illustration software. It's a one-stop app that goes beyond drawing illustrations — into animation production, and even recording and sharing your creative process as a time-lapse video. It's chosen by people of all ages, countries, and experience levels around the world. *Drawing Tutorial YouTube Channel We post lots of videos on how to make the most of ibisPaint. Please subscribe! https://youtube.com/ibisPaint *Supported Digital Styluses https://ibispaint.com/stylus/supported_digital_stylus.jsp?platformType=2 *About Purchase Plans https://ibispaint.com/lecture/index.jsp?no=26 * If you do not cancel auto-renewal at least 24 hours before the free trial ends, you will be automatically charged upon renewal. *About App Access Permissions This app may access various device features to provide the service and improve usability. No access permission is required to use this app — all of the following are optional. You may decline any of these optional permissions. Even if declined, the app's core features remain available, but some features that require the relevant permission may be limited. •Photos/videos in your photo library To import artwork files and images, and to save the artwork files, images, and videos you create •Microphone audio input To connect and communicate with supported peripherals such as digital styluses •Push notifications To deliver notifications related to your artwork, app update information, and important announcements *Questions & Bug Reports We're unable to respond to questions or bug reports left in reviews. Please contact our support desk below instead. https://ssl.ibis.ne.jp/en/support/Entry?svid=25 *ibisPaint Terms of Service https://ibispaint.com/agreement.jsp",
+      "analysis": {
+        "app_key": "google:jp.ne.ibis.ibispaint.app",
+        "summary_ko": "ibis Paint는 스마트폰과 태블릿에서 사용할 수 있는 종합 일러스트 및 애니메이션 제작 앱입니다. 5억 회 이상의 다운로드를 기록한 이 앱은 초보자부터 전문가까지 폭넓게 사용할 수 있는 다양한 브러시와 필터, 레이어 기능을 제공합니다. 일러스트 제작뿐만 아니라 프레임 단위의 애니메이션 제작과 제작 과정 녹화 기능을 지원합니다.",
+        "features_ko": [
+          "13만 개 이상의 브러시와 3만 개 이상의 소재를 제공하여 다양한 화풍을 지원합니다.",
+          "27개의 레이어 혼합 모드와 벡터 도구, 대칭 자 등 전문적인 드로잉 도구를 포함합니다.",
+          "프레임 단위의 애니메이션 제작 기능을 지원하여 움직이는 그림을 만들 수 있습니다.",
+          "제작 과정을 타임랩스 영상으로 녹화하고 공유하는 기능을 제공합니다.",
+          "AI Disturbance 기능을 포함한 86개의 이미지 필터를 제공합니다."
+        ],
+        "noteworthy_ko": "모바일 환경에서 PC급 소프트웨어에 준하는 기능을 구현한 점이 매우 인상적입니다. 특히 드로잉 초보자를 위한 접근성과 전문가를 위한 고급 기능을 동시에 제공하는 UI 설계가 개발 관점에서 매우 뛰어난 사례입니다.",
+        "development_ko": "고성능 그래픽 렌더링 엔진과 레이어 처리 기술이 핵심입니다. 방대한 브러시와 소재 데이터를 효율적으로 관리하는 리소스 최적화가 필수적이며, 모바일 터치 입력의 정밀도를 높이는 것이 중요합니다. 다양한 기기에서의 성능 안정성 확보가 개발의 가장 큰 부담입니다.",
+        "idea_ko": "사용자의 드로잉 습관을 분석하여 자주 사용하는 브러시와 도구를 자동으로 추천해 주는 개인화 툴바 기능을 제안합니다.",
+        "highlights_ko": [
+          "PC 소프트웨어에 필적하는 방대한 기능과 소재 라이브러리를 보유했습니다.",
+          "일러스트 제작부터 애니메이션, 영상 공유까지 하나의 앱에서 해결하는 통합 환경을 제공합니다."
+        ],
+        "systems_ko": [
+          "고성능 그래픽 렌더링 및 레이어 합성 엔진",
+          "터치 입력 및 스타일러스 펜 압력 감지 시스템",
+          "방대한 에셋 데이터 관리 및 로딩 시스템",
+          "프레임 기반 애니메이션 타임라인 관리",
+          "실시간 타임랩스 녹화 및 인코딩 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "복잡한 레이어 연산과 고해상도 그래픽 처리는 모바일 환경에서 매우 높은 수준의 최적화 기술을 요구합니다. 1인 개발자가 이 정도의 성능과 기능을 모두 구현하는 것은 사실상 불가능에 가까우며, 핵심 기능 위주로 축소 구현하더라도 그래픽 엔진 설계 난이도가 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 레이어 시스템",
+            "브러시 엔진 및 캔버스 렌더링",
+            "실행 취소(Undo/Redo) 스택 관리"
+          ],
+          "defer": [
+            "애니메이션 제작 기능",
+            "AI 필터 및 고급 벡터 도구",
+            "방대한 소재 라이브러리 연동"
+          ],
+          "risks": [
+            "모바일 기기별 성능 차이에 따른 렌더링 오류",
+            "메모리 부족으로 인한 앱 강제 종료"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "드로잉 튜터링 모드",
+            "concept": "사용자가 그리는 과정을 실시간으로 분석하여 선의 굵기나 곡선 교정을 제안하는 학습용 모드입니다.",
+            "first_step": "기본 선의 곡률을 계산하여 가이드라인을 표시하는 기능 구현."
+          },
+          {
+            "title": "협업 캔버스",
+            "concept": "여러 사용자가 동일한 캔버스에 접속하여 실시간으로 그림을 그리거나 레이어를 공유하는 기능입니다.",
+            "first_step": "웹소켓을 이용한 실시간 좌표 데이터 동기화 구현."
+          }
+        ],
+        "recommendation_ko": "복잡한 그래픽 앱의 UI/UX 설계와 성능 최적화 기법을 배우기에 최고의 사례입니다. 다만, 기능이 매우 방대하므로 처음부터 모든 것을 구현하기보다는 특정 도구의 동작 원리를 파악하는 학습용으로 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 렌더링 엔진 기술이나 데이터 저장 방식에 대한 정보가 없습니다. 또한 AI 기능의 구체적인 구현 범위와 서버 연동 여부는 확인되지 않습니다.",
+        "name": "ibis Paint",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=jp.ne.ibis.ibispaint.app&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 78,
+        "reasons": [],
+        "best_rank": 9,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
     }
   }
 }

@@ -19069,6 +19069,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-27"
+    },
+    "google:com.flashforge.flashstudio": {
+      "app_key": "google:com.flashforge.flashstudio",
+      "name": "Flash Studio",
+      "developer": "浙江闪铸集团有限公司",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flashforge.flashstudio&hl=en&gl=US",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:02:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Flash Studio is an integrated mobile app developed by FLASHFORGE for on-the-go management of 3D printers. Users can monitor print status via smartphones, view real-time video of printer operations remotely, and efficiently manage grouped 3D printers.",
+      "analysis": {
+        "app_key": "google:com.flashforge.flashstudio",
+        "summary_ko": "Flash Studio는 FLASHFORGE 3D 프린터를 원격으로 관리할 수 있는 통합 모바일 앱입니다. 사용자는 스마트폰을 통해 프린터의 상태를 실시간으로 모니터링하고, 원격으로 작업을 제어할 수 있습니다. 여러 대의 3D 프린터를 그룹으로 관리하여 효율적인 작업 환경을 제공합니다.",
+        "features_ko": [
+          "스마트폰을 통해 3D 프린터의 현재 작업 상태를 실시간으로 모니터링할 수 있습니다.",
+          "프린터에 장착된 카메라를 통해 작업 과정을 원격으로 확인할 수 있습니다.",
+          "여러 대의 3D 프린터를 그룹화하여 효율적으로 관리할 수 있습니다.",
+          "원격으로 프린터의 동작을 제어할 수 있는 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "하드웨어 제조사가 직접 제공하는 관리 앱으로서, 기기와의 통신 안정성이 가장 중요한 요소입니다. 원격 모니터링과 그룹 관리 기능을 통해 3D 프린팅 작업의 생산성을 높이는 데 초점을 맞추고 있습니다.",
+        "development_ko": "기기와의 실시간 통신을 위한 네트워크 프로토콜 구현이 핵심입니다. 영상 스트리밍 기술과 기기 제어 명령의 동기화가 중요하며, 다수의 기기를 관리하기 위한 UI/UX 설계가 필요합니다.",
+        "idea_ko": "프린팅 완료 시 알림과 함께 작업 결과물의 타임랩스 영상을 자동으로 생성하여 전송하는 기능을 추가하면 유용할 것입니다.",
+        "highlights_ko": [
+          "3D 프린터의 원격 제어 및 모니터링을 통해 사용자의 물리적 이동을 최소화합니다.",
+          "그룹 관리 기능을 통해 다수의 기기를 운영하는 환경에 최적화되어 있습니다."
+        ],
+        "systems_ko": [
+          "기기 네트워크 통신 모듈",
+          "실시간 영상 스트리밍 시스템",
+          "기기 제어 명령 처리 엔진",
+          "그룹 관리 및 데이터베이스",
+          "푸시 알림 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "특정 하드웨어와의 통신 프로토콜을 이해하고 구현해야 하며, 실시간 영상 스트리밍과 네트워크 안정성 확보는 1인 개발자가 다루기에 기술적 난이도가 매우 높습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기기 연결 및 상태 조회",
+            "기본 제어 명령 전송",
+            "작업 완료 알림"
+          ],
+          "defer": [
+            "실시간 영상 스트리밍",
+            "다중 기기 그룹 관리"
+          ],
+          "risks": [
+            "하드웨어 펌웨어와의 호환성 문제",
+            "네트워크 지연으로 인한 제어 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "프린팅 재료 관리자",
+            "concept": "사용 중인 필라멘트의 잔량을 기록하고, 예상 소모량을 계산하여 부족 시 알림을 주는 앱입니다.",
+            "first_step": "필라멘트 종류와 잔량을 입력하고 소모량을 계산하는 간단한 로직을 구현합니다."
+          },
+          {
+            "title": "3D 모델링 포트폴리오",
+            "concept": "프린팅한 결과물을 사진으로 기록하고, 사용한 설정값을 저장하여 나만의 포트폴리오를 만드는 앱입니다.",
+            "first_step": "사진 업로드와 텍스트 기록 기능을 포함한 게시판 형태의 앱을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "IoT 기기 제어 앱의 기본 구조를 배우기에 적합합니다. 다만, 실제 하드웨어 연동이 필요하므로 학습용으로는 시뮬레이터 환경을 구축하여 테스트하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 기기와의 통신 프로토콜이나 보안 방식이 명시되어 있지 않습니다. 또한, 영상 스트리밍의 기술적 사양이나 서버 인프라에 대한 정보는 확인할 수 없습니다.",
+        "name": "Flash Studio",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.flashforge.flashstudio&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
     }
   }
 }

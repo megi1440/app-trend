@@ -19319,6 +19319,274 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-27"
+    },
+    "itch:0f03a30f2ec19f153224": {
+      "app_key": "itch:0f03a30f2ec19f153224",
+      "name": "Pigs Can't Fly [Free] [Action] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://pigscantfly.itch.io/pigs-cant-fly",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:00:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Launch a pig from a toaster, eat a mine, and see how far bad engineering can take you.",
+      "analysis": {
+        "app_key": "itch:0f03a30f2ec19f153224",
+        "summary_ko": "토스터에서 돼지를 발사하여 최대한 멀리 날려 보내는 캐주얼 액션 게임입니다. 돼지가 지뢰를 먹는 등 엉뚱한 상황이 발생하며, 물리 기반의 비행 거리를 측정합니다. 안드로이드 환경에서 즐길 수 있는 가벼운 게임입니다.",
+        "features_ko": [
+          "토스터를 이용해 돼지를 발사하는 독특한 조작을 제공합니다.",
+          "비행 중 지뢰를 먹는 등의 상호작용이 발생합니다.",
+          "비행 거리를 측정하여 기록을 갱신하는 목표를 가집니다."
+        ],
+        "noteworthy_ko": "물리 기반의 발사체 게임은 조작의 직관성과 물리 엔진의 반응이 재미의 핵심입니다. 1인 개발 시 물리 파라미터를 조정하여 의도치 않은 재미를 만드는 과정이 중요합니다.",
+        "development_ko": "핵심 기술은 물리 엔진을 활용한 발사체 궤적 계산입니다. 콘텐츠 제작은 발사체와 충돌 오브젝트의 배치에 집중하며, 테스트는 물리 엔진의 일관성을 확인하는 데 중점을 둡니다.",
+        "idea_ko": "물리 법칙을 활용한 엉뚱한 발사체 게임을 제안합니다.",
+        "highlights_ko": [
+          "토스터에서 돼지를 발사한다는 유머러스한 컨셉입니다.",
+          "물리 기반의 비행 거리 측정이라는 명확한 목표가 있습니다."
+        ],
+        "systems_ko": [
+          "물리 엔진 설정",
+          "발사체 궤적 제어",
+          "충돌 및 상호작용 시스템",
+          "거리 측정 및 기록 저장",
+          "UI 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 핵심 메커니즘이 단순하고 물리 엔진을 활용하므로 구현 난이도가 낮습니다. 1인 개발자가 재미 요소를 추가하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "발사 메커니즘",
+            "물리 기반 비행",
+            "거리 측정"
+          ],
+          "defer": [
+            "다양한 캐릭터 스킨",
+            "온라인 랭킹 시스템"
+          ],
+          "risks": [
+            "물리 엔진의 불안정한 동작",
+            "단조로운 반복 플레이"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "돼지 비행기",
+            "concept": "발사된 돼지가 공중에서 바람을 타고 더 멀리 날아가도록 조종하는 게임입니다. 바람의 방향을 예측하여 비행 경로를 수정합니다.",
+            "first_step": "공중에서 돼지의 이동 방향을 제어하는 기능을 구현합니다."
+          },
+          {
+            "title": "지뢰 먹기 대작전",
+            "concept": "발사된 돼지가 공중의 지뢰를 최대한 많이 먹어야 하는 게임입니다. 지뢰를 먹을 때마다 속도가 변하거나 궤적이 바뀝니다.",
+            "first_step": "충돌 시 속도 변화 물리 효과를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 캐주얼 게임 개발을 배우기에 매우 좋습니다. 단순한 조작으로 큰 재미를 만드는 방법을 연구하기에 적합합니다.",
+        "source_limitations_ko": "돼지의 구체적인 조작 방식, 지뢰 외의 장애물 종류, 게임의 승리 조건 등이 명확하지 않습니다.",
+        "name": "Pigs Can't Fly [Free] [Action] [Android]",
+        "source": "itch",
+        "detail_url": "https://pigscantfly.itch.io/pigs-cant-fly",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 308,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
+    },
+    "google:com.beamora.mirror.cast": {
+      "app_key": "google:com.beamora.mirror.cast",
+      "name": "Beamora: Screen Mirror & Cast",
+      "developer": "NITESH",
+      "source": "google",
+      "country": "US",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.beamora.mirror.cast&hl=en&gl=US",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:01:43+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Small phone screens are fine for one person. When the whole room wants to see the holiday photos or a video, Beamora sends them to the TV you already have, over your home Wi-Fi. 📱 Screen Mirroring • Show your phone screen on a supported TV on the same Wi-Fi network • Or open an address in the TV's web browser and mirror there • Stop mirroring at any time from the notification or the app 🖼️ Cast Your Media • Send photos, videos and music from your phone to the TV • Browse your media by album and folder • Line up several photos and play them one after another 🌐 Web Browser Cast • Open a web page in the built-in browser • Send a supported video on that page to the TV 🎮 TV Remote • Use your phone as a remote for supported smart TVs • Arrow pad, volume, channel, number keys and text input where the TV allows it • Voice input on supported Android TV devices Remote features depend on the TV model and what it allows over the network. 🔎 Find Your TV • Look for compatible TVs and streaming devices on your Wi-Fi • Step-by-step tips if the TV does not show up 🌍 Many Languages Use Beamora in English, Hindi, Spanish, Arabic, French, German, Portuguese and many more. 🔔 Permissions • Photos, videos and audio: only to show what you choose on the TV. • Screen capture: only while you mirror your screen. • Microphone: only for voice input on supported Android TV devices. • Notifications: to show that mirroring is running and let you stop it. ⚠️ Please Read Beamora works with many smart TVs and streaming devices, but not every model is supported. Your phone and TV must be on the same Wi-Fi network. Beamora is not connected with any TV maker, and brand names are used only to describe compatibility. Some features may show ads.",
+      "analysis": {
+        "app_key": "google:com.beamora.mirror.cast",
+        "summary_ko": "Beamora는 휴대폰의 화면이나 미디어를 Wi-Fi를 통해 TV로 전송하는 미러링 및 캐스팅 앱입니다. 사진, 비디오, 음악을 TV에서 재생할 수 있으며 웹 브라우저를 통한 영상 전송도 지원합니다. 또한 스마트 TV를 제어하는 리모컨 기능을 포함하고 있습니다.",
+        "features_ko": [
+          "휴대폰 화면을 동일한 Wi-Fi 네트워크에 연결된 TV로 미러링합니다.",
+          "휴대폰의 사진, 비디오, 음악을 TV로 전송하여 재생합니다.",
+          "내장 웹 브라우저를 통해 웹 페이지의 영상을 TV로 캐스팅합니다.",
+          "스마트 TV의 볼륨, 채널, 방향키 등을 제어하는 리모컨 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "네트워크 기반의 미디어 전송 기술인 DLNA나 Miracast 등을 활용한 앱으로, 기기 간의 연결성이 핵심입니다. 다양한 TV 모델과의 호환성을 유지하는 것이 개발의 가장 큰 도전 과제입니다.",
+        "development_ko": "네트워크 프로토콜(SSDP, DIAL 등)에 대한 이해가 필수적입니다. 미디어 스트리밍을 위한 코덱 처리와 화면 캡처 기술이 필요하며, 다양한 TV 모델별로 다른 리모컨 프로토콜을 대응해야 하는 유지보수 부담이 큽니다.",
+        "idea_ko": "여러 사람이 동시에 사진을 전송하여 TV 화면에 실시간으로 슬라이드 쇼를 만드는 '공동 사진 갤러리' 기능이 흥미로울 것입니다.",
+        "highlights_ko": [
+          "Wi-Fi를 통한 간편한 화면 미러링 및 미디어 캐스팅.",
+          "스마트 TV 리모컨 기능 통합."
+        ],
+        "systems_ko": [
+          "네트워크 기기 검색 및 연결(mDNS/SSDP)",
+          "미디어 스트리밍 및 화면 캡처 엔진",
+          "웹 브라우저 캐스팅 로직",
+          "TV 제어 프로토콜 처리",
+          "사용자 권한 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "네트워크 프로토콜과 다양한 TV 기기와의 호환성 문제는 개인이 테스트하고 대응하기에 매우 어렵습니다. 미디어 스트리밍의 성능 최적화 또한 높은 기술적 수준을 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "로컬 네트워크 기기 검색",
+            "기본적인 사진 전송 기능",
+            "기본 리모컨 UI"
+          ],
+          "defer": [
+            "화면 미러링(실시간 스트리밍)",
+            "웹 브라우저 캐스팅",
+            "다양한 TV 모델별 최적화"
+          ],
+          "risks": [
+            "네트워크 환경에 따른 연결 불안정",
+            "다양한 TV 기기와의 호환성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "가족 사진 큐레이터",
+            "concept": "여러 휴대폰에서 사진을 전송받아 TV에서 자동으로 슬라이드 쇼를 구성하는 앱입니다.",
+            "first_step": "로컬 네트워크 내 기기 간 사진 전송 기능 구현."
+          },
+          {
+            "title": "간편 리모컨 앱",
+            "concept": "특정 TV 모델에 최적화된 단순하고 직관적인 리모컨 앱입니다.",
+            "first_step": "TV 제어 프로토콜 분석 및 버튼 입력 구현."
+          }
+        ],
+        "recommendation_ko": "네트워크 프로그래밍과 미디어 스트리밍 기술을 깊이 있게 배우고 싶은 개발자에게 추천합니다. 다만 기기 호환성 문제로 인해 상용화 수준의 앱을 만드는 것은 매우 도전적입니다.",
+        "source_limitations_ko": "지원되는 TV 모델의 구체적인 목록이나 사용된 통신 프로토콜에 대한 정보는 없습니다.",
+        "name": "Beamora: Screen Mirror & Cast",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.beamora.mirror.cast&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
+    },
+    "google:com.ailearning.conversationpractice.aispeakingpartner": {
+      "app_key": "google:com.ailearning.conversationpractice.aispeakingpartner",
+      "name": "랭팅고: 언어 학습",
+      "developer": "Terasofts JSC",
+      "source": "google",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.ailearning.conversationpractice.aispeakingpartner&hl=ko&gl=KR",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:03:30+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "랭팅고는 사용자가 언어를 배우는 데 도움을 주는 혁신적인 앱입니다. 이 앱은 다양한 언어를 배우고자 하는 사람들을 위해 구상되었으며, 재미있고 효과적인 방법으로 언어 능력을 향상시킵니다. WHAT IS: 랭팅고는 언어 학습을 위한 앱으로, 사용자가 실생활에서 사용할 수 있는 언어 능력을 빠르게 익힐 수 있도록 돕습니다. HOW IT WORKS: 1. 필요한 언어와 학습 목표를 설정하세요. 2. 다양한 학습 자료와 연습 문제를 통해 언어를 익히세요. 3. 실시간 피드백과 진행 상황 추적으로 학습을 최적화하세요. WHY: • 다양한 언어 선택 가능 • 상호작용적인 학습 경험 • 개인 맞춤형 학습 경로 제공 • 지속적인 업데이트와 새로운 콘텐츠 추가 WHO FOR: • 언어를 새롭게 배우고 싶은 초보자 • 여행을 계획 중인 사람들 • 직장에서 언어 능력을 향상시키고 싶은 전문가 • 문화 교류에 관심이 있는 모든 사람 FAQ: Q: 어떤 언어를 배울 수 있나요? A: 영어, 스페인어, 프랑스어, 일본어 등 다양한 언어를 지원합니다. Q: 학습 비용은 얼마인가요? A: 기본적으로 무료로 제공되며, 프리미엄 기능은 구독을 통해 이용할 수 있습니다. Q: 언제 어디서든 학습할 수 있나요? A: 네, 인터넷이 연결된 어떤 기기에서도 사용 가능합니다. Q: 진행 상황은 어떻게 추적하나요? A: 앱 내에서 실시간으로 학습 진행 상황을 확인할 수 있습니다. Q: 초보자에게 적합한가요? A: 네, 초보자부터 고급 학습자까지 모두를 위한 자료와 연습 문제가 있습니다.",
+      "analysis": {
+        "app_key": "google:com.ailearning.conversationpractice.aispeakingpartner",
+        "summary_ko": "랭팅고는 사용자의 언어 학습을 돕는 대화 연습 앱입니다. 학습 목표를 설정하고 다양한 자료와 연습 문제를 통해 실생활 언어 능력을 향상시킵니다. 실시간 피드백과 진행 상황 추적 기능을 통해 개인 맞춤형 학습 경로를 제공합니다.",
+        "features_ko": [
+          "사용자의 학습 목표와 언어를 설정합니다.",
+          "다양한 학습 자료와 연습 문제를 제공합니다.",
+          "실시간 피드백을 통해 학습 내용을 교정합니다.",
+          "학습 진행 상황을 추적하여 개인화된 경로를 제시합니다."
+        ],
+        "noteworthy_ko": "실시간 피드백 시스템이 핵심이며, 이는 AI 언어 모델과의 연동을 시사합니다. 개인 맞춤형 학습 경로를 제공하는 데이터 분석 로직이 개발 관점에서 흥미로운 도전 과제입니다.",
+        "development_ko": "핵심 기술은 음성 인식 및 자연어 처리(NLP)입니다. 콘텐츠 제작은 언어별 학습 데이터셋 구축이 중요하며, 테스트는 다양한 발음과 문맥에 대한 정확도 검증이 필수적입니다.",
+        "idea_ko": "특정 상황(예: 여행, 비즈니스)을 설정하고 AI와 대화하며 미션을 수행하는 '상황극 기반 언어 학습'이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "개인 맞춤형 학습 경로 제공.",
+          "실시간 피드백을 통한 학습 최적화."
+        ],
+        "systems_ko": [
+          "음성 인식 및 텍스트 변환 시스템",
+          "자연어 처리 기반 피드백 엔진",
+          "사용자 학습 데이터 관리 시스템",
+          "학습 진행 상황 시각화 UI"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "고품질의 음성 인식 및 자연어 처리 기술을 구현하거나 외부 API를 연동하는 과정이 매우 복잡하고 비용이 많이 듭니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 대화 텍스트 입력창",
+            "학습 목표 설정 기능",
+            "학습 진행 상황 기록"
+          ],
+          "defer": [
+            "실시간 음성 인식",
+            "고급 AI 피드백 엔진",
+            "다양한 언어 지원"
+          ],
+          "risks": [
+            "AI 피드백의 정확도 부족",
+            "학습 데이터 확보의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "상황별 대화 시뮬레이터",
+            "concept": "공항, 식당 등 특정 상황을 선택하고 텍스트로 대화를 주고받으며 올바른 표현을 배우는 앱입니다.",
+            "first_step": "상황별 대화 시나리오 데이터베이스 구축."
+          },
+          {
+            "title": "단어 암기 퀴즈 앱",
+            "concept": "학습한 단어를 문장 속에서 맞추는 퀴즈 앱으로, 오답 노트를 통해 반복 학습을 유도합니다.",
+            "first_step": "단어와 예문 데이터 관리 및 퀴즈 로직 구현."
+          }
+        ],
+        "recommendation_ko": "언어 학습 앱의 데이터 구조와 사용자 경험 설계를 배우기에 좋습니다. AI 기술을 활용한 교육 서비스의 가능성을 탐색해 볼 수 있습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 AI 모델이나 음성 인식 기술의 출처가 명시되어 있지 않습니다. 프리미엄 구독 기능의 상세 내용은 확인되지 않습니다.",
+        "name": "랭팅고: 언어 학습",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.ailearning.conversationpractice.aispeakingpartner&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 92,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
     }
   }
 }

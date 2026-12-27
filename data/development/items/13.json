@@ -38048,6 +38048,176 @@
         "thoughtsTokenCount": 1520,
         "serviceTier": "standard"
       }
+    },
+    "google:com.flashforge.flashstudio": {
+      "app_key": "google:com.flashforge.flashstudio",
+      "name": "Flash Studio",
+      "developer": "浙江闪铸集团有限公司",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flashforge.flashstudio&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.flashforge.flashstudio",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰을 통해 제조사 전용 3D 프린터의 상태를 원격으로 모니터링하고, 실시간 카메라 스트리밍으로 작업 과정을 확인하며, 여러 대의 기기를 그룹 단위로 관리 및 제어하는 하드웨어 관리 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 FLASHFORGE 3D 프린터 전용 앱으로 원격 모니터링, 실시간 영상, 그룹 관리, 제어 기능이 제공됨을 확인했습니다.",
+          "기기와의 통신 프로토콜, 보안 방식, 영상 스트리밍의 구체적인 서버 인프라 사양은 스토어 정보만으로 파악할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "작업 현장에 상주하지 않고도 모바일 화면 하나로 다중 하드웨어의 진행 상태를 총괄할 수 있는 대시보드 효율성",
+          "카메라를 통한 시각적 검증으로 인쇄 실패나 돌발 상황을 즉시 인지할 수 있는 원격 확인 흐름"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "메이커팜 모바일: 범용 오픈소스 프린터 통합 대시보드",
+            "core_idea_ko": "특정 제조사에 국한되지 않고 Klipper나 OctoPrint 등의 오픈소스 펌웨어를 사용하는 다양한 3D 프린터를 통합 관리하고, 경량 AI 알고리즘을 통해 인쇄 실패를 자동으로 감지해 알려주는 모바일 앱입니다.",
+            "what_to_keep_ko": "여러 대의 3D 프린터를 한 화면에서 그룹화하여 모니터링하고 실시간 카메라 스트리밍으로 상태를 확인하는 핵심 관리 흐름을 계승합니다.",
+            "what_to_change_ko": "특정 브랜드 전용 연결 구조에서 벗어나 범용 REST/WebSocket API 기반의 오픈소스 펌웨어 연동을 지원하며, 단순 시각 모니터링을 넘어 모바일 기기에서의 자동 이상 감지 알림 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 실행해 4대의 프린터 그리드 뷰를 확인하던 중, 특정 기기의 카메라 화면에서 엉킴(스파게티) 현상이 감지되면 푸시 알림이 울리고, 사용자가 터치 한 번으로 해당 프린터의 작업을 긴급 정지합니다.",
+            "key_features_ko": [
+              "다중 벤더 오픈소스 펌웨어(Klipper, OctoPrint) 연동 어댑터",
+              "모바일 클라이언트 기반 경량 인쇄 실패(스파게티 현상) 시각 알림",
+              "그룹별 필라멘트 잔여량 및 소모 주기 트래킹 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "REST API를 활용한 2대 이하 프린터 상태 조회 및 WebRTC 영상 스트리밍 연동을 1차 MVP로 설정합니다. 네트워크 NAT 환경 우회를 위한 릴레이 서버 구축 등 중상급의 네트워크 구현 난이도가 예상됩니다.",
+            "strengths_limits_ko": "다양한 하드웨어를 사용하는 소규모 메이커에게 범용적인 효용을 제공하지만, 파편화된 펌웨어 버전마다 API 호환성을 맞추어야 하는 유지보수 부담이 존재합니다."
+          },
+          {
+            "title_ko": "프린트스팟: 공유 메이커스페이스 큐 및 예약 관리 앱",
+            "core_idea_ko": "학교나 소규모 공방 등 여러 사용자가 공유하는 3D 프린터 자원을 효율적으로 분배하기 위해, 인쇄 작업 예약, 대기열 관리, 원격 상태 확인을 통합한 협업형 관리 앱입니다.",
+            "what_to_keep_ko": "원격으로 프린터의 가동 상태를 확인하고 작업 완료 여부를 실시간으로 파악하는 모니터링 구조를 유지합니다.",
+            "what_to_change_ko": "1인 소유자의 멀티 기기 제어에서 벗어나 다수 사용자의 인쇄 파일 승인, 타임슬롯 예약, 작업 완료 후 자동 반납 알림 등 협업 및 공유 자원 관리 규칙으로 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 슬라이싱된 파일을 앱에 업로드하고 비어 있는 프린터 타임슬롯을 예약합니다. 인쇄가 완료되면 다음 사용자에게 자동 알림이 전송되어 베드가 비워지고, 사용자는 모바일로 전체 스페이스의 가동률을 확인합니다.",
+            "key_features_ko": [
+              "공유 프린터 타임슬롯 예약 및 인쇄 큐 관리 시스템",
+              "사용자 권한별 프린터 제어 및 작업 승인 워크플로우",
+              "작업 완료 및 베드 정리 상태 상호 피드백 알림"
+            ],
+            "solo_mvp_and_effort_ko": "예약 캘린더 DB와 웹훅 기반의 프린터 상태 연동 기능을 중심으로 구현합니다. UI/UX와 사용자 권한 관리에 공수가 집중되며 중간 난이도입니다.",
+            "strengths_limits_ko": "공유 공간에서의 명확한 페인 포인트를 해결할 수 있으나, 물리적으로 기기 주변에 사람이 없는 상태에서의 베드 정리는 앱 기능만으로 해결하기 어려운 한계가 있습니다."
+          },
+          {
+            "title_ko": "AR 프린터 닥터: 유지보수 및 원격 진단 가이드 앱",
+            "core_idea_ko": "원격 모니터링 기능에 증강현실(AR) 기반 하드웨어 진단 및 유지보수 가이드를 결합하여, 초보 사용자가 프린터 오류를 스스로 해결하도록 돕는 진단 특화 모바일 앱입니다.",
+            "what_to_keep_ko": "프린터의 실시간 상태 연결 및 에러 로그 수신을 통한 원격 모니터링 기능의 기본 뼈대를 유지합니다.",
+            "what_to_change_ko": "원격으로 인쇄를 시작하고 멈추는 제어 중심에서 벗어나, 발생한 에러 코드를 분석하고 카메라 뷰를 통해 하드웨어 정비 방법을 AR 가이드로 안내하는 방향으로 개선합니다.",
+            "mobile_use_or_play_ko": "앱으로 '노즐 막힘' 에러 알림을 수신한 사용자가 해당 알림을 터치하면, 카메라 화면 위에 분해 순서와 공구 위치를 나타내는 AR 가이드라인이 오버레이되어 초보자도 쉽게 정비를 완료할 수 있습니다.",
+            "key_features_ko": [
+              "프린터 에러 로그 자동 파싱 및 원인 진단 리포트",
+              "ARCore 기반 하드웨어 정비·보정(레벨링 등) 가이드 오버레이",
+              "부품 교체 주기 및 소모품 이력 관리 트래커"
+            ],
+            "solo_mvp_and_effort_ko": "에러 로그 텍스트 파싱 로직과 기본적인 ARCore 오버레이 뷰 하나를 구현하는 것을 MVP로 삼습니다. AR 정밀도 확보 및 기기별 에러 코드 매핑 작업에 공수가 듭니다.",
+            "strengths_limits_ko": "프린터 유지보수에 어려움을 겪는 사용자에게 높은 실용성을 제공하지만, 기기 제조사마다 상이한 에러 코드 체계를 확보하고 표준화해야 하는 선결 과제가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(범용 대시보드 및 AI 실패 감지)는 원본의 다기기 관리 및 모니터링 장점을 오픈소스 생태계로 확장하여 범용성을 높인 형태입니다. 두 번째 아이디어(공유 큐 예약)는 다수 사용자 협업이라는 사용 목적의 변화에 집중했고, 세 번째 아이디어(AR 유지보수)는 원격 모니터링에 진단과 교육적 가치를 더했습니다. 첫 번째와 두 번째는 네트워크 및 인프라 연동이 중심이며, 세 번째는 사용자 경험과 진단 가이드 구현에 집중합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원작 앱이 가진 '다기기 원격 관리 및 모니터링'이라는 핵심 가치와 가장 직접적으로 맞닿아 있으면서도, 특정 제조사 종속성을 탈피해 오픈소스 생태계 전반으로 활용도를 넓힐 수 있습니다. 또한 경량 AI 실패 감지라는 현대적인 모바일 유틸리티 요소를 결합하여 원본 대비 실질적인 기능적 진보를 보여주기 때문에 1인 개발 검토로서 기술적 도전 가치와 시장 확장성이 가장 균형 잡혀 있습니다.",
+        "next_questions_ko": [
+          "Klipper나 OctoPrint 등의 외부 오픈소스 API 표준을 모바일 앱에서 직접 안정적으로 연동할 때 발생하는 네트워크 방화벽 및 외부 접속 보안 문제를 어떻게 해결할 것인가?",
+          "모바일 기기에서 실시간 영상 스트리밍을 처리할 때 서버 중계 비용과 지연 시간을 최소화할 수 있는 경량 프로토콜(예: WebRTC, HLS)의 최적 적용 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2026-12-28T05:17:49+09:00",
+      "brief_quota_day": "2026-12-28",
+      "brief_usage": {
+        "promptTokenCount": 1298,
+        "candidatesTokenCount": 2163,
+        "totalTokenCount": 5560,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1298
+          }
+        ],
+        "thoughtsTokenCount": 2099,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.flashforge.flashstudio",
+        "product_kind": "app",
+        "selected_concept_title_ko": "메이커팜 모바일: 범용 오픈소스 프린터 통합 대시보드",
+        "project_goal_and_audience_ko": "이 앱은 Klipper나 OctoPrint 등의 오픈소스 펌웨어를 사용하는 다수의 3D 프린터를 원격으로 관리하고 모니터링하려는 소규모 메이커 및 1인 공방 운영자를 위한 모바일 애플리케이션입니다. 사용자는 작업실에 상주하지 않고도 스마트폰을 통해 여러 대의 프린터 상태를 실시간으로 확인하고, 인쇄 실패나 돌발 상황에 즉시 대응하여 재료 낭비와 기기 손상을 방지할 수 있습니다.",
+        "source_relation_and_difference_ko": "원작 앱인 Flash Studio에서 제공하는 '여러 대의 3D 프린터를 한 화면에서 그룹화하여 모니터링하고 실시간 카메라 스트리밍으로 상태를 확인하는 핵심 관리 흐름'을 그대로 유지합니다. 차별점으로는 특정 제조사의 하드웨어에 종속되지 않고 범용 오픈소스 펌웨어(Klipper, OctoPrint) API와 연동하며, 단순 원격 시각 모니터링에 그치지 않고 모바일 환경에서 인쇄 실패(스파게티 현상 등)를 감지하여 즉시 알림을 주는 기능을 결합한 점입니다.",
+        "core_user_experience_ko": "사용자는 모바일 앱을 실행하여 홈 화면에서 등록된 여러 대의 3D 프린터 목록과 그리드 뷰를 확인합니다. 각 기기 카드에는 현재 노즐 온도, 베드 온도, 인쇄 진행률, 그리고 실시간 카메라 스트리밍 썸네일이 표시됩니다. 특정 기기를 터치하여 상세 화면으로 진입하면 고화질 스트리밍을 시청할 수 있으며, 인쇄 중 이상 현상(압출 불량이나 필라멘트 엉킴)이 발생하면 앱이 이를 시각적으로 포착하거나 백그라운드 푸시 알림을 발생시키고, 사용자는 화면 하단의 '긴급 정지' 버튼을 터치하여 즉시 출력을 중단시킬 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "다중 벤더 오픈소스 펌웨어 연동 대시보드",
+            "user_action_and_behavior_ko": "사용자가 프린터의 IP 주소와 API 키를 입력해 등록하면, 앱이 REST/WebSocket 통신을 통해 각 기기의 온도, 진행률, 상태(출력 중, 대기 중, 완료)를 주기적으로 폴링하거나 실시간 수신하여 카드 형태로 정렬합니다. 여러 대의 기기를 한눈에 파악할 수 있어 효율적입니다.",
+            "practical_implementation_ko": "Flutter 또는 React Native를 활용해 크로스플랫폼 모바일 앱을 구축하고, HTTP 클라이언트 라이브러리(Dio 또는 Axios)와 WebSocket을 통해 OctoPrint REST API 및 Klipper Moonraker API와 통신합니다. JSON 형태의 응답 데이터를 파싱하여 UI 상태를 갱신합니다."
+          },
+          {
+            "feature_ko": "실시간 카메라 스트리밍 및 모바일 긴급 제어",
+            "user_action_and_behavior_ko": "프린터에 부착된 웹캠의 MJPEG 또는 WebRTC 스트림 주소를 연동하여 모바일 화면에서 지연 시간 없이 작업 과정을 시청합니다. 스트리밍 화면 하단에 배치된 '일시정지', '재개', '긴급 정지(Cancel)' 버튼을 통해 즉시 하드웨어에 제어 명령을 전송합니다.",
+            "practical_implementation_ko": "모바일 UI 내에서 표준 MJPEG 스트림 뷰어를 구현하거나 WebView를 활용해 스트리밍 URL을 렌더링합니다. 제어 명령은 API 규격에 맞는 POST 요청을 비동기식으로 전송하여 네트워크 지연을 최소화합니다."
+          },
+          {
+            "feature_ko": "경량 인쇄 실패 시각 알림 시스템",
+            "user_action_and_behavior_ko": "스트리밍 영상 프레임 혹은 정기 캡처 이미지를 기반으로, 출력물이 베드에서 떨어졌거나 엉키는 현상이 감지될 경우 사용자에게 즉시 푸시 알림을 발송하고 해당 기기 카드를 강조 표시하여 주의를 끕니다.",
+            "practical_implementation_ko": "모바일 클라이언트 단에서 복잡한 AI 모델을 구동하기에는 부하가 크므로, 서버리스 백엔드 또는 로컬 경량 온디바이스 틴호기(TensorFlow Lite) 모델을 활용해 일정 간격으로 캡처된 이미지의 변화율이나 구조적 형태 이상을 판별하는 로직을 초안 단계에서는 단순화하여 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 화면",
+            "contents_and_actions_ko": "등록된 모든 프린터의 그리드/리스트 뷰, 각 기기의 상태 요약(온도, 진행률), 기기 추가 버튼, 그룹 필터 탭. 특정 기기 터치 시 상세 화면으로 이동."
+          },
+          {
+            "screen_ko": "프린터 상세 및 제어 화면",
+            "contents_and_actions_ko": "실시간 카메라 스트리밍 영역, 상세 온도/속도 조절 패널, 일시정지 및 긴급 정지 버튼, 필라멘트 상태 정보 표시."
+          },
+          {
+            "screen_ko": "기기 등록 및 설정 화면",
+            "contents_and_actions_ko": "프린터 이름, IP 주소/포트, API 토큰 입력 폼, 연결 테스트 버튼, 그룹 지정 설정."
+          }
+        ],
+        "implementation_approach_ko": "프론트엔드는 단일 코드로 안드로이드 앱을 빠르게 제작할 수 있는 Flutter를 선택합니다. 백엔드 통신은 비동기 처리가 우수한 Dio 라이브러리를 사용하며, 로컬 설정 및 기기 리스트 저장은 경량 로컬 DB인 Hive 또는 SharedPreferences를 활용합니다. 복잡한 클라우드 인프라 없이 로컬 네트워크 환경에서의 직접 통신을 우선 지원하며, 원격 접속이 필요한 경우 사용자의 자체 VPN이나 포트포워딩 설정을 활용하는 구조로 아키텍처를 단순화합니다.",
+        "data_and_storage_ko": [
+          "PrinterProfile 객체: id, name, ipAddress, apiKey, firmwareType(Klipper/OctoPrint), groupName, streamUrl. 로컬 Hive DB에 암호화되어 저장됨.",
+          "SystemLog 객체: timestamp, printerId, eventType(status_change, error, user_command), message. 최근 100건을 로컬 메모리에 유지."
+        ],
+        "mvp_scope_ko": "1차 MVP 범위는 Klipper 또는 OctoPrint 펌웨어를 사용하는 2대 이하의 프린터를 로컬 네트워크 상에서 등록하고, 실시간 온도 조회와 MJPEG 카메라 스트리밍 시청, 그리고 수동 긴급 정지 기능까지만 구현하는 것으로 제한합니다. 복잡한 AI 자동 실패 감지와 다중 그룹 관리 기능은 MVP 안정화 이후 단계로 미룹니다. 이 범위만으로도 오픈소스 메이커들에게 즉시 유용한 모바일 원격 모니터링 가치를 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 기기 등록 UI 구현",
+            "deliverable_and_check_ko": "Flutter 프로젝트 생성, 프린터 IP 및 API Key 입력 폼, 로컬 DB 연동을 통한 기기 정보 저장/불러오기 테스트 수행."
+          },
+          {
+            "stage_ko": "2단계: API 통신 및 대시보드 상태 조회 구현",
+            "deliverable_and_check_ko": "가상 API Mock 서버 또는 실제 로컬 프린터(OctoPrint/Moonraker)와 HTTP 통신을 연결하여 온도 및 인쇄 진행률이 대시보드 화면에 정상 갱신되는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 카메라 스트리밍 및 제어 버튼 연동",
+            "deliverable_and_check_ko": "스트리밍 뷰어 위젯 배치 및 일시정지/정지 REST 명령 전송 버튼의 작동 여부 수동 검증."
+          }
+        ],
+        "possible_extensions_ko": "MVP가 안정화된 이후, 클라우드 중계 서버를 통한 외부 네트워크 원격 접속 지원, 다중 프린터 일괄 작업 예약 기능, 상세 필라멘트 소모량 통계 대시보드, 그리고 서버 기반 고도화된 AI 실패 감지 푸시 알림 기능을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "네트워크 환경 문제: 사용자의 로컬 네트워크 환경(공유기 방화벽, 사설 IP 등)에 따라 외부에서 접속할 때 추가적인 설정이 필요할 수 있으며, 이는 온보딩 가이드 보완으로 해결해야 합니다.",
+          "API 버전 파편화: Klipper Moonraker 및 OctoPrint의 API 스펙 변경이나 서드파티 플러그인 차이에 따른 호환성 문제가 발생할 수 있으며, 공통 어댑터 패턴 설계로 대응 여부를 결정 과제로 남겨둡니다."
+        ],
+        "draft_status_ko": "본 문서는 실제 하드웨어 연동 테스트나 성능 측정이 완료되지 않은 1인 모바일 개발을 위한 기획 및 설계 초안입니다."
+      },
+      "plan_at": "2026-12-28T05:18:02+09:00",
+      "plan_quota_day": "2026-12-28",
+      "plan_usage": {
+        "promptTokenCount": 2044,
+        "candidatesTokenCount": 2223,
+        "totalTokenCount": 4267,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2044
+          }
+        ],
+        "serviceTier": "standard"
+      }
     }
   }
 }

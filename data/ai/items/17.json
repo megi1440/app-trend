@@ -21651,6 +21651,89 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-26"
+    },
+    "itch:a7b65884992fde4ba9c7": {
+      "app_key": "itch:a7b65884992fde4ba9c7",
+      "name": "DEEPDWELLER [Free] [Adventure] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://wylotdev.itch.io/deepdweller",
+      "data_date": "2026-12-28",
+      "analysed_at": "2026-12-28T05:00:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A game about crawling through tight spaces",
+      "analysis": {
+        "app_key": "itch:a7b65884992fde4ba9c7",
+        "summary_ko": "좁은 공간을 탐험하며 진행하는 어드벤처 게임입니다. 플레이어는 제한된 환경 속에서 이동하며 게임을 풀어나가야 합니다. 구체적인 게임 규칙이나 목표는 공개된 정보가 부족하여 확인이 어렵습니다.",
+        "features_ko": [
+          "좁은 공간을 이동하는 탐험 메커니즘을 제공합니다."
+        ],
+        "noteworthy_ko": "좁은 공간이라는 제한된 환경을 활용한 레벨 디자인이 핵심일 것으로 추정됩니다. 공간의 제약이 플레이어에게 어떤 긴장감을 주는지 연구하기에 적합합니다.",
+        "development_ko": "핵심 구현 기술로는 2D 또는 3D 환경에서의 충돌 판정과 카메라 제어가 중요합니다. 콘텐츠 제작은 좁은 공간의 밀도 있는 레벨 디자인에 집중해야 하며, 테스트는 이동 중 끼임 현상을 방지하는 데 초점을 맞춰야 합니다.",
+        "idea_ko": "좁은 공간에서의 이동 제약을 활용한 퍼즐 어드벤처 게임을 제안합니다.",
+        "highlights_ko": [
+          "좁은 공간 탐험이라는 명확한 테마를 가지고 있습니다."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 충돌 판정",
+          "카메라 팔로우 시스템",
+          "레벨 데이터 관리",
+          "UI 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "공간 제약을 활용한 물리 엔진 설정과 레벨 디자인의 정교함이 요구됩니다. 1인 개발 시 충돌 판정 오류를 잡는 과정이 다소 까다로울 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동",
+            "충돌 판정"
+          ],
+          "defer": [
+            "복잡한 스토리",
+            "다양한 아이템"
+          ],
+          "risks": [
+            "캐릭터가 벽에 끼이는 물리적 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "좁은 틈새 탈출기",
+            "concept": "몸집이 커지는 캐릭터가 좁은 통로를 지나가야 하는 퍼즐 게임입니다. 통로의 크기에 맞춰 몸을 줄이거나 늘리는 능력을 사용합니다.",
+            "first_step": "캐릭터의 크기 변화와 벽 충돌 시 이동 제한 기능을 구현합니다."
+          },
+          {
+            "title": "지하 탐사대",
+            "concept": "어두운 지하 공간에서 빛을 비추며 좁은 길을 찾는 게임입니다. 시야가 제한된 상태에서 지형을 파악하는 것이 중요합니다.",
+            "first_step": "플레이어 주변의 시야 가리기(Fog of War) 효과를 구현합니다."
+          }
+        ],
+        "recommendation_ko": "제한된 공간에서 플레이어의 몰입감을 높이는 레벨 디자인 기법을 배우기에 좋습니다. 정보가 부족하므로 실제 구현 시 물리 엔진의 안정성을 우선적으로 검토해야 합니다.",
+        "source_limitations_ko": "게임의 구체적인 목표, 조작 방식, 승리 조건 등 핵심 메커니즘에 대한 정보가 전혀 없습니다.",
+        "name": "DEEPDWELLER [Free] [Adventure] [Windows]",
+        "source": "itch",
+        "detail_url": "https://wylotdev.itch.io/deepdweller",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 317,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 21,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-28"
     }
   }
 }
