@@ -20454,6 +20454,91 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-29"
+    },
+    "itch:5749d9369ea9366228cb": {
+      "app_key": "itch:5749d9369ea9366228cb",
+      "name": "KLONK [Free] [Fighting]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://genwarfare.itch.io/klonk",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:58:28+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Fifteen seconds. Two idiots. Zero dignity.",
+      "analysis": {
+        "app_key": "itch:5749d9369ea9366228cb",
+        "summary_ko": "KLONK는 15초라는 짧은 시간 동안 두 캐릭터가 대결하는 격투 게임입니다. 매우 짧은 호흡의 게임 플레이를 통해 유머러스한 상황을 연출합니다.",
+        "features_ko": [
+          "15초의 제한 시간 내에 승부를 결정짓는 격투 규칙을 가집니다.",
+          "두 명의 캐릭터가 대결하는 단순한 구조입니다."
+        ],
+        "noteworthy_ko": "제한 시간을 극단적으로 짧게 설정하여 긴장감보다는 즉각적인 재미를 유도합니다. 격투 게임의 복잡한 조작을 배제하고 단순함에 집중한 점이 흥미롭습니다.",
+        "development_ko": "핵심 기술은 짧은 시간 내의 입력 판정과 충돌 처리입니다. 캐릭터 애니메이션보다는 빠른 반응 속도를 구현하는 것이 중요하며, 밸런스보다는 재미있는 상황 연출에 집중해야 합니다.",
+        "idea_ko": "매 라운드마다 캐릭터의 능력치가 무작위로 변하는 변칙 격투 모드가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "15초라는 극단적인 제한 시간을 게임의 핵심 요소로 활용합니다.",
+          "진지함보다는 가벼운 재미를 추구하는 게임 분위기를 조성합니다."
+        ],
+        "systems_ko": [
+          "입력 판정 시스템",
+          "충돌 및 히트박스 관리",
+          "게임 타이머 및 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "격투 게임의 기본인 물리 엔진과 충돌 판정을 구현해야 합니다. 15초라는 짧은 시간 덕분에 복잡한 AI보다는 단순한 로직으로도 구현이 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 공격 로직",
+            "충돌 판정",
+            "15초 타이머"
+          ],
+          "defer": [
+            "다양한 캐릭터 선택",
+            "온라인 멀티플레이"
+          ],
+          "risks": [
+            "조작감이 단순하여 금방 질릴 수 있음"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "무작위 무기 시스템",
+            "concept": "매 라운드 시작 시 캐릭터가 무작위 물건을 들고 싸웁니다. 무기마다 공격 범위와 속도가 달라 예측 불가능한 재미를 줍니다.",
+            "first_step": "무기별 공격 범위 데이터 구조 설계."
+          },
+          {
+            "title": "슬로우 모션 피니시",
+            "concept": "승리 직전 1초 동안 화면이 슬로우 모션으로 변하며 타격감을 극대화합니다.",
+            "first_step": "게임 속도 조절(Time Scale) 기능 구현."
+          }
+        ],
+        "recommendation_ko": "격투 게임의 핵심인 타격 판정과 물리 상호작용을 배우기에 좋습니다. 짧은 게임 루프를 설계하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 조작 방식이나 승리 판정 기준은 확인되지 않습니다.",
+        "name": "KLONK [Free] [Fighting]",
+        "source": "itch",
+        "detail_url": "https://genwarfare.itch.io/klonk",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 299,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
     }
   }
 }

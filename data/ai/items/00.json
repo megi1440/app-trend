@@ -19355,6 +19355,277 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-29"
+    },
+    "itch:a94aae42530999f293e8": {
+      "app_key": "itch:a94aae42530999f293e8",
+      "name": "Ten Second Pond [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://jianxustudio.itch.io/ten-second-pond",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:58:12+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Every ten seconds, your last swim becomes a blue koi. Team up with your past selves to bloom seven ponds.",
+      "analysis": {
+        "app_key": "itch:a94aae42530999f293e8",
+        "summary_ko": "10초마다 자신의 이전 수영 기록이 파란색 잉어로 변하는 퍼즐 게임입니다. 과거의 자신과 협력하여 일곱 개의 연못을 꽃으로 채우는 것이 목표입니다. 시간의 흐름과 과거의 흔적을 활용하는 독특한 퍼즐 메커니즘을 가지고 있습니다.",
+        "features_ko": [
+          "10초마다 이전 플레이 기록이 잉어로 변하여 화면에 남습니다.",
+          "과거의 잉어와 협력하여 연못을 꽃으로 채웁니다.",
+          "총 일곱 개의 연못을 순차적으로 공략합니다."
+        ],
+        "noteworthy_ko": "과거의 플레이가 실체화되어 상호작용한다는 점이 매우 흥미롭습니다. 이는 단순한 리플레이를 넘어 게임의 핵심 퍼즐 요소로 작용하며, 플레이어에게 전략적인 움직임을 요구합니다.",
+        "development_ko": "플레이어의 경로를 기록하고 이를 독립적인 오브젝트(잉어)로 변환하는 시스템이 필요합니다. 각 잉어의 행동 패턴을 관리하고 충돌 판정을 처리하는 것이 중요합니다. 테스트 시 여러 잉어가 동시에 존재할 때의 성능 최적화와 로직 충돌을 확인해야 합니다.",
+        "idea_ko": "잉어의 이동 경로를 플레이어가 직접 편집하거나, 잉어의 종류에 따라 다른 상호작용을 하는 시스템을 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "과거의 플레이 기록이 게임 내 오브젝트로 변하는 창의적인 시스템입니다.",
+          "연못을 꽃으로 채운다는 평화롭고 감성적인 테마를 가지고 있습니다."
+        ],
+        "systems_ko": [
+          "경로 기록 및 오브젝트 생성 시스템",
+          "오브젝트 행동 관리",
+          "충돌 판정 및 상호작용 로직",
+          "레벨 진행 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "다수의 독립적인 오브젝트를 관리하고 이들의 상호작용을 퍼즐로 구성하는 것은 높은 수준의 로직 설계 능력을 요구합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "플레이어 경로 기록 시스템",
+            "기록을 오브젝트로 변환하는 로직",
+            "연못 꽃 채우기 판정"
+          ],
+          "defer": [
+            "복잡한 애니메이션 효과",
+            "다양한 잉어 종류"
+          ],
+          "risks": [
+            "오브젝트 증가에 따른 성능 저하",
+            "경로 데이터 관리의 복잡성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "잉어 경로 퍼즐",
+            "concept": "잉어들이 특정 경로를 따라 움직이게 하여 장애물을 제거하는 퍼즐입니다. 잉어의 이동 순서를 전략적으로 배치해야 합니다.",
+            "first_step": "플레이어의 경로를 따라 움직이는 잉어 오브젝트를 구현합니다."
+          },
+          {
+            "title": "생태계 복원 시뮬레이션",
+            "concept": "잉어를 배치하여 연못의 생태계를 복원하는 게임입니다. 잉어의 종류에 따라 연못에 미치는 영향이 다릅니다.",
+            "first_step": "잉어의 종류별 속성과 연못의 상태 변화 로직을 설계합니다."
+          }
+        ],
+        "recommendation_ko": "오브젝트 지향 프로그래밍과 상태 관리의 기초를 다지기에 좋습니다. 창의적인 메커니즘을 게임으로 구현하는 과정을 경험하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "잉어의 AI 로직, 연못의 레벨 디자인 방식, 데이터 저장 구조 등은 상세히 알 수 없습니다.",
+        "name": "Ten Second Pond [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://jianxustudio.itch.io/ten-second-pond",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 314,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
+    },
+    "google:com.nordigames.nfh.premium": {
+      "app_key": "google:com.nordigames.nfh.premium",
+      "name": "Neighbours from Hell 1 Premium",
+      "developer": "THQ Nordic Mobileㅤ",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.nordigames.nfh.premium&hl=en&gl=US",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:59:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Creep around your neighbor’s house performing ever more elaborate tricks upon the unsuspecting resident. As the star of a fantastic new TV show, cameras will track your every move as you set your fiendish traps. Your objectives are to create increasing disarray, increase ratings, and maybe even win prestigious awards. But beware of watchful neighbors and alert guard dogs; if they catch you, then the show will be taken off the air. Features: ● PLAY WITHOUT ADS! ● 14 hugely varied episodes of anarchy ● Use stealth, skill, and style to perform the perfect ambush ● Easy-to-use interface and controls ● Superb cartoon-style graphics ● Excellent soundtrack ● Full tablet support Supported languages: EN, FR, DE, HU, IT, PO, RU, ZH-CN, ES Thank you for playing ‘Neighbours from Hell: Season 1’! © THQ Nordic Mobile 2026",
+      "analysis": {
+        "app_key": "google:com.nordigames.nfh.premium",
+        "summary_ko": "Neighbours from Hell 1 Premium은 이웃집에 몰래 잠입하여 장난을 치는 잠입 퍼즐 게임입니다. TV 쇼의 주인공이 되어 이웃에게 기상천외한 함정을 설치하고 시청률을 높이는 것이 목표입니다. 이웃과 경비견에게 들키지 않도록 주의하며 창의적인 방법으로 골탕을 먹여야 합니다.",
+        "features_ko": [
+          "14개의 다양한 에피소드 제공",
+          "잠입, 기술, 스타일을 활용한 함정 설치",
+          "사용하기 쉬운 인터페이스와 조작법",
+          "카툰 스타일의 그래픽과 뛰어난 사운드트랙",
+          "광고 없는 프리미엄 플레이 경험"
+        ],
+        "noteworthy_ko": "잠입과 퍼즐을 결합하여 이웃을 골탕 먹인다는 독특한 컨셉이 매우 흥미롭습니다. TV 쇼라는 설정을 통해 게임의 목표를 명확히 하고, 시청률이라는 지표로 성취감을 제공하는 방식이 훌륭합니다.",
+        "development_ko": "이웃의 이동 경로 AI와 함정 상호작용 시스템이 핵심입니다. 각 레벨의 퍼즐 구조를 설계하는 레벨 디자인 능력이 중요하며, 들켰을 때의 패널티 처리 등 게임 규칙의 밸런스가 중요합니다. 카툰 스타일의 그래픽과 애니메이션 제작에 많은 리소스가 필요합니다.",
+        "idea_ko": "이웃의 함정을 역으로 이용하는 '반격 모드' 추가.",
+        "highlights_ko": [
+          "독창적인 잠입 퍼즐 메커니즘",
+          "TV 쇼 컨셉을 활용한 몰입감 있는 게임 플레이"
+        ],
+        "systems_ko": [
+          "이웃 이동 경로 AI",
+          "함정 상호작용 시스템",
+          "레벨 상태 관리",
+          "시청률 및 점수 계산 시스템",
+          "잠입 및 은신 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 메커니즘인 잠입과 함정 설치는 구현 가능하나, 이웃의 AI 경로와 레벨 디자인의 밸런스를 맞추는 데 노력이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 이동 및 상호작용",
+            "이웃의 단순 이동 경로",
+            "함정 설치 및 발동"
+          ],
+          "defer": [
+            "복잡한 애니메이션",
+            "다양한 에피소드",
+            "고급 AI 행동 패턴"
+          ],
+          "risks": [
+            "레벨 디자인의 단조로움",
+            "AI 버그로 인한 게임 진행 불가"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "사무실의 장난꾸러기",
+            "concept": "집이 아닌 사무실을 배경으로 상사에게 장난을 치는 게임입니다. 업무 시간 중에 들키지 않고 함정을 설치해야 합니다.",
+            "first_step": "사무실 환경의 맵을 만들고 상사의 순찰 경로를 설정하는 기능 구현."
+          },
+          {
+            "title": "함정 제작소",
+            "concept": "주어진 재료를 조합하여 새로운 함정을 만드는 시스템입니다. 조합법에 따라 함정의 효과가 달라집니다.",
+            "first_step": "아이템 조합 시스템과 그에 따른 효과 발동 로직 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 레벨 디자인과 AI 행동 패턴을 연구하기에 매우 좋습니다. 잠입 게임의 긴장감을 어떻게 구현하는지 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "사용된 AI 알고리즘의 구체적인 구현 방식은 알 수 없습니다. 레벨 디자인의 난이도 조절 로직은 추가 분석이 필요합니다.",
+        "name": "Neighbours from Hell 1 Premium",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.nordigames.nfh.premium&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 165,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 25,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
+    },
+    "apple:1136617388": {
+      "app_key": "apple:1136617388",
+      "name": "ランニング ジョギング ウォーキング アプリ Goals",
+      "developer": "AK Apptuitive GmbH",
+      "source": "apple",
+      "country": "JP",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0-%E3%82%B8%E3%83%A7%E3%82%AE%E3%83%B3%E3%82%B0-%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0-%E3%82%A2%E3%83%97%E3%83%AA-goals/id1136617388?uo=2",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:59:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "1000万人以上が利用している ゴールズ フィットネストラッカ に参加して、あなたの携帯をポケットの中のパーソナルトレーナーに変身させましょう！iPhone 端末の GPS を使って、自分のランニング、ウォーキング、ハイキング、サイクリング 記録することができます。 エクササイズの目標達成の準備はできていますか？ゴールズ・フィットネストラッカーアプリなら、お好きな運動の目標を設定して、健康的にシェイプアップができます。さぁ、アプリをダウンロードして、エクササイズトラッキングを始めてみませんか。もちろんアップルウォッチにも対応しています。エクササイズのコントロールも、Siriを使えばあなたの声で思い通りに。ほら、便利でしょう？ その日の目標を選択します -距離 -消費カロリー -時間 -エレベーション -歩数 お好みのアクティビティを選択します -ランニング（ジョギング） -ウォーキング -サイクリング -ノルディックウォーキング -マウンテンバイク アプリの機能と特徴 -Siriを使って、エクササイズを開始できます（例：「ゴールズ・フィットネスで1マイルのランニングを開始」等） -ゴールズのウィジットから、新規エクササイズの開始または実行中のエクササイズの操作ができます -エクササイズ中、iTunesのお気に入りのプレイリストから音楽を聴くことができます -アクティビティを分析し、パフォーマンスアップのためのアドバイスをします -アクティビティ内容と目標達成度の月別サマリーが確認できます -ゴールズのプロフィールを作成すれば、あなただけのパーソナルトレーニングとエクササイズアプリができます -エクササイズの結果をシェアして、モチベーションもアップ プレミアム版専用機能 -消費カロリーやエレベーション等、設定できる目標の選択肢が増えます -時間や距離を音声でフィードバックしてくれる、リアルボイスコーチ機能つき -リアルボイスコーチ機能ではスピード、消費カロリー等のパラメーターが設定できます -アドバンス統計・分析 - ランニング用トレーニングプラン(ビギナー、5キロ、10キロ), ウォーキング＆減量(ランニング＆ウォーキング インターバルトレーニング) - あなただけのインターバルトレーニング（HIIT）＆心拍数ゾーントレーニングを作成 - ワークアウト中や統計画面で、心拍数や歩数を計測 - ワークアウト中もパフォーマンスを確認できる「ライブチャート」機能 - インターバルでの運動状況を確認できる「ライブインターバル」 - 心拍数ゾーントレーニングにはiPhoneやAppleウォッチ対応 - スローダウン（またはスピードアップ）時にAppleウォッチで心拍数をお知らせ 今すぐダウンロードして、始めましょう！ さぁ、アプリをダウンロードしたら目標を設定して、次のレベルのフィットネスへ！ ご利用規約 http://apptuitive.at/terms-goals-fitness-tracker/ プライバシーポリシー http://apptuitive.at/privacy-policy-goals-fitness-tracker Apple ヘルスケアアプリ：ゴールズは、心拍数や歩数情報の読み込みやトレーニングを書き込むため、Apple ヘルスケアと統合しています。",
+      "analysis": {
+        "app_key": "apple:1136617388",
+        "summary_ko": "GPS를 활용하여 러닝, 워킹, 사이클링 등 다양한 운동 기록을 추적하는 피트니스 트래커 앱입니다. 사용자는 거리, 시간, 칼로리 등 목표를 설정하고 운동 성과를 관리할 수 있습니다. Apple Watch와 연동되어 실시간으로 운동 상태를 확인하고 Siri를 통해 음성으로 제어할 수 있습니다.",
+        "features_ko": [
+          "GPS를 사용하여 사용자의 이동 경로와 운동 기록을 실시간으로 추적합니다.",
+          "거리, 시간, 칼로리, 보행 수 등 다양한 운동 목표를 설정할 수 있습니다.",
+          "Apple Watch와 연동하여 심박수 측정 및 운동 상태를 모니터링합니다.",
+          "Siri 음성 명령을 통해 운동 시작 및 제어를 수행할 수 있습니다.",
+          "운동 중 iTunes 플레이리스트를 재생하여 음악을 감상할 수 있습니다.",
+          "월별 활동 요약 및 분석을 통해 운동 성과를 시각화합니다."
+        ],
+        "noteworthy_ko": "GPS 기반의 실시간 트래킹과 웨어러블 기기 연동이 핵심입니다. 개인 개발 관점에서는 GPS 데이터의 정확한 처리와 백그라운드 상태에서의 위치 정보 수집 안정성이 가장 흥미로운 기술적 도전 과제가 될 것으로 추정됩니다.",
+        "development_ko": "핵심 기술은 위치 정보 서비스(CoreLocation)와 웨어러블 연동(HealthKit)입니다. 콘텐츠 제작 부담은 낮으나, 다양한 운동 모드별 데이터 처리와 사용자 통계 시각화 UI 구현에 시간이 소요됩니다. 테스트 시 GPS 신호가 불안정한 환경에서의 데이터 보정 및 배터리 효율 최적화가 중요합니다.",
+        "idea_ko": "사용자의 운동 경로를 기반으로 특정 지역의 명소나 챌린지 지점을 통과하면 보상을 주는 게이미피케이션 요소 도입.",
+        "highlights_ko": [
+          "다양한 운동 종목을 지원하며 Apple Health와 연동되어 데이터 통합 관리가 가능합니다.",
+          "Siri 및 위젯을 통한 빠른 접근성을 제공하여 사용자 편의성을 높였습니다."
+        ],
+        "systems_ko": [
+          "GPS 위치 추적 시스템",
+          "운동 데이터 저장 및 관리 시스템",
+          "Apple Health 연동 인터페이스",
+          "실시간 통계 시각화 UI",
+          "음성 명령 처리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 위치 추적과 데이터 기록은 구현 가능하나, HealthKit 연동 및 백그라운드 위치 정보 수집의 안정성을 확보하는 과정에서 기술적 난이도가 발생합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "GPS 경로 추적 기능",
+            "운동 시간 및 거리 기록",
+            "기본 통계 대시보드"
+          ],
+          "defer": [
+            "음성 코칭 시스템",
+            "인터벌 트레이닝 커스텀 기능",
+            "소셜 공유 기능"
+          ],
+          "risks": [
+            "백그라운드 위치 추적 시 배터리 소모 문제",
+            "GPS 신호 오차에 따른 데이터 정확도 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "동네 산책 챌린지",
+            "concept": "사용자가 설정한 동네 구역을 산책하면 가상의 스탬프를 획득하는 서비스입니다. 운동에 게임적 재미를 더해 지속적인 참여를 유도합니다.",
+            "first_step": "특정 GPS 좌표 범위에 진입했는지 판별하는 로직 구현."
+          },
+          {
+            "title": "음악 템포 매칭 러닝",
+            "concept": "사용자의 현재 달리기 속도에 맞춰 BPM이 유사한 음악을 자동으로 재생합니다. 운동 리듬을 유지하는 데 도움을 줍니다.",
+            "first_step": "음악 파일의 BPM 정보를 추출하고 재생 속도를 조절하는 기능 테스트."
+          }
+        ],
+        "recommendation_ko": "위치 기반 서비스와 건강 데이터 연동을 배우기에 적합합니다. 다만, 복잡한 통계보다는 핵심 기능인 경로 추적의 정확도 향상에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에는 결제 시스템의 상세 구현 방식이나 서버 측 데이터 동기화 로직에 대한 정보가 없습니다. 또한, 헬스케어 데이터의 보안 처리 방식은 명시되지 않았습니다.",
+        "name": "ランニング ジョギング ウォーキング アプリ Goals",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/jp/app/%E3%83%A9%E3%83%B3%E3%83%8B%E3%83%B3%E3%82%B0-%E3%82%B8%E3%83%A7%E3%82%AE%E3%83%B3%E3%82%B0-%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AD%E3%83%B3%E3%82%B0-%E3%82%A2%E3%83%97%E3%83%AA-goals/id1136617388?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
     }
   }
 }

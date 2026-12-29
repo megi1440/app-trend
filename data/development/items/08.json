@@ -45165,6 +45165,702 @@
         "thoughtsTokenCount": 1921,
         "serviceTier": "standard"
       }
+    },
+    "apple:1130616675": {
+      "app_key": "apple:1130616675",
+      "name": "Rocket Money - Bills & Budgets",
+      "developer": "Rocket Money",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/us/app/rocket-money-bills-budgets/id1130616675",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:1130616675",
+        "product_kind": "app",
+        "original_experience_ko": "구독 관리, 예산 설정, 청구서 분석 등을 통해 사용자의 금융 생활을 통합 관리하고 비용 절감을 돕는 개인 금융 관리 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문을 통해 구독 찾기 및 해지, AI 금융 비서 Rowan, 월간 예산 추적, 청구서 협상, 신용 점수 모니터링 기능을 제공함을 확인했습니다.",
+          "금융 기관 연동 방식, 보안 인증 세부 절차, 협상 대행의 인적 개입 프로세스 등 기술적 상세 정보는 스토어 내용만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "고객이 잊고 지내던 고정 지출(구독, 청구서)을 자동으로 찾아내어 실질적인 절감을 유도하는 비즈니스 모델",
+          "텍스트 기반 대화와 자동 워크플로우를 결합하여 번거로운 금융 업무를 대행하는 AI 비서 에이전트 개념"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "프리랜서 SaaS 지출 최적화 도우미",
+            "core_idea_ko": "프리랜서나 1인 사업자가 사용하는 업무용 소프트웨어(SaaS)와 정기 결제 툴의 지출을 통합 관리하고 사용 빈도에 맞춰 불필요한 고정비를 솎아내는 앱.",
+            "what_to_keep_ko": "계좌 및 카드 거래 내역을 기반으로 고정 지출을 자동으로 탐색하고 정리하는 흐름을 계승합니다.",
+            "what_to_change_ko": "일반 소비 가계부에서 벗어나 업무 생산성 툴의 실제 사용 빈도와 프로젝트 기여도를 분석하여 고정비를 최적화하는 데 집중합니다.",
+            "mobile_use_or_play_ko": "사용자가 비즈니스 카드를 연동하면 매월 불필요한 SaaS 구독을 앱이 감지하여 알림을 보내고, 터치 한 번으로 해지 대행 또는 플랜 변경을 요청합니다.",
+            "key_features_ko": [
+              "업무용 SaaS 사용 빈도 및 연동 툴 분석",
+              "프로젝트별 ROI 대비 고정비 지출 리포트",
+              "구독 해지 및 플랜 변경 원클릭 워크플로우"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 오픈뱅킹 대신 수동 영수증 스캔 및 이메일 영수증 파싱으로 시작하여 1인 개발 난이도를 낮춘 MVP 구성.",
+            "strengths_limits_ko": "프리랜서 타겟의 명확한 페인포트를 해결하지만, 법인카드 및 세무 연동 요구 시 개발 부담이 급증할 수 있음."
+          },
+          {
+            "title_ko": "소셜 구독 파티 및 비용 분할 정산기",
+            "core_idea_ko": "여러 사람과 함께 이용하는 OTT, 음악, 업무 툴 등의 공동 구독 비용을 투명하게 분할하고 정산하는 소셜 파이낸스 앱.",
+            "what_to_keep_ko": "정기적으로 빠져나가는 구독 서비스의 금액을 정확히 추적하고 지출 항목을 시각화하는 핵심 기능을 유지합니다.",
+            "what_to_change_ko": "개인 중심의 구독 관리에서 벗어나 여러 사람이 셰어하는 파티의 멤버 구성, 인원별 비용 분할, 미납 알림 및 정산 관리에 초점을 맞춥니다.",
+            "mobile_use_or_play_ko": "방장이 대표 카드로 구독 결제를 등록하면, 참여한 멤버들에게 매달 분할 금액이 청구되고 원클릭으로 간편하게 정산이 완료됩니다.",
+            "key_features_ko": [
+              "구독 서비스 파티원 매칭 및 비용 분할 계산",
+              "월별 자동 정산 리마인더 및 미납 추적",
+              "그룹 내 지출 내역 공유 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 금융 API 없이 사용자가 수기로 구독 항목과 참여자를 입력하고 정산 현황만 관리하도록 구현하여 1인 개발 부담 최소화.",
+            "strengths_limits_ko": "소셜 바이럴 요소가 강하나 금전 거래와 직결되므로 PG사 연동이나 법적 규제 검토가 필요함."
+          },
+          {
+            "title_ko": "스마트 홈 고정비 AI 감축 코치",
+            "core_idea_ko": "금융 고정비 대신 가정 내 공과금과 에너지 소비 청구서를 분석하여 누진세 도달을 막고 최적의 절약 방안을 코칭해 주는 스마트 홈 앱.",
+            "what_to_keep_ko": "청구서를 주기적으로 모니터링하고 AI 비서가 요금 인상이나 이상 징후를 선제적으로 경고해 주는 코칭 경험을 계승합니다.",
+            "what_to_change_ko": "금융 계좌 중심 자산 관리에서 벗어나 매달 변동되는 공과금 고지서를 OCR로 읽어 들여 에너지 소비 패턴을 분석하는 방향으로 변경합니다.",
+            "mobile_use_or_play_ko": "사용자가 전기·가스 고지서 사진을 찍어 올리면 AI가 사용량을 분석해 전월 대비 증가 원인을 요약해주고 누진세 도달 전 경고 메시지를 전송합니다.",
+            "key_features_ko": [
+              "고지서 OCR 자동 스캔 및 항목별 비용 분석",
+              "누진세 도달 예측 및 사전 경고 알림",
+              "우리 동네 평균 대비 에너지 소비 비교 리포트"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 금융 시스템 연동 없이 OCR 라이브러리와 로컬 DB를 활용해 1인이 구현 가능한 수준의 이미지 기반 MVP 구축.",
+            "strengths_limits_ko": "보편적 유용성을 제공하나 OCR 인식 오류나 지자체별 상이한 요금 체계가 한계로 작용할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원본의 고정비 절감 및 AI 코칭 가치를 각각 프리랜서 SaaS, 소셜 구독 파티, 가정 내 공과금 절감으로 확장했습니다. 첫 번째는 B2B 타겟의 명확한 비용 삭감, 두 번째는 소셜 바이럴과 정산, 세 번째는 OCR을 활용한 진입 장벽 회피에 강점이 있습니다. 제작 부담 측면에서는 금융 API를 회피하는 세 번째 아이디어가 1인 개발에 가장 유리합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원본 앱의 가장 큰 리스크인 복잡한 금융 계좌 연동과 보안 규제를 우회하면서도, 스마트폰 카메라를 통한 고지서 OCR 방식을 통해 1인 개발자가 구현할 수 있는 현실적인 MVP 범위를 확보합니다. 또한 원본의 핵심 가치인 청구서 분석 및 비용 절감 코칭을 완벽하게 계승합니다.",
+        "next_questions_ko": [
+          "고지서 OCR 인식률을 안정적으로 구현할 수 있는 경량 모델이나 서드파티 API는 무엇인가?",
+          "공과금 데이터 수동 입력과 OCR 스캔 간의 사용자 경험 마찰을 어떻게 최소화할 것인가?",
+          "사용자가 절감 팁을 실제로 실천하도록 유도하는 푸시 알림 및 게이미피케이션 요소의 효과적인 설계 방식은?"
+        ]
+      },
+      "brief_at": "2026-12-30T07:07:07+09:00",
+      "brief_quota_day": "2026-12-30",
+      "brief_usage": {
+        "promptTokenCount": 2090,
+        "candidatesTokenCount": 1594,
+        "totalTokenCount": 8670,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2090
+          }
+        ],
+        "thoughtsTokenCount": 4986,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:1130616675",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스마트 홈 고정비 AI 감축 코치",
+        "project_goal_and_audience_ko": "매달 불규칙하게 발생하는 전기, 가스, 수도 등 가정 내 고정 공과금 지출에 부담을 느끼는 1인 가구 및 주거 세대를 위해, 스마트폰 카메라로 고지서를 간편하게 스캔하고 AI 분석을 통해 누진세 도달 위험과 절약 팁을 제공받는 실용적인 스마트 홈 자산 절약 앱입니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심 경험인 정기 청구서 모니터링 및 AI 비서 기반 절감 코칭을 계승하되, 보안과 연동 장벽이 높은 금융 계좌 API 대신 스마트폰 카메라와 로컬 OCR 처리 방식을 채택하여 누구나 쉽게 고지서를 관리할 수 있도록 접근성을 대폭 개선했습니다.",
+        "core_user_experience_ko": "사용자는 매월 우편이나 모바일로 받는 전기, 가스 고지서를 스마트폰 카메라로 촬영하거나 이미지로 업로드합니다. 앱 내장 OCR 엔진이 고지서의 사용량과 청구 금액 데이터를 추출하고, 시스템은 이를 누적 데이터와 대조하여 현재 추세대로라면 누진 구간에 도달하는지 예측하여 화면에 경고와 절약 가이드를 시각적으로 제시합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "고지서 OCR 자동 스캔 및 항목별 비용 분석",
+            "user_action_and_behavior_ko": "사용자가 고지서 사진을 찍으면 텍스트 인식 모듈이 사용량과 납부 금액을 자동 파악해 로컬 DB에 저장하고 항목별 비용 추이를 보여줍니다.",
+            "practical_implementation_ko": "Google ML Kit Text Recognition API를 활용해 오프라인 환경에서도 빠르게 텍스트를 추출하고 정규식 패턴 매칭으로 핵심 수치를 파싱합니다."
+          },
+          {
+            "feature_ko": "누진세 도달 예측 및 사전 경고 알림",
+            "user_action_and_behavior_ko": "월 중순 시점의 누적 사용량을 기반으로 월말 예상 사용량을 산출하여, 누진 구간 진입 시 예상 추가 비용을 계산해 푸시 알림으로 경고합니다.",
+            "practical_implementation_ko": "단순 일할 계산 및 전월 동기 대비 증가율을 적용한 로직 기반 예측 알고리즘을 구현하고 로컬 알림 라이브러리로 정해진 시점에 경고를 보냅니다."
+          },
+          {
+            "feature_ko": "AI 코칭 및 절약 리포트 제공",
+            "user_action_and_behavior_ko": "분석된 소비 패턴을 바탕으로 비서 형태의 AI 캐릭터가 대화형 문구나 요약 카드로 이번 달 절약 포인트와 가전제품 사용 팁을 제안합니다.",
+            "practical_implementation_ko": "오프라인 템플릿 기반 조건부 응답 조합 또는 가벼운 LLM 연동을 활용하여 사용자의 소비 상태에 맞는 코칭 메시지를 동적으로 생성합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 대시보드 화면",
+            "contents_and_actions_ko": "이번 달 총 고정비 요약, 에너지 누진세 도달 위험 게이지, 최근 등록된 고지서 목록 표시 및 고지서 추가 버튼 제공."
+          },
+          {
+            "screen_ko": "고지서 스캔 및 수정 화면",
+            "contents_and_actions_ko": "카메라 뷰파인더 제공 또는 갤러리 이미지 선택 후 OCR 처리, 인식된 사용량과 금액을 사용자가 직접 확인하고 수정할 수 있는 입력 폼 제공."
+          },
+          {
+            "screen_ko": "AI 코칭 리포트 상세 화면",
+            "contents_and_actions_ko": "월별 소비 트렌드 그래프, 전월 대비 증감 비교, AI 비서의 맞춤형 절약 조언 메시지 카드 출력."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발을 위해 Flutter를 채택하여 iOS와 안드로이드 동시 지원을 도모하고, 복잡한 서버 구축 없이 로컬 SQLite를 사용하여 프라이버시를 보호하면서도 오프라인에서 빠르게 데이터를 조회할 수 있도록 구성합니다.",
+        "data_and_storage_ko": [
+          "BillRecord 객체: id, utility_type, billing_date, usage_amount, total_price, image_path, created_at. SQLite를 통해 로컬에 저장되며 앱 실행 시 로드됩니다.",
+          "UserSetting 객체: region, household_size, progressive_tier_rules. JSON 형태로 로컬 저장되어 예측 계산에 활용됩니다.",
+          "CoachMessage 객체: id, message_text, trigger_condition, timestamp. AI 코칭 이력을 보관하여 히스토리 탭에서 확인합니다."
+        ],
+        "mvp_scope_ko": "전기 고지서 단일 카테고리 한정, 카메라 촬영을 통한 OCR 텍스트 추출, 로컬 DB 저장, 단순 누진세 도달 예측 경고 기능까지만 구현합니다. 클라우드 연동 및 복잡한 결제 기능은 제외하고 핵심 절약 코칭 경험 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 기본 구조 및 로컬 DB 설계",
+            "deliverable_and_check_ko": "Flutter 기반 기본 UI 프레임워크 구축, SQLite 스키마 정의 및 샘플 고지서 데이터 CRUD 테스트."
+          },
+          {
+            "stage_ko": "OCR 텍스트 인식 및 파싱 모듈 구현",
+            "deliverable_and_check_ko": "ML Kit 연동을 통한 카메라 촬영 및 이미지 불러오기 구현, 고지서 텍스트에서 금액 및 사용량 추출 정확도 확인."
+          },
+          {
+            "stage_ko": "예측 로직 및 대시보드 UI 연결",
+            "deliverable_and_check_ko": "사용량 데이터 기반 누진세 도달 시뮬레이션 로직 구현 및 홈 대시보드 그래프 UI 연동."
+          },
+          {
+            "stage_ko": "AI 코칭 메시지 생성 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "상태별 맞춤형 코칭 문구 렌더링 검증, 앱 전반의 사용자 흐름 점검 및 로컬 빌드 테스트."
+          }
+        ],
+        "possible_extensions_ko": "가스 및 수도 요금 외에 통신비, 관리비 등 다양한 고정비 항목 추가, 지역별 상이한 누진세 데이터베이스 확장, 가족 구성원 간 고지서 공유 및 챌린지 기능.",
+        "risks_and_open_decisions_ko": [
+          "지자체 및 공급사별 고지서 서식이 다양하여 OCR 텍스트 파싱 정확도가 떨어질 수 있으므로 사용자가 직접 수정할 수 있는 수동 보정 UI가 필수적입니다.",
+          "지역별로 상이한 누진세 요금 체계 변화에 대응하기 위해 하드코딩된 규칙 대신 서버리스 기반의 요금표 업데이트 구조를 추후 도입할지 결정해야 합니다.",
+          "개인 금융 및 고지서 정보가 로컬에만 저장되므로 기기 변경 시 데이터 백업 및 복원 방안에 대한 설계가 필요합니다."
+        ],
+        "draft_status_ko": "본 문서는 스마트 홈 고정비 AI 감축 코치 앱의 실무 개발을 위한 설계 초안으로, 실제 OCR 인식률 최적화 및 세부 누진세 계산 로직 검증은 프로토타입 구현 과정에서 추가적인 테스트가 필요합니다."
+      },
+      "plan_at": "2026-12-30T07:07:27+09:00",
+      "plan_quota_day": "2026-12-30",
+      "plan_usage": {
+        "promptTokenCount": 2682,
+        "candidatesTokenCount": 1833,
+        "totalTokenCount": 7517,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2682
+          }
+        ],
+        "thoughtsTokenCount": 3002,
+        "serviceTier": "standard"
+      }
+    },
+    "itch:64fc9f9b7e5e648fa79f": {
+      "app_key": "itch:64fc9f9b7e5e648fa79f",
+      "name": "Glockenwächter – Der Glöckner von Notre-Dame (Demo) [Free] [Platformer]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://ringflucht.itch.io/glockenwaechter-demo",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:64fc9f9b7e5e648fa79f",
+        "product_kind": "game",
+        "original_experience_ko": "노트르담의 꼽추 서사를 배경으로 한 2D 플랫폼 액션 게임으로, 종, 밧줄, 낭떠러지 등의 수직적 오브젝트를 활용해 장애물을 극복하고 에스메랄다를 구하는 탐험적 경험을 제공합니다. (구체적인 조작감이나 적의 유무 등은 스토어 소개문만으로는 미확인 상태이며, AI 해석을 통해 로프 물리와 수직 공간 기믹이 핵심일 것으로 추정함)",
+        "source_facts_and_limitations_ko": [
+          "무료 데모 버전이며 콰지모도가 에스메랄다를 구하는 서사를 가짐. 첫 3개 챕터에 종, 밧줄, 낭떠러지 요소가 포함됨.",
+          "구체적인 입력 방식, 정확한 물리 엔진 사양, 적 및 전투 시스템의 존재 여부, 레벨 디자인의 실질적 난이도는 소개문만으로 확인할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "수직적 공간감과 추락의 긴장감을 주는 낭떠러지 레벨 디자인 요소",
+          "단순 점프를 넘어 물리 반동을 이용해야 하는 밧줄 상호작용 메커니즘",
+          "청각적 피드백과 동적 기믹으로 활용될 수 있는 종 오브젝트"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스윙 벨 싱포니",
+            "core_idea_ko": "음악적 리듬에 맞춰 밧줄을 타고 종을 울리며 공중을 이동하는 타이밍 기반 2D 플랫폼 게임.",
+            "what_to_keep_ko": "밧줄과 종이라는 원본의 주요 오브젝트 및 수직적 공간 이동의 재미를 계승.",
+            "what_to_change_ko": "자유로운 탐색형 플랫폼에서 리듬 액션 타이밍 요소를 결합하여, 조작의 정확성과 박자감을 강조하도록 규칙 변경.",
+            "mobile_use_or_play_ko": "화면을 터치하고 유지하여 밧줄의 길이를 조절하고, 리듬 비트에 맞춰 손을 떼어 다음 종으로 탄성 이동하는 한 손 조작 플레이 흐름.",
+            "key_features_ko": [
+              "비트 싱크 밧줄 반동 시스템",
+              "종의 음높이에 따른 연쇄 점수 기믹",
+              "원터치 홀드 & 리리스 조작계"
+            ],
+            "solo_mvp_and_effort_ko": "2D 물리 엔진의 기본 탄성 구현과 간단한 비트 매칭 로직으로 구현 가능. 에셋 리소스 최소화.",
+            "strengths_limits_ko": "모바일 한 손 조작에 최적화되었으나, 리듬 판정이 엄격할 경우 피로도가 높아질 수 있음."
+          },
+          {
+            "title_ko": "벨타워의 거꾸로 된 미로",
+            "core_idea_ko": "무너지는 종탑 속에서 밧줄을 던져 지형을 고정하고 낭떠러지를 피하며 최상층으로 탈출하는 물리 퍼즐 액션 게임.",
+            "what_to_keep_ko": "낭떠러지와 추락의 긴장감, 밧줄을 이용한 수직 이동 경험 유지.",
+            "what_to_change_ko": "단순 좌우 이동 플랫폼에서, 밧줄을 던져서 거는 조준 및 퍼즐 요소를 강화하여 전략성 추가.",
+            "mobile_use_or_play_ko": "드래그 앤 드롭으로 밧줄의 궤적을 그려서 고정 지점에 걸고, 반동을 이용해 캐릭터를 스윙시켜 다음 발판으로 도약하는 흐름.",
+            "key_features_ko": [
+              "드래그 조준형 밧줄 후크 메커니즘",
+              "시간 제한에 따른 낙하 지형 붕괴 연출",
+              "중력 방향 전환 기믹"
+            ],
+            "solo_mvp_and_effort_ko": "2D 레이캐스트와 간단한 라인 렌더러 기반 밧줄 물리 구현. 1인 개발 시 레벨 에디터 간소화 필요.",
+            "strengths_limits_ko": "퍼즐적 재미가 높으나, 모바일 화면에서 터치 정밀도 확보가 과제임."
+          },
+          {
+            "title_ko": "메아리의 종소리",
+            "core_idea_ko": "시야가 제한된 어둠 속에서 종을 울릴 때 퍼지는 음파의 반사각을 이용해 낭떠러지와 안전한 길을 찾아 탈출하는 사운드 퍼즐 게임.",
+            "what_to_keep_ko": "종과 낭떠러지라는 위협적인 공간 구조를 핵심 소재로 계승.",
+            "what_to_change_ko": "시각적 플랫폼 액션에서 탈피하여 청각적 시각화(음파 렌더링)를 통한 퍼즐 탐색 방식으로 전환.",
+            "mobile_use_or_play_ko": "화면을 탭하여 종을 울리고, 퍼져나가는 파문이 절벽이나 벽에 부딪혀 돌아오는 형태를 보고 이동 경로를 결정하는 플레이 흐름.",
+            "key_features_ko": [
+              "음파 반사 기반 시야 확장 시스템",
+              "소리의 크기와 주파수에 따른 지형 상호작용",
+              "정밀한 사운드 디자인 및 햅틱 피드백"
+            ],
+            "solo_mvp_and_effort_ko": "그래픽 리소스 부담을 줄이고 셰이더 기반의 간단한 파문 효과와 2D 그리드 이동으로 MVP 구현 가능.",
+            "strengths_limits_ko": "독창적인 분위기와 차별성이 돋보이되, 비주얼적 타격감이 부족할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 모바일 환경에 적합한 리듬-액션 타이밍의 재미를 제공하며, 두 번째 아이디어는 조준과 물리 반동을 통한 퍼즐 성향이 강하고, 세 번째 아이디어는 음파 반사라는 청각적 기믹으로 시각적 플랫폼의 한계를 돌파합니다. 세 안 모두 원본의 종, 밧줄, 낭떠러지를 변주하되, 모바일 조작계에 맞춰 서로 다른 경험을 줍니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "스윙 벨 싱포니는 모바일 디바이스에서 가장 직관적인 한 손 조작을 지원하면서도 원작의 밧줄 물리와 종의 컨셉을 경쾌하게 살릴 수 있습니다. 복잡한 가상 패드의 불편함을 없애고 1인 개발 범위를 적절히 통제할 수 있어 추천합니다.",
+        "next_questions_ko": [
+          "리듬 타이밍과 밧줄 탄성 반동이 결합할 때 플레이어가 느끼는 조작의 직관성이 충분히 확보되는가?",
+          "모바일 화면에서 시각적 리듬 가이드를 어떻게 배치해야 피로도를 낮출 수 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-30T07:32:25+09:00",
+      "brief_quota_day": "2026-12-30",
+      "brief_usage": {
+        "promptTokenCount": 1224,
+        "candidatesTokenCount": 1734,
+        "totalTokenCount": 5563,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1224
+          }
+        ],
+        "thoughtsTokenCount": 2605,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:64fc9f9b7e5e648fa79f",
+        "product_kind": "game",
+        "selected_concept_title_ko": "스윙 벨 싱포니",
+        "project_goal_and_audience_ko": "모바일 환경에서 한 손으로 가볍게 즐기면서도 타이밍과 리듬감의 몰입감을 추구하는 캐주얼 게이머를 위한 리듬 액션 2D 플랫폼 게임입니다. 출퇴근길 등 짧은 시간 동안 직관적인 조작으로 성취감을 느끼게 하는 것이 목표입니다.",
+        "source_relation_and_difference_ko": "원작의 핵심인 밧줄 물리 반동과 종 오브젝트를 통한 수직적 공간 이동 경험은 그대로 계승합니다. 차이점으로는 자유로운 탐색 중심의 원작에서 탈피하여 리듬 액션의 박자감과 타이밍 요소를 결합해 한 손 원터치 조작에 최적화된 규칙으로 재해석했습니다.",
+        "core_user_experience_ko": "사용자는 화면을 길게 터치하여 밧줄을 걸고 탄성을 모으고, 배경 음악의 비트와 종의 타이밍에 맞춰 손을 떼어 다음 종으로 점프합니다. 정확한 타이밍에 종을 맞추면 맑은 타종음과 함께 콤보가 쌓이고, 타이밍을 놓치면 아래로 추락하여 리트라이하게 됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "원터치 홀드 & 리리스 밧줄 시스템",
+            "user_action_and_behavior_ko": "화면을 누르고 있으면 밧줄 탄성이 충전되고 손을 떼면 그 방향으로 발사됩니다. 모바일 세로 화면에서 한 손으로 편하게 조작 가능합니다.",
+            "practical_implementation_ko": "유니티 엔진의 2D 레이캐스트와 스프링 조인트 컴포넌트를 활용해 가벼운 탄성 물리 계산을 구현합니다."
+          },
+          {
+            "feature_ko": "비트 싱크 타종 및 연쇄 점수 기믹",
+            "user_action_and_behavior_ko": "음악의 마디에 맞춰 종이 빛나며, 이때 정확히 도달하면 고득점과 함께 악기 사운드가 중첩됩니다.",
+            "practical_implementation_ko": "오디오 매니저를 통해 배경음악의 BPM과 클립 타임을 실시간 추적하고, 충돌 이벤트 발생 시 타이밍 오차를 판정합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 로비 및 곡 선택 화면",
+            "contents_and_actions_ko": "플레이할 스테이지(음악 곡) 리스트를 확인하고 선택하여 게임 플레이 화면으로 진입합니다."
+          },
+          {
+            "screen_ko": "인게임 플레이 화면",
+            "contents_and_actions_ko": "상하로 스크롤되는 수직 레벨에서 종과 밧줄을 이용해 위로 올라가며, 점수와 콤보가 실시간 표시됩니다."
+          },
+          {
+            "screen_ko": "결과 화면",
+            "contents_and_actions_ko": "스테이지 클리어 시 최종 점수, 콤보 달성률, 별 획득 개수를 표시하고 로비로 돌아갑니다."
+          }
+        ],
+        "implementation_approach_ko": "가벼운 2D 물리 연산과 오디오 싱크 처리가 중요하므로 크로스플랫폼 2D 제작에 유리한 Unity 엔진과 C#을 채택합니다. 별도의 무거운 3D 자산 없이 2D 스프라이트와 파티클로 구현하여 리소스 부하를 최소화하며, 대안으로는 Godot 엔진을 고려할 수 있습니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile 객체: 고유 ID, 누적 점수, 해금된 스테이지 정보를 로컬 PlayerPrefs 또는 SQLite에 JSON 형태로 저장합니다.",
+          "StageData 객체: 스테이지별 BPM, 종의 위치 좌표 배열, 배경음악 파일 경로를 담은 ScriptableObject로 관리합니다."
+        ],
+        "mvp_scope_ko": "1개의 기본 스테이지와 밧줄 탄성 이동, 기본 타종 판정 기능만 포함한 프로토타입입니다. 캐릭터 커스터마이징이나 복잡한 아이템은 제외하며, 한 손 조작으로 끝까지 올라가는 핵심 루프가 원활히 작동하는지 검증하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 물리 및 조작 프로토타입",
+            "deliverable_and_check_ko": "터치 홀드 및 밧줄 반동으로 캐릭터가 공중을 이동하는 기본 움직임 구현 및 에디터 테스트."
+          },
+          {
+            "stage_ko": "2단계: 리듬 판정 및 종 상호작용",
+            "deliverable_and_check_ko": "음악 비트에 맞춘 타종 판정과 사운드 재생 연동 확인."
+          },
+          {
+            "stage_ko": "3단계: UI 및 스테이지 루프 완성",
+            "deliverable_and_check_ko": "로비에서 곡을 선택하고 플레이 후 결과 화면까지 이어지는 전체 흐름 통합 테스트."
+          }
+        ],
+        "possible_extensions_ko": "다양한 장르의 배경음악 추가, 종 타격 시 악기 음색이 변하는 커스텀 사운드 모드, 전 세계 유저들과 점수를 겨루는 주간 랭킹 시스템 등을 추후 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 기기 성능에 따른 오디오 지연(Audio Latency) 현상으로 인한 리듬 판정 오차 발생 가능성 확인 필요.",
+          "원터치 조작만으로 다양한 지형의 난이도를 조절할 수 있는지 실제 플레이 테스트를 통한 밸런스 검증 미확정."
+        ],
+        "draft_status_ko": "본 문서는 모바일 게임 기획을 구체화하기 위한 개발 설계 초안이며, 실제 코드 구현, 플레이테스트 및 성능 최적화는 아직 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-30T07:32:40+09:00",
+      "plan_quota_day": "2026-12-30",
+      "plan_usage": {
+        "promptTokenCount": 1761,
+        "candidatesTokenCount": 1479,
+        "totalTokenCount": 5680,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1761
+          }
+        ],
+        "thoughtsTokenCount": 2440,
+        "serviceTier": "standard"
+      }
+    },
+    "google:jp.co.spike_chunsoft.shiren": {
+      "app_key": "google:jp.co.spike_chunsoft.shiren",
+      "name": "不思議のダンジョン 風来のシレン",
+      "developer": "SPIKE CHUNSOFT",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.co.spike_chunsoft.shiren&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:jp.co.spike_chunsoft.shiren",
+        "product_kind": "game",
+        "original_experience_ko": "입장할 때마다 지형과 아이템, 몬스터 배치가 무작위로 변하는 절차적 생성 던전을 탐험하며, 턴제 기반의 신중한 전략과 아이템 활용으로 생존해 정상에 도달하는 정통 로그라이크 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 테이블마운틴 정상을 목표로 하는 1,000번 플레이 가능한 RPG라는 점과 Android 5.1 이상 지원 사양이 확인됩니다.",
+          "AI 해석을 통해 절차적 맵 생성 알고리즘, 턴제 전투, 인벤토리 관리 시스템이 핵심 요소로 추정됩니다.",
+          "구체적인 소스 코드, 맵 생성의 상세 로직, 밸런스 수치나 모바일 최적화의 기술적 구현 방식은 스토어 데이터만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "매번 달라지는 무작위 던전 구조를 통한 높은 리플레이 가치와 매판 새로운 판단을 요구하는 긴장감",
+          "턴제 그리드 이동을 기반으로 한 깊이 있는 전술적 수싸움과 아이템/함정 활용의 묘미"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "초간단 턴제 퍼즐 던전 (포켓 시렌)",
+            "core_idea_ko": "원작의 턴제 그리드 이동과 무작위 맵 생성의 재미를 유지하되, 긴 호흡의 육성보다 10층 내외의 짧은 세션과 퍼즐적 요소를 결합하여 모바일 환경에서 가볍게 즐길 수 있는 숏폼 로그라이크 게임입니다.",
+            "what_to_keep_ko": "턴제 그리드 기반 이동, 몬스터와 아이템의 무작위 배치, 매 순간의 신중한 전술적 선택이라는 핵심 재미를 계승합니다.",
+            "what_to_change_ko": "캐릭터 사망 시 모든 것을 잃는 하드코어한 장기 플레이 구조를 탈피하고, 제한된 턴 수나 특정 클리어 조건을 가진 퍼즐형 단기 던전 구조로 개편합니다.",
+            "mobile_use_or_play_ko": "화면 하단의 방향 패드나 스와이프 조작으로 캐릭터를 1칸씩 이동시키고, 적의 행동을 예측하여 아이템을 투척하거나 스킬을 사용해 제한 턴 내에 던전 출구를 찾는 흐름입니다.",
+            "key_features_ko": [
+              "10층 구성의 컴팩트한 단기 던전 세션",
+              "제한된 아이템과 턴 내 탈출을 요구하는 퍼즐 스테이지",
+              "직관적인 터치 및 스와이프 그리드 조작계"
+            ],
+            "solo_mvp_and_effort_ko": "2D 그리드 이동 엔진, 10층 제한의 단순 절차적 맵 생성, 기본 전투 및 아이템 상호작용 로직 구현에 집중하여 1인이 단기간에 MVP를 개발할 수 있습니다.",
+            "strengths_limits_ko": "모바일 유저의 진입 장벽을 낮추고 빠른 피드백을 제공하지만, 원작 특유의 장기 생존 및 아이템 수집의 깊은 몰입감이 희석될 수 있습니다."
+          },
+          {
+            "title_ko": "비동기 흔적 탐험 (던전 레거시)",
+            "core_idea_ko": "동일한 규칙의 던전을 탐험하되, 먼저 사망한 다른 플레이어의 '흔적(유령, 유물, 경고 문구)'이 던전 내에 남아서 도움이나 위협이 되는 비동기 소셜 요소가 결합된 로그라이크입니다.",
+            "what_to_keep_ko": "절차적 생성 던전의 무작위성과 생존의 긴장감, 예기치 못한 함정과 몬스터 조우의 재미를 그대로 유지합니다.",
+            "what_to_change_ko": "완벽하게 고립된 싱글플레이 방식에서 벗어나, 다른 플레이어의 사망 좌표와 생존 데이터를 비동기적으로 공유하여 협력 또는 생존 힌트를 얻는 구조로 확장합니다.",
+            "mobile_use_or_play_ko": "던전을 탐험하다가 다른 플레이어가 사망한 묘비를 발견하고, 이를 조사해 유용한 아이템을 획득하거나 해당 위치의 위험한 몬스터 정보를 미리 파악하여 전략을 수정하는 흐름입니다.",
+            "key_features_ko": [
+              "다른 플레이어의 사망 위치 및 데이터 기반 비동기 흔적 시스템",
+              "매일 갱신되는 공유 시드 던전",
+              "유령 처치 또는 구출을 통한 특별 보상 메커니즘"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 저장소나 가벼운 백엔드 서버를 활용해 플레이어의 사망 좌표 데이터를 수집하고 공유하는 API를 구현해야 하므로 서버 연동 지식이 일부 필요합니다.",
+            "strengths_limits_ko": "혼자 하는 던전 탐험에 소소한 커뮤니티성과 리플레이 동기를 부여하지만, 활성화된 유저 풀이 없으면 비동기 시스템의 매력이 반감될 수 있습니다."
+          },
+          {
+            "title_ko": "카드 덱빌딩 그리드 던전 (카드 오브 시렌)",
+            "core_idea_ko": "그리드 기반의 턴제 이동 규칙과 카드 덱빌딩 시스템을 결합하여, 아이템 인벤토리 관리 대신 매 턴 손에 들어오는 행동 카드를 조합해 던전을 헤쳐나가는 전술 게임입니다.",
+            "what_to_keep_ko": "타일 위에서의 위치 선정, 적의 행동 예측, 턴 단위의 전략적 전투라는 공간 전술적 재미를 계승합니다.",
+            "what_to_change_ko": "복잡한 아이템 소지 및 장비 관리 시스템을 제거하고, 이동·공격·방어·특수 능력을 카드 형태로 드로우하고 조합하는 덱빌딩 메커니즘으로 대체합니다.",
+            "mobile_use_or_play_ko": "손에 든 카드 목록에서 이동 카드와 공격 카드를 선택하여 캐릭터를 그리드 상에서 움직이고 적을 공격한 뒤, 턴 종료 시 새 카드를 드로우하는 반복 흐름입니다.",
+            "key_features_ko": [
+              "이동 및 전투 액션을 카드화한 덱빌딩 시스템",
+              "던전 탐험 중 카드 업그레이드 및 덱 커스터마이징",
+              "그리드 타일과 카드 효과의 조합을 통한 시너지 극대화"
+            ],
+            "solo_mvp_and_effort_ko": "카드 UI 시스템과 그리드 턴 로직을 동시에 설계해야 하므로 구현 난이도가 다소 높지만, 정형화된 턴 루프 덕분에 밸런스 테스트와 디버깅은 상대적으로 용이합니다.",
+            "strengths_limits_ko": "현대 모바일 유저들에게 친숙한 덱빌딩 문법을 결합해 전략적 깊이를 더하지만, 전통적인 로그라이크 팬들에게는 원작의 맛이 다소 희석되어 보일 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어인 '초간단 턴제 퍼즐 던전'은 접근성과 가벼운 세션 타임에 집중해 모바일 최적화를 극대화한 반면, 두 번째 '비동기 흔적 탐험'은 고립된 장르에 소셜 상호작용을 더해 리플레이성을 높였으며, 세 번째 '카드 덱빌딩 그리드 던전'은 인벤토리 대신 카드 조합이라는 현대적 문법을 도입해 전략적 깊이를 확장했습니다. 세 아이디어 모두 원작의 턴제/그리드/무작위성이라는 본질을 다채로운 방식으로 변주하고 있습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 '초간단 턴제 퍼즐 던전'은 원작의 핵심인 턴제 그리드 탐험과 무작위성을 유지하면서도 모바일 플랫폼에 맞는 짧은 세션 타임과 낮은 진입 장벽을 제공하여, 1인 개발자가 서버 유지나 복잡한 소셜/카드 밸런싱의 부담 없이 완성도 높은 MVP를 구현하기에 가장 현실적이기 때문입니다.",
+        "next_questions_ko": [
+          "10층 구성의 단기 퍼즐 던전에서 원작의 몰입감을 유지하기 위한 최소한의 성장 요소는 어느 수준이어야 하는가?",
+          "모바일 터치 환경에서 그리드 이동과 아이템/스킬 사용을 유저가 직관적으로 조작할 수 있는 UI 레이아웃은 어떻게 구성할 것인가?",
+          "절차적 맵 생성 시 풀 수 없는 배치나 지나치게 불리한 난이도를 필터링하기 위한 검증 알고리즘은 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-30T07:47:49+09:00",
+      "brief_quota_day": "2026-12-30",
+      "brief_usage": {
+        "promptTokenCount": 1653,
+        "candidatesTokenCount": 2139,
+        "totalTokenCount": 7160,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1653
+          }
+        ],
+        "thoughtsTokenCount": 3368,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:jp.co.spike_chunsoft.shiren",
+        "product_kind": "game",
+        "selected_concept_title_ko": "초간단 턴제 퍼즐 던전 (포켓 시렌)",
+        "project_goal_and_audience_ko": "원작의 로그라이크 전략적 재미를 선호하지만 긴 플레이 타임과 복잡한 육성 요소가 부담스러운 모바일 유저를 위해, 10층 내외의 짧은 세션 속에서 퍼즐적인 탈출 쾌감을 제공하는 숏폼 턴제 퍼즐 던전 게임입니다.",
+        "source_relation_and_difference_ko": "원작의 턴제 그리드 이동, 무작위 맵 생성, 몬스터/아이템 배치라는 핵심 경험은 유지하되, 무한 성장의 하드코어한 생존 구조를 10층 제한의 단기 퍼즐 세션 구조로 개편하여 진입 장벽을 대폭 낮췄습니다.",
+        "core_user_experience_ko": "사용자는 화면 하단의 방향 패드나 스와이프 조작으로 캐릭터를 1칸씩 이동시킵니다. 플레이어가 1칸 움직일 때마다 몬스터도 1칸씩 이동하는 턴제 구조 속에서, 적의 이동 경로를 예측하고 소모성 아이템(돌, 포션 등)을 전략적으로 활용해 제한된 턴 내에 10층의 출구를 찾아 탈출합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "10층 컴팩트 절차적 맵 생성",
+            "user_action_and_behavior_ko": "세션 시작 시 방과 복도가 무작위로 조합된 10층 규모의 맵이 자동 생성되며, 매 판 새로운 지형 구조에서 플레이가 시작되어 신선한 판단을 유도합니다.",
+            "practical_implementation_ko": "간단한 방 분할(BSP) 알고리즘이나 셀룰러 오토마타를 활용하여 10x10 또는 15x15 크기의 소형 타일맵 데이터를 프로시저럴로 생성합니다."
+          },
+          {
+            "feature_ko": "그리드 기반 동기화 턴 매니저",
+            "user_action_and_behavior_ko": "플레이어가 이동하거나 아이템을 사용할 때마다 1턴이 소모되며, 동시에 맵상의 모든 몬스터가 플레이어를 향해 한 칸씩 이동하거나 공격합니다.",
+            "practical_implementation_ko": "TurnManager 클래스를 두어 플레이어 입력 이벤트 발생 시 모든 몬스터 및 환경 객체의 AI 업데이트 함수를 순차적으로 호출하는 중앙 제어 방식을 사용합니다."
+          },
+          {
+            "feature_ko": "제한적 소모성 아이템 상호작용",
+            "user_action_and_behavior_ko": "맵에 떨어진 아이템을 주워 인벤토리에 보관하고, 위기 상황에 투척하거나 사용하여 몬스터를 무력화하고 생존 확률을 높입니다.",
+            "practical_implementation_ko": "아이템 데이터는 ScriptableObject 또는 JSON 구조로 정의하고, 플레이어 인벤토리 배열(Grid Inventory)을 통해 단순 장착 및 사용 효과를 처리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 타이틀 및 던전 선택 화면",
+            "contents_and_actions_ko": "게임 시작 버튼과 간이 랭킹/재화 표시. 터치 시 바로 던전 세션으로 진입."
+          },
+          {
+            "screen_ko": "던전 플레이 화면",
+            "contents_and_actions_ko": "상단에 현재 층수, HP, 인벤토리 요약 표시. 중앙에 2D 타일 그리드 맵과 캐릭터/몬스터 시각화. 하단에 방향 조작 패널(상하좌우 및 대기)과 아이템 사용 버튼 배치."
+          },
+          {
+            "screen_ko": "결과 및 정산 화면",
+            "contents_and_actions_ko": "10층 출구 도달 시 '클리어' 및 획득 점수 표시, 체력 소진 시 '사망' 및 재도전 버튼 제공."
+          }
+        ],
+        "implementation_approach_ko": "Unity 엔진을 활용하여 2D 타일맵(Tilemap) 시스템을 구축합니다. 가벼운 모바일 환경을 위해 무거운 물리 엔진 연산을 배제하고 순수 그리드 좌표(Vector2Int) 기반의 충돌 및 이동 처리를 구현하여 최적화와 안정성을 확보합니다.",
+        "data_and_storage_ko": [
+          "PlayerProfile: 플레이어의 누적 점수 및 해금된 특전 정보를 로컬 PlayerPrefs 또는 JSON 파일로 저장 및 로드.",
+          "DungeonSession: 현재 층의 맵 구조, 몬스터 위치, 아이템 리스트는 세션 진행 중에만 메모리에 유지되며, 층 이동 시 동적으로 재생성."
+        ],
+        "mvp_scope_ko": "5층으로 축소된 단일 던전, 기본 이동 및 턴 처리 로직, 2종의 기본 몬스터 AI, 3종의 소모성 아이템만 포함하여 핵심 퍼즐 탈출 루프가 정상 작동하는지 확인하는 데 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 그리드 이동 및 턴 매니저 구현",
+            "deliverable_and_check_ko": "캐릭터가 터치 패드에 따라 타일 위를 1칸씩 이동하고, 대기 시 턴이 경과하는 기본 프로토타입 동작 확인."
+          },
+          {
+            "stage_ko": "2단계: 절차적 맵 생성 및 몬스터 AI 연동",
+            "deliverable_and_check_ko": "게임 시작 시 무작위 맵이 생성되고, 플레이어 이동에 맞춰 몬스터가 최단 경로로 추적해 오는 로직 검증."
+          },
+          {
+            "stage_ko": "3단계: 아이템 상호작용 및 UI/UX 마감",
+            "deliverable_and_check_ko": "아이템 획득 및 사용 기능, HP 바, 층 이동 및 승리/패배 정산 화면 연결 완료."
+          }
+        ],
+        "possible_extensions_ko": "다양한 특수 능력을 가진 몬스터 추가, 무작위 함정 타일 도입, 일일 제한 퍼즐 모드 및 주간 랭킹 시스템 도입.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 터치 패드나 스와이프 조작 시 오작동이나 피로감이 발생할 수 있으므로, 조작 감도와 인터페이스 배치의 지속적인 테스트 필요.",
+          "퍼즐형 단기 던전으로 축소하는 과정에서 로그라이크 고유의 '예측 불가능한 위기 극복의 재미'가 약화될 위험이 있어 몬스터 배치 확률 조정이 필요함."
+        ],
+        "draft_status_ko": "본 문서는 '초간단 턴제 퍼즐 던전 (포켓 시렌)' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-30T07:48:07+09:00",
+      "plan_quota_day": "2026-12-30",
+      "plan_usage": {
+        "promptTokenCount": 2340,
+        "candidatesTokenCount": 1717,
+        "totalTokenCount": 5769,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2340
+          }
+        ],
+        "thoughtsTokenCount": 1712,
+        "serviceTier": "standard"
+      }
+    },
+    "google:jp.dorasu.apps.monkeyturn5": {
+      "app_key": "google:jp.dorasu.apps.monkeyturn5",
+      "name": "【激J slot】スマスロモンキーターンⅤ",
+      "developer": "株式会社ドラス",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=jp.dorasu.apps.monkeyturn5&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:jp.dorasu.apps.monkeyturn5",
+        "product_kind": "game",
+        "original_experience_ko": "애니메이션 원작의 파치슬로 기기 '스마슬로 몽키ターン V'를 모바일 환경에서 정밀 시뮬레이션하며, 릴 회전 조작과 확률 기반의 시나리오 관리형 AT(Assist Time) 모드 진입, 그리고 상세한 데이터 통계 집계를 제공하는 게임입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 명시 사실로 Android 10.0 이상, Snapdragon 845 및 4GB RAM 이상의 권장 사양이 필요하며, 화면 확대, 데이터 집계, 인앱 결제를 통한 웨이트 컷, 오토 플레이, 강제 역 플래그 등의 기능이 제공됩니다.",
+          "AI 해석 및 한계로 실제 물리 기기의 내부 확률 알고리즘이나 세부 연출의 완벽한 동일성은 스토어 텍스트만으로는 검증할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "14종의 시나리오 관리형 AT 모드와 전개에 따른 몰입감 있는 연출 구조",
+          "플레이어의 누적 데이터 집계 및 분석 기능",
+          "게임 진행을 보조하는 세분화된 편의/매니아 패키지 시스템"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "시나리오 로그: 릴 퀘스트",
+            "core_idea_ko": "파치슬로의 시나리오 관리 메커니즘을 턴제 로그라이크 RPG에 접목하여, 슬롯 릴 회전 결과로 전투 행동과 확률 버프를 결정하는 전략 게임입니다.",
+            "what_to_keep_ko": "14종의 시나리오 전개 방식과 연속 전투의 긴장감, 확률 기반 리소스 관리 요소를 계승합니다.",
+            "what_to_change_ko": "사행성 시뮬레이션을 배제하고, 플레이어가 직접 릴의 속성이나 배치를 조합하여 전략적으로 전투를 풀어나가는 로그라이크 규칙으로 개편합니다.",
+            "mobile_use_or_play_ko": "스테이지 진입 후 릴 회전으로 행동을 결정하고 승리 시 상위 스테이지(바카ンス 모드 등)로 진입합니다.",
+            "key_features_ko": [
+              "커스텀 릴 구성 시스템",
+              "시나리오 기반 연승 보상",
+              "전투 데이터 및 확률 통계 대시보드"
+            ],
+            "solo_mvp_and_effort_ko": "2D UI와 텍스트 기반의 릴 회전 연출, 로컬 데이터베이스를 활용하여 1인 개발이 가능하며 UI 완성도에 개발 공수가 집중됩니다.",
+            "strengths_limits_ko": "장점은 슬롯의 도박성을 전략성으로 바꾼 점이며, 약점은 릴 조작의 손맛을 로그라이크 규칙에 얼마나 직관적으로 녹여내느냐에 대한 검증 필요성입니다."
+          },
+          {
+            "title_ko": "바카ンス 런: 일상 시나리오 페이스메이커",
+            "core_idea_ko": "사용자의 실제 걸음 수나 운동 데이터를 바탕으로 포인트를 적립하고, 이를 소모하여 가상의 레이스 시나리오를 진행하는 헬스케어 동기부여 게임입니다.",
+            "what_to_keep_ko": "포인트 적립 후 전조 모드를 거쳐 상위 보상(바카ンス 모드)으로 이어지는 기대감 조성 흐름을 계승합니다.",
+            "what_to_change_ko": "가상 코인 투입 대신 실제 신체 활동(걸음 수)을 재화 획득 수단으로 변경하여 게임과 일상을 연결합니다.",
+            "mobile_use_or_play_ko": "일상 걸음 수 달성 후 포인트를 획득하고 우출 모드 전조 진입 후 레이스 승리 시 보상을 획득합니다.",
+            "key_features_ko": [
+              "걸음 수 연동 포인트 자동 적립",
+              "레이스 시나리오 전조 시각화",
+              "개인 운동 통계 및 누적 데이터 리포트"
+            ],
+            "solo_mvp_and_effort_ko": "Android Health Connect 연동과 간단한 2D 애니메이션 구현으로 MVP 제작이 가능하며 백그라운드 데이터 처리 안정성이 핵심입니다.",
+            "strengths_limits_ko": "장점은 일상생활과의 높은 연계성이고, 약점은 슬롯 특유의 즉각적인 타격감이나 몰입감을 장기적인 운동 동기로 치환하는 효과 검증입니다."
+          },
+          {
+            "title_ko": "태틱스 보트: 시나리오 그랑프리 매니저",
+            "core_idea_ko": "보트레이스 선수들을 육성하고 관리하며, 레이스 전개 과정을 슬롯의 시나리오 관리 및 확률 시스템으로 풀어낸 스포츠 매니지먼트 게임입니다.",
+            "what_to_keep_ko": "다양한 시나리오 분기와 전반/후반으로 나뉘는 레이스 구조, 연속 승리 시의 보상 극대화 재미를 계승합니다.",
+            "what_to_change_ko": "기계적 슬롯 버튼 입력에서 벗어나, 선수의 컨디션과 장비 튜닝을 관리하고 레이스 중 전략적 개입을 하는 매니지먼트 장르로 재해석합니다.",
+            "mobile_use_or_play_ko": "선수 편성 및 튜닝 후 레이스를 개시하고 전조 관람을 거쳐 레이스 승리 시 연승 보상을 획득합니다.",
+            "key_features_ko": [
+              "시나리오 기반 레이스 전개 엔진",
+              "선수 컨디션 및 장비 세팅 시스템",
+              "시즌별 상세 성적 데이터 집계 보드"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 및 정적 이미지 위주의 시뮬레이션 구조로 설계하여 그래픽 제작 부담을 낮추고 로직 구현에 집중합니다.",
+            "strengths_limits_ko": "장점은 깊이 있는 매니지먼트 재미를 제공하는 점이며, 약점은 레이스 결과의 확률적 과정이 유저에게 납득 가능하게 설계되어야 한다는 점입니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 슬롯의 확률과 연출을 로그라이크 전투에 녹여내어 게임성을 높였으나 조작감의 재해석이 필요하고, 두 번째 아이디어는 실생활 운동과 연계하여 진입장벽을 낮췄으나 즉각적 재미가 약할 수 있으며, 세 번째 아이디어는 원작의 테마(보트레이스)를 살려 매니지먼트 장르로 확장해 높은 연관성을 가집니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작이 가진 보트레이스 테마와 시나리오 관리형 연속 승리의 핵심 재미를 가장 자연스럽게 발전시킬 수 있으며, 모바일 환경에서 전략과 데이터 분석을 즐기는 유저층에게 매력적인 매니지먼트 게임으로 구현 가능성이 높기 때문입니다.",
+        "next_questions_ko": [
+          "레이스 전개 시 유저가 개입할 수 있는 전략적 요소의 적정 비중은 얼마인가?",
+          "시나리오별 확률표와 데이터 집계 기능을 모바일 화면에 직관적으로 배치할 UI 구조는 어떻게 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-30T07:49:47+09:00",
+      "brief_quota_day": "2026-12-30",
+      "brief_usage": {
+        "promptTokenCount": 2448,
+        "candidatesTokenCount": 1640,
+        "totalTokenCount": 7238,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2448
+          }
+        ],
+        "thoughtsTokenCount": 3150,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:jp.dorasu.apps.monkeyturn5",
+        "product_kind": "game",
+        "selected_concept_title_ko": "태틱스 보트: 시나리오 그랑프리 매니저",
+        "project_goal_and_audience_ko": "보트레이스 선수들을 육성하고 관리하며, 레이스 전개 과정을 슬롯의 시나리오 관리 및 확률 시스템으로 풀어낸 스포츠 매니지먼트 게임입니다. 전략적인 육성과 시나리오 기반의 연속 승리 재미를 선호하는 모바일 게이머를 타깃으로 합니다.",
+        "source_relation_and_difference_ko": "원작의 시나리오 관리형 연속 승리 구조와 상세 데이터 집계 시스템을 계승하되, 기계식 슬롯 머신 조작 방식에서 벗어나 선수 장비 튜닝과 전략적 레이스 운영을 담당하는 매니지먼트 장르로 재해석했습니다.",
+        "core_user_experience_ko": "유저는 선수의 컨디션을 조율하고 모터와 프로펠러 등 장비를 세팅한 뒤 레이스를 개시합니다. 시스템은 내부 확률과 시나리오 테이블에 따라 전조 단계(우수 모드 등)와 레이스 결과를 연출하며, 연승에 성공할 경우 큰 폭의 보상과 상위 등급 레이스 진출 기회를 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "시나리오 기반 레이스 전개 엔진",
+            "user_action_and_behavior_ko": "유저가 레이스 출전을 지시하면 시스템이 사전 할당된 시나리오 흐름에 따라 전조 연출과 레이스 승패를 판정하고 결과를 표시합니다. 몰입감 있는 연속 승리 구조를 체감할 수 있습니다.",
+            "practical_implementation_ko": "상태 머신(State Machine)과 가중치 확률 테이블을 활용해 14종의 시나리오 분기를 구현하며, 텍스트와 2D 연출 큐로 경주 상황을 시각화합니다."
+          },
+          {
+            "feature_ko": "선수 컨디션 및 장비 세팅 시스템",
+            "user_action_and_behavior_ko": "유저는 보유한 자원을 소모해 선수의 체중, 피로도 컨디션을 관리하고 모터 성능을 튜닝합니다. 세팅 결과가 레이스 승률 보정에 직접 반영됩니다.",
+            "practical_implementation_ko": "간단한 수치 연산 모델을 적용하여 장비 부품별 스탯 상승치를 계산하고, 로컬 데이터 객체에 실시간 반영합니다."
+          },
+          {
+            "feature_ko": "시즌 성적 및 데이터 집계 보드",
+            "user_action_and_behavior_ko": "레이스 출전 횟수, 승률, 누적 상금 및 획득한 시나리오 이력을 한눈에 확인하여 다음 육성 방향을 결정합니다.",
+            "practical_implementation_ko": "로컬 저장소(SQLite 또는 JSON 기반 SharedPreferences)에 유저의 플레이 기록을 구조화하여 저장하고 통계 지표로 가공합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드",
+            "contents_and_actions_ko": "현재 육성 중인 선수 상태, 보유 자원, 최근 성적 요약 표시. 레이스 출전 및 육성 메뉴로 이동 가능."
+          },
+          {
+            "screen_ko": "장비 튜닝 및 컨디션 관리 화면",
+            "contents_and_actions_ko": "모터 성능 강화 및 컨디션 조절 메뉴. 자원을 소모하여 능력치를 보정하고 레이스 준비 완료."
+          },
+          {
+            "screen_ko": "레이스 전개 및 결과 화면",
+            "contents_and_actions_ko": "전조 모드 연출 후 레이스 진행 상황을 텍스트와 애니메이션으로 중계. 승리 시 보상 정산 및 연승 화면으로 전환."
+          }
+        ],
+        "implementation_approach_ko": "2D UI와 텍스트 중심의 시뮬레이션에 적합한 Unity 엔진 또는 크로스플랫폼 프레임워크를 선택합니다. 무거운 3D 그래픽 리소스 없이 스프라이트와 UI 컴포넌트만으로 구성하여 1인 개발 시 리소스 제작 부담을 최소화하고 로직 안정성에 집중합니다.",
+        "data_and_storage_ko": [
+          "PlayerData: 유저 보유 자원, 소유 장비 부품 목록을 관리하며 세션 종료 시 로컬에 저장합니다.",
+          "RacerData: 선수의 ID, 현재 컨디션, 보정 스탯, 누적 성적 필드를 포함하며 육성 시마다 갱신됩니다.",
+          "RaceScenario: 현재 진행 중인 시나리오의 단계, 잔여 레이스 횟수, 승률 보정값을 상태 객체로 유지합니다."
+        ],
+        "mvp_scope_ko": "단일 선수의 기본 장비 튜닝, 3가지 핵심 시나리오 기반 레이스 전개 루프, 그리고 간소화된 데이터 집계 보드만 구현합니다. 화려한 연출을 제외하고 핵심 매니지먼트와 시나리오 확률 루프의 재미가 성립하는지 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터 구조 및 상태 머신 설계",
+            "deliverable_and_check_ko": "선수 스탯, 장비 보정치, 시나리오 분기 확률 테이블의 데이터 모델을 작성하고 기본 로직이 정상 작동하는지 유닛 테스트로 확인합니다."
+          },
+          {
+            "stage_ko": "2단계: 메인 UI 및 육성/세팅 화면 구현",
+            "deliverable_and_check_ko": "선수 컨디션 관리와 부품 튜닝 화면을 구축하여 유저 조작에 따라 스탯이 정상적으로 변경되는지 확인합니다."
+          },
+          {
+            "stage_ko": "3단계: 레이스 시뮬레이션 및 연출 연동",
+            "deliverable_and_check_ko": "레이스 시작 시 전조 모드와 승패 판정 로직을 연결하고, 결과에 따른 보상 지급 흐름을 테스트합니다."
+          },
+          {
+            "stage_ko": "4단계: 데이터 집계 및 저장/로드 연동",
+            "deliverable_and_check_ko": "로컬 DB 저장 기능을 구현하여 앱 재시작 후에도 플레이 데이터가 유지되는지 검증합니다."
+          }
+        ],
+        "possible_extensions_ko": "상위 등급 레이스인 '블루오션 그랜드슬람' 모드 추가, 특수 전술 장비 해금 시스템, 자동 플레이 및 절전 기능 도입",
+        "risks_and_open_decisions_ko": [
+          "레이스의 확률적 과정과 시나리오 전개가 유저에게 단순한 무작위성이 아니라 전략의 결과로 체감되도록 밸런스 조율이 필요합니다.",
+          "텍스트와 정적 UI 위주의 진행이 자칫 단조로워질 수 있으므로, 전조 연출의 시각적 피드백 강화 방안을 추후 검토해야 합니다.",
+          "원작의 상세 확률 모델은 공개되지 않았으므로 독창적인 매니지먼트 확률 곡선을 적용하여 테스트해야 합니다."
+        ],
+        "draft_status_ko": "본 문서는 '태틱스 보트: 시나리오 그랑프리 매니저'의 구현을 위한 개발 설계 초안이며, 실제 플레이테스트나 성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-30T07:50:02+09:00",
+      "plan_quota_day": "2026-12-30",
+      "plan_usage": {
+        "promptTokenCount": 3015,
+        "candidatesTokenCount": 1793,
+        "totalTokenCount": 6576,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3015
+          }
+        ],
+        "thoughtsTokenCount": 1768,
+        "serviceTier": "standard"
+      }
     }
   }
 }

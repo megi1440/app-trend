@@ -21206,6 +21206,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-29"
+    },
+    "apple:1485756576": {
+      "app_key": "apple:1485756576",
+      "name": "Reframe: Drink Less & Thrive",
+      "developer": "Glucobit Inc.",
+      "source": "apple",
+      "country": "US",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/us/app/reframe-drink-less-thrive/id1485756576?uo=2",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:59:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Reframe is the #1 alcohol reduction app, built to help you drink less and live more. Whether your goal is to cut back or quit drinking entirely, Reframe’s neuroscience approach can help you change the way alcohol shows up in your life. With a core 160-day, evidence-based, education program, progress tracking, a private community, and a multitude of tools (think meditations, games, and more!), you’ve got everything you need to change your relationship with booze at the click of a button. Need extra support? Uplevel your alcohol-free or alcohol-reduction journey with Reframe’s premium Thrive Coaching and get 1:1 access to a certified recovery coach, live coaching calls, and exclusive video content. Try Reframe FREE for 7 days, and Reframe the way you think and drink. SUBSCRIPTION AND PRICING TERMS Reframe currently offers auto-renewing subscriptions for accessing the app. Payment will be charged to iTunes Account at confirmation of purchase. Account will be charged for renewal 24-hours prior to the end of the current payment period. Prices listed in the app are USD and may differ outside of the United States, depending on country of residence. You may turn off auto-renew at any time by accessing your iTunes account settings. Payment must be canceled at least 24 hours prior to renewal. To read Reframe’s terms of use & privacy policy, please visit: https://www.theglucobit.com/terms-of-use and https://www.theglucobit.com/privacy For more information or feedback, please contact us at support@reframeapp.com",
+      "analysis": {
+        "app_key": "apple:1485756576",
+        "summary_ko": "알코올 섭취를 줄이거나 금주를 목표로 하는 사용자를 위한 행동 변화 지원 앱입니다. 신경과학적 접근을 바탕으로 한 160일 교육 프로그램과 진행 상황 추적 기능을 제공합니다. 커뮤니티와 명상, 게임 등 다양한 도구를 통해 사용자의 습관 개선을 돕습니다.",
+        "features_ko": [
+          "160일간의 증거 기반 교육 프로그램을 제공하여 금주를 지원합니다.",
+          "사용자의 알코올 섭취 습관을 기록하고 진행 상황을 추적합니다.",
+          "명상, 게임 등 습관 변화를 돕는 다양한 보조 도구를 포함합니다.",
+          "사용자 간의 경험을 공유할 수 있는 비공개 커뮤니티를 운영합니다.",
+          "프리미엄 구독 시 전문가와의 1:1 코칭 및 라이브 세션을 제공합니다."
+        ],
+        "noteworthy_ko": "행동 심리학과 신경과학을 앱의 핵심 로직으로 결합한 점이 흥미롭습니다. 개인 개발자 입장에서는 사용자의 습관 변화를 데이터로 시각화하고, 장기적인 동기 부여를 유지하는 콘텐츠 설계가 핵심 과제가 될 것으로 추정됩니다.",
+        "development_ko": "콘텐츠 중심 앱으로, 체계적인 교육 커리큘럼 구성과 사용자 데이터 기록 시스템이 중요합니다. 1:1 코칭 기능은 외부 화상 회의 API 연동이 필요하며, 보안 및 개인정보 보호가 매우 중요합니다. 테스트 시 사용자의 장기적인 참여를 유도하는 알림 및 보상 시스템의 밸런스 조정이 필요합니다.",
+        "idea_ko": "사용자의 금주 일수를 시각화하여 나무가 자라는 모습으로 보여주는 등, 시각적 보상을 강화한 습관 관리 아이디어.",
+        "highlights_ko": [
+          "신경과학적 접근을 통해 단순한 기록을 넘어 습관의 근본적인 변화를 유도합니다.",
+          "교육, 커뮤니티, 코칭 등 다각적인 지원 체계를 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "사용자 습관 기록 데이터베이스",
+          "일일 교육 콘텐츠 전달 시스템",
+          "진행 상황 시각화 대시보드",
+          "푸시 알림 기반 동기 부여 시스템",
+          "사용자 커뮤니티 게시판"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "단순 기능 구현보다 사용자의 행동 변화를 이끌어낼 교육 콘텐츠의 질과 장기적인 사용자 유지 전략이 훨씬 중요하기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "금주 일수 기록 및 대시보드",
+            "일일 체크리스트 및 알림",
+            "사용자 기록 저장 기능"
+          ],
+          "defer": [
+            "1:1 실시간 코칭 시스템",
+            "커뮤니티 기능",
+            "복잡한 게임 요소"
+          ],
+          "risks": [
+            "사용자의 개인 건강 정보 유출 위험",
+            "콘텐츠의 지속적인 업데이트 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "절약 금액 시각화",
+            "concept": "술을 마시지 않음으로써 절약한 비용을 사용자가 원하는 목표(예: 여행, 물건)와 연결하여 시각적으로 보여줍니다.",
+            "first_step": "금주 일수와 평균 음주 비용을 곱하여 절약 금액을 계산하는 로직 구현."
+          },
+          {
+            "title": "갈망 해소 5분 명상",
+            "concept": "술을 마시고 싶은 충동이 들 때 즉시 실행할 수 있는 5분 내외의 짧은 명상 가이드를 제공합니다.",
+            "first_step": "오디오 재생 기능과 타이머를 결합한 간단한 명상 플레이어 제작."
+          }
+        ],
+        "recommendation_ko": "사용자의 행동 변화를 유도하는 UX 설계와 데이터 시각화 기법을 배우기에 좋습니다. 다만, 의료적 성격이 강하므로 전문적인 콘텐츠 확보가 필수적입니다.",
+        "source_limitations_ko": "소개문에는 신경과학적 접근의 구체적인 근거 자료나 교육 콘텐츠의 상세 내용이 없습니다. 결제 및 구독 시스템의 기술적 구현 방식은 확인되지 않았습니다.",
+        "name": "Reframe: Drink Less & Thrive",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/reframe-drink-less-thrive/id1485756576?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
+    },
+    "google:com.wondersquad.monbp": {
+      "app_key": "google:com.wondersquad.monbp",
+      "name": "벽돌깨기 기사단",
+      "developer": "Wondersquad",
+      "source": "google",
+      "country": "KR",
+      "category": "game_strategy",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.wondersquad.monbp&hl=ko&gl=KR",
+      "data_date": "2026-12-30",
+      "analysed_at": "2026-12-30T06:59:42+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "공주가 성벽에서 기다립니다. 각도를 맞춰 기사단을 발사하고, 왕국으로 몰려오는 몬스터 블록을 물리치세요. 벽에 튕겨 적진 깊숙이 파고들거나, 한 번의 돌격으로 여러 블록을 공략할 수 있어요. • 궤적을 미리 보고 벽을 활용할 각도를 찾으세요. • 기사들을 모아 기사단을 키우고 더 많은 기사와 함께 돌격하세요. • 숲과 얼음 전장을 지나 거대한 보스에게 도전하세요. • 적이 몰려올 때는 메테오로 전세를 뒤집으세요. ---- 개발자 연락처 : (주)원더스쿼드 강남구 테헤란로70길 12, 402호 N108호(대치동, H 타워) 강남구, 서울특별시 06193 South Korea 689-87-00541 제2017-서울강남-00149호 서울시/강남구청",
+      "analysis": {
+        "app_key": "google:com.wondersquad.monbp",
+        "summary_ko": "각도를 조절하여 기사단을 발사하고 몬스터 블록을 물리치는 벽돌깨기 방식의 게임입니다. 벽에 튕기는 물리 효과를 활용해 적진을 공략하며, 기사단을 수집하고 성장시킬 수 있습니다. 보스전과 메테오 같은 특수 스킬을 통해 전략적인 플레이가 가능합니다.",
+        "features_ko": [
+          "발사 궤적을 미리 확인하여 정확한 각도로 기사단을 발사합니다.",
+          "벽에 튕기는 물리 효과를 활용해 적 블록을 효율적으로 제거합니다.",
+          "다양한 기사를 수집하여 기사단 규모를 확장하고 공격력을 강화합니다.",
+          "숲과 얼음 등 다양한 전장에서 보스 몬스터와 전투를 벌입니다.",
+          "위기 상황에서 메테오 스킬을 사용하여 전세를 역전시킬 수 있습니다."
+        ],
+        "noteworthy_ko": "고전적인 벽돌깨기 장르에 기사단 수집과 성장 요소를 결합한 점이 특징입니다. 물리 엔진을 활용한 궤적 계산과 다수의 오브젝트가 충돌할 때 발생하는 연산 처리가 개발 관점에서 흥미로운 부분입니다.",
+        "development_ko": "물리 엔진(2D)을 활용한 충돌 판정과 궤적 예측 시스템 구현이 핵심입니다. 콘텐츠 제작은 기사 캐릭터의 디자인과 스테이지별 블록 배치에 집중됩니다. 테스트 시 다수의 오브젝트가 동시에 충돌할 때의 프레임 드랍을 방지하는 최적화 작업이 중요합니다.",
+        "idea_ko": "기사단마다 고유한 물리 속성(예: 튕김이 적은 돌 기사, 속도가 빠른 바람 기사)을 부여하여 전략적 선택지를 넓히는 아이디어.",
+        "highlights_ko": [
+          "단순한 벽돌깨기를 넘어 기사단 성장이라는 RPG 요소를 도입했습니다.",
+          "궤적 예측 기능을 통해 초보자도 쉽게 각도를 계산할 수 있습니다."
+        ],
+        "systems_ko": [
+          "2D 물리 충돌 시스템",
+          "발사 궤적 예측 및 렌더링 시스템",
+          "캐릭터 수집 및 성장 데이터 관리",
+          "스테이지 레벨 디자인 시스템",
+          "스킬 효과 및 이펙트 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 기본적인 게임 로직은 구현하기 쉬우나, 다수의 오브젝트가 상호작용할 때의 최적화와 게임 밸런스 조정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "발사 각도 조절 및 발사 기능",
+            "벽 및 블록 충돌 물리 로직",
+            "기본 스테이지 구성"
+          ],
+          "defer": [
+            "캐릭터 수집 및 성장 시스템",
+            "보스전 특수 패턴",
+            "메테오 스킬"
+          ],
+          "risks": [
+            "물리 연산 오차로 인한 버그 발생",
+            "반복적인 플레이의 지루함"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "속성 상성 벽돌깨기",
+            "concept": "기사단과 블록에 불, 물, 풀 속성을 부여하여 상성에 따라 데미지가 달라지는 규칙을 추가합니다.",
+            "first_step": "충돌 시 오브젝트의 속성을 비교하여 데미지를 계산하는 로직 구현."
+          },
+          {
+            "title": "퍼즐형 벽돌깨기",
+            "concept": "제한된 발사 횟수 내에 모든 블록을 제거해야 하는 퍼즐 모드를 추가합니다.",
+            "first_step": "발사 횟수 카운트 시스템과 스테이지 클리어 판정 로직 구현."
+          }
+        ],
+        "recommendation_ko": "2D 물리 엔진의 활용법과 게임 밸런스 설계의 기초를 배우기에 매우 좋습니다. 캐주얼 게임 개발을 시작하는 분들에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 게임 내 재화 시스템, 광고 연동, 혹은 인앱 결제 구조에 대한 정보가 없습니다. 물리 엔진의 구체적인 설정값은 알 수 없습니다.",
+        "name": "벽돌깨기 기사단",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.wondersquad.monbp&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-30"
     }
   }
 }

@@ -40548,6 +40548,183 @@
         "thoughtsTokenCount": 2796,
         "serviceTier": "standard"
       }
+    },
+    "apple:6762497538": {
+      "app_key": "apple:6762497538",
+      "name": "prism - 集中タイマーとアプリロック",
+      "developer": "TOMORO OHASHI",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/prism-%E9%9B%86%E4%B8%AD%E3%82%BF%E3%82%A4%E3%83%9E%E3%83%BC%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%83%AD%E3%83%83%E3%82%AF/id6762497538",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6762497538",
+        "product_kind": "app",
+        "original_experience_ko": "prism은 사용자가 방해 요소를 차단하기 위해 집중 타이머를 실행하고, OS 수준의 앱 잠금을 연동하여 몰입 환경을 강제하는 동시에, 레벨업·랭크 시스템, 가상 자습실, 타임라프스 기록을 통해 생산성 유지 과정을 시각화하고 동기를 부여하는 모바일 생산성 앱 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 iOS 스크린타임 API를 활용해 선택한 앱을 잠그고 타이머 종료 시 해제하는 핵심 기능을 제공합니다.",
+          "일간/주간/월간 집중 시간 그래프, 연속 일수 기록, 레벨 및 랭크 시스템, 자습실(공간 및 친구 기능)이 포함되어 있습니다.",
+          "월간/연간 구독 및 일회성 구매(買い切り) 모델과 다양한 프리미엄 커스텀 기능이 명시되어 있습니다.",
+          "서버 아키텍처, 실시간 동기화의 구체적 기술 스택, 결제 모듈의 내부 구현 방식은 스토어 텍스트만으로는 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "디지털 디톡스를 위한 물리적/시스템적 앱 차단: 타이머와 앱 잠금을 결합하여 단순 의지력에만 의존하지 않는 구조.",
+          "사회적 연결감(가상 자습실): 혼자 하는 공부나 작업의 외로움을 줄이기 위해 다른 사람들과 함께 몰입하는 공간 제공.",
+          "게이미피케이션 요소: 집중 시간이 경험치, 레벨, 랭크, 연속 기록으로 치환되어 성취감을 시각화하는 방식."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "모먼트 트립: 포커스 저니 (Moment Trip)",
+            "core_idea_ko": "단순한 타이머 숫자 대신, 무단위의 집중 시간을 가상의 여행 노선(기차, 비행기, 우주선) 이동 거리로 치환하여 몰입할수록 새로운 풍경과 랜드마크가 언락되는 스토리텔링형 생산성 앱입니다.",
+            "what_to_keep_ko": "타이머 연동 앱 차단 기능과 '이동 수단 탑승' 메타포를 계승하여 집중을 하나의 여정으로 인식하게 만듭니다.",
+            "what_to_change_ko": "지루한 랭크 점수판 대신 절차적 생성(Procedural) 2D 풍경과 맵 탐험 요소를 결합해 집중 시간에 따라 세계가 확장되는 시각적 보상을 제공합니다.",
+            "mobile_use_or_play_ko": "사용자가 목적지(예: 도쿄-오사카 노선)를 선택하고 집중 타이머를 시작하면 방해 앱이 차단되며, 화면 속 캐릭터의 이동 애니메이션이 진행되고, 완료 시 새로운 지역과 오디오 로그가 해제됩니다.",
+            "key_features_ko": [
+              "집중 시간에 비례해 전진하는 실시간 맵 탐험 엔진",
+              "집중도에 따라 변화하는 동적 앰비언트 사운드스케이프",
+              "완료된 여정을 기록하고 공유하는 인터랙티브 타임라인 엽서"
+            ],
+            "solo_mvp_and_effort_ko": "Android UsageStatsManager를 활용한 앱 차단, 로컬 SQLite 기록 관리, Canvas 기반의 심플한 2D 이동 애니메이션 구현. 1인 개발 시 백엔드 부하를 최소화하고 클라이언트 중심 구조로 구현 가능합니다.",
+            "strengths_limits_ko": "시각적 몰입감과 감성적 보상이 커서 지속 사용 동기가 높지만, 게임화 요소가 과도해지면 실제 업무/학습 효율보다 게임 진행에 치우칠 위험이 있습니다."
+          },
+          {
+            "title_ko": "포커스 길드: 협동 퀘스트 보드 (Focus Guild)",
+            "core_idea_ko": "개인의 집중 시간을 소규모 팀 단위의 프로젝트 자원으로 전환하여, 방해 앱 차단과 타이머 누적으로 가상의 퀘스트나 업무 칸반 보드를 함께 완수하는 협업형 생산성 앱입니다.",
+            "what_to_keep_ko": "자습실과 친구 기능 등 다인원 참여 요소를 계승하여 고립감을 해소하고 상호 책임감을 부여합니다.",
+            "what_to_change_ko": "단순한 랭킹 경쟁에서 벗어나, 팀원들이 각자의 집중 시간을 모아 공통의 과제를 해결하는 협동 RPG/업무 관리 구조로 전환합니다.",
+            "mobile_use_or_play_ko": "사용자가 오늘 처리할 태스크를 등록하고 타이머를 켜면 팀원들에게 '작업 중' 상태가 공유되며, 집중한 시간만큼 길드 자원이 적립되어 공동 목표 단계가 상승합니다.",
+            "key_features_ko": [
+              "개인 포커스 타임을 팀 자원으로 변환하는 기여도 엔진",
+              "칸반 보드와 결합된 실시간 타이머 세션",
+              "동료의 방해 앱 차단 상태를 공유하는 안심 피드백 알림"
+            ],
+            "solo_mvp_and_effort_ko": "Firebase Realtime Database 또는 가벼운 REST API를 통한 방 상태 동기화, 로컬 타이머와 OS 앱 차단 권한 연동. 네트워크 동기화 처리로 인해 원본보다 개발 난도가 약간 높습니다.",
+            "strengths_limits_ko": "스터디 그룹이나 원격 근무 팀에서 강력한 연대감을 형성하지만, 팀원 간 일정 조율이 맞지 않으면 사용률이 급감할 수 있습니다."
+          },
+          {
+            "title_ko": "리듬 포커스: 센서리 스튜디오 (Rhythm Focus)",
+            "core_idea_ko": "엄격한 앱 차단 대신 신체적·감각적 피로도 관리에 집중하여, 사용자의 스마트폰 미사용 패턴과 가속도 센서 움직임을 감지해 맞춤형 브리딩(호흡) 및 사운드 환경을 제공하는 생체 리듬형 집중 앱입니다.",
+            "what_to_keep_ko": "집중 리셋 기능과 타이머 기반의 명확한 세션 기록 구조를 계승합니다.",
+            "what_to_change_ko": "강압적인 앱 잠금으로 인한 반발심을 줄이고, 센서와 인터랙션을 통한 부드러운 주의 환기 및 사운드 테라피로 집중 흐름을 유도합니다.",
+            "mobile_use_or_play_ko": "사용자가 작업 유형을 선택하고 타이머를 작동하면, 몰입도가 떨어지는 타이밍에 기기 가속도나 터치 주기를 분석하여 가벼운 호흡 가이드나 환경음 전환 피드백을 제공합니다.",
+            "key_features_ko": [
+              "스마트폰 미작동 패턴 기반 맞춤형 브레이크 제안",
+              "주변 소음과 매칭되는 제너레이티브 사운드 믹서",
+              "피로도 및 집중 효율성 주간 히트맵 분석"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 오디오 재생 엔진, 센서 데이터 수집 모듈, 차트 라이브러리 연동. 외부 서버 의존도가 낮아 1인 개발 완성도가 높습니다.",
+            "strengths_limits_ko": "통제보다 자율성을 중시하는 사용자에게 매력적이지만, 엄격한 앱 차단이 없어 철저한 강제성을 원하는 사용자에게는 효과가 약할 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(모먼트 트립)는 개인의 성취감과 감성적 비주얼 보상에 초점을 맞추며, 두 번째 아이디어(포커스 길드)는 사회적 연대와 협업에, 세 번째 아이디어(리듬 포커스)는 감각적 피로 완화와 자율성에 중점을 둡니다. 세 안 모두 원본의 '집중+기록' 뼈대를 유지하되, 차단 방식과 동기 부여 메커니즘을 차별화했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "모먼트 트립(1안)은 1인 개발 환경에서 백엔드 동기화 복잡성을 줄이면서도, 원본이 가진 '탑승' 메타포를 가장 독창적이고 시각적인 즐거움으로 확장할 수 있어 모바일 사용자에게 신선한 매력과 높은 완성도를 동시에 제공할 수 있습니다.",
+        "next_questions_ko": [
+          "Android 환경에서 UsageStatsManager 및 접근성 서비스를 활용할 때 사용자 권한 획득 마찰을 최소화할 수 있는 UX 디자인 방안은 무엇인가?",
+          "캐릭터 이동 애니메이션과 맵 생성 로직이 배터리 소모에 미치는 영향을 어떻게 최소화할 것인가?",
+          "단순 타이머 도구와 게임/탐험 요소의 비중 균형을 어떻게 잡을 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-30T07:47:08+09:00",
+      "brief_quota_day": "2026-12-30",
+      "brief_usage": {
+        "promptTokenCount": 2205,
+        "candidatesTokenCount": 2152,
+        "totalTokenCount": 6870,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2205
+          }
+        ],
+        "thoughtsTokenCount": 2513,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6762497538",
+        "product_kind": "app",
+        "selected_concept_title_ko": "모먼트 트립: 포커스 저니 (Moment Trip)",
+        "project_goal_and_audience_ko": "스마트폰 중독을 방지하고 공부나 업무 집중도를 높이기 위해, 지루한 타이머 시간을 가상의 여행 노선(기차, 비행기 등) 이동 거리로 치환하여 몰입감을 주는 생산성 앱입니다. 단순한 의지력 소모에 의존하지 않고 시각적·감성적 보상(새로운 풍경, 랜드마크 엽서)을 제공하여 지속적인 디지털 디톡스 습관을 형성하려는 학생과 직장인을 타깃으로 합니다.",
+        "source_relation_and_difference_ko": "원본에서 유지한 핵심 경험은 타이머 작동과 연동된 방해 앱 차단 메커니즘이며, 새로운 개선 요소는 지루한 수치형 랭크 대신 집중 시간에 따라 2D 맵과 풍경이 확장되는 '여행 노선 메타포'와 절차적 시각 보상 시스템입니다.",
+        "core_user_experience_ko": "사용자는 메인 화면에서 원하는 여행 노선(예: 도쿄-오사카 기차 노선)과 차단할 방해 앱 목록을 선택합니다. 타이머를 시작하면 백그라운드 서비스가 구동되어 선택된 방해 앱의 실행을 제한하고, 화면 내 캐릭터와 이동 수단이 집중 시간에 비례하여 맵 위를 전진합니다. 타이머 종료 시 도달한 랜드마크의 풍경 일러스트와 엽서가 수집되며 로컬 DB에 기록됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "실시간 집중 타이머 및 방해 앱 차단 모듈",
+            "user_action_and_behavior_ko": "사용자가 타이머 시간을 설정하고 시작 버튼을 누르면 즉시 방해 앱 리스트가 차단되며, 타이머 진행률에 따라 화면의 이동 수단 애니메이션이 전진합니다. 타이머 종료 시 차단이 자동 해제됩니다.",
+            "practical_implementation_ko": "Android Foreground Service와 CountDownTimer를 조합하여 정확한 타이머를 유지하고, AccessibilityService 또는 UsageStatsManager를 활용해 지정된 앱 실행 시 홈 화면으로 강제 전환하는 방식으로 구현합니다."
+          },
+          {
+            "feature_ko": "가상 여행 노선 및 시각적 진행 렌더링",
+            "user_action_and_behavior_ko": "집중 시간에 따라 노선 맵 상의 캐릭터 위치가 업데이트되며, 마일스톤 도달 시 새로운 배경 풍경과 랜드마크 엽서가 해제되어 시각적 성취감을 제공합니다.",
+            "practical_implementation_ko": "Jetpack Compose의 Canvas를 활용해 선형 경로와 캐릭터 아이콘을 가볍게 렌더링하고, 집중 누적 시간에 따른 백분율 값으로 좌표를 동적으로 계산합니다."
+          },
+          {
+            "feature_ko": "로컬 여정 기록 보관함",
+            "user_action_and_behavior_ko": "완료한 집중 세션과 획득한 엽서, 누적 이동 거리를 갤러리 형태로 확인하고 과거의 성취를 되돌아봅니다.",
+            "practical_implementation_ko": "Room DB를 사용하여 집중 세션 로그(시작일시, 소요시간, 노선 ID, 획득 엽서 목록)를 기기 내에 안전하게 저장하고 가볍게 쿼리합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "노선 선택 및 홈 화면",
+            "contents_and_actions_ko": "현재 여권 상태 및 누적 거리 표시, 여행 노선 선택 카드 뷰, 차단할 앱 선택 모달 호출, '여행 시작' 버튼 제공."
+          },
+          {
+            "screen_ko": "실시간 집중(이동) 화면",
+            "contents_and_actions_ko": "남은 타이머 시간 카운트다운, 이동 수단이 맵을 따라 전진하는 애니메이션, 집중 포기(리셋) 버튼 배치."
+          },
+          {
+            "screen_ko": "여정 완료 및 엽서 갤러리 화면",
+            "contents_and_actions_ko": "도착한 랜드마크 엽서 일러스트 팝업, 획득한 거리 통계 요약, 홈 화면 복귀 기능 제공."
+          }
+        ],
+        "implementation_approach_ko": "Android 네이티브 환경(Kotlin, Jetpack Compose)을 채택합니다. 선언형 UI를 통해 복잡한 애니메이션 상태 관리를 단순화하고, Android 시스템 서비스(Foreground Service, UsageStats)와 원활하게 연동하기 위해서입니다. 외부 서버 없이 클라이언트 중심 로컬 DB 구조로 설계하여 1인 개발 시 백엔드 유지보수 부담을 최소화합니다.",
+        "data_and_storage_ko": [
+          "FocusSession 객체: sessionId (Long, PK), routeId (String), durationSeconds (Int), timestamp (Long). 타이머 종료 시점에 Room DB에 INSERT.",
+          "UserPassport 객체: totalDistanceKm (Float), unlockedLandmarks (String CSV). 앱 실행 시 로드, 세션 종료 시 업데이트 및 저장.",
+          "BlockedAppList 객체: packageName (String), isBlocked (Boolean). 설정 화면에서 사용자가 토글할 때마다 Room 또는 SharedPreferences에 저장."
+        ],
+        "mvp_scope_ko": "단일 노선(기차 여행) 선택 기능, 고정 25분/사용자 지정 타이머, 기본 앱 차단(AccessibilityService 기반 홈 전환), 간단한 2D 선형 이동 애니메이션, 로컬 기록 저장을 MVP 범위로 설정합니다. 소셜 자습실이나 복잡한 멀티플레이어 기능은 제외하여 혼자서 집중하고 여행 풍경을 해제하는 핵심 가치 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 셋업 및 앱 차단 권한 프로토타입",
+            "deliverable_and_check_ko": "Compose 기반 기본 UI 뼈대 구축 및 AccessibilityService/UsageStats를 이용해 특정 패키지 앱 실행 시 홈으로 튕겨내는 기능 구현 여부 확인."
+          },
+          {
+            "stage_ko": "2단계: 타이머 및 2D 맵 이동 애니메이션 구현",
+            "deliverable_and_check_ko": "Foreground Service 기반의 백그라운드 타이머와 Canvas를 활용한 캐릭터 이동선 표현 연동 검증."
+          },
+          {
+            "stage_ko": "3단계: Room DB 기록 및 엽서 갤러리 연동",
+            "deliverable_and_check_ko": "집중 종료 시 데이터 저장, 통계 및 해제된 랜드마크 엽서 리스트업 화면 구현 및 정상 작동 확인."
+          }
+        ],
+        "possible_extensions_ko": "향후 비행기, 우주선 등 다양한 테마의 노선 추가, 잔잔한 백색소음 환경음 재생 기능, 친구와 함께 같은 노선을 달리는 비동기 레이싱 및 공유 기능 확장.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전별(특히 Android 11 이상) 백그라운드 제한 및 권한 정책에 따른 앱 차단 안정성 리스크 -> 실제 기기 테스트를 통해 예외 처리 보완 필요",
+          "과도한 게임화 요소가 실제 학습/업무 생산성에 방해가 될 가능성 -> 사용자 피드백을 통해 애니메이션 속도 및 방해 요소 조절 검토",
+          "서버 부재로 인한 기기 변경 시 데이터 백업 불가 문제 -> 향후 로컬 JSON 내보내기/가져오기 기능 도입 검토 과제"
+        ],
+        "draft_status_ko": "본 문서는 모먼트 트립(Moment Trip) 기획을 바탕으로 작성된 1인 개발 설계 초안이며, 실제 코드 구현, 기기별 권한 테스트, 성능 최적화가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2026-12-30T07:47:25+09:00",
+      "plan_quota_day": "2026-12-30",
+      "plan_usage": {
+        "promptTokenCount": 2927,
+        "candidatesTokenCount": 1905,
+        "totalTokenCount": 7637,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2927
+          }
+        ],
+        "thoughtsTokenCount": 2805,
+        "serviceTier": "standard"
+      }
     }
   }
 }
