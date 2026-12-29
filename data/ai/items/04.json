@@ -22011,6 +22011,95 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-28"
+    },
+    "apple:6754545818": {
+      "app_key": "apple:6754545818",
+      "name": "Last Light: Wasteland",
+      "developer": "BINGCHUAN NETWORK (HONG KONG) COMPANY LIMITED",
+      "source": "apple",
+      "country": "US",
+      "category": "game_strategy",
+      "detail_url": "https://apps.apple.com/us/app/last-light-wasteland/id6754545818?uo=2",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:23:48+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "In a world ravaged by the undead, where humanity's last embers flicker in the shadows of ruin, will you rise as the architect of mankind's final stand? Welcome to Last Light – the ultimate test of strategy and will in the face of annihilation. Build & Defend Establish your stronghold in the heart of the apocalypse. Construct fortified walls, set up vital resource stations, and develop advanced technologies to withstand the relentless tide of the undead. Every building you raise and every defense you reinforce could mean the difference between survival and extinction. Manage & Adapt Take command of a community of survivors—each with unique skills, traits, and burdens. Assign roles, manage morale, and make life-or-death decisions to keep your sanctuary running. But beware: in this broken world, danger doesn’t only come from the outside. Explore & Reclaim Send expeditions into the ruins of the old world. Scavenge for supplies, uncover hidden lore, and encounter other survivors—some willing to trade, others to betray. Expand your influence, reclaim lost territories, and uncover the dark secrets behind the outbreak. Alliance & Domination Forge alliances with players worldwide. Coordinate attacks, share resources, and unite to conquer zombie hordes and enemy factions. Together, you can rebuild not just a shelter—but a new civilization. The end of the world is only the beginning. Will you merely survive… or will you lead humanity into a new dawn?",
+      "analysis": {
+        "app_key": "apple:6754545818",
+        "summary_ko": "Last Light: Wasteland는 좀비로 황폐해진 세상에서 생존자를 이끌고 기지를 건설하는 전략 게임입니다. 사용자는 자원을 수집하고 방어 시설을 구축하며 좀비와 적대 세력으로부터 생존해야 합니다. 전 세계 플레이어와 동맹을 맺고 새로운 문명을 재건하는 것이 목표입니다.",
+        "features_ko": [
+          "기지 건설 및 방어 시설 구축을 통해 생존 거점을 마련합니다.",
+          "생존자들의 기술과 특성을 관리하고 역할을 배정합니다.",
+          "폐허를 탐험하며 자원을 수집하고 숨겨진 이야기를 발견합니다.",
+          "다른 플레이어와 동맹을 맺고 협력하여 적대 세력과 전투합니다."
+        ],
+        "noteworthy_ko": "기지 건설과 생존자 관리, 탐험이라는 복합적인 요소를 결합한 전략 게임입니다. 외부 위협뿐만 아니라 내부적인 생존자 관리 요소가 포함되어 있어 전략적 깊이가 있을 것으로 추정됩니다.",
+        "development_ko": "복잡한 자원 관리 시스템과 실시간 전투 로직 구현이 핵심입니다. 멀티플레이어 동기화를 위한 서버 아키텍처가 필수적이며, 방대한 콘텐츠 제작과 밸런스 조정에 많은 시간이 소요될 것입니다.",
+        "idea_ko": "생존자 개개인의 서사를 강화하여, 그들의 선택이 기지 전체의 운명에 영향을 미치는 로그라이크 요소를 추가하는 것이 좋습니다.",
+        "highlights_ko": [
+          "포스트 아포칼립스 세계관을 바탕으로 한 생존 전략 게임입니다.",
+          "협동과 경쟁이 공존하는 멀티플레이어 시스템을 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "기지 건설 및 배치 시스템",
+          "자원 수집 및 생산 관리 시스템",
+          "생존자 상태 및 역할 관리 시스템",
+          "탐험 및 이벤트 발생 시스템",
+          "멀티플레이어 동맹 및 전투 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "멀티플레이어 서버 구축, 복잡한 자원 경제 밸런스, 방대한 콘텐츠 양으로 인해 1인 개발로 완성하기 매우 어렵기 때문입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 기지 건설 및 자원 생산",
+            "생존자 관리 UI",
+            "간단한 탐험 이벤트"
+          ],
+          "defer": [
+            "멀티플레이어 동맹 시스템",
+            "복잡한 전투 애니메이션"
+          ],
+          "risks": [
+            "게임 밸런스 붕괴",
+            "서버 운영 및 유지보수 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "생존자 기억 시스템",
+            "concept": "생존자들이 과거의 기억을 가지고 있으며, 특정 상황에서 그 기억이 행동에 영향을 미치는 시스템입니다.",
+            "first_step": "생존자 데이터에 '기억' 속성을 추가하고 이벤트 발생 시 조건부 대사를 출력합니다."
+          },
+          {
+            "title": "날씨 변화 전략",
+            "concept": "날씨에 따라 자원 생산량이나 좀비의 활동성이 변하여 매번 다른 전략을 요구하는 시스템입니다.",
+            "first_step": "날씨 상태를 관리하는 전역 변수를 만들고 생산량에 가중치를 적용합니다."
+          }
+        ],
+        "recommendation_ko": "전략 게임의 경제 밸런스와 시스템 설계 능력을 기르고 싶은 개발자에게 추천합니다. 다만, 규모가 크므로 핵심 메커니즘 위주로 축소하여 개발하는 것이 좋습니다.",
+        "source_limitations_ko": "멀티플레이어 서버의 구체적인 구현 방식, 수익 모델, 구체적인 전투 로직 등은 확인되지 않았습니다.",
+        "name": "Last Light: Wasteland",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/last-light-wasteland/id6754545818?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
     }
   }
 }

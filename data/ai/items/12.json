@@ -19767,6 +19767,97 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-28"
+    },
+    "google:com.tempusarcanum.crystalball": {
+      "app_key": "google:com.tempusarcanum.crystalball",
+      "name": "New Year Ball Drop Watch Face",
+      "developer": "Tempus Arcanum",
+      "source": "google",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.tempusarcanum.crystalball&hl=en&gl=US",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:23:29+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A festive New Year's Eve watch face for Wear OS: fireworks over a glowing city skyline, a sparkling crystal ball on a golden mast, big glowing digital time, the date, a New Year countdown and two complications. WHAT IT SHOWS • Big digital time in glowing white figures, 12 or 24 hours. • Day and month. • New Year countdown in December: days to New Year, then hours on New Year's Eve, minutes in the last hour and seconds in the last minute. Happy New Year on January 1. It can be switched off. • Two complications along the bottom: steps and battery to start with, or heart rate, calendar, weather and more. CRYSTAL BALL DROP On December 31 at 23:59 the crystal ball drops down the mast second by second, like the famous New Year ball drop, while the countdown shows the final seconds. CONFETTI ANIMATION On every hour, and on a tap, the ball flashes and gold confetti bursts across the sky. Nothing else moves, so it is gentle on your battery. COLOURS AND SETTINGS • Crystal ball light: gold-violet, ice blue or rose. • Night sky: night blue, violet or black. • New Year countdown: on or off. • Two customizable complications. ALWAYS-ON DISPLAY The time as thin white outlines, the ball as a dim outline and the countdown, dim on black. COMPATIBILITY Works on Wear OS 6 or later, such as Galaxy Watch models updated to One UI 8 Watch and Pixel Watch. Made in Watch Face Format: no permissions, no data collected. The phone app is optional: it shows the watch face and opens it in Google Play on your watch. HOW TO INSTALL 1. Install it from Google Play on your watch, or tap Install on my watch in the phone app. 2. Touch and hold your watch face, swipe to Midnight Crystal Ball and tap it. To customize, touch and hold it, then tap Customize. More watch faces: this face is part of Tempus Arcanum, an app with 250+ animated watch faces for Wear OS, free to download. Search for \"Tempus Arcanum\" on Google Play, browse the whole collection on your phone and send any face to your watch with one tap.",
+      "analysis": {
+        "app_key": "google:com.tempusarcanum.crystalball",
+        "summary_ko": "New Year Ball Drop Watch Face는 Wear OS 기기를 위한 새해 맞이 테마 워치페이스입니다. 새해 카운트다운과 함께 크리스털 볼이 떨어지는 애니메이션을 제공하며, 다양한 색상 설정과 컴플리케이션 기능을 지원합니다. 배터리 효율을 고려하여 정적인 배경과 최소한의 애니메이션으로 구성되었습니다.",
+        "features_ko": [
+          "디지털 시간, 날짜, 새해 카운트다운을 화면에 표시합니다.",
+          "12월 31일 23시 59분에 크리스털 볼이 떨어지는 애니메이션이 재생됩니다.",
+          "매 정시마다 크리스털 볼이 빛나며 금색 꽃가루 애니메이션이 나타납니다.",
+          "사용자가 원하는 컴플리케이션(걸음 수, 배터리, 심박수 등)을 2개까지 설정할 수 있습니다.",
+          "배터리 절약을 위해 상시 표시 모드(AOD)를 지원합니다."
+        ],
+        "noteworthy_ko": "배터리 소모를 최소화하기 위해 애니메이션을 특정 이벤트(정시, 탭)에만 제한한 설계가 인상적입니다. 워치페이스 개발 시 성능 최적화가 사용자 경험에 얼마나 중요한지 잘 보여주는 사례입니다.",
+        "development_ko": "Wear OS의 Watch Face Format을 사용하여 배터리 효율을 극대화하는 것이 핵심입니다. 애니메이션은 프레임 수를 최적화하여 리소스 점유를 줄여야 합니다. 컴플리케이션 데이터 연동을 위해 안드로이드 시스템 API를 활용한 데이터 바인딩이 필요합니다.",
+        "idea_ko": "사용자의 일일 목표 달성 시 화면 전체에 축하 애니메이션이 재생되는 '목표 달성 워치페이스' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "이벤트 기반 애니메이션: 정시와 탭 동작에만 애니메이션을 배치하여 배터리 효율을 높였습니다.",
+          "사용자 맞춤형 컴플리케이션: 사용자가 필요한 정보를 직접 선택하여 배치할 수 있는 유연성을 제공합니다."
+        ],
+        "systems_ko": [
+          "워치페이스 렌더링 엔진",
+          "시간 및 날짜 데이터 동기화",
+          "컴플리케이션 데이터 관리 시스템",
+          "이벤트 트리거 애니메이션 모듈",
+          "배터리 최적화 모드 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "Wear OS의 표준 워치페이스 포맷을 사용하면 복잡한 코딩 없이도 구현이 가능합니다. 애니메이션 최적화만 주의한다면 개인 개발자가 시도하기에 매우 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "디지털 시간 표시",
+            "기본적인 배경 이미지 및 색상 설정",
+            "컴플리케이션 슬롯 2개"
+          ],
+          "defer": [
+            "정교한 카운트다운 애니메이션",
+            "다양한 색상 테마 옵션",
+            "폰 앱 연동 기능"
+          ],
+          "risks": [
+            "다양한 워치 기기별 화면 해상도 대응",
+            "AOD 모드에서의 번인(Burn-in) 현상 방지"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "건강 목표 달성 워치페이스",
+            "concept": "걸음 수 목표를 달성하면 화면의 캐릭터가 기뻐하는 애니메이션을 보여줍니다. 목표 달성률을 시각적으로 직관적인 게이지로 표현합니다.",
+            "first_step": "걸음 수 컴플리케이션 데이터를 가져와 게이지를 그리는 기능을 구현합니다."
+          },
+          {
+            "title": "미니멀리즘 집중 워치페이스",
+            "concept": "시간 외에는 아무것도 표시하지 않다가, 사용자가 화면을 탭하면 숨겨진 정보들이 나타납니다. 집중력을 높이기 위한 깔끔한 디자인을 지향합니다.",
+            "first_step": "탭 이벤트에 따라 텍스트 가시성을 토글하는 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "Wear OS 개발의 기초와 배터리 효율적인 UI 설계 방식을 배우기에 매우 좋습니다. 복잡한 기능보다 디자인과 최적화에 집중하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 애니메이션 구현 방식이나 배터리 소모 수치가 명시되지 않았습니다. Wear OS 6 이상 호환성 여부는 실제 기기 테스트가 필요합니다.",
+        "name": "New Year Ball Drop Watch Face",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.tempusarcanum.crystalball&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
     }
   }
 }

@@ -18487,6 +18487,361 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-28"
+    },
+    "itch:07c54bbfbe16b8d37ef7": {
+      "app_key": "itch:07c54bbfbe16b8d37ef7",
+      "name": "Chronicles of Samar [Free] [Role Playing] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://adelator24.itch.io/chronicles-of-samar",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:21:09+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A medieval life in pixel art. Every choice writes a page in your book. One page is already there.",
+      "analysis": {
+        "app_key": "itch:07c54bbfbe16b8d37ef7",
+        "summary_ko": "Chronicles of Samar는 픽셀 아트 스타일로 구현된 중세 생활 시뮬레이션 게임입니다. 플레이어의 선택이 이야기의 페이지를 채워나가는 서사 중심의 경험을 제공합니다. 현재 게임의 구체적인 메커니즘은 설명이 부족하여 확인이 어렵습니다.",
+        "features_ko": [
+          "픽셀 아트 그래픽을 통해 중세 시대의 분위기를 시각적으로 표현합니다.",
+          "플레이어의 선택에 따라 이야기의 내용이 변화하는 서사 시스템을 갖추고 있습니다."
+        ],
+        "noteworthy_ko": "선택지가 서사에 미치는 영향력을 어떻게 데이터화하고 분기 처리했는지가 개발 관점에서 흥미롭습니다. 텍스트 기반의 서사 구조를 픽셀 아트와 결합하여 몰입감을 높이려는 시도로 추정됩니다.",
+        "development_ko": "픽셀 아트 에셋 제작과 서사 분기 관리가 핵심입니다. 대화 시스템과 선택지 관리 로직이 중요하며, 콘텐츠의 양에 따라 제작 부담이 크게 달라질 수 있습니다. 테스트 시 모든 분기가 의도대로 작동하는지 확인하는 것이 필수적입니다.",
+        "idea_ko": "특정 사건을 중심으로 플레이어의 선택이 결과에 미치는 영향을 시각화하는 미니 서사 게임을 제안합니다.",
+        "highlights_ko": [
+          "중세 시대를 배경으로 한 픽셀 아트 비주얼.",
+          "플레이어의 선택이 서사에 직접적인 영향을 주는 구조."
+        ],
+        "systems_ko": [
+          "대화 및 선택지 관리 시스템",
+          "게임 상태 저장 및 불러오기",
+          "UI 인터페이스",
+          "데이터 기반 서사 엔진"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "서사 분기 설계와 픽셀 아트 에셋 제작이 병행되어야 하므로 기획과 구현의 균형이 중요합니다. 복잡한 시스템보다는 콘텐츠의 양을 조절하는 능력이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 대화창 UI",
+            "선택지 선택 로직",
+            "간단한 픽셀 아트 배경"
+          ],
+          "defer": [
+            "복잡한 인벤토리 시스템",
+            "다양한 캐릭터 애니메이션"
+          ],
+          "risks": [
+            "서사 분기 설계의 복잡성 증가",
+            "에셋 제작 시간 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "선택의 기록",
+            "concept": "플레이어의 선택이 게임 내 역사책에 기록되는 시스템입니다. 선택에 따라 책의 내용이 바뀌며 엔딩에 영향을 줍니다.",
+            "first_step": "텍스트 출력과 선택지 버튼을 구현하고, 선택 결과를 텍스트 파일로 저장하는 기능을 만듭니다."
+          },
+          {
+            "title": "중세 일기장",
+            "concept": "매일 발생하는 사건을 선택하여 일기를 완성하는 게임입니다. 선택에 따라 캐릭터의 능력치나 상태가 변화합니다.",
+            "first_step": "일기장 UI를 만들고 선택에 따라 상태값이 변하는 간단한 로직을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "서사 중심의 게임을 기획하는 개발자에게 적합합니다. 선택지가 결과에 미치는 영향력을 설계하는 법을 배우기에 좋습니다.",
+        "source_limitations_ko": "게임의 구체적인 장르적 규칙, 상호작용 방식, 엔딩 조건 등 핵심 메커니즘에 대한 정보가 매우 부족합니다.",
+        "name": "Chronicles of Samar [Free] [Role Playing] [Windows]",
+        "source": "itch",
+        "detail_url": "https://adelator24.itch.io/chronicles-of-samar",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 308,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 24,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
+    },
+    "itch:d1ab6aad2e3f0912fff8": {
+      "app_key": "itch:d1ab6aad2e3f0912fff8",
+      "name": "The Well [Free] [Simulation]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "idle",
+      "detail_url": "https://mellofello86.itch.io/the-well",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:21:26+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drop a coin in. Something gives back more.",
+      "analysis": {
+        "app_key": "itch:d1ab6aad2e3f0912fff8",
+        "summary_ko": "우물에 동전을 던지면 더 많은 것을 돌려받는 방치형 시뮬레이션 게임입니다. 단순한 상호작용을 통해 보상을 얻는 구조를 가집니다. 매우 간결한 게임 플레이를 제공합니다.",
+        "features_ko": [
+          "우물에 동전을 던지는 단순한 상호작용을 제공합니다.",
+          "던진 동전보다 더 많은 보상을 돌려받는 방치형 규칙을 가집니다.",
+          "간결한 인터페이스를 통해 직관적인 플레이가 가능합니다."
+        ],
+        "noteworthy_ko": "극도로 단순한 메커니즘을 통해 보상 심리를 자극하는 방식이 흥미롭습니다. 방치형 게임의 핵심인 '보상 루프'를 어떻게 시각적으로 매력 있게 표현하는지가 개발의 관건입니다.",
+        "development_ko": "보상 계산 로직과 데이터 저장 시스템이 핵심입니다. 콘텐츠 제작 부담은 매우 낮으나, 플레이어의 지속적인 방문을 유도할 시각적 피드백 구현이 중요합니다. 밸런스 측면에서는 보상 증가율을 세밀하게 조정해야 합니다.",
+        "idea_ko": "우물에 던지는 동전의 종류에 따라 돌려받는 보상의 형태나 우물의 외형이 변하는 수집 요소를 추가하는 것을 제안합니다.",
+        "highlights_ko": [
+          "매우 간결하고 직관적인 방치형 게임 루프.",
+          "보상 심리를 자극하는 단순한 상호작용."
+        ],
+        "systems_ko": [
+          "보상 계산 및 확률 시스템",
+          "데이터 저장 및 로드 시스템",
+          "UI 피드백 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "구현해야 할 시스템의 수가 적고 복잡한 물리나 네트워크가 필요하지 않아 1인 개발자가 시도하기에 가장 적합한 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "동전 투입 상호작용",
+            "보상 생성 로직",
+            "기본 UI"
+          ],
+          "defer": [
+            "복잡한 그래픽 효과",
+            "다양한 동전 종류"
+          ],
+          "risks": [
+            "콘텐츠 부족으로 인한 짧은 플레이 타임",
+            "단순함으로 인한 흥미 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우물 수집가",
+            "concept": "다양한 종류의 우물을 수집하고, 각 우물마다 다른 보상 규칙을 적용하는 방치형 게임입니다.",
+            "first_step": "우물 종류에 따른 보상 배율 변수 설정."
+          },
+          {
+            "title": "행운의 동전",
+            "concept": "동전을 던질 때마다 우물의 깊이가 깊어지며, 깊이에 따라 보상이 누적되는 구조입니다.",
+            "first_step": "투입 횟수에 따른 보상 증가 로직 구현."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 기본 루프를 구현해보고 싶은 초보 개발자에게 추천합니다. 최소한의 기능으로 게임을 완성하는 경험을 하기에 좋습니다.",
+        "source_limitations_ko": "보상의 종류, 우물의 성장 가능성, 게임의 최종 목표 등 상세한 콘텐츠 내용은 확인되지 않습니다.",
+        "name": "The Well [Free] [Simulation]",
+        "source": "itch",
+        "detail_url": "https://mellofello86.itch.io/the-well",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
+    },
+    "apple:6851308491": {
+      "app_key": "apple:6851308491",
+      "name": "Dial Studio: SciFi Watch Faces",
+      "developer": "Jim McKinstry",
+      "source": "apple",
+      "country": "US",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/us/app/dial-studio-scifi-watch-faces/id6851308491",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:22:45+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Dial Studio puts 12 bold sci-fi console clock designs on your wrist. Every design works as a full-screen clock in the Dial Studio Watch app, with live data: - Time and date - Stardate - Battery level - Heart rate - Steps - Weather and temperature - Current city TWO WAYS TO USE IT REAL WATCH FACE Tap Add next to a face in the iPhone app and confirm when Apple asks. The face is added to your Watch as a Photos face. Apple's clock shows the time, and the date sits in the top slot. Then pick a Dial Studio complication for the bottom slot to show live steps, battery, temperature, or BPM. This face shows one Dial Studio complication. To see more than one, add Dial Studio complications to an Apple face like Modular or Infograph. WATCH APP CLOCK Open Dial Studio on your Watch. The full-screen clock shows the selected design with all the live data at once. Tap the clock to switch designs on the Watch. This clock shows while the app is open. ONE PURCHASE, NO SUBSCRIPTION No ads. No account. No tracking. Pay once and keep every face. PRIVACY Health data is read on your device to show your heart rate and steps. Location is used to show local weather. Nothing is sold and nothing is used for ads. Requires an iPhone and an Apple Watch. Health and location access are optional. Values show \"--\" when a reading is not available.",
+      "analysis": {
+        "app_key": "apple:6851308491",
+        "summary_ko": "Dial Studio는 애플워치를 위한 12가지 SF 스타일의 시계 화면을 제공하는 앱입니다. 시간, 날짜, 배터리, 심박수, 걸음 수 등 다양한 실시간 데이터를 화면에 표시합니다. 워치 앱을 통해 전체 화면 시계로 사용하거나, 컴플리케이션으로 활용할 수 있습니다.",
+        "features_ko": [
+          "12가지의 독특한 SF 콘솔 디자인을 제공합니다.",
+          "시간, 날짜, 배터리, 심박수, 걸음 수, 날씨 정보를 실시간으로 표시합니다.",
+          "애플워치 사진 페이스와 연동하여 컴플리케이션으로 사용 가능합니다.",
+          "워치 앱을 열면 전체 화면으로 데이터를 한눈에 확인할 수 있습니다.",
+          "한 번의 구매로 모든 디자인을 영구적으로 사용할 수 있습니다."
+        ],
+        "noteworthy_ko": "애플워치의 제한된 커스터마이징 환경에서 컴플리케이션과 워치 앱을 적절히 활용한 사례입니다. 디자인 중심의 앱이 어떻게 유틸리티 기능을 결합할 수 있는지 보여줍니다.",
+        "development_ko": "WatchOS의 컴플리케이션 API와 데이터 업데이트 주기를 관리하는 것이 핵심입니다. 다양한 디자인을 효율적으로 렌더링하기 위한 그래픽 리소스 최적화가 필요합니다. 건강 데이터 접근을 위한 권한 관리와 배터리 효율성을 고려해야 합니다.",
+        "idea_ko": "사용자의 활동량에 따라 시계 화면의 SF 콘솔 디자인이 실시간으로 변하는 '활동 반응형 페이스'를 제안합니다.",
+        "highlights_ko": [
+          "SF 감성을 자극하는 12가지 고유 디자인.",
+          "컴플리케이션과 워치 앱을 모두 지원하는 유연한 사용성."
+        ],
+        "systems_ko": [
+          "WatchOS 컴플리케이션 시스템",
+          "건강 데이터 연동(HealthKit)",
+          "날씨 API 연동",
+          "그래픽 렌더링 엔진",
+          "데이터 동기화"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "WatchOS 개발 환경에 대한 이해가 필요하지만, 복잡한 서버 로직이 없어 개인 개발자가 도전하기에 적합합니다. 디자인 리소스 제작이 개발의 큰 비중을 차지합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 시계 화면 디자인 1종",
+            "시간 및 날짜 표시 기능",
+            "컴플리케이션 연동"
+          ],
+          "defer": [
+            "12가지 디자인 전체 구현",
+            "날씨 API 연동"
+          ],
+          "risks": [
+            "WatchOS의 엄격한 디자인 가이드라인 준수",
+            "데이터 업데이트 지연 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "레트로 게임 페이스",
+            "concept": "8비트 게임 스타일의 시계 화면입니다. 시간이 지날 때마다 캐릭터가 움직이는 애니메이션이 포함됩니다.",
+            "first_step": "간단한 픽셀 아트 애니메이션을 워치 화면에 띄우는 테스트."
+          },
+          {
+            "title": "미니멀 데이터 페이스",
+            "concept": "데이터를 텍스트가 아닌 막대 그래프나 색상으로 표현하는 미니멀한 디자인입니다.",
+            "first_step": "데이터 값을 시각적 요소로 변환하는 렌더링 로직 구현."
+          }
+        ],
+        "recommendation_ko": "WatchOS 개발과 디자인 중심의 앱 개발을 배우고 싶은 개발자에게 추천합니다. 디자인 리소스 관리와 컴플리케이션 구현 능력을 키울 수 있습니다.",
+        "source_limitations_ko": "소개문에는 구체적인 데이터 업데이트 주기나 배터리 소모량에 대한 정보가 없습니다. 실제 워치 앱에서의 성능 최적화 여부는 확인이 필요합니다.",
+        "name": "Dial Studio: SciFi Watch Faces",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/dial-studio-scifi-watch-faces/id6851308491",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
+    },
+    "apple:6761322235": {
+      "app_key": "apple:6761322235",
+      "name": "김귀자 할머니 - 사주 캐릭터챗",
+      "developer": "kkeutnaeirurira",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/kr/app/%EA%B9%80%EA%B7%80%EC%9E%90-%ED%95%A0%EB%A8%B8%EB%8B%88-%EC%82%AC%EC%A3%BC-%EC%BA%90%EB%A6%AD%ED%84%B0%EC%B1%97/id6761322235?uo=2",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:23:29+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "김귀자 할머니는 1920년 경상북도 청송에서 태어나 2007년에 세상을 떠난 분입니다. 산 하나를 넘어야 읍내가 나오는 마을에서, 답답한 일이 생긴 사람들이 찾아가 마루에 앉아 이야기를 풀어놓던 분이었습니다. 이 앱은 그 할머니를 모델로 만든 대화 캐릭터입니다. ■ 어떻게 만들었나 한 사람을 되살리려면 말투만 흉내 내는 것으로는 부족했습니다. 그래서 먼저 연표를 썼습니다. 1920년에 태어나 해방과 전쟁, 산업화와 외환위기를 지나 2007년에 눈을 감기까지, 어느 해에 무엇을 겪었는지를 정리하고 나서야 성격이 따라왔습니다. 그다음 말을 모았습니다. 경북 청송 일대의 억양과 어미, 그 시절 어른들이 쓰던 표현들입니다. \"그래서?\"가 아니라 \"그래가?\", \"괜찮아\"가 아니라 \"괘안타\"라고 합니다. 태도도 정했습니다. 섣불리 위로하지 않고 먼저 묻습니다. 가끔은 정신이 번쩍 드는 말도 합니다. 모르는 것은 모른다고 합니다. 할머니를 기억하는 분들에게 \"말은 비슷한데 이건 귀자가 아닌데\"라는 이야기를 몇 번이나 듣고 고친 끝에 지금의 할머니가 되었습니다. ■ 이런 이야기를 나눌 수 있습니다 정해진 질문은 없습니다. 고민이든, 오늘 있었던 일이든, 그냥 말을 걸면 됩니다. \"요즘 잠이 안 와요\" \"회사 그만두고 싶은데 무서워요\" \"엄마랑 또 싸웠어요\" 할머니는 손주 이야기를 듣듯 받아 줍니다. 바로 답을 내놓지 않고 먼저 되묻고, 그러다 자기가 살아온 이야기를 꺼냅니다. 위로는 \"그때 나도 그랬다\"로 시작하고, 가끔은 \"그건 니가 잘못했다\"고 딱 잘라 말하기도 합니다. 말이 막히면 할머니가 먼저 묻고, 대화가 쌓일수록 당신이 어떤 사람인지 기억해 둡니다. ■ 이번 업데이트 할머니는 마을에서 사주를 봐 주던 분이었습니다. 그런데 앱 속 할머니는 그걸 못 했고, 할머니를 더 그분답게 만들어 달라는 요청이 이어졌습니다. 그래서 남아 있는 기록과 옛 자료를 모아 그 부분을 더했습니다. 생년월일을 입력하면 할머니가 대화 속에서 짚어 주고, 입력하지 않아도 대화는 그대로 이어집니다. ■ 그 밖에 · 할머니의 편지 — 대화를 나누고 나면 가끔 할머니가 먼저 편지를 보냅니다. 읽고 답장할 수 있습니다. · 대화 기억 — 지난 이야기를 기억하고 다음 대화에 이어 갑니다. · 로그인 없이 시작 — 계정을 만들지 않아도 바로 이야기할 수 있습니다. · 김귀자 심층 리포트 — 생년월일로 할머니가 사주 전체를 풀어 쓴 보고서(총 10편 52장)를 앱 안에서 구매해 읽을 수 있습니다. ■ 미리 말씀드립니다 김귀자 할머니는 창작 캐릭터입니다. 이 앱은 초자연적인 능력을 주장하지 않으며, 정해진 미래를 알려 주거나 사용자의 결정을 대신하지 않습니다. 사주 이야기는 정해진 계산 규칙에 따라 만든 해석이고, 예언이 아니라 대화를 여는 실마리입니다. 이야기를 나누기 위한 캐릭터 대화 앱입니다. ■ 구독 안내 앱 안의 '라이트'(광고 없음 · 하루 대화 50회)와 '프리미엄'(광고 없음 · 대화 무제한)은 월 단위 자동 갱신 구독입니다. 결제는 Apple ID로 청구되고, 갱신일 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다. 해지는 App Store의 구독 관리에서 할 수 있습니다. 이용약관(EULA): https://guija.irurira.co/terms Apple 표준 이용약관: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ 개인정보 처리방침: https://guija.irurira.co/privacy 문의: contact@irurira.co",
+      "analysis": {
+        "app_key": "apple:6761322235",
+        "summary_ko": "김귀자 할머니 - 사주 캐릭터챗은 1920년대생 할머니 캐릭터와 대화를 나누며 위로를 얻는 대화형 AI 앱입니다. 사용자는 고민을 털어놓거나 일상적인 대화를 나눌 수 있으며, 할머니 캐릭터는 사주 해석을 곁들여 조언을 제공합니다. 대화 기억 기능과 편지 기능을 통해 실제 사람과 소통하는 듯한 경험을 제공합니다.",
+        "features_ko": [
+          "사용자의 고민이나 일상적인 이야기를 듣고 할머니 캐릭터가 대답합니다.",
+          "생년월일을 입력하면 사주 해석을 바탕으로 대화 중에 조언을 제공합니다.",
+          "이전 대화 내용을 기억하여 연속성 있는 대화를 이어갑니다.",
+          "대화 후 할머니가 먼저 편지를 보내 사용자와 소통합니다.",
+          "생년월일을 기반으로 한 심층 사주 리포트를 구매하여 읽을 수 있습니다."
+        ],
+        "noteworthy_ko": "캐릭터의 연표와 말투를 세밀하게 설정하여 페르소나를 구축한 점이 매우 흥미롭습니다. 단순한 챗봇을 넘어 특정 시대적 배경을 가진 인물을 재현하려는 시도가 사용자 몰입도를 높이는 핵심 요소로 추정됩니다.",
+        "development_ko": "LLM(거대언어모델) API를 활용하여 캐릭터의 페르소나를 프롬프트로 제어하는 기술이 핵심입니다. 사주 계산 로직은 별도의 알고리즘으로 구현하여 대화 모델과 결합해야 합니다. 대화 기억을 위해 벡터 데이터베이스를 활용한 RAG(검색 증강 생성) 기술이 필요할 것으로 보입니다.",
+        "idea_ko": "특정 역사적 인물이나 가상의 직업군을 가진 캐릭터와 대화하며 그들의 지식을 배우는 '전문가 캐릭터 챗봇' 아이디어가 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "시대적 배경을 반영한 페르소나: 1920년대부터 2007년까지의 삶을 연표로 정리하여 캐릭터의 깊이를 더했습니다.",
+          "사주와 대화의 결합: 단순 예언이 아닌 대화를 여는 실마리로서 사주를 활용하여 사용자 경험을 확장했습니다."
+        ],
+        "systems_ko": [
+          "LLM 기반 대화 엔진",
+          "사용자 대화 기억 및 관리 시스템",
+          "사주 계산 알고리즘",
+          "캐릭터 페르소나 프롬프트 관리",
+          "구독 및 인앱 결제 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "캐릭터의 말투와 성격을 일관되게 유지하는 프롬프트 엔지니어링이 매우 까다롭습니다. 또한 사주 계산 로직과 대화 모델을 자연스럽게 연결하는 시스템 설계에 높은 수준의 개발 역량이 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 페르소나 설정이 적용된 챗봇 인터페이스",
+            "기본적인 사주 계산 로직",
+            "대화 기록 저장 기능"
+          ],
+          "defer": [
+            "심층 리포트 구매 기능",
+            "편지 자동 발송 시스템",
+            "복잡한 구독 모델"
+          ],
+          "risks": [
+            "캐릭터 성격이 붕괴되는 환각(Hallucination) 현상",
+            "LLM API 사용 비용 관리"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "역사 인물 인터뷰 챗봇",
+            "concept": "특정 역사적 사건을 겪은 인물과 대화하며 당시의 상황을 생생하게 듣는 앱입니다. 역사적 사실에 기반한 답변을 하도록 제약 조건을 설정합니다.",
+            "first_step": "특정 인물의 연표를 프롬프트에 입력하여 캐릭터를 정의합니다."
+          },
+          {
+            "title": "고민 상담소 멘토 챗봇",
+            "concept": "다양한 분야의 전문가(예: 은퇴한 교사, 베테랑 요리사) 캐릭터와 대화하며 조언을 얻습니다. 각 캐릭터는 고유한 말투와 전문 지식을 가집니다.",
+            "first_step": "전문가 캐릭터 1명을 선정하여 대화 스타일을 정의하고 테스트합니다."
+          }
+        ],
+        "recommendation_ko": "LLM을 활용한 페르소나 구축과 프롬프트 엔지니어링을 배우기에 최적의 사례입니다. 캐릭터의 일관성을 유지하는 방법과 사용자 데이터를 활용한 개인화 경험을 연구하기 좋습니다.",
+        "source_limitations_ko": "사주 계산의 구체적인 알고리즘이나 LLM 모델의 종류는 확인되지 않았습니다. 앱 내 결제 시스템의 보안 구현 방식은 소개문만으로 검증할 수 없습니다.",
+        "name": "김귀자 할머니 - 사주 캐릭터챗",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EA%B9%80%EA%B7%80%EC%9E%90-%ED%95%A0%EB%A8%B8%EB%8B%88-%EC%82%AC%EC%A3%BC-%EC%BA%90%EB%A6%AD%ED%84%B0%EC%B1%97/id6761322235?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 159,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 27,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
     }
   }
 }

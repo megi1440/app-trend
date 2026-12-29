@@ -39490,6 +39490,176 @@
         "thoughtsTokenCount": 2658,
         "serviceTier": "standard"
       }
+    },
+    "google:com.tempusarcanum.crystalball": {
+      "app_key": "google:com.tempusarcanum.crystalball",
+      "name": "New Year Ball Drop Watch Face",
+      "developer": "Tempus Arcanum",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.tempusarcanum.crystalball&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.tempusarcanum.crystalball",
+        "product_kind": "app",
+        "original_experience_ko": "Wear OS 기기에서 새해라는 특정 시점의 기대감과 축하 분위기를 시각적 애니메이션(크리스털 볼 낙하, 카운트다운, 폭죽 효과)으로 전달하는 동시에, 배터리 효율을 고려해 상시 표시 모드와 최소한의 인터랙션만 제공하는 테마형 워치페이스 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: Wear OS 6 이상 호환, 워치페이스 포맷 사용, 12월 31일 자정 크리스털 볼 낙하 애니메이션, 정시 및 탭 시 금색 꽃가루 효과, 디지털 시간/날짜/카운트다운 및 2개의 컴플리케이션 제공, AOD 모드 지원 및 배터리 절약 설계.",
+          "한계 및 미확인 사항: 실제 배터리 소모 수치, 구체적인 애니메이션 구현 리소스 최적화 방식, Wear OS 기기별 실기기 호환성 편차는 스토어 정보만으로 검증할 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "특정 이벤트나 시점에 맞춰 동작하는 타이머 기반의 시각적 몰입감 (새해 카운트다운 및 볼 낙하)",
+          "상시 표시 화면(AOD)과 이벤트 트리거 애니메이션의 분리를 통한 배터리 효율 극대화",
+          "실용적인 컴플리케이션(걸음 수, 배터리 등)과 감성적인 테마 디자인의 조화"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마일스톤 카운트다운 워치페이스",
+            "core_idea_ko": "새해라는 단발성 이벤트에 국한하지 않고, 사용자가 직접 설정한 인생의 주요 목표일(시험, 결혼, 프로젝트 마감, 여행 등)까지의 카운트다운과 진행률을 시각적 오브젝트의 변화로 표현하는 개인화 워치페이스 앱.",
+            "what_to_keep_ko": "특정 시점을 향한 카운트다운 타이머와 목표 도달 시 발생하는 축하 애니메이션(꽃가루 효과 등)의 감성적 몰입 요소를 계승합니다.",
+            "what_to_change_ko": "고정된 새해 이벤트 대신 스마트폰 컴패니언 앱이나 워치 설정에서 사용자가 직접 목표 날짜와 아이콘을 커스텀 입력할 수 있는 범용 카운트다운 규칙으로 확장합니다.",
+            "mobile_use_or_play_ko": "손목을 들어 시계를 볼 때 현재 시간과 함께 남은 디데이가 메인으로 표시되며, 목표 당일이 되면 아이콘이 목적지에 도달하는 애니메이션과 함께 축하 파티클이 재생됩니다.",
+            "key_features_ko": [
+              "사용자 커스텀 목표일 설정 및 디데이 계산 엔진",
+              "목표 진행률에 따른 시각적 오브젝트 상태 변화",
+              "목표 달성 시점 트리거 애니메이션 및 컴플리케이션 연동"
+            ],
+            "solo_mvp_and_effort_ko": "Wear OS 워치페이스 포맷의 기본 레이어 기능과 간단한 설정 데이터 저장 구조를 활용해, 1인 개발자가 기본 카운트다운 레이어와 1개의 커스텀 목표 입력 기능을 포함하여 2~3주 내 MVP 구현 가능.",
+            "strengths_limits_ko": "단발성 시즌 앱이 아니라 연중 상시 사용할 수 있어 리텐션이 높으나, 스마트폰 앱과의 연동을 통한 목표 설정 UI를 안정적으로 구축해야 하는 개발 공수가 있음."
+          },
+          {
+            "title_ko": "데일리 그로우: 활동 연동 미니 정원 워치페이스",
+            "core_idea_ko": "정적인 도시 야경 배경 대신, 사용자의 일일 활동량(걸음 수, 심박수)과 연동하여 실시간으로 자라나는 미니 정원과 식물의 성장을 보여주는 웨어러블 헬스케어 테마 워치페이스.",
+            "what_to_keep_ko": "배터리 소모를 최소화하는 미니멀한 애니메이션 구조와, 핵심 컴플리케이션을 자연스럽게 UI에 녹여내는 레이아웃 방식을 계승합니다.",
+            "what_to_change_ko": "단순한 시간 경과에 따른 이벤트(정시 애니메이션)를 사용자의 실시간 건강 데이터(걸음 달성률) 연동 인터랙션으로 변경하여 지속적인 동기부여 기능 추가.",
+            "mobile_use_or_play_ko": "사용자가 목표 걸음 수를 달성할 때마다 워치페이스의 식물에 꽃이 피어나거나 나비가 날아드는 애니메이션이 재생되고, 평소에는 배터리를 아끼는 어두운 AOD 모드로 유지됨.",
+            "key_features_ko": [
+              "걸음 수 데이터 기반 식물 성장 단계 렌더링",
+              "터치 시 상호작용하는 미니멀 파티클 애니메이션",
+              "헬스케어 컴플리케이션 맞춤형 레이아웃"
+            ],
+            "solo_mvp_and_effort_ko": "워치페이스의 컴플리케이션 데이터 API 연동과 정해진 스프라이트 시트 애니메이션 재생 구조를 통해 1인 개발 가능, 그래픽 리소스 제작에 약간의 디자인 소요.",
+            "strengths_limits_ko": "일상적인 피트니스 동기부여와 결합해 활용도가 높으나, 수많은 헬스케어 워치페이스 사이에서 시각적 차별화를 명확히 증명해야 함."
+          },
+          {
+            "title_ko": "글로벌 타임존 & 스카이라인 워치페이스",
+            "core_idea_ko": "세계 주요 도시의 야경 스카이라인 배경과 실시간 일몰/일출 시각에 따라 변화하는 그라데이션 하늘을 제공하며, 글로벌 이벤트 카운트다운을 함께 지원하는 워치페이스.",
+            "what_to_keep_ko": "빛나는 도시 야경 스카이라인 배경 디자인과 시각적 대조가 뛰어난 고대비 디지털 시간 표시, 분위기 있는 컬러 팔레트 설정을 계승합니다.",
+            "what_to_change_ko": "단순 새해 카운트다운에서 벗어나 세계 표준시 및 듀얼 타임존 표시, 그리고 사용자 선택형 글로벌 이벤트 카운트다운 모듈로 기능 확장.",
+            "mobile_use_or_play_ko": "사용자가 화면을 탭하면 현재 도시의 스카이라인 일몰 모드로 전환되거나 다음 등록된 글로벌 이벤트의 남은 시간이 실시간으로 스크롤되며 표시됨.",
+            "key_features_ko": [
+              "실제 지역 일몰/일출 시간에 연동된 하늘 배경 색상 자동 변경",
+              "듀얼 타임존 및 세계 시각 컴플리케이션",
+              "글로벌 대형 이벤트 카운트다운 이벤트 트리거"
+            ],
+            "solo_mvp_and_effort_ko": "타임존 데이터 처리와 기존 워치페이스 포맷의 레이어 전환 기능을 결합하여 1인 개발자가 비교적 수월하게 구현 가능.",
+            "strengths_limits_ko": "여행자나 글로벌 커뮤니티 유저에게 유용하지만, 대중적인 감성보다는 타겟층이 다소 좁을 수 있는 한계 존재."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(마일스톤 카운트다운)는 새해에 국한된 원본의 카운트다운 재미를 연중 상시 활용 가능한 개인 목표 달성으로 확장하여 범용성과 리텐션을 높입니다. 두 번째 아이디어(데일리 그로우 정원)는 헬스케어 연동을 통해 실질적인 사용자 참여를 유도하지만 그래픽 리소스 제작 부담이 있습니다. 세 번째 아이디어(글로벌 타임존 스카이라인)는 원본의 시각적 무드를 잘 계승하나 타겟층이 제한됩니다. 세 안 모두 원본의 저전력 애니메이션 설계를 유지하면서도 사용 목적을 확장했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "마일스톤 카운트다운 워치페이스는 원본의 핵심 재미인 '특정 기념일을 향한 카운트다운과 축하 애니메이션'의 매력을 가장 직관적으로 계승하면서도, 연말 시즌에만 쓰이는 단발성 한계를 극복하여 일상적인 유용성을 크게 높입니다. Wear OS 표준 워치페이스 포맷 및 컴플리케이션 API를 활용해 1인 개발자가 현실적으로 구현할 수 있으며, 연중 지속적인 사용자 참여를 이끌어낼 수 있습니다.",
+        "next_questions_ko": [
+          "Wear OS 최신 버전의 워치페이스 포맷에서 사용자 커스텀 날짜 입력을 위한 컴패니언 스마트폰 앱 연동 구조가 얼마나 유연한가?",
+          "카운트다운 애니메이션 레이어가 AOD 모드와 일반 모드 전환 시 배터리 소모 한계선을 안정적으로 만족하는가?"
+        ]
+      },
+      "brief_at": "2026-12-29T09:33:39+09:00",
+      "brief_quota_day": "2026-12-29",
+      "brief_usage": {
+        "promptTokenCount": 1789,
+        "candidatesTokenCount": 2151,
+        "totalTokenCount": 7272,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1789
+          }
+        ],
+        "thoughtsTokenCount": 3332,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.tempusarcanum.crystalball",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마일스톤 카운트다운 워치페이스",
+        "project_goal_and_audience_ko": "시험, 결혼, 프로젝트 마감 등 사용자가 지정한 인생의 주요 마일스톤까지의 디데이를 손목 위에서 직관적으로 확인하고 성취감을 느끼고 싶은 Wear OS 스마트워치 사용자들을 위한 개인화 워치페이스 앱입니다.",
+        "source_relation_and_difference_ko": "원본 앱의 특정 시점인 새해를 향한 카운트다운 타이머와 목표 도달 시 발생하는 축하 애니메이션 요소는 계승하되, 단발성 시즌 이벤트에서 벗어나 사용자가 직접 커스텀 목표를 설정할 수 있는 범용 디데이 엔진과 연중 상시 활용 가능한 실용적 구조로 발전시켰습니다.",
+        "core_user_experience_ko": "사용자는 설정 화면에서 D-Day 목표일과 제목을 입력합니다. 손목을 들어 시계를 볼 때 메인 화면에 현재 시간과 함께 남은 디데이가 텍스트 및 시각적 진행률 오브젝트로 표시되며, 목표 당일이 되면 아이콘이 목적지에 도달하는 애니메이션과 축하 파티클이 재생되어 성취감을 줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "커스텀 마일스톤 D-Day 계산 엔진",
+            "user_action_and_behavior_ko": "사용자가 목표 날짜와 제목을 설정하면 시스템이 현재 시각과 비교하여 남은 일수를 실시간 계산하고 시각적 진행률 바를 업데이트하여 동기부여를 제공합니다.",
+            "practical_implementation_ko": "Watch Face Format 또는 Kotlin의 LocalDate 및 Duration 클래스를 활용해 남은 기간을 연산하고 로컬 저장소에 캐싱합니다."
+          },
+          {
+            "feature_ko": "목표 진행형 시각 오브젝트 및 애니메이션 모듈",
+            "user_action_and_behavior_ko": "디데이 임박도에 따라 화면 내 오브젝트의 형태가 점진적으로 변화하며, 정시 또는 터치 시, 그리고 당일 도달 시 축하 파티클 애니메이션이 재생됩니다.",
+            "practical_implementation_ko": "Wear OS 표준 애니메이션 레이어와 조건부 가시성 태그를 활용하거나 가벼운 Canvas 드로잉을 조합하여 배터리 소모를 최소화합니다."
+          },
+          {
+            "feature_ko": "맞춤형 컴플리케이션 연동",
+            "user_action_and_behavior_ko": "사용자가 하단 슬롯에 걸음 수, 배터리, 심박수 등 원하는 보조 정보를 배치하여 디데이와 함께 일상적인 스마트워치 유용성을 유지합니다.",
+            "practical_implementation_ko": "Wear OS Complications Data API를 연동하여 표준 컴플리케이션 슬롯 2개를 제공하고 시스템 데이터 제공자와 바인딩합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 워치페이스 화면",
+            "contents_and_actions_ko": "대형 디지털 시간, 현재 날짜, 마일스톤 카운트다운 타이머, 진행 상태 오브젝트, 2개의 컴플리케이션 표시. 화면 탭 시 파티클 애니메이션 피드백 제공."
+          },
+          {
+            "screen_ko": "워치 커스텀 설정 화면",
+            "contents_and_actions_ko": "손목을 길게 눌러 진입하며, 테마 색상 변경 및 기본 내장된 마일스톤 프리셋 선택 가능."
+          }
+        ],
+        "implementation_approach_ko": "Jetpack Watch Face Format과 Kotlin 기반의 Wear OS Jetpack Libraries를 조합하여 개발합니다. 정적 레이아웃과 배터리 최적화는 표준 형식을 따르고, 커스텀 마일스톤 데이터 관리 및 동기화 로직은 경량 코드로 구현하여 배터리 소모를 줄이고 유지보수성을 높입니다.",
+        "data_and_storage_ko": [
+          "MilestoneEntity (title: String, targetDate: Long, iconType: Int, themeColor: Int): 사용자가 설정한 목표 정보 객체.",
+          "데이터 저장 방식: 워치 로컬 SharedPreferences 또는 가벼운 로컬 데이터베이스를 활용해 설정된 마일스톤 정보를 안전하게 보관.",
+          "읽고 쓰는 시점: 사용자가 워치 설정 화면에서 목표를 변경하거나 워치페이스 최초 구동 시점에 데이터를 로드."
+        ],
+        "mvp_scope_ko": "복잡한 스마트폰 컴패니언 앱 연동을 제외하고, 워치 자체에서 기본 제공하는 프리셋 목표 중 선택하거나 날짜를 간편 조정하는 기능, 기본 디데이 카운트다운, 진행률 바, 터치 애니메이션을 포함하여 2~3주 내 MVP를 구현합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기본 워치페이스 레이아웃 및 시간 표시 구현",
+            "deliverable_and_check_ko": "XML 레이아웃으로 대형 디지털 시간, 날짜, 기본 컴플리케이션 슬롯 배치. 에뮬레이터에서 시계가 정상 갱신되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 마일스톤 카운트다운 및 진행률 계산 로직 구현",
+            "deliverable_and_check_ko": "타겟 날짜와 현재 날짜를 비교해 남은 일수를 계산하고 텍스트 및 진행률 바에 반영하는 로직 구현. 날짜 변경 시 값 갱신 확인."
+          },
+          {
+            "stage_ko": "3단계: 이벤트 애니메이션 및 설정 메뉴 구축",
+            "deliverable_and_check_ko": "화면 탭 시 발생하는 파티클 효과와 커스텀 색상/목표 선택 설정 화면 구현. 배터리 소모와 AOD 모드 전환 정상 작동 여부 검증."
+          }
+        ],
+        "possible_extensions_ko": "스마트폰 컴패니언 앱을 통한 자유로운 이미지 아이콘 업로드, 여러 개의 마일스톤 회전식 위젯, 목표 달성 기념 진동 알림 커스텀 기능 등.",
+        "risks_and_open_decisions_ko": [
+          "기술 위험: Wear OS 버전별 Watch Face Format 지원 범위 차이 및 컴플리케이션 호환성 검증 필요.",
+          "기획 위험: 워치 화면만으로 긴 텍스트의 목표를 설정하기 불편할 수 있으므로, 유용한 기본 프리셋 제공 방안 보완.",
+          "배터리 효율: 과도한 애니메이션이나 실시간 초 단위 카운트다운이 배터리를 소모할 수 있으므로 초 단위 갱신은 임박한 시점으로 제한."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 Wear OS 기기에서의 빌드, 배터리 성능 측정, 사용자 테스트가 완료되지 않은 개념 검증 단계의 기술 문서입니다."
+      },
+      "plan_at": "2026-12-29T09:33:59+09:00",
+      "plan_quota_day": "2026-12-29",
+      "plan_usage": {
+        "promptTokenCount": 2512,
+        "candidatesTokenCount": 1654,
+        "totalTokenCount": 7055,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2512
+          }
+        ],
+        "thoughtsTokenCount": 2889,
+        "serviceTier": "standard"
+      }
     }
   }
 }

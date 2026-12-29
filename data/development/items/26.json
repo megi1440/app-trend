@@ -39987,6 +39987,176 @@
         "thoughtsTokenCount": 2967,
         "serviceTier": "standard"
       }
+    },
+    "google:com.recreative.newyear": {
+      "app_key": "google:com.recreative.newyear",
+      "name": "New Year's Eve - Animated",
+      "developer": "RECREATIVE Watch Faces",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.recreative.newyear&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.recreative.newyear",
+        "product_kind": "app",
+        "original_experience_ko": "Wear OS 기기에서 새해와 축제 분위기를 시각적으로 연출하는 불꽃놀이 애니메이션을 감상하고, 디지털 시계 및 날짜, 배터리, 걸음 수 등의 유용한 지표를 한눈에 확인하며, 배경과 컴플리케이션을 개인화하는 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 Wear OS용 애니메이션 워치 페이스이며 9가지 배경, 불꽃놀이 애니메이션, 디지털 시계, 날짜, 배터리, 걸음 수, 컴플리케이션, AOD 기능을 지원함을 확인했습니다.",
+          "폰 앱은 워치 페이스 설치 및 위치 확인을 돕는 보조 도구이며 광고가 포함되어 있다는 사실을 확인했습니다.",
+          "배터리 최적화의 기술적 세부 사항이나 컴플리케이션 데이터의 구체적인 API 연동 방식은 스토어 설명만으로는 검증할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "단순한 시계 화면을 넘어 불꽃놀이 동적 애니메이션을 통해 일상에 시각적 즐거움을 주는 감성적 디자인 요소",
+          "시계, 날짜, 배터리, 걸음 수 등 사용자가 매일 확인하는 필수 지표를 컴플리케이션과 바로가기로 직관적으로 배치하는 편의성",
+          "사용자의 취향에 맞게 배경과 모드를 직접 변경할 수 있는 커스터마이징 구조"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "모바일 파티 페이스: 인터랙티브 홈 위젯 & 잠금화면",
+            "core_idea_ko": "스마트워치 전용이었던 애니메이션 워치 페이스 경험을 스마트폰 홈 및 잠금 화면으로 확장하여, 디데이 카운트다운과 함께 불꽃놀이·컨페티 등 동적 파티 효과를 제공하는 개인화 위젯 앱입니다.",
+            "what_to_keep_ko": "불꽃놀이 애니메이션을 활용한 시각적 몰입감, 시간·배터리·걸음 수 등 핵심 지표 표시, 사용자가 직접 배경을 고르는 커스터마이징 요소를 계승합니다.",
+            "what_to_change_ko": "단순한 시계 화면을 스마트폰 홈 화면 전용 위젯 및 라이브 배경화면으로 재구성하고, 특정 D-Day나 기념일 도달 시 자동 파티 애니메이션이 발동하는 규칙을 결합합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱에서 다가오는 기념일(예: 새해, 생일)을 설정하고 홈 화면에 위젯을 배치합니다. 지정된 시간이 되면 화면 배경에 불꽃놀이 애니메이션과 함께 축하 메시지가 실시간으로 렌더링됩니다.",
+            "key_features_ko": [
+              "실시간 파티/불꽃놀이 라이브 배경화면 엔진",
+              "D-Day 카운트다운 및 배터리·걸음 수 연동 위젯",
+              "사용자 커스텀 배경 및 컬러 테마 팔레트 설정"
+            ],
+            "solo_mvp_and_effort_ko": "Android Jetpack Glance 및 Live Wallpaper API를 활용하여 기본 불꽃놀이 렌더링과 D-Day 카운트다운 위젯을 구현합니다. 복잡한 3D 엔진 대신 가벼운 2D 입자 시스템을 사용하여 1인 개발이 가능합니다.",
+            "strengths_limits_ko": "장점은 스마트워치가 없는 일반 스마트폰 사용자층까지 타겟을 넓힐 수 있다는 점이며, 약점은 모바일 배터리 소모와 발열 관리 문제를 최적화해야 한다는 과제가 있습니다."
+          },
+          {
+            "title_ko": "체리쉬 루틴: 마이크로 세레브레이션 습관 메이커",
+            "core_idea_ko": "매일의 작은 루틴을 완료할 때마다 원작의 불꽃놀이 애니메이션 같은 축하 연출과 함께 배터리(에너지)와 걸음 수 같은 신체 지표가 상승하는 시각적 보상을 제공하는 게이미피케이션 습관 관리 앱입니다.",
+            "what_to_keep_ko": "목표 달성 시 제공되는 화려한 시각적 보상(불꽃놀이 연출)과 사용자의 일상 지표(걸음 수, 시간)를 동기화하여 몰입감을 높이는 요소를 계승합니다.",
+            "what_to_change_ko": "정적인 시계 화면의 역할을 넘어, 사용자의 일상 행동(루틴 완료)에 반응하여 시각적 축제가 벌어지는 능동적인 인터랙션 규칙으로 발전시킵니다.",
+            "mobile_use_or_play_ko": "사용자가 아침 운동이나 공부 등 오늘의 루틴을 등록하고 완료 버튼을 누릅니다. 완료 즉시 화면을 가득 채우는 불꽃놀이 애니메이션이 재생되며 레벨과 에너지 게이지가 상승합니다.",
+            "key_features_ko": [
+              "루틴 완료 즉시 발동하는 파티클 축하 애니메이션",
+              "걸음 수 및 일일 활동량 기반 에너지 게이지 연동",
+              "개인화된 대시보드 및 배지 컴플리케이션 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite/Room 기반의 루틴 관리 기능과 커스텀 Canvas 2D 애니메이션을 결합합니다. 백그라운드 서버 없이 로컬 구동만으로 MVP를 완성할 수 있어 1인 개발 공수가 낮습니다.",
+            "strengths_limits_ko": "장점은 단순 시계 앱보다 명확한 사용 목적(습관 형성)을 제공하여 리텐션을 높일 수 있고, 약점은 애니메이션 피로도가 높아질 경우 이탈로 이어질 수 있어 적절한 빈도 조절이 필요합니다."
+          },
+          {
+            "title_ko": "글로우 타임: 커스텀 모드 라이브 클럭 플래너",
+            "core_idea_ko": "시간대와 사용자의 상황(업무, 휴식, 파티)에 따라 배경과 애니메이션 모드가 자동으로 전환되는 스마트 잠금화면 및 타임테이블 시계 앱입니다.",
+            "what_to_keep_ko": "12/24시간 디지털 시계, Always-On Display 지원, 다중 배경 및 컴플리케이션 커스터마이징의 구조를 계승합니다.",
+            "what_to_change_ko": "단순한 수동 전환에서 벗어나 시간대, 위치 또는 사용자 스케줄에 맞춰 시계 테마와 애니메이션 분위기가 자동으로 바뀌는 스마트 모드 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "사용자가 출근 시간, 휴식 시간, 야간 파티 시간에 따라 각각 다른 위젯 테마와 불꽃놀이/네온 효과를 지정합니다. 시간이 되면 잠금화면의 시계 분위기가 자연스럽게 전환됩니다.",
+            "key_features_ko": [
+              "시간대/스케줄 연동 자동 테마 전환 시스템",
+              "AOD(Always-On Display) 최적화 저전력 모드",
+              "사용자 맞춤형 컴플리케이션 및 숏컷 배치 툴"
+            ],
+            "solo_mvp_and_effort_ko": "Android Foreground Service 및 AlarmManager를 활용한 시간대 감지 로직과 기본 디지털 시계 렌더링을 구현합니다. UI 커스터마이징 프리셋을 최소화하여 1인 개발 리스크를 줄입니다.",
+            "strengths_limits_ko": "장점은 실생활에서 유용하게 쓰일 수 있는 시계/플래너 유틸리티 성격이 강하며, 약점은 기존 기본 잠금화면 앱들과의 차별화 포인트를 시각적 화려함 외에 추가로 증명해야 합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(모바일 파티 페이스)는 원작의 시각적 즐거움과 위젯 형태를 스마트폰으로 직접 확장하여 직관적인 매력을 가집니다. 두 번째 아이디어(체리쉬 루틴)는 단순 감상을 넘어 습관 형성이라는 유용성을 결합해 리텐션을 높이는 장점이 있으나 시계 고유의 목적에서 다소 벗어납니다. 세 번째 아이디어(글로우 타임)는 유틸리티성을 강화했으나 기존 OS 잠금화면 기능과 겹칠 수 있습니다. 세 안 모두 제작 부담은 2D 파티클 및 로컬 데이터 저장 위주로 유사하게 낮습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "첫 번째 기획인 '모바일 파티 페이스: 인터랙티브 홈 위젯 & 잠금화면'은 원작이 가진 '불꽃놀이 애니메이션과 개인화된 시각적 즐거움'이라는 핵심 경험을 가장 직관적이면서도 범용적인 스마트폰 환경으로 확장합니다. 스마트워치 소유자에 국한되지 않고 모든 안드로이드 사용자를 타겟팅할 수 있으며, Jetpack Glance를 활용해 1인 개발자가 구현하기에 현실적인 MVP 범위를 가집니다. 다만 모바일 배터리 효율 최적화에 대한 기술적 검증은 추가로 필요합니다.",
+        "next_questions_ko": [
+          "Android 홈 화면 위젯(Glance) 환경에서 실시간 2D 파티클 애니메이션을 끊김 없이 구동할 때 발생하는 배터리 소모 수준은 어느 정도인가?",
+          "폰 컴패니언 앱을 통한 설치 유도가 아닌 독립적인 안드로이드 위젯/배경화면 앱으로 출시할 때 스토어 검색 최적화(ASO) 전략은 어떻게 가져갈 것인가?",
+          "사용자가 커스텀 배경을 직접 업로드하거나 다운로드할 수 있는 클라우드 연동 기능을 MVP 이후 단계에 포함할 필요가 있는가?"
+        ]
+      },
+      "brief_at": "2026-12-29T09:53:42+09:00",
+      "brief_quota_day": "2026-12-29",
+      "brief_usage": {
+        "promptTokenCount": 1596,
+        "candidatesTokenCount": 2340,
+        "totalTokenCount": 7214,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1596
+          }
+        ],
+        "thoughtsTokenCount": 3278,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.recreative.newyear",
+        "product_kind": "app",
+        "selected_concept_title_ko": "모바일 파티 페이스: 인터랙티브 홈 위젯 & 잠금화면",
+        "project_goal_and_audience_ko": "스마트워치 전용이었던 애니메이션 워치 페이스 경험을 스마트폰 홈 및 잠금 화면으로 확장하여, 디데이 카운트다운과 함께 불꽃놀이·컨페티 등 동적 파티 효과를 제공하는 개인화 위젯 앱입니다. 스마트워치가 없는 일반 안드로이드 사용자층을 타겟으로 하여, 일상적인 스마트폰 사용 속에서 축제의 설렘과 시각적 즐거움을 느낄 수 있도록 기획되었습니다.",
+        "source_relation_and_difference_ko": "원본 Wear OS 워치 페이스의 핵심인 '동적 불꽃놀이 애니메이션', '시계·배터리·걸음 수 등 필수 지표 시각화', '사용자 커스터마이징 구조'를 그대로 계승합니다. 차별점으로는 스마트워치 플랫폼에서 벗어나 안드로이드 스마트폰의 홈 화면 위젯 및 라이브 배경화면 환경으로 확장하였으며, 사용자가 직접 설정한 특정 D-Day나 기념일에 맞춰 자동 축하 파티 애니메이션이 발동하는 시스템을 결합했습니다.",
+        "core_user_experience_ko": "사용자는 앱 대시보드에서 다가오는 기념일(새해, 생일, 디데이 등)을 설정하고, 9가지 불꽃놀이 배경 테마와 컬러를 선택합니다. 홈 화면에 진입하면 Jetpack Glance 기반 위젯이 실시간 카운트다운과 배터리/걸음 수 상태를 표시합니다. 기념일 시각이 도래하거나 라이브 배경화면을 활성화하면, 2D 캔버스 기반의 부드러운 불꽃놀이 입자 애니메이션이 화면 배경에 렌더링되어 시각적 몰입감을 극대화합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "2D 입자 기반 불꽃놀이 라이브 배경화면 엔진",
+            "user_action_and_behavior_ko": "사용자가 홈 화면 배경으로 설정하면, 안드로이드 SurfaceView를 통해 실시간으로 불꽃 입자가 발사되고 폭발하는 애니메이션이 재생됩니다. 배터리 소모를 방지하기 위해 화면이 꺼지거나 다른 앱이 위에 올 경우 렌더링을 즉시 일시 중지합니다.",
+            "practical_implementation_ko": "WallpaperService와 Custom View 조합을 활용하며, CPU 부담이 적은 경량 2D 파티클 시스템(Particle System)을 구현하여 1인 개발자가 쉽게 렌더링 최적화를 다룰 수 있도록 구성합니다."
+          },
+          {
+            "feature_ko": "D-Day 카운트다운 및 시스템 상태 연동 위젯",
+            "user_action_and_behavior_ko": "홈 화면 위젯을 통해 남은 일/시/분/초를 직관적으로 확인하고, 하단에 배터리 잔량 및 일일 걸음 수 데이터를 실시간으로 반영하여 보여줍니다.",
+            "practical_implementation_ko": "Jetpack Glance 라이브러리를 사용하여 최신 안드로이드 위젯 표준을 준수하며, WorkManager를 통해 1분 단위로 카운트다운 및 시스템 상태를 갱신합니다."
+          },
+          {
+            "feature_ko": "사용자 테마 및 배경 커스텀 시스템",
+            "user_action_and_behavior_ko": "앱 내 설정 화면에서 9가지 배경 스타일과 불꽃 색상 팔레트를 선택하고 즉시 미리보기 화면을 통해 확인할 수 있습니다.",
+            "practical_implementation_ko": "Jetpack DataStore Preferences를 활용하여 사용자가 선택한 테마 인덱스와 목표 날짜 스트링 값을 로컬에 빠르고 안전하게 저장합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 대시보드 및 테마 설정 화면",
+            "contents_and_actions_ko": "현재 설정된 D-Day 확인, 9가지 불꽃놀이 배경 썸네일 선택, 라이브 배경화면 적용 버튼 및 위젯 추가 가이드 제공."
+          },
+          {
+            "screen_ko": "D-Day 및 이벤트 편집 화면",
+            "contents_and_actions_ko": "사용자가 원하는 기념일 제목과 목표 일시를 입력하고 저장하는 폼 화면으로 이동 및 상태 저장."
+          }
+        ],
+        "implementation_approach_ko": "안드로이드 네이티브 환경(Kotlin)을 기반으로 하며, UI 구성에는 Jetpack Compose와 Jetpack Glance를 채택합니다. 라이브 배경화면은 WallpaperService와 SurfaceView를 조합하여 커스텀 렌더링을 구현합니다. 안드로이드 생태계 표준에 부합하며 외부 라이브러리 의존성을 최소화하여 1인 개발자가 유지보수하기 가장 안정적이기 때문입니다.",
+        "data_and_storage_ko": [
+          "TargetEvent 객체: eventTitle(String), targetTimestamp(Long), selectedBackgroundIndex(Int), particleColorTheme(String). 사용자가 설정을 변경할 때마다 즉시 DataStore Preferences에 비동기로 기록합니다.",
+          "DeviceStatState 객체: currentBatteryLevel(Int), dailyStepCount(Int). 시스템 BroadcastReceiver 및 SensorManager를 통해 주기적으로 읽어와 위젯 및 프리뷰 화면에 반영합니다."
+        ],
+        "mvp_scope_ko": "첫 번째 버전(MVP)에서는 복잡한 클라우드 연동이나 사운드 효과를 제외하고, 1개의 기본 불꽃놀이 렌더링 엔진, 로컬 DataStore 기반의 단일 D-Day 카운트다운 위젯, 그리고 3가지 기본 테마 선택 기능만 구현합니다. 핵심 시각 경험과 위젯 기본 동작을 빠르게 검증하기에 충분합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 구조 및 로컬 데이터 저장소 구축",
+            "deliverable_and_check_ko": "DataStore 및 기본 네비게이션 구조 세팅. 설정값이 정상적으로 저장되고 로드되는지 유닛 테스트 및 로그 확인."
+          },
+          {
+            "stage_ko": "2단계: 2D 파티클 불꽃놀이 애니메이션 엔진 구현",
+            "deliverable_and_check_ko": "SurfaceView 기반의 불꽃 폭발 시뮬레이션 구현. 60fps 유지 여부 및 화면 가림 시 렌더링 중지 로직 검증."
+          },
+          {
+            "stage_ko": "3단계: Jetpack Glance 홈 위젯 구현 및 상태 연동",
+            "deliverable_and_check_ko": "D-Day 카운트다운과 배터리/걸음 수 정보를 위젯 UI에 바인딩하고 주기적 업데이트 확인."
+          }
+        ],
+        "possible_extensions_ko": "축제 배경에 어울리는 잔잔한 파티 사운드(BGM/효과음) 추가, 커스텀 불꽃 폭발 모양 선택 기능, 사용자 갤러리 사진을 배경으로 합성하는 기능 확장.",
+        "risks_and_open_decisions_ko": [
+          "라이브 배경화면 지속 실행 시 모바일 배터리 소모 및 발열 발생 위험 (해결책: 화면이 가려질 때 onVisibilityChanged 콜백을 통해 렌더링 루프를 즉시 중단하는 최적화 필수 적용).",
+          "안드로이드 버전별 기기 파편화에 따른 Glance 위젯 업데이트 주기 제약 사항 (확인 방법: 다양한 API Level에서의 WorkManager 주기적 갱신 테스트 필요)."
+        ],
+        "draft_status_ko": "본 문서는 스마트워치 페이스 앱을 스마트폰 홈 위젯 및 라이브 배경화면으로 확장하기 위한 개발 설계 초안이며, 실제 성능 측정이나 상용화 빌드 테스트가 완료되지 않은 기획 단계의 자료입니다."
+      },
+      "plan_at": "2026-12-29T09:53:59+09:00",
+      "plan_quota_day": "2026-12-29",
+      "plan_usage": {
+        "promptTokenCount": 2389,
+        "candidatesTokenCount": 1846,
+        "totalTokenCount": 6980,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2389
+          }
+        ],
+        "thoughtsTokenCount": 2745,
+        "serviceTier": "standard"
+      }
     }
   }
 }

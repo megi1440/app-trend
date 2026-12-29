@@ -40455,6 +40455,348 @@
         "thoughtsTokenCount": 2949,
         "serviceTier": "standard"
       }
+    },
+    "apple:6749267372": {
+      "app_key": "apple:6749267372",
+      "name": "월드 오브 3D 너트",
+      "developer": "Chengdu Warrior Tech Limited",
+      "source": "apple",
+      "kind": "game",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%9B%94%EB%93%9C-%EC%98%A4%EB%B8%8C-3d-%EB%84%88%ED%8A%B8/id6749267372?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6749267372",
+        "product_kind": "game",
+        "original_experience_ko": "원작은 3D 공간에서 나사와 너트라는 친숙한 사물을 활용해, 다채로운 색상의 너트를 특정 조건에 맞춰 분류하고 정렬하는 퍼즐 게임입니다. 스토어 소개에 따르면 색상 매칭 조건과 빈 공간의 제약 속에서 너트를 이동시키며 두뇌 활력과 스트레스 해소를 도모합니다. 다만 실제 레벨 디자인의 심도나 세부 조작 반응은 스토어 텍스트와 AI 해석 범위 내에서만 추정할 수 있습니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 팩트: 너트를 선택해 다른 나사로 이동시키며, 이동 시 너트의 색상 일치와 목표 위치의 충분한 공간 조건이 필요합니다.",
+          "한계점: 광고 시스템, 인앱 결제 구조, 총 스테이지 수, 물리 엔진의 세부 구현 방식 등은 스토어 소개문만으로 확인할 수 없습니다."
+        ],
+        "valuable_elements_ko": [
+          "제한된 슬롯과 공간 안에서 오브젝트를 이동시키며 순서를 고민하게 만드는 자원 제약형 퍼즐 구조.",
+          "색상 매칭이라는 직관적인 시각 피드백을 통해 단시간에 성취감과 심리적 안정감을 주는 힐링 플레이 루프."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "볼트 & 와이어 회로망",
+            "core_idea_ko": "너트 분류 규칙을 전자 기판 회로의 부품 정렬로 확장하여, 전류 흐름 조건에 맞춰 부품을 빈 핀으로 이동시키는 논리 퍼즐 게임입니다.",
+            "what_to_keep_ko": "여러 개의 기둥(핀) 사이에서 오브젝트를 이동시키며 공간과 순서를 제어하는 핵심 퍼즐 규칙을 계승합니다.",
+            "what_to_change_ko": "단순 색상 일치를 넘어, 전류의 방향과 부품 간 간섭이라는 논리적 제약 조건을 추가하여 퍼즐의 전략적 깊이를 높입니다.",
+            "mobile_use_or_play_ko": "사용자가 기판 화면을 터치하여 특정 핀의 상단 부품을 선택하고, 연결 가능한 인접 빈 핀으로 드래그하여 회로를 완성하면 전류가 흐르는 애니메이션 피드백을 받습니다.",
+            "key_features_ko": [
+              "회로 연결 상태 실시간 검증 시스템",
+              "부품 간 간섭 및 전류 방향 제약 규칙",
+              "기판 수리 테마의 스테이지 진행 구조"
+            ],
+            "solo_mvp_and_effort_ko": "2D/3D 그리드 기반의 오브젝트 이동 로직과 간단한 충돌 판정만 구현하면 되므로 1인 개발 시 스프린트 3주 내 MVP 제작이 가능합니다.",
+            "strengths_limits_ko": "시각적 테마가 명확하고 몰입감이 높으나, 퍼즐 난이도 조절 실패 시 진입 장벽이 높아질 수 있는 약점이 있습니다."
+          },
+          {
+            "title_ko": "스마트 컨테이너 야드",
+            "core_idea_ko": "나사와 너트 대신 항구 컨테이너 야드의 화물 블록을 크레인으로 이동시켜, 제한된 턴이나 시간 내에 종류별로 정렬하는 타이쿤 결합형 퍼즐 게임입니다.",
+            "what_to_keep_ko": "제한된 빈 공간을 활용하여 오브젝트를 순서대로 재배치해야 하는 슬롯 이동형 퍼즐 문법을 유지합니다.",
+            "what_to_change_ko": "정적인 정답 맞추기에서 벗어나, 시간 제한이나 긴급 화물 도착 같은 동적 이벤트를 추가하여 긴장감을 부여합니다.",
+            "mobile_use_or_play_ko": "화면 하단의 크레인 조작 버튼을 통해 컨테이너를 집어 다른 스택으로 옮기며, 제한 시간 내에 모든 화물을 종류별로 분류 완료하면 클리어됩니다.",
+            "key_features_ko": [
+              "시간 제한 및 긴급 화물 동적 이벤트",
+              "크레인 이동 연출 및 타격감 시스템",
+              "등급별 컨테이너 보관 야드 확장 성장 요소"
+            ],
+            "solo_mvp_and_effort_ko": "기본 슬롯 이동 알고리즘에 타이머와 간단한 점수 시스템을 결합하여, 1인 개발 시 1달 내에 핵심 루프 구현이 가능합니다.",
+            "strengths_limits_ko": "캐주얼한 재미와 긴장감을 동시에 잡을 수 있으나, 타이머 압박이 오히려 원작의 '힐링' 요소를 해칠 위험이 있습니다."
+          },
+          {
+            "title_ko": "에코 파츠 스튜디오",
+            "core_idea_ko": "버려진 가전제품에서 추출한 부품을 올바른 재활용 박스로 분류하는 퍼즐 게임으로, 환경 보호 테마와 결합하여 정서적 만족감을 극대화합니다.",
+            "what_to_keep_ko": "다양한 오브젝트를 빈 공간으로 옮기며 최적의 정렬 순서를 찾아가는 직관적인 퍼즐 경험을 그대로 가져갑니다.",
+            "what_to_change_ko": "단순한 색상 매칭을 넘어, 분해 순서라는 계층적 제약 조건을 도입하고 친환경 가치 지표를 제공합니다.",
+            "mobile_use_or_play_ko": "사용자가 가전 부품을 터치해 분해대에서 분류 박스로 이동시키고, 올바르게 분류될 때마다 재활용 점수와 식물이 자라나는 시각적 보상을 얻습니다.",
+            "key_features_ko": [
+              "계층적 분해 및 분류 제약 규칙",
+              "업사이클링 결과물로 식물을 키우는 정원 연동 시스템",
+              "차분한 ASMR 사운드와 미니멀한 UI"
+            ],
+            "solo_mvp_and_effort_ko": "그래픽 리소스를 단순화하고 터치/이동 기반의 레이어 시스템으로 구현하여 1인 개발 부하를 낮출 수 있습니다.",
+            "strengths_limits_ko": "대중적인 힐링 테마와 잘 어울리나, 원작의 빠른 페이스를 선호하는 유저에게는 다소 단조롭게 느껴질 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(회로 부품)은 논리적 재미를 극대화하지만 진입 장벽이 있고, 2안(물류 컨테이너)은 긴장감을 주나 원작의 힐링 성격과 거리가 있습니다. 3안(업사이클링)은 원작의 힐링 콘셉트와 오브젝트 분류 경험을 가장 조화롭게 계승하면서도 환경 테마라는 차별점을 가집니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원작의 '힐링' 및 '오브젝트 분류'라는 본질적 매력을 가장 잘 유지하면서도, 단순한 색 맞추기를 넘어 분해 순서라는 차별적 규칙을 도입해 깊이를 더했기 때문입니다. 1인 개발 시 과도한 물리 엔진 없이 안정적인 2D/3D 레이아웃으로 구현할 수 있어 현실적입니다.",
+        "next_questions_ko": [
+          "분해 순서와 계층적 제약 규칙이 퍼즐의 피로도를 높이지 않고 몰입감을 유지하는 적정 난이도 곡선은 어떻게 설계할 것인가?",
+          "업사이클링 정원 시스템이 퍼즐 플레이와 자연스럽게 연결되는 보상 고리를 어떻게 만들 것인가?"
+        ]
+      },
+      "brief_at": "2026-12-29T09:26:45+09:00",
+      "brief_quota_day": "2026-12-29",
+      "brief_usage": {
+        "promptTokenCount": 1480,
+        "candidatesTokenCount": 1840,
+        "totalTokenCount": 6247,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1480
+          }
+        ],
+        "thoughtsTokenCount": 2927,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6749267372",
+        "product_kind": "game",
+        "selected_concept_title_ko": "에코 파츠 스튜디오",
+        "project_goal_and_audience_ko": "일상 속 스트레스를 해소하고 환경 보호의 성취감을 동시에 느끼고 싶은 모바일 퍼즐 게임 유저를 대상으로 합니다. 버려진 가전제품의 부품을 올바른 재활용 박스로 분류하는 과정을 통해 정서적 힐링과 가벼운 두뇌 자극을 제공하는 것이 목표입니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 제한된 공간과 슬롯 안에서 오브젝트를 이동시키며 최적의 정렬 순서를 찾아가는 직관적인 퍼즐 루프를 계승했습니다. 새로운 개선 요소: 단순한 색상 매칭을 넘어 '부품 분해 순서'라는 계층적 제약 조건을 도입하고, 분류 성공 시 식물이 자라나는 업사이클링 정원 연동 시스템을 추가하여 힐링 테마를 강화했습니다.",
+        "core_user_experience_ko": "사용자는 화면에 나타난 고장 난 가전제품에서 부품을 터치하여 선택합니다. 상단에 마련된 임시 보관 슬롯이나 올바른 재활용 박스로 이동시킵니다. 이때 상위 부품이 먼저 제거되어야 하거나 지정된 재활용 분류 기준에 맞아야 이동이 성공합니다. 시스템은 부품 이동 시 청량한 ASMR 사운드와 시각적 피드백을 제공하며, 스테이지를 클리어하면 정원에 심을 수 있는 식물 씨앗과 포인트를 지급합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "계층적 부품 분해 및 분류 규칙",
+            "user_action_and_behavior_ko": "유저가 부품을 탭하면 상위 부품 가려짐 여부와 재활용 카테고리를 판정하여 이동 가능 여부를 결정하고, 올바른 박스로 들어가면 소멸하며 점수를 부여합니다.",
+            "practical_implementation_ko": "2D 그리드 레이어 기반의 데이터 구조(각 부품의 z-index 또는 상속 관계 매트릭스)를 설계하여 간단한 배열 조작으로 판정 로직 구현."
+          },
+          {
+            "feature_ko": "업사이클링 정원 연동 시스템",
+            "user_action_and_behavior_ko": "퍼즐 클리어 보상으로 얻은 자원으로 정원에 식물을 심고 성장시키는 모습을 감상하며 추가적인 성취감을 얻습니다.",
+            "practical_implementation_ko": "성장 단계별 스프라이트 이미지와 스테이지 클리어 횟수 기반 데이터 연동으로 가볍게 구현."
+          },
+          {
+            "feature_ko": "차분한 ASMR 사운드 및 미니멀 UI",
+            "user_action_and_behavior_ko": "조작 시 편안한 금속성·목재 부품 마찰음이 재생되고 깔끔한 디자인의 UI로 몰입감을 높입니다.",
+            "practical_implementation_ko": "모바일 표준 오디오 API와 가벼운 UI 컴포넌트 라이브러리를 활용해 리소스 부담 최소화."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 홈 / 정원 화면",
+            "contents_and_actions_ko": "성장 중인 식물과 정원 전경을 보여주며, '스테이지 시작' 버튼을 통해 퍼즐 화면으로 진입."
+          },
+          {
+            "screen_ko": "퍼즐 플레이 화면",
+            "contents_and_actions_ko": "분해 대기 중인 가전 부품 오브젝트, 하단/상단의 임시 슬롯, 재활용 분류 박스 표시. 부품 탭/이동 조작."
+          },
+          {
+            "screen_ko": "클리어 / 결과 화면",
+            "contents_and_actions_ko": "스테이지 클리어 시 획득한 보상 표시 및 다음 스테이지 이동 또는 홈 복귀."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 개발이 용이하고 2D 인터랙션 및 애니메이션 처리가 가벼운 Flutter 또는 Unity(2D)를 활용합니다. 1인 개발 환경에서 빠른 프로토타이핑과 UI 배치가 가능하며, 상태 관리가 직관적인 구조를 채택합니다.",
+        "data_and_storage_ko": [
+          "StageData: 스테이지별 가전 부품 구성, 초기 배치 위치, 필수 분해 계층 구조 정보 정의 (JSON 파일로 로컬 저장).",
+          "UserProgress: 유저가 클리어한 스테이지 번호, 보유 재활용 포인트, 정원 내 식물 성장 상태 (SQLite 또는 로컬 저장소 활용).",
+          "ItemMaster: 부품 종류별 아이콘, 카테고리, 사운드 매핑 정보 (정적 데이터로 관리)."
+        ],
+        "mvp_scope_ko": "총 10개의 기본 스테이지, 부품 분해 및 재활용 박스 분류 핵심 퍼즐 루프, 간단한 정원 식물 성장 연동 기능까지만 포함합니다. 소셜 기능이나 복잡한 커스텀 치장은 제외하여 1인 개발 리소스를 최소화합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 기본 퍼즐 그리드 구현",
+            "deliverable_and_check_ko": "부품 오브젝트가 화면에 배치되고 터치 시 지정된 슬롯으로 이동하는 기본 드래그/탭 인터랙션 프로토타입 확인."
+          },
+          {
+            "stage_ko": "2단계: 계층적 제약 조건 및 분류 판정 로직 추가",
+            "deliverable_and_check_ko": "상위 부품이 가로막고 있을 때 이동이 제한되는 규칙과 올바른 박스 매칭 시 부품이 소멸하는 로직 검증."
+          },
+          {
+            "stage_ko": "3단계: 정원 연동 및 UI/사운드 통합",
+            "deliverable_and_check_ko": "스테이지 클리어 보상으로 정원의 식물이 성장하는 루프 완성 및 ASMR 효과음 적용 상태 점검."
+          }
+        ],
+        "possible_extensions_ko": "특수 부품(배터리 등 유해 폐기물 별도 처리), 일일 도전 과제 모드, 다양한 가전제품 스킨 추가.",
+        "risks_and_open_decisions_ko": [
+          "분해 계층 제약 조건이 너무 복잡해지면 힐링 게임의 핵심인 가벼운 조작감이 떨어질 수 있어 난이도 곡선 조절이 필요함.",
+          "정원 연동 시스템이 퍼즐 플레이의 흐름을 방해하지 않고 자연스럽게 동기를 부여하는지 프로토타입 테스트를 통해 확인해야 함.",
+          "1인 개발 시 가전 부품 그래픽 리소스 제작 공수가 과도하지 않도록 미니멀리즘 벡터 스타일이나 단순 2D 아이콘 형태로 타협점 모색."
+        ],
+        "draft_status_ko": "본 문서는 원본 게임의 핵심 경험을 차별화된 친환경 테마로 발전시키기 위해 작성된 개발 설계 초안이며, 실제 구현 및 플레이테스트/성능 측정이 완료되지 않았습니다."
+      },
+      "plan_at": "2026-12-29T09:27:02+09:00",
+      "plan_quota_day": "2026-12-29",
+      "plan_usage": {
+        "promptTokenCount": 2072,
+        "candidatesTokenCount": 1739,
+        "totalTokenCount": 6401,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2072
+          }
+        ],
+        "thoughtsTokenCount": 2590,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.watchfacestudio.per84": {
+      "app_key": "google:com.watchfacestudio.per84",
+      "name": "PER84 Digital Watch Face",
+      "developer": "Persona Watch Face",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.watchfacestudio.per84&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.watchfacestudio.per84",
+        "product_kind": "app",
+        "original_experience_ko": "Wear OS 스마트워치를 위한 고급 디지털 시계 화면 앱으로, 3D 배경과 다양한 폰트·색상 조합을 통해 사용자가 원하는 대로 화면을 꾸미고 날씨, 건강 데이터, 일정 등 다양한 정보를 7개의 커스텀 컴플리케이션을 통해 한눈에 파악하는 시각적·정보적 편의 경험을 제공함.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에서 10가지 폰트 스타일, 10가지 배경, 30가지 색상, 7개의 커스텀 컴플리케이션 및 AOD 디밍 설정을 지원함을 확인했음.",
+          "날씨 데이터 연동 API의 출처나 배터리 최적화를 위한 내부 렌더링 로직 등은 스토어 설명만으로는 구체적 확인이 불가함."
+        ],
+        "valuable_elements_ko": [
+          "손목 위에서 날씨, 건강, 일정 등 방대한 데이터를 한눈에 파악할 수 있는 멀티 컴플리케이션 구조",
+          "사용자의 취향에 맞춰 폰트, 배경, 색상을 세밀하게 조합할 수 있는 높은 수준의 시각적 개인화 기능",
+          "배터리 효율과 시인성을 동시에 고려한 AOD(Always-On Display) 맞춤 설정 옵션"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "마이크로 루틴 & 포커스 워치페이스",
+            "core_idea_ko": "단순히 수동으로 정보를 보여주는 기존 시계 화면을 넘어, 손목 위에서 바로 짧은 할 일 체크와 뽀모도로 타이머를 실행할 수 있는 능동형 생산성 워치페이스 앱.",
+            "what_to_keep_ko": "다중 컴플리케이션 배치 구조와 원터치 커스텀 설정 방식을 계승하여 직관적인 정보 접근성을 유지함.",
+            "what_to_change_ko": "날씨/건강 수동 조회 위주의 단순 표시에서 벗어나, 터치 한 번으로 할 일을 완료 처리하거나 집중 타이머를 구동하는 상호작용형 미니 생산성 도구로 전환.",
+            "mobile_use_or_play_ko": "손목 화면을 길게 눌러 오늘의 핵심 할 일 컴플리케이션을 활성화하고, 메인 화면에서 터치 한 번으로 완료 체크를 하면 시각적 애니메이션과 함께 달성률이 갱신됨.",
+            "key_features_ko": [
+              "손목 위 원터치 할 일(To-Do) 체크인 컴플리케이션",
+              "초단기 집중(Pomodoro) 타이머 연동 다이얼",
+              "시간대별 자동 테마 및 루틴 전환 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Wear OS Jetpack Compose를 활용해 기본 디지털 시계 UI 위에 로컬 DB 기반의 간단한 투두리스트 컴플리케이션을 얹는 수준으로 1인 구현 가능. 복잡한 외부 서버 연동 없이 로컬 저장소만 사용하여 개발 공수 절감.",
+            "strengths_limits_ko": "장점은 손목 기기의 특성인 빠른 확인과 짧은 조작에 최적화된 생산성 향상임. 약점은 작은 화면에서의 터치 조작 피로도이며, 기존 단순 시계 화면 사용자와의 차별성 검증이 과제임."
+          },
+          {
+            "title_ko": "감정 바이브 & 심박 스트레스 워치페이스",
+            "core_idea_ko": "심박수와 생체 데이터를 기반으로 사용자의 실시간 스트레스 및 감정 상태를 분석하여 3D 배경과 색상 톤이 유기적으로 변화하는 멘탈 케어 맞춤형 워치페이스.",
+            "what_to_keep_ko": "3D 배경 그래픽 비주얼과 다채로운 컬러 팔레트, 실시간 건강 데이터(심박수 등) 연동 방식을 계승함.",
+            "what_to_change_ko": "사용자가 단순히 건강 수치를 보는 것에 그치지 않고, 심박 변이도와 연동된 감정 상태 시각화 및 손목 위 10초 호흡 가이드 컴플리케이션을 결합하여 멘탈 웰니스 도구로 발전시킴.",
+            "mobile_use_or_play_ko": "심박수가 높아지면 시계 배경의 색상 톤이 안정적인 파스텔톤으로 유도되도록 경고 및 호흡 가이드 컴플리케이션이 활성화되며, 터치 시 즉시 호흡 세션이 시작됨.",
+            "key_features_ko": [
+              "실시간 심박 기반 스트레스 지수 3D 배경 변환",
+              "손목 위 10초 미니 호흡 가이드 컴플리케이션",
+              "감정 상태 기록 및 일일 웰니스 리포트 연동"
+            ],
+            "solo_mvp_and_effort_ko": "Wear OS Sensor API를 이용해 심박 데이터를 읽어오고 기본 그래픽 컬러를 동적으로 변경하는 로직 구현. 그래픽 리소스를 간소화하여 1인이 MVP 개발 가능.",
+            "strengths_limits_ko": "현대인의 멘탈 케어 수요와 맞물려 매력적이나, 심박 기반 스트레스 측정의 정확도 한계와 배터리 소모 증가 문제를 해결해야 함."
+          },
+          {
+            "title_ko": "에코 파워 세이버 스마트 워치페이스",
+            "core_idea_ko": "배터리 효율과 주변 환경 정보(대기오염, UV 지수)를 결합하여 스마트워치의 전력 소비를 최적화하면서도 친환경적인 라이프스타일 팁을 제공하는 에너지 절감형 워치페이스.",
+            "what_to_keep_ko": "배터리 잔량 모니터링 컴플리케이션, 날씨/UV 정보 연동, AOD 디밍 및 레이아웃 최적화 기능을 계승함.",
+            "what_to_change_ko": "단순 배터리 잔량 표시를 넘어 배터리 소모 패턴을 분석해 AOD 모드와 컴플리케이션 갱신 주기를 동적으로 조절하고, 주변 대기 환경에 따른 에코 라이프 팁을 컴플리케이션으로 제공함.",
+            "mobile_use_or_play_ko": "배터리 잔량이 20% 이하로 떨어지면 워치페이스가 자동으로 초절전 미니멀 레이아웃으로 전환되며, 화면 상단에 현재 자외선 및 대기질 경고가 시각적으로 강조됨.",
+            "key_features_ko": [
+              "배터리 소모 패턴 연동 동적 AOD 레이아웃 전환",
+              "실시간 대기오염 및 UV 지수 기반 에코 팁 컴플리케이션",
+              "에너지 절감 모드 원터치 토글 설정"
+            ],
+            "solo_mvp_and_effort_ko": "표준 Wear OS 배터리 관리 API와 날씨 API를 활용하며, 배터리 잔량 구간별 레이아웃 전환 로직 위주로 가볍게 구현 가능.",
+            "strengths_limits_ko": "스마트워치 고질적인 문제인 배터리 부족을 실질적으로 보완해주어 유용하지만, 시각적인 화려함보다는 실용성에 치우쳐 디자인적 매력이 반감될 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(마이크로 루틴 워치페이스)는 생산성 향상이라는 명확한 실용적 가치를 더해 기존 시계 화면과의 차별성을 극대화하며 제작 난이도가 적당합니다. 두 번째 아이디어(감정 바이브 워치페이스)는 웰니스 시장을 타겟으로 감성적 매력이 크나 센서 연동 및 배터리 부담이 큽니다. 세 번째 아이디어(에코 파워 세이버 워치페이스)는 실용성과 배터리 효율에 집중했으나 시각적 화려함이 떨어질 수 있습니다. 전체적으로 첫 번째안이 유용성과 상호작용 측면에서 가장 균형 잡힌 접근입니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본의 강력한 위젯 배치 및 커스텀 장점을 그대로 계승하면서도, 단순 수동 정보 표시에 머무르는 기존 워치페이스의 한계를 넘어 '손목 위 생산성 도구'라는 능동적 가치를 창출하기 때문입니다. Wear OS 표준 컴플리케이션과 로컬 DB 조합으로 1인 개발이 용이하며, 명확한 사용자 효용을 제공합니다.",
+        "next_questions_ko": [
+          "Wear OS 컴플리케이션 데이터 갱신 주기 제한 속에서 실시간 투두 체크 반응 속도를 어느 수준까지 확보할 수 있는가?",
+          "작은 워치 디스플레이에서 터치 타겟 크기를 유지하면서 여러 개의 컴플리케이션을 효율적으로 배치하는 UI 레이아웃 검증 필요"
+        ]
+      },
+      "brief_at": "2026-12-29T09:55:25+09:00",
+      "brief_quota_day": "2026-12-29",
+      "brief_usage": {
+        "promptTokenCount": 1923,
+        "candidatesTokenCount": 2141,
+        "totalTokenCount": 7594,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1923
+          }
+        ],
+        "thoughtsTokenCount": 3530,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.watchfacestudio.per84",
+        "product_kind": "app",
+        "selected_concept_title_ko": "마이크로 루틴 & 포커스 워치페이스",
+        "project_goal_and_audience_ko": "손목 위에서 스마트폰을 꺼내지 않고도 오늘의 핵심 할 일과 초단기 집중(Pomodoro) 타이머를 가볍게 관리하고 싶은 직장인 및 학생 사용자를 위한 Wear OS 스마트워치 생산성 앱.",
+        "source_relation_and_difference_ko": "원본 PER84 Digital Watch Face의 다중 컴플리케이션 배치 구조와 높은 수준의 시각적 커스터마이징 장점을 그대로 계승하면서, 기존의 단순 수동 정보 표시에서 벗어나 터치 한 번으로 할 일을 완료 처리하거나 집중 타이머를 구동하는 상호작용형 생산성 도구로 차별화함.",
+        "core_user_experience_ko": "사용자는 스마트워치 메인 화면에서 시계를 보듯 자신의 오늘 주요 할 일과 집중 상태를 파악합니다. 화면을 길게 눌러 커스텀 모드로 진입해 할 일 항목을 선택하거나, 메인 다이얼의 투두 컴플리케이션을 터치하면 즉시 완료 상태로 전환되며 시각적인 달성 게이지가 채워집니다. 또한 탭 한 번으로 25분 집중 타이머가 가동되어 진동 피드백과 함께 루틴을 관리합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "원터치 할 일(To-Do) 체크인 컴플리케이션",
+            "user_action_and_behavior_ko": "워치페이스 화면의 전용 컴플리케이션 영역을 터치하면 현재 할 일이 완료 상태로 바뀌고 로컬 데이터가 갱신됨. 사용자에게 즉각적인 성취감 제공.",
+            "practical_implementation_ko": "Jetpack Compose for Wear OS의 Canvas 및 ComplicationDataSource를 활용하여 로컬 Room DB에 저장된 오늘 날짜의 태스크 상태를 읽고 토글 이벤트 처리."
+          },
+          {
+            "feature_ko": "초단기 집중(Pomodoro) 타이머 연동 다이얼",
+            "user_action_and_behavior_ko": "특정 영역을 길게 누르거나 더블 탭하여 타이머 모드를 실행하면 시계 테두리 원형 게이지가 줄어들며 카운트다운 시작. 완료 시 햅틱 진동 발생.",
+            "practical_implementation_ko": "Coroutines와 Timer API를 이용해 백그라운드에서 남은 시간을 계산하고, AOD 모드 전환 시에도 배터리 소모를 최소화하는 가벼운 틱 렌더링 로직 적용."
+          },
+          {
+            "feature_ko": "맞춤형 시각 테마 및 AOD 최적화",
+            "user_action_and_behavior_ko": "사용자가 10가지 폰트와 30가지 색상 조합을 통해 자신의 취향에 맞는 화면을 구성하며, AOD 진입 시 배터리 절약을 위해 밝기와 레이아웃이 자동 조정됨.",
+            "practical_implementation_ko": "DataStore를 통해 사용자 설정 색상/폰트 인덱스를 저장하고, WatchFaceService 생명주기 및 Compose 테마 상태에 동기화."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 워치페이스 화면",
+            "contents_and_actions_ko": "현재 시간, 배터리 잔량, 핵심 투두 컴플리케이션과 집중 타이머 상태 표시. 컴플리케이션 터치 시 즉시 완료 토글."
+          },
+          {
+            "screen_ko": "커스터마이징 및 설정 메뉴",
+            "contents_and_actions_ko": "화면을 길게 눌러 진입. 폰트 스타일, 색상 팔레트, 컴플리케이션 할 일 항목을 편집하고 저장."
+          }
+        ],
+        "implementation_approach_ko": "Wear OS 플랫폼 표준인 Jetpack Compose for Wear OS와 Kotlin을 사용하여 모던하고 반응 빠른 UI를 구현합니다. 데이터 저장소는 안드로이드 로컬 Room DB 및 DataStore를 채택하여 외부 서버 없이도 빠르고 안정적인 오프라인 구동을 보장합니다.",
+        "data_and_storage_ko": [
+          "TaskEntity: id(Long), title(String), isCompleted(Boolean), targetDate(String). 로컬 Room DB에 저장되며, 매일 자정 또는 앱 실행 시 오늘 날짜 기준으로 필터링 및 갱신.",
+          "UserSettings: fontStyleIndex(Int), themeColorIndex(Int), aodBrightnessLevel(Int). DataStore를 통해 실시간 영구 저장 및 설정 변경 시 즉시 UI 반영.",
+          "TimerState: remainingSeconds(Int), isRunning(Boolean). 메모리 내 상태 관리 및 워치페이스 생명주기에 따른 임시 저장."
+        ],
+        "mvp_scope_ko": "첫 번째 프로토타입은 화려한 애니메이션과 방대한 외부 연동을 제외하고, 1개의 핵심 투두 컴플리케이션 토글 기능, 기본 디지털 시계 표시, 그리고 3가지 색상 테마 변경 기능만 우선 구현합니다. 외부 서버나 복잡한 동기화 없이 스마트워치 로컬 단독 구동만으로도 가치를 증명할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 구축 및 기본 시계 렌더링",
+            "deliverable_and_check_ko": "Wear OS 프로젝트 뼈대 생성 및 현재 시간 및 기본 디지털 폰트가 정상 출력되는지 에뮬레이터에서 확인."
+          },
+          {
+            "stage_ko": "2단계: 로컬 투두 데이터 및 원터치 컴플리케이션 구현",
+            "deliverable_and_check_ko": "Room DB 기반의 간단한 할 일 데이터 구조 연결 및 터치 시 상태가 토글되는지 디버그 로그 및 UI 변경으로 확인."
+          },
+          {
+            "stage_ko": "3단계: 사용자 커스텀 설정 및 AOD 최적화 적용",
+            "deliverable_and_check_ko": "색상/폰트 변경 메뉴 연동 및 AOD 모드 진입 시 배터리 절전 상태로 레이아웃이 전환되는지 검증."
+          }
+        ],
+        "possible_extensions_ko": "추후 스마트폰 보조 앱과의 양방향 투두 동기화 기능, 음성 입력을 통한 빠른 할 일 등록, 주간 달성 통계 그래프 컴플리케이션 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "작은 워치 화면에서의 터치 타겟 크기 부족으로 인한 조작 오인 가능성 (실제 기기 테스트를 통한 최소 터치 영역 확보 검토 필요).",
+          "상시 구동되는 투두/타이머 컴플리케이션으로 인한 배터리 소모량 증가 여부 (AOD 최적화 및 틱 주기의 적절한 타협점 탐색 필요)."
+        ],
+        "draft_status_ko": "본 문서는 '마이크로 루틴 & 포커스 워치페이스'의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며, 실제 기기에서의 배터리 소모 측정이나 필드 테스트는 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2026-12-29T09:55:40+09:00",
+      "plan_quota_day": "2026-12-29",
+      "plan_usage": {
+        "promptTokenCount": 2625,
+        "candidatesTokenCount": 1732,
+        "totalTokenCount": 7161,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2625
+          }
+        ],
+        "thoughtsTokenCount": 2804,
+        "serviceTier": "standard"
+      }
     }
   }
 }

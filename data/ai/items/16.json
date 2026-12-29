@@ -22522,6 +22522,184 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-28"
+    },
+    "itch:d3934629bea74d5454c1": {
+      "app_key": "itch:d3934629bea74d5454c1",
+      "name": "Dracula's Throne [Free] [Role Playing]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://alonx1.itch.io/draculas-throne",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:20:36+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Loot cursed tombs, upgrade your crypt, and slay Count Dracula in this dark gothic idle RPG.",
+      "analysis": {
+        "app_key": "itch:d3934629bea74d5454c1",
+        "summary_ko": "Dracula's Throne은 다크 고딕 테마의 방치형 RPG입니다. 플레이어는 저주받은 무덤을 탐험하며 전리품을 획득하고 자신의 지하 묘지를 업그레이드합니다. 최종적으로 드라큘라 백작을 처치하는 것을 목표로 합니다.",
+        "features_ko": [
+          "저주받은 무덤을 탐험하며 아이템을 수집하는 파밍 시스템이 존재합니다.",
+          "획득한 자원을 사용하여 자신의 지하 묘지를 강화하는 업그레이드 요소가 있습니다.",
+          "방치형 게임 구조를 통해 게임을 직접 조작하지 않아도 성장이 진행됩니다.",
+          "드라큘라 백작을 처치하기 위한 전투 콘텐츠가 포함되어 있습니다."
+        ],
+        "noteworthy_ko": "고딕 호러 분위기와 방치형 RPG 장르의 결합이 특징입니다. 1인 개발 시 방치형 게임의 핵심인 보상 루프와 성장 곡선을 설계하는 연습을 하기에 적합한 구조로 추정됩니다.",
+        "development_ko": "방치형 게임 특성상 데이터 관리와 시간 기반의 보상 계산 로직이 핵심입니다. 콘텐츠 제작 부담은 낮으나, 플레이어의 성취감을 유지하기 위한 밸런스 조정이 중요합니다. 테스트 시에는 가속 모드를 활용하여 성장 속도를 검증하는 것이 좋습니다.",
+        "idea_ko": "지하 묘지 업그레이드에 따른 시각적 변화를 강조하여 플레이어의 성취감을 극대화하는 방식을 추천합니다.",
+        "highlights_ko": [
+          "다크 고딕 스타일의 독특한 아트 테마를 제공합니다.",
+          "무덤 탐험과 묘지 업그레이드라는 명확한 순환 구조를 갖추고 있습니다."
+        ],
+        "systems_ko": [
+          "방치형 보상 계산 엔진",
+          "아이템 인벤토리 및 강화 시스템",
+          "지하 묘지 업그레이드 트리",
+          "전투 시뮬레이션 로직",
+          "데이터 저장 및 불러오기"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "방치형 게임은 복잡한 실시간 조작이 필요 없으나, 수치 밸런스를 맞추는 과정에서 많은 테스트가 요구됩니다. 1인 개발 시 시스템 구조를 단순하게 유지하면 구현 난이도는 낮아집니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 자동 전투 로직",
+            "아이템 획득 및 인벤토리",
+            "묘지 업그레이드 UI"
+          ],
+          "defer": [
+            "복잡한 스토리 컷신",
+            "멀티플레이어 요소"
+          ],
+          "risks": [
+            "성장 곡선 설계 실패로 인한 지루함",
+            "데이터 저장 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "묘지 관리자 시뮬레이터",
+            "concept": "전투보다는 묘지를 관리하고 꾸미는 것에 집중합니다. 방문하는 유령들의 요구사항을 들어주는 경영 요소가 포함됩니다.",
+            "first_step": "묘지 타일 배치 및 업그레이드 버튼 구현."
+          },
+          {
+            "title": "고딕 방치형 텍스트 RPG",
+            "concept": "그래픽 대신 텍스트와 로그를 중심으로 전투와 탐험을 묘사합니다. 상상력을 자극하는 서사적 보상을 강조합니다.",
+            "first_step": "텍스트 로그 출력 시스템 및 타이머 기반 보상 로직 구현."
+          }
+        ],
+        "recommendation_ko": "방치형 게임의 기본 메커니즘과 데이터 기반의 게임 루프를 학습하기에 매우 좋습니다. 시스템이 단순하여 초보 개발자가 완성도 있는 결과물을 만들기 적합합니다.",
+        "source_limitations_ko": "소개문이 매우 짧아 구체적인 전투 방식, 아이템의 종류, 업그레이드 수치 등 상세한 게임 규칙은 확인할 수 없습니다.",
+        "name": "Dracula's Throne [Free] [Role Playing]",
+        "source": "itch",
+        "detail_url": "https://alonx1.itch.io/draculas-throne",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 362,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 6,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
+    },
+    "itch:fb4d6604e6780c86b6f1": {
+      "app_key": "itch:fb4d6604e6780c86b6f1",
+      "name": "Necmettin: The Lahmacun Quest [$2.99] [Platformer] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://meshmallow.itch.io/necmettin",
+      "data_date": "2026-12-29",
+      "analysed_at": "2026-12-29T09:20:54+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A grumpy man, a rolling pin and 30 levels between him and his lahmacun.",
+      "analysis": {
+        "app_key": "itch:fb4d6604e6780c86b6f1",
+        "summary_ko": "심술궂은 남자와 밀대, 그리고 라흐마준을 찾기 위한 30개의 레벨로 구성된 플랫폼 게임입니다. 플레이어는 장애물을 극복하고 목표 지점까지 도달해야 합니다. 윈도우 환경에서 플레이 가능한 액션 게임입니다.",
+        "features_ko": [
+          "30개의 다양한 레벨을 제공하여 점진적인 난이도 상승을 구현합니다.",
+          "밀대를 활용한 캐릭터의 이동 및 액션 조작을 지원합니다.",
+          "플랫폼 게임의 전형적인 장애물 회피 및 점프 규칙을 따릅니다."
+        ],
+        "noteworthy_ko": "라흐마준이라는 독특한 목표 설정이 게임의 유머러스한 분위기를 조성합니다. 플랫폼 게임의 기본기를 충실히 구현하는 것이 개발의 핵심입니다.",
+        "development_ko": "핵심 구현 기술로는 캐릭터 물리 이동과 충돌 판정이 필수적입니다. 콘텐츠 제작은 30개 레벨의 레벨 디자인과 장애물 배치에 많은 시간이 소요됩니다. 밸런스 조정은 점프 높이와 이동 속도의 정밀한 제어가 중요합니다.",
+        "idea_ko": "밀대를 무기로 사용하여 적을 밀쳐내거나 특정 발판을 조작하는 퍼즐 요소를 추가하는 것을 제안합니다.",
+        "highlights_ko": [
+          "30개의 레벨로 구성된 명확한 볼륨을 가지고 있습니다.",
+          "라흐마준이라는 유머러스한 테마가 특징입니다."
+        ],
+        "systems_ko": [
+          "캐릭터 물리 이동 및 점프",
+          "충돌 판정 시스템",
+          "레벨 로딩 및 관리",
+          "UI 및 게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "플랫폼 게임은 물리 엔진의 정밀한 튜닝이 필요합니다. 30개의 레벨을 제작하는 것은 1인 개발자에게 적지 않은 작업량입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 및 점프",
+            "기본 플랫폼 충돌",
+            "레벨 전환 시스템"
+          ],
+          "defer": [
+            "복잡한 적 AI",
+            "다양한 특수 능력"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "레벨 디자인의 반복성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "밀대 반동 점프",
+            "concept": "밀대를 바닥에 내리쳐 반동으로 더 높이 점프합니다. 이를 활용해 일반적인 점프로는 갈 수 없는 곳을 탐험합니다.",
+            "first_step": "내리치기 입력 시 캐릭터의 Y축 속도를 순간적으로 높이는 로직 구현."
+          },
+          {
+            "title": "라흐마준 수집 퍼즐",
+            "concept": "레벨 곳곳에 흩어진 라흐마준 재료를 모아야 최종 목표가 열립니다. 재료 위치에 따라 경로를 고민하게 만듭니다.",
+            "first_step": "아이템 획득 시 카운트가 올라가고 특정 수치 도달 시 문이 열리는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "플랫폼 게임의 물리와 레벨 디자인 기초를 다지기에 좋습니다. 1인 개발 시 레벨 수를 줄여서 완성도를 높이는 것을 추천합니다.",
+        "source_limitations_ko": "소개문만으로는 밀대의 구체적인 조작 방식이나 적의 존재 여부를 확인할 수 없습니다. 외부 서비스 연동 기능은 명시되지 않았습니다.",
+        "name": "Necmettin: The Lahmacun Quest [$2.99] [Platformer] [Windows]",
+        "source": "itch",
+        "detail_url": "https://meshmallow.itch.io/necmettin",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 329,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-29"
     }
   }
 }
