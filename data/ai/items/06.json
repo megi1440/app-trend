@@ -21999,6 +21999,449 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-30"
+    },
+    "itch:9b3602d10b16a0a8a541": {
+      "app_key": "itch:9b3602d10b16a0a8a541",
+      "name": "NEON MERGE — Drop & Chain Puzzle [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://baekgomlab.itch.io/neon-merge",
+      "data_date": "2026-12-31",
+      "analysed_at": "2026-12-31T06:36:50+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drop glowing numbered orbs, merge matching ones to double them, and chain combos before the board fills up.",
+      "analysis": {
+        "app_key": "itch:9b3602d10b16a0a8a541",
+        "summary_ko": "빛나는 번호가 적힌 구슬을 떨어뜨려 같은 번호끼리 합치고 콤보를 만드는 퍼즐 게임입니다. 보드가 가득 차기 전에 전략적으로 구슬을 배치하여 높은 점수를 얻는 것이 목표입니다.",
+        "features_ko": [
+          "번호가 적힌 구슬을 보드에 떨어뜨리는 드롭 메커니즘을 제공합니다.",
+          "같은 번호의 구슬을 합쳐 숫자를 두 배로 키우는 병합 규칙이 있습니다.",
+          "연속적인 병합을 통해 콤보를 생성할 수 있습니다.",
+          "보드가 가득 차면 게임이 종료되는 제한 조건을 포함합니다."
+        ],
+        "noteworthy_ko": "2048과 같은 병합 퍼즐에 드롭 메커니즘을 결합하여 공간 활용의 재미를 더했습니다. 콤보 시스템을 통해 플레이어에게 전략적 선택지를 제공하는 점이 흥미롭습니다.",
+        "development_ko": "그리드 기반의 보드 관리 시스템과 구슬의 물리적 배치 로직이 핵심입니다. 콤보 판정 알고리즘과 보드 상태 확인 로직을 효율적으로 구현해야 합니다. 밸런스 측면에서는 구슬이 생성되는 확률과 보드 크기 간의 조절이 중요합니다.",
+        "idea_ko": "구슬이 합쳐질 때마다 주변에 특수 효과를 주는 속성을 추가하여 전략성을 높이는 방식을 제안합니다.",
+        "highlights_ko": [
+          "직관적인 병합 규칙과 드롭 퍼즐의 결합이 특징입니다.",
+          "콤보 시스템을 통해 높은 점수를 노리는 전략적 재미를 제공합니다."
+        ],
+        "systems_ko": [
+          "그리드 관리 시스템",
+          "구슬 생성 및 물리 배치",
+          "병합 및 콤보 판정 로직",
+          "게임 종료 조건 체크"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "그리드 기반의 퍼즐 게임은 구현 난이도가 비교적 낮으며, 로직의 명확성이 높아 1인 개발자가 시도하기에 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "구슬 드롭 및 배치 기능",
+            "병합 로직",
+            "보드 가득 참 판정"
+          ],
+          "defer": [
+            "화려한 이펙트",
+            "다양한 게임 모드"
+          ],
+          "risks": [
+            "퍼즐의 난이도 밸런스 실패",
+            "단조로운 플레이 경험"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "컬러 체인",
+            "concept": "번호뿐만 아니라 색상도 일치해야 합쳐지는 퍼즐입니다. 색상이 다르면 합쳐지지 않고 쌓이기만 하여 보드 관리가 더 어려워집니다.",
+            "first_step": "번호와 색상 속성을 가진 구슬 객체 생성."
+          },
+          {
+            "title": "중력 퍼즐",
+            "concept": "보드를 회전시켜 구슬의 위치를 바꿀 수 있는 퍼즐입니다. 중력을 이용해 구슬을 재배치하여 콤보를 유도합니다.",
+            "first_step": "보드 회전 시 구슬의 위치 재계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 핵심 로직인 그리드 관리와 조건 판정을 배우기에 매우 좋은 예제입니다. 1인 개발자가 완성도를 높여 출시하기에 가장 적합한 장르입니다.",
+        "source_limitations_ko": "구체적인 보드 크기, 구슬의 최대 숫자, 특수 아이템 유무 등은 확인되지 않았습니다.",
+        "name": "NEON MERGE — Drop & Chain Puzzle [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://baekgomlab.itch.io/neon-merge",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 371,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-31"
+    },
+    "itch:66f1edb82ed3797c21e4": {
+      "app_key": "itch:66f1edb82ed3797c21e4",
+      "name": "Hoppy Paws: PC Edition [50% Off] [$5.00] [Action] [Windows] [macOS]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://pawclaw.itch.io/hoppy-paws-pc",
+      "data_date": "2026-12-31",
+      "analysed_at": "2026-12-31T06:37:37+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Hop roads, rails and rivers with a brave little kitten. Now with the POUNCE move.",
+      "analysis": {
+        "app_key": "itch:66f1edb82ed3797c21e4",
+        "summary_ko": "작은 고양이가 되어 도로, 철도, 강을 건너는 액션 게임입니다. 새롭게 추가된 '덮치기(POUNCE)' 기술을 활용하여 장애물을 극복해야 합니다.",
+        "features_ko": [
+          "도로와 철도, 강을 건너는 장애물 회피 액션.",
+          "POUNCE 기술을 사용하여 이동하거나 장애물을 넘습니다."
+        ],
+        "noteworthy_ko": "고전적인 길 건너기 장르에 특정 기술을 추가하여 차별화를 꾀했습니다. 기술의 판정 범위와 이동 로직이 게임의 핵심 재미를 결정할 것으로 보입니다.",
+        "development_ko": "핵심 기술은 캐릭터 이동 판정과 충돌 감지입니다. 콘텐츠 제작은 다양한 장애물 패턴 설계가 필요하며, 밸런스는 캐릭터의 이동 속도와 장애물 속도 간의 조화가 중요합니다.",
+        "idea_ko": "POUNCE 기술을 활용한 퍼즐 요소를 추가하여 단순 회피를 넘어선 전략적 이동을 유도하는 방안을 추천합니다.",
+        "highlights_ko": [
+          "고전적인 길 건너기 방식에 액션 기술 추가.",
+          "귀여운 고양이 캐릭터를 활용한 테마."
+        ],
+        "systems_ko": [
+          "캐릭터 이동 및 입력 판정",
+          "충돌 감지 시스템",
+          "장애물 생성 및 관리",
+          "카메라 팔로우 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "정확한 충돌 판정과 이동 로직 구현이 필요합니다. 장애물 패턴이 다양해질수록 밸런스 조정에 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "캐릭터 이동 로직",
+            "장애물 충돌 판정",
+            "POUNCE 기술 구현"
+          ],
+          "defer": [
+            "다양한 캐릭터 스킨",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "이동 판정의 불쾌한 경험 발생 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "환경 상호작용",
+            "concept": "POUNCE 기술로 특정 오브젝트(나무, 상자)를 밀거나 이동시켜 길을 만드는 퍼즐 요소를 추가합니다.",
+            "first_step": "오브젝트 밀기 물리 로직 구현."
+          },
+          {
+            "title": "연속 콤보 시스템",
+            "concept": "연속으로 장애물을 넘을 때 점수 배율을 높이는 시스템입니다. 리스크를 감수하고 빠르게 이동하도록 유도합니다.",
+            "first_step": "콤보 카운터 변수 및 UI 표시."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 기본인 이동과 충돌 판정을 배우기에 좋습니다. 캐릭터의 조작감을 다듬는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "장애물의 종류, 맵의 구성 방식, POUNCE 기술의 구체적인 메커니즘 등에 대한 정보가 부족합니다.",
+        "name": "Hoppy Paws: PC Edition [50% Off] [$5.00] [Action] [Windows] [macOS]",
+        "source": "itch",
+        "detail_url": "https://pawclaw.itch.io/hoppy-paws-pc",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 320,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 20,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-31"
+    },
+    "itch:c138aa0dc9ae810dd224": {
+      "app_key": "itch:c138aa0dc9ae810dd224",
+      "name": "CatSeek [Free] [Puzzle]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://kirkplay.itch.io/catseek",
+      "data_date": "2026-12-31",
+      "analysed_at": "2026-12-31T06:37:53+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Cozy cat logic puzzle — 1 cat per row, column & color zone, no touching. Free in browser.",
+      "analysis": {
+        "app_key": "itch:c138aa0dc9ae810dd224",
+        "summary_ko": "각 행, 열, 색상 구역에 고양이를 하나씩 배치하는 논리 퍼즐 게임입니다. 고양이들이 서로 닿지 않게 배치해야 하며 웹 브라우저에서 무료로 즐길 수 있습니다.",
+        "features_ko": [
+          "행과 열의 규칙에 따라 고양이를 배치합니다.",
+          "색상 구역별로 고양이 배치 제한이 있습니다.",
+          "고양이들이 서로 닿지 않게 배치하는 논리적 제약이 있습니다.",
+          "웹 브라우저에서 바로 플레이할 수 있습니다."
+        ],
+        "noteworthy_ko": "스도쿠와 유사한 논리 퍼즐에 고양이라는 테마를 입혀 접근성을 높였습니다. 규칙이 명확하여 퍼즐 게임으로서의 완성도가 높을 것으로 추정됩니다.",
+        "development_ko": "퍼즐 생성 알고리즘과 유효성 검사 로직이 핵심입니다. 사용자 인터페이스가 직관적이어야 하며, 다양한 난이도의 퍼즐을 생성하는 시스템이 필요합니다.",
+        "idea_ko": "고양이를 배치할 때마다 고양이가 울음소리를 내거나 특정 동작을 하는 상호작용 요소를 추가하는 것이 적합합니다.",
+        "highlights_ko": [
+          "논리적 사고를 요구하는 퍼즐 게임입니다.",
+          "웹 기반으로 접근성이 매우 높습니다."
+        ],
+        "systems_ko": [
+          "퍼즐 생성 알고리즘",
+          "배치 유효성 검사 로직",
+          "사용자 인터페이스(UI)",
+          "게임 상태 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "퍼즐 게임은 물리 엔진이나 네트워크 동기화가 필요 없으며, 논리 로직만 잘 구현하면 되므로 1인 개발자가 시도하기에 가장 적합합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 퍼즐 그리드",
+            "고양이 배치 및 삭제 기능",
+            "규칙 위반 체크 로직"
+          ],
+          "defer": [
+            "다양한 테마 및 스킨",
+            "퍼즐 자동 생성기"
+          ],
+          "risks": [
+            "퍼즐 난이도 조절 실패",
+            "사용자 경험의 단조로움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고양이 퍼즐 대전",
+            "concept": "상대방과 동시에 퍼즐을 풀어 먼저 완성하는 사람이 승리하는 대전 모드입니다.",
+            "first_step": "2인용 화면을 구성하고 퍼즐 완성 여부를 실시간으로 체크하는 기능을 구현합니다."
+          },
+          {
+            "title": "고양이 퍼즐 스토리",
+            "concept": "퍼즐을 풀 때마다 고양이의 일기장이 채워지는 스토리 모드입니다.",
+            "first_step": "퍼즐 완료 시 텍스트가 표시되는 간단한 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "알고리즘과 논리적 사고를 활용한 게임 개발을 배우고 싶은 개발자에게 강력히 추천합니다. 웹 게임 개발의 기초를 다지기에 매우 좋습니다.",
+        "source_limitations_ko": "퍼즐의 총 개수, 난이도 단계, 고양이의 종류 등 구체적인 콘텐츠 양은 확인되지 않습니다.",
+        "name": "CatSeek [Free] [Puzzle]",
+        "source": "itch",
+        "detail_url": "https://kirkplay.itch.io/catseek",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 296,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-31"
+    },
+    "itch:ea237ad9c4f0159c9770": {
+      "app_key": "itch:ea237ad9c4f0159c9770",
+      "name": "Nebulique: Catch the Night Sky [$1.99]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://nebuliquebyashley.itch.io/nebulique-catch-the-night-sky",
+      "data_date": "2026-12-31",
+      "analysed_at": "2026-12-31T06:38:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Catch falling shade-stars in matching pans.",
+      "analysis": {
+        "app_key": "itch:ea237ad9c4f0159c9770",
+        "summary_ko": "밤하늘에서 떨어지는 그림자 별을 알맞은 팬에 받아내는 게임입니다. 떨어지는 물체를 정확한 위치에 받아내는 단순하고 직관적인 조작을 제공합니다. 밤하늘이라는 감성적인 테마를 활용한 캐주얼 게임입니다.",
+        "features_ko": [
+          "하늘에서 떨어지는 그림자 별을 포획합니다.",
+          "별의 종류에 맞는 알맞은 팬을 사용하여 받아냅니다.",
+          "떨어지는 속도와 위치를 예측하여 팬을 이동시킵니다."
+        ],
+        "noteworthy_ko": "단순한 '받기' 메커니즘에 '알맞은 팬'이라는 매칭 요소를 더해 난이도를 조절한 점이 흥미롭습니다. 별이 떨어지는 속도와 패턴이 시각적인 즐거움과 함께 플레이어의 반응 속도를 시험할 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 오브젝트 낙하 시스템과 충돌 판정이 필요합니다. 콘텐츠 제작은 다양한 별과 팬의 디자인, 그리고 낙하 패턴 구성에 집중됩니다. 테스트는 매칭 난이도와 낙하 속도의 밸런스를 맞추는 데 중점을 두어야 합니다.",
+        "idea_ko": "별을 받아낼 때마다 밤하늘의 배경이 조금씩 변하거나 별자리가 완성되는 수집 요소를 추가하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "그림자 별과 팬을 매칭하는 직관적인 게임 규칙.",
+          "밤하늘 테마를 활용한 감성적인 시각적 구성."
+        ],
+        "systems_ko": [
+          "오브젝트 낙하 시스템",
+          "팬 이동 및 조작",
+          "충돌 및 매칭 판정",
+          "점수 및 스테이지 관리"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "게임의 규칙이 매우 명확하고 구현해야 할 시스템의 복잡도가 낮아 1인 개발로 충분히 완성 가능합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "별 낙하 및 생성 로직",
+            "팬 좌우 이동 조작",
+            "별과 팬의 매칭 판정"
+          ],
+          "defer": [
+            "복잡한 배경 애니메이션",
+            "다양한 특수 효과"
+          ],
+          "risks": [
+            "조작의 단조로움",
+            "매칭 시스템의 직관성 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "별자리 완성하기",
+            "concept": "특정 별들을 순서대로 받아내어 밤하늘에 별자리를 완성하는 퍼즐 요소가 가미된 게임입니다.",
+            "first_step": "별자리 데이터를 정의하고 순서대로 받아야 하는 로직을 구현합니다."
+          },
+          {
+            "title": "그림자 별의 변주",
+            "concept": "별이 떨어지면서 모양이 변하거나 속도가 바뀌어 플레이어가 실시간으로 대응해야 하는 난이도 높은 모드입니다.",
+            "first_step": "별의 상태 변화 데이터를 관리하는 시스템을 만듭니다."
+          }
+        ],
+        "recommendation_ko": "캐주얼 게임의 핵심인 '직관적인 조작'과 '즉각적인 피드백'을 구현하는 연습에 매우 좋습니다. 간단한 게임을 완성도 있게 다듬는 경험을 원하는 개발자에게 추천합니다.",
+        "source_limitations_ko": "별의 종류가 얼마나 다양한지, 팬의 종류는 어떻게 구분되는지, 게임의 승패 조건이나 스테이지 구성에 대한 상세 정보는 없습니다.",
+        "name": "Nebulique: Catch the Night Sky [$1.99]",
+        "source": "itch",
+        "detail_url": "https://nebuliquebyashley.itch.io/nebulique-catch-the-night-sky",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 284,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 32,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-31"
+    },
+    "apple:6845872054": {
+      "app_key": "apple:6845872054",
+      "name": "수양록: 이등병 키우기",
+      "developer": "JUNYONG YOU",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%88%98%EC%96%91%EB%A1%9D-%EC%9D%B4%EB%93%B1%EB%B3%91-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6845872054?uo=2",
+      "data_date": "2026-12-31",
+      "analysed_at": "2026-12-31T06:38:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "2015년 봄, 논산 훈련소에 입대하면서 당신의 21개월이 시작됩니다. '수양록: 이등병 키우기'는 이등병으로 입대해 병장으로 전역하는 날 아침까지를 살아내는 육성 시뮬레이션 게임입니다. 달마다 할 일을 하나씩 골라 능력치를 키우고 진급하며, 소총수 또는 운전병 보직에서 나만의 군 생활을 써 내려가세요. ■ 손으로 직접 해내는 군대 미니게임 단순히 글만 읽고 넘어가지 않습니다. 사격과 체력검정, 제식과 행군, 끝없는 제설 작업은 물론 레토나와 두돈반 운전(자동·수동)까지 손끝으로 직접 조작하며 돌파하세요. ■ 실제 군대 썰을 각색한 사건과 10개월의 결판 웃고 울게 만드는 실제 군대 썰을 각색한 사건들이 군 생활 곳곳에서 펼쳐집니다. 회차마다 나를 괴롭히는 선임이나 간부가 여덟 가지 유형 중 하나로 등장합니다. 마냥 참기만 할 필요는 없습니다. 열 달 동안 차곡차곡 증거를 모아 마지막 결판을 내세요. ■ 생활관에서 청와대까지, 열두 단계의 이름값 평범한 병사로 끝날지, 군의 전설이 될지는 당신의 몫입니다. 생활관에서 시작한 이름은 중대, 대대, 사단, 육군을 거쳐 청와대까지 총 열두 단계로 알려집니다. 다음 단계로 올라서려면 각 단계의 대회나 시범 무대에서 직접 이겨 실력을 증명해야 합니다. ■ 16가지 엔딩, 매 회차 달라지는 전역의 아침 어떤 보직으로, 어떤 선택을 쌓으며 21개월을 버텨냈는지에 따라 16가지 엔딩이 기다립니다. 당신의 수양록 마지막 장에는 어떤 전역이 기록될까요? ■ 한 번 구매하면 끝, 깔끔한 오프라인 플레이 - 게임 내 광고 없음 - 인앱 결제 없음 - 인터넷 없이 언제 어디서나 플레이 가능 군필에겐 그 시절의 기억을, 미필에겐 21개월의 기록을. 지금 논산 훈련소에서 첫 페이지를 열어 보세요.",
+      "analysis": {
+        "app_key": "apple:6845872054",
+        "summary_ko": "논산 훈련소 입대부터 병장 전역까지의 21개월 군 생활을 다룬 육성 시뮬레이션 게임입니다. 매달 할 일을 선택하여 능력치를 키우고 진급하며, 다양한 보직과 사건을 경험합니다. 16가지의 다양한 엔딩을 통해 나만의 군 생활 기록을 남길 수 있습니다.",
+        "features_ko": [
+          "매달 할 일을 선택하여 능력치를 성장시키는 육성 시스템을 제공합니다.",
+          "사격, 체력검정, 제설, 운전 등 다양한 미니게임을 직접 조작합니다.",
+          "군대 썰을 각색한 사건들이 발생하며 선임이나 간부와의 관계를 관리합니다.",
+          "소총수, 운전병 등 보직 선택에 따라 다른 게임 경험을 제공합니다.",
+          "12단계의 진급 과정과 16가지의 다양한 엔딩을 포함합니다."
+        ],
+        "noteworthy_ko": "군대라는 특수한 환경을 육성 시뮬레이션으로 풀어낸 점이 매우 대중적이고 흥미롭습니다. 미니게임과 텍스트 기반의 사건을 적절히 섞어 지루함을 방지하고, 실제 군 생활의 디테일을 살린 점이 몰입도를 높일 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 턴제 기반의 상태 관리와 다양한 미니게임 엔진이 필요합니다. 콘텐츠 제작은 수많은 사건 텍스트와 보직별 밸런스 조정에 많은 부담이 따릅니다. 테스트는 모든 엔딩을 확인하기 위한 시나리오 분기 검증에 집중해야 합니다.",
+        "idea_ko": "군 생활 중 겪는 사건들을 카드 게임 형식으로 풀어내어 선택의 결과를 더 극적으로 만드는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "21개월의 군 생활을 12단계로 압축한 체계적인 육성 구조.",
+          "다양한 미니게임과 16가지 엔딩을 통한 높은 리플레이 가치."
+        ],
+        "systems_ko": [
+          "턴제 육성 및 상태 관리",
+          "미니게임 엔진",
+          "이벤트 및 시나리오 분기 시스템",
+          "보직별 능력치 밸런스",
+          "엔딩 데이터 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "방대한 텍스트 시나리오와 다양한 미니게임, 그리고 복잡한 분기 시스템을 1인이 모두 구현하고 밸런스를 맞추는 것은 매우 높은 난이도입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 턴제 육성 루프",
+            "핵심 미니게임 1~2종",
+            "기본적인 이벤트 분기 시스템"
+          ],
+          "defer": [
+            "모든 보직 구현",
+            "16가지 엔딩 전체",
+            "복잡한 그래픽 연출"
+          ],
+          "risks": [
+            "콘텐츠 제작의 방대함으로 인한 개발 지연",
+            "시나리오 밸런스 붕괴"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "군대 사건 카드 게임",
+            "concept": "육성 시뮬레이션 대신 사건을 카드로 해결하는 전략 게임으로, 선택에 따라 군 생활의 운명이 결정됩니다.",
+            "first_step": "사건 카드와 선택지 데이터를 정의하고 결과값을 계산하는 로직을 만듭니다."
+          },
+          {
+            "title": "이등병의 하루",
+            "concept": "21개월 전체가 아닌, 하루 동안의 일과를 타임라인으로 관리하며 효율적으로 임무를 수행하는 퍼즐 게임입니다.",
+            "first_step": "일과 시간표와 임무 수행에 필요한 시간 데이터를 설계합니다."
+          }
+        ],
+        "recommendation_ko": "텍스트 기반의 시나리오 중심 게임을 만드는 법을 배우기에 최적입니다. 다만 콘텐츠 양이 매우 많으므로, 처음부터 모든 것을 만들려 하지 말고 핵심 루프를 먼저 완성하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 명시되지 않은 외부 서비스 연동, 결제, 보안 기능은 포함되지 않았으며, 실제 게임의 미니게임 조작감이나 시나리오의 깊이는 직접 플레이하지 않아 검증이 필요합니다.",
+        "name": "수양록: 이등병 키우기",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%88%98%EC%96%91%EB%A1%9D-%EC%9D%B4%EB%93%B1%EB%B3%91-%ED%82%A4%EC%9A%B0%EA%B8%B0/id6845872054?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 228,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 4,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2026-12-31"
     }
   }
 }
