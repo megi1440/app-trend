@@ -23265,6 +23265,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "google:com.flow.clean.file.manager": {
+      "app_key": "google:com.flow.clean.file.manager",
+      "name": "Flow Clean",
+      "developer": "coolonder labz",
+      "source": "google",
+      "country": "JP",
+      "category": "app_tools",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flow.clean.file.manager&hl=ja&gl=JP",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:35:31+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "当アプリについて 🗑️ ジャンクファイルクリーナー スマホ内の不要なファイルをスキャンして特定し、削除するファイルを選択できます。 📁 大容量ファイル管理 大きなファイルを見つけて確認し、削除してストレージ容量を解放します。 🔍 重複ファイル・重複写真 重複したファイルや重複した写真を検出・スキャンして管理します。 🧠 メモリスキャン デバイスの使用中メモリを確認します。 ⚙️ アプリ管理 インストール済みのアプリを確認し、簡単にアンインストールできます",
+      "analysis": {
+        "app_key": "google:com.flow.clean.file.manager",
+        "summary_ko": "Flow Clean은 스마트폰의 저장 공간을 효율적으로 관리하기 위한 유틸리티 앱입니다. 불필요한 정크 파일 삭제, 대용량 파일 관리, 중복 파일 및 사진 탐색 기능을 제공합니다. 또한 메모리 상태 확인과 앱 관리 기능을 통해 기기 성능을 최적화합니다.",
+        "features_ko": [
+          "기기 내 불필요한 정크 파일을 스캔하고 삭제할 수 있습니다.",
+          "저장 공간을 많이 차지하는 대용량 파일을 찾아 관리합니다.",
+          "중복된 파일과 사진을 탐색하여 삭제함으로써 공간을 확보합니다.",
+          "현재 사용 중인 메모리 상태를 실시간으로 확인합니다.",
+          "설치된 앱 목록을 확인하고 간편하게 삭제할 수 있습니다."
+        ],
+        "noteworthy_ko": "파일 시스템에 직접 접근하여 관리하는 기능은 안드로이드 권한 체계에 대한 깊은 이해를 요구합니다. 사용자의 데이터를 다루는 만큼 안정성과 신뢰성이 매우 중요한 개발 영역입니다.",
+        "development_ko": "안드로이드 파일 시스템 API 활용 능력이 필수적입니다. 대용량 파일 스캔 시 성능 저하를 막기 위한 비동기 처리와 사용자에게 안전한 삭제 가이드를 제공하는 UI 설계가 중요합니다.",
+        "idea_ko": "특정 파일 형식(예: 영상, 문서)에 특화된 스마트 정리 도구 개발이 적합합니다.",
+        "highlights_ko": [
+          "직관적인 파일 관리 및 정리 기능.",
+          "메모리 및 앱 관리 통합 도구."
+        ],
+        "systems_ko": [
+          "파일 시스템 스캔 엔진",
+          "중복 파일 탐색 알고리즘",
+          "메모리 모니터링 시스템",
+          "앱 관리 및 삭제 인터페이스",
+          "권한 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "파일 시스템 접근 API는 표준화되어 있으나, 기기별 권한 정책이 다를 수 있어 호환성 테스트가 중요합니다. 삭제 기능 구현 시 데이터 손실 방지를 위한 예외 처리가 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파일 스캔 및 목록 표시",
+            "파일 삭제 기능",
+            "기본적인 권한 요청 로직"
+          ],
+          "defer": [
+            "중복 파일 정밀 탐색",
+            "실시간 메모리 모니터링"
+          ],
+          "risks": [
+            "중요 시스템 파일 삭제 위험",
+            "안드로이드 버전별 권한 정책 변화"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미디어 타임라인 정리기",
+            "concept": "사진과 영상을 날짜별로 정리하고, 오래된 미디어를 클라우드나 외부 저장소로 이동 제안하는 앱입니다.",
+            "first_step": "미디어 파일의 날짜 메타데이터 추출 및 정렬 기능 구현."
+          },
+          {
+            "title": "앱 사용 패턴 분석기",
+            "concept": "사용하지 않는 앱을 감지하여 삭제를 제안하고, 앱별 저장 공간 점유율을 시각화하는 도구입니다.",
+            "first_step": "설치된 앱 목록과 용량 정보 가져오기."
+          }
+        ],
+        "recommendation_ko": "안드로이드 시스템 API와 권한 관리를 배우기에 매우 좋은 프로젝트입니다. 실용적인 도구를 직접 만들어 배포하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "파일 삭제 알고리즘의 안전성이나 특정 기기에서의 권한 제한 여부는 소개문만으로 검증할 수 없습니다.",
+        "name": "Flow Clean",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.flow.clean.file.manager&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }

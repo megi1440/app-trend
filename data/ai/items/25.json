@@ -23360,6 +23360,544 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "itch:ac7e695427ab051ac0ea": {
+      "app_key": "itch:ac7e695427ab051ac0ea",
+      "name": "HARENA [Free] [Action] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://ninefoxes.itch.io/harena",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:33:11+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Draw a line with your mouse and your sword cuts along it. A very bloody gladiator game.",
+      "analysis": {
+        "app_key": "itch:ac7e695427ab051ac0ea",
+        "summary_ko": "마우스로 선을 그어 검을 휘두르는 액션 게임입니다. 플레이어는 화면에 그린 궤적을 따라 검이 움직이며 적을 공격합니다. 검투사 테마를 다루며 유혈이 낭자한 연출이 특징입니다.",
+        "features_ko": [
+          "마우스로 그린 궤적을 따라 검이 실시간으로 이동합니다.",
+          "검투사 테마의 전투 액션을 제공합니다.",
+          "적과의 근접 전투에서 궤적에 따른 타격 판정을 수행합니다."
+        ],
+        "noteworthy_ko": "마우스 궤적을 직접적인 공격 입력으로 사용하는 방식이 조작의 재미를 극대화합니다. 궤적의 속도와 방향에 따른 물리적 타격감 구현이 개발의 핵심 흥미 요소로 추정됩니다.",
+        "development_ko": "마우스 궤적을 좌표 배열로 저장하고 이를 검의 움직임으로 변환하는 알고리즘이 필요합니다. 적의 히트박스와 검의 궤적 간의 충돌 판정을 정밀하게 구현해야 합니다. 유혈 효과 등 시각적 연출을 위한 파티클 시스템 활용이 중요합니다.",
+        "idea_ko": "궤적을 그리는 동안 시간이 느려지는 '슬로우 모션' 기능을 추가하여 전략적인 공격을 유도하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "직관적인 마우스 궤적 기반의 공격 시스템.",
+          "검투사 테마의 강렬한 액션 연출."
+        ],
+        "systems_ko": [
+          "마우스 입력 궤적 추적",
+          "검 궤적 물리 연산",
+          "충돌 판정 시스템",
+          "적 AI 행동 패턴",
+          "파티클 효과 관리"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "궤적을 따라 움직이는 검의 물리적 타격감과 충돌 판정은 정교한 수학적 계산이 필요합니다. 1인 개발 시 액션 게임 특유의 타격감을 구현하는 데 많은 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "마우스 궤적 그리기 기능",
+            "검의 궤적 추종 로직",
+            "기본적인 적 충돌 판정"
+          ],
+          "defer": [
+            "복잡한 적 AI 패턴",
+            "다양한 무기 종류"
+          ],
+          "risks": [
+            "궤적과 검 움직임 사이의 지연 시간 발생",
+            "충돌 판정의 정확도 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "궤적 마법사",
+            "concept": "검 대신 마법 궤적을 그려 적을 가두거나 공격하는 게임입니다. 궤적의 모양에 따라 다른 마법 효과가 발동합니다.",
+            "first_step": "특정 모양을 그리면 파티클이 발생하는 기능 구현."
+          },
+          {
+            "title": "서예 검객",
+            "concept": "한자를 그리는 궤적에 따라 검술이 달라지는 게임입니다. 정확한 획순으로 그릴수록 강력한 공격이 나갑니다.",
+            "first_step": "마우스 궤적과 미리 정의된 획순 데이터를 비교하는 알고리즘 구현."
+          }
+        ],
+        "recommendation_ko": "액션 게임의 핵심인 타격감과 입력 시스템을 연구하기 좋습니다. 마우스 입력을 게임 메커니즘으로 변환하는 창의적인 접근을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "게임의 구체적인 승리 조건, 적의 종류, 레벨 디자인 방식 등은 소개문에서 확인할 수 없습니다.",
+        "name": "HARENA [Free] [Action] [Windows]",
+        "source": "itch",
+        "detail_url": "https://ninefoxes.itch.io/harena",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 371,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 3,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "google:com.hykick.catark": {
+      "app_key": "google:com.hykick.catark",
+      "name": "Cat Ark",
+      "developer": "HYKICK",
+      "source": "google",
+      "country": "KR",
+      "category": "game_strategy",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko&gl=KR",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:33:38+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "구름 너머 미지의 땅으로 항해하는 고양이들의 방주, 캣아크. 선장이 된 당신과 개성 넘치는 고양이 대원들이 함께하는 좌충우돌 모험기! ■ 심플하고 귀여운 전략 타워 디펜스! 뭐가 이렇게 복잡해? 일단 막아! 개성 넘치는 고양이들을 배치하고, 함정과 기물을 활용해 몬스터를 막아내세요. 고양이들의 낙원을 지켜주세요! ■ 이게 다야? 특수 작전에 도전! 끝없이 몰려오는 몬스터를 상대하는 섬멸작전과, 나만의 배치로 막아내는 좀비방어전! 더 다양한 전략으로 작전 임무를 수행하세요! ■ 고양이들의 집사가 되어줘! 각자 외형도, 능력도, 성격도 다른 개성 넘치는 고양이 대원들! 그리고 앞으로 만날 더 많은 고양이들! 쓰다듬을 고양이는 많을수록 좋으니까요. ■ 고양이들의 마을을 개척해줘! 집에 오면 쉴 수 있겠지? 아니, 일해야지! 지역을 개척하고 건물을 지어 자원을 생산하며, 나만의 작은 고양이 타운을 만들어보세요! ■ 쓰다듬어줘! 모든 고양이가 쓰다듬는 걸 좋아하진 않아요. 하지만 고양이를 쓰다듬는 건 누구나 좋아하죠! 귀여운 애니메이션으로 고양이들을 직접 쓰다듬어보세요! ---- 개발자 연락처 : 하이킥 대한민국 14067 경기도 안양시 동안구 시민대로 230, A동 206호(관양동, 평촌아크로타워) 595-17-00151 2020-안양동안-0535 동안구청",
+      "analysis": {
+        "app_key": "google:com.hykick.catark",
+        "summary_ko": "캣아크는 고양이 대원들과 함께 방주를 타고 모험하며 낙원을 지키는 전략 타워 디펜스 게임입니다. 플레이어는 선장이 되어 고양이를 배치하고 함정을 활용해 몬스터를 막아내야 합니다. 또한 고양이 마을을 개척하고 자원을 생산하는 경영 요소와 고양이를 쓰다듬는 상호작용을 포함하고 있습니다.",
+        "features_ko": [
+          "고양이 대원과 함정을 배치하여 몰려오는 몬스터를 방어하는 타워 디펜스 전투를 수행합니다.",
+          "섬멸작전과 좀비방어전 등 다양한 특수 작전 모드를 통해 전략적 도전을 제공합니다.",
+          "고양이 대원마다 고유한 외형과 능력, 성격을 보유하여 수집 및 육성 재미를 줍니다.",
+          "지역을 개척하고 건물을 건설하여 자원을 생산하는 마을 경영 시스템이 포함되어 있습니다.",
+          "고양이를 직접 쓰다듬을 수 있는 애니메이션 상호작용 기능을 제공합니다."
+        ],
+        "noteworthy_ko": "전략 디펜스와 마을 경영이라는 두 가지 장르를 결합한 구조가 흥미롭습니다. 고양이라는 대중적인 테마를 활용해 수집형 요소와 상호작용을 강화한 점이 사용자 리텐션 확보에 유리할 것으로 추정됩니다.",
+        "development_ko": "핵심 구현 기술로는 타워 디펜스용 경로 탐색 알고리즘과 마을 건설을 위한 그리드 기반 배치 시스템이 필요합니다. 콘텐츠 제작 측면에서는 다양한 고양이 캐릭터의 애니메이션과 밸런스 조정이 큰 비중을 차지할 것입니다. 테스트 단계에서는 디펜스 난이도와 자원 수급 속도의 균형을 맞추는 것이 중요합니다.",
+        "idea_ko": "고양이의 성격에 따라 마을 내에서 수행하는 특수 능력이 달라지는 '성격 기반 생산 시스템'을 구현하는 것이 개인 개발에 가장 적합합니다.",
+        "highlights_ko": [
+          "전략 디펜스와 마을 경영 시뮬레이션의 결합.",
+          "고양이 캐릭터별 개성 있는 외형과 상호작용 애니메이션."
+        ],
+        "systems_ko": [
+          "타워 디펜스 경로 탐색 및 배치 시스템",
+          "자원 생산 및 건물 건설 관리 시스템",
+          "캐릭터 수집 및 능력치 데이터 관리",
+          "UI/UX 기반의 상호작용 시스템",
+          "게임 상태 및 스테이지 난이도 밸런스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "디펜스 게임의 밸런스 설계와 마을 경영 시스템을 동시에 구현하고 유지보수해야 하므로 1인 개발자에게는 작업량이 상당합니다. 특히 다양한 캐릭터와 건물의 데이터를 관리하는 구조 설계가 복잡할 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 타워 디펜스 전투 로직",
+            "고양이 배치 및 함정 설치 기능",
+            "기본 자원 생산 건물 1종"
+          ],
+          "defer": [
+            "복잡한 마을 꾸미기 기능",
+            "다양한 특수 작전 모드"
+          ],
+          "risks": [
+            "디펜스 밸런스 붕괴",
+            "캐릭터 애니메이션 리소스 제작 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고양이 성격 기반 생산",
+            "concept": "고양이의 성격에 따라 생산하는 자원의 종류나 속도가 달라지는 시스템입니다. 특정 성격의 고양이를 배치하면 마을의 효율이 극대화되는 전략적 재미를 줍니다.",
+            "first_step": "두 가지 성격의 고양이와 그에 따른 자원 생산량 변화를 프로토타입으로 구현합니다."
+          },
+          {
+            "title": "방주 항해 이벤트",
+            "concept": "방주가 이동하는 경로에 따라 만나는 환경이 달라지는 로그라이크 요소를 추가합니다. 매번 다른 환경에서 방어 전략을 수정해야 하는 긴장감을 제공합니다.",
+            "first_step": "랜덤한 환경 타일이 생성되는 기본 맵 생성기를 제작합니다."
+          }
+        ],
+        "recommendation_ko": "다양한 장르를 결합하여 게임의 깊이를 더하는 방법을 배우기에 좋습니다. 다만, 초기 개발 시 범위를 좁혀 핵심 재미에 집중하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문만으로는 구체적인 전투 메커니즘, 자원 수급의 세부 규칙, 고양이의 능력치 체계 등을 확인할 수 없습니다. 외부 결제 시스템이나 네트워크 연동 여부는 명시되지 않았습니다.",
+        "name": "Cat Ark",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.hykick.catark&hl=ko&gl=KR",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 360,
+        "reasons": [
+          "multi_country",
+          "newly_seen"
+        ],
+        "best_rank": 10,
+        "countries": [
+          "JP",
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "itch:7f9b1a7020ec86598966": {
+      "app_key": "itch:7f9b1a7020ec86598966",
+      "name": "Cat’s Asleep. Tear It Down! [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://nehao-games-studio.itch.io/sleeping-cat",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:34:21+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Demolish a house without waking the cat on the roof. A free physics puzzle with 72 houses and one very fragile nap.",
+      "analysis": {
+        "app_key": "itch:7f9b1a7020ec86598966",
+        "summary_ko": "지붕 위에서 자고 있는 고양이를 깨우지 않고 집을 허무는 물리 퍼즐 게임입니다. 72개의 레벨이 제공되며 물리적인 파괴를 즐길 수 있습니다.",
+        "features_ko": [
+          "물리 엔진을 활용하여 건물을 무너뜨립니다.",
+          "고양이가 깨지 않도록 조심스럽게 구조물을 제거합니다.",
+          "총 72개의 레벨을 통해 다양한 건물 구조를 제공합니다."
+        ],
+        "noteworthy_ko": "파괴 가능한 구조물과 정적인 목표(고양이)의 대비가 흥미롭습니다. 물리 엔진의 충돌과 파괴 효과를 최적화하는 기술적 도전이 포함되어 있습니다.",
+        "development_ko": "물리 엔진의 파괴 연산과 레벨별 구조물 배치가 핵심입니다. 고양이의 상태 감지 로직과 물리적 충격량 계산이 중요합니다.",
+        "idea_ko": "고양이가 깨어날 때의 반응을 다양화하거나, 고양이를 안전하게 바닥으로 내리는 미션을 추가할 수 있습니다.",
+        "highlights_ko": [
+          "파괴의 쾌감과 정교한 조작의 긴장감이 공존합니다.",
+          "다양한 레벨 디자인으로 반복 플레이 가치가 높습니다."
+        ],
+        "systems_ko": [
+          "물리 파괴 시스템",
+          "상태 감지 시스템",
+          "레벨 로딩 시스템",
+          "UI 및 메뉴 관리"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "물리 엔진을 활용한 파괴 구현은 비교적 쉽지만, 고양이가 깨지 않도록 하는 세밀한 물리 판정 튜닝이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "파괴 가능한 건물 구조",
+            "고양이 상태 감지 로직",
+            "레벨 클리어 판정"
+          ],
+          "defer": [
+            "72개의 방대한 레벨",
+            "고급 파괴 시각 효과"
+          ],
+          "risks": [
+            "물리 연산 과부하",
+            "예기치 못한 물리 버그"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "고양이 구출 작전",
+            "concept": "집을 허무는 것이 아니라, 고양이가 안전하게 지붕에서 내려올 수 있도록 발판을 만들어주는 퍼즐로 변경합니다.",
+            "first_step": "고양이의 낙하 경로 예측 및 물리적 발판 배치 구현."
+          },
+          {
+            "title": "소음 측정기",
+            "concept": "파괴 시 발생하는 소음 수치를 시각화하여, 특정 수치를 넘지 않도록 조용히 파괴하는 전략적 요소를 추가합니다.",
+            "first_step": "충돌 강도에 따른 소음 수치 계산 로직 구현."
+          }
+        ],
+        "recommendation_ko": "물리 엔진을 활용한 게임 디자인을 배우기에 아주 좋은 사례입니다. 파괴 효과와 정교한 판정 로직을 동시에 다룰 수 있습니다.",
+        "source_limitations_ko": "고양이가 깨어나는 구체적인 조건(충격량, 소음 등)과 물리 엔진의 설정값에 대한 정보가 없습니다.",
+        "name": "Cat’s Asleep. Tear It Down! [Free] [Puzzle] [Windows] [macOS] [Linux] [Android]",
+        "source": "itch",
+        "detail_url": "https://nehao-games-studio.itch.io/sleeping-cat",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 278,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 34,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "google:net.thinktheearth.startime": {
+      "app_key": "google:net.thinktheearth.startime",
+      "name": "STAR TIME ほしのじかん",
+      "developer": "株式会社スペースポート",
+      "source": "google",
+      "country": "JP",
+      "category": "all_apps",
+      "detail_url": "https://play.google.com/store/apps/details?id=net.thinktheearth.startime&hl=ja&gl=JP",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:34:39+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "あなたが生まれた年に星を出た光が、いま、地球に届いているとしたら。 夜空に輝く星の光は、長い長い時間をかけて、私たちのもとに届いています。 10光年離れた星からは10年前の光が、100光年離れた星からは100年前の光が届いています。私たちは、星空を見上げるたびに、さまざまな時代の光を同時に見ているのです。 STAR TIME ほしのじかんは、そんな「時間」をテーマにした星空アプリです。 ■ 星までの距離と地球の歴史 気になる星をタップしてみてください。 その光が何年前に星を出たのか、そして、そのころ地球ではどんな出来事があったのかを知ることができます。 映画『スター・ウォーズ』が初めて公開されたころ。 コロンブスが大西洋を渡ったころ。 あるいは、まだ人類が文字を持たなかったころ。 夜空には、地球の歴史と重なる、さまざまな時代に星を出た光が輝いています。 ■ あなたの人生と、ほしのじかん 「YOU」にあなたの生まれた年を入力すると、そのころに星を出た光が、いま地球に届いている星を探すことができます。ぴったりの星がないときは、近い年の星などをご紹介します。 また、星をタップするたびに、その光が旅を始めたころ、あなたが何歳だったのかが表示されます。 子どものころ、学生だったころ、大切な人と出会ったころ。そして、あなたが生まれる前、父母や祖父母が生きていた時代。 星の光をたどりながら、自分の人生を振り返ってみませんか。 ※毎年1月1日に、星と出来事の対応は1年進みます。 ■ 光が旅した時間で、星空を見る 地球から100光年以内の星だけを表示してみると、いつもの星空はどんなふうに変わるでしょう。 平面に見える星空の奥行きを感じてみてください。 ■ 時空を超えて、ほしのじかんを感じる 今夜の星空はもちろん、過去や未来の星空、世界のさまざまな場所から見える空を楽しむことができます。 生まれた日の星空。 旅先で見上げた星空。 地球の反対側で、いま昇ろうとしている太陽。 時間を早送りして、星々の動きや、夜から朝へ、昼から夜へと移り変わる空を眺めることもできます。 ■ 主な機能 ・現在地の星空をリアルタイムで表示 ・スマートフォンを空に向けて星を探せるコンパス機能 ・星の名前、明るさ、距離、光が旅した時間の表示 ・星の光が出発したころの地球の出来事を紹介 ・生まれた年と夜空の星を結びつける「YOU」 ・地球からの距離による星の絞り込み ・星座線、星座名、天の川の表示 ・世界各地の星空、日の出・日の入りのシミュレーション ・過去や未来の日時指定、時間の早送り ・空の明るさに応じて見える星が変化する「REAL」モード ・初日の出や日食、星の接近などの天文現象が時折メニューに登場します（日本語表示のみ） ■ いつでも、どこでも ・日本語、英語に対応 ・インターネットに接続していない場所でも楽しめます ・広告なし、アプリ内課金なしの買い切り型 ・アカウント登録は不要です 星空を眺めながら、宇宙の時間、地球の時間、そして、あなた自身の時間に思いを馳せてみてください。 STAR TIME ほしのじかん このアプリは、一般社団法人シンク・ジ・アースの活動の一環として制作されました。利用料金の一部は、同団体を通じて環境問題の普及啓発・教育活動に使われます。 企画・制作 株式会社スペースポート",
+      "analysis": {
+        "app_key": "google:net.thinktheearth.startime",
+        "summary_ko": "별까지의 거리와 빛이 지구에 도달하는 시간을 통해 우주와 지구의 역사를 연결하는 천문학 앱입니다. 사용자의 생년월일을 입력하면 그 시기에 별을 떠난 빛을 관찰할 수 있습니다. 시간의 흐름에 따른 별의 움직임과 과거/미래의 밤하늘을 시뮬레이션할 수 있습니다.",
+        "features_ko": [
+          "별까지의 거리와 빛이 여행한 시간을 계산하여 지구의 역사와 연결합니다.",
+          "생년월일을 입력하면 해당 시기에 출발한 빛을 가진 별을 찾아줍니다.",
+          "과거와 미래의 밤하늘을 시뮬레이션하고 시간을 빠르게 돌려볼 수 있습니다.",
+          "스마트폰을 하늘로 향해 별을 찾는 컴퍼스 기능을 제공합니다.",
+          "지구로부터의 거리에 따라 별을 필터링하여 밤하늘의 깊이를 느낄 수 있습니다."
+        ],
+        "noteworthy_ko": "천문학적 데이터를 인문학적 감성과 연결한 점이 매우 독창적입니다. 데이터 시각화와 사용자 경험 디자인이 앱의 가치를 결정짓는 핵심 요소입니다.",
+        "development_ko": "천문학적 좌표 데이터 처리와 실시간 위치 기반 시뮬레이션 기술이 필요합니다. 사용자 입력 데이터와 천체 데이터를 매칭하는 알고리즘 구현이 중요하며, UI/UX의 감성적 완성도가 높아야 합니다.",
+        "idea_ko": "사용자가 특정 별에 메시지를 보내면, 그 별까지의 거리에 따라 수년 뒤에 답장을 받는 '우주 우체통' 기능을 추가하는 아이디어를 제안합니다.",
+        "highlights_ko": [
+          "별의 빛과 지구의 역사를 결합한 독특한 스토리텔링.",
+          "사용자 개인의 삶과 우주의 시간을 연결하는 감성적 접근."
+        ],
+        "systems_ko": [
+          "천체 좌표 데이터베이스 및 계산 엔진",
+          "GPS 및 자이로센서 기반 위치/방향 추적",
+          "시간 흐름 시뮬레이션 로직",
+          "데이터 시각화 및 UI 렌더링"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "정확한 천문학적 데이터 처리와 센서 기반의 정밀한 위치 추적은 높은 기술력을 요구합니다. 또한, 방대한 데이터를 사용자 친화적으로 시각화하는 디자인 역량이 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 별자리 지도 시각화",
+            "시간 흐름 제어 기능",
+            "사용자 생년월일 기반 별 매칭 로직"
+          ],
+          "defer": [
+            "실시간 센서 기반 AR 모드",
+            "전 세계 지역별 시뮬레이션",
+            "천문 현상 알림 기능"
+          ],
+          "risks": [
+            "천문 데이터의 정확성 확보",
+            "복잡한 데이터를 직관적으로 보여주는 UI 설계의 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "우주 우체통",
+            "concept": "별까지의 거리를 시간으로 환산하여, 메시지를 보내면 그 별의 거리만큼 시간이 지난 뒤에 답장을 받는 가상 체험 서비스입니다.",
+            "first_step": "별의 거리 데이터를 기반으로 타이머를 설정하는 로직 구현."
+          },
+          {
+            "title": "별의 일기",
+            "concept": "특정 날짜의 밤하늘을 기록하고, 그날의 감정을 별과 함께 저장하는 일기장 기능입니다. 나중에 다시 그날의 별자리를 확인할 수 있습니다.",
+            "first_step": "날짜별 천체 위치를 저장하고 불러오는 데이터베이스 구축."
+          }
+        ],
+        "recommendation_ko": "데이터를 감성적인 콘텐츠로 변환하는 기획력을 배우기에 매우 좋은 사례입니다. 복잡한 과학 정보를 사용자에게 쉽게 전달하는 UI/UX 디자인을 공부하고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "사용된 천문 데이터의 출처, 데이터 업데이트 주기, 오프라인 모드에서의 데이터 처리 방식 등은 소개문만으로 확인이 불가능합니다.",
+        "name": "STAR TIME ほしのじかん",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=net.thinktheearth.startime&hl=ja&gl=JP",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 235,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 1,
+        "countries": [
+          "JP"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "apple:1604107805": {
+      "app_key": "apple:1604107805",
+      "name": "버핏 - 버핏그라운드ㆍ팀버핏ㆍ런포트",
+      "developer": "버핏서울",
+      "source": "apple",
+      "country": "KR",
+      "category": "app_health_fitness",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%B2%84%ED%95%8F-%EB%B2%84%ED%95%8F%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%E3%86%8D%ED%8C%80%EB%B2%84%ED%95%8F%E3%86%8D%EB%9F%B0%ED%8F%AC%ED%8A%B8/id1604107805?uo=2",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:36:07+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "[[버핏그라운드]와 [팀버핏] 그리고 [런포트]를, 버핏 앱 하나로. 운동, 러닝, 회복, 그리고 플레이트를 통해 쌓는 혜택까지 ▶ 운동 — 근력에 집중하고 싶은 날, 버핏그라운드 - PT, 팀버핏 등 운동 목적에 따라 자유롭게 선택해 이용하세요. - 오늘의 수업을 확인하고 원하는 시간에 바로 예약할 수 있습니다. - 검증된 트레이너 / 코치진과 함께 더 단단한 운동 루틴을 만들어보세요. ▶ 러닝 — 어반 러너를 위한 준비된 러닝스테이션 , 런포트 - 2026년 6월, 마포에 국내 최초 러닝스테이션 오픈. - 달리면 쌓이는 마일리지(플레이트)로 매일의 러닝을 기록하세요. - 페이서가 리드하는 [런포트클럽]을 매일 운영합니다. ▶ 회복 — 러닝 후 케어까지 한 곳에서 - 사우나, 아이스배스 예약을 앱에서 바로. - 달리고, 회복하고, 다시 달릴 수 있는 환경을 제공합니다. ▶ 플레이트 — 더 다양해진 보상 경험 - 하루 최대 6km까지 적립되는 마일리지. - 매월 새로운 [월간 미션]과 함께, 프로틴 할인 등 다양한 멤버 혜택을 누리세요. **ONE MORE REP | Check-in. Run the Sequence** 지금 버핏에서 시작하세요.",
+      "analysis": {
+        "app_key": "apple:1604107805",
+        "summary_ko": "운동, 러닝, 회복 서비스를 통합 관리하는 피트니스 플랫폼 앱입니다. 사용자는 PT나 팀 운동을 예약하고 러닝 스테이션을 이용하며 운동 기록에 따른 마일리지를 적립할 수 있습니다. 운동과 회복을 아우르는 통합적인 건강 관리 경험을 제공합니다.",
+        "features_ko": [
+          "근력 운동 및 PT 수업을 확인하고 원하는 시간에 예약합니다.",
+          "러닝 스테이션을 통해 러닝 기록을 관리하고 페이서와 함께 달릴 수 있습니다.",
+          "러닝 후 사우나 및 아이스배스 등 회복 시설을 예약합니다.",
+          "운동 및 러닝 활동을 통해 마일리지(플레이트)를 적립하고 혜택을 받습니다."
+        ],
+        "noteworthy_ko": "운동과 회복을 하나의 생태계로 묶어 사용자 리텐션을 높이는 전략이 돋보입니다. 오프라인 시설과 연동된 O2O 서비스로서 예약 시스템과 보상 체계의 유기적인 연결이 핵심입니다.",
+        "development_ko": "실시간 예약 시스템과 위치 기반 러닝 기록 추적 기술이 필요합니다. 오프라인 시설과의 데이터 동기화 및 마일리지 정산 시스템 구축이 콘텐츠 제작의 주요 부담입니다.",
+        "idea_ko": "사용자의 운동 데이터를 분석하여 최적의 회복 루틴을 자동으로 추천해 주는 기능.",
+        "highlights_ko": [
+          "운동, 러닝, 회복을 통합한 올인원 피트니스 관리.",
+          "활동량에 따른 마일리지 적립 및 멤버십 혜택 제공."
+        ],
+        "systems_ko": [
+          "실시간 예약 및 스케줄링 시스템",
+          "위치 기반 러닝 트래킹 모듈",
+          "마일리지 및 보상 관리 시스템",
+          "사용자 프로필 및 운동 기록 데이터베이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "예약 시스템의 동시성 처리와 오프라인 시설과의 데이터 연동은 개인 개발자가 구현하기에 매우 복잡합니다. 안정적인 서버 운영과 결제/보상 로직의 정확성이 필수적입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "운동 클래스 조회 및 예약 기능",
+            "사용자 프로필 및 예약 내역 관리"
+          ],
+          "defer": [
+            "마일리지 적립 및 보상 시스템",
+            "러닝 트래킹 및 페이서 연동",
+            "회복 시설 예약 기능"
+          ],
+          "risks": [
+            "오프라인 시설과의 데이터 연동 오류",
+            "예약 시스템의 동시 접속 처리 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "운동 루틴 공유 커뮤니티",
+            "concept": "사용자들이 자신의 운동 루틴을 공유하고 서로의 기록을 응원하는 소셜 기능을 추가합니다.",
+            "first_step": "사용자 간 피드 게시 및 좋아요 기능 구현."
+          },
+          {
+            "title": "AI 운동 자세 교정",
+            "concept": "카메라를 통해 운동 자세를 분석하고 실시간으로 피드백을 제공합니다.",
+            "first_step": "기본적인 영상 분석 라이브러리를 활용한 자세 인식 테스트."
+          }
+        ],
+        "recommendation_ko": "O2O 서비스의 전체적인 흐름과 예약 시스템의 구조를 이해하는 데 큰 도움이 됩니다. 다만 실제 서비스 구현 시에는 서버 인프라와 보안 관리에 상당한 리소스가 필요합니다.",
+        "source_limitations_ko": "소개문에는 마일리지 적립의 기술적 방식(GPS, 센서 등)이나 오프라인 시설과의 연동 방식이 구체적으로 설명되어 있지 않습니다. 결제 시스템의 보안 수준이나 외부 API 연동 여부도 확인되지 않습니다.",
+        "name": "버핏 - 버핏그라운드ㆍ팀버핏ㆍ런포트",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EB%B2%84%ED%95%8F-%EB%B2%84%ED%95%8F%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%E3%86%8D%ED%8C%80%EB%B2%84%ED%95%8F%E3%86%8D%EB%9F%B0%ED%8F%AC%ED%8A%B8/id1604107805?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 156,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 28,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "google:com.say.games": {
+      "app_key": "google:com.say.games",
+      "name": "Say Games",
+      "developer": "SayGames Ltd",
+      "source": "google",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.say.games&hl=en&gl=US",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:37:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "MINI GAMES ON TAP 🎮 Casual games, puzzle games, brain games, arcade runs, and satisfying sort challenges meet in one fast-moving feed. Swipe up or down to launch a new mini game instantly, solve a clever level, chase a high score, and switch whenever you want a different kind of fun. From relaxing logic breaks to energetic action rounds, every swipe can reveal another game to master. ONE APP, ENDLESS PLAY 🌟 SayGames is a constantly refreshed collection of hundreds of games for every mood and spare moment. Instead of searching for individual downloads, jump from puzzles and word games to merge, match, block, card, sports, idle, and skill challenges in one place. Each title starts right away, so it's easy to play for a minute, stay for a streak, or discover a new favorite. Explore themed worlds that give familiar challenges a fresh look, from bright candy scenes to neon, retro, winter, and cute styles. Build your own game library with Saved titles, revisit recently played games, explore different game collections, and find your next quick challenge whenever inspiration strikes. PLAY MORE, BEAT MORE 🏆 • Swipe through a smooth feed of instant-play mini games. • Explore hundreds of casual, puzzle, arcade, and brain challenges. • Set a personal record in every game you play. • Take on daily challenges for a new chance to win. • Join in-game leaderboards and compare your best scores. • Send a challenge link for a specific game and score. • Save favorites and return to your play history anytime. SWIPE INTO YOUR NEXT CHALLENGE ⚡ Pick a game, make your move, and push for one more point. Race through quick rounds, sharpen your logic, match colorful pieces, sort tricky stacks, or relax with a classic board or card game. Every new record feels great—now beat it, share the challenge, and keep the streak alive! YOUR ALL-IN-ONE GAME CHECKLIST ✅ • Hundreds of games in one app • Instant start with a simple swipe • Casual, puzzle, logic, and arcade variety • New games added to the catalog regularly • Personal records for every title • Daily challenges, quests, and rewards • In-game leaderboards, favorites, history, and game collections Download SayGames, swipe into a game, and make your next high score happen! Privacy Policy: https://say.games/privacy-policy Terms of Use: https://say.games/terms-of-use",
+      "analysis": {
+        "app_key": "google:com.say.games",
+        "summary_ko": "Say Games는 퍼즐, 아케이드, 두뇌 게임 등 다양한 미니 게임을 하나의 앱에서 즉시 즐길 수 있는 플랫폼입니다. 스와이프 동작만으로 게임을 전환하며 끊김 없이 플레이할 수 있습니다. 일일 도전 과제와 리더보드 기능을 통해 지속적인 재미를 제공합니다.",
+        "features_ko": [
+          "스와이프 동작으로 다양한 미니 게임을 즉시 전환할 수 있습니다.",
+          "퍼즐, 아케이드, 카드 등 여러 장르의 게임을 한곳에서 제공합니다.",
+          "일일 도전 과제와 리더보드를 통해 경쟁 요소를 제공합니다.",
+          "개인 기록 저장 및 즐겨찾기 기능을 지원합니다."
+        ],
+        "noteworthy_ko": "여러 게임을 하나의 앱 내에서 매끄럽게 전환하는 플랫폼 구조가 흥미롭습니다. 사용자가 지루함을 느끼지 않도록 빠르게 콘텐츠를 교체하는 방식이 리텐션 유지에 효과적일 것으로 추정됩니다.",
+        "development_ko": "다양한 미니 게임을 통합 관리하는 앱 구조 설계가 핵심입니다. 각 게임 간의 데이터 통신과 상태 저장, 그리고 앱 용량을 관리하기 위한 모듈화 기술이 필요합니다. 다수의 게임을 지속적으로 업데이트하고 관리하는 운영 부담이 큽니다.",
+        "idea_ko": "사용자가 직접 미니 게임의 난이도를 설정하여 공유하는 사용자 제작 콘텐츠 모드.",
+        "highlights_ko": [
+          "스와이프 기반의 빠른 게임 전환 경험.",
+          "다양한 장르를 아우르는 방대한 게임 라이브러리."
+        ],
+        "systems_ko": [
+          "미니 게임 통합 관리자(Manager)",
+          "게임 상태 저장 및 로드 시스템",
+          "리더보드 및 도전 과제 관리",
+          "사용자 기록 데이터베이스",
+          "게임 전환 애니메이션 제어"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "단일 게임이 아닌 플랫폼 형태의 앱이므로 구조 설계가 복잡합니다. 다수의 게임을 개발하고 관리하는 것은 1인 개발자에게 매우 큰 리소스가 요구됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "게임 전환 스와이프 UI",
+            "미니 게임 2~3종",
+            "기본 점수 저장 시스템"
+          ],
+          "defer": [
+            "글로벌 리더보드",
+            "일일 도전 과제 시스템",
+            "게임 라이브러리 확장 기능"
+          ],
+          "risks": [
+            "앱 용량 비대화",
+            "게임 간의 일관성 부족",
+            "콘텐츠 업데이트 유지보수 어려움"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "미니 게임 믹서",
+            "concept": "두 가지 미니 게임의 규칙을 섞어 새로운 형태의 게임을 생성하는 모드입니다.",
+            "first_step": "두 게임의 핵심 로직을 결합한 하이브리드 프로토타입 제작."
+          },
+          {
+            "title": "테마별 게임 팩",
+            "concept": "특정 테마(예: 우주, 바다)에 맞는 미니 게임들만 모아서 플레이하는 큐레이션 모드입니다.",
+            "first_step": "테마별로 게임을 분류하고 선택하는 UI 구현."
+          }
+        ],
+        "recommendation_ko": "다양한 게임을 통합하는 플랫폼 구조를 배우고 싶은 개발자에게 추천합니다. 다만, 처음부터 플랫폼을 만들기보다는 하나의 게임을 완성하는 것부터 시작하는 것이 좋습니다.",
+        "source_limitations_ko": "소개문에는 게임 간의 데이터 공유 방식이나 앱의 구체적인 아키텍처 정보가 없습니다. 실제 서비스되는 게임들의 기술적 구현 수준은 확인되지 않았습니다.",
+        "name": "Say Games",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.say.games&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 94,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }

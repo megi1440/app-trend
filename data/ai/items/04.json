@@ -22454,6 +22454,278 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "apple:6842303568": {
+      "app_key": "apple:6842303568",
+      "name": "Mahjong 10: Make Ten",
+      "developer": "Sofish Game",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/mahjong-10-make-ten/id6842303568?uo=2",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:36:47+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A tile-matching puzzle with a number twist: pair what looks the same, or add two tiles up to ten. Mahjong 10 is a Mahjong-style matching puzzle. Some moves are about spotting two identical tiles. Others are about arithmetic: pick two number tiles that total exactly 10 and they clear together. Learn both, and every board opens up in more than one direction. THREE WAYS TO CLEAR A PAIR - Match identical tiles. Find two tiles with the same design and clear them. - Make 10. Combine two number tiles whose total is exactly 10, such as 8 + 2, 6 + 4, or 7 + 3. - Match special tiles. Watch for themed designs and pair them the same way. THE ENERGY GOURD Making 10 does more than clear a pair. Every number combination that lands on 10 adds energy to your gourd. Fill the gourd and it releases a bonus that clears extra tiles at random, often opening the spot you were stuck on. That makes energy its own small strategy. A number pair is not always the fastest clear, but it is often the one that pays later. HOW TO PLAY 1. Find tiles that can be matched. 2. Pair identical Mahjong tiles, or pair matching special tiles. 3. Combine two number tiles that add up to 10. 4. Keep matching to clear the board and uncover the tiles underneath. 5. Charge the gourd with Make 10 matches. 6. Fill the gourd to trigger a random bonus clear. 7. Clear the board to finish the puzzle. DAILY CHALLENGES AND LIMITED-TIME EVENTS There is more to play than the regular boards. Take on the Daily Challenge for a fresh puzzle each day. Finish the challenges across a month to earn a collectible and place it in your Collection Cabinet. Limited-time events bring their own boards and rules, so there is usually something new waiting when you open the game. A FAMILIAR BOARD, A SHARPER EYE Mahjong tiles are easy to read at a glance, which keeps the focus where it belongs: on the next pair. Spot an identical match, look for numbers that add to 10, and keep an eye on the special designs. The rules take a minute. Reading the board well takes a while longer, and that is the part worth coming back for. Take your time, pick the pair that opens the most, and enjoy clearing one board after another. Ready for your next board? Find the pair, make 10, and fill the gourd.",
+      "analysis": {
+        "app_key": "apple:6842303568",
+        "summary_ko": "Mahjong 10은 마작 타일 매칭 방식에 숫자 합산 규칙을 결합한 퍼즐 게임입니다. 동일한 타일을 맞추거나 두 숫자의 합이 10이 되는 타일을 조합하여 보드를 클리어합니다. 에너지를 모아 보너스 효과를 발동하는 전략적 요소가 포함되어 있습니다.",
+        "features_ko": [
+          "동일한 디자인의 마작 타일을 찾아 쌍으로 제거합니다.",
+          "두 숫자 타일의 합이 정확히 10이 되도록 조합하여 제거합니다.",
+          "특수 테마 타일을 매칭하여 보드를 정리합니다.",
+          "숫자 합산 매칭을 통해 에너지 조롱박을 충전합니다.",
+          "충전된 조롱박을 사용하여 무작위 타일을 제거하는 보너스 효과를 발동합니다."
+        ],
+        "noteworthy_ko": "전통적인 마작 퍼즐에 산술적 규칙을 더해 게임의 깊이를 확장한 점이 흥미롭습니다. 특히 에너지를 모아 위기 상황을 타개하는 시스템은 단순 매칭 게임에 전략적 우선순위를 부여하는 좋은 설계로 보입니다.",
+        "development_ko": "핵심 구현 기술로는 타일 배치 알고리즘과 숫자 조합 판정 로직이 필요합니다. 콘텐츠 제작 측면에서는 다양한 타일 디자인과 레벨 구성이 요구되며, 밸런스 조정은 보너스 효과가 게임 난이도에 미치는 영향을 테스트하는 데 집중해야 합니다.",
+        "idea_ko": "숫자 합산 규칙을 활용하여 특정 합계가 아닌 배수나 소수를 맞추는 방식의 변형 퍼즐을 제안합니다.",
+        "highlights_ko": [
+          "마작 매칭과 숫자 합산이라는 두 가지 퍼즐 메커니즘의 결합.",
+          "에너지 조롱박 시스템을 통한 전략적 보너스 활용."
+        ],
+        "systems_ko": [
+          "타일 배치 및 셔플 알고리즘",
+          "매칭 및 합산 판정 시스템",
+          "에너지 게이지 관리 시스템",
+          "게임 상태 저장 및 복구",
+          "UI/UX 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "마작 퍼즐의 기본 로직 구현은 명확하지만, 숫자 합산 규칙과 에너지 시스템의 밸런스를 맞추는 과정에서 복잡도가 발생합니다. 1인 개발 시 레벨 디자인과 데이터 관리에 상당한 시간이 소요될 것입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "타일 매칭 로직",
+            "숫자 합산 판정",
+            "기본 보드 클리어 시스템"
+          ],
+          "defer": [
+            "일일 챌린지",
+            "이벤트 시스템",
+            "수집품 보관함"
+          ],
+          "risks": [
+            "타일 배치 시 풀 수 없는 보드가 생성될 가능성",
+            "숫자 조합의 밸런스 불균형"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "소수 마작",
+            "concept": "숫자 타일의 합이 소수가 되도록 조합하는 퍼즐입니다. 소수 판정 로직을 통해 난이도를 조절할 수 있습니다.",
+            "first_step": "1부터 20까지의 숫자 타일 중 합이 소수가 되는 쌍을 찾는 프로토타입 구현."
+          },
+          {
+            "title": "연쇄 마작",
+            "concept": "타일을 제거할 때 인접한 타일이 자동으로 연쇄 반응을 일으키는 규칙입니다. 콤보 시스템을 통해 점수를 극대화합니다.",
+            "first_step": "타일 제거 시 인접 타일의 상태를 확인하고 연쇄적으로 제거하는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "단순한 규칙을 조합하여 새로운 게임성을 만드는 방법을 배우기에 좋습니다. 퍼즐 게임의 핵심인 '규칙의 확장성'을 연구하기에 적합합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 타일 배치 알고리즘이나 난이도 곡선 설계에 대한 정보가 없습니다. 외부 서비스 연동이나 결제 시스템에 대한 언급은 없으므로 해당 기능은 구현 범위에서 제외해야 합니다.",
+        "name": "Mahjong 10: Make Ten",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/mahjong-10-make-ten/id6842303568?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 76,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "apple:1147394645": {
+      "app_key": "apple:1147394645",
+      "name": "PASS by U+",
+      "developer": "LG Uplus",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/pass-by-u/id1147394645",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:36:47+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "안전하고 빠른 인증은 물론, 금융/개인정보 보호/헬스케어 등 다양한 서비스를 PASS 앱 하나로! [PASS란?] 간편본인확인, 모바일신분증(운전면허증, 주민등록증), PASS인증서 등 인증 서비스와 내게 맞는 혜택과 자산정보를 지갑에 넣어 한 번에 확인하세요. [서비스 대상] - LG유플러스 이용 고객 ※본인 명의의 휴대폰에서만 가입 및 이용이 가능합니다. ※LG유플러스 법인명의 휴대폰 및 MVNO(알뜰폰)에서도 이용 가능합니다. 단, 알뜰폰(법인)에서는 이용 불가합니다. ※만 14세 미만은 보호자(법정대리인) 동의 후 서비스 이용이 가능하며, 일부 서비스 이용이 제한됩니다. [주요 기능] 안전하고 빠른 인증은 물론, 금융/개인정보 보호/헬스케어 등 다양한 서비스를 PASS 앱 하나로! [PASS란?] 간편본인확인, 모바일신분증(운전면허증, 주민등록증), PASS인증서 등 인증 서비스와 내게 맞는 혜택과 자산정보를 지갑에 넣어 한 번에 확인하세요. [서비스 대상] - LG유플러스 이용 고객 ※본인 명의의 휴대폰에서만 가입 및 이용이 가능합니다. ※LG유플러스 법인명의 휴대폰 및 MVNO(알뜰폰)에서도 이용 가능합니다. 단, 알뜰폰(법인)에서는 이용 불가합니다. ※만 14세 미만은 보호자(법정대리인) 동의 후 서비스 이용이 가능하며, 일부 서비스 이용이 제한됩니다. [주요 기능] - 본인확인 : PASS앱을 통해 비밀번호,생체인증을 통한 간편본인확인 및 인증내역 조회 가능 - PASS신분증 : 운전면허증과 주민등록증 및 시민증을 PASS에 등록하여, 실물 신분증과 동일한 법적 효력을 가지고 편리하게 사용 가능 - 신분증 검증: 타인의 모바일 신분증의 진위 여부 검증 가능 - 스마트티켓 : 국내선 탑승 시, 신분증과 항공티켓 정보를 QR코드 하나로 확인 가능 - PASS 인증서 : 각종 금융, 공공업무 인증 및 로그인, 전자서명 제공 - 전자문서 : 공공기관 증명서 발급, 열람, 제출 서비스 제공 - PASS머니 : PASS에서 적립한 머니를 현금처럼 내 계좌로 인출하는 서비스 - 자산조회 및 추천 : 흩어져 있는 내 자산조회 및 나에게 맞는 금융상품 추천 - 휴대폰결제 : 휴대폰결제 이용내역, 한도 조회 및 변경 - 금융, 건강, 보안, 휴대폰 시세조회 등 실생활에 유용한 정보와 혜택을 제공하는 다양한 서비스 제공 - 명의도용방지: 내 명의로 개통된 휴대전화를 조회하고 실시간으로 명의 도용 여부를 확인할 수 있는 무료 서비스 [이용안내] - PASS 서비스는 LG유플러스에서 제공하는 무료 서비스입니다. - 회원가입 : 앱 설치 후, 본인확인 완료 시 PASS 앱에서 사용할 비밀번호 혹은 생체인증 정보를 등록하시면 서비스 가입이 완료됩니다. - 간편본인확인 : PASS 앱을 통해 인증 완료 하시면 간편본인확인이 완료됩니다. 앱 알림을 ON으로 설정해 두시면 더욱 빠르게 이용하실 수 있습니다. (앱 삭제 후 인증 시도 시 알림 불가) - 모바일운전면허증 확인 : 운전면허증을 PASS 앱에 등록하여 온/오프라인에서 안전하게 사용하실 수 있습니다. 특히 오프라인에서는 모바일 운전면허증 화면 내 QR코드/바코드를 요청한 기관/검증자가 해당 코드를 읽으면 확인이 완료됩니다. - 주민등록증 모바일 확인 : 실물 주민등록증 없이도 주민등록증에 수록된 정보를 PASS 앱에 등록하여 성인여부, 신원확인이 가능합니다. 오프라인에서 기관/검증자가 QR코드를 읽으면 진위 확인이 완료됩니다. - PASS인증서 : 본인확인 및 본인 명의의 계좌인증 완료 후 인증서를 발급받아 사용하실 수 있습니다. 발급한 인증서는 3년 동안 이용 가능합니다. [유의사항] - 비밀번호 인증수단: iOS 15 이상의 모든 단말에서 이용 가능 하며, 생체인증수단의 경우 Touch ID(지문)와 Face ID(얼굴) 탑재 단말에서만 이용 가능 합니다. - 3G/LTE/로밍 이용 시 요금제에 따른 데이터 통화료가 부가될 수 있습니다. - 타 통신사 출시 단말은 서비스 이용이 제한될 수 있습니다. - 휴대폰 사용환경을 임의로 변경할 경우(루팅, 해킹 및 기타), PASS 서비스는 동작하지 않을 수 있습니다. - 앱 비밀번호는 개인정보보호를 위해 별도로 저장을 하지 않사오니 비밀번호를 분실하지 않도록 유의하세요! - 서비스 이용 문의: 휴대폰 114/ 이메일: mfinance@lguplus.co.kr [선택적 접근 권한] - 알림 : 본인확인, 인증서비스, 혜택 안내 등 알림 수신을 위해 필요합니다. - 카메라 : QR코드로 인증, 운전면허증 촬영, 신분증 검증, 사진 촬영 등 서비스 이용 시 필요합니다. - 위치정보 : 금융기관, 공공기관 등에 모바일 운전면허 확인증 제출(전송) 시, 실시간 위치 정보에 기반한 맞춤 정보 제공 시 필요합니다. - 바이오 정보 : 본인확인을 위해 Touch ID(지문) /Face ID(얼굴) 인증 시 필요합니다. - 사진 : 단말에 저장된 이미지 첨부 및 이미지 저장 시 필요합니다. - 주소록 (연락처) : PASS주소록 서비스 및 클라우드 백업 기능 이용 시 연락처 불러오기, 저장에 사용합니다. - 건강 : 만보기 서비스에서 걸음 수를 측정하기 위해 필요합니다. ※ 선택적 접근 권한은 동의하지 않아도 서비스 이용이 가능합니다. [이용안내] - PASS 서비스는 LG유플러스에서 제공하는 무료 서비스입니다. - 회원가입 : 앱 설치 후, 본인확인 완료 시 PASS 앱에서 사용할 비밀번호 혹은 생체인증 정보를 등록하시면 서비스 가입이 완료됩니다. - 간편본인확인 : PASS 앱을 통해 인증 완료 하시면 간편본인확인이 완료됩니다. 앱 알림을 ON으로 설정해 두시면 더욱 빠르게 이용하실 수 있습니다. (앱 삭제 후 인증 시도 시 알림 불가) - 모바일운전면허증 확인 : 운전면허증을 PASS 앱에 등록하여 온/오프라인에서 안전하게 사용하실 수 있습니다. 특히 오프라인에서는 모바일 운전면허증 화면 내 QR코드/바코드를 요청한 기관/검증자가 해당 코드를 읽으면 확인이 완료됩니다. - 주민등록증 모바일 확인 : 실물 주민등록증 없이도 주민등록증에 수록된 정보를 PASS 앱에 등록하여 성인여부, 신원확인이 가능합니다. 오프라인에서 기관/검증자가 QR코드를 읽으면 진위 확인이 완료됩니다. - PASS인증서 : 본인확인 및 본인 명의의 계좌인증 완료 후 인증서를 발급받아 사용하실 수 있습니다. 발급한 인증서는 3년 동안 이용 가능합니다. [유의사항] - 비밀번호 인증수단: iOS 15 이상의 모든 단말에서 이용 가능 하며, 생체인증수단의 경우 Touch ID(지문)와 Face ID(얼굴) 탑재 단말에서만 이용 가능 합니다. - 3G/LTE/로밍 이용 시 요금제에 따른 데이터 통화료가 부가될 수 있습니다. - 타 통신사 출시 단말은 서비스 이용이 제한될 수 있습니다. - 휴대폰 사용환경을 임의로 변경할 경우(루팅, 해킹 및 기타), PASS 서비스는 동작하지 않을 수 있습니다. - 앱 비밀번호는 개인정보보호를 위해 별도로 저장을 하지 않사오니 비밀번호를 분실하지 않도록 유의하세요! - 서비스 이용 문의: 휴대폰 114/ 이메일: mfinance@lguplus.co.kr [선택적 접근 권한] - 알림 : 본인확인, 인증서비스, 혜택 안내 등 알림 수신을 위해 필요합니다. - 카메라 : QR코드로 인증, 운전면허증 촬영, 신분증 검증, 사진 촬영 등 서비스 이용 시 필요합니다. - 위치정보 : 금융기관, 공공기관 등에 모바일 운전면허 확인증 제출(전송) 시, 실시간 위치 정보에 기반한 맞춤 정보 제공 시 필요합니다. - 바이오 정보 : 본인확인을 위해 Touch ID(지문) /Face ID(얼굴) 인증 시 필요합니다. - 사진 : 단말에 저장된 이미지 첨부 및 이미지 저장 시 필요합니다. - 주소록 (연락처) : PASS주소록 서비스 및 클라우드 백업 기능 이용 시 연락처 불러오기, 저장에 사용합니다. - 건강 : 만보기 서비스에서 걸음 수를 측정하기 위해 필요합니다. ※ 선택적 접근 권한은 동의하지 않아도 서비스 이용이 가능합니다.",
+      "analysis": {
+        "app_key": "apple:1147394645",
+        "summary_ko": "PASS by U+는 LG유플러스 고객을 위한 통합 인증 및 자산 관리 앱입니다. 모바일 신분증, 인증서, 자산 조회, 휴대폰 결제 등 실생활에 필요한 다양한 서비스를 제공합니다. 생체 인증을 통해 안전하고 간편하게 본인 확인을 수행할 수 있습니다.",
+        "features_ko": [
+          "비밀번호 및 생체 인증을 통한 간편 본인 확인을 제공합니다.",
+          "운전면허증 및 주민등록증을 모바일 신분증으로 등록하여 사용합니다.",
+          "금융 및 공공 업무를 위한 전자 인증서를 발급합니다.",
+          "흩어진 자산 정보를 조회하고 금융 상품을 추천합니다.",
+          "명의 도용 방지 및 휴대폰 결제 내역을 관리합니다."
+        ],
+        "noteworthy_ko": "통신사 기반의 신뢰성을 바탕으로 다양한 인증 서비스를 통합한 점이 핵심입니다. 실물 신분증을 대체하는 모바일 신분증 기능은 보안과 법적 효력이 결합된 고도의 서비스 설계 사례입니다.",
+        "development_ko": "핵심 기술은 보안 인증 프로토콜과 암호화 데이터 관리입니다. 통신사 네트워크와의 연동이 필수적이며, 높은 수준의 보안 표준을 준수해야 합니다. 사용자 인증 과정에서의 안정성과 신뢰성이 가장 중요합니다.",
+        "idea_ko": "가족 구성원의 인증 상태를 공유하여 미성년 자녀의 안전한 인터넷 활동을 돕는 보호자 관리 기능을 제안합니다.",
+        "highlights_ko": [
+          "통신사 기반의 안전한 통합 인증 및 신분증 서비스.",
+          "자산 조회부터 명의 도용 방지까지 아우르는 실생활 편의 기능."
+        ],
+        "systems_ko": [
+          "보안 인증 및 암호화 시스템",
+          "생체 인증 연동 모듈",
+          "금융 데이터 조회 API 연동",
+          "전자 서명 및 문서 관리 시스템",
+          "사용자 권한 및 명의 확인 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "판단 어려움",
+          "reason": "이 앱은 통신사 인프라와 법적 인증 체계에 깊게 결합되어 있어, 개인 개발자가 동일한 수준의 서비스를 구현하는 것은 불가능합니다. 보안과 법적 책임 문제로 인해 개인 개발 영역을 벗어납니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 사용자 로그인",
+            "간편 비밀번호 설정",
+            "알림 설정"
+          ],
+          "defer": [
+            "모바일 신분증",
+            "금융 자산 조회",
+            "전자 인증서 발급"
+          ],
+          "risks": [
+            "보안 취약점으로 인한 개인정보 유출",
+            "법적 인증 효력 부재"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "개인 인증 관리자",
+            "concept": "사용자가 여러 사이트의 비밀번호와 인증 정보를 안전하게 관리할 수 있는 로컬 저장소 앱입니다.",
+            "first_step": "AES 암호화를 사용하여 로컬에 데이터를 저장하고 불러오는 기능 구현."
+          },
+          {
+            "title": "가족 안전 알림이",
+            "concept": "가족 구성원의 위치나 인증 상태를 확인하여 안전을 챙기는 간단한 알림 앱입니다.",
+            "first_step": "위치 정보와 상태 메시지를 공유하는 간단한 서버-클라이언트 구조 구현."
+          }
+        ],
+        "recommendation_ko": "보안 앱의 구조와 데이터 암호화의 중요성을 공부하기에 좋습니다. 하지만 실제 금융/인증 서비스는 법적 규제가 엄격하므로 학습용으로만 접근하는 것을 강력히 권장합니다.",
+        "source_limitations_ko": "통신사 인프라 연동 방식과 보안 정책에 대한 정보가 없습니다. 금융 및 보안 기능은 소개문에 명시된 범위를 넘어서는 개발을 지양해야 하며, 실제 서비스 구현 시에는 법적 검토가 필수적입니다.",
+        "name": "PASS by U+",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/pass-by-u/id1147394645",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 81,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "apple:6839875988": {
+      "app_key": "apple:6839875988",
+      "name": "Block Blast Lite",
+      "developer": "Hungry Studio",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/block-blast-lite/id6839875988?uo=2",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:37:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The Original Block Blast, Now Lighter. Block Blast Lite is the official lightweight version of Block Blast. It brings the familiar block puzzle experience to a smaller, simpler app, designed for players who want to get straight to the game. 【Built for More Devices】 Enjoy classic Block Blast with a smaller download and an experience focused on the essentials. Block Blast Lite is made with phones that have limited storage or modest hardware in mind, so more players can enjoy the puzzle they know. 【Classic Puzzle Fun, Straight Away】 Place blocks on the 8x8 board and clear full rows or columns. Plan your moves, create combos, and see how high you can score. With simple drag-and-drop controls and no time limit, every round is yours to play at your own pace. 【Lightweight by Design】 Play the classic endless game without extra modes getting in the way. The smaller app leaves more room on your device for the things that matter to you. 【Make the Board Yours】 Choose a favorite image from your device, preview how it looks, and apply it to your board. 【A Round Whenever You Like】 Fit in a quick round during a break or unwind at home. Play for a few minutes, or keep going to beat your best score. Open Block Blast Lite, find the right spot for your next block, and enjoy the satisfaction of every clear.",
+      "analysis": {
+        "app_key": "apple:6839875988",
+        "summary_ko": "Block Blast Lite는 고전적인 블록 퍼즐 게임을 저사양 기기에서도 원활하게 즐길 수 있도록 최적화한 경량화 버전입니다. 8x8 보드에 블록을 배치하여 행이나 열을 채워 제거하는 방식으로 진행됩니다. 시간 제한 없이 자신의 속도에 맞춰 플레이할 수 있는 것이 특징입니다.",
+        "features_ko": [
+          "8x8 보드에 블록을 배치하여 행이나 열을 완성하면 블록이 제거됩니다.",
+          "시간 제한이 없어 전략적으로 자신의 속도에 맞춰 플레이할 수 있습니다.",
+          "사용자가 기기 내 사진을 선택하여 보드 배경으로 설정할 수 있습니다.",
+          "저사양 기기에서도 원활하게 작동하도록 앱 용량을 최소화했습니다."
+        ],
+        "noteworthy_ko": "기존 인기 게임의 핵심 재미 요소만 남기고 불필요한 모드를 제거하여 경량화한 전략이 돋보입니다. 사용자 정의 배경 설정 기능을 통해 개인화 경험을 제공하는 점이 흥미롭습니다.",
+        "development_ko": "그리드 기반의 블록 배치 및 제거 로직은 구현이 명확합니다. 저사양 기기 최적화를 위해 리소스 관리와 메모리 사용량을 최소화하는 것이 중요합니다. 사용자 사진을 보드에 적용하는 기능은 이미지 처리 및 UI 레이어 관리 기술이 필요합니다.",
+        "idea_ko": "특정 모양의 블록을 배치할 때마다 배경 사진의 일부가 드러나는 퍼즐 모드.",
+        "highlights_ko": [
+          "필수 기능에 집중한 경량화된 게임 경험.",
+          "사용자 사진을 활용한 보드 커스터마이징."
+        ],
+        "systems_ko": [
+          "8x8 그리드 관리 시스템",
+          "블록 배치 및 행/열 제거 로직",
+          "점수 계산 및 기록 저장",
+          "이미지 로드 및 UI 적용 시스템",
+          "입력 판정(드래그 앤 드롭)"
+        ],
+        "difficulty_ko": {
+          "level": "쉬움",
+          "reason": "퍼즐 게임의 가장 기본적인 메커니즘을 다루고 있어 1인 개발자가 구현하기에 매우 적합합니다. 복잡한 물리 엔진이나 네트워크 기능이 필요하지 않습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "블록 드래그 앤 드롭",
+            "행/열 제거 로직",
+            "점수 시스템"
+          ],
+          "defer": [
+            "배경 사진 커스터마이징",
+            "다양한 테마",
+            "온라인 랭킹"
+          ],
+          "risks": [
+            "게임 플레이의 단순함으로 인한 낮은 리텐션",
+            "이미지 처리 시 메모리 누수 가능성"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "블록 폭발 연쇄",
+            "concept": "특정 블록을 제거하면 주변 블록이 함께 터지는 연쇄 반응 시스템을 추가하여 전략성을 높입니다.",
+            "first_step": "블록 제거 시 인접 셀을 검사하여 함께 삭제하는 로직 구현."
+          },
+          {
+            "title": "미션 모드",
+            "concept": "특정 모양의 블록을 제거하거나 특정 점수를 달성해야 하는 미션을 부여하여 목표 의식을 제공합니다.",
+            "first_step": "미션 조건 체크 시스템과 보상 UI 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본기를 다지기에 가장 좋은 프로젝트입니다. 단순한 규칙으로도 재미를 만드는 게임 디자인을 배우고 싶은 개발자에게 강력 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 블록 생성 알고리즘이나 난이도 조절 방식에 대한 정보가 없습니다. 실제 게임의 밸런스 데이터는 확인되지 않았습니다.",
+        "name": "Block Blast Lite",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/block-blast-lite/id6839875988?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 88,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }

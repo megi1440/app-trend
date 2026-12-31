@@ -20386,6 +20386,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "google:mahjong.free.games": {
+      "app_key": "google:mahjong.free.games",
+      "name": "Mahjong for Seniors",
+      "developer": "Appgeneration",
+      "source": "google",
+      "country": "US",
+      "category": "game_board",
+      "detail_url": "https://play.google.com/store/apps/details?id=mahjong.free.games&hl=en&gl=US",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:36:29+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Enjoy a relaxing break with Mahjong for Seniors, a classic mahjong solitaire game for players who love matching tiles and solving puzzles. Explore different board layouts, choose your favorite tile designs and enjoy a calm moment of play. Classic mahjong solitaire Match two identical, free tiles to remove them. In mahjong, a tile is available when nothing covers it and its left or right side is open. Explore mahjong layouts Discover boards with different arrangements and layers. Look beyond the first pair in mahjong: removing one pair can open up your next move. See your mahjong board clearly Automatic zoom helps you follow the remaining tiles as you play. Enjoy a clearer view of your mahjong puzzle as the board changes. Find available mahjong tiles Highlight free tiles to see which pieces you can select. This mahjong option helps you distinguish available moves from tiles that are still blocked. Get a mahjong hint Use a hint when you cannot spot a pair. A little help in mahjong can get you moving again while you explore the rest of the board. Shuffle your mahjong tiles Change the arrangement when you need a different starting point. The shuffle tool gives you another way to approach your mahjong puzzle. Rethink a mahjong move Undo a move to revisit a decision and consider another pair. Explore how your choices affect the mahjong tiles that become available next. Return for daily mahjong Complete daily missions and explore monthly challenges. Add a mahjong puzzle to your routine and discover another reason to return to the game. Personalize your mahjong game Choose tile sets and backgrounds to suit your taste. Relaxing music and sounds accompany your mahjong sessions, from a quick break to a longer game. Play mahjong offline Enjoy tile matching without an internet connection. Take your mahjong puzzles with you and make room for a quiet game wherever you like to unwind.",
+      "analysis": {
+        "app_key": "google:mahjong.free.games",
+        "summary_ko": "Mahjong for Seniors는 고전적인 마작 솔리테어 게임으로, 타일을 매칭하며 퍼즐을 해결하는 편안한 경험을 제공합니다. 다양한 보드 레이아웃과 타일 디자인을 선택하여 자신만의 스타일로 게임을 즐길 수 있습니다. 오프라인 환경에서도 플레이가 가능하여 언제 어디서나 여유로운 시간을 보낼 수 있습니다.",
+        "features_ko": [
+          "동일한 두 개의 타일을 선택하여 보드에서 제거하는 방식으로 게임이 진행됩니다.",
+          "타일의 왼쪽이나 오른쪽이 열려 있고 위에 덮인 것이 없을 때만 선택할 수 있습니다.",
+          "자동 줌 기능을 통해 보드 변화에 따라 타일을 더 명확하게 확인할 수 있습니다.",
+          "힌트 기능을 사용하여 막힌 상황에서 도움을 받을 수 있습니다.",
+          "셔플 도구를 통해 타일 배치를 변경하여 새로운 접근 방식을 시도할 수 있습니다.",
+          "실행 취소 기능을 통해 이전 선택을 되돌리고 다른 전략을 고려할 수 있습니다."
+        ],
+        "noteworthy_ko": "고령층을 타겟으로 한 직관적인 UI와 자동 줌 같은 편의 기능이 돋보입니다. 단순한 퍼즐을 넘어 일일 미션과 월간 챌린지를 통해 지속적인 플레이 동기를 부여하는 구조가 흥미롭습니다.",
+        "development_ko": "핵심 기술은 2D 타일 배치 알고리즘과 유효성 검사 로직입니다. 콘텐츠 제작 측면에서는 다양한 보드 레이아웃과 타일 스킨을 생성하는 것이 주된 작업입니다. 밸런스 측면에서는 셔플이나 힌트 사용 시 게임이 너무 쉬워지지 않도록 난이도를 조절하는 것이 중요합니다.",
+        "idea_ko": "특정 테마(예: 계절, 역사적 유물)를 기반으로 한 타일 세트와 그에 맞는 배경 음악을 결합한 테마형 마작 퍼즐이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "고령층 사용자를 배려한 자동 줌 및 타일 강조 기능이 포함되어 있습니다.",
+          "오프라인 플레이를 지원하여 네트워크 환경에 구애받지 않고 즐길 수 있습니다."
+        ],
+        "systems_ko": [
+          "타일 배치 및 유효성 검사 알고리즘",
+          "게임 상태 저장 및 실행 취소 스택 관리",
+          "사용자 인터페이스(UI) 및 자동 줌 제어 시스템",
+          "데이터 기반의 레벨 및 미션 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "기본적인 타일 매칭 로직은 구현이 어렵지 않으나, 보드 레이아웃의 유효성을 검증하고 막히지 않는 배치를 설계하는 과정에서 세심한 알고리즘 설계가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 타일 매칭 및 제거 로직",
+            "타일 선택 가능 여부 판별 시스템",
+            "기본 보드 레이아웃 1종"
+          ],
+          "defer": [
+            "일일 미션 및 월간 챌린지",
+            "다양한 타일 스킨 및 배경 커스터마이징"
+          ],
+          "risks": [
+            "풀리지 않는 보드 배치가 생성될 가능성",
+            "모바일 기기별 화면 비율에 따른 타일 가독성 문제"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "역사 유물 마작",
+            "concept": "박물관의 유물을 타일로 사용하여 매칭할 때마다 해당 유물에 대한 짧은 설명을 보여줍니다. 교육적 요소와 퍼즐을 결합하여 성취감을 높입니다.",
+            "first_step": "유물 이미지 10종을 준비하고 기본 마작 보드에 배치하는 프로토타입 제작."
+          },
+          {
+            "title": "시간 제한 마작",
+            "concept": "일반적인 마작에 제한 시간을 추가하여 긴장감을 높입니다. 타일을 제거할 때마다 시간이 조금씩 추가되는 규칙을 적용합니다.",
+            "first_step": "타이머 UI를 추가하고 타일 제거 시 타이머가 갱신되는 로직 구현."
+          }
+        ],
+        "recommendation_ko": "퍼즐 게임의 기본 로직과 데이터 구조를 익히기에 매우 좋은 프로젝트입니다. UI/UX의 중요성을 배우고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "소개문에는 구체적인 타일 배치 알고리즘이나 난이도 산정 방식이 명시되어 있지 않습니다. 외부 서비스 연동이나 결제 기능에 대한 정보는 없습니다.",
+        "name": "Mahjong for Seniors",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=mahjong.free.games&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 153,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 29,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
+    },
+    "apple:1150231646": {
+      "app_key": "apple:1150231646",
+      "name": "삼성증권 mPOP",
+      "developer": "SAMSUNG SECURITIES Co., LTD.",
+      "source": "apple",
+      "country": "KR",
+      "category": "all_apps",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C-mpop/id1150231646",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:37:06+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "1. 계좌개설, 국내주식, 해외주식, 금융상품 거래와 자산관리까지 하나의 mPOP에서 이용할 수 있습니다. 2. 최소 터치로 정보 조회와 주문 실행이 가능한 최적의 트레이딩 편의성을 갖추었습니다. 3. 시각적인 화면 구성으로 상품 정보를 한눈에 파악하고 쇼핑몰보다 간편하게 금융상품을 거래할 수 있습니다. 4. 투자 목적에 따라 나만의 포트폴리오를 설계하는 특화된 자산관리 서비스를 이용할 수 있습니다. 5. 이체, 청약, 대출, 대차서비스 등 다양한 뱅킹 서비스를 제공합니다. 6. 최소 OS 사양 : iOS 13 이상 7. mPOP 이용을 위한 권한 및 이용목적 안내 - 카메라(선택) : 비대면계좌개설시 신분증 촬영 및 필수서류 제출 - 사진폴더(선택) : 신분증 업로드 - 연락처(선택) : 연락처를 통한 주식 선물하기 ※ 선택권한은 동의하지 않아도 이용이 가능합니다. ※ 화면 서비스 이용 시 가입된 모바일 데이터 요금제에 따라 데이터 통화료가 발생할 수 있습니다. ※ 본 어플리케이션은 스마트폰 전용으로 테블릿 단말에서 시세 조회용으로 사용 가능하나 주문/이체 등의 안전성을 보장할 수 없습니다. [투자자 유의사항] ※ 투자전 설명 청취 및 상품설명서 필독 ※ 예금자보호법상 보호상품 아님 ※ 자산가격, 환율 변동 등에 따른 원금손실(0~100%) 발생가능 및 투자자 귀속 ※ 국내주식수수료는 0.078~1.7%, 해외주식수수료는 0.25~1.7%이며 홈페이지 참고 ※ 시장별 기타거래비용 별도 발생 가능 미국 : 매도 시 0.0008% 중국(선/후강퉁): 매수 시 0.00987%, 매도 시 0.10987% 홍콩: 매매 시 0.13785% 영국: 매수 시 0.5%+GBP1만 당 1GBP 또는 EUR12,500당 EUR1.25, 매도시 GBP1만 당 1GBP 또는 EUR12,500당 EUR1.25 프랑스: 매수 시 0.3% 싱가포르: 매매 시 0.04% 일본,독일,벨기에,네덜란드,포르투갈은 기타거래비용 없음",
+      "analysis": {
+        "app_key": "apple:1150231646",
+        "summary_ko": "삼성증권 mPOP은 계좌 개설부터 국내외 주식 거래, 금융 상품 투자 및 자산 관리를 통합적으로 제공하는 금융 서비스 앱입니다. 사용자는 최소한의 터치로 정보를 조회하고 주문을 실행할 수 있는 트레이딩 환경을 경험할 수 있습니다. 또한 투자 목적에 맞춘 포트폴리오 설계와 다양한 뱅킹 서비스를 지원합니다.",
+        "features_ko": [
+          "비대면 계좌 개설을 통해 신분증 촬영 및 서류 제출이 가능합니다.",
+          "국내 및 해외 주식 거래 기능을 제공하여 다양한 시장에 투자할 수 있습니다.",
+          "시각적 화면 구성을 통해 금융 상품 정보를 직관적으로 파악하고 거래할 수 있습니다.",
+          "투자 목적별 포트폴리오 설계 및 자산 관리 서비스를 지원합니다.",
+          "이체, 청약, 대출 등 종합적인 뱅킹 서비스를 제공합니다."
+        ],
+        "noteworthy_ko": "금융 앱으로서 복잡한 데이터를 시각화하여 사용자 경험을 최적화한 점이 흥미롭습니다. 특히 쇼핑몰과 유사한 인터페이스를 금융 상품 거래에 도입하여 진입 장벽을 낮춘 전략이 돋보입니다.",
+        "development_ko": "금융 데이터의 실시간 동기화와 보안 처리가 핵심 기술입니다. 다양한 금융 상품의 복잡한 수수료 체계와 투자자 유의사항을 정확히 반영하는 로직 구현이 필요합니다. 또한 비대면 인증을 위한 외부 API 연동과 금융 보안 규정 준수가 개발의 큰 비중을 차지할 것으로 추정됩니다.",
+        "idea_ko": "사용자의 투자 성향을 분석하여 맞춤형 금융 뉴스를 큐레이션해주는 개인화 피드 서비스.",
+        "highlights_ko": [
+          "최소 터치로 주문이 가능한 트레이딩 편의성 중심의 UI 설계.",
+          "국내외 주식 및 금융 상품을 하나의 앱에서 관리하는 통합 자산 관리 환경."
+        ],
+        "systems_ko": [
+          "실시간 시세 데이터 연동 시스템",
+          "사용자 인증 및 보안 관리 시스템",
+          "주문 처리 및 계좌 관리 엔진",
+          "금융 상품 정보 시각화 UI",
+          "거래 내역 및 자산 통계 데이터베이스"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "금융 거래의 정확성과 보안은 타협할 수 없는 요소이며, 관련 법규 준수와 데이터 무결성 유지가 매우 까다롭습니다. 1인 개발로 구현하기에는 금융 인프라 연동과 보안 인증 체계 구축의 부담이 너무 큽니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본적인 주식 시세 조회",
+            "사용자 계좌 정보 관리",
+            "주문 실행 로직"
+          ],
+          "defer": [
+            "복잡한 금융 상품 쇼핑몰",
+            "비대면 계좌 개설 자동화",
+            "대출 및 청약 서비스"
+          ],
+          "risks": [
+            "데이터 보안 및 개인정보 유출 위험",
+            "금융 규제 준수 미흡",
+            "실시간 데이터 처리 오류"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "투자 일기장",
+            "concept": "거래 내역을 자동으로 불러와 사용자가 매수/매도 이유를 기록하게 하는 서비스입니다. 투자 복기를 통해 자신의 투자 습관을 개선하도록 돕습니다.",
+            "first_step": "거래 내역 CSV 파일을 업로드하여 기록을 남기는 간단한 웹 앱 제작."
+          },
+          {
+            "title": "가상 포트폴리오 시뮬레이터",
+            "concept": "실제 자산 없이 가상의 금액으로 포트폴리오를 구성하고 수익률을 추적하는 게임형 서비스입니다. 초보자가 시장 흐름을 익히는 데 유용합니다.",
+            "first_step": "주식 API를 활용해 가상 자산의 수익률을 계산하는 대시보드 구현."
+          }
+        ],
+        "recommendation_ko": "금융 앱의 복잡한 데이터를 어떻게 사용자 친화적으로 시각화하는지 배울 수 있습니다. 다만, 실제 금융 거래 기능은 보안과 법적 책임 문제로 개인 개발자가 접근하기 매우 어렵습니다.",
+        "source_limitations_ko": "소개문에는 보안 기술의 구체적인 구현 방식이나 외부 금융망 연동 API에 대한 정보가 없습니다. 결제 및 보안 관련 기능은 실제 구현 시 별도의 금융 기관 협약이 필수적입니다.",
+        "name": "삼성증권 mPOP",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C-mpop/id1150231646",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 135,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 83,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }

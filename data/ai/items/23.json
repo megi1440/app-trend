@@ -21568,6 +21568,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "google:com.miraclegame.wl.gp": {
+      "app_key": "google:com.miraclegame.wl.gp",
+      "name": "Beachhead Defense",
+      "developer": "MIRACLE GAMES SG PTE. LTD.",
+      "source": "google",
+      "country": "US",
+      "category": "game_strategy",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.miraclegame.wl.gp&hl=en&gl=US",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:35:31+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Enemy forces are storming the shore! Man your turret, hold the line, and protect every inch of your beach in this intense first-person shooter. Brave the Fire, Dominate the Frontlines Step into the chaos of battle as enemies strike from land, air, and sea. Experience relentless action that puts you right in the thick of the fight. Upgrade Your Arsenal, Crush Your Foes Unlock devastating machine guns, artillery, and missiles. Bolster your firepower to take on ever-stronger enemies. Claim Victory on Every Shore and Beyond From open beaches to hidden shores, every terrain demands smart strategy. Adapt, fight, and claim victory across every battlefield. Expand Your Forces, Conquer the Globe Win battles, grow your forces, form powerful alliances, and lead your troops to victory across every front. Soldiers, the fight is here—stand tall and claim your victory!",
+      "analysis": {
+        "app_key": "google:com.miraclegame.wl.gp",
+        "summary_ko": "Beachhead Defense는 적의 공격으로부터 해안선을 방어하는 1인칭 슈팅 게임입니다. 육해공에서 몰려오는 적들을 터렛을 조작하여 막아내야 합니다. 무기를 업그레이드하고 전략적으로 대응하여 전장을 승리로 이끄는 것이 목표입니다.",
+        "features_ko": [
+          "육해공에서 공격해오는 적들을 상대로 하는 1인칭 슈팅 전투를 제공합니다.",
+          "터렛을 직접 조작하여 몰려오는 적을 방어합니다.",
+          "기관총, 포병, 미사일 등 다양한 무기를 업그레이드할 수 있습니다.",
+          "다양한 지형에 맞는 전략적인 전투 대응이 필요합니다.",
+          "전투 승리를 통해 군대를 확장하고 동맹을 형성할 수 있습니다."
+        ],
+        "noteworthy_ko": "고정된 위치에서 몰려오는 적을 막는 디펜스 슈팅 장르는 1인 개발자가 구현하기에 매우 효율적인 구조입니다. 적의 웨이브 시스템과 무기 업그레이드 로직이 게임의 핵심 재미를 결정합니다.",
+        "development_ko": "슈팅 조작감과 타격감 구현이 가장 중요합니다. 적의 생성 및 이동 패턴을 관리하는 웨이브 시스템과 무기별 밸런스 조정, 그리고 다양한 지형 에셋 제작이 필요합니다.",
+        "idea_ko": "특정 무기 하나에 집중하여 깊이 있는 조작감을 제공하는 슈팅 게임 제작이 적합합니다.",
+        "highlights_ko": [
+          "긴박한 1인칭 슈팅 전투 경험.",
+          "무기 업그레이드 및 전략적 방어 요소."
+        ],
+        "systems_ko": [
+          "1인칭 슈팅 조작 시스템",
+          "적 웨이브 생성 및 AI 시스템",
+          "무기 업그레이드 및 데이터 관리",
+          "충돌 판정 및 타격 시스템",
+          "UI/UX 전투 인터페이스"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "슈팅 게임의 기본 로직은 구현하기 어렵지 않으나, 타격감과 적의 AI 패턴을 세밀하게 다듬는 데 많은 시간이 소요됩니다. 1인 개발 시 에셋 제작 부담이 있을 수 있습니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 슈팅 및 조준 시스템",
+            "적 생성 및 이동 로직",
+            "기본 무기 발사 시스템"
+          ],
+          "defer": [
+            "다양한 무기 업그레이드",
+            "동맹 및 군대 확장 시스템"
+          ],
+          "risks": [
+            "단조로운 게임 플레이",
+            "슈팅 조작감의 부족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "터렛 엔지니어",
+            "concept": "전투 중 터렛을 직접 수리하고 부품을 교체하는 슈팅 게임입니다. 적의 공격을 막으면서 동시에 터렛을 유지보수해야 합니다.",
+            "first_step": "터렛 내구도 시스템과 수리 상호작용 구현."
+          },
+          {
+            "title": "방어선 사령관",
+            "concept": "직접 사격하는 대신 여러 터렛을 배치하고 전략적으로 명령을 내리는 디펜스 게임입니다.",
+            "first_step": "터렛 배치 시스템과 적 경로 탐색 로직 구현."
+          }
+        ],
+        "recommendation_ko": "슈팅 게임의 기본기와 타격감 구현을 배우기에 좋습니다. 디펜스 장르의 웨이브 시스템을 설계하는 연습을 하기에 적합합니다.",
+        "source_limitations_ko": "소개문에 언급된 동맹 시스템이나 글로벌 정복 기능의 구체적인 구현 방식은 알 수 없습니다. 실제 게임 내의 물리 엔진이나 네트워크 연동 여부는 확인이 필요합니다.",
+        "name": "Beachhead Defense",
+        "source": "google",
+        "detail_url": "https://play.google.com/store/apps/details?id=com.miraclegame.wl.gp&hl=en&gl=US",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }

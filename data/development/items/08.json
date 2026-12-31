@@ -46371,6 +46371,178 @@
         "thoughtsTokenCount": 2925,
         "serviceTier": "standard"
       }
+    },
+    "google:com.flow.clean.file.manager": {
+      "app_key": "google:com.flow.clean.file.manager",
+      "name": "Flow Clean",
+      "developer": "coolonder labz",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.flow.clean.file.manager&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.flow.clean.file.manager",
+        "product_kind": "app",
+        "original_experience_ko": "스마트폰 내 불필요한 정크 파일, 대용량 파일, 중복 미디어를 스캔하고 메모리 상태와 설치된 앱을 관리하여 기기 저장 공간과 성능을 최적화하는 유틸리티 앱 경험입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 정크 파일 삭제, 대용량 파일 관리, 중복 파일 탐색, 메모리 스캔, 앱 관리 기능이 확인됨",
+          "실제 파일 삭제 알고리즘의 안전성이나 최신 안드로이드 파일 시스템(Scoped Storage) 환경에서의 권한 제약 여부는 소개문만으로는 검증되지 않음"
+        ],
+        "valuable_elements_ko": [
+          "사용자가 저장 공간 부족의 원인(대용량 파일, 중복 사진 등)을 직관적으로 파악하고 즉각적으로 정리할 수 있는 스캔 및 요약 흐름"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스와이프 아카이브: 스마트 스토리지 큐레이터",
+            "core_idea_ko": "파일을 무조건 삭제하는 대신, 최근 사용 빈도와 접근 패턴을 분석하여 보관·클라우드 이동·삭제를 스와이프 제스처로 빠르게 결정하도록 돕는 저장 공간 관리 앱입니다.",
+            "what_to_keep_ko": "중복 파일 탐색 및 대용량 파일 스캔 기능의 핵심 분석 로직을 계승하여 저장 공간을 차지하는 주범을 정확히 찾아냅니다.",
+            "what_to_change_ko": "일괄 삭제 방식에서 벗어나, 파일별 라이프사이클을 시각화하고 직관적인 카드형 스와이프 UI를 도입하여 정리 과정을 게임처럼 흥미롭게 바꿉니다.",
+            "mobile_use_or_play_ko": "앱 실행 후 스캔 완료된 파일을 카드 형태로 확인하고, 우측 스와이프는 보관/백업, 좌측 스와이프는 삭제로 처리하며 실시간으로 확보되는 용량을 시각적으로 피드백 받습니다.",
+            "key_features_ko": [
+              "파일 라이프사이클 분석 엔진",
+              "스와이프 기반 파일 분류 UI",
+              "실시간 용량 확보 시각화 피드백"
+            ],
+            "solo_mvp_and_effort_ko": "Android MediaStore API를 활용한 파일 스캔 기능과 기본 스와이프 카드 UI 구현에 집중하며, 복잡한 클라우드 연동은 MVP 단계에서 제외하고 로컬 분류함으로 대체합니다.",
+            "strengths_limits_ko": "직관적이고 재미있는 정리 경험을 제공하나, 사용자가 직접 수동으로 스와이프해야 하므로 완전 자동화를 선호하는 사용자층에게는 번거로울 수 있습니다."
+          },
+          {
+            "title_ko": "디지털 다이어트: 미디어 미니멀리즘 플래너",
+            "core_idea_ko": "단순한 유틸리티를 넘어, 스마트폰 내 미디어 파일로 인한 저장 공간 낭비를 '디지털 탄소 발자국' 및 미니멀리즘 개념과 연계하여 주기적인 정리를 습관화하는 라이프스타일 앱입니다.",
+            "what_to_keep_ko": "중복 사진 및 대용량 미디어 파일 탐색 기능을 활용해 불필요한 데이터 축적을 방지합니다.",
+            "what_to_change_ko": "단순 삭제 도구에서 벗어나 주간 정리 챌린지, 저장 공간 다이어트 리포트, 자동 정리 규칙 설정 등 습관 형성 및 동기부여 기능을 결합합니다.",
+            "mobile_use_or_play_ko": "매주 정해진 시간에 알림을 통해 이번 주 쌓인 미디어 용량과 낭비 지표를 확인하고, 원탭으로 추천된 정리 항목을 승인하여 주간 리포트 등급을 갱신합니다.",
+            "key_features_ko": [
+              "디지털 탄소 발자국 및 용량 낭비 계산기",
+              "주간 미디어 미니멀리즘 리포트",
+              "맞춤형 자동 정리 규칙 설정"
+            ],
+            "solo_mvp_and_effort_ko": "파일 스캔 결과 데이터를 바탕으로 한 통계 시각화와 알림/루틴 관리에 집중하며, 디자인 톤앤매너를 유틸리티가 아닌 웰니스 앱 형태로 구성합니다.",
+            "strengths_limits_ko": "감성적 접근으로 유틸리티 앱의 피로감을 줄이지만, 철저한 기능 중심의 헤비 유저에게는 실효성이 다소 떨어질 수 있습니다."
+          },
+          {
+            "title_ko": "앱 웨이트 워처: 스마트 리소스 다이어트",
+            "core_idea_ko": "기기 내 설치된 앱들이 실제로 사용하는 사용 시간 대비 차지하는 저장 공간 및 캐시 점유율을 심층 분석하여 효율적인 앱 관리를 돕는 도구입니다.",
+            "what_to_keep_ko": "설치된 앱 목록 확인, 메모리 상태 모니터링, 간편 삭제 기능을 계승합니다.",
+            "what_to_change_ko": "단순 앱 목록 나열에서 벗어나 앱별 '가성비(사용 빈도 대비 용량 점유율)'를 계산하고, 캐시 전용 다이어트 및 웹 버전 대체 제안 기능을 제공합니다.",
+            "mobile_use_or_play_ko": "앱 실행 시 용량 대비 사용량이 비효율적인 앱이 대시보드 상위에 노출되며, 사용자가 해당 앱을 탭하여 캐시를 일괄 비우거나 백그라운드 실행을 제한할지 결정합니다.",
+            "key_features_ko": [
+              "앱 가성비(사용시간 대 용량) 분석 지표",
+              "앱별 캐시 심층 클리너",
+              "비효율 앱 사용 제한 제안 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "Android UsageStatsManager와 PackageManager API를 연동하여 앱 사용 시간과 용량을 수집·비교하는 로직 구현이 핵심입니다.",
+            "strengths_limits_ko": "용량을 가장 많이 낭비하는 주범을 정확히 타격하여 실질적 효용이 높으나, Android 시스템 권한(Usage Access) 허용을 유도하는 온보딩 설계가 필수적입니다."
+          }
+        ],
+        "concept_comparison_ko": "1안(스와이프 아카이브)은 파일 정리 과정 자체를 게임화하여 재미를 주지만 수동 작업이 남고, 2안(디지털 다이어트)은 웰니스 관점의 습관 형성에 강점이 있으나 헤비 유저에겐 다소 우회적입니다. 3안(앱 웨이트 워처)은 앱 캐시와 사용 효율성이라는 명확한 실용적 문제에 집중합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "스마트폰 저장 공간 부족의 근본적인 원인은 대형 앱들의 누적 캐시와 방치된 앱에 있는 경우가 많습니다. 3안은 단순 파일 삭제를 넘어 앱 사용 행태와 리소스 점유율을 연계 분석하므로 원본 앱의 '앱 관리 및 메모리 스캔' 장점을 가장 실용적이고 차별화된 방식으로 발전시킵니다.",
+        "next_questions_ko": [
+          "안드로이드 Scoped Storage 정책 변경에 따른 앱별 캐시 삭제 권한의 기술적 한계 범위 확인",
+          "UsageStatsManager API 활용 시 사용자 권한 허용률을 높일 수 있는 온보딩 UX 설계 검토"
+        ]
+      },
+      "brief_at": "2027-01-01T06:44:22+09:00",
+      "brief_quota_day": "2027-01-01",
+      "brief_usage": {
+        "promptTokenCount": 1324,
+        "candidatesTokenCount": 1810,
+        "totalTokenCount": 5796,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1324
+          }
+        ],
+        "thoughtsTokenCount": 2662,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.flow.clean.file.manager",
+        "product_kind": "app",
+        "selected_concept_title_ko": "앱 웨이트 워처: 스마트 리소스 다이어트",
+        "project_goal_and_audience_ko": "스마트폰 저장 공간 부족과 배터리 소모로 고민하는 일반 스마트폰 유저를 위한 스마트 리소스 관리 앱입니다. 단순한 파일 삭제를 넘어 앱의 실제 사용 빈도와 차지하는 용량을 비교하여 가성비가 낮은 앱을 직관적으로 파악하고 최적화할 수 있는 실용적 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 앱의 '설치된 앱 목록 확인, 메모리 상태 모니터링, 간편 삭제'라는 핵심 유틸리티 기능을 그대로 계승하면서, 단순 나열 방식에서 탈피하여 앱별 사용 시간 대비 용량 점유율을 분석하는 '앱 가성비 지표'와 캐시 전용 다이어트 기능을 새롭게 도입하여 저장 공간 확보의 효율성을 극대화했습니다.",
+        "core_user_experience_ko": "사용자가 앱을 실행하면 권한 허용 후 기기 내 설치된 앱들의 최근 사용 시간과 용량이 자동 집계되어 대시보드에 나타납니다. 사용자는 '용량은 크지만 거의 쓰지 않는 앱'이 상위에 노출되는 것을 확인하고, 특정 앱을 선택해 캐시만 비우거나 앱을 삭제할 수 있습니다. 시스템은 즉각적인 용량 확보 결과를 수치와 시각적 피드백으로 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "앱 가성비(사용시간 대 용량) 분석 지표",
+            "user_action_and_behavior_ko": "UsageStatsManager로 수집한 사용 시간과 PackageManager로 수집한 패키지 크기를 결합해 효율성 점수를 계산하고 리스트를 정렬하여 사용자에게 시각적 경고 등급으로 제공합니다.",
+            "practical_implementation_ko": "Kotlin 코루틴을 활용해 백그라운드에서 앱 메타데이터와 사용량을 비동기 집계하고, UI 레이어에서 Jetpack Compose를 통해 가성비 등급을 배지 형태로 렌더링합니다."
+          },
+          {
+            "feature_ko": "앱별 캐시 심층 클리너",
+            "user_action_and_behavior_ko": "사용자가 비효율적인 앱을 탭하여 진입한 후 캐시 용량을 확인하고 '캐시 다이어트' 버튼을 누르면 해당 앱의 캐시 데이터가 정리되고 확보된 용량이 갱신됩니다.",
+            "practical_implementation_ko": "안드로이드 시스템 패키지 매니저 및 스토리지 API를 활용하여 캐시 디렉터리 크기를 산출하고 정리 관련 시스템 기능을 호출하는 로직을 수행합니다."
+          },
+          {
+            "feature_ko": "비효율 앱 사용 제한 제안 시스템",
+            "user_action_and_behavior_ko": "장기간 방치된 앱에 대해 알림을 주거나 백그라운드 실행 제한 설정을 유도하여 배터리와 메모리를 동시에 절약합니다.",
+            "practical_implementation_ko": "일일 사용량 임계값 설정 알고리즘을 적용하고, 시스템 설정 화면으로 이동하는 인텐트(Intent)를 호출하여 사용자의 제어를 유도합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 권한 허용 화면",
+            "contents_and_actions_ko": "앱 사용 기록 접근 권한(Usage Access)의 필요성을 안내하고 시스템 권한 설정 화면으로 이동하는 버튼 제공."
+          },
+          {
+            "screen_ko": "메인 리소스 다이어트 대시보드",
+            "contents_and_actions_ko": "전체 저장 공간 대비 앱 점유율 요약, 가성비가 낮은 순서대로 정렬된 앱 목록(용량 및 사용 시간 표시), 빠른 정리 액션 버튼."
+          },
+          {
+            "screen_ko": "앱 상세 분석 및 관리 화면",
+            "contents_and_actions_ko": "선택한 앱의 상세 용량 정보, 최근 사용 이력, '캐시 비우기' 및 '앱 삭제' 실행 버튼."
+          }
+        ],
+        "implementation_approach_ko": "Android 플랫폼 표준 개발 환경인 Kotlin과 Jetpack Compose를 채택하여 반응형 대시보드 UI를 구현합니다. 시스템 리소스 정보 수집을 위해 UsageStatsManager와 PackageManager를 결합하며, 비동기 데이터 처리를 위해 Kotlin Coroutines와 Flow를 적용합니다. 대안으로는 가벼운 로컬 Room DB를 활용해 사용자 히스토리를 저장할 수 있습니다.",
+        "data_and_storage_ko": [
+          "AppResourceEntity: packageName, appName, totalSize, cacheSize, usageTimeMillis, efficiencyScore 필드를 포함하며, 앱 실행 시 최신 시스템 데이터를 스캔하여 메모리에 캐싱.",
+          "UserPreferenceModel: 사용자가 설정한 알림 주기 등의 환경설정을 DataStore에 저장.",
+          "데이터 저장 방식: 파일 시스템이나 시스템 통계는 실시간 API 호출을 원칙으로 하되, 연산 부하를 줄이기 위해 최근 스캔 결과를 로컬에 임시 저장하고 수동 새로고침 시 갱신."
+        ],
+        "mvp_scope_ko": "MVP 버전에서는 UsageStats 권한 획득 플로우, 앱 사용 시간과 용량을 수집하여 가성비 순으로 정렬하는 메인 대시보드, 그리고 선택한 앱의 캐시 비우기 및 삭제 인텐트 연동까지만 구현합니다. 클라우드 연동이나 자동 주간 리포트 등의 부가 기능은 제외하여 핵심 가치인 '비효율 앱 식별 및 정리'에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 권한 획득 및 시스템 앱 데이터 수집 모듈 구현",
+            "deliverable_and_check_ko": "Usage Access 권한 요청 플로우와 PackageManager/UsageStatsManager를 통한 앱 용량 및 사용 시간 수집 로직 구현. 로그를 통해 데이터가 올바르게 수집되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 가성비 알고리즘 및 메인 대시보드 UI 구현",
+            "deliverable_and_check_ko": "수집된 데이터를 바탕으로 가성비 점수를 계산하고, Jetpack Compose로 정렬된 앱 리스트 대시보드 화면 구현. UI 렌더링 정상 여부 확인."
+          },
+          {
+            "stage_ko": "3단계: 캐시 정리 및 앱 관리 액션 연동",
+            "deliverable_and_check_ko": "캐시 삭제 및 앱 언설치 인텐트 연동, 예외 처리 구현. 실제 기기에서 용량 확보 및 삭제 흐름이 원활히 동작하는지 테스트."
+          }
+        ],
+        "possible_extensions_ko": "향후 확장 기능으로는 주간 단위 앱 사용 트렌드 리포트 제공, 자주 사용하지 않는 앱의 알림 자동 차단 제안, 기기 성능 최적화를 위한 배터리 사용량 연계 분석 기능 등이 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "안드로이드 버전별로 UsageStatsManager의 데이터 정확도나 접근 권한 정책이 다를 수 있어 구형/신형 기기 간 호환성 테스트 필요",
+          "시스템 제약으로 인해 타 앱의 캐시를 직접 강제 삭제하는 데 한계가 있을 수 있으며, 이 경우 시스템 설정 화면으로 유도하는 대안의 사용자 경험 검증 필요",
+          "대용량 앱 스캔 시 초기 로딩 시간에 따른 성능 저하 방지를 위한 비동기 최적화 방식 결정 과제"
+        ],
+        "draft_status_ko": "본 문서는 실제 제품 구현, 플레이테스트 및 성능 측정이 완료되지 않은 개발 설계 초안입니다."
+      },
+      "plan_at": "2027-01-01T06:44:37+09:00",
+      "plan_quota_day": "2027-01-01",
+      "plan_usage": {
+        "promptTokenCount": 1899,
+        "candidatesTokenCount": 1847,
+        "totalTokenCount": 6806,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1899
+          }
+        ],
+        "thoughtsTokenCount": 3060,
+        "serviceTier": "standard"
+      }
     }
   }
 }

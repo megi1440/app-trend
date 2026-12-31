@@ -42150,6 +42150,353 @@
         "thoughtsTokenCount": 3384,
         "serviceTier": "standard"
       }
+    },
+    "itch:427971cf7c9a79ddf7d8": {
+      "app_key": "itch:427971cf7c9a79ddf7d8",
+      "name": "Orvynt-Demo-Edition [Free] [Platformer]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://solo-dev-go.itch.io/orvynt-demo-edition",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:427971cf7c9a79ddf7d8",
+        "product_kind": "game",
+        "original_experience_ko": "5개의 레벨로 구성된 짧고 강렬한 하드코어 플랫폼 게임으로, 중력을 극복하며 생존해야 하는 정밀 조작 중심의 도전적 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 '5개의 레벨', '중력이 구원이 되지 않음', '생존 도전'이라는 기초 사실만 확인됨.",
+          "상세한 조작 방식, 중력 시스템의 구체적 작동 규칙, 시각적 스타일 등은 미확인 상태임."
+        ],
+        "valuable_elements_ko": [
+          "짧은 분량 안에서 높은 몰입감과 도전 의식을 유발하는 타이트한 레벨 구조",
+          "중력이라는 물리적 규칙을 핵심 기믹으로 삼아 플레이어의 생존을 시험하는 테마"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "그라비티 스위치 파쿠르",
+            "core_idea_ko": "플레이어가 4방향(상하좌우) 중력의 방향을 실시간으로 전환하며 맵을 빠르게 주파하는 모바일 하드코어 액션 게임.",
+            "what_to_keep_ko": "중력을 주요 기믹으로 삼아 실패와 재시도를 반복하며 클리어하는 하드코어한 도전 경험을 계승합니다.",
+            "what_to_change_ko": "단순히 중력을 거스르는 수직 이동을 넘어, 공간 전체의 중력 방향을 바꾸는 4방향 스냅 시스템을 도입하여 조작의 깊이를 더합니다.",
+            "mobile_use_or_play_ko": "화면 좌우 이동과 점프 버튼 외에 스와이프를 통해 중력 방향을 실시간으로 전환하여 낙하 경로를 바꾸며 장애물을 회피합니다.",
+            "key_features_ko": [
+              "4방향 중력 전환 메커니즘",
+              "실패 시 지연 없는 패스트 리스폰",
+              "스테이지별 클리어 타임 기록 및 스피드런 요소"
+            ],
+            "solo_mvp_and_effort_ko": "단일 2D 물리 엔진을 활용해 10개 내외의 스테이지와 기본 4방향 중력 스위치 로직을 구현하는 1인 개발 MVP.",
+            "strengths_limits_ko": "직관적인 조작과 높은 몰입감의 장점이 있으나, 모바일 가상 패드에서의 조작 정밀도 한계와 난이도 곡선 조절의 어려움이 존재합니다."
+          },
+          {
+            "title_ko": "안티 그라비티 타임어택 루프",
+            "core_idea_ko": "중력이 반대로 작용하는 초단기 스테이지에서 제한 시간 내에 목표 지점에 도달하는 로그라이트 성향의 액션 게임.",
+            "what_to_keep_ko": "짧고 강렬한 호흡으로 생존을 시험하는 도전적인 스테이지 구조를 유지합니다.",
+            "what_to_change_ko": "일회성 클리어 방식에서 벗어나 반복 플레이를 통해 캐릭터 능력치를 업그레이드하는 점진적 성장 루프를 추가합니다.",
+            "mobile_use_or_play_ko": "세로 모드 한 손 플레이 환경에서 점프 및 중력 역전 단일 버튼을 타이밍에 맞춰 눌러 장애물을 극복합니다.",
+            "key_features_ko": [
+              "원버튼 중력 역전 조작",
+              "15초 단위의 초단기 스테이지",
+              "생존 보상을 통한 능력치 커스터마이징"
+            ],
+            "solo_mvp_and_effort_ko": "세로 화면 단일 터치 인터페이스와 기본 중력 토글 로직만 구현하여 리소스 제작 부담을 최소화한 MVP.",
+            "strengths_limits_ko": "모바일 세로 화면의 높은 접근성과 가벼운 플레이가 장점이지만, 단조로운 조작으로 인해 콘텐츠 깊이가 얕아질 수 있습니다."
+          },
+          {
+            "title_ko": "중력 퍼즐 캐슬",
+            "core_idea_ko": "플랫폼 액션의 틀 안에서 제한된 횟수의 중력 변경 포인트를 사전에 배치하여 캐릭터의 이동 경로를 완성하는 퍼즐 게임.",
+            "what_to_keep_ko": "중력 제어가 플레이의 핵심 수단이 되는 규칙과 공간 극복의 재미를 계승합니다.",
+            "what_to_change_ko": "순수 반사 신경과 컨트롤 위주에서 벗어나 경로 예측과 전략적 사고 중심의 퍼즐 규칙으로 전환합니다.",
+            "mobile_use_or_play_ko": "스테이지 진입 전 장애물 배치를 확인하고 중력 전환 포인트를 설정한 뒤 플레이 버튼을 눌러 결과를 관찰합니다.",
+            "key_features_ko": [
+              "사전 경로 계획 및 시뮬레이션 모드",
+              "포탈 및 바람 등 중력 연계 오브젝트",
+              "레벨별 최적 클리어 조건 달성"
+            ],
+            "solo_mvp_and_effort_ko": "격자 기반 맵과 고정된 물리 연산으로 버그를 줄이고 로직 검증에 집중하는 1인 개발 MVP.",
+            "strengths_limits_ko": "피지컬이 부족한 유저도 즐길 수 있는 진입장벽 완화의 장점이 있으나, 원작의 긴장감 넘치는 액션성이 희석될 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 원작의 액션성과 정밀 조작을 4방향 전환으로 확장하여 컨트롤의 재미를 극대화하고, 두 번째 아이디어는 모바일 세로 화면의 원버튼 루프로 접근성을 높였으며, 세 번째 아이디어는 피지컬 요소를 퍼즐로 전환하여 폭넓은 유저층을 타겟팅합니다. 제작 부담 면에서는 퍼즐형이 물리 버그가 적어 유리하나, 원작의 핵심인 생존과 스릴은 첫 번째 액션 스위치 방식이 가장 잘 계승합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'그라비티 스위치 파쿠르'는 원작의 '중력과 생존'이라는 핵심 경험을 가장 직관적으로 확장하면서, 4방향 중력 전환이라는 명확한 차별점을 통해 모바일 환경에서 도전적인 플랫폼 액션의 재미를 효과적으로 살려내기 때문입니다. 단일 개발자가 물리 엔진을 활용해 MVP를 구축하기에도 구조가 명확합니다.",
+        "next_questions_ko": [
+          "모바일 터치 환경에서 4방향 중력 전환 입력을 직관적으로 처리할 수 있는 최적의 UI 배치 방법은 무엇인가?",
+          "하드코어 난이도 특성상 모바일 가상 패드의 조작 불만족을 줄이기 위해 어떤 조작 보정 요소(코요테 타임 등)를 도입해야 하는가?"
+        ]
+      },
+      "brief_at": "2027-01-01T06:56:50+09:00",
+      "brief_quota_day": "2027-01-01",
+      "brief_usage": {
+        "promptTokenCount": 1178,
+        "candidatesTokenCount": 1688,
+        "totalTokenCount": 5259,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1178
+          }
+        ],
+        "thoughtsTokenCount": 2393,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:427971cf7c9a79ddf7d8",
+        "product_kind": "game",
+        "selected_concept_title_ko": "그라비티 스위치 파쿠르",
+        "project_goal_and_audience_ko": "본 제품은 하드코어 모바일 플랫폼 액션을 선호하는 유저를 위한 '그라비티 스위치 파쿠르' 게임입니다. 짧은 플레이 타임 속에서 순발력과 공간 인지 능력을 활용해 중력 방향을 바꾸며 장애물을 돌파하고, 실패와 재시도를 통해 강렬한 성취감을 느끼게 하는 것을 목표로 합니다.",
+        "source_relation_and_difference_ko": "유지한 핵심 경험: 원작 'Orvynt-Demo-Edition'의 중력을 핵심 기믹으로 삼아 실패를 통해 학습하고 클리어하는 도전적인 생존 구조를 계승합니다. 새로운 개선 요소: 수직 방향의 단순 점프 제어를 넘어 화면 스와이프를 통해 상하좌우 4방향으로 중력 벡터를 실시간 전환하는 파쿠르 메커니즘을 도입하여 모바일 환경에 맞는 입체적인 조작 깊이를 더했습니다.",
+        "core_user_experience_ko": "플레이어는 화면 하단의 좌우 이동 버튼으로 캐릭터를 움직이고, 화면 스와이프 조작을 통해 중력 방향(상/하/좌/우)을 즉시 변경합니다. 시스템은 입력된 방향으로 중력 가속도를 재설정하며, 캐릭터는 새로운 바닥(벽이나 천장)을 향해 낙하합니다. 장애물이나 낭떠러지에 충돌할 경우 딜레이 없이 즉시 시작 지점이나 체크포인트로 리스폰되어 도전의 흐름이 끊기지 않습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "4방향 중력 전환 시스템",
+            "user_action_and_behavior_ko": "유저가 스와이프 입력 시, 게임 내 중력 벡터가 즉시 90도/180도 전환되어 캐릭터가 해당 방향으로 떨어짐. 시점 또는 화면이 부드럽게 회전하며 공간 인지 지원.",
+            "practical_implementation_ko": "2D 물리 엔진의 gravity 값을 동적으로 변경하고, 캐릭터의 로컬 좌표계와 중력 방향 간의 회전 보간(Lerp) 처리."
+          },
+          {
+            "feature_ko": "패스트 리스폰(Fast Respawn)",
+            "user_action_and_behavior_ko": "함정에 사망 시 로딩 화면 없이 0.1초 내로 체크포인트 또는 스테이지 시작 시점으로 복귀하여 플레이 흐름 유지.",
+            "practical_implementation_ko": "플레이어 오브젝트를 파괴하지 않고 위치, 속도, 입력 상태를 초기화하는 오브젝트 리셋 패턴 적용."
+          },
+          {
+            "feature_ko": "타임어택 및 기록 관리",
+            "user_action_and_behavior_ko": "스테이지 클리어 시 소요된 시간과 사망 횟수를 측정하여 화면에 표시하고 로컬 스토리지에 저장.",
+            "practical_implementation_ko": "Time.time을 활용한 타이머 구현과 PlayerPrefs 또는 JSON 파일을 이용한 최고 기록 저장 로직."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "스테이지 셀렉트 및 메인 화면",
+            "contents_and_actions_ko": "1~10 스테이지 목록, 각 스테이지별 최고 클리어 타임 표시, 스테이지 선택 시 게임 씬으로 즉시 진입."
+          },
+          {
+            "screen_ko": "인게임 플레이 화면",
+            "contents_and_actions_ko": "좌우 이동 가상 패드, 중력 전환 터치 영역, 현재 사망 횟수 및 경과 시간 HUD, 일시정지 버튼."
+          },
+          {
+            "screen_ko": "클리어 및 결과 화면",
+            "contents_and_actions_ko": "클리어 타임, 데스 횟수 요약, 다음 스테이지 이동 버튼 및 메인 복귀 버튼."
+          }
+        ],
+        "implementation_approach_ko": "유니티(Unity) 2D 엔진을 활용하여 모바일 멀티 플랫폼 배포 용이성을 확보합니다. 2D 박스2D(Box2D) 물리 엔진을 기반으로 중력 벡터를 커스텀 스크립트로 제어하며, 모바일 터치 입력을 감지하기 위한 스와이프 인식 모듈을 구현합니다. 대안으로는 Godot 엔진을 고려할 수 있으나 2D 물리 커스텀 제어의 레퍼런스가 풍부한 Unity를 우선 채택합니다.",
+        "data_and_storage_ko": [
+          "스테이지별 클리어 여부 및 최소 클리어 타임 (StageData 객체: stage_id, cleared, best_time)",
+          "유저 설정 및 누적 플레이 통계 (Settings 객체: sound_volume, total_deaths)",
+          "로컬 저장 방식: Application.persistentDataPath 경로에 JSON 파일 형태로 직렬화하여 저장."
+        ],
+        "mvp_scope_ko": "총 10개의 스테이지, 4방향 중력 전환 물리 로직, 즉시 리스폰 시스템, 기본 사운드 효과 및 스테이지 클리어/타임 기록 기능만 포함합니다. 화려한 그래픽이나 캐릭터 커스텀, 상점 시스템은 MVP에서 제외하여 핵심 파쿠르 조작감 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 핵심 물리 및 4방향 중력 구현",
+            "deliverable_and_check_ko": "캐릭터 이동, 스와이프 중력 전환, 벽면 충돌 테스트 프로토타입 제작. 조작감이 직관적인지 직접 실행하여 확인."
+          },
+          {
+            "stage_ko": "2단계: 스테이지 디자인 및 장애물 배치",
+            "deliverable_and_check_ko": "10개 스테이지 블록 구성, 함정 및 골인 지점 배치. 난이도 곡선이 적절한지 플레이 테스트 진행."
+          },
+          {
+            "stage_ko": "3단계: UI 및 패스트 리스폰 연동",
+            "deliverable_and_check_ko": "사망 시 즉시 재시작, 클리어 타임 측정 및 로컬 데이터 저장 기능 구현 완료."
+          },
+          {
+            "stage_ko": "4단계: 모바일 터치 최적화 및 폴리싱",
+            "deliverable_and_check_ko": "가상 패드 감도 조정, 카메라 회전 연출 부드럽게 개선 후 빌드 테스트."
+          }
+        ],
+        "possible_extensions_ko": "향후 유저가 직접 스테이지를 제작하고 공유할 수 있는 '커스텀 레벨 에디터', 전 세계 유저와 클리어 타임을 경쟁하는 '온라인 스피드런 랭킹', 캐릭터 코스튬 스킨 수집 요소를 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "모바일 화면에서 스와이프 입력과 가상 패드 조작이 겹칠 때 발생할 수 있는 터치 간섭 문제와 해결 방안 검증 필요.",
+          "갑작스러운 중력 방향 전환 시 플레이어가 겪는 시각적 멀미나 조작 혼란을 줄이기 위한 카메라 회전 연출의 최적 속도 결정 과제.",
+          "원본 게임의 정확한 볼륨이나 세부 레벨 디자인 스펙을 알 수 없으므로, 자체적인 난이도 곡선 설계 테스팅 필요."
+        ],
+        "draft_status_ko": "본 문서는 '그라비티 스위치 파쿠르' 게임의 구현을 위해 작성된 개발 설계 초안이며, 실제 모바일 기기에서의 플레이테스트 및 성능 최적화는 아직 수행되지 않았습니다."
+      },
+      "plan_at": "2027-01-01T06:57:07+09:00",
+      "plan_quota_day": "2027-01-01",
+      "plan_usage": {
+        "promptTokenCount": 1760,
+        "candidatesTokenCount": 1848,
+        "totalTokenCount": 6257,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1760
+          }
+        ],
+        "thoughtsTokenCount": 2649,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:947984433": {
+      "app_key": "apple:947984433",
+      "name": "Amazon Fire TV",
+      "developer": "AMZN Mobile LLC",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/amazon-fire-tv/id947984433",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:947984433",
+        "product_kind": "app",
+        "original_experience_ko": "스토어 정보에 따르면, Amazon Fire TV 앱은 동일한 Wi-Fi 네트워크를 기반으로 Fire TV 하드웨어를 원격 제어하고, 콘텐츠 검색 및 모바일 키보드를 활용한 간편한 텍스트 입력을 제공하는 컴패니언 유틸리티입니다. AI 해석에 따르면 하드웨어 전용 제어 프로토콜과 로컬 네트워크 기기 탐색 기술이 핵심 기반입니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 동일 Wi-Fi 네트워크 연결 필요, Fire TV 기기 원격 조작, 콘텐츠 검색 및 워치리스트 관리, 모바일 키보드 텍스트 입력, 신규 기기 간편 설정 지원.",
+          "미확인 및 한계: Amazon의 내부 통신 프로토콜 및 인증 메커니즘, 타사 하드웨어와의 호환성 확장성 여부 미확인."
+        ],
+        "valuable_elements_ko": [
+          "TV 화면의 불편한 물리적 리모컨 타이핑을 해결하는 모바일 키보드 연동 경험",
+          "대형 화면 인터페이스의 한계를 보완하는 모바일 기기 기반의 빠른 콘텐츠 검색 및 큐레이션 흐름",
+          "복잡한 IP 설정 없이 동일 로컬 네트워크 내에서 기기를 자동 감지하는 연결 편의성"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "로컬 캐스트 허브 리모컨",
+            "core_idea_ko": "특정 하드웨어에 종속되지 않고, 가정 내 PC 미디어 플레이어, 스마트 TV, 태블릿 등 다양한 대화면 디바이스를 하나의 모바일 앱으로 통합 제어하는 오픈 프로토콜 기반 리모컨 유틸리티입니다.",
+            "what_to_keep_ko": "동일 네트워크 내 기기 자동 탐색 기능과 미디어 재생 제어, 모바일 키보드 입력 인터페이스를 계승합니다.",
+            "what_to_change_ko": "Amazon 전용 기기 제어에서 벗어나 DLNA, Chromecast 및 커스텀 수신기 앱이 설치된 범용 디바이스를 지원하도록 프로토콜을 개방형으로 변경합니다.",
+            "mobile_use_or_play_ko": "앱 실행 시 동일 Wi-Fi 내 연결 가능한 수신기(PC/TV) 목록 자동 스캔 -> 제어할 기기 선택 -> 터치패드 및 미디어 제어 버튼 사용 또는 모바일 키보드로 텍스트 전송.",
+            "key_features_ko": [
+              "mDNS 기반 로컬 네트워크 디바이스 제로콘프(Zero-conf) 자동 탐색",
+              "미디어 컨트롤, 마우스 트랙패드, 키보드 입력 등 멀티 모드 리모컨 레이아웃",
+              "모바일 클립보드 내용을 타겟 기기의 텍스트 필드로 즉시 전송하는 브릿지 기능"
+            ],
+            "solo_mvp_and_effort_ko": "안드로이드 NSDManager를 이용한 기기 탐색과 WebSocket 기반의 로컬 통신 서버를 구현하여 중간 난이도의 개발 공수가 소요됩니다.",
+            "strengths_limits_ko": "범용성이 높아 다양한 환경에서 쓰일 수 있으나, 제어 대상 기기마다 별도의 수신기 앱이나 에이전트가 설치되어 있어야 하는 진입 장벽이 존재합니다."
+          },
+          {
+            "title_ko": "스크린 키보드 브릿지 (텍스트 패스)",
+            "core_idea_ko": "스마트 TV, 셋톱박스, 게임 콘솔 등 리모컨 타이핑이 극도로 불편한 대화면 기기에서 로그어나 검색을 할 때 스마트폰을 무선 보안 키보드로 즉시 변환해 주는 특화 유틸리티입니다.",
+            "what_to_keep_ko": "원본의 가장 강력한 편의 기능인 '모바일 키보드를 통한 TV 화면 텍스트 입력' 경험을 극대화하여 계승합니다.",
+            "what_to_change_ko": "전체 리모컨 기능에서 과감히 탈피하여 '텍스트 및 인증 정보 입력'이라는 단 하나의 기능에 집중하고, QR 코드 스캔을 통해 별도 로그인 없이 즉시 페어링되도록 개선합니다.",
+            "mobile_use_or_play_ko": "대화면 화면에 표시된 QR 코드 스캔 -> 스마트폰과 대화면 간 보안 채널 연결 완료 -> 스마트폰 키보드로 검색어 및 계정 정보를 입력하여 대화면으로 실시간 전송.",
+            "key_features_ko": [
+              "카메라 기반의 초고속 QR 페어링 시스템",
+              "자주 쓰는 이메일, 비밀번호, 와이파이 정보 등을 안전하게 저장하는 스니펫 매니저",
+              "엔터 키 및 특수문자 조합을 포함한 가상 키보드 최적화 레이아웃"
+            ],
+            "solo_mvp_and_effort_ko": "QR 스캐너 라이브러리와 WebRTC 또는 로컬 WebSocket을 활용한 1인 개발 최적화 범위로, 상대적으로 구현 난이도가 낮습니다.",
+            "strengths_limits_ko": "명확한 페인 포인트를 해결하여 실용성이 높지만, 입력 대상 화면 측에 QR 코드 표시 및 브릿지 수신 스크립트/앱이 연동되어야 하는 제약이 있습니다."
+          },
+          {
+            "title_ko": "패밀리 미디어 큐 레이터",
+            "core_idea_ko": "거실의 단일 대화면 미디어 기기를 향해 온 가족이 각자의 스마트폰에서 보고 싶은 콘텐츠를 검색하고 재생 대기열(Queue)에 공동으로 추가할 수 있는 협업형 로컬 미디어 컨트롤러입니다.",
+            "what_to_keep_ko": "콘텐츠 검색, 워치리스트 생성, 원격 재생 제어라는 원본의 탐색 및 관리 흐름을 유지합니다.",
+            "what_to_change_ko": "1인 전용 리모컨 제어 구조를 멀티유저 세션 구조로 바꾸어, 여러 사용자가 실시간으로 재생 목록에 투표하거나 콘텐츠를 추가하는 협업 기능으로 확장합니다.",
+            "mobile_use_or_play_ko": "홈 Wi-Fi 내 생성된 미디어 세션 방에 접속 -> 각자 모바일에서 콘텐츠 검색 후 공유 큐에 추가 -> 마스터 화면에서 순서대로 재생 및 제어.",
+            "key_features_ko": [
+              "로컬 네트워크 내 멀티 클라이언트 세션 관리 및 동기화",
+              "공동 재생 대기열(Queue) 및 실시간 투표/순서 변경 기능",
+              "개인별 관심 콘텐츠 북마크 및 추천 목록 공유"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 소켓 서버와 세션 상태 관리 로직이 필요하여 상태 동기화 구현에 다소 높은 개발 공수와 노력이 필요합니다.",
+            "strengths_limits_ko": "가족이나 모임 환경에서 리모컨 독점 문제를 해결하는 차별점이 있으나, 다중 기기 간 상태 동기화 오류 및 예외 처리가 까다로울 수 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(로컬 캐스트 허브)는 확장성이 높으나 수신기 보급의 한계가 있고, 세 번째 아이디어(패밀리 미디어 큐)는 다중 사용자 협업의 재미가 있으나 동기화 구현 복잡도가 높습니다. 반면 두 번째 아이디어(스크린 키보드 브릿지)는 대화면 입력 불편함이라는 명확한 페인 포인트를 QR 페어링과 텍스트 특화 기능으로 단순하고 강력하게 해결하여 1인 개발에 가장 적합합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "두 번째 기획인 '스크린 키보드 브릿지'는 원본 앱의 가장 유용했던 기능인 '모바일 키보드를 통한 입력' 경험을 독립적이고 범용적인 유틸리티로 발전시켰습니다. 복잡한 하드웨어 비공개 프로토콜을 다룰 필요 없이 QR 코드와 로컬 웹 기술을 활용해 1인 개발자가 MVP를 검증할 수 있으며, TV, 셋톱박스, 공공 디스플레이 등 타이핑이 필요한 모든 환경에서 즉각적인 실효성을 가집니다.",
+        "next_questions_ko": [
+          "대화면 브라우저나 타겟 앱 환경에서 별도의 수신 에이전트 설치 없이 웹 표준 API만으로 키보드 입력을 가로채 주입하는 것이 가능한가?",
+          "로컬 네트워크 내에서 페어링 보안을 유지하기 위해 최소한의 인증 토큰 교환 절차를 얼마나 간소화할 수 있는가?"
+        ]
+      },
+      "brief_at": "2027-01-01T07:18:33+09:00",
+      "brief_quota_day": "2027-01-01",
+      "brief_usage": {
+        "promptTokenCount": 1406,
+        "candidatesTokenCount": 2065,
+        "totalTokenCount": 5871,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1406
+          }
+        ],
+        "thoughtsTokenCount": 2400,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:947984433",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스크린 키보드 브릿지 (텍스트 패스)",
+        "project_goal_and_audience_ko": "스마트 TV, 셋톱박스, 게임 콘솔 등 리모컨 타이핑이 극도로 불편한 대화면 기기에서 검색어나 로그인 정보를 입력할 때, 스마트폰을 무선 보안 키보드로 즉시 변환하여 빠르고 편리하게 텍스트를 입력할 수 있도록 돕는 유틸리티 앱입니다.",
+        "source_relation_and_difference_ko": "원본 Amazon Fire TV 앱의 핵심 편의 기능인 '모바일 키보드를 통한 TV 화면 텍스트 입력' 경험을 계승하되, 복잡한 전체 리모컨 제어 기능을 과감히 배제했습니다. 대신 QR 코드 스캔을 통한 즉시 페어링과 자주 쓰는 텍스트 스니펫 관리 기능을 결합하여 타이핑 특화 유틸리티로 전문화했습니다.",
+        "core_user_experience_ko": "사용자는 대화면 기기 화면에 표시된 QR 코드를 스마트폰 카메라로 스캔합니다. 시스템은 안전한 로컬 채널을 통해 두 기기를 즉시 연결하며, 스마트폰에 나타나는 최적화된 키보드나 저장된 스니펫을 터치하면 대화면의 입력창에 실시간으로 텍스트가 전송되어 즉시 반영됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "카메라 기반 QR 코드 즉시 페어링",
+            "user_action_and_behavior_ko": "사용자가 대화면의 QR을 스캔하면 앱이 세션 토큰을 인식하고 로컬 통신 채널과 핸드셰이크를 완료하여 즉시 입력 준비 상태로 전환됩니다.",
+            "practical_implementation_ko": "React Native 또는 Flutter 환경에서 오픈소스 카메라 라이브러리를 활용하고 URL 파라미터 및 세션 토큰 파싱 로직을 가볍게 구현."
+          },
+          {
+            "feature_ko": "최적화 가상 키보드 및 스니펫 매니저",
+            "user_action_and_behavior_ko": "스마트폰 기본 키보드를 사용하거나 앱 내 특수키(엔터, 방향, 삭제) 및 자주 쓰는 이메일/비밀번호 스니펫을 터치하여 한 번에 전송합니다.",
+            "practical_implementation_ko": "로컬 보안 저장소에 민감 정보를 안전하게 보관하고 UI 컴포넌트로 간편하게 배치하여 사용자 편의성 극대화."
+          },
+          {
+            "feature_ko": "실시간 텍스트 브릿지 전송 모듈",
+            "user_action_and_behavior_ko": "입력된 문자열이 지연 없이 대화면 수신부로 전달되며, 입력 완료나 엔터 시그널이 함께 전송됩니다.",
+            "practical_implementation_ko": "가벼운 WebSocket 클라이언트 또는 로컬 네트워크 내 WebRTC DataChannel을 활용해 지연 없는 패킷 전달 구현."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "QR 스캔 및 연결 화면",
+            "contents_and_actions_ko": "앱 실행 시 곧바로 카메라 뷰가 활성화되며, 대화면의 QR을 인식하면 자동으로 연결 상태를 표시하고 키보드 화면으로 전환."
+          },
+          {
+            "screen_ko": "키보드 및 스니펫 입력 화면",
+            "contents_and_actions_ko": "텍스트 입력 필드, 전송 버튼, 엔터/백스페이스 특수키 패드, 미리 저장된 계정 스니펫 목록 탭 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크(Flutter 또는 React Native)를 채택하여 iOS와 Android 동시 지원을 확보하고 로컬 통신 및 UI 개발 공수를 최소화합니다. 핵심 통신은 로컬 네트워크 내 WebSocket 서버 또는 WebRTC를 활용하여 안정적인 실시간 전송을 보장합니다.",
+        "data_and_storage_ko": [
+          "세션 토큰 및 연결 정보 (Session ID, Host IP): 메모리 상에서만 일시 유지되며 연결 해제 시 파기",
+          "사용자 스니펫 데이터 (Title, TextValue): 로컬 보안 저장소에 암호화되어 영구 저장",
+          "설정 데이터 (Theme, Vibration Feedback): 기기 내 SharedPreferences에 저장"
+        ],
+        "mvp_scope_ko": "카메라 QR 스캔을 통한 기기 페어링, 기본 텍스트 입력 및 전송, 그리고 단순 엔터 키 기능만 포함한 프로토타입입니다. 스니펫 매니저나 고급 특수키 레이아웃은 제외하여 핵심 페어링과 타이핑 루프가 안정적으로 작동하는지 우선 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "연결 프로토타입 구현",
+            "deliverable_and_check_ko": "QR 스캔 모듈과 웹소켓 연결 확인. 스마트폰에서 입력한 글자가 테스트 화면에 출력되는지 확인."
+          },
+          {
+            "stage_ko": "키보드 UI 및 전송 최적화",
+            "deliverable_and_check_ko": "모바일 가상 키보드 연동 및 특수키(Enter, Backspace) 전송 로직 검증."
+          },
+          {
+            "stage_ko": "스니펫 저장 기능 추가 및 안정화",
+            "deliverable_and_check_ko": "로컬 보안 저장소를 통한 간편 텍스트 관리 및 UI 예외 처리 점검."
+          }
+        ],
+        "possible_extensions_ko": "음성 인식 텍스트 변환(STT) 입력 추가, 복사된 클립보드 내용 원터치 전송, 멀티 디바이스 동시 제어 지원",
+        "risks_and_open_decisions_ko": [
+          "서로 다른 Wi-Fi 서브넷이나 방화벽 환경에서의 로컬 웹소켓 연결 실패 가능성 (확인 방법: mDNS 또는 STUN/TURN 서버 대안 검토)",
+          "대화면 기기측에 별도의 수신 스크립트나 웹 페이지가 미리 열려 있어야 하는 전제 조건의 사용자 경험 마찰",
+          "민감한 계정 스니펫 저장 시 보안 암호화 수준에 대한 구체적인 라이브러리 선정 필요"
+        ],
+        "draft_status_ko": "본 문서는 스크린 키보드 브릿지 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 하드웨어 연동 테스트와 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2027-01-01T07:18:48+09:00",
+      "plan_quota_day": "2027-01-01",
+      "plan_usage": {
+        "promptTokenCount": 2115,
+        "candidatesTokenCount": 1586,
+        "totalTokenCount": 6356,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2115
+          }
+        ],
+        "thoughtsTokenCount": 2655,
+        "serviceTier": "standard"
+      }
     }
   }
 }

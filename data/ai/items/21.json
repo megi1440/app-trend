@@ -21760,6 +21760,96 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-30"
+    },
+    "itch:488174810af2203a0b66": {
+      "app_key": "itch:488174810af2203a0b66",
+      "name": "Polar Rally [Free] [Racing]",
+      "developer": "",
+      "source": "itch",
+      "country": "GLOBAL",
+      "category": "new",
+      "detail_url": "https://danielciik28gmailcom.itch.io/polar-rally",
+      "data_date": "2027-01-01",
+      "analysed_at": "2027-01-01T06:33:52+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Drift on ice, upgrade your car, win the championship",
+      "analysis": {
+        "app_key": "itch:488174810af2203a0b66",
+        "summary_ko": "Polar Rally는 얼음 위에서 드리프트를 즐기는 레이싱 게임입니다. 플레이어는 차량을 업그레이드하여 챔피언십 우승을 목표로 합니다. 빙판길이라는 특수한 환경에서의 주행 경험을 강조합니다.",
+        "features_ko": [
+          "빙판길 주행을 위한 특수 물리 엔진을 적용하여 드리프트 조작을 구현합니다.",
+          "레이스 승리를 통해 획득한 보상으로 차량 성능을 업그레이드합니다.",
+          "챔피언십 모드를 통해 순차적으로 난이도가 상승하는 레이스를 진행합니다."
+        ],
+        "noteworthy_ko": "빙판길이라는 환경적 요소를 물리 엔진으로 어떻게 구현했는지가 핵심입니다. 차량의 마찰력 변화를 조절하여 드리프트의 재미를 극대화하는 방식이 흥미롭습니다.",
+        "development_ko": "차량 물리 시뮬레이션과 드리프트 판정 로직이 가장 중요합니다. 차량 업그레이드에 따른 데이터 관리와 챔피언십 진행을 위한 레벨 디자인이 필요합니다.",
+        "idea_ko": "빙판길의 마찰력을 실시간으로 변화시키는 환경 요소를 추가하여 난이도를 조절하는 아이디어가 적합합니다.",
+        "highlights_ko": [
+          "빙판길 주행이라는 독특한 환경적 제약을 제공합니다.",
+          "차량 업그레이드 시스템을 통해 성장 요소를 포함하고 있습니다."
+        ],
+        "systems_ko": [
+          "차량 물리 제어 시스템",
+          "드리프트 판정 및 점수 계산",
+          "차량 업그레이드 데이터 관리",
+          "레이스 트랙 및 체크포인트 시스템",
+          "UI 및 랩타임 기록"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "차량 물리 구현은 라이브러리를 활용하면 비교적 접근이 쉽습니다. 다만 드리프트의 조작감을 다듬는 데 많은 테스트 시간이 소요됩니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 차량 이동 및 조작",
+            "빙판길 물리 설정",
+            "트랙 완주 시스템"
+          ],
+          "defer": [
+            "복잡한 차량 커스터마이징",
+            "온라인 리더보드",
+            "다양한 기상 효과"
+          ],
+          "risks": [
+            "물리 엔진의 불안정성",
+            "조작감의 불만족"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "드리프트 점수 챌린지",
+            "concept": "레이스 순위보다 드리프트로 획득한 점수를 겨루는 모드입니다. 특정 구간에서 얼마나 화려하게 드리프트하는지가 중요합니다.",
+            "first_step": "드리프트 각도와 속도를 계산하여 점수를 산출하는 로직을 만듭니다."
+          },
+          {
+            "title": "장애물 회피 레이스",
+            "concept": "빙판길 위에 배치된 장애물을 피하며 완주하는 모드입니다. 정밀한 조작 능력을 요구합니다.",
+            "first_step": "트랙 위에 충돌 가능한 장애물을 배치합니다."
+          }
+        ],
+        "recommendation_ko": "차량 물리 엔진과 데이터 기반의 업그레이드 시스템을 학습하기 좋습니다. 레이싱 게임의 핵심인 조작감 개선 과정을 경험해 보길 추천합니다.",
+        "source_limitations_ko": "차량의 종류, 트랙의 개수, 멀티플레이 지원 여부 등 구체적인 콘텐츠 규모가 명시되어 있지 않습니다.",
+        "name": "Polar Rally [Free] [Racing]",
+        "source": "itch",
+        "detail_url": "https://danielciik28gmailcom.itch.io/polar-rally",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 329,
+        "reasons": [
+          "indie_discovery",
+          "newly_seen"
+        ],
+        "best_rank": 17,
+        "countries": [
+          "GLOBAL"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-01"
     }
   }
 }
