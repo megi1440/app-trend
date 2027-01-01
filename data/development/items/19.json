@@ -40933,6 +40933,347 @@
         "thoughtsTokenCount": 4066,
         "serviceTier": "standard"
       }
+    },
+    "itch:837a31f7f0ba30196c2a": {
+      "app_key": "itch:837a31f7f0ba30196c2a",
+      "name": "Decay [Free] [Role Playing] [Windows]",
+      "developer": "",
+      "source": "itch",
+      "kind": "game",
+      "detail_url": "https://jorgebaptista.itch.io/decay",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "itch:837a31f7f0ba30196c2a",
+        "product_kind": "game",
+        "original_experience_ko": "아스키(ASCII) 맵을 기반으로 고블린을 사냥하고 주사위를 굴려 운을 시험하며 밤 동안 마을을 방어하는 턴제 생존 RPG 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 설명에 따르면 아스키 맵 활용, 고블린 사냥, 주사위 굴리기, 밤 동안 마을 방어 요소가 존재합니다.",
+          "AI 해석을 통해 텍스트 기반의 고전적 RPG 및 자원/상태 관리 시스템의 존재가 유추되나 상세한 전투 규칙이나 밸런스는 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "저시인성 아스키 그래픽을 활용하여 개발 리소스를 최소화하면서도 플레이어의 상상력을 자극하는 직관적인 공간감.",
+          "주사위 굴림(Dice roll)을 통한 확률적 불확실성 부여로 매 순간 긴장감 높은 선택 유도.",
+          "밤을 버틴다는 명확한 생존/방어 목표와 자원 관리 구조."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "주사위의 밤: 네온 아스키 방어전",
+            "core_idea_ko": "사이버펑크 디스토피아를 배경으로 레트로 터미널 스타일의 아스키 인터페이스를 통해 해커 세력의 공격으로부터 거점을 방어하는 로그라이크 주사위 전략 게임.",
+            "what_to_keep_ko": "아스키 맵을 통한 미니멀한 공간 표현과 주사위 확률을 활용한 의사결정의 긴장감을 그대로 계승합니다.",
+            "what_to_change_ko": "단순 고블린 사냥을 넘어 사이버 해킹, 자원 라우팅, 터미널 명령어를 연상시키는 모바일 최적화 원터치 주사위 배치 시스템으로 확장합니다.",
+            "mobile_use_or_play_ko": "플레이어가 터미널 화면에서 위협 위치를 확인하고, 보유한 주사위를 드래그하여 방어 코드나 유닛에 할당하면 턴이 진행되며 성공 여부가 애니메이션으로 피드백됩니다.",
+            "key_features_ko": [
+              "모바일 터치에 맞춘 드래그 앤 드롭 주사위 할당 메커니즘",
+              "밤마다 강화되는 적의 패턴에 대응하는 터미널 스타일 실시간 업그레이드",
+              "텍스트와 최소한의 이펙트로 구현된 사이버펑크 아스키 그래픽"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 UI와 기본 주사위 판정 로직만으로 구현 가능하며, 1인 개발 시 그래픽 리소스 제작 부담이 거의 없어 시스템 설계에 집중할 수 있습니다.",
+            "strengths_limits_ko": "개발 효율성이 매우 높으나 아스키 및 텍스트 중심 UI가 대중적 모바일 게이머에게 진입 장벽으로 작용할 수 있습니다."
+          },
+          {
+            "title_ko": "야간 순찰자: 섀도우 우드 생존기",
+            "core_idea_ko": "판타지 숲속 야영지를 배경으로 덱 빌딩 요소가 결합된 주사위 관리 생존 RPG로, 밤마다 몰려오는 몬스터를 막아내며 마을 주민을 대피시키는 게임.",
+            "what_to_keep_ko": "밤을 버텨야 하는 생존 목적과 주사위 기반의 무작위성, 고블린 등 위협 요소 대응이라는 원작의 핵심 뼈대를 유지합니다.",
+            "what_to_change_ko": "단순 1회성 주사위 굴림에서 벗어나 주사위를 자원으로 취급하여 조합하고 스킬을 발동하는 덱/주사위 빌딩 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "밤이 시작되면 5개의 주사위를 굴리고, 화면 하단의 슬롯에 주사위를 배치해 공격, 방어, 정찰 등의 행동을 수행한 뒤 결과에 따라 다음 턴의 자원을 확보합니다.",
+            "key_features_ko": [
+              "주사위 눈금을 변환하거나 고정하는 특수 장비 및 유물 시스템",
+              "주민 안전도와 식량 자원을 관리하는 실시간 생존 루프",
+              "간결한 타일 기반 맵과 팝업 텍스트 이벤트"
+            ],
+            "solo_mvp_and_effort_ko": "2D 스프라이트나 텍스트 심볼을 활용해 타일 맵을 구현하고 주사위 판정 엔진을 구축하는 데 집중하며, 2~3개월 내 MVP 개발이 가능합니다.",
+            "strengths_limits_ko": "전략적 깊이가 높아져 리플레이성이 좋지만, 주사위 운에만 게임이 좌우되지 않도록 보정 장치를 설계하는 과제가 남습니다."
+          },
+          {
+            "title_ko": "라스트 랜턴: 등대지기의 밤",
+            "core_idea_ko": "고립된 등대를 지키며 어둠 속에서 다가오는 크리처들을 빛과 주사위 자원으로 격퇴하는 타워 디펜스 겸 내러티브 생존 게임.",
+            "what_to_keep_ko": "어두운 밤을 배경으로 거점을 사수해야 하는 긴박한 분위기와 확률 기반의 전투 시스템을 유지합니다.",
+            "what_to_change_ko": "공간을 사방으로 넓히는 것 대신 등대라는 단일 거점 중심의 수직적 방어 구조로 바꾸고, 빛의 밝기를 자원으로 쓰는 조명 관리 메커니즘을 추가합니다.",
+            "mobile_use_or_play_ko": "화면 중앙의 등대를 터치해 빛을 비출 방향을 정하고, 주사위를 굴려 나온 수치만큼 등대 업그레이드나 방어막 생성에 투자하여 밤을 넘깁니다.",
+            "key_features_ko": [
+              "시야와 자원 생산을 동시에 조절하는 빛 관리 메커니즘",
+              "몰입감을 높이는 사운드와 미니멀한 텍스트 로그 기반 스토리 전개",
+              "짧은 세션 단위로 즐길 수 있는 페이즈 구조"
+            ],
+            "solo_mvp_and_effort_ko": "UI 레이아웃과 수치 계산 로직이 중심이 되므로 아트 작업량이 매우 적어 프로그래머 혼자서도 완성도 높은 프로토타입 제작이 가능합니다.",
+            "strengths_limits_ko": "플레이 타임이 짧고 직관적이지만 콘텐츠 볼륨이 단조로워지기 쉬워 추가 이벤트나 무작위 변수의 다양화가 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어는 사이버펑크 아스키 컨셉으로 독특한 시각적 차별성을 주며, 두 번째 아이디어는 주사위 자원 관리를 통한 높은 전략적 깊이를 제공하고, 세 번째 아이디어는 등대라는 단일 거점 포커스로 몰입감을 높입니다. 세 안 모두 아스키/미니멀 베이스를 유지하되 모바일 터치 인터페이스에 맞게 조작계를 개선했습니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "두 번째 아이디어는 원작의 주사위 생존 및 방어 재미를 가장 충실히 계승하면서도, 모바일 환경에 어울리는 주사위 조합 및 자원 관리 시스템을 더해 1인 개발 시 구현 난이도 대비 높은 리플레이성과 전략적 재미를 확보할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "모바일 화면에서 주사위 굴림과 배치 조작이 한 손으로 원활하게 이루어지는가?",
+          "주사위의 무작위성으로 인한 플레이어의 스트레스를 줄이기 위해 어떤 보정 수단을 제공할 것인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T06:58:13+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 1171,
+        "candidatesTokenCount": 1701,
+        "totalTokenCount": 5430,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1171
+          }
+        ],
+        "thoughtsTokenCount": 2558,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "itch:837a31f7f0ba30196c2a",
+        "product_kind": "game",
+        "selected_concept_title_ko": "야간 순찰자: 섀도우 우드 생존기",
+        "project_goal_and_audience_ko": "판타지 숲속 야영지를 배경으로 덱 및 주사위 관리 요소를 결합한 생존 RPG로, 모바일 환경에서 짧은 시간 동안 전략적 판단과 로그라이크 생존의 재미를 즐기고 싶은 유저들을 타겟으로 합니다. 밤마다 몰려오는 몬스터를 막아내며 마을 주민을 대피시키고 생존 밤을 늘려나가는 성취감을 제공합니다.",
+        "source_relation_and_difference_ko": "원작 Decay의 핵심 뼈대인 밤을 버텨야 하는 생존 목적과 주사위 기반의 무작위성, 고블린 등 위협 요소 대응이라는 요소를 유지했습니다. 차별점으로는 단순 1회성 주사위 굴림에서 벗어나 주사위를 자원으로 취급하여 조합하고 스킬을 발동하는 주사위 빌딩 시스템을 도입하여 모바일 환경에 맞는 깊이 있는 전략적 플레이를 제공합니다.",
+        "core_user_experience_ko": "플레이어는 밤이 시작되면 5개의 주사위를 무작위로 굴리게 되며, 각 주사위의 눈금을 확인한 뒤 화면 하단의 슬롯(공격, 방어, 정찰 등)에 전략적으로 배치합니다. 시스템은 배치된 주사위의 합산 값과 특수 효과를 계산하여 몬스터의 공격을 방어하거나 반격하고 주민을 보호하는 결과를 시각적 텍스트와 애니메이션으로 즉시 피드백합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "주사위 자원 관리 및 배치 시스템",
+            "user_action_and_behavior_ko": "플레이어가 턴 시작 시 굴려진 주사위 5개를 드래그하여 공격, 방어, 특수 행동 슬롯에 배치하면, 시스템이 유효성을 검사하고 행동 결과에 따른 데미지나 방어도를 즉시 산출하여 화면에 반영합니다.",
+            "practical_implementation_ko": "Godot 또는 Unity 엔진의 UI 드래그 앤 드롭 이벤트 리스너를 활용하고, 주사위 눈금 데이터 배열을 관리하는 단순 상태 머신 패턴으로 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "주사위 값 조작 및 유물 장비 시스템",
+            "user_action_and_behavior_ko": "보유한 장비나 유물의 효과를 사용하여 주사위 눈금을 변경(+1, 재굴림 등)하여 불리한 확률 상황을 역전시키는 조작을 수행합니다.",
+            "practical_implementation_ko": "인벤토리 데이터 구조 내에 유물 효과 함수 플래그를 두어 주사위 생성 및 판정 단계 직전에 값을 변환하는 모듈을 연동합니다."
+          },
+          {
+            "feature_ko": "주민 안전도 및 밤 생존 루프",
+            "user_action_and_behavior_ko": "밤 페이즈가 끝날 때마다 생존한 주민 수와 파괴된 시설 상태를 집계하고, 다음 밤을 위한 보급 페이즈로 전환되어 지속적인 생존 관리를 유도합니다.",
+            "practical_implementation_ko": "각 밤 단위의 라운드 매니저를 두어 페이즈 변수(준비, 방어, 정산)를 순차적으로 처리하고 게임 오버 또는 승리 조건을 판정합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "메인 캠프 및 밤 시작 화면",
+            "contents_and_actions_ko": "현재 밤의 단계, 주민 생존 수, 남은 식량 표시. 야간 순찰 시작 버튼을 누르면 전투 페이즈로 진입합니다."
+          },
+          {
+            "screen_ko": "전투 및 주사위 배치 화면",
+            "contents_and_actions_ko": "상단에 다가오는 몬스터 정보와 체력, 하단에 굴려진 주사위 5개와 행동 슬롯 배치 영역 제공. 주사위 드래그 후 턴 종료 시 결과 출력."
+          },
+          {
+            "screen_ko": "정산 및 보상 선택 화면",
+            "contents_and_actions_ko": "밤 클리어 후 생존 보상, 주사위 슬롯 확장 또는 유물 획득 선택지 제공 후 메인 캠프로 복귀."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 2D 개발에 유리하고 가벼운 갓옷(Godot) 엔진 또는 유니티(Unity)를 선택합니다. 텍스트와 2D 스프라이트 중심의 UI로 구성하여 모바일 저사양 기기에서도 원활하게 작동하게 합니다. 상태 관리와 주사위 판정 로직을 독립된 클래스로 분리하여 모듈화하고, 빠른 프로토타이핑을 위해 UI 중심의 단일 신 구조로 시작합니다.",
+        "data_and_storage_ko": [
+          "PlayerStatus 데이터 객체 (필드: HP, 주민수, 식량, 소유 유물 리스트). 매 밤 정산 시점에 로컬 저장소에 JSON 형태로 직렬화하여 저장.",
+          "NightEncounter 데이터 객체 (필드: 밤 번호, 등장 몬스터 유형 및 수, 이벤트 텍스트). 스테이지 시작 시 무작위 생성 또는 정적 배열에서 로드.",
+          "DiceState 데이터 객체 (필드: 주사위 고유 ID, 현재 눈금 값, 고정 여부, 사용 여부). 턴 시작 시 굴림 결과로 갱신되고 행동 완료 시 소비됨."
+        ],
+        "mvp_scope_ko": "5일 밤 동안 고블린 웨이브를 막아내는 단일 모드를 목표로 합니다. 복잡한 멀티 클래스나 방대한 장비 트리는 제외하고, 기본 주사위 5개, 3종의 몬스터, 2종의 유물만 구현하여 주사위 배치와 방어 생존 루프가 정상적으로 맞물리는지 검증합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "프로젝트 셋업 및 UI 레이아웃 구현",
+            "deliverable_and_check_ko": "메인 화면과 전투 화면의 기본 뼈대 배치, 주사위 UI 스프라이트 출력 확인."
+          },
+          {
+            "stage_ko": "주사위 굴림 및 드래그 앤 드롭 로직 구현",
+            "deliverable_and_check_ko": "무작위 주사위 생성 및 슬롯 배치 기능 동작 확인."
+          },
+          {
+            "stage_ko": "전투 판정 및 생존 루프 연결",
+            "deliverable_and_check_ko": "주사위 합산에 따른 몬스터 데미지 계산 및 밤 페이즈 전환 흐름 테스트."
+          },
+          {
+            "stage_ko": "로컬 세이브 및 MVP 폴리싱",
+            "deliverable_and_check_ko": "게임 종료 후 데이터 저장 및 재시작 기능 확인."
+          }
+        ],
+        "possible_extensions_ko": "다양한 특수 능력을 가진 영웅 캐릭터 직업 추가, 주사위 눈금을 변환하는 마법 카드 및 룬 시스템 도입, 무작위 인카운터 이벤트 확장.",
+        "risks_and_open_decisions_ko": [
+          "주사위 운에만 게임이 좌우되어 플레이어가 피로감을 느낄 위험이 있어, 연속 실패 시 보정치를 주는 베드 럭 방지 시스템 도입 여부를 추후 테스트에서 결정해야 함.",
+          "모바일 화면 크기(특히 세로 모드)에서 5개의 주사위와 배치 슬롯, 몬스터 상태창이 직관적으로 배치되는지 UI/UX 검증이 필요함."
+        ],
+        "draft_status_ko": "본 문서는 원작 Decay의 핵심 재미를 모바일 환경에 맞게 재해석하여 발전시키기 위한 개발 설계 초안이며, 실제 플레이테스트나 성능 최적화가 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2027-01-02T06:58:29+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 1827,
+        "candidatesTokenCount": 1942,
+        "totalTokenCount": 6876,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1827
+          }
+        ],
+        "thoughtsTokenCount": 3107,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.QdanApp.QdanGames": {
+      "app_key": "google:com.QdanApp.QdanGames",
+      "name": "どこでもパーティーゲーム「どこパ」（ワードウルフオンライン）",
+      "developer": "Qdan Inc.",
+      "source": "google",
+      "kind": "game",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.QdanApp.QdanGames&hl=ja&gl=JP",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.QdanApp.QdanGames",
+        "product_kind": "game",
+        "original_experience_ko": "원본 앱은 오프라인 모임이나 온라인 음성 통화(LINE, Zoom, Discord 등) 환경에서 사회자 없이 39가지의 다양한 파티 게임(워드울프, 퀴즈, 인랑 등)을 3분 내외의 짧은 템포로 가볍고 빠르게 즐길 수 있는 종합 파티 게임 플랫폼입니다. (근거: 스토어 소개문. 해석: 수많은 미니게임을 단일 플랫폼에 모아 유저 간 소통과 유대감을 극대화하는 목적을 가짐)",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 사실: 39종의 미니게임 탑재, 2~111명 지원, 3분 내외의 짧은 플레이 타임, LINE/Zoom/Discord 등 외부 통화 앱과 연동 전제.",
+          "미확인 사항: 실제 서버 아키텍처, 네트워크 통신 프로토콜, 결제 및 보안 시스템의 구체적인 구현 방식은 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "별도의 복잡한 사전 준비나 사회자 없이 앱 하나로 여러 종류의 파티 게임을 연속으로 즐길 수 있는 플랫폼 확장성.",
+          "음성 통화 앱과 자연스럽게 병행될 수 있도록 설계되어 원격 모임에서도 높은 몰입감을 제공하는 사용 흐름."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "보이스 AI 마스터 기반 협동 퀘스트 파티",
+            "core_idea_ko": "텍스트 위주의 기존 파티 게임에서 벗어나, 실시간 음성 인식과 AI 마스터가 진행을 이끄는 실시간 협동 미니퀘스트 파티 게임입니다.",
+            "what_to_keep_ko": "외부 음성 통화 환경과의 연동성, 3분 이내의 짧은 라운드, 여럿이 함께 즐기는 파티 유대감.",
+            "what_to_change_ko": "사람이 수동으로 규칙을 읽거나 진행하던 방식을 탈피하고, AI가 대화 흐름을 분석하고 판정하는 동적 퀘스트 시스템을 도입합니다.",
+            "mobile_use_or_play_ko": "사용자가 디스코드나 앱 내 통화로 접속 후 게임 시작 -> AI가 제시하는 음성 미션 수행 -> 실시간 음성 분석을 통한 승패 판정 및 다음 퀘스트로의 즉각 전환.",
+            "key_features_ko": [
+              "AI 음성 인식 기반 자동 판정",
+              "실시간 대화 흐름 분석 미션",
+              "동적 난이도 조절 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "OpenAI Whisper API 또는 오픈소스 음성 인식 모델을 활용해 기본 음성 키워드 매칭 MVP 구현. 통신은 Firebase Realtime Database나 WebSockets 활용. 음성 지연(Latency) 최적화 작업이 필요함.",
+            "strengths_limits_ko": "장점은 혁신적인 상호작용과 지루할 틈 없는 진행. 약점은 네트워크 상태와 주변 소음에 따른 음성 인식 오류 가능성."
+          },
+          {
+            "title_ko": "하이브리드 센서 결합 디텍션 파티",
+            "core_idea_ko": "스마트폰의 하드웨어 센서(GPS, 가속도계)와 온라인 네트워크를 결합하여, 대면과 비대면 참여자가 한 공간에 있는 듯한 착각을 주는 하이브리드 공간형 파티 게임입니다.",
+            "what_to_keep_ko": "다인원 참여 가능성, 친구들과 함께 모여 웃고 떠드는 파티 게임의 핵심 재미.",
+            "what_to_change_ko": "단순 화면 터치나 텍스트 입력 방식을 탈피해, 스마트폰을 흔들거나 위치를 이동하는 등의 물리적 인터랙션을 게임 규칙에 적극 반영합니다.",
+            "mobile_use_or_play_ko": "방 생성 후 온/오프라인 참여자 연결 -> 센서 미션 발령(예: 스마트폰을 동시에 수직으로 세우기) -> 클라이언트 센서 데이터를 실시간으로 동기화하여 승자 결정.",
+            "key_features_ko": [
+              "스마트폰 하드웨어 센서 연동 미니게임",
+              "온/오프라인 하이브리드 매칭",
+              "근거리 블루투스/위치 기반 그룹 연결"
+            ],
+            "solo_mvp_and_effort_ko": "Android SensorManager API를 활용한 기본 모션 감지 게임 1~2종 중심의 MVP. 통신은 가벼운 소켓 통신 사용. 센서 보정 및 기기별 편차 처리에서 공수가 발생함.",
+            "strengths_limits_ko": "장점은 독창적인 신체·공간적 인터랙션. 약점은 기기 환경(센서 성능 차이)에 따른 사용자 경험 불균형."
+          },
+          {
+            "title_ko": "연쇄형 내러티브 크래프팅 파티",
+            "core_idea_ko": "39개의 흩어진 미니게임을 하나로 묶는 대신, 플레이어들이 순차적으로 이야기를 창작하고 그 속에서 배신자를 찾아내는 캠페인형 소셜 디덕션 파티 게임입니다.",
+            "what_to_keep_ko": "심리전, 정체 숨기기, 창의적인 답변을 통한 웃음 유발 요소(워드울프, 대기리 등의 장점).",
+            "what_to_change_ko": "단발성 미니게임 나열 구조를 탈피하고, 하나의 거대한 스토리라인 안에서 라운드마다 장르가 바뀌는 유기적 연결 구조 구축.",
+            "mobile_use_or_play_ko": "게임 시작 시 공통 스토리 배경 부여 -> 플레이어들이 순서대로 텍스트/그림으로 스토리 전개 -> 숨겨진 방해꾼의 개입 흔적을 찾기 위한 최종 토론 및 투표.",
+            "key_features_ko": [
+              "유기적으로 연결되는 챕터별 파티 규칙",
+              "멀티미디어(텍스트·드로잉) 통합 크래프팅",
+              "비동기 및 실시간 하이브리드 진행"
+            ],
+            "solo_mvp_and_effort_ko": "텍스트 및 간단한 캔버스 드로잉 데이터를 주고받는 구조로 1인 개발 가능. 서버는 기본 REST API 및 WebSockets 조합. UI/UX 디자인 에셋 제작에 시간 소요.",
+            "strengths_limits_ko": "장점은 깊이 있는 몰입감과 지속적인 플레이 동기. 약점은 플레이 타임이 기존 3분 게임보다 길어져 캐주얼 유저 진입장벽이 생길 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "세 아이디어는 원본의 다양한 소통과 파티 게임이라는 본질을 계승하면서도, 각각 AI 음성 인터랙션(1안), 물리 센서 하이브리드(2안), 서사 중심 캠페인(3안)으로 차별화되었습니다. 1안은 혁신성이 높으나 음성 지연과 인식률 테스트가 필요하고, 2안은 독창적이나 기기 편차 리스크가 크며, 3안은 완성도 높은 몰입감을 주나 플레이 타임이 길어집니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "원본 앱이 외부 통화 앱과의 연동을 핵심 셀링 포인트로 내세운 만큼, 음성 인터랙션을 게임 시스템 자체에 깊게 결합한 1안(보이스 AI 마스터 기반 협동 퀘스트 파티)이 원본의 사용 목적과 가장 자연스럽게 이어지면서도 기술적 차별성과 신선함을 동시에 확보할 수 있기 때문입니다.",
+        "next_questions_ko": [
+          "실시간 음성 인식 API 활용 시 발생하는 비용과 네트워크 지연이 3분 내외의 빠른 템포의 게임 플레이를 저해하지 않는가?",
+          "주변 소음이 심한 일반적인 통화 환경에서 음성 키워드 매칭 정확도를 어느 수준까지 보장할 수 있는가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:02:47+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 3170,
+        "candidatesTokenCount": 1951,
+        "totalTokenCount": 8393,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3170
+          }
+        ],
+        "thoughtsTokenCount": 3272,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.QdanApp.QdanGames",
+        "product_kind": "game",
+        "selected_concept_title_ko": "보이스 AI 마스터 기반 협동 퀘스트 파티",
+        "project_goal_and_audience_ko": "친구들 또는 원격 모임 참가자들이 디스코드나 앱 내 통화 기능을 활용해 함께 접속하며, 별도의 사회자 없이 AI 마스터가 제시하는 실시간 음성 기반 협동 퀘스트를 해결하며 유대감과 재미를 느끼는 모바일 파티 게임입니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 다인원 실시간 파티 플레이와 외부 음성 통화 환경과의 유기적 연동성을 유지하면서, 수동적인 텍스트 규칙 확인 방식에서 벗어나 실시간 음성 인식 및 AI 마스터의 동적 판정을 결합하여 대화 자체를 게임 규칙으로 승화시킨 점이 차별점입니다.",
+        "core_user_experience_ko": "사용자는 모바일 앱에서 방을 생성하거나 코드로 입장한 뒤 외부 음성 통화앱과 연결된 상태로 게임을 시작합니다. AI 마스터가 음성과 텍스트로 협동 미션을 제시하면, 플레이어들은 마이크를 통해 서로 대화하며 답을 맞히거나 특정 키워드를 말하고, 시스템은 음성 인식과 의미 분석을 통해 실시간으로 정오답을 판정하고 다음 퀘스트로 즉각 피드백을 제공합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "AI 음성 마스터 및 실시간 STT 판정",
+            "user_action_and_behavior_ko": "플레이어가 마이크로 말한 음성을 시스템이 실시간으로 텍스트화하고 키워드 매칭을 수행해 즉시 성공 여부를 화면과 음성으로 피드백하여 빠른 템포의 게임 진행을 제공합니다.",
+            "practical_implementation_ko": "클라이언트 Web Audio API로 마이크 스트림을 캡처하고, 가벼운 오픈소스 STT 모델 또는 클라우드 음성 인식 API를 비동기 호출하여 키워드 필터링 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "실시간 방 관리 및 세션 동기화",
+            "user_action_and_behavior_ko": "방장이 3분 퀘스트 세션을 생성하면 다른 플레이어들이 코드로 입장하고, 서버는 모든 참가자의 퀘스트 진행 상태와 점수를 실시간으로 동기화합니다.",
+            "practical_implementation_ko": "WebSocket 또는 Firebase Realtime Database를 활용해 방 참가자들의 접속 상태와 라운드별 점수를 가볍게 동기화합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "로비 및 방 생성/참가 화면",
+            "contents_and_actions_ko": "방 생성 버튼, 4자리 초대 코드 입력 필드, 닉네임 설정 및 음성 테스트 기능 제공."
+          },
+          {
+            "screen_ko": "실시간 퀘스트 진행 화면",
+            "contents_and_actions_ko": "AI 마스터의 음성/텍스트 미션 표시, 남은 시간 타이머(3분), 플레이어들의 발화 인식 상태 표시, 성공/실패 즉시 피드백 애니메이션."
+          }
+        ],
+        "implementation_approach_ko": "크로스 플랫폼 개발이 용이하고 실시간 네트워크 처리가 우수한 Flutter 또는 React Native를 채택하며, 백엔드는 Node.js 기반 WebSocket 서버를 구축하여 저지연 세션 관리를 수행합니다. 대안으로는 Firebase 백엔드 솔루션을 활용하여 서버 구축 공수를 줄이는 방안이 있습니다.",
+        "data_and_storage_ko": [
+          "Room 객체: roomId, hostId, participants, currentQuestId, gameState. 세션 진행 중 실시간 메모리에 유지되며 종료 시 초기화.",
+          "Quest 객체: questId, promptText, targetKeywords, timeLimit. 로컬 JSON 파일 또는 서버 초기 데이터로 로드.",
+          "UserSession 객체: userId, nickname, score, isConnected. WebSocket 연결 상태에 따라 실시간 갱신."
+        ],
+        "mvp_scope_ko": "친구 2~6명이 접속하여 3분 동안 AI 마스터가 내는 협동 퀘스트 3가지를 음성으로 해결하는 기본 세션 루프만 구현합니다. 아바타 커스텀, 복잡한 랭킹 시스템, 다채로운 39종 확장 게임은 제외하며, 단일 핵심 플레이 루프 검증에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "네트워크 및 방 생성 구조 구축",
+            "deliverable_and_check_ko": "WebSocket 기반 방 생성 및 2인 이상 입장/퇴장 동기화 테스트 완료 확인."
+          },
+          {
+            "stage_ko": "음성 캡처 및 STT 키워드 판정 연동",
+            "deliverable_and_check_ko": "마이크 입력 후 정답 키워드 감지 시 성공 상태로 전환되는지 시뮬레이션 확인."
+          },
+          {
+            "stage_ko": "UI 결합 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "로비부터 3분 퀘스트 종료까지의 전체 흐름 실행 확인."
+          }
+        ],
+        "possible_extensions_ko": "다양한 테마의 퀘스트 팩 추가, AI 마스터의 목소리 음성 합성 커스터마이징, 게임 종료 후 하이라이트 대화 요약 기능.",
+        "risks_and_open_decisions_ko": [
+          "모바일 환경에서 주변 소음이나 네트워크 지연으로 인한 STT 인식률 저하 문제 대응 방안 마련 필요.",
+          "실시간 음성 인식 API 호출 비용 및 트래픽 부하에 대한 비용 효율성 검토 미확정.",
+          "원작의 다양한 오프라인 파티 게임 규칙을 AI 협동 미션으로 완벽히 재해석하는 기준은 프로토타입 테스트 후 결정."
+        ],
+        "draft_status_ko": "본 문서는 실제 구현, 플레이테스트 및 성능 측정이 완료되지 않은 1인 모바일 개발 설계 초안입니다."
+      },
+      "plan_at": "2027-01-02T07:02:59+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 3771,
+        "candidatesTokenCount": 1469,
+        "totalTokenCount": 7919,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3771
+          }
+        ],
+        "thoughtsTokenCount": 2679,
+        "serviceTier": "standard"
+      }
     }
   }
 }

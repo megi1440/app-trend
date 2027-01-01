@@ -41246,6 +41246,907 @@
         "thoughtsTokenCount": 4615,
         "serviceTier": "standard"
       }
+    },
+    "google:com.drama.film.tv.dramashorts": {
+      "app_key": "google:com.drama.film.tv.dramashorts",
+      "name": "SnapReels: Short Reels & Drama",
+      "developer": "Mee Game Inc",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.drama.film.tv.dramashorts&hl=ko&gl=KR",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.drama.film.tv.dramashorts",
+        "product_kind": "app",
+        "original_experience_ko": "원본은 세로형 풀스크린 스와이프 인터페이스를 통해 로맨스, 복수극 등의 강렬한 자극을 주는 숏폼 드라마와 릴 영상을 빠르게 소비하는 모바일 엔터테인먼트 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개문에서 확인된 사실은 짧은 숏폼 드라마 콘텐츠 제공, 스마트 추천 시스템, 모바일 최적화된 수직 UI, 정기적인 콘텐츠 업데이트입니다.",
+          "확인되지 않은 한계는 콘텐츠 저작권 확보 방식, 구체적인 수익 모델 구조, 고도화된 추천 알고리즘의 세부 작동 원리입니다."
+        ],
+        "valuable_elements_ko": [
+          "모바일 세로 화면에 최적화된 풀스크린 스와이프 UI는 사용자의 이탈을 막고 몰입감을 유지하는 데 유용합니다.",
+          "짧은 시간에 감정적 기복과 카타르시스를 제공하는 스낵컬처 형태의 서사 구조는 반복 방문을 유도합니다."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "초이스릴: 선택형 숏폼 드라마",
+            "core_idea_ko": "드라마 시청 중 결정적 순간에 사용자의 선택에 따라 이야기가 분기되는 인터랙티브 숏폼 콘텐츠 앱입니다.",
+            "what_to_keep_ko": "세로형 풀스크린 스와이프 인터페이스와 고자극 짧은 에피소드 구성 방식을 계승합니다.",
+            "what_to_change_ko": "단순 수동 시청 구조에서 벗어나 시청자가 직접 선택지를 골라 결말을 바꾸는 상호작용 요소를 추가합니다.",
+            "mobile_use_or_play_ko": "세로 스크롤로 영상을 보다가 클라이맥스 구간에서 두 가지 선택지 중 하나를 탭하면 즉시 해당 분기 영상으로 전환되어 재생됩니다.",
+            "key_features_ko": [
+              "분기형 영상 재생 동기화 엔진",
+              "실시간 사용자 선택 비율 통계 오버레이",
+              "선택 기록 및 멀티 엔딩 수집함"
+            ],
+            "solo_mvp_and_effort_ko": "서버의 실시간 스트리밍 대신 단말기 내 비디오 프리로드 캐싱을 활용하며, 1인 개발 시 분기별 영상 클립 제작 및 관리 체계 구축에 상당한 노력이 소요됩니다.",
+            "strengths_limits_ko": "높은 몰입감과 참여도를 제공하나, 모든 분기 경로마다 영상을 추가 제작해야 하므로 콘텐츠 제작 비용과 리소스 관리 부담이 큽니다."
+          },
+          {
+            "title_ko": "숏츠마켓: 유저 창작 미니 드라마 플랫폼",
+            "core_idea_ko": "전문 제작사 중심의 콘텐츠에서 벗어나 일반 크리에이터들이 직접 1분 미만 미니 드라마를 제작하고 공유하는 참여형 플랫폼입니다.",
+            "what_to_keep_ko": "짧은 호흡의 세로형 릴스 피드 및 사용자 맞춤형 추천 알고리즘 흐름을 계승합니다.",
+            "what_to_change_ko": "플랫폼이 직접 콘텐츠를 소싱하는 구조를 크리에이터 UGC 생태계로 전환하고, 간편 촬영용 스크립트 템플릿과 컷 편집 도구를 제공합니다.",
+            "mobile_use_or_play_ko": "앱에 접속하여 크리에이터들이 올린 숏폼 드라마 피드를 스와이프하며 시청하고, 하단의 제작 버튼을 눌러 내장된 스크립트로 직접 촬영 및 업로드합니다.",
+            "key_features_ko": [
+              "모바일 숏폼 전용 프롬프트 및 촬영 템플릿",
+              "크리에이터 후원 및 에피소드 분할 업로드 시스템",
+              "태그 기반 세로형 피드 알고리즘"
+            ],
+            "solo_mvp_and_effort_ko": "무거운 CDN 스트리밍 대신 클라우드 스토리지 버킷과 기본 동영상 압축 API를 연동하여 MVP를 구현하며, 1인 개발 시 콘텐츠 모니터링 부담이 있습니다.",
+            "strengths_limits_ko": "콘텐츠 고갈 문제를 해결할 수 있으나, 저품질 영상 난립 방지 및 유해 콘텐츠 관리 체계가 부실할 수 있다는 약점이 있습니다."
+          },
+          {
+            "title_ko": "무비노벨: 읽다 보면 움직이는 숏툰 드라마",
+            "core_idea_ko": "세로형 웹툰과 웹소설을 읽다가 절정의 순간에 짧은 실사 영상 클립으로 자연스럽게 전환되는 하이브리드 형식의 스토리 플랫폼입니다.",
+            "what_to_keep_ko": "모바일 환경에 맞춘 빠른 호흡의 서사 전개와 자극적이고 몰입감 있는 장르적 매력을 계승합니다.",
+            "what_to_change_ko": "전체 영상 스트리밍 방식에서 벗어나 텍스트와 이미지 중심의 가벼운 웹툰 형식으로 시작하되, 핵심 연출 구간에서만 숏폼 영상을 재생하여 서버 비용과 제작 부담을 대폭 낮춥니다.",
+            "mobile_use_or_play_ko": "세로 스크롤을 내려가며 로맨스 웹소설 형식의 텍스트와 일러스트를 감상하다가 갈등 고조 구간에 도달하면 터치 한 번으로 30초 분량의 실사 숏폼 클립이 재생된 후 다시 텍스트로 이어집니다.",
+            "key_features_ko": [
+              "텍스트·일러스트·영상이 매끄럽게 연동되는 하이브리드 렌더러",
+              "비디오 대역폭 부담을 줄이는 텍스트 우선 캐싱 시스템",
+              "말풍선 스타일의 인터랙티브 댓글 오버레이"
+            ],
+            "solo_mvp_and_effort_ko": "대규모 동영상 스트리밍 인프라 없이 이미지와 텍스트 위주로 DB를 구성하고 극히 제한된 구간에만 영상을 배치하므로, 1인 개발자가 서버 비용 압박 없이 구현하기에 가장 현실적입니다.",
+            "strengths_limits_ko": "서버 비용이 저렴하고 독창적인 독서 경험을 제공하지만, 텍스트와 영상의 전환 시 유저 흐름이 끊기지 않도록 연출 완성도를 높여야 하는 과제가 있습니다."
+          }
+        ],
+        "concept_comparison_ko": "초이스릴은 높은 몰입감을 주나 제작 리소스가 너무 크고, 숏츠마켓은 UGC 생태계로 확장성이 좋으나 모더레이션 부담이 큽니다. 반면 무비노벨은 비디오 스트리밍 비용 문제를 텍스트-영상 하이브리드 구조로 영리하게 해결하여 1인 개발 실현 가능성과 독창성이 가장 뛰어납니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "원본 앱의 핵심인 몰입감 높은 숏폼 서사 경험을 계승하면서도, 1인 개발자의 가장 큰 장벽인 고비용 영상 스트리밍 인프라 문제를 텍스트와 영상의 결합(하이브리드)으로 현명하게 우회했기 때문입니다. 모바일 환경에서 새로운 형태의 콘텐츠 소비 경험을 제공할 수 있어 차별성이 뚜렷합니다.",
+        "next_questions_ko": [
+          "텍스트에서 영상으로 전환될 때 사용자 시각 피로도와 몰입 방해 요소를 최소화할 수 있는 UI 전환 방식은 무엇인가?",
+          "핵심 연출 구간에 들어갈 소규모 영상 클립의 제작 또는 AI 생성 툴 활용 비용은 감당 가능한 수준인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:07:40+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 1994,
+        "candidatesTokenCount": 1851,
+        "totalTokenCount": 7347,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1994
+          }
+        ],
+        "thoughtsTokenCount": 3502,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.drama.film.tv.dramashorts",
+        "product_kind": "app",
+        "selected_concept_title_ko": "무비노벨: 읽다 보면 움직이는 숏툰 드라마",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 웹소설과 숏폼 영상을 동시에 즐기고 싶어 하는 1030 모바일 유저를 위한 하이브리드 스토리 앱입니다. 텍스트의 상상력과 영상의 몰입감을 동시에 제공하여 저비용으로 고효율의 엔터테인먼트를 소비할 수 있도록 돕습니다.",
+        "source_relation_and_difference_ko": "원본 앱의 숏폼 드라마가 주는 즉각적인 감정적 카탈시스와 빠른 호흡의 서사 전개라는 핵심 경험을 유지합니다. 차이점으로는 전면 영상 스트리밍 방식 대신 웹소설/웹툰 형태의 텍스트·일러스트 베이스에 핵심 클라이맥스 구간만 30초 숏폼 영상을 삽입하여, 1인 개발자의 가장 큰 진입 장벽인 과도한 서버 트래픽과 영상 제작비를 혁신적으로 낮췄습니다.",
+        "core_user_experience_ko": "사용자는 세로 스크롤을 내리며 웹소설이나 웹툰처럼 텍스트와 일러스트를 읽습니다. 감정이 고조되거나 반전이 일어나는 절정 구간에 도달하면 영상 재생 컴포넌트가 활성화되어 30초 분량의 실사 클립이 재생됩니다. 영상이 끝나면 다시 자연스럽게 텍스트 연출로 이어져 몰입감이 끊기지 않고 지속됩니다.",
+        "features_ko": [
+          {
+            "feature_ko": "하이브리드 텍스트-비디오 렌더러",
+            "user_action_and_behavior_ko": "사용자가 스크롤을 내릴 때 텍스트/이미지와 동영상 컴포넌트가 하나의 타임라인으로 매끄럽게 연결되어 렌더링되며, 지정된 구간 진입 시 비디오가 인라인으로 자동 또는 탭 재생됩니다.",
+            "practical_implementation_ko": "Flutter 환경에서 스크롤뷰 내부에 커스텀 위젯을 구현하여 텍스트 뷰와 비디오 플레이어 패키지를 인라인으로 배치하고 메모리 관리를 최적화합니다."
+          },
+          {
+            "feature_ko": "텍스트 우선 캐싱 및 비디오 프리패치",
+            "user_action_and_behavior_ko": "가벼운 텍스트와 일러스트는 즉시 로드되어 데이터 소모를 줄이고, 다음 화의 비디오 클립은 백그라운드에서 임시 캐시되어 끊김 없는 재생을 보장합니다.",
+            "practical_implementation_ko": "로컬 SQLite DB에 에피소드별 텍스트 데이터를 저장하고, 비디오 파일은 로컬 임시 디렉토리에 선별적으로 다운로드하여 서버 대역폭 비용을 절감합니다."
+          },
+          {
+            "feature_ko": "인터랙티브 타임라인 댓글 오버레이",
+            "user_action_and_behavior_ko": "특정 문장이나 영상 클립의 특정 타임스탬프에 유저들이 남긴 말풍선 형태의 짧은 반응을 확인하고 직접 등록할 수 있습니다.",
+            "practical_implementation_ko": "BaaS(Supabase)를 활용해 콘텐츠 ID와 타임스탬프 기준의 키값으로 실시간 댓글 데이터를 페이징 처리하여 연동합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 및 작품 목록 화면",
+            "contents_and_actions_ko": "장르별 무비노벨 썸네일 목록 제공, 탭 시 해당 작품의 상세 소개 및 회차 목록으로 이동."
+          },
+          {
+            "screen_ko": "하이브리드 뷰어 화면",
+            "contents_and_actions_ko": "세로 스크롤을 통한 텍스트/일러스트 독서 및 특정 구간 숏폼 동영상 인라인 재생, 댓글 확인 및 좋아요 기능 제공."
+          },
+          {
+            "screen_ko": "마이페이지 화면",
+            "contents_and_actions_ko": "최근 읽은 회차 이어보기, 북마크한 작품 관리 및 사용자 계정 설정."
+          }
+        ],
+        "implementation_approach_ko": "프론트엔드는 크로스플랫폼 개발이 유리하고 인라인 비디오 렌더링 라이브러리가 성숙한 Flutter를 채택합니다. 백엔드는 초기 1인 개발의 운영 편의성을 위해 BaaS(Supabase)를 사용하여 인증, 데이터베이스, 파일 스토리지를 통합 관리합니다.",
+        "data_and_storage_ko": [
+          "Episode 객체: episode_id, title, sequence_order, text_content_json (문단 및 일러스트 URL 배열), video_clip_url, video_trigger_position_index.",
+          "UserProgress 객체: user_id, episode_id, last_scroll_position, is_completed, updated_at.",
+          "Comment 객체: comment_id, episode_id, timestamp_or_index, user_name, content, created_at.",
+          "로컬 저장소(SharedPreferences/SQLite): 최근 읽은 위치 캐싱 및 오프라인 텍스트 조회를 위한 로컬 DB 저장 방식 적용."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 3개 작품, 각 5개 에피소드 분량의 텍스트와 제한된 숏폼 영상 클립 연동 뷰어, 그리고 로컬 북마크 및 이어보기 기능만 포함합니다. 대규모 추천 알고리즘이나 실시간 라이브 스트리밍은 제외하여 1인 개발자가 코어 UX를 빠르게 검증할 수 있도록 합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "데이터 구조 설계 및 BaaS 백엔드 구축",
+            "deliverable_and_check_ko": "Supabase에 에피소드 스키마를 생성하고 샘플 데이터 2건을 등록하여 API 통신 테스트 확인."
+          },
+          {
+            "stage_ko": "하이브리드 뷰어 UI 및 스크롤 연동 구현",
+            "deliverable_and_check_ko": "Flutter 앱에서 세로 스크롤 시 텍스트와 인라인 비디오가 끊김 없이 배치되고 재생되는 프로토타입 화면 구동 확인."
+          },
+          {
+            "stage_ko": "캐싱 및 이어보기 기능 통합",
+            "deliverable_and_check_ko": "앱 재실행 시 마지막 스크롤 위치 및 읽은 에피소드가 정상 복원되는지 로컬 스토리지 연동 테스트 수행."
+          },
+          {
+            "stage_ko": "UI 폴리싱 및 MVP 통합 테스트",
+            "deliverable_and_check_ko": "전체 사용자 흐름(홈 -> 뷰어 -> 영상 재생 -> 완료)을 기기에서 직접 실행하여 에러 유무 확인."
+          }
+        ],
+        "possible_extensions_ko": "향후 유저가 직접 텍스트 스토어에 에피소드를 투고하고 영상 클립을 매칭할 수 있는 UGC 플랫폼 기능, 취향 분석 기반의 개인화 추천 시스템, 그리고 에피소드 선결제 마이크로페이먼트 시스템을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "텍스트와 영상 전환 시점의 유저 경험 단절 위험: 자연스러운 페이드인/아웃 및 UI 연출을 통해 이탈률을 테스트하고 보완해야 함.",
+          "소규모 영상 클립의 제작 및 저작권 확보 문제: 초기에는 무료 소스나 AI 생성 영상/일러스트를 활용해 비용을 최소화하는 방안 검증 필요.",
+          "네트워크 상태에 따른 비디오 로딩 지연 문제: 영상 파일 용량을 엄격히 제한(30초 이하, 720p 최적화)하고 로컬 캐싱을 철저히 적용하는 규칙 확정."
+        ],
+        "draft_status_ko": "본 문서는 '무비노벨' 기획을 바탕으로 작성된 1인 모바일 개발 설계 초안이며, 실제 구현, 사용자 플레이테스트, 서버 부하 및 성능 측정이 완료되지 않은 계획 단계의 산출물입니다."
+      },
+      "plan_at": "2027-01-02T07:07:56+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 2680,
+        "candidatesTokenCount": 1960,
+        "totalTokenCount": 7641,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2680
+          }
+        ],
+        "thoughtsTokenCount": 3001,
+        "serviceTier": "standard"
+      }
+    },
+    "google:com.nb.benefitspro": {
+      "app_key": "google:com.nb.benefitspro",
+      "name": "Benefits Pro",
+      "developer": "NationsBenefits, LLC",
+      "source": "google",
+      "kind": "app",
+      "detail_url": "https://play.google.com/store/apps/details?id=com.nb.benefitspro&hl=en&gl=US",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "google:com.nb.benefitspro",
+        "product_kind": "app",
+        "original_experience_ko": "Benefits Pro는 사용자가 건강 관련 혜택 잔액을 한곳에서 추적하고, 플랜에 승인된 건강/웰니스 상품을 쇼핑하며, 360도 이미지로 제품을 확인한 후 무료 배송으로 받아보는 통합 혜택 관리 및 이커머스 경험을 제공합니다.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개를 통해 카테고리/가격별 필터링, 360도 확장 이미지, 혜택 잔액 추적, 전국 무료 2일 배송 기능이 명시되어 있습니다.",
+          "외부 혜택 제공사와의 실제 API 연동 방식, 보안 아키텍처, 민감한 개인 의료 및 결제 데이터 처리의 법적 준수 사항은 스토어 정보에서 확인되지 않습니다."
+        ],
+        "valuable_elements_ko": [
+          "복잡하게 흩어진 혜택 잔액(예산) 조회와 실제 상품 쇼핑 경험을 하나의 매끄러운 흐름으로 연결하여 사용자 만족도와 혜택 활용도를 극대화한 점"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "사내 복지 포인트 스마트 마켓 (WelfareLink)",
+            "core_idea_ko": "일반 의료 보험 혜택을 넘어 직장인의 다양한 사내 복지 포인트(건강, 여가, 자기계발 등)를 통합 관리하고, 맞춤형 웰니스 상품을 추천받아 즉시 구매할 수 있는 모바일 복지 쇼핑 앱입니다.",
+            "what_to_keep_ko": "혜택 잔액 추적과 승인된 상품의 쇼핑 및 결제가 직결되는 핵심 흐름을 유지합니다.",
+            "what_to_change_ko": "특정 의료 보험 혜택 중심에서 기업 사내 복지 포인트 제도로 범위를 확장하고, 기업 인사(HR) 시스템 연동 기능을 추가합니다.",
+            "mobile_use_or_play_ko": "사용자가 앱을 실행해 잔여 복지 포인트를 확인하고, AI가 추천하는 건강·여가 맞춤 상품을 골라 원클릭으로 결제 및 배송지를 지정합니다.",
+            "key_features_ko": [
+              "복지 포인트 실시간 잔액 시각화 및 유효기간 알림",
+              "기업 HR 시스템 및 복지 API 연동 모듈",
+              "카테고리별 맞춤 복지 상품 큐레이션 및 검색 엔진"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 Mock 데이터를 활용해 포인트 잔액 관리와 기본 쇼핑 UI를 구현하는 수준으로, 개인 개발자가 API 연동 없이도 프론트엔드 중심의 MVP를 구축할 수 있습니다. (중간 난이도)",
+            "strengths_limits_ko": "직장인 타겟이 명확하여 수요가 높으나, 기업별 HR 시스템 연동을 위한 영업 및 보안 검증 장벽이 존재합니다."
+          },
+          {
+            "title_ko": "지역화폐 웰니스 쇼퍼 (LocalWell)",
+            "core_idea_ko": "지자체 지역사랑상품권이나 건강 바우처 잔액을 연동하여, 동네 소상공인의 헬스케어 상품 및 로컬 피트니스 서비스를 스마트폰으로 예약하고 구매하는 앱입니다.",
+            "what_to_keep_ko": "잔액 관리와 목적성 쇼핑을 결합한 혜택 활용 모델을 계승합니다.",
+            "what_to_change_ko": "전국 배송 대형 쇼핑몰 형태에서 벗어나, 위치 기반(LBS) 로컬 가맹점 및 동네 건강 상점과의 연계로 전환합니다.",
+            "mobile_use_or_play_ko": "앱을 실행해 현재 위치 주변에서 바우처를 사용할 수 있는 건강 가맹점과 상품을 확인하고, 잔액으로 바로 결제하여 매장 픽업이나 로컬 퀵 배송을 이용합니다.",
+            "key_features_ko": [
+              "지자체 바우처 및 지역화폐 잔액 조회 연동",
+              "위치 기반(LBS) 로컬 헬스케어 가맹점 필터링",
+              "로컬 상품 예약 및 바코드 결제 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "오픈 API 샘플이나 정적 가맹점 데이터를 활용해 지도 UI와 가상 바우처 결제 흐름을 구현합니다. (중간 난이도)",
+            "strengths_limits_ko": "지자체 지원 사업과 연계 시 확장성이 높으나, 각 지자체별 상이한 바우처 API 표준화 부족이 한계입니다."
+          },
+          {
+            "title_ko": "시니어 건강 보조기구 구독 및 바우처 관리 (SilverCare Hub)",
+            "core_idea_ko": "노인장기요양보험 및 국가 복지 바우처를 활용해 시니어 사용자나 보호자가 필요한 건강 보조기구 및 소모품을 간편하게 구독하고 관리하는 모바일 서비스입니다.",
+            "what_to_keep_ko": "바우처 잔액 추적과 전용 상품 큐레이션 및 간편 주문 시스템의 장점을 계승합니다.",
+            "what_to_change_ko": "일반 성인 대상의 일회성 쇼핑에서 벗어나, 시니어/보호자 타겟에 맞춘 큰 글씨 UI, 대리 결제 기능, 그리고 소모품 '정기 구독' 모델을 도입합니다.",
+            "mobile_use_or_play_ko": "보호자가 앱에 접속해 정부 지원 바우처 잔액을 확인하고, 성인용 기저귀나 영양식 등 필수 소모품의 정기 배송 주기를 설정한 뒤 바우처로 자동 결제합니다.",
+            "key_features_ko": [
+              "시니어 친화적 UI/UX (큰 글씨 및 간편 메뉴)",
+              "정부 복지 바우처 자동 차감 및 정기 구독 스케줄러",
+              "보호자 대리 결제 및 계정 공유 관리 기능"
+            ],
+            "solo_mvp_and_effort_ko": "바우처 잔액 관리 로직, 정기 구독 스케줄러, 기본 쇼핑 카탈로그를 포함한 단일 사용자용 MVP를 구현합니다. (중간 난이도)",
+            "strengths_limits_ko": "초고령화 사회에 꼭 필요한 필수 니즈를 해결하지만, 시니어 직접 이용 시 디지털 리터러시 장벽과 보호자 연동 검증이 필요합니다."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(WelfareLink)는 직장인 복지 포인트를 타겟으로 확장성이 좋으나 HR 연동 장벽이 있고, 두 번째 아이디어(LocalWell)는 지역 기반 웰니스에 강점이 있으나 바우처 API 표준화 문제가 있습니다. 세 번째 아이디어(SilverCare Hub)는 고령화 시대 시니어와 보호자를 겨냥하여 정기 구독과 바우처 관리를 결합함으로써 뚜렷한 차별성과 명확한 사용 목적을 제공합니다.",
+        "recommended_concept_number": 3,
+        "why_recommended_ko": "시니어 건강 보조기구 구독 및 바우처 관리 앱은 원본의 '혜택 잔액 추적 및 전용 상품 쇼핑'이라는 핵심 구조를 가장 충실히 계승하면서도, 단순 일회성 구매를 '정기 구독'과 '보호자 관리'라는 새로운 축으로 발전시켰습니다. 고령화 사회의 실수요와 맞닿아 있어 모바일 서비스로서 의미 있는 가치를 창출할 수 있습니다.",
+        "next_questions_ko": [
+          "노인장기요양보험이나 복지 바우처 관련 오픈 API 또는 수동 입력 방식을 초기 MVP에서 어떻게 타협할 것인가?",
+          "시니어 사용자와 보호자 중 어떤 사용자의 온보딩 흐름을 우선하여 UI를 설계할 것인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:14:09+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 1396,
+        "candidatesTokenCount": 1884,
+        "totalTokenCount": 5467,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1396
+          }
+        ],
+        "thoughtsTokenCount": 2187,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "google:com.nb.benefitspro",
+        "product_kind": "app",
+        "selected_concept_title_ko": "시니어 건강 보조기구 구독 및 바우처 관리 (SilverCare Hub)",
+        "project_goal_and_audience_ko": "노인장기요양보험 수급자 및 고령층 부모를 부양하는 4050 보호자를 위한 모바일 헬스케어 쇼핑 및 복지 바우처 관리 앱입니다. 복잡하고 분산된 정부 지원 혜택 잔액을 한눈에 확인하고, 성인용 기저귀, 욕창 예방 매트, 실버카 등 필수 건강 소모품과 보조기구를 정기 구독 형태로 간편하게 주문·배송받아 경제적 부담과 탐색 피로를 덜어주는 효용을 제공합니다.",
+        "source_relation_and_difference_ko": "원본 Benefits Pro의 핵심 경험인 혜택 잔액 추적과 연계된 전용 상품 쇼핑 및 잔액 차감 흐름을 충실히 계승합니다. 차별점으로는 일반 직장인 대상의 단발성 쇼핑몰 형태에서 벗어나, 고령자 및 보호자 맞춤형 UI와 소모품 정기 구독 스케줄러, 그리고 보호자가 원격으로 잔액을 관리하고 대리 결제할 수 있는 계정 연동 시스템을 결합했습니다.",
+        "core_user_experience_ko": "보호자 또는 시니어 사용자가 앱을 실행하면 메인 화면에서 현재 남은 정부 복지 바우처 잔액과 이번 달 정기 배송 예정 상품이 직관적으로 표시됩니다. 사용자가 소모품 카테고리를 선택하고 원하는 상품을 고르면, 시스템은 현재 보유한 바우처 잔액으로 결제 가능한지 자동으로 검증하고 잔액 차감 후 예상 금액을 보여줍니다. 정기 구독 신청을 누르면 매월 지정된 날짜에 바우처가 자동으로 차감되고 배송이 시작되는 흐름을 경험합니다.",
+        "features_ko": [
+          {
+            "feature_ko": "시니어 친화적 UI/UX 및 대형 글씨 탐색 필터",
+            "user_action_and_behavior_ko": "사용자가 작은 글씨를 읽기 어려운 점을 고려해 터치 영역을 넓히고 고대비 큰 글씨 폰트를 적용합니다. 카테고리를 터치하면 필터링된 상품 목록이 즉시 노출되어 탐색 시간을 단축시킵니다.",
+            "practical_implementation_ko": "React Native의 스타일링 시스템에서 동적 폰트 스케일링을 적용하고, 재사용 가능한 고대비 카드 컴포넌트를 구현합니다."
+          },
+          {
+            "feature_ko": "정부 복지 바우처 자동 차감 및 정기 구독 스케줄러",
+            "user_action_and_behavior_ko": "사용자가 선택한 소모품의 배송 주기를 설정하면, 시스템이 주기마다 바우처 잔액을 확인하고 자동 결제 및 주문 생성 프로세스를 백그라운드에서 트리거합니다.",
+            "practical_implementation_ko": "Node.js 백엔드와 Cron Job 모듈을 활용해 구독 주기 데이터베이스를 주기적으로 스캔하고, 결제 승인 모듈과 연동하여 가상의 바우처 차감 트랜잭션을 처리합니다."
+          },
+          {
+            "feature_ko": "보호자 대리 결제 및 계정 권한 공유",
+            "user_action_and_behavior_ko": "시니어 본인은 조회 및 승인 대기만 하고, 실제 결제나 구독 설정은 연결된 자녀 계정에서 원격으로 처리할 수 있도록 권한을 분리하여 안전한 거래를 지원합니다.",
+            "practical_implementation_ko": "관계형 데이터베이스에 수급자-보호자 간 1대N 관계 매핑 테이블을 두고, 앱 내 푸시 알림을 통해 결제 승인 요청 및 응답 플로우를 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "홈 대시보드",
+            "contents_and_actions_ko": "현재 남은 바우처 잔액, 이번 달 정기 구독 배송 현황, 빠른 주문 바로가기 버튼 표시. 터치 시 상세 잔액 내역 또는 주문 내역으로 이동."
+          },
+          {
+            "screen_ko": "상품 카탈로그 및 상세 화면",
+            "contents_and_actions_ko": "큰 글씨 상품명, 가격, 바우처 사용 가능 여부 표기. 확장 이미지 및 상세 설명 제공, 정기 구독하기 또는 일반 구매 버튼 제공."
+          },
+          {
+            "screen_ko": "결제 및 바우처 승인 확인",
+            "contents_and_actions_ko": "바우처 차감 금액과 본인 부담금 계산 내역 확인, 보호자 대리 결제 요청 발송 또는 즉시 결제 완료 처리."
+          },
+          {
+            "screen_ko": "마이페이지 및 계정 관리",
+            "contents_and_actions_ko": "등록된 수급자 정보, 보호자 연결 코드 생성 및 입력, 배송지 주소록 및 정기 구독 리스트 관리."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 개발을 위해 React Native를 선택하여 iOS와 안드로이드 동시 대응의 생산성을 확보합니다. 백엔드는 Firebase 기반 또는 Express와 PostgreSQL 스택을 활용하여 바우처 잔액 데이터와 구독 스케줄링을 안정적으로 처리합니다.",
+        "data_and_storage_ko": [
+          "UserAccount 객체: user_id, role, linked_user_id, phone, name. 사용자가 앱 실행 시 로컬 스토리지에 캐시되며 세션 유지용으로 활용.",
+          "VoucherBalance 객체: voucher_id, user_id, total_amount, remaining_amount, expiry_date. 거래 발생 시 실시간 읽기/쓰기 수행.",
+          "ProductItem 객체: product_id, category, name, price, is_voucher_approved, image_url. 상품 목록 조회 시 읽기 전용으로 로컬/서버 연동.",
+          "SubscriptionOrder 객체: order_id, user_id, product_id, cycle_status, next_delivery_date. 백엔드 스케줄러가 매일 주기적으로 읽고 상태 변경."
+        ],
+        "mvp_scope_ko": "단일 사용자 기준의 바우처 잔액 조회, 기본 건강 보조기구 카탈로그 쇼핑, 수동 바우처 차감 결제, 그리고 월간 정기 구독 기본 스케줄러 기능만 구현합니다. 복잡한 다중 보호자 계정 연동이나 고도화된 음성 인식 챗봇 등 부가 기능은 제외하여 1인 개발 리소스를 핵심 기능에 집중합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 기획 및 UI 와이어프레임 설계",
+            "deliverable_and_check_ko": "Figma를 활용해 시니어 친화적 큰 글씨 UI 와이어프레임 및 주요 화면 흐름을 정의합니다."
+          },
+          {
+            "stage_ko": "2단계: 프론트엔드 기본 구조 및 컴포넌트 구현",
+            "deliverable_and_check_ko": "React Native 프로젝트 초기화, 네비게이션 설정 및 홈/상세 화면의 시니어용 대형 UI 컴포넌트를 구현합니다."
+          },
+          {
+            "stage_ko": "3단계: 바우처 잔액 연동 및 쇼핑 카탈로그 구현",
+            "deliverable_and_check_ko": "목업 데이터 기반의 바우처 잔액 조회 로직과 상품 필터링, 장바구니 담기 및 결제 시뮬레이션 화면을 연결합니다."
+          },
+          {
+            "stage_ko": "4단계: 정기 구독 스케줄러 및 테스트",
+            "deliverable_and_check_ko": "백엔드 스케줄러를 통해 정기 구독 주기 도래 시 바우처 자동 차감 및 주문 생성 로직이 정상 작동하는지 테스트 코드로 검증합니다."
+          }
+        ],
+        "possible_extensions_ko": "향후 카카오톡 알림톡을 통한 보호자 실시간 배송 및 잔액 부족 알림 연동, AI 기반 수급자 건강 상태 맞춤형 소모품 추천 큐레이션, 지역 내 우수 요양기관 및 요양보호사 매칭 서비스와의 확장.",
+        "risks_and_open_decisions_ko": [
+          "실제 정부 복지 바우처 API 연동 시 보안 및 인증 규격의 복잡성 리스크 (초기에는 가상 데이터 및 시뮬레이터로 대체 후 협의)",
+          "시니어 사용자의 디지털 리터러시 한계로 인해 실제 이용률이 저조할 수 있는 기획적 리스크 (보호자 대리 운영 모드로 완화)",
+          "정기 구독 결제 실패 시 예외 처리 및 수급자 본인 부담금 결제 수단 등록의 법적/기술적 기준 확인 필요"
+        ],
+        "draft_status_ko": "본 문서는 SilverCare Hub 앱 제작을 위한 개발 설계 초안이며, 실제 정부 복지 바우처 시스템과의 연동 및 대규모 사용자 플레이테스트는 수행되지 않은 기획 단계의 결과물입니다."
+      },
+      "plan_at": "2027-01-02T07:14:27+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 2027,
+        "candidatesTokenCount": 1982,
+        "totalTokenCount": 8657,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2027
+          }
+        ],
+        "thoughtsTokenCount": 4648,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6736634542": {
+      "app_key": "apple:6736634542",
+      "name": "らくらく家系図 - ファミリーツリー作成・戸籍整理",
+      "developer": "noboru hizukuri",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/jp/app/%E3%82%89%E3%81%8F%E3%82%89%E3%81%8F%E5%AE%B6%E7%B3%BB%E5%9B%B3-%E3%83%95%E3%82%A1%E3%83%9F%E3%83%AA%E3%83%BC%E3%83%84%E3%83%AA%E3%83%BC%E4%BD%9C%E6%88%90-%E6%88%B8%E7%B1%8D%E6%95%B4%E7%90%86/id6736634542?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6736634542",
+        "product_kind": "app",
+        "original_experience_ko": "계정 등록이나 클라우드 서버 저장 없이 기기 내에서 안전하게 가족 관계를 시각적으로 기록하고, 생일이나 기일 등의 기념일 목록을 관리하며, 복잡한 촌수를 계산하여 이미지나 PDF로 내보내는 프라이버시 중심 가계도 관리 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 계정 등록이 불필요하며 입력한 데이터는 외부 서버가 아닌 기기 내에만 저장됩니다.",
+          "부모, 자녀, 배우자, 양부모 등 복잡한 가족 관계 설정을 지원하며 자동 정렬 및 촌수/관계 계산 알고리즘을 포함합니다.",
+          "실시간 공동 편집은 지원하지 않으며 백업 파일을 통한 수동 공유 방식을 채택하고 있습니다."
+        ],
+        "valuable_elements_ko": [
+          "클라우드 의존성 없이 로컬 스토리지 기반으로 작동하여 개인정보 유출 우려를 원천 차단하는 설계 방식",
+          "다세대 간 복잡한 연결 구조를 시각적으로 자동 정렬하여 보여주는 노드 UI 배치 알고리즘",
+          "생일, 기일, 연기표 등 인물 데이터와 직관적으로 연동되는 시간 기반 일정 및 목록 유틸리티"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "펫트리: 혈통 및 건강 가계부",
+            "core_idea_ko": "반려동물의 브리딩 역사, 혈통 관계, 세대별 유전 질환 이력을 로컬 기반으로 안전하게 기록하고 관리하는 반려동물 특화 족보 앱.",
+            "what_to_keep_ko": "다세대 트리 구조 데이터 관리, 로컬 중심의 보안 아키텍처, 인물(반려동물) 상세 정보 및 생애 주기 목록 기능.",
+            "what_to_change_ko": "인간의 촌수 계산 대신 품종, 마이크로칩 번호, 모색, 유전병 위험도 예측 및 예방접종 스케줄 연동 기능으로 대폭 개편.",
+            "mobile_use_or_play_ko": "앱 실행 후 반려동물 프로필 등록 및 부모/자계 관계 설정, 혈통 트리에서 특정 개체 선택 시 주의해야 할 유전적 건강 검진 주기 확인.",
+            "key_features_ko": [
+              "반려동물 전용 세대별 혈통 트리 렌더링",
+              "유전 질환 및 예방접종 기념일 자동 알림 목록",
+              "로컬 백업 및 데이터 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "SQLite와 커스텀 캔버스 뷰를 활용해 노드 기반 혈통 관계를 구현하며, 1인 개발 시 약 3~4주의 개발 소요.",
+            "strengths_limits_ko": "브리더 및 전문 펫 커뮤니티의 명확한 니즈가 있으나, 전문적인 유전 정보 데이터베이스를 구성하는 범위 설정이 과제."
+          },
+          {
+            "title_ko": "스토리웹: 소설 인물관계 및 연대기 플로터",
+            "core_idea_ko": "창작 소설이나 시나리오의 등장인물 간 혈연, 적대, 동맹 관계와 역사적 연대기를 시각적으로 설계하고 관리하는 작가용 도구.",
+            "what_to_keep_ko": "복잡한 관계선 자동 정렬, 인물별 상세 메모 및 태그 관리, 다중 프로젝트 관리 구조.",
+            "what_to_change_ko": "실제 생년월일이나 촌수 계산 대신 스토리 상의 세력(Faction), 비밀 관계, 사건 발생 연대기(Timeline) 매칭 기능으로 전환.",
+            "mobile_use_or_play_ko": "새 프로젝트 생성 후 주요 캐릭터 추가 및 관계(적대/우호/혈연) 연결, 연대기 목록에서 사건별 등장인물 참여 여부 확인.",
+            "key_features_ko": [
+              "세력 및 관계 성격별 컬러 커스텀 관계망",
+              "사건 중심 연대기(Timeline) 연동 뷰",
+              "텍스트 및 이미지 플롯 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 JSON 파일 저장소와 그래프 UI를 결합하여 모바일 환경에서 가볍게 동작하는 MVP 구현. 약 3주 소요.",
+            "strengths_limits_ko": "모바일 화면 크기에서 복잡한 소설 인물망을 조작하는 UI UX의 직관성 확보가 주요 과제."
+          },
+          {
+            "title_ko": "패밀리셋: 상속 및 자산 구조 시각화 도구",
+            "core_idea_ko": "가족 관계도를 기반으로 보유 자산의 예상 상속 비율과 법정 지분을 시각적으로 시뮬레이션하고 가족 간 기록을 관리하는 앱.",
+            "what_to_keep_ko": "다세대 가족 관계도 구축, 상세 인물 정보 관리, 법적 관계(배우자, 직계비속 등) 파악 알고리즘.",
+            "what_to_change_ko": "순수 인명 기록을 넘어 각 인물 및 노드에 자산 항목을 매핑하고, 법정 상속 순위에 따른 시뮬레이션 결과 계산 기능 추가.",
+            "mobile_use_or_play_ko": "가족 구성원 트리 완성 후 각 인물별 자산 및 부채 입력, 자동 산출된 법정 상속 지분 비율과 관련 세무 일정 확인.",
+            "key_features_ko": [
+              "법정 상속 순위 및 지분 자동 계산 엔진",
+              "인물별 자산/부채 노드 매핑",
+              "상속세 및 기념일 캘린더 연동"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 데이터베이스와 계산 로직 결합. 법률 계산의 정확성 검증이 필요하며 약 4~5주 소요.",
+            "strengths_limits_ko": "실용성이 매우 높으나 국가별 상속법 차이 및 세무 자문 면책 고지 등 법적 예외 사항 처리가 복잡함."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(펫트리)는 특정 취미 및 브리더 시장을 겨냥해 명확한 타겟 유저를 확보할 수 있고, 두 번째 아이디어(스토리웹)는 창작자들을 위한 유연한 플롯 도구로 확장성이 높으며, 세 번째 아이디어(패밀리셋)는 실생활 자산 관리라는 강력한 유용성을 제공합니다. 세 가지 모두 원본의 트리 구조와 로컬 보안 장점을 잘 계승하면서 도메인을 차별화했습니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "펫트리는 반려인구 증가에 따른 혈통 및 건강 이력 관리라는 구체적이고 실용적인 수요가 존재하며, 원본의 가계도 시각화 엔진과 리스트 관리 기능을 가장 직관적으로 응용할 수 있어 1인 개발 완성도가 높습니다.",
+        "next_questions_ko": [
+          "반려동물 혈통 데이터 입력 시 표준화된 품종 및 유전질환 데이터셋을 어떻게 가볍게 내장할 것인가?",
+          "모바일 화면에서 수십 마리의 혈통 노드를 드래그 앤 드롭으로 조작할 때의 렌더링 성능 최적화 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:27:35+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 2923,
+        "candidatesTokenCount": 1800,
+        "totalTokenCount": 8102,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2923
+          }
+        ],
+        "thoughtsTokenCount": 3379,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6736634542",
+        "product_kind": "app",
+        "selected_concept_title_ko": "펫트리: 혈통 및 건강 가계부",
+        "project_goal_and_audience_ko": "반려동물의 브리딩 역사, 혈통 관계, 세대별 유전 질환 이력을 로컬 기반으로 안전하게 기록·관리하려는 브리더, 캣/독쇼 참가자, 그리고 다묘·다견 가정 반려인을 위한 모바일 애플리케이션입니다. 복잡한 족보와 예방접종·건강검진 주기를 시각적으로 한눈에 파악하여 반려동물의 평생 건강을 체계적으로 관리하는 효용을 줍니다.",
+        "source_relation_and_difference_ko": "원본 앱의 핵심인 '로컬 데이터 중심의 안전한 프라이버시 보호 구조', '다세대 트리 구조 데이터 관리 알고리즘', '인물(반려동물) 상세 정보 및 생애 주기 목록 기능'을 그대로 계승합니다. 차별점으로는 인간의 촌수 계산 대신 반려동물의 품종, 마이크로칩 번호, 모색, 유전 질환 위험도 예측 및 예방접종·건강검진 스케줄 연동 기능으로 특화시켜 실질적인 반려동물 맞춤형 관리 툴로 재구성했습니다.",
+        "core_user_experience_ko": "사용자는 앱 실행 후 반려동물의 기본 프로필(이름, 품종, 마이크로칩 번호, 생년월일, 사진)을 등록하고, 부모 및 자계 관계를 설정하여 혈통 트리를 구성합니다. 혈통 트리 화면에서 특정 반려동물 노드를 터치하면 해당 개체의 상세 정보와 함께 주의해야 할 유전적 건강 검진 주기, 예방접종 D-day 리스트가 직관적으로 노출되어 터치 한 번으로 생애 주기별 필수 관리 항목을 확인할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "반려동물 전용 세대별 혈통 트리 렌더링",
+            "user_action_and_behavior_ko": "사용자가 부모와 자식 반려동물을 연결하면 캔버스 위에서 노드가 자동으로 정렬되며 부계/모계 혈통이 시각적으로 펼쳐집니다. 줌인/아웃 및 노드 터치를 통해 특정 개체의 세부 족보를 추적할 수 있습니다.",
+            "practical_implementation_ko": "Flutter 환경에서 Custom Paint 혹은 가벼운 그래프 뷰 라이브러리를 활용해 부모-자식 관계 데이터를 기반으로 한 2차원 노드 좌표 계산 및 렌더링 로직을 구현합니다."
+          },
+          {
+            "feature_ko": "유전 질환 및 예방접종 스케줄 연동 관리",
+            "user_action_and_behavior_ko": "반려동물의 품종 및 생년월일 정보를 바탕으로 주의해야 할 유전 질환 경고와 다가오는 예방접종·건강검진 일정을 자동으로 계산하여 타임라인 및 리스트 형태로 제공합니다.",
+            "practical_implementation_ko": "로컬 SQLite 내에 품종별 유전 질환 메타데이터 테이블과 개별 반려동물 데이터 테이블을 조인하여, 날짜 및 생애 주기에 따른 알림 이벤트를 등록합니다."
+          },
+          {
+            "feature_ko": "로컬 백업 및 데이터 내보내기",
+            "user_action_and_behavior_ko": "클라우드 서버를 거치지 않고 기기 내부 저장소에 데이터를 암호화하여 보관하며, 사용자가 원할 때 전체 데이터(혈통 및 건강 기록)를 JSON 파일로 백업하거나 고화질 이미지로 내보내어 공유할 수 있습니다.",
+            "practical_implementation_ko": "sqflite 패키지로 로컬 DB를 관리하고, path_provider 및 share_plus를 활용해 로컬 DB 파일 및 내보내기 기능을 구현합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "펫트리 메인 및 혈통 트리 뷰",
+            "contents_and_actions_ko": "등록된 혈통 목록 선택, 선택한 가계도의 2차원 트리 시각화 확인, 신규 반려동물 추가 버튼 제공, 노드 터치 시 상세 팝업 오픈."
+          },
+          {
+            "screen_ko": "반려동물 상세 및 건강 수첩 화면",
+            "contents_and_actions_ko": "프로필 사진, 마이크로칩 번호, 품종, 부모 관계 편집, 예방접종 및 유전병 메모 입력, 생애 주기별 캘린더/리스트 확인."
+          },
+          {
+            "screen_ko": "일정 및 건강 관리 목록 화면",
+            "contents_and_actions_ko": "전체 등록된 반려동물의 다가오는 예방접종일, 정기 건강검진일, 생일 등을 날짜순으로 정렬하여 표시."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 사용하여 iOS와 Android 동시 출시를 목표로 합니다. 로컬 중심의 경량 데이터 처리를 위해 SQLite(sqflite)를 채택하며, 캔버스 기반의 유연한 트리 노드 렌더링을 구현합니다. 클라우드 서버 구축 및 유지 비용을 없애기 위해 모든 데이터를 로컬에 격리하여 개인정보 보호와 앱의 경량화를 동시에 달성합니다.",
+        "data_and_storage_ko": [
+          "Pet 테이블: id (PK), name, breed, microchip_id, birth_date, gender, photo_path, memo",
+          "Relation 테이블: id (PK), parent_id, child_id (부모-자식 관계 매핑용 관계 테이블)",
+          "HealthEvent 테이블: id (PK), pet_id, event_type (예방접종/검진/기타), event_date, is_completed",
+          "로컬 저장 방식: 앱 내부 문서 디렉토리에 SQLite DB 파일로 저장되며, 설정 메뉴를 통해 JSON 파일로 백업/복원 기능 제공."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 클라우드 동기화와 복잡한 PDF 내보내기를 제외하고, 단일 가계도 생성, 부모-자식 노드 연결 트리 렌더링, 반려동물 기본 정보 및 예방접종 리스트 입력 기능까지만 포함합니다. 이 범위만으로도 브리더와 반려인이 혈통을 시각적으로 관리하고 건강 일정을 놓치지 않는 핵심 효용을 완벽하게 검증할 수 있습니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 데이터베이스 및 모델 설계",
+            "deliverable_and_check_ko": "SQLite 스키마 구축 및 Pet, Relation, HealthEvent 모델 구현. 로컬 DB CRUD 테스트를 통해 데이터 저장 정합성 확인."
+          },
+          {
+            "stage_ko": "2단계: 혈통 트리 렌더링 및 UI 구현",
+            "deliverable_and_check_ko": "부모-자식 관계 데이터를 바탕으로 캔버스 상에서 노드가 배치되는 트리 뷰 컴포넌트 개발. 터치 인터랙션으로 상세창이 열리는지 확인."
+          },
+          {
+            "stage_ko": "3단계: 건강 수첩 및 알림 기능 연동",
+            "deliverable_and_check_ko": "예방접종 및 건강검진 일정 리스트 화면 구현, 로컬 알림 연동 테스트."
+          },
+          {
+            "stage_ko": "4단계: 백업/복원 및 최종 안정화",
+            "deliverable_and_check_ko": "JSON 파일 백업 및 불러오기 기능 구현, 예외 처리 및 UI 버그 수정."
+          }
+        ],
+        "possible_extensions_ko": "추후 고도화 단계에서는 유전 질환 데이터베이스 API 연동, 다수의 브리더 간 안전한 QR코드 기반 혈통 정보 교환 기능, 고화질 PDF 족보 출력 기능을 추가할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "기술적 위험: 복잡한 다세대(3세대 이상) 교배 관계가 얽혔을 때 캔버스 노드 간격이 겹치거나 선이 복잡하게 꼬이는 레이아웃 알고리즘의 최적화 문제.",
+          "기획적 확인 과제: 일반 반려인과 전문 브리더가 요구하는 혈통 정보의 상세 수준(예: 챔피언 타이틀 기록 등)에 맞춰 입력 필드를 유연하게 조절할 수 있는지 검토 필요.",
+          "규칙 및 가정: 본 초안은 실제 유전학적 알고리즘의 검증을 거치지 않았으며, 사용자가 직접 입력한 관계와 일정을 기준으로 작동하는 순수 기록형 툴을 가정합니다."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 사용자 테스트, 성능 측정이 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2027-01-02T07:27:53+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 3522,
+        "candidatesTokenCount": 2104,
+        "totalTokenCount": 8548,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3522
+          }
+        ],
+        "thoughtsTokenCount": 2922,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6752370745": {
+      "app_key": "apple:6752370745",
+      "name": "세계문학일력",
+      "developer": "Minumsa Publishing Group",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EC%84%B8%EA%B3%84%EB%AC%B8%ED%95%99%EC%9D%BC%EB%A0%A5/id6752370745",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6752370745",
+        "product_kind": "app",
+        "original_experience_ko": "출판사 민음사의 세계문학전집 큐레이션을 바탕으로 매일 하나의 명문장을 제공받고, 위젯과 필사(따라 쓰기) 기능을 통해 일상 속에서 문학을 감상하며 하루의 기록을 남기는 습관 형성형 독서·기록 앱. 공개된 스토어 정보에 기반한 해석이며 실제 필사 UX의 세부 인터랙션은 직접 검증되지 않음.",
+        "source_facts_and_limitations_ko": [
+          "스토어 확인 정보: 민음사 세계문학전집 기반 매일 한 문장 제공, 위젯 지원, 필사 및 기록 기능, 일력·달력·리스트·연간의 4가지 뷰, 폰트 및 화면 모드 설정, 멀티 디바이스 동기화 및 2025년 데이터 연동 지원.",
+          "확인되지 않은 한계: 구체적인 데이터 동기화 방식(서버 DB 혹은 클라우드 연동 여부), 수익 모델(유료 앱, 구독형, 인앱결제 여부), 사용자 참여형 커뮤니티 기능의 유무는 스토어 정보만으로는 명확히 알 수 없음."
+        ],
+        "valuable_elements_ko": [
+          "매일 아침 위젯과 푸시를 통해 자연스럽게 콘텐츠를 소비하게 만드는 '루틴 형성' 구조.",
+          "단순 수동 독서를 넘어 '필사'라는 능동적 행위를 통해 텍스트에 머무는 시간을 늘리는 사용자 경험(UX).",
+          "신뢰도 높은 브랜드의 큐레이션을 일상 앱 형태로 압축하여 접근성을 높인 방식."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "한 줄 사유소: 일상 속 철학 일력",
+            "core_idea_ko": "세계문학 명문장을 넘어, 사용자가 하루 동안 겪은 일상적 사건과 명문장을 연결해 짧은 단상이나 에세이를 작성하고, 월간/연간 단위로 자신의 생각 변천사를 돌아보는 사유·에세이 기록 앱.",
+            "what_to_keep_ko": "매일 하나의 문장과 화두를 던져주고 위젯과 일력 뷰를 통해 루틴을 형성하는 핵심 흐름 계승.",
+            "what_to_change_ko": "단순 필사에서 나아가 자신의 생각을 덧붙이는 '창작형 사유 노트'로 확장하고, 감정 태그나 키워드 통계를 제공하여 기록의 입체성 강화.",
+            "mobile_use_or_play_ko": "아침에 위젯으로 오늘의 문장과 화두를 확인하고, 이동 중에 틈틈이 떠오른 생각을 메모한 뒤, 밤에 앱을 열어 하루의 에세이 한 줄로 완성하고 저장.",
+            "key_features_ko": [
+              "AI 화두 매칭 및 에세이 프롬프트 제공",
+              "감정 및 키워드 기반 월간 사유 통계 뷰",
+              "나만의 문장 에세이 카드 이미지 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 SQLite 기반의 텍스트 저장, 기본 일력/달력 UI 구현, 위젯 제공. 서버 없이 로컬 저장 우선 구현으로 1인 개발 난이도 '보통'.",
+            "strengths_limits_ko": "문학 소비에 그치지 않고 자기 반영적 글쓰기로 확장해 체류 시간을 늘릴 수 있으나, 글쓰기 피로도가 높아질 수 있는 약점이 있음."
+          },
+          {
+            "title_ko": "문장 교환소: 타인의 시선으로 읽는 일력",
+            "core_idea_ko": "매일 주어지는 공통의 문학 문장 아래, 다른 사람들은 어떤 필사와 단상을 남겼는지 익명 또는 심플한 프로필로 공유하고 공감을 나누는 소셜 독서 기록 앱.",
+            "what_to_keep_ko": "매일 갱신되는 일력 형태의 문장 큐레이션과 필사/기록의 기본 골조 유지.",
+            "what_to_change_ko": "개인적 영역에 머무는 기록을 타인과의 느슨한 연결(익명 피드 및 공감 버튼)로 확장하여 커뮤니티적 재미 요소 가미.",
+            "mobile_use_or_play_ko": "오늘의 문장을 필사한 후, 다른 사람들의 공개된 필사 카드와 단상을 구경하고 마음에 드는 글에 '공감'을 누른 뒤 내 기록함에 저장.",
+            "key_features_ko": [
+              "익명 기반 오늘의 필사 피드 및 공감 시스템",
+              "주간 인기 문장 및 필사 카드 랭킹",
+              "친구와 함께하는 릴레이 독서/필사 챌린지"
+            ],
+            "solo_mvp_and_effort_ko": "백엔드 서버 연동이 필수적이므로 1인 개발 난이도가 '다소 높음'으로 상승. 익명 피드와 최소한의 공감 기능만 포함한 MVP 필요.",
+            "strengths_limits_ko": "소셜 요소를 통해 지속적인 리텐션을 확보할 수 있으나, 서버 비용, 콘텐츠 모니터링, 악성 글 관리 등의 운영 리스크가 존재."
+          },
+          {
+            "title_ko": "소리 얹은 일력: 낭독과 사색의 밤",
+            "core_idea_ko": "눈으로 읽고 쓰는 필사에서 벗어나, 매일의 문학 문장을 차분한 목소리로 낭독하며 녹음하고, 배경 사운드와 함께 하루를 차분하게 마무리하는 오디오 저널링 앱.",
+            "what_to_keep_ko": "매일 엄선된 문학 텍스트를 공급받고 날짜별로 아카이빙하는 큐레이션 구조 계승.",
+            "what_to_change_ko": "시각적 필사 중심에서 청각적 낭독 및 오디오 기록 중심으로 전환하여, 바쁜 일상 속 멀티태스킹과 휴식에 초점 맞춤.",
+            "mobile_use_or_play_ko": "잠자기 전 알림을 받고 앱에 접속해 오늘의 문장을 눈으로 읽은 뒤, 30초간 직접 소리 내어 읽고 녹음 파일을 저장하며 차분한 ASMR 배경음을 감상.",
+            "key_features_ko": [
+              "오디오 녹음 및 날짜별 보이스 아카이브",
+              "독서 낭독용 앰비언트 사운드 믹서",
+              "목소리로 되짚어보는 연말 낭독 총결산"
+            ],
+            "solo_mvp_and_effort_ko": "기기 내 오디오 녹음/재생 API 활용, 로컬 파일 저장소 관리. 서버 연동 없이 로컬 파일 시스템을 활용하여 1인 개발 난이도 '보통' 수준에서 구현 가능.",
+            "strengths_limits_ko": "색다른 감성적 경험을 제공할 수 있으나, 텍스트 입력보다 녹음에 대한 심리적 허들이 높아 초기 이탈률이 발생할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(한 줄 사유소)는 개인의 내면 기록과 자기 반성에 집중하여 확장성이 높고 개발 부담이 적으나 혼자 쓰는 외로움이 있을 수 있습니다. 두 번째 아이디어(문장 교환소)는 소셜 연결로 리텐션을 높이지만 서버 및 모니터링 부담이 큽니다. 세 번째 아이디어(소리 얹은 일력)는 오디오라는 차별화된 감각을 터치하지만 녹음 행위 자체의 허들이 존재합니다. 세 기획 모두 원본의 '일력 기반 매일의 루틴'이라는 뼈대를 공유하되, 사유/소셜/오디오라는 서로 다른 차원으로 확장합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "'한 줄 사유소'는 서버 인프라 구축이나 복잡한 모니터링 없이 1인 개발자가 로컬 중심 앱으로 완성도 높게 구현할 수 있으면서도, 단순 필사를 넘어 자기 발전적 기록이라는 강력한 추가 가치를 제공하기 때문입니다. 원본의 문장과 기록이라는 핵심 경험을 가장 탄탄하게 발전시키면서 모바일 제작 가능성과 지속 가능성이 높습니다.",
+        "next_questions_ko": [
+          "사용자가 매일 긴 글을 쓰지 않고도 부담 없이 자신의 생각을 남기게 유도할 수 있는 최소한의 프롬프트 형태는 무엇인가?",
+          "로컬 저장 중심에서 기기 변경 시 백업을 지원하기 위한 가장 가벼운 클라우드 연동 방식은 무엇인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:29:24+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 1603,
+        "candidatesTokenCount": 2074,
+        "totalTokenCount": 6724,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1603
+          }
+        ],
+        "thoughtsTokenCount": 3047,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6752370745",
+        "product_kind": "app",
+        "selected_concept_title_ko": "한 줄 사유소: 일상 속 철학 일력",
+        "project_goal_and_audience_ko": "바쁜 일상 속에서 세계문학 명문장과 철학적 화두를 접하고, 자신의 일상 경험과 연결해 짧은 단상과 에세이를 기록하며 깊이 있는 자기 성찰을 원하는 모바일 사용자들을 위한 일력 및 사유 에세이 앱입니다.",
+        "source_relation_and_difference_ko": "원본의 매일 아침 위젯과 일력 뷰를 통해 자연스럽게 콘텐츠를 소비하는 루틴 형성 경험을 유지하면서, 단순한 필사에서 벗어나 자신의 일상적 사건과 생각을 연결해 창작형 사유 노트를 작성하고 감정 태그 및 키워드 통계를 제공하는 점이 차별점입니다.",
+        "core_user_experience_ko": "사용자는 아침에 홈 화면 위젯이나 푸시 알림으로 오늘의 문장과 철학적 화두를 확인합니다. 낮 동안 이동 중에 떠오른 생각을 메모하고, 밤에 앱을 열어 해당 문장과 화두를 바탕으로 하루를 돌아보는 한 줄 에세이와 감정 태그를 작성하여 저장합니다. 시스템은 입력된 데이터를 날짜별로 정리하고 월간 사유 통계 뷰를 통해 키워드와 감정의 흐름을 시각적으로 보여줍니다.",
+        "features_ko": [
+          {
+            "feature_ko": "화두 매칭 및 에세이 프롬프트",
+            "user_action_and_behavior_ko": "사용자는 매일 갱신되는 문장과 화두를 확인하고 글쓰기 입력창에 단상을 작성합니다. 시스템은 날짜별 문장 데이터를 매칭하여 제공하고 입력된 텍스트를 로컬 DB에 저장하여 사용자에게 사유의 공간을 제공합니다.",
+            "practical_implementation_ko": "로컬 JSON DB에 저장된 날짜별 문장 목록을 날짜 키로 매핑하여 제공하며 텍스트 입력 컴포넌트와 로컬 저장소를 연동합니다."
+          },
+          {
+            "feature_ko": "감정 태그 및 키워드 통계 뷰",
+            "user_action_and_behavior_ko": "사용자는 에세이 작성 시 감정 아이콘 및 핵심 키워드를 선택하고 통계 탭에서 월별 감정 분포와 주요 키워드를 확인합니다. 시스템은 누적된 데이터를 기반으로 감정 변화 추이를 시각화합니다.",
+            "practical_implementation_ko": "에세이 데이터에 포함된 태그 필드를 집계하여 간단한 바 차트나 리스트 형태로 UI를 렌더링합니다."
+          },
+          {
+            "feature_ko": "문장 에세이 카드 이미지 내보내기",
+            "user_action_and_behavior_ko": "사용자는 작성한 문장과 에세이를 감성적인 카드 템플릿으로 변환하여 이미지로 저장하거나 공유할 수 있습니다. 시스템은 화면 요소를 이미지 파일로 렌더링하여 공유 시트를 호출합니다.",
+            "practical_implementation_ko": "모바일 뷰어 화면을 캡처하는 라이브러리를 활용해 이미지로 변환하고 네이티브 공유 API를 호출합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "일력 메인 화면",
+            "contents_and_actions_ko": "오늘의 문장, 화두, 작성된 에세이 요약 카드, 이전 날짜 이동 내비게이션, 작성 화면으로 진입하는 버튼 제공."
+          },
+          {
+            "screen_ko": "에세이 작성/편집 화면",
+            "contents_and_actions_ko": "문장 및 화두 확인, 텍스트 입력 에디터, 감정 태그 선택 UI, 저장 버튼을 통한 상태 갱신 및 메인 복귀."
+          },
+          {
+            "screen_ko": "통계 및 월간 뷰 화면",
+            "contents_and_actions_ko": "달력 형태의 기록 확인, 월별 감정 및 키워드 통계 요약 뷰 제공."
+          },
+          {
+            "screen_ko": "설정 및 위젯 관리 화면",
+            "contents_and_actions_ko": "폰트 크기 조절, UI 테마 변경, 위젯 사용 안내 제공."
+          }
+        ],
+        "implementation_approach_ko": "React Native를 활용하여 크로스플랫폼으로 개발합니다. 단일 코드베이스로 안드로이드 앱을 효율적으로 구축할 수 있으며 UI 렌더링이 가볍고 로컬 저장소 라이브러리 연동이 용이합니다. 상태 관리는 Context API를 사용하며 안드로이드 네이티브 위젯 모듈을 연동합니다.",
+        "data_and_storage_ko": [
+          "EssayRecord 객체: id (PK), date (YYYY-MM-DD), quoteId, content (텍스트), emotionTag (문자열), keywords (배열/JSON 문자열), updatedAt (타임스탬프). 로컬 SQLite 또는 Room을 통해 즉시 저장 및 조회.",
+          "QuoteData 객체: id, date, author, workTitle, quoteText, topicPrompt. 앱 내장 정적 JSON 파일로 관리."
+        ],
+        "mvp_scope_ko": "서버 연동 및 클라우드 동기화 기능을 제외하고, 로컬 SQLite 기반의 일력 메인 화면, 에세이 작성 및 저장 기능, 그리고 기본 홈 화면 위젯만 포함합니다. 1인 개발자가 핵심 루틴과 기록 경험을 빠르게 검증하기에 충분한 최소 기능 세트입니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "기획 및 UI 와이어프레임 설계",
+            "deliverable_and_check_ko": "화면 레이아웃 정의 및 정적 문장 데이터셋 구조화. 확인: 레이아웃 스케치 및 JSON 구조 검증."
+          },
+          {
+            "stage_ko": "코어 데이터 및 일력/작성 화면 구현",
+            "deliverable_and_check_ko": "로컬 DB 연동, 일력 메인 화면과 에세이 작성/저장 기능 개발. 확인: 텍스트 입력 후 앱을 재시작해도 데이터가 유지되는지 확인."
+          },
+          {
+            "stage_ko": "위젯 및 통계 기능 추가",
+            "deliverable_and_check_ko": "안드로이드 홈 화면 위젯 연동 및 감정 태그 통계 뷰 구현. 확인: 위젯에 오늘의 문장이 정상 노출되고 통계 그래프가 렌더링되는지 확인."
+          },
+          {
+            "stage_ko": "폴리싱 및 배포 준비",
+            "deliverable_and_check_ko": "폰트 설정, UI 테마 다듬기, 빌드 테스트. 확인: 안드로이드 실제 기기 설치 및 실행 테스트."
+          }
+        ],
+        "possible_extensions_ko": "클라우드 백업 및 기기 간 동기화, 사용자 맞춤형 문장 큐레이션, 커스텀 폰트 다운로드, 명언 카드 디자인 템플릿 추가.",
+        "risks_and_open_decisions_ko": [
+          "사용자가 매일 글쓰기에 느끼는 피로감이나 이탈율을 어떻게 방어할 것인가? 알림 푸시 최적화 및 분량 부담 최소화로 대응 필요.",
+          "로컬 데이터 유실 방지를 위한 사용자 수동 백업/복원 기능의 필요성 검토.",
+          "위젯 갱신 주기 및 안드로이드 배터리 소모 최적화 방안."
+        ],
+        "draft_status_ko": "본 문서는 한 줄 사유소 앱의 실질적 구현을 위한 개발 설계 초안이며, 실제 코드 구현, 사용자 플레이테스트 및 성능 측정이 완료되지 않은 상태입니다."
+      },
+      "plan_at": "2027-01-02T07:29:46+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 2263,
+        "candidatesTokenCount": 1613,
+        "totalTokenCount": 8432,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2263
+          }
+        ],
+        "thoughtsTokenCount": 4556,
+        "serviceTier": "standard"
+      }
+    },
+    "apple:6827046995": {
+      "app_key": "apple:6827046995",
+      "name": "밀리터리트래커 - 3D 체형 분석·AI 식단 코치",
+      "developer": "MINGYU KIM",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/%EB%B0%80%EB%A6%AC%ED%84%B0%EB%A6%AC%ED%8A%B8%EB%9E%98%EC%BB%A4-3d-%EC%B2%B4%ED%98%95-%EB%B6%84%EC%84%9D-ai-%EC%8B%9D%EB%8B%A8-%EC%BD%94%EC%B9%98/id6827046995?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6827046995",
+        "product_kind": "app",
+        "original_experience_ko": "사용자의 신체 치수 입력을 바탕으로 미래의 3D 체형 변화를 예측·시각화하고, 목표에 맞춘 식단과 운동 루틴을 제공하여 체계적인 건강 관리를 돕는 피트니스·체형 관리 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 사실: 키, 체중, 허리 둘레를 입력해 3D 아바타로 현재 및 미래 체형을 비교하고, g 단위 식단 기록과 3D 운동 자세 가이드를 제공함.",
+          "한계: 'AI 식단 코치'나 '3D 변형 예측 엔진'의 구체적인 구현 방식, 정확도, 외부 의료 데이터 연동의 기술적 한계는 스토어 정보만으로 검증 불가함."
+        ],
+        "valuable_elements_ko": [
+          "수치 위주의 딱딱한 기록을 넘어 3D 시각화를 통해 장기 목표 달성 동기를 강력하게 부여하는 점.",
+          "식단과 운동 가이드를 일체형으로 묶어 사용자의 선택 피로도를 낮춘 점."
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "투게더 크루 핏",
+            "core_idea_ko": "함께 목표를 설정하고 서로의 3D 체형 변화 예측치와 달성률을 공유하며 동기부여를 얻는 소셜 피트니스 앱.",
+            "what_to_keep_ko": "3D 체형 예측과 목표 기간별 시각화 기능을 유지하여 개인의 목표 달성 시각화 장점 계승.",
+            "what_to_change_ko": "개인 단독 기록 중심에서 벗어나, 소그룹(크루) 단위로 주간 목표 달성도와 변화 리포트를 익명 또는 닉네임으로 공유하고 피드백하는 소셜 규칙 추가.",
+            "mobile_use_or_play_ko": "사용자가 목표 치수를 입력해 3D 변화 예측을 확인한 뒤, 친구와 함께 '3개월 5kg 감량 크루'를 생성하고 매일 운동/식단 인증 시 크루원들에게 공유 피드백이 전송됨.",
+            "key_features_ko": [
+              "크루 단위 목표 챌린지 생성",
+              "비대면 3D 변화 리포트 공유",
+              "실시간 응원 및 피드백 시스템"
+            ],
+            "solo_mvp_and_effort_ko": "로컬 데이터 기반 3D 아바타 변형 일부와 간단한 백엔드 서버를 이용한 그룹 데이터 동기화 구현. 1인 개발 시 3D 렌더링 부하를 줄이기 위해 웹뷰 기반 Three.js 또는 최적화된 저폴리곤 아바타 활용.",
+            "strengths_limits_ko": "장점은 강한 소셜 동기부여이나, 약점은 개인 프라이버시(체형 정보 공개)에 대한 거부감을 해소해야 하는 과제가 있음."
+          },
+          {
+            "title_ko": "오피스 바디 가드",
+            "core_idea_ko": "장시간 앉아 있는 직장인을 위해 체형 분석을 거쳐 거북목, 척수 정렬 상태를 3D로 시각화하고 맞춤형 스트레칭을 코칭하는 헬스케어 앱.",
+            "what_to_keep_ko": "신체 정보를 바탕으로 한 3D 체형 시각화 및 맞춤형 동작 가이드 기능 계승.",
+            "what_to_change_ko": "체중 감량/바디프로필 중심의 목표에서 직장인의 근골격계 불균형 교정 및 데스크워크 피로도 완화로 타겟과 목적을 실질적으로 전환.",
+            "mobile_use_or_play_ko": "사용자가 근무 자세와 기본 신체 치수를 입력하면 3D 아바타가 현재의 거북목 및 골반 비대칭 상태를 보여주고, 업무 시간 중 주기적으로 알림을 보내며 맞춤형 스트레칭 영상을 제공함.",
+            "key_features_ko": [
+              "직장인 맞춤 3D 자세 불균형 분석",
+              "근무 시간 맞춤형 스트레칭 타이머",
+              "자세 개선 시뮬레이션"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 3D 모델링 대신 기본 체형 뼈대 기반의 단순화된 왜곡 시각화 구현. 로컬 알림 기능과 기본 스트레칭 DB 구축 위주로 1인 개발 부담 경감.",
+            "strengths_limits_ko": "명확한 타겟과 니즈가 있으나, 의료 기기가 아니므로 교정 효과에 대한 법적·실효성 한계를 면책 고지로 보완해야 함."
+          },
+          {
+            "title_ko": "레벨업 홈트 아바타",
+            "core_idea_ko": "사용자의 실제 운동 수행과 식단 준수율에 따라 3D 아바타의 근육량과 외형이 실시간으로 성장하는 게이미피케이션 홈트레이닝 앱.",
+            "what_to_keep_ko": "신체 데이터와 운동/식단 기록의 연동, 3D 아바타를 통한 신체 상태 직관적 확인 기능 계승.",
+            "what_to_change_ko": "장기적인 다이어트 예측 수치를 넘어, 당일의 운동 수행과 식단 기록을 즉각적인 RPG 스타일의 아바타 성장으로 치환하여 즉각적인 피드백 제공.",
+            "mobile_use_or_play_ko": "사용자가 오늘 수행한 운동 세트와 식단을 기록하면, 경험치가 부여되어 앱 내 3D 아바타의 외형이 점진적으로 변화하고 장비나 스킨이 해제되는 보상을 획득함.",
+            "key_features_ko": [
+              "운동/식단 연동 3D 아바타 실시간 성장 시스템",
+              "퀘스트 형태의 일일 운동 루틴",
+              "성취도에 따른 시각적 보상"
+            ],
+            "solo_mvp_and_effort_ko": "정교한 체형 예측 엔진 대신 단계별 미리 제작된 아바타 모델 간의 전환 로직 적용. 1인 개발 시 게임 엔진 또는 모바일 네이티브 3D 라이브러리 활용.",
+            "strengths_limits_ko": "높은 몰입감과 재미를 제공하지만, 피트니스 앱으로서의 진지한 건강 관리 기능이 게임 요소에 의해 희석될 위험이 있음."
+          }
+        ],
+        "concept_comparison_ko": "첫 번째 아이디어(투게더 크루 핏)는 소셜 동기부여에 강점이 있으나 프라이버시 이슈가 있고, 두 번째 아이디어(오피스 바디 가드)는 직장인 타겟의 명확한 니즈가 있으나 의료적 한계 검토가 필요하며, 세 번째 아이디어(레벨업 홈트 아바타)는 게이미피케이션으로 높은 몰입을 주지만 본질적인 건강 관리 목적과의 균형이 중요합니다.",
+        "recommended_concept_number": 2,
+        "why_recommended_ko": "기존 다이어트 및 바디프로필 중심의 포화된 피트니스 시장에서, 책상에 앉아 있는 시간이 많은 직장인을 타겟으로 자세 교정과 피로 회복이라는 구체적이고 일상적인 문제에 집중했습니다. 복잡한 3D 체형 예측 대신 뼈대 중심의 간소화된 3D 시각화 방식을 채택하여 1인 개발자가 현실적으로 구현 가능하며, 차별화된 가치를 제공합니다.",
+        "next_questions_ko": [
+          "직장인 사용자가 업무 중 쉽게 따라 할 수 있는 초단기 스트레칭 콘텐츠를 어떻게 확보할 것인가?",
+          "3D 뼈대 왜곡 모델링을 모바일 환경에서 지연 없이 가볍게 렌더링할 수 있는 최적화 방안은 무엇인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:35:01+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 2563,
+        "candidatesTokenCount": 1908,
+        "totalTokenCount": 7277,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2563
+          }
+        ],
+        "thoughtsTokenCount": 2806,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6827046995",
+        "product_kind": "app",
+        "selected_concept_title_ko": "오피스 바디 가드",
+        "project_goal_and_audience_ko": "장시간 책상 앞에 앉아 목과 허리 통증을 겪는 직장인을 위한 헬스케어 모바일 앱입니다. 간단한 신체 측정값과 근무 자세 입력을 통해 거북목과 척수 불균형 상태를 3D로 시각화하고, 업무 중 맞춤형 스트레칭을 제공하여 근골격계 질환을 예방하고 피로를 완화하는 효용을 줍니다.",
+        "source_relation_and_difference_ko": "원본 앱의 '신체 수치 기반 3D 체형 분석 및 맞춤 동작 가이드'라는 핵심 경험을 충실히 계승했습니다. 차이점으로는 다이어트 및 바디프로필 목표를 제외하고, 직장인 환경에 특화하여 거북목·골반 비대칭 같은 자세 불균형 교정과 업무 중 실천 가능한 데스크 스트레칭으로 타겟과 목적을 실질적으로 전환했습니다.",
+        "core_user_experience_ko": "사용자가 앱 실행 후 키, 평소 앉아 있는 시간, 목·어깨 통증 부위를 입력하면, 앱 내 3D 뼈대 아바타가 현재의 거북목 각도와 척추 정렬 상태를 재현해 보여줍니다. 사용자는 시뮬레이션 슬라이더를 통해 꾸준히 스트레칭을 실천했을 때의 개선된 3D 아바타 변화를 확인할 수 있으며, 근무 시간 중 정해진 주기에 맞춰 푸시 알림과 함께 1분 스트레칭 영상 가이드를 제공받습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "직장인 3D 자세 불균형 시각화",
+            "user_action_and_behavior_ko": "사용자가 키, 어깨 높이 편차, 주간 좌식 시간을 입력하면 3D 뼈대 모델이 거북목 및 척추 휨 상태를 렌더링하여 현재 체형 상태를 직관적으로 보여줍니다.",
+            "practical_implementation_ko": "복잡한 3D 그래픽 엔진 대신 가벼운 Three.js 또는 Flutter 3D 패키지를 활용해 미리 제작된 관절 노드들의 회전 각도를 조절하는 방식으로 구현 부담을 낮춥니다."
+          },
+          {
+            "feature_ko": "근무 시간 맞춤형 스트레칭 타이머 및 알림",
+            "user_action_and_behavior_ko": "근무 시작/종료 시간을 설정하면 백그라운드 타이머가 작동하여 일정 간격마다 스트레칭 알림을 보내고, 탭하면 즉시 1~2분 분량의 데스크 스트레칭 가이드 화면으로 이동합니다.",
+            "practical_implementation_ko": "Android WorkManager API를 활용해 앱이 백그라운드에 있거나 종료된 상태에서도 주기적인 로컬 알림을 안정적으로 트리거합니다."
+          },
+          {
+            "feature_ko": "자세 개선 시뮬레이션 및 리포트",
+            "user_action_and_behavior_ko": "사용자가 주간 스트레칭 횟수와 바른 자세 유지 점수를 기록하면, 2주/4주 뒤 예상되는 거북목 교정 수치와 3D 아바타의 변화를 시뮬레이션 형태로 비교해 줍니다.",
+            "practical_implementation_ko": "단순 선형 계산식 기반의 예측 로직을 적용해 입력된 실천율에 따른 각도 변화 값을 산출하고, 로컬 DB에 기록을 누적합니다."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "온보딩 및 체형/근무 환경 입력",
+            "contents_and_actions_ko": "키, 체중 외에 주간 근무 시간, 주로 결리는 부위(목, 허리, 손목)를 선택하고 저장하여 초기 3D 아바타 생성."
+          },
+          {
+            "screen_ko": "홈(3D 아바타 및 오늘의 자세 상태)",
+            "contents_and_actions_ko": "현재 나의 거북목/척추 정렬 상태를 보여주는 3D 아바타, 남은 스트레칭 알림 잔여 시간, 즉시 실천 가능한 추천 스트레칭 카드 표시."
+          },
+          {
+            "screen_ko": "스트레칭 가이드 재생 화면",
+            "contents_and_actions_ko": "선택한 스트레칭의 동작 요령, 3D/애니메이션 가이드 영상, 타이머 바가 작동하며 완료 시 출근 일수 및 스트레칭 횟수 누적."
+          },
+          {
+            "screen_ko": "주간 리포트 및 시뮬레이션",
+            "contents_and_actions_ko": "지난주 대비 자세 개선 예측치, 스트레칭 달성률 통계, 1개월 뒤 개선 예상 3D 아바타 비교 슬라이더 제공."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 모바일 프레임워크를 사용하여 Android 환경에서 안정적으로 동작하도록 구성합니다. 3D 아바타 렌더링은 가벼운 뷰어를 통해 구현하고, 로컬 데이터 처리는 SQLite를 사용하여 네트워크 연결 없이도 빠르게 구동되도록 설계합니다.",
+        "data_and_storage_ko": [
+          "UserBodyProfile: user_id, height, work_hours_per_day, pain_areas, created_at. 로컬 SQLite에 단일 레코드로 저장 및 수정.",
+          "StretchingLog: log_id, stretching_id, completed_at, duration_seconds. 사용자가 스트레칭을 완료할 때마다 INSERT하여 기록 누적.",
+          "SimulationData: target_weeks, predicted_neck_angle, predicted_spine_score. 사용자의 실천 점수에 따라 동적으로 계산되며 캐시에 보관."
+        ],
+        "mvp_scope_ko": "첫 번째 MVP는 3D 아바타를 통한 간이 거북목 시각화, 근무 시간 로컬 알림, 기본 스트레칭 3종 가이드 재생, 그리고 단순 실천 기록 기능으로 한정합니다. 복잡한 소셜 공유, 전문가 상담 연계, 고도화된 AI 자세 인식 카메라 기능은 제외하며, 1인 개발자가 핵심 가치인 '직장인 맞춤 자세 관리 및 시각화'를 빠르게 검증할 수 있도록 최소한의 기능만 구축합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 프로젝트 환경 설정 및 기본 UI 구조",
+            "deliverable_and_check_ko": "크로스플랫폼 프로젝트 초기화, 하단 내비게이션 바 및 온보딩 입력 폼 구현. 입력값이 정상적으로 로컬 상태에 저장되는지 확인."
+          },
+          {
+            "stage_ko": "2단계: 3D 뼈대 아바타 렌더링 및 시뮬레이션 로직",
+            "deliverable_and_check_ko": "간이 3D 모델 뷰어 탑재 및 입력값에 따라 뼈대 관절이 왜곡/정렬되는 시각적 변화 확인."
+          },
+          {
+            "stage_ko": "3단계: 근무 시간 알림 및 스트레칭 가이드 구현",
+            "deliverable_and_check_ko": "백그라운드 주기적 알림 설정 및 팝업/재생 화면 연결, 완료 기록이 DB에 쌓이는지 검증."
+          },
+          {
+            "stage_ko": "4단계: MVP 통합 테스트 및 디버깅",
+            "deliverable_and_check_ko": "전체 사용자 흐름을 안드로이드 에뮬레이터에서 실행하며 예외 케이스 점검."
+          }
+        ],
+        "possible_extensions_ko": "사후 확장 기능으로는 헬스 앱 연동을 통한 일일 활동량 자동 수집, 동료들과 함께하는 사내 스트레칭 챌린지 기능, 맞춤형 인체공학 용품 추천 큐레이션 등이 있습니다. 단, 초기 MVP 단계에서는 절대 포함하지 않습니다.",
+        "risks_and_open_decisions_ko": [
+          "기술 위험: 모바일 환경에서 3D 뼈대 아바타 렌더링 시 저사양 기기에서의 프레임 저하 가능성 -> 해결책: 폴리곤 수를 대폭 줄인 로우폴리 모델 사용.",
+          "기획 위험: 의료 기기가 아니므로 교정 효과에 대한 오인 소지 -> 해결책: 앱 내 모든 시뮬레이션과 문구에 의학적 진단이 아닌 생활 습관 교정용 추정치임을 명시하는 면책 조항 추가.",
+          "미확정 규칙: 직장인 알림 간격의 최적 기본값은 프로토타입 사용자 테스트를 통해 확정 예정."
+        ],
+        "draft_status_ko": "본 개발 설계 초안은 실제 구현, 물리적 기기 테스트 및 사용자 대상 필드 테스트가 완료되지 않은 기획 단계의 문서입니다."
+      },
+      "plan_at": "2027-01-02T07:35:19+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 3192,
+        "candidatesTokenCount": 2128,
+        "totalTokenCount": 8442,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3192
+          }
+        ],
+        "thoughtsTokenCount": 3122,
+        "serviceTier": "standard"
+      }
     }
   }
 }

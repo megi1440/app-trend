@@ -20603,6 +20603,94 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2026-12-31"
+    },
+    "apple:6848833451": {
+      "app_key": "apple:6848833451",
+      "name": "WishPop: Animated Cards",
+      "developer": "Icke Midia Ltda",
+      "source": "apple",
+      "country": "US",
+      "category": "app_lifestyle",
+      "detail_url": "https://apps.apple.com/us/app/wishpop-animated-cards/id6848833451?uo=2",
+      "data_date": "2027-01-02",
+      "analysed_at": "2027-01-02T06:54:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "A cup of coffee for the friend who’s always up first. A cake for someone celebrating a birthday. A bear hug for someone you miss. Pick a greeting card, sign your name and send it in your favorite messaging app. Send a little surprise in 3D Preview an animated card and share the link. Your friend can open it in a browser without installing WishPop. At Christmas, try sending the 3D tree. Make it personal See how your name looks on the card before you share the image. Turn on automatic signing to use the same name next time. Tap the heart to keep your favorite cards handy. No account needed. You can prepare the included image cards offline. You’ll need an internet connection to open animations or get new cards. WishPop Plus · Optional subscription Exclusive cards and no ads in the app Weekly · Monthly · Annual Renews automatically until canceled. Terms of use (EULA) https://www.apple.com/legal/internet-services/itunes/dev/stdeula/ Privacy policy https://vivatok.com/wishpop/en/privacy.html",
+      "analysis": {
+        "app_key": "apple:6848833451",
+        "summary_ko": "WishPop은 3D 애니메이션이 포함된 인사말 카드를 제작하고 메시지 앱을 통해 공유할 수 있는 서비스입니다. 사용자는 카드를 선택하고 서명하여 링크 형태로 친구에게 보낼 수 있습니다. 수신자는 별도의 앱 설치 없이 브라우저에서 카드를 확인할 수 있습니다.",
+        "features_ko": [
+          "3D 애니메이션이 적용된 다양한 인사말 카드를 선택할 수 있습니다.",
+          "카드에 자신의 이름을 서명하여 개인화된 메시지를 생성합니다.",
+          "생성된 카드를 메시지 앱을 통해 링크 형태로 공유합니다.",
+          "수신자는 앱 설치 없이 웹 브라우저에서 애니메이션을 감상할 수 있습니다."
+        ],
+        "noteworthy_ko": "앱 설치 없이 웹 링크만으로 3D 콘텐츠를 공유하는 방식은 사용자 진입 장벽을 낮추는 매우 효과적인 전략입니다. 웹 기술과 앱의 연동을 통해 공유 경험을 극대화한 점이 흥미롭습니다.",
+        "development_ko": "핵심 기술은 웹 기반 3D 렌더링(Three.js 등)과 링크 공유 시스템입니다. 콘텐츠 제작 부담은 3D 모델링과 애니메이션 작업에 집중되며, 다양한 기기에서의 웹 렌더링 성능을 테스트하는 것이 중요합니다.",
+        "idea_ko": "사용자가 직접 찍은 사진을 3D 카드 배경으로 합성해주는 '커스텀 포토 카드' 기능이 개인 개발에 적합합니다.",
+        "highlights_ko": [
+          "앱 설치가 필요 없는 웹 기반의 간편한 공유 경험을 제공합니다.",
+          "3D 애니메이션을 통해 감성적인 메시지 전달이 가능합니다."
+        ],
+        "systems_ko": [
+          "3D 모델링 및 애니메이션 렌더링 시스템",
+          "사용자 서명 데이터 처리 및 합성 시스템",
+          "웹 링크 생성 및 공유 시스템",
+          "콘텐츠 라이브러리 관리 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "웹 기반 3D 렌더링 기술을 활용하면 앱과 웹을 연동하는 구조를 비교적 효율적으로 구축할 수 있습니다. 다만, 3D 에셋의 최적화와 다양한 브라우저 호환성 확보가 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 카드 템플릿 3종",
+            "서명 입력 및 이미지 합성 기능",
+            "공유 링크 생성 기능"
+          ],
+          "defer": [
+            "구독형 프리미엄 카드 서비스",
+            "자동 서명 저장 기능"
+          ],
+          "risks": [
+            "웹 렌더링 성능 저하로 인한 사용자 이탈",
+            "서버 비용 증가"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "커스텀 포토 카드 제작",
+            "concept": "사용자가 업로드한 사진을 3D 카드 프레임 안에 자동으로 합성하여 세상에 하나뿐인 카드를 만듭니다.",
+            "first_step": "이미지 업로드 및 캔버스 API를 이용한 이미지 합성 기능을 구현합니다."
+          },
+          {
+            "title": "음성 메시지 카드",
+            "concept": "카드에 짧은 음성 메시지를 녹음하여 함께 전달할 수 있는 기능입니다.",
+            "first_step": "웹 오디오 API를 사용하여 녹음 및 재생 기능을 구현합니다."
+          }
+        ],
+        "recommendation_ko": "웹과 앱을 연결하는 공유 경험 설계와 3D 콘텐츠의 효율적인 배포 방식을 배우기에 적합합니다. 사용자 경험을 단순화하는 기획력을 기르고 싶은 개발자에게 추천합니다.",
+        "source_limitations_ko": "3D 애니메이션의 구체적인 구현 기술(WebGL, Unity 등)이나 서버 인프라에 대한 정보는 확인되지 않습니다. 결제 시스템의 상세 구조 또한 알 수 없습니다.",
+        "name": "WishPop: Animated Cards",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/wishpop-animated-cards/id6848833451?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 150,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 30,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-02"
     }
   }
 }

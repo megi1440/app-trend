@@ -19807,6 +19807,188 @@
       "origin": "daily_v3",
       "ai_generated": true,
       "quota_day": "2027-01-01"
+    },
+    "apple:6853719777": {
+      "app_key": "apple:6853719777",
+      "name": "BlattBaseball",
+      "developer": "Edward Ventura",
+      "source": "apple",
+      "country": "US",
+      "category": "all_games",
+      "detail_url": "https://apps.apple.com/us/app/blattbaseball/id6853719777?uo=2",
+      "data_date": "2027-01-02",
+      "analysed_at": "2027-01-02T06:52:10+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "Step up to the plate in arcade college baseball made for your phone and tablet. Time your swing, paint the corners and run down fly balls in games of three, five, seven or nine innings. Pick from 1,398 original schools, each with its own colors, in dozens of ballparks. SEASON Play your schedule, win your conference and chase the national title. DYNASTY Recruit, manage your roster and build a powerhouse year after year. CAREER Create one player and take them from youth ball at age 12 to high school, college and the pros. HOME RUN DERBY Swing for the fences. PLAY YOUR WAY - Touch or a game controller - No internet needed to play - No ads and no account OPTIONAL PACKS Every mode, school and ballpark comes with the game. Four one-time packs are sold separately. They add uniforms, bats, gear, celebrations and the paid Blatt Pass rewards. Packs change how things look and never make your players better. All schools, teams and players are made up. BlattBaseball is not affiliated with or endorsed by any school, conference or league.",
+      "analysis": {
+        "app_key": "apple:6853719777",
+        "summary_ko": "모바일 환경에 최적화된 아케이드 스타일의 대학 야구 게임입니다. 1,398개의 가상 학교와 다양한 구장을 선택하여 3~9이닝 경기를 즐길 수 있습니다. 시즌 모드, 왕조 모드, 커리어 모드 등 다양한 게임 모드를 제공하며 오프라인 플레이를 지원합니다.",
+        "features_ko": [
+          "타격 타이밍 조절, 투구 위치 선정, 수비 시 플라이볼 처리 등 야구의 기본 동작을 구현합니다.",
+          "시즌 모드를 통해 리그 우승과 전국 타이틀을 목표로 경기를 진행합니다.",
+          "왕조 모드에서 선수단을 모집하고 관리하여 팀을 육성합니다.",
+          "커리어 모드에서 12세부터 프로까지 한 선수의 성장 과정을 경험합니다.",
+          "홈런 더비 모드를 통해 타격 실력을 겨룰 수 있습니다."
+        ],
+        "noteworthy_ko": "방대한 수의 가상 학교를 포함하여 콘텐츠의 양을 극대화한 점이 특징입니다. 유료 아이템이 게임 플레이 성능에 영향을 주지 않도록 설계하여 공정한 경쟁 환경을 강조한 점이 개발 관점에서 흥미롭습니다.",
+        "development_ko": "야구의 물리 엔진과 투타 밸런스 조정이 핵심입니다. 1,398개의 팀 데이터를 관리하기 위한 효율적인 데이터베이스 구조와 UI 시스템이 필요합니다. 테스트 과정에서 다양한 상황별 AI 투구 및 타격 패턴을 검증하는 것이 중요합니다.",
+        "idea_ko": "선수들의 성적을 바탕으로 가상의 야구 카드 컬렉션을 만들고, 이를 친구와 교환할 수 있는 소셜 기능을 추가하는 아이디어가 좋습니다.",
+        "highlights_ko": [
+          "1,398개의 고유한 학교와 팀을 제공하여 방대한 콘텐츠를 자랑합니다.",
+          "인터넷 연결 없이 플레이 가능하며 광고가 없는 쾌적한 환경을 제공합니다."
+        ],
+        "systems_ko": [
+          "야구 물리 엔진",
+          "팀 및 선수 데이터 관리 시스템",
+          "게임 상태 관리(시즌/왕조/커리어)",
+          "AI 투구 및 타격 로직",
+          "UI 및 입력 판정 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "어려움",
+          "reason": "야구 게임은 물리 엔진, AI, 데이터 관리 등 구현해야 할 요소가 매우 많습니다. 특히 투타 밸런스를 맞추는 것은 상당한 시간과 테스트가 필요한 작업입니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "기본 투타 물리 엔진",
+            "단일 경기 모드",
+            "팀 데이터 관리"
+          ],
+          "defer": [
+            "1,398개 팀 전체 구현",
+            "커리어 모드 전체",
+            "온라인 리더보드"
+          ],
+          "risks": [
+            "투타 밸런스 붕괴",
+            "물리 엔진의 버그로 인한 게임성 저하"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "야구 감독 시뮬레이터",
+            "concept": "직접 플레이하는 대신 감독이 되어 작전 지시와 선수 교체만으로 경기를 운영하는 전략 게임입니다. 경기 상황에 따른 확률적 결과를 계산합니다.",
+            "first_step": "선수 능력치와 상황별 확률을 기반으로 경기 결과를 시뮬레이션하는 텍스트 엔진을 만듭니다."
+          },
+          {
+            "title": "나만의 야구장 설계자",
+            "concept": "야구장의 펜스 거리나 지형을 직접 설계하고, 그 구장에서 경기를 테스트할 수 있는 샌드박스 모드입니다.",
+            "first_step": "야구장 펜스 위치를 설정하고 타구의 궤적을 시각화하는 간단한 툴을 제작합니다."
+          }
+        ],
+        "recommendation_ko": "게임 개발의 종합적인 기술(물리, AI, 데이터, UI)을 익히기에 최고의 프로젝트입니다. 다만, 규모가 크므로 핵심 메커니즘 위주로 작게 시작하는 것을 추천합니다.",
+        "source_limitations_ko": "소개문에 명시된 유료 팩의 구체적인 구현 방식이나 수익 모델의 상세 내용은 알 수 없습니다. 실제 게임의 물리 엔진 구현 방식은 추정치입니다.",
+        "name": "BlattBaseball",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/us/app/blattbaseball/id6853719777?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 183,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 19,
+        "countries": [
+          "US"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-02"
+    },
+    "apple:6852325507": {
+      "app_key": "apple:6852325507",
+      "name": "The Last Elevator: Residents",
+      "developer": "Ginger Cat",
+      "source": "apple",
+      "country": "KR",
+      "category": "game_casual",
+      "detail_url": "https://apps.apple.com/kr/app/the-last-elevator-residents/id6852325507?uo=2",
+      "data_date": "2027-01-02",
+      "analysed_at": "2027-01-02T06:52:30+09:00",
+      "model": "gemini-3.1-flash-lite",
+      "prompt_version": "v2",
+      "source_description": "The Last Elevator(더 라스트 엘리베이터)는 버튼 하나로 괴물을 막는 엘리베이터 공포게임입니다. 건물에서 주민들이 대피하고 있습니다. 당신은 아래로 내려가는 마지막 엘리베이터에 타고 있습니다. 문이 열리면 어두운 복도가 보이고, 누군가 이쪽으로 걸어옵니다. 주민일까요, 아니면 주민처럼 보이는 무언가일까요? 버튼은 단 하나, 닫힘뿐입니다. 문을 열어 두면 주민이 탑니다. 제때 누르면 괴물은 당신 대신 닫힌 문에 부딪힙니다. 너무 일찍 누르면 이웃을 두고 가게 됩니다. 한 손으로 즐길 수 있습니다. 대부분 마지막 순간에야 정체를 알게 됩니다. 자세히 보세요 • 세 번째 손. 그저 사진일 뿐인 얼굴. 고양이가 아닌 고양이. 거의 모든 주민에게 가짜가 있고, 이상한 점은 저마다 다릅니다. • 가짜를 태우면 무엇을 놓쳤는지 게임이 보여 줍니다. • 알아낸 이상 현상은 주민의 얼굴과 함께 기록에 남습니다. 밤을 버티세요 • 50개 층을 내려갑니다. 첫 번째 밤에는 당신을 포함해 16명 중 8명이 내려가야 합니다. 나중에는 모두 함께 내려가야 합니다. • 밤은 끝없이 이어지고 갈수록 어려워집니다. 다른 문이 열립니다. 모두가 뛰어옵니다. 불빛이 꺼져 갑니다. • 어느 판에서든 모두를 태우고 내려갈 수 있습니다. • 플레이하면서 모은 토큰으로 행운의 물건을 얻으세요. 두 번째 밤부터는 토큰으로 실패한 밤에 다시 도전할 수도 있습니다. 첫 재도전은 무료입니다. 이런 게임입니다 • 주민 31명과 괴물 30종 이상: 젖은 머리로 얼굴을 가린 여자, 얼굴 없는 자매, 천장을 걷는 남자. • 매번 순서가 달라 외울 수 없습니다. • 하룻밤을 버티면 ‘한 판만’ 모드(보통/어려움)가 열립니다. • 업적 14개와 가장 좋은 기록 10개. • 한 판은 몇 분이면 끝납니다. 언제든 멈췄다가 이어서 할 수 있습니다. • 오프라인 플레이: 기차에서도, 비행기에서도, 진짜 엘리베이터 안에서도. 한국어, 영어, 스페인어, 포르투갈어(브라질), 독일어, 프랑스어, 러시아어, 튀르키예어, 인도네시아어, 베트남어, 일본어, 이탈리아어, 아랍어를 지원합니다. 갑자기 놀라게 하는 장면과 큰 소리가 있습니다. 피는 나오지 않습니다. 헤드폰을 권합니다. 광고 없음. 인앱 구매 없음. 계정 불필요. Ginger Cat Works의 오리지널 게임입니다.",
+      "analysis": {
+        "app_key": "apple:6852325507",
+        "summary_ko": "엘리베이터 문을 닫아 괴물을 막고 주민을 구출하는 공포 게임입니다. 문이 열릴 때마다 나타나는 주민과 괴물을 구분하여 제때 문을 닫아야 합니다. 50개 층을 내려가며 점점 어려워지는 난이도를 극복하고 모두를 대피시켜야 합니다.",
+        "features_ko": [
+          "버튼 하나로 문을 닫는 간단한 조작 방식을 제공합니다.",
+          "31명의 주민과 30종 이상의 괴물이 등장하며 매번 순서가 무작위로 바뀝니다.",
+          "주민의 이상 현상을 기록하고 가짜를 태웠을 때 놓친 부분을 확인하는 도감을 제공합니다.",
+          "50개 층을 내려가는 밤 모드와 한 판만 모드를 지원합니다.",
+          "토큰을 모아 행운의 물건을 얻거나 실패 시 재도전할 수 있습니다."
+        ],
+        "noteworthy_ko": "단 하나의 버튼으로 긴장감을 극대화하는 게임 디자인이 매우 흥미롭습니다. 주민과 괴물을 구분하는 시각적 단서(이상 현상)를 활용한 퍼즐 요소가 게임의 몰입도를 높입니다.",
+        "development_ko": "무작위 순서 생성 알고리즘과 다양한 괴물/주민 에셋 제작이 핵심입니다. 긴장감을 주는 사운드 디자인과 시각적 연출이 중요하며, 1인 개발 시 다양한 캐릭터 패턴을 효율적으로 관리하는 데이터 구조가 필요합니다.",
+        "idea_ko": "엘리베이터 안에서 주민들과 짧은 대화를 나누어 정체를 파악하는 심리적 추리 요소를 추가하는 것을 제안합니다.",
+        "highlights_ko": [
+          "단순한 조작으로 공포와 긴장감을 효과적으로 전달하는 게임 메커니즘을 갖췄습니다.",
+          "매번 달라지는 주민과 괴물의 순서로 높은 반복 플레이 가치를 제공합니다."
+        ],
+        "systems_ko": [
+          "게임 상태 관리 시스템",
+          "무작위 이벤트 생성기",
+          "캐릭터 및 이상 현상 데이터베이스",
+          "입력 판정 시스템",
+          "진행 상황 및 업적 저장 시스템"
+        ],
+        "difficulty_ko": {
+          "level": "보통",
+          "reason": "핵심 메커니즘이 단순하여 1인 개발로 구현하기 적합합니다. 다만, 다양한 캐릭터 에셋과 연출을 만드는 데 시간이 소요되며, 난이도 밸런스를 맞추는 과정이 필요합니다."
+        },
+        "solo_mvp_ko": {
+          "must_have": [
+            "엘리베이터 문 열림/닫힘 로직",
+            "주민/괴물 랜덤 생성",
+            "판정 시스템(성공/실패)"
+          ],
+          "defer": [
+            "도감 시스템",
+            "토큰 및 상점 시스템",
+            "다양한 업적 기능"
+          ],
+          "risks": [
+            "단조로운 게임 플레이로 인한 빠른 지루함",
+            "캐릭터 에셋 제작의 높은 리소스 부담"
+          ]
+        },
+        "ideas_ko": [
+          {
+            "title": "엘리베이터 심리 테스트",
+            "concept": "주민들의 대답을 통해 사용자의 성향을 분석하는 심리 테스트 게임입니다.",
+            "first_step": "주민의 질문과 선택지에 따른 결과 분기 로직 구현."
+          },
+          {
+            "title": "괴물 관찰 일지",
+            "concept": "엘리베이터에 탄 괴물들을 관찰하고 그들의 특징을 기록하여 도감을 완성하는 게임입니다.",
+            "first_step": "괴물 이미지와 특징을 보여주는 카드 UI 구현."
+          }
+        ],
+        "recommendation_ko": "단순한 메커니즘으로 높은 몰입감을 만드는 게임 디자인을 배우기에 최적입니다. 1인 개발자가 리소스를 집중하여 완성도 높은 결과물을 만드는 과정을 경험할 수 있습니다.",
+        "source_limitations_ko": "괴물과 주민의 이상 현상 패턴이 구체적으로 어떻게 설계되었는지, 난이도 조절 알고리즘의 세부 로직은 확인되지 않았습니다.",
+        "name": "The Last Elevator: Residents",
+        "source": "apple",
+        "detail_url": "https://apps.apple.com/kr/app/the-last-elevator-residents/id6852325507?uo=2",
+        "based_on": "store_description",
+        "ai_generated": true
+      },
+      "selection": {
+        "score": 174,
+        "reasons": [
+          "newly_seen"
+        ],
+        "best_rank": 22,
+        "countries": [
+          "KR"
+        ]
+      },
+      "origin": "daily_v3",
+      "ai_generated": true,
+      "quota_day": "2027-01-02"
     }
   }
 }

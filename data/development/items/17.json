@@ -45486,6 +45486,184 @@
         "thoughtsTokenCount": 5920,
         "serviceTier": "standard"
       }
+    },
+    "apple:6816615731": {
+      "app_key": "apple:6816615731",
+      "name": "Like Arnold - 운동일지 운동기록 운동분석",
+      "developer": "Seonho Yu",
+      "source": "apple",
+      "kind": "app",
+      "detail_url": "https://apps.apple.com/kr/app/like-arnold-%EC%9A%B4%EB%8F%99%EC%9D%BC%EC%A7%80-%EC%9A%B4%EB%8F%99%EA%B8%B0%EB%A1%9D-%EC%9A%B4%EB%8F%99%EB%B6%84%EC%84%9D/id6816615731?uo=2",
+      "model": "gemini-3.5-flash-lite",
+      "prompt_version": "gemini35_source_linked_brief_and_draft_v8",
+      "thinking_level": "HIGH",
+      "based_on": "store_description_and_gemini_3_1",
+      "brief": {
+        "app_key": "apple:6816615731",
+        "product_kind": "app",
+        "original_experience_ko": "헬스 및 근력 운동 사용자가 스마트폰 조작 시간을 최소화하여 3초 만에 기록을 마치고, 애플워치 연동을 통해 운동 흐름이 끊기지 않도록 지원하는 헬스 전용 운동 기록·분석 앱 경험.",
+        "source_facts_and_limitations_ko": [
+          "스토어 소개에 따르면 무게와 횟수의 빠른 입력 패드, 애플워치 연동, 3D 자세 애니메이션, 인바디 QR/파일 연동 기능이 제공됨.",
+          "소셜 크루 기능의 백엔드 서버 아키텍처나 인바디 데이터 파싱의 구체적인 구현 방식은 스토어 상에서 확인되지 않음."
+        ],
+        "valuable_elements_ko": [
+          "운동 중 스마트폰을 오래 들고 있는 불편함을 없애기 위한 3초 이내 빠른 입력 인터페이스",
+          "스마트워치와의 긴밀한 연동을 통한 휴식 타이머 관리 및 세트 완료 편의성",
+          "이전 세트 기록과의 즉각적인 비교를 통한 점진적 과부하(Progressive Overload) 시각화"
+        ],
+        "new_concepts_ko": [
+          {
+            "title_ko": "스트리트캘크 (StreetCalc) - 맨몸·스트리트 워크아웃 전문 기록장",
+            "core_idea_ko": "바벨과 머신 중심의 헬스 기록을 넘어 풀업, 푸시업, 머슬업 등 맨몸 운동 및 중량 캘리스테닉스의 정적 홀드 시간과 추가 중량을 빠르고 정밀하게 기록하는 전문 트래커 앱.",
+            "what_to_keep_ko": "운동 흐름을 방해하지 않는 3초 이내 빠른 입력 인터페이스와 스마트워치 기반 휴식 타이머 및 세트 완료 시스템을 계승.",
+            "what_to_change_ko": "일반 무게/횟수 입력 체계를 '초(Seconds) 단위의 정적 홀드 시간'과 '추가 중량(벨트/조끼 kg)' 입력 체계로 개편하고, 맨몸 운동 스킬 단계별 트래킹 추가.",
+            "mobile_use_or_play_ko": "사용자가 철봉에 매달려 풀업 세트를 마친 후 스마트워치 화면을 터치해 세트를 완료하고, 다음 세트까지의 휴식 타이머 진동 피드백을 받아 운동 리듬을 유지함.",
+            "key_features_ko": [
+              "초 단위 정적 운동(플랭크, 프론트레버 등) 기록용 특화 키패드",
+              "중량 맨몸 운동(추가 중량) 및 스킬 레벨 트래커",
+              "워치 기반 인터벌 휴식 타이머 및 심박 연동",
+              "동작별 단계별 가이드 및 자세 체크리스트"
+            ],
+            "solo_mvp_and_effort_ko": "스마트워치 연동을 제외한 모바일 단독 로컬 DB 중심의 맨몸 운동 기록 및 타이머 기능을 먼저 구현하여 1인 개발 부담을 낮춤.",
+            "strengths_limits_ko": "맨몸 운동/캘리스테닉스 유저라는 명확한 틈새 타겟을 확보할 수 있으나, 일반 대중적인 헬스 앱에 비해 시장 규모가 다소 작을 수 있음."
+          },
+          {
+            "title_ko": "마이크로핏 (MicroFit) - 틈새 시간 오피스·홈트 루틴 및 자세 교정 로그",
+            "core_idea_ko": "헬스장에 갈 시간이 없는 직장인을 위해 책상 앞이나 거실에서 1~3분 내에 끝내는 맨몸 운동과 스트레칭을 기록하고 스트릭을 쌓는 라이프스타일 헬스 앱.",
+            "what_to_keep_ko": "간편한 시작과 기록의 신속성, 운동 주기 분석 및 홈 화면의 부위별 피로도/휴식 맵 시스템 계승.",
+            "what_to_change_ko": "고중량 웨이트 트레이닝 데이터 대신 직장인 맞춤형 스트레칭, 코어 강화, 거북목 방지 운동을 중심으로 UI와 루틴 구조를 전면 재설계.",
+            "mobile_use_or_play_ko": "알림을 받고 책상에서 일어서서 2분간 스트레칭을 수행한 뒤, 스마트폰 위젯이나 앱을 통해 원탭으로 완료하고 잔디밭 캘린더에 기록을 채움.",
+            "key_features_ko": [
+              "직장인 맞춤형 1~3분 틈새 운동 루틴 빌더",
+              "신체 부위별 잔여 피로도 및 거북목/허리 관리 맵",
+              "원탭 위젯 완료 및 홈 화면 간편 기록 시스템",
+              "습관 형성을 위한 스트릭 및 잔디밭 캘린더"
+            ],
+            "solo_mvp_and_effort_ko": "복잡한 워치 심박 연동이나 3D 모델링을 제외하고 로컬 알림과 단순 위젯 기록 위주로 MVP를 제작하여 개발 난이도 최적화.",
+            "strengths_limits_ko": "가벼운 진입 장벽으로 대중성 확보가 용이하나, 깊이 있는 운동 기록과 중량 관리를 원하는 하드코어 유저에게는 매력이 부족함."
+          },
+          {
+            "title_ko": "조인트가드 (JointGuard) - 관절 재활 및 통증 기록 일지",
+            "core_idea_ko": "운동 능력 향상이 아닌 부상 방지, 관절 통증 관리, 물리치료 및 가동범위(ROM) 회복 과정을 매일 기록하고 추적하는 헬스케어 보조 앱.",
+            "what_to_keep_ko": "날짜별 기록 비교, 통계 추이 그래프, 체성분 및 신체 데이터 관리 시스템의 신뢰성 계승.",
+            "what_to_change_ko": "중량과 횟수 입력 대신 통증 점수(VAS), 관절 가동 각도, 물리치료 동작 수행 여부 기록으로 목적을 완전히 전환.",
+            "mobile_use_or_play_ko": "사용자가 앱을 열어 오늘 무릎 통증 수치를 슬라이더로 입력하고, 처방받은 재활 동작의 수행 여부와 불편함을 간단히 기록한 뒤 주간 통증 추이 그래프를 확인.",
+            "key_features_ko": [
+              "부위별 통증 수치 및 가동범위(ROM) 입력 시스템",
+              "재활 운동 동작 가이드 및 세트 기록",
+              "기간별 통증 및 회복 추이 리포트",
+              "의료 기록 제출을 위한 CSV/PDF 내보내기"
+            ],
+            "solo_mvp_and_effort_ko": "통계 그래프와 기본 입력 폼 위주로 구현하며, 의료 행위로 오인되지 않도록 문구를 정제하여 법적 리스크 관리.",
+            "strengths_limits_ko": "만성 통증 보유자나 재활 환자라는 명확한 타겟층의 니즈를 충족하나, 일반적인 피트니스 앱에 비해 정기적 사용 동기가 약할 수 있음."
+          }
+        ],
+        "concept_comparison_ko": "스트리트캘크는 헬스 기록의 장점을 맨몸 운동으로 깊이 있게 확장하고, 마이크로핏은 대중적인 일상 홈트/오피스 스트레칭으로 확장하며, 조인트가드는 재활 및 통증 관리라는 헬스케어 영역으로 전환합니다. 제작 난이도는 마이크로핏이 가장 낮고, 스트리트캘크는 전문성이 높으며, 조인트가드는 데이터 신뢰성과 의료적 한계 검토가 필요합니다.",
+        "recommended_concept_number": 1,
+        "why_recommended_ko": "스트리트캘크는 원본 앱의 핵심 가치인 '운동 흐름을 깨지 않는 빠른 기록과 워치 연동'의 장점을 가장 유기적으로 계승하면서도, 최근 성장하는 맨몸 운동 및 캘리스테닉스 시장이라는 명확한 차별점을 확보할 수 있습니다. 1인 개발 시 워치 연동과 로컬 DB 구조를 단계별로 확장하기에 가장 적합합니다.",
+        "next_questions_ko": [
+          "맨몸 운동에서 중량(조끼/벨트)과 정적 홀드(초)를 동시에 직관적으로 입력할 수 있는 최적의 UI 배치 방안은 무엇인가?",
+          "스마트워치 앱 개발 시 독자적인 타이머와 백그라운드 동기화 구현에서 예상되는 기술적 제약은 무엇인가?"
+        ]
+      },
+      "brief_at": "2027-01-02T07:34:30+09:00",
+      "brief_quota_day": "2027-01-02",
+      "brief_usage": {
+        "promptTokenCount": 2855,
+        "candidatesTokenCount": 2051,
+        "totalTokenCount": 8314,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2855
+          }
+        ],
+        "thoughtsTokenCount": 3408,
+        "serviceTier": "standard"
+      },
+      "plan": {
+        "app_key": "apple:6816615731",
+        "product_kind": "app",
+        "selected_concept_title_ko": "스트리트캘크 (StreetCalc) - 맨몸·스트리트 워크아웃 전문 기록장",
+        "project_goal_and_audience_ko": "풀업, 푸시업, 플랭크, 머슬업 등 맨몸 운동 및 캘리스테닉스를 즐기는 사용자를 위한 전문 모바일 기록 앱입니다. 반복 횟수 중심의 일반 헬스와 달리 초 단위 정적 홀드와 추가 중량 기록에 최적화되어 있으며, 운동 흐름을 끊지 않는 빠른 입력으로 맨몸 운동 루틴의 성장을 체계적으로 추적합니다.",
+        "source_relation_and_difference_ko": "원본(Like Arnold)에서 입증된 3초 이내 빠른 기록 인터페이스와 휴식 타이머 시스템이라는 핵심 UX를 그대로 계승합니다. 차별점으로는 기존의 바벨/머신 중심 무게·횟수 입력 체계를 초 단위 정적 홀드 시간과 추가 중량 입력 체계로 전면 개편하고 캘리스테닉스 스킬 단계별 프로그레션 트래킹을 결합했습니다.",
+        "core_user_experience_ko": "사용자가 철봉이나 평행봉에서 맨몸 운동 세트를 마치고 모바일 화면을 터치해 세트를 완료합니다. 시스템은 즉시 다음 세트 휴식 타이머를 작동시키고 진동 피드백을 전달합니다. 입력창에는 지난 세트의 추가 중량과 홀드 시간이 미리 채워져 있어 터치 한 번으로 기록을 확정할 수 있습니다.",
+        "features_ko": [
+          {
+            "feature_ko": "정적 홀드 및 중량 특화 입력 키패드",
+            "user_action_and_behavior_ko": "사용자가 횟수 외에도 초 단위의 정적 버티기 시간과 추가 중량을 직관적으로 입력할 수 있는 전용 패드 호출. 화면 가림 없이 빠른 세트 기록 완료.",
+            "practical_implementation_ko": "Flutter 또는 React Native 환경에서 커스텀 바텀 시트 모달과 전용 숫자 및 단위 패키지를 구현하여 네이티브 키보드 호출로 인한 UI 깨짐 방지."
+          },
+          {
+            "feature_ko": "맨몸 운동 프로그레션 레벨 트래커",
+            "user_action_and_behavior_ko": "푸시업에서 플란체, 풀업에서 프론트 레버 등 난이도별 스킬 단계를 선택하고 현재 달성 가능한 단계를 시각적으로 확인.",
+            "practical_implementation_ko": "로컬 JSON 파일에 캘리스테닉스 스킬 트리 데이터 구조를 정의하고 사용자별 해금 상태와 연습 기록을 로컬 DB에 매핑."
+          },
+          {
+            "feature_ko": "인터벌 휴식 타이머 및 세트 완료",
+            "user_action_and_behavior_ko": "세트 완료 버튼을 누르면 휴식이 시작되고 타이머 종료 시 알림과 진동으로 운동 리듬 유지.",
+            "practical_implementation_ko": "모바일 백그라운드 타이머 API 및 로컬 알림 플러그인을 활용해 화면이 꺼져도 정확한 휴식 시간 측정."
+          }
+        ],
+        "screens_and_flow_ko": [
+          {
+            "screen_ko": "오늘의 워크아웃 홈",
+            "contents_and_actions_ko": "오늘 수행할 맨몸 운동 종목 리스트, 지난 기록 비교값 표시, 운동 시작 버튼으로 세션 진입."
+          },
+          {
+            "screen_ko": "운동 세트 기록 화면",
+            "contents_and_actions_ko": "현재 종목의 세트별 추가 중량 및 횟수 또는 홀드 시간 입력, 세트 완료 시 휴식 타이머 자동 전환."
+          },
+          {
+            "screen_ko": "스킬 프로그레션 탭",
+            "contents_and_actions_ko": "종목별 단계별 달성도 및 자세 가이드 체크리스트 확인."
+          }
+        ],
+        "implementation_approach_ko": "크로스플랫폼 프레임워크인 Flutter를 선택하여 단일 코드로 iOS와 Android를 동시 타겟팅합니다. 로컬 데이터베이스로는 SQLite를 사용하여 네트워크 연결 없이 오프라인 환경에서도 빠르고 안정적인 기록 저장을 보장합니다.",
+        "data_and_storage_ko": [
+          "Exercise: id, name, category, tracking_type, is_custom",
+          "WorkoutSession: id, date, total_volume, duration",
+          "SetRecord: id, session_id, exercise_id, set_index, added_weight, reps, hold_seconds, completed_at",
+          "모든 데이터는 기기 내부 SQLite 로컬 DB에 저장되며 앱 실행 시 모델 객체로 매핑되어 읽기 및 쓰기 수행."
+        ],
+        "mvp_scope_ko": "스마트워치 연동과 클라우드 백업을 제외하고, 모바일 단독으로 맨몸 운동 종목을 선택해 추가 중량, 반복 횟수, 정적 홀드 시간을 기록하고 로컬 DB에 저장하는 핵심 루프 기능만 구현합니다.",
+        "development_steps_ko": [
+          {
+            "stage_ko": "1단계: 로컬 DB 설계 및 종목 마스터 데이터 구축",
+            "deliverable_and_check_ko": "SQLite 스키마 생성 및 맨몸 운동 기본 30종 데이터 입력, 앱 구동 시 목록 렌더링 확인."
+          },
+          {
+            "stage_ko": "2단계: 세트 기록 및 3초 입력 인터페이스 구현",
+            "deliverable_and_check_ko": "커스텀 키패드를 통한 추가 중량 및 홀드 시간 입력, 세트 완료 및 휴식 타이머 작동 여부 테스트."
+          },
+          {
+            "stage_ko": "3단계: 세션 저장 및 통계 화면 연결",
+            "deliverable_and_check_ko": "완료된 운동 세션을 DB에 저장하고 이전 기록과 비교하는 볼륨 추이 그래프 렌더링 확인."
+          }
+        ],
+        "possible_extensions_ko": "추후 Apple Watch 및 Wear OS 실시간 연동 기능 추가, 사용자 간 맨몸 운동 스킬 인증 챌린지 커뮤니티, 클라우드 계정 백업 기능 등을 확장할 수 있습니다.",
+        "risks_and_open_decisions_ko": [
+          "캘리스테닉스 종목 특성상 반복 횟수와 정적 홀드 시간이 혼재하므로 데이터 구조 설계 시 유연성 확보 필요.",
+          "웨어러블 연동은 플랫폼별 네이티브 브릿지 구현 공수가 크므로 MVP 이후 단계로 명확히 분리하여 개발 리스크 관리.",
+          "사용자 정의 종목 추가 시 카테고리 분류 규칙에 대한 명확한 가이드라인 정의 필요."
+        ],
+        "draft_status_ko": "본문은 스트리트캘크 앱의 1인 모바일 개발을 위한 기획 및 기술 설계 초안이며 실제 구현 및 사용자 플레이테스트, 성능 측정은 아직 완료되지 않았습니다."
+      },
+      "plan_at": "2027-01-02T07:34:45+09:00",
+      "plan_quota_day": "2027-01-02",
+      "plan_usage": {
+        "promptTokenCount": 3573,
+        "candidatesTokenCount": 1493,
+        "totalTokenCount": 8359,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3573
+          }
+        ],
+        "thoughtsTokenCount": 3293,
+        "serviceTier": "standard"
+      }
     }
   }
 }
